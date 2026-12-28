@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Teadaannete voo plugin"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Kuva voo linke igal ajakirja lehel."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr "Kuva voo linke vaid avalehel ja teadaannete lehel."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Kuva voo linke vaid teadaannete lehel."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "See plugin loob ajakirja teadaannete jaoks RSS/Atom veebisündikatsiooni vooge."

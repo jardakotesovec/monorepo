@@ -1,0 +1,58 @@
+{
+    "bibjson": {
+        "title": "The Salt & Water: A Study",
+        "identifier": [
+            {
+                "type": "doi",
+                "id": "10.1234/article"
+            },
+            {
+                "type": "pissn",
+                "id": "0378-5955"
+            },
+            {
+                "type": "eissn",
+                "id": "2049-3630"
+            }
+        ],
+        "journal": {
+            "publisher": "Press & Co",
+            "title": "Physics Today",
+            "issns": [
+                "0378-5955",
+                "2049-3630"
+            ],
+            "volume": "3",
+            "number": "2",
+            "start_page": "12",
+            "end_page": "19"
+        },
+        "year": "2025",
+        "month": "March",
+        "link": [
+            {
+                "url": "https://journals.example.org/physics/article/view/#",
+                "type": "fulltext",
+                "content_type": "html"
+            }
+        ],
+        "author": [
+            {
+                "name": "Jane Doe",
+                "affiliation": "Salt University",
+                "orcid_id": "https://orcid.org/0000-0002-1825-0097"
+            },
+            {
+                "name": "Plato"
+            },
+            {
+                "name": "Sea Group"
+            }
+        ],
+        "abstract": "First.\nSecond bold.",
+        "keywords": [
+            "Salt",
+            "Water"
+        ]
+    }
+}

@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.oaiMetadata.jats.displayName"
+msgstr "Định dạng siêu dữ liệu JATS"
+
+msgid "plugins.oaiMetadata.jats.description"
+msgstr "Cấu trúc siêu dữ liệu theo cách phù hợp với định dạng JATS XML."

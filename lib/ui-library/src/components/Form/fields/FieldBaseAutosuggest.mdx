@@ -1,0 +1,39 @@
+import {
+	Primary,
+	Controls,
+	Stories,
+	Meta,
+	ArgTypes,
+} from '@storybook/addon-docs/blocks';
+
+import * as FieldBaseAutosuggestStories from './FieldBaseAutosuggest.stories.js';
+
+<Meta of={FieldBaseAutosuggestStories} />
+
+# FieldBaseAutosuggest
+
+## Usage
+
+A field in which options are searched and chosen. It is not used directly, but by a component that knows the options: it gives them as `suggestions`, and `search` tells it what is typed.
+
+- `FieldAutosuggestPreset`: all options are known, no request is needed.
+- `FieldApiAutosuggest`: the options are a list of the API with the parameter `search`. See `FieldSelectUsers`, `FieldSelectIssues` and `FieldSelectSubmissions`.
+- `FieldControlledVocab`: keywords, subjects and other metadata, also with words that are not among the suggestions.
+
+The `value` is submitted with the form.
+
+## Inline Labels
+
+Do not use `isLabelInline` unless a designer has recommended this approach. A form that uses inline labels should be designed specifically to support them.
+
+## Customizing options
+
+The component allows for flexible customization of its options through named slots. This lets you control how suggestions are displayed and interact within the options.
+
+### Named Slots
+
+- `input-slot`: Customizes the input area of the combobox.
+- `option`: Defines how each suggestion is rendered in the dropdown.
+
+<Primary />
+<Controls />

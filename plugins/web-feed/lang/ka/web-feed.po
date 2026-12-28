@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.webfeed.displayName"
+msgstr "მოდული „გამოცემის სიახლეების ლენტი“"
+
+msgid "plugins.generic.webfeed.settings.issue"
+msgstr "აჩვენებს ბმულებს ლენტზე ნომერის ყველა გვერდზე."
+
+msgid "plugins.generic.webfeed.settings.currentIssue"
+msgstr "მასალების ჩვენება მიმდინარე გამოცემულ ნომერში."

@@ -1,0 +1,25 @@
+# Cyril Kamburov <cc@intermedia.bg>, 2021, 2022.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-10-31 08:02+0000\n"
+"Last-Translator: Cyril Kamburov <cc@intermedia.bg>\n"
+"Language-Team: Bulgarian <http://translate.pkp.sfu.ca/projects/ojs/"
+"importexport-users/bg_BG/>\n"
+"Language: bg_BG\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.13.1\n"
+
+msgid "plugins.importexport.users.displayName"
+msgstr "Плъгин за импорт/експорт на потребители в XML"
+
+msgid "plugins.importexport.users.description"
+msgstr "Импорт/експорт на потребители"
+
+msgid "plugins.importexport.users.import.importUsers"
+msgstr "Импорт на потребители"
+
+msgid "plugins.importexport.users.export.exportUsers"
+msgstr "Експорт на потребители"

@@ -1,0 +1,35 @@
+msgid ""
+msgstr ""
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.webfeed.displayName"
+msgstr "Web Feed-plugin"
+
+msgid "plugins.generic.webfeed.blockTitle"
+msgstr "Seneste publikationer"
+
+msgid "plugins.generic.webfeed.settings.all"
+msgstr "Vis web feed-links på alle sider i applikationen."
+
+msgid "plugins.generic.webfeed.settings.homepageAndIssues"
+msgstr "Vis kun web feed-links på startside og sider for tidsskriftsnumre."
+
+msgid "plugins.generic.webfeed.settings.issue"
+msgstr "Vis kun web feed-links på sider for tidsskriftsnumre."
+
+msgid "plugins.generic.webfeed.settings.currentIssue"
+msgstr "Vis artikler i det aktuelle nummer af tidsskriftet."
+
+msgid "plugins.generic.webfeed.settings.recent"
+msgstr "Vis et fastsat antal af de seneste artikler."
+
+msgid "plugins.generic.webfeed.settings.recentArticles"
+msgstr "Antal publikationer, der skal vises"
+
+msgid "plugins.generic.webfeed.settings.includeIdentifiers"
+msgstr ""
+"Inkluder identifikatorer (ISBN, nøgleord, kategoerier osv.) i feed "
+"oversigten?"

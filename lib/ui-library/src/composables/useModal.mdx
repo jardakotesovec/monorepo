@@ -1,0 +1,75 @@
+import {
+	Primary,
+	Controls,
+	Stories,
+	Meta,
+	ArgTypes,
+} from '@storybook/addon-docs/blocks';
+
+# useModal
+
+## openDialog
+
+Dialog component's purpose is to display simple feedback like success and error messages. Or request confirmation for example before deleting some content. Import `useModal` composable and use the openDialog() method to create a dialog. Check [Dialog](../?path=/docs/components-dialog--docs) component for more details on available props.
+
+```html
+<template>
+	<PkpButton @click="openWarningDialog">Open Dialog</PkpButton>
+</template>
+
+<script setup>
+	import {useModal} from '@/composables/useModal';
+
+	const {openDialog} = useModal();
+
+	function openWarningDialog() {
+		openDialog({
+			title: 'Submit Article',
+			message: 'Are you sure you want to submit this article?',
+			actions: [
+				{
+					label: 'Yes',
+					isPrimary: true,
+					callback: (close) => {
+						// user has confirmed
+						close();
+					},
+				},
+				{
+					label: 'No',
+					isWarnable: true,
+					callback: (close) => {
+						// user has cancelled. close the modal
+						close();
+					},
+				},
+			],
+			close: () => {
+				// dialog has been closed
+			},
+			modalStyle: 'primary',
+		});
+	}
+</script>
+```
+
+## openSideModal
+
+SideModal should be created as separate component, follow examples from [SideModal](../?path=/docs/components-sidemodal--docs) component, where `openSideModal()` is also used to control the SideModals.
+
+Once you have the SideModal component created just pass the component as first argument and its props as second argument.
+
+```html
+<script setup>
+	import UserMergeModal from './UserMergeModal.vue';
+	import {useModal} from '@/composables/useModal';
+
+	const {openSideModal} = useModal();
+
+	function openMerge(user) {
+		openSideModal(UserMergeModal, {user});
+	}
+</script>
+```
+
+The props are read once, when the modal opens. For a value that changes while it is open, pass a `computed`.

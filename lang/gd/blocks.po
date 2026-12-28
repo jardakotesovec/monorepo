@@ -1,0 +1,44 @@
+msgid ""
+msgstr ""
+"Language: gd\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.developedBy.displayName"
+msgstr "Am bloca “Air a leasachadh le”"
+
+msgid "plugins.block.developedBy.blockTitle"
+msgstr "Air a leasachadh le"
+
+msgid "plugins.block.information.displayName"
+msgstr "Bloca fiosrachaidh"
+
+msgid "plugins.block.information.link"
+msgstr "Fiosrachadh"
+
+msgid "plugins.block.languageToggle.displayName"
+msgstr "Bloca toglachadh a’ chànain"
+
+msgid "plugins.block.subscription.displayName"
+msgstr "Bloca an fho-sgrìobhaidh"
+
+msgid "plugins.block.subscription.blockTitle"
+msgstr "Fo-sgrìobhadh"
+
+msgid "plugins.block.subscription.providedBy"
+msgstr "An t-inntrigeadh ga sholarachadh le: {$institutionName}"
+
+msgid "plugins.block.subscription.comingFromIP"
+msgstr "Air inntrigeadh o: {$ip}"
+
+msgid "plugins.block.subscription.loginToVerifySubscription"
+msgstr ""
+"Clàraich a-steach a dh’fhaighinn cothrom air goireasan nach fhaighear ach le "
+"fo-sgrìobhadh."
+
+msgid "plugins.block.subscription.subscriptionRequired"
+msgstr "Tha feum air fo-sgrìobhadh mus fhaighear cothrom air cuid a ghoireasan."
+
+msgid "plugins.block.subscription.subscriptionRequired.learnMore"
+msgstr "Barrachd fiosrachaidh"

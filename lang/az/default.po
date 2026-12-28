@@ -1,0 +1,280 @@
+# Osman Durmaz <osmandurmaz@hotmail.de>, 2023.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: az\n"
+"Language-Team: Azerbaijani <http://translate.pkp.sfu.ca/projects/pkp-lib/default/az/>\n"
+"Last-Translator: Osman Durmaz <osmandurmaz@hotmail.de>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2023-06-02 20:57+0000\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.13.1\n"
+
+msgid "default.contextSettings.emailSignature"
+msgstr "<br/><hr /><br/><p><a href=\"{$contextUrl}\">{$contextName}</a></p><p>{$mailingAddress}</p><p>{$contactName}, <a href=\"mailto:{$contactEmail}\">{$contactEmail}</a></p>"
+
+msgid "default.groups.name.siteAdmin"
+msgstr "Sayt idarəçisi"
+
+msgid "default.groups.plural.siteAdmin"
+msgstr "Sayt idarəçiləri"
+
+msgid "default.groups.name.productionEditor"
+msgstr "İstehsal redaktoru"
+
+msgid "default.groups.name.internalReviewer"
+msgstr "Daxili rəyçi"
+
+msgid "default.groups.plural.productionEditor"
+msgstr "İstehsal redaktorları"
+
+msgid "default.groups.abbrev.productionEditor"
+msgstr "ÜrE"
+
+msgid "default.groups.name.copyeditor"
+msgstr "Redaktor"
+
+msgid "default.groups.plural.copyeditor"
+msgstr "Redaktorlar"
+
+msgid "default.groups.abbrev.copyeditor"
+msgstr "Rd"
+
+msgid "default.groups.plural.internalReviewer"
+msgstr "Daxili rəyçilər"
+
+msgid "default.groups.abbrev.internalReviewer"
+msgstr "Dh"
+
+msgid "default.groups.name.proofreader"
+msgstr "Korrektor"
+
+msgid "default.groups.plural.proofreader"
+msgstr "Korrektorlar"
+
+msgid "default.groups.abbrev.proofreader"
+msgstr "Düz"
+
+msgid "default.groups.name.designer"
+msgstr "Dizayner"
+
+msgid "default.groups.plural.designer"
+msgstr "Dizaynerlər"
+
+msgid "default.groups.abbrev.designer"
+msgstr "Dizayn"
+
+msgid "default.groups.name.marketing"
+msgstr "Marketinq və satış koordinatoru"
+
+msgid "default.groups.plural.marketing"
+msgstr "Marketinq və satış koordinatorları"
+
+msgid "default.groups.abbrev.marketing"
+msgstr "Pk"
+
+msgid "default.groups.name.funding"
+msgstr "Fond koordinatoru"
+
+msgid "default.groups.plural.funding"
+msgstr "Fond koordinatorları"
+
+msgid "default.groups.abbrev.funding"
+msgstr "Fk"
+
+msgid "default.groups.name.indexer"
+msgstr "İndeksləyici"
+
+msgid "default.groups.plural.indexer"
+msgstr "İndeksləyicilər"
+
+msgid "default.groups.abbrev.indexer"
+msgstr "İND"
+
+msgid "default.groups.name.layoutEditor"
+msgstr "Dizayn redaktoru"
+
+msgid "default.groups.plural.layoutEditor"
+msgstr "Dizayn redaktorları"
+
+msgid "default.groups.abbrev.layoutEditor"
+msgstr "DR"
+
+msgid "default.groups.name.author"
+msgstr "Müəllif"
+
+msgid "default.groups.plural.author"
+msgstr "Müəlliflər"
+
+msgid "default.groups.abbrev.author"
+msgstr "MU"
+
+msgid "default.groups.name.translator"
+msgstr "Tərcüməçi."
+
+msgid "default.groups.plural.translator"
+msgstr "Tərcüməçilər"
+
+msgid "default.groups.abbrev.translator"
+msgstr "Tərcümə"
+
+msgid "default.groups.name.reader"
+msgstr "Oxucu"
+
+msgid "default.groups.plural.reader"
+msgstr "Oxucular"
+
+msgid "default.groups.abbrev.reader"
+msgstr "Oxuyun"
+
+msgid "default.genres.other"
+msgstr "Digər"
+
+msgid "default.genres.multimedia"
+msgstr "Multimedia"
+
+msgid "default.genres.image"
+msgstr "Şəkil"
+
+msgid "default.genres.styleSheet"
+msgstr "HTML formatı"
+
+#, fuzzy
+msgid "default.submission.step.beforeYouBegin"
+msgstr "<p>{$contextName} - ə göndərdiyiniz üçün təşəkkür edirik. Sizdən faylları yükləməyiniz, əməkdaşlarınızı təyin etməyiniz və başlıq və annotasiya kimi məlumatlar verməyiniz xahiş olunacaq.</p><p>zəhmət olmasa<a href=\"{$submissionGuidelinesUrl}\" target=\"_blank\"> müraciət qaydaları </a>, əgər siz artıq bunu etməmisinizsə. Formaları doldurarkən redaktorlarımızın işinizi qiymətləndirməsinə kömək etmək üçün mümkün qədər çox məlumat verin.</p> <p> başladıqdan sonra ərizənizi saxlaya və sonra geri qayıda bilərsiniz. Göndərmədən əvvəl hər hansı bir məlumatı nəzərdən keçirə və düzəldə biləcəksiniz.</p>"
+
+#, fuzzy
+msgid "default.submission.step.uploadFiles"
+msgstr "<p>İşinizi qiymətləndirmək üçün redaksiya heyətimizə lazım ola biləcək sənədləri təqdim edin. Əsas işə əlavə olaraq, redaktorlarımız üçün faydalı olarsa, məlumat dəstləri, maraqlar toqquşması iddiaları və ya digər əlavə sənədlər göndərə bilərsiniz.</p>"
+
+#, fuzzy
+msgid "default.submission.step.details"
+msgstr "<p> zəhmət olmasa sistemimizdə göndərməyinizi idarə etməyimizə kömək etmək üçün aşağıdakı məlumatları təqdim edin.</p>"
+
+#, fuzzy
+msgid "default.submission.step.forTheEditors"
+msgstr "<p>zəhmət olmasa redaksiyamıza müraciətinizi emal etməyə kömək etmək üçün aşağıdakı məlumatları verin.</p> <p>metadata daxil edərkən, göndərməyinizi idarə edən şəxsə ən faydalı olacağını düşündüyünüz qeydləri göstərin. Bu məlumat dərc edilməzdən əvvəl dəyişdirilə bilər.</p>"
+
+#, fuzzy
+msgid "default.submission.step.contributors"
+msgstr "<p>Bu nəşrin bütün müəllifləri haqqında ətraflı məlumat əlavə edin. Buraya əlavə olunan müəlliflərə e-poçt göndərilməsinin təsdiqlənməsi, habelə bu göndərişlə bağlı qeydə alınan bütün redaksiya qərarlarının surətləri göndəriləcəkdir.</p> <p> üzvün anonim qalması və ya e-poçt hesabı olmadığı üçün e-poçtla əlaqə qurmaq mümkün deyilsə, saxta e-poçt ünvanı daxil etməyin. Göndərmə prosesinin sonrakı mərhələsində bu müəllif haqqında məlumatı redaktora mesaja əlavə edə bilərsiniz.</p>"
+
+#, fuzzy
+msgid "default.submission.step.review"
+msgstr "<p>Göndərməni tamamlamadan əvvəl daxil etdiyiniz məlumatları nəzərdən keçirin. Düyməni basaraq burada göstərilən detallardan birini dəyişə bilərsiniz dəyişdirin hər bölmənin yuxarı hissəsində.</p> <p> ərizənizi doldurduqdan sonra redaksiya heyətimizin üzvünə onu nəzərdən keçirmək tapşırılacaq. Xahiş edirəm buraya daxil etdiyiniz məlumatların mümkün qədər dəqiq olduğundan əmin olun.</p>"
+
+msgid "section.default.title"
+msgstr "Məqalələr"
+
+msgid "section.default.abbrev"
+msgstr "MƏQ"
+
+msgid "section.default.policy"
+msgstr "Standart bölmə siyasəti"
+
+msgid "default.genres.article"
+msgstr "Məqalə mətni"
+
+msgid "default.contextSettings.privacyStatement"
+msgstr "<p>Bu jurnal saytındakı adlar və email adresləri bu jurnalın qeyd olunan məqsədləri üçün istifadə ediləcəkdir. Başqa məqsədlər və ya başqa bölümlər üçün istifadə edilməyəcəkdir. </p>"
+
+msgid "default.contextSettings.openAccessPolicy"
+msgstr "Bu jurnal açıq giriş təmin etmə politikasını mənimsəmişdir. Açıq giriş bilginin qlobal dəyişimini artıraraq insanlıq üçün faydalı nəticələr ortaya çıxarır."
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Rəyçi"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Rəyçilər"
+
+msgid "default.contextSettings.lockssLicense"
+msgstr "Bu jurnal iştirakçı kitabxanaların mühafizə və restavrasiya məqsədilə paylanmış daimi arxivlər yaratmağa icazə vermək üçün LOCKSS sistemi istifadə edir. <a href=\"http://www.lockss.org/\"> LOCKSS sistemi haqqında daha çox məlumat əldə etmək istəyirsinizsə. </a>"
+
+msgid "default.groups.abbrev.manager"
+msgstr "DY"
+
+msgid "default.groups.abbrev.editor"
+msgstr "DE"
+
+msgid "default.groups.name.manager"
+msgstr "Jurnalın sahibi"
+
+msgid "default.groups.plural.manager"
+msgstr "Jurnalın sahibləri"
+
+msgid "default.groups.name.editor"
+msgstr "Jurnalın redaktoru"
+
+msgid "default.groups.plural.editor"
+msgstr "Jurnalın redaktorları"
+
+msgid "default.groups.name.guestEditor"
+msgstr "Qonaq redaktor"
+
+msgid "default.groups.abbrev.guestEditor"
+msgstr "ME"
+
+msgid "default.groups.name.sectionEditor"
+msgstr "Bölmə redaktoru"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "Bölmə redaktorları"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "Böl.E"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Abunə Direktoru"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Abunə Direktorları"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "Abu.D"
+
+msgid "default.genres.researchInstrument"
+msgstr "Tədqiqat Vasitələri"
+
+msgid "default.genres.researchMaterials"
+msgstr "Tədqiqat Materialları"
+
+msgid "default.genres.researchResults"
+msgstr "Tədqiqat Nəticələri"
+
+msgid "default.genres.transcripts"
+msgstr "Surət"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Data Analizi"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.genres.dataSet"
+msgstr "Data Dəsti"
+
+msgid "default.genres.sourceTexts"
+msgstr "Mənbə Mətnlər"
+
+msgid "default.contextSettings.forReaders"
+msgstr "Oxucuların nəşr bildirişi xidmətində qeydiyyatdan keçmələri tövsiyə edilir. Jurnal əsas səhifəsinin üst hissəsində yer alan <a href=\"{$indexUrl}/{$contextPath}/user/register\">Qeydiyyat</a> linki vasitəsilə bu əməliyyat həyata keçirilə bilər. Bu qeydiyyatla hər yeni nömrə nəşr/dərc edildiyində Mündəricat səhifəsi email vasitəsilə oxucuya çatdırılır. Jurnalın <a href=\"{$indexUrl}/{$contextPath}/about/privacy\"> təhlükəsizlik qaydalarına baxın</a> Müəlliflərin kimlik/identifikasiya məlumatları və email adresləri heç bir şəkildə başqa məqsədlər üçün istifadə edilməyəcəkdir."
+
+msgid "default.contextSettings.forLibrarians"
+msgstr "Kitabxanalara bu açıq girişli jurnalı elektron jurnallar arasına almaları tövsiyə edilir. Açıq Jurnal Sistemləri ilə bağlı ətraflı məlumat <a href=\"http://pkp.sfu.ca\">Public Knowledge Project</a> linkindən əldə edilə bilər."
+
+msgid "default.contextSettings.clockssLicense"
+msgstr "Bu jurnal iştirakçı kitabxanalar arasında paylanmış bir arxivləşdirmə sistemi formalaşdırmaq üçün CLOCKSS sistemi istifadə edir və kitabxanaların, mühafizə və geri yükləmə məqsədilə Jurnalın daimi arxivini yaratmasına icazə verir. <a href=\"http://clockss.org/\">Daha çox...</a>"
+
+msgid "default.groups.plural.guestEditor"
+msgstr "Qonaq redaktorlar"
+
+msgid "default.contextSettings.forAuthors"
+msgstr "Jurnalımıza məqalə göndərməyi düşünürsünüzsə<a href=\"{$indexUrl}/{$contextPath}/about\">Jurnal Haqqında</a> linki vasitəsilə Jurnal nəşr politikası və <a href=\"{$indexUrl}/{$contextPath}/about/submissions#authorGuidelines\">Müəllif Bələdçisi</a>'ni əldə edə bilərsiniz. Müəlliflər jurnala məqalə göndərməzdən etmədən əvvəl <a href=\"{$indexUrl}/{$contextPath}/user/register\">register</a> üzv olmalıdırlar. Məqalə prosesi <a href=\"{$indexUrl}/{$contextPath}/login\">Üzv girişi</a> linki vasitəsilə 5 addımda həyata keçirilir."
+
+msgid "default.contextSettings.checklist"
+msgstr "<p>Bütün göndərilən yazılar aşağıdakı tələblərə cavab verməlidir.</p><ul><li>This submission meets the requirements outlined in the <a href=\"{$submissionGuidelinesUrl}\">Author Guidelines</a>.</li><li>Göndərilən yazı daha əvvəl nəşr edilməmiş və nəşr edilmək üçün hər hansı bir jurnala təqdim edilməmişdir (Müəllif Bələdçisində ətraflı məlumat verilmişdir).</li><li>Mümkün olduqda istinadlar üçün URL-lər təmin edilmişdir.</li><li>Faylı OpenOffice, Microsoft Word, RTF və ya WordPerfec sənəd faylı formasındadır..</li><li>Bu yazıda təqdim olunan bütün fotoşəkilləri, məlumat dəstlərini və digər materialları dərc etmək üçün icazə alınmışdır.</li></ul>"
+
+msgid "default.contextSettings.authorGuidelines"
+msgstr "<p>Müəlliflər bu jurnala məqalə təqdim etməyə dəvət olunurlar. Bütün təqdimatlar jurnalın məqsəd və əhatə dairəsinə uyğunluğunu müəyyən etmək üçün redaktor tərəfindən qiymətləndiriləcək. Uyğun hesab olunan təqdimatlar barədə qəbul və ya rədd qərarı verilməzdən əvvəl onlar rəyçilərə göndəriləcək.</p><p>Müəlliflər təqdimatdan əvvəl təqdimata daxil etdikləri fotoşəkillər, sənədlər və məlumat dəstləri kimi materialların dərcinə icazə almağa məsuldurlar. Təqdimatda adı göstərilən hər kəs müəllif kimi qeyd olunmağa razılıq verməlidir. Tələb olunduqda, tədqiqat aparıldığı ölkənin qanunvericiliyinə uyğun olaraq müvafiq etika komitəsi tərəfindən təsdiqlənməlidir.</p><p>Təqdimat minimum keyfiyyət tələblərinə cavab vermədikdə redaktor onu rəyçilərə göndərmədən rədd edə bilər. Göndərməzdən əvvəl tədqiqatın planının və əsas arqumentinin düzgün qurulduğuna və aydın ifadə edildiyinə əmin olun. Başlıq yığcam olmalı, xülasə isə müstəqil oxunduqda anlaşıqlı olmalıdır. Bu, rəyçilərin məqaləni qiymətləndirməyə razı olma ehtimalını artırır. Təqdimatınızın bu tələblərə cavab verdiyinə əmin olduqdan sonra onu hazırlamaq üçün aşağıdakı yoxlama siyahısına əməl edin.</p>"

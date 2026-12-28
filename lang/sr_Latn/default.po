@@ -1,0 +1,308 @@
+# lena bojcic <lenabojcicck@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sr_Latn\n"
+"Language-Team: Serbian (latin) <http://translate.pkp.sfu.ca/projects/pkp-lib/default/sr_Latn/>\n"
+"Last-Translator: lena bojcic <lenabojcicck@gmail.com>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-09-22 13:59+0000\n"
+"POT-Creation-Date: 2019-11-19T10:50:04+00:00\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "default.groups.name.siteAdmin"
+msgstr "Administrator sajta"
+
+msgid "default.groups.plural.siteAdmin"
+msgstr "Administratori sajta"
+
+msgid "default.groups.name.productionEditor"
+msgstr "Urednik produkcije"
+
+msgid "default.groups.plural.productionEditor"
+msgstr "Urednici produkcije"
+
+msgid "default.groups.abbrev.productionEditor"
+msgstr "ProdE"
+
+msgid "default.groups.name.copyeditor"
+msgstr "Lektor"
+
+msgid "default.groups.plural.copyeditor"
+msgstr "Lektori"
+
+msgid "default.groups.abbrev.copyeditor"
+msgstr "CE"
+
+msgid "default.groups.name.proofreader"
+msgstr "Korektor"
+
+msgid "default.groups.plural.proofreader"
+msgstr "Korektori"
+
+msgid "default.groups.abbrev.proofreader"
+msgstr "PR"
+
+msgid "default.groups.name.designer"
+msgstr "Dizajner"
+
+msgid "default.groups.plural.designer"
+msgstr "Dizajneri"
+
+msgid "default.groups.abbrev.designer"
+msgstr "Design"
+
+msgid "default.groups.name.internalReviewer"
+msgstr "Insterni recenzent"
+
+msgid "default.groups.plural.internalReviewer"
+msgstr "Insterni recenzenti"
+
+msgid "default.groups.abbrev.internalReviewer"
+msgstr "IR"
+
+msgid "default.groups.name.marketing"
+msgstr "Koordinator marketinga i prodaje"
+
+msgid "default.groups.plural.marketing"
+msgstr "Koordinatori marketinga i prodaje"
+
+msgid "default.groups.abbrev.marketing"
+msgstr "MS"
+
+msgid "default.groups.name.funding"
+msgstr "Koordinator finansiranja"
+
+msgid "default.groups.plural.funding"
+msgstr "Koordinatori finansiranja"
+
+msgid "default.groups.abbrev.funding"
+msgstr "FC"
+
+msgid "default.groups.name.indexer"
+msgstr "Koordinator indeksiranja"
+
+msgid "default.groups.plural.indexer"
+msgstr "Koordinatori indeksiranja"
+
+msgid "default.groups.abbrev.indexer"
+msgstr "IND"
+
+msgid "default.groups.name.layoutEditor"
+msgstr "Grafički urednik"
+
+msgid "default.groups.plural.layoutEditor"
+msgstr "Grafički urednici"
+
+msgid "default.groups.abbrev.layoutEditor"
+msgstr "LE"
+
+msgid "default.groups.name.author"
+msgstr "Autor"
+
+msgid "default.groups.plural.author"
+msgstr "Autori"
+
+msgid "default.groups.abbrev.author"
+msgstr "AU"
+
+msgid "default.groups.name.translator"
+msgstr "Prevodilac"
+
+msgid "default.groups.plural.translator"
+msgstr "Prevodioci"
+
+msgid "default.groups.abbrev.translator"
+msgstr "Trans"
+
+msgid "default.groups.name.reader"
+msgstr "Čitalac"
+
+msgid "default.groups.plural.reader"
+msgstr "Čitaoci"
+
+msgid "default.groups.abbrev.reader"
+msgstr "Čitaj"
+
+msgid "default.genres.other"
+msgstr "Drugi"
+
+msgid "default.genres.multimedia"
+msgstr "Multimedija"
+
+msgid "default.genres.image"
+msgstr "Slika"
+
+msgid "default.genres.styleSheet"
+msgstr "Stilski obrazac"
+
+msgid "default.contextSettings.emailSignature"
+msgstr "<br><br>—<br><p>Ovo je automatska poruka iz <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"
+
+msgid "default.submission.step.beforeYouBegin"
+msgstr "<p>Hvala vam što ste poslali rad u {$contextName}. Biće vam zatraženo da otpremite fajlove, navedete koautore i unesete informacije kao što su naslov i sažetak.</p><p>Molimo vas da pročitate naše <a href=\"{$submissionGuidelinesUrl}\" target=\"_blank\">smernice za podnošenje</a> ako to već niste učinili. Prilikom popunjavanja obrazaca unesite što više detalja kako biste pomogli urednicima u proceni vašeg rada.</p><p>Kada započnete, možete sačuvati svoju prijavu i nastaviti kasnije. Imaćete mogućnost da pregledate i ispravite sve informacije pre konačnog slanja.</p>"
+
+msgid "default.submission.step.uploadFiles"
+msgstr "<p>Dostavite sve fajlove koji su našem uredničkom timu potrebni za procenu vaše prijave. Pored glavnog rada, možete dostaviti skupove podataka, izjave o sukobu interesa ili druge dodatne fajlove ukoliko će to biti korisno za urednike.</p>"
+
+msgid "default.submission.step.contributors"
+msgstr "<p>Unesite podatke za sve saradnike na ovoj prijavi. Saradnici koji se ovde dodaju dobiće potvrdu o prijavi putem imejla, kao i kopije svih uredničkih odluka vezanih za ovu prijavu.</p><p>Ako saradnik ne može biti kontaktiran putem imejla, zbog potrebe za anonimnošću ili zato što nema imejl nalog, nemojte unositi lažnu imejl adresu. Informacije o takvom saradniku možete naknadno dostaviti u poruci uredniku tokom kasnijeg koraka procesa prijave.</p>"
+
+msgid "default.submission.step.details"
+msgstr "<p>Molimo vas da navedete sledeće podatke kako bismo mogli da obradimo vašu prijavu u našem sistemu.</p>"
+
+msgid "default.submission.step.forTheEditors"
+msgstr "<p>Molimo vas da unesete sledeće podatke kako biste pomogli našem uredničkom timu u upravljanju vašom prijavom.</p><p>Prilikom unosa metapodataka, navedite informacije koje smatrate najkorisnijim za osobu koja obrađuje vašu prijavu. Ovi podaci se mogu izmeniti pre objavljivanja.</p>"
+
+msgid "default.submission.step.review"
+msgstr "<p>Pregledajte informacije koje ste uneli pre nego što završite svoju prijavu. Možete izmeniti bilo koji od prikazanih podataka klikom na dugme za uređivanje na vrhu svake sekcije.</p><p>Nakon što završite prijavu, član našeg uredničkog tima biće dodeljen da je pregleda. Molimo vas da se uverite da su uneti podaci što je moguće tačniji.</p>"
+
+msgid "default.submission.step.reviewerSuggestions"
+msgstr "<p>Prilikom podnošenja prijave imate mogućnost da predložite nekoliko potencijalnih recenzenata. To može doprineti ubrzanju procesa recenzije i pružiti korisne informacije uredničkom timu. Molimo vas da odaberete recenzente koji su stručni u vašoj oblasti i nemaju sukob interesa sa vašim radom. Ova opcija ima za cilj da unapredi proces recenzije i omogući efikasnije iskustvo i za autore i za urednički tim.</p>"
+
+msgid "default.groups.name.editorialBoardMember"
+msgstr "Član uredničkog odbora"
+
+msgid "default.groups.plural.editorialBoardMember"
+msgstr "Članovi uredničkog odbora"
+
+msgid "default.groups.abbrev.editorialBoardMember"
+msgstr "EBM"
+
+msgid "section.default.title"
+msgstr "Članci"
+
+msgid "section.default.abbrev"
+msgstr "ART"
+
+msgid "section.default.policy"
+msgstr "Urednička politika rubrike"
+
+msgid "default.genres.article"
+msgstr "Tekst članka"
+
+msgid "default.contextSettings.authorGuidelines"
+msgstr "<p>Autori su pozvani da podnesu rad ovom časopisu. Svi podnesci biće ocenjeni od strane urednika kako bi se utvrdilo da li ispunjavaju ciljeve i područje časopisa. Oni koji se smatraju odgovarajućim biće upućeni na recenziju pre donošenja odluke o prihvatanju ili odbijanju.</p><p>Pre podnošenja rada, autori su odgovorni za dobijanje dozvole za objavljivanje svih materijala uključenih u rad, kao što su fotografije, dokumenti i skupovi podataka. Svi autori navedeni u radu moraju dati saglasnost da budu identifikovani kao autori. Po potrebi, istraživanje mora biti odobreno od strane odgovarajuće etičke komisije u skladu sa zakonskim zahtevima zemlje u kojoj je studija sprovedena.</p><p>Urednik može odbaciti rad bez slanja na recenziju ako ne ispunjava minimalne standarde kvaliteta. Pre podnošenja, proverite da li su dizajn studije i istraživački argument pravilno strukturirani i jasno formulisani. Naslov treba da bude sažet, a apstrakt treba da može da stoji samostalno. Ovo će povećati verovatnoću da recenzenti prihvate da recenziraju rad. Kada budete sigurni da vaš rad ispunjava ove standarde, pratite kontrolnu listu u nastavku kako biste pripremili podnesak.</p>"
+
+msgid "default.contextSettings.checklist"
+msgstr "<p>Svi radovi moraju ispunjavati sledeće zahteve.</p><ul><li>Ovaj rad ispunjava zahteve navedene u <a href=\"{$submissionGuidelinesUrl}\">uputstvu za autore</a>.</li><li>Ovaj rad ranije nije objavljen, niti je istovremeno na razmatranju u drugom časopisu.</li><li>Sve reference su proverene u pogledu tačnosti i potpunosti.</li><li>Sve tabele i slike su numerisane i označene.</li><li>Dozvola za objavljivanje svih fotografija, skupova podataka i ostalog materijala priloženog uz ovaj rad je pribavljena.</li></ul>"
+
+msgid "default.contextSettings.privacyStatement"
+msgstr "<p>Imena i imejl adrese unete na ovom sajtu biće korišćene isključivo za navedene potrebe ovog časopisa i neće biti dostupne ni za jednu drugu svrhu ili nekoj drugoj strani.</p>"
+
+msgid "default.contextSettings.openAccessPolicy"
+msgstr "Ovaj časopis pruža otvoreni pristup sadržaju po principu koji omogućuje istraživački rad besplatno dostupan javnosti, a sve u cilju veće globalne razmene znanja."
+
+msgid "default.contextSettings.forReaders"
+msgstr ""
+"Podstičemo čitaoce da se prijave na uslugu obaveštavanja o novim objavljenim sadržajima ovog časopisa. Koristite vezu\n"
+"<a href=\"{$indexUrl}/{$contextPath}/user/register\">Registracija</a> na vrhu početne stranice časopisa. Ovom registracijom čitalac će putem imejla primati sadržaj svakog novog broja časopisa. Ova lista takođe omogućava časopisu da iskaže određeni nivo\n"
+"podrške ili broj čitalaca. Pogledajte <a href=\"{$indexUrl}/{$contextPath}/about/privacy\">Izjavu o privatnosti</a>,\n"
+"koja čitaocima garantuje da njihovo ime i imejl adresa neće biti korišćeni u druge svrhe."
+
+msgid "default.contextSettings.forAuthors"
+msgstr "Zainteresovani ste da prijavite članak za ovaj časopis? Predlažemo da pogledate stranicu <a href=\"{$indexUrl}/{$contextPath}/about\">O časopisu</a> kako bi se upoznali o sekcijama časopisa kao i <a href=\"{$indexUrl}/{$contextPath}/about/submissions#authorGuidelines\">Uputstvo za autore</a>. potrebno je da se autori registruju <a href=\"{$indexUrl}/{$contextPath}/user/register\">registruj</a> u časopis pre prijave članka ili ako su već registrovani da se jednostavno <a href=\"{$indexUrl}/index/login\">prijave</a> i da započnu proces prijave članka od pet koraka."
+
+msgid "default.contextSettings.forLibrarians"
+msgstr "Podstičemo istraživačke bibliotekare da ovaj časopis uvrste među elektronske časopise u fondu svoje biblioteke. Takođe, vredi napomenuti da je sistem za objavljivanje ovog časopisa otvorenog koda pogodan za to da ga biblioteke hostuju za svoje nastavno osoblje, kako bi ga koristilo za časopise u čijem uređivanju učestvuje (pogledajte <a href=\"https://pkp.sfu.ca/ojs\">Open Journal Systems</a>)."
+
+msgid "default.contextSettings.lockssLicense"
+msgstr "Ovaj časopis koristi LOCKSS sistem za kreiranje distribuiranog sistema arhiviranja među bibliotekama učesnicama i dozvoljava tim bibliotekama da kreiraju stalne arhive časopisa u svrhu čuvanja i restauracije.<a href=\"http://www.lockss.org/\">Više...</a>"
+
+msgid "default.contextSettings.clockssLicense"
+msgstr "Ovaj časopis koristi LOCKSS sistem za kreiranje distribuiranog sistema arhiviranja među bibliotekama učesnicama i dozvoljava tim bibliotekama da kreiraju stalne arhive časopisa u svrhu čuvanja i restauracije.<a href=\"http://www.lockss.org/\">Više...</a>"
+
+msgid "default.groups.name.manager"
+msgstr "Tehnički sekretar"
+
+msgid "default.groups.plural.manager"
+msgstr "Tehnički sekretari"
+
+msgid "default.groups.abbrev.manager"
+msgstr "JM"
+
+msgid "default.groups.name.editor"
+msgstr "Urednik časopisa"
+
+msgid "default.groups.plural.editor"
+msgstr "Urednici časopisa"
+
+msgid "default.groups.abbrev.editor"
+msgstr "JE"
+
+msgid "default.groups.name.guestEditor"
+msgstr "Gostujući urednik"
+
+msgid "default.groups.plural.guestEditor"
+msgstr "Gostujući urednici"
+
+msgid "default.groups.abbrev.guestEditor"
+msgstr "GE"
+
+msgid "default.groups.name.sectionEditor"
+msgstr "Urednik rubrike"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "Urednici rubrike"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "SecE"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Menadžer pretplata"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Menadžeri pretplata"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "SubM"
+
+msgid "default.genres.researchInstrument"
+msgstr "Istraživački instrument"
+
+msgid "default.genres.researchMaterials"
+msgstr "Istraživački materijal"
+
+msgid "default.genres.researchResults"
+msgstr "Istraživački rezultati"
+
+msgid "default.genres.transcripts"
+msgstr "Transkript"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Analiza podataka"
+
+msgid "default.genres.dataSet"
+msgstr "Skup podataka"
+
+msgid "default.genres.sourceTexts"
+msgstr "Izvorni tekstovi"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Recenzent"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Recenzenti"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+#~ msgid "default.contextSettings.checklist.notPreviouslyPublished"
+#~ msgstr "Rad koji prilažem nije ranije objavljivan, niti se nalazi u procesu razmatranja u drugom časopisu (ili je objašnjenje dato u komentarima uredniku)."
+
+#~ msgid "default.contextSettings.checklist.fileFormat"
+#~ msgstr "Fajl koji prilažem je u formatu OpenOffice, Microsoft Word, RTF ili WordPerfect."
+
+#~ msgid "default.contextSettings.checklist.addressesLinked"
+#~ msgstr "Gde je moguće URL-ovi referenci su priloženi."
+
+#~ msgid "default.contextSettings.checklist.submissionAppearance"
+#~ msgstr "Tekst ima prored 1,5, koristi font Times New Roman veličine 12, koristi kurziv umesto podvlačenja (izuzev URL adresa). Ilustracije, tabele i prilozi smešteni su unutar teksta na odgovarajućim mestima ili na kraju rada."
+
+#~ msgid "default.contextSettings.checklist.bibliographicRequirements"
+#~ msgstr "Tekst sa uputstvima vezanim za stil i bibliografske zahteve nalazi se u Uputstvu  za autore."

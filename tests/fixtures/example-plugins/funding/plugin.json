@@ -1,0 +1,9 @@
+{
+    "name": "funding",
+    "title": "plugins.funding.title",
+    "description": "plugins.funding.description",
+    "version": "1.0.0",
+    "namespace": "Funding\\",
+    "provider": "FundingPlugin",
+    "scripts": ["dist/editorial.js"]
+}

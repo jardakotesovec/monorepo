@@ -1,0 +1,111 @@
+msgid ""
+msgstr ""
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.pfl.displayName"
+msgstr "Plugin Label Informasi Publikasi"
+
+msgid "plugins.generic.pfl.percentage"
+msgstr "{$num}%"
+
+msgid "plugins.generic.pfl.academicSociety.fieldLabel"
+msgstr "Nama komunitas atau akronim"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart"
+msgstr "Tanggal Mulai"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart.description"
+msgstr "Jika jurnal anda tidak menggunakan alur kerja editorial OJS sebelum tanggal tertentu, tulis di sini untuk mengeluarkan pengiriman naskah sebelumnya dari statistik. Label Informasi Publikasi tidak akan ditampilkan pada pengiriman naskah di tanggal tersebut."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj"
+msgstr "Directory of Open Access Journals"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline"
+msgstr "MEDLINE"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex"
+msgstr "Latindex"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.scholar"
+msgstr "Google Scholar"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj.validationFailed"
+msgstr "Indeks jurnal pada DOAJ tidak dapat diverifikasi. Pastikan bahwa jurnal anda terindeks dan ISSN yang sesuai dikonfigurasi pada Journal Settings."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline.validationFailed"
+msgstr "Indeks jurnal pada MEDLINE tidak dapat diverifikasi. Pastikan jurnal anda terindeks dan ISSN yang sesuai dikonfigurasi pada Journal Settings."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex.validationFailed"
+msgstr "Indeks jurnal pada Latindex tidak dapat diverifikasi. Pastikan jurnal anda terindeks dan ISSN yang sesuai dikonfigurasi pada Journal Settings."
+
+msgid "plugins.generic.pfl.scopus.description"
+msgstr "Kunjungi Scopus' <a href=\"https://www.scopus.com/sources.uri?zone=TopNavBar&origin=\" target=\"_new\">Sources</a> dan pilih \"Title\" dari menu pulldown. Masukkan judul jurnal dan jika terindeks, jurnal akan muncul sebagai \"Result.\" Jika jurnal tidak terindeks, berikut <a target=\"_new\" href=\"https://www.elsevier.com/solutions/scopus/how-scopus-works/content/content-policy-and-selection\">proses</a> untuk pencantumannya. Klik pada judul dan tempel alamat URL dari halaman yang dihasilkan di sini:"
+
+msgid "plugins.generic.pfl.wos.description"
+msgstr "Kunjungi <a href=\"https://mjl.clarivate.com/search-results\" target=\"_new\">Web of Science</a> dan masukkan nama jurnal pada kotak pencarian. Jika terindeks pada Web of Science, jurnal akan muncul sebagai \"Result.\" Jika jurnal tidak terindeks, berikut <a target=\"_new\" href=\"https://clarivate.com/products/scientific-and-academic-research/research-discovery-and-workflow-solutions/webofscience-platform/web-of-science-core-collection/editorial-selection-process/\">proses</a> untuk pencantumannya. Salin alamat URL pada \"Share This Journal\" dan tempel di sini:"
+
+msgid "plugins.generic.pfl.label.metric"
+msgstr "Metrik"
+
+msgid "plugins.generic.pfl.label.thisArticle"
+msgstr "Artikel ini"
+
+msgid "plugins.generic.pfl.label.otherArticles"
+msgstr "Artikel lain"
+
+msgid "plugins.generic.pfl.label.peerReviewers"
+msgstr "Reviewer"
+
+msgid "plugins.generic.pfl.label.authorStatements"
+msgstr "Pernyataan Penulis"
+
+msgid "plugins.generic.pfl.label.dataAvailability"
+msgstr "Ketersediaan data"
+
+msgid "plugins.generic.pfl.label.competingInterests"
+msgstr "Konflik kepentingan"
+
+msgid "plugins.generic.pfl.label.forThisJournal"
+msgstr "Jurnal ini"
+
+msgid "plugins.generic.pfl.label.otherJournals"
+msgstr "Jurnal lain"
+
+msgid "plugins.generic.pfl.label.indexedIn"
+msgstr "Diindeks pada"
+
+msgid "plugins.generic.pfl.label.academicSociety"
+msgstr "Asosiasi"
+
+msgid "plugins.generic.pfl.label.publisher"
+msgstr "Penerbit"
+
+msgid "plugins.generic.pfl.label.informationIcon"
+msgstr "Halaman informasi fakta publikasi."
+
+msgid "plugins.generic.pfl.label.articlesAccepted"
+msgstr "Artikel yang diterima"
+
+msgid "plugins.generic.pfl.label.daysToPublication"
+msgstr "Jumlah hari hingga terbit"
+
+msgid "plugins.generic.pfl.label.notAvailable"
+msgstr "N/A"
+
+msgid "plugins.generic.pfl.label.yes"
+msgstr "Ya"
+
+msgid "plugins.generic.pfl.label.no"
+msgstr "Tidak"
+
+msgid "plugins.generic.pfl.label.publicationFacts"
+msgstr "Publication Facts"
+
+msgid "plugins.generic.pfl.label.externalFunding"
+msgstr "Pendanaan dari luar"
+
+msgid "plugins.generic.pfl.label.editorAndBoard"
+msgstr "Daftar <a href=\"{$url}\">Tim Editor</a>"

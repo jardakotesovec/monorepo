@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doi_batch xmlns="http://www.crossref.org/schema/5.5.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1" xmlns:ai="http://www.crossref.org/AccessIndicators.xsd" xmlns:fr="http://www.crossref.org/fundref.xsd" xmlns:rel="http://www.crossref.org/relations.xsd" version="5.5.0" xsi:schemaLocation="http://www.crossref.org/schema/5.5.0 https://www.crossref.org/schemas/crossref5.5.0.xsd">
+  <head>
+    <doi_batch_id>#</doi_batch_id>
+    <timestamp>#</timestamp>
+    <depositor>
+      <depositor_name>Press</depositor_name>
+      <email_address>doi@example.org</email_address>
+    </depositor>
+    <registrant>Press &amp; Co</registrant>
+  </head>
+  <body>
+    <peer_review revision-round="0" type="referee-report">
+      <contributors>
+        <person_name contributor_role="reviewer-external" sequence="first" language="en">
+          <given_name>Rita</given_name>
+          <surname>Viewer</surname>
+          <affiliations>
+            <institution>
+              <institution_name>Lab</institution_name>
+            </institution>
+          </affiliations>
+        </person_name>
+      </contributors>
+      <titles>
+        <title>Review: The Salt &amp; Water: A Study (Round1/Review1)</title>
+      </titles>
+      <review_date>
+        <month>02</month>
+        <day>02</day>
+        <year>2025</year>
+      </review_date>
+      <competing_interest_statement>None.</competing_interest_statement>
+      <running_number>#</running_number>
+      <rel:program>
+        <rel:related_item>
+          <rel:inter_work_relation relationship-type="isReviewOf" identifier-type="doi">10.1234/article</rel:inter_work_relation>
+        </rel:related_item>
+      </rel:program>
+      <doi_data>
+        <doi>10.1234/review</doi>
+        <resource>http://localhost/physics/article/view/#?tab=peer-review-record&amp;reviewId=#</resource>
+      </doi_data>
+    </peer_review>
+  </body>
+</doi_batch>

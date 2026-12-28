@@ -1,0 +1,71 @@
+msgid ""
+msgstr ""
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.reviews.displayName"
+msgstr "Ebaluazioen txostena"
+
+msgid "plugins.reports.reviews.description"
+msgstr ""
+"Plugin honek aldizkari baterako ebaluazio-esleipenen zerrenda duen txosten "
+"bat sortzen du CSV formatuan."
+
+msgid "plugins.reports.reviews.round"
+msgstr "Erronda"
+
+msgid "plugins.reports.reviews.submissionTitle"
+msgstr "Bidalketaren izenburua"
+
+msgid "plugins.reports.reviews.submissionId"
+msgstr "Bidalketaren IDa"
+
+msgid "plugins.reports.reviews.reviewer"
+msgstr "Ebaluatzailea"
+
+msgid "plugins.reports.reviews.dateAssigned"
+msgstr "Esleitutako data"
+
+msgid "plugins.reports.reviews.dateNotified"
+msgstr "Jakinarazitako data"
+
+msgid "plugins.reports.reviews.dateConfirmed"
+msgstr "Data baieztatua"
+
+msgid "plugins.reports.reviews.dateAcknowledged"
+msgstr "Onartutako data"
+
+msgid "plugins.reports.reviews.dateCompleted"
+msgstr "Osatze-data"
+
+msgid "plugins.reports.reviews.dateReminded"
+msgstr "Gogorarazpenaren data"
+
+msgid "plugins.reports.reviews.reviewOverdue"
+msgstr "Ebaluazioaren epe-muga egunak"
+
+msgid "plugins.reports.reviews.responseOverdue"
+msgstr "Erantzunaren epe-muga egunak"
+
+msgid "plugins.reports.reviews.recommendation"
+msgstr "Gomendioa"
+
+msgid "plugins.reports.reviews.comments"
+msgstr "Bidalketari buruzko iruzkinak"
+
+msgid "plugins.reports.reviews.considered"
+msgstr "Kontuan hartu beharrekoa"
+
+msgid "plugins.reports.reviews.considered.new"
+msgstr "Inoiz ez"
+
+msgid "plugins.reports.reviews.considered.considered"
+msgstr "Kontuan hartua"
+
+msgid "plugins.reports.reviews.considered.unconsidered"
+msgstr "Ez da kontuan hartu"
+
+msgid "plugins.reports.reviews.considered.reconsidered"
+msgstr "Berraztertua"

@@ -1,0 +1,14 @@
+msgid ""
+msgstr ""
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.articles.displayName"
+msgstr "Αναφορά άρθρων"
+
+msgid "plugins.reports.articles.description"
+msgstr ""
+"Αυτό το πρόσθετο δημιουργεί μια αναφορά CSV που περιέχει τη λίστα των άρθρων "
+"και τις αντίστοιχες πληροφορίες τους."

@@ -1,0 +1,261 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr_CA\n"
+"Language-Team: French (Canada) <http://translate.pkp.sfu.ca/projects/pkp-lib/invitation/fr_CA/>\n"
+"Last-Translator: Nicolas Dickner <dickner.nicolas@uqam.ca>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-10-02 07:59+0000\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "userInvitation.searchUser.stepLabel"
+msgstr "{$step} - rechercher une personne"
+
+msgid "acceptInvitation.verifyOrcid"
+msgstr "Vérifier l'identifiant ORCID"
+
+msgid "userInvitation.edit.title"
+msgstr "Modifier l’invitation"
+
+msgid "userInvitation.enterDetails.nextButtonLabel"
+msgstr "Sauvegarder et continuer"
+
+msgid "userInvitation.enterDetails.stepName"
+msgstr "Saisir les détails"
+
+msgid "userInvitation.searchUser.nextButtonLabel"
+msgstr "Chercher une personne"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "Date de fin"
+
+msgid "userInvitation.roleTable.role"
+msgstr "Rôle"
+
+msgid "userInvitation.sendMail.nextButtonLabel"
+msgstr "Inviter la personne à assumer ce rôle"
+
+msgid "userInvitation.sendMail.stepLabel"
+msgstr "{$step} - Modifier le courriel envoyé à la personne"
+
+msgid "userInvitation.sendMail.stepName"
+msgstr "Réviser et inviter à des rôles"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "Enregistrer et continuer"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "Enregistrer et continuer"
+
+msgid "acceptInvitation.userDetails.stepName"
+msgstr "Saisir les détails"
+
+msgid "acceptInvitation.privacyStatement.btn"
+msgstr "Déclaration de confidentialité"
+
+msgid "acceptInvitation.passwordField.description"
+msgstr "Le mot de passe doit se composer d'au moins 6 caractères, et doit contenir des lettres majuscules, des lettres minuscules, des chiffres et des caractères spéciaux"
+
+msgid "userInvitation.status.invited"
+msgstr "Invitation envoyée le {$date}"
+
+msgid "acceptInvitation.privacyConsent"
+msgstr "Consentement relatif à la protection des données"
+
+msgid "userInvitation.enterDetails.stepLabel"
+msgstr "{$step} - entrer les informations de profil et inviter à des rôles"
+
+msgid "userInvitation.edit.message"
+msgstr "Si vous modifiez l’invitation existante ou ajoutez un nouveau rôle, l’invitation actuelle sera annulée et une nouvelle invitation sera envoyée. Souhaitez-vous vraiment continuer ?"
+
+msgid "userInvitation.modal.button"
+msgstr "Voir tous les utilisateur(-trice)s"
+
+msgid "userInvitation.modal.title"
+msgstr "Invitation envoyée"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "Date de début"
+
+msgid "userInvitation.searchField"
+msgstr "Rechercher une personne par adresse courriel, nom d'utilisateur(-trice) ou identifiant ORCID. Entrez un seul de ces critères pour commencer!"
+
+msgid "userInvitation.searchField.description"
+msgstr "par ex. aeinstein@example.com ou aeinstein ou 0000-0002-1825-0097"
+
+msgid "acceptInvitation.verifyOrcid.stepName"
+msgstr "Veuillez vérifier l'identifiant ORCID"
+
+msgid "acceptInvitation.verifyOrcid.stepLabel"
+msgstr "{$step} - vérifier l'identifiant ORCID"
+
+msgid "acceptInvitation.skipVerifyOrcid"
+msgstr "Passer la vérification de l'identifiant ORCID"
+
+msgid "acceptInvitation.detailsReview.stepName"
+msgstr "Vérifier et créer le compte"
+
+msgid "acceptInvitation.usernameField.description"
+msgstr "Il peut s'agir d'une combinaison de lettres majuscules, de lettres minuscules ou de chiffres"
+
+msgid "acceptInvitation.modal.button"
+msgstr "Voir toutes les soumissions"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "Enregistrer et poursuivre"
+
+msgid "acceptInvitation.userDetails.stepLabel"
+msgstr "{$step} - saisir les détails"
+
+msgid "acceptInvitation.userDetails.stepDescription"
+msgstr "Saisir vos informations personnelles comme votre courriel, votre affiliation, etc. Au regard du RGPD, ces données peuvent être modifiées uniquement par vous-même. Vous pouvez également choisir de rendre ces données visibles sur votre profil pour la rédaction."
+
+msgid "acceptInvitation.detailsReview.stepLabel"
+msgstr "{$step} - vérifier et créer le compte"
+
+msgid "acceptInvitation.privacyStatement.label"
+msgstr "Oui, j'accepte que mes données soient collectées et conservées selon les conditions décrites ici : {$url}"
+
+msgid "acceptInvitation.userDetailsForm.familyName.description"
+msgstr "Nom de famille."
+
+msgid "acceptInvitation.userDetailsForm.countryOfAffiliation.label"
+msgstr "Pays d'affiliation"
+
+msgid "acceptInvitation.userDetailsForm.affiliation.description"
+msgstr "Institution d'affiliation"
+
+msgid "acceptInvitation.userDetailsForm.countryOfAffiliation.description"
+msgstr "Pays dans lequel se trouve l'institution d'affiliation"
+
+msgid "acceptInvitation.review.accountDetails"
+msgstr "Détails du compte"
+
+msgid "acceptInvitation.userDetailsForm.givenName.description"
+msgstr "Prénom."
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "Détails de l'utilisateur(-trice)"
+
+msgid "invitation.tableHeader.name"
+msgstr "Nom"
+
+msgid "invitation.searchForm.emptyError"
+msgstr "Inscrire au moins un critère de recherche."
+
+msgid "invitation.unavailable.title"
+msgstr "Invitation non disponible"
+
+msgid "invitation.header"
+msgstr "Invitations"
+
+msgid "invitation.wizard.pageTitle"
+msgstr "Inviter un utilisateur ou une utilisatrice à prendre un rôle"
+
+msgid "invitation.role.selectRole"
+msgstr "Sélectionner un nouveau rôle"
+
+msgid "invitation.role.addRole.button"
+msgstr "Ajouter un rôle"
+
+msgid "invitation.role.dateStart"
+msgstr "Date de début"
+
+msgid "invitation.role.removeRole.button"
+msgstr "Retirer le rôle"
+
+msgid "invitation.decline.confirm.description"
+msgstr "Souhaitez-vous vraiment refuser l’invitation ? Confirmez votre refus en cliquant sur le bouton ci-dessous."
+
+msgid "invitation.cancelInvite.actionName"
+msgstr "Annuler l'invitation"
+
+msgid "invitation.unavailable.description"
+msgstr "Cette invitation n’est plus disponible. Elle a peut-être déjà été acceptée, refusée ou a expiré. Veuillez contacter la revue afin d’obtenir du soutien."
+
+msgid "invitation.step"
+msgstr "Étape"
+
+msgid "invitation.masthead.show"
+msgstr "Afficher"
+
+msgid "invitation.masthead.hidden"
+msgstr "Ne pas afficher"
+
+msgid "invitation.decline.confirm.title"
+msgstr "Refuser l'invitation"
+
+msgid "invitation.decline.confirm"
+msgstr "Confirmer le refus de l'invitation"
+
+msgid "invitation.email.description"
+msgstr "par ex. aeinstein@example.com"
+
+msgid "invitation.familyName.description"
+msgstr "Si vous connaissez le nom de famille de l’utilisateur ou de l'utilisatrice, veuillez saisir l’information. Cependant, l’utilisateur ou l'utilisatrice pourra modifier cette information."
+
+msgid "invitation.givenName.description"
+msgstr "Si vous connaissez le prénom de l’utilisateur ou de l'utilisatrice, veuillez saisir l’information. Cependant, l’utilisateur ou l'utilisatrice pourra modifier cette information."
+
+msgid "invitation.inviteToRole.btn"
+msgstr "Inviter à un rôle"
+
+msgid "userInvitation.roleTable.journalMasthead"
+msgstr "Page du personnel éditorial"
+
+msgid "userInvitation.search.userNotFound"
+msgstr "Cette personne n'a pas de rôle dans cette revue"
+
+msgid "userInvitation.enterDetails.stepDescription"
+msgstr "Vous pouvez les inviter à assumer un rôle pour la revue"
+
+#, fuzzy
+msgid "userInvitation.modal.message"
+msgstr "Un nouveau rôle a été proposé à {$email}. Vous pouvez connaître sa décision dans la section Utilisateur(-trice)s et Rôles, dans vos notifications OJS, et/ou par courriel."
+
+msgid "userInvitation.search.userFound"
+msgstr "Cette personne a déjà un rôle dans cette revue"
+
+#, fuzzy
+msgid "userInvitation.searchUser.stepDescription"
+msgstr "Recherchez la personne en utilisant son adresse courriel, son nom d'utilisateur(-trice) ou son identifiant ORCID. Entrez au moins une information pour débuter. Si la personne n'existe pas dans le système, vous pouvez l'inviter à occuper des rôles et à faire partie de votre revue. Si elle existe déjà, vous pouvez consulter ses informations et l'inviter à occuper des rôles supplémentaires."
+
+msgid "userInvitation.sendMail.stepDescription"
+msgstr "Envoyez un courriel à la personne afin de l'informer de l’invitation, des étapes à suivre, des politiques de gestion des données personnelles de la revue, ainsi que de la vérification ORCID"
+
+#, fuzzy
+msgid "acceptInvitation.verifyOrcid.stepDescription"
+msgstr "Vous pouvez vérifier votre identifiant ORCID ou passer cette étape. Si vous passez cette étape, vous pourrez vérifier à tout moment votre identifiant ORCID depuis votre page de profil."
+
+msgid "acceptInvitation.accountDetails.stepName"
+msgstr "Créer un compte OJS"
+
+msgid "acceptInvitation.accountDetails.stepLabel"
+msgstr "{$step} - créer un compte OJS"
+
+msgid "acceptInvitation.accountDetails.stepDescription"
+msgstr "Pour commencer dans OJS et accepter un nouveau rôle, vous devrez vous créer un compte. Veuillez saisir choisir un nom d'utilisateur(-trice) et un mot de passe."
+
+msgid "acceptInvitation.detailsReview.stepDescription"
+msgstr "Vérifier les informations pour activer vos nouveaux rôles"
+
+msgid "acceptInvitation.detailsReview.nextButtonLabel"
+msgstr "Accepter et continuer vers OJS"
+
+msgid "acceptInvitation.modal.title"
+msgstr "Un nouveau rôle vous a été attribué dans OJS"
+
+msgid "acceptInvitation.modal.message"
+msgstr "Félicitations pour votre nouveau rôle ! Vous devriez avoir accès à de nouvelles options. Si vous avez besoin d'aide dans la prise en main du logiciel, veuillez cliquer sur les boutons \"Aide\"."
+
+msgid "invitation.role.masthead"
+msgstr "Page du personnel éditorial"
+
+msgid "invitation.orcid.acceptInvitation.message"
+msgstr "Non vérifié. Vous pouvez valider votre identifiant ORCID à partir de votre profil dans OJS."
+
+#, fuzzy
+msgid "invitation.wizard.pageTitleDescription"
+msgstr "Vous invitez un utilisateur ou une utilisatrice à jouer un rôle dans OJS et à apparaitre sur la page du personnel éditorial de la revue."

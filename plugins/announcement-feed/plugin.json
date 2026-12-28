@@ -1,0 +1,10 @@
+{
+    "name": "announcement-feed",
+    "title": "plugins.generic.announcementfeed.displayName",
+    "description": "plugins.generic.announcementfeed.description",
+    "version": "3.0.0",
+    "namespace": "AnnouncementFeed\\",
+    "provider": "AnnouncementFeedPlugin",
+    "settingsName": "announcementfeedplugin",
+    "enabledByDefault": true
+}

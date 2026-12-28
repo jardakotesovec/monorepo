@@ -1,0 +1,51 @@
+.homepage-block-recent-issues-title {
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.homepage-block-recent-issues {
+  width: 100%;
+  max-width: 1536px;
+  overflow: hidden;
+
+  & .carousel {
+    margin-top: 1.5rem;
+  }
+
+  & .carousel-slide {
+    padding: 0.5rem;
+  }
+}
+
+.homepage-block-recent-issues-link {
+  @apply tab-focus-inside;
+  display: block;
+}
+
+.homepage-block-recent-issues-cover,
+.homepage-block-recent-issues-link svg {
+  width: 10rem;
+  height: auto;
+  transition: transform 0.15s;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+}
+
+@media (min-width: 768px) {
+
+  .homepage-block-recent-issues-cover,
+  .homepage-block-recent-issues-link svg {
+    width: 12rem;
+  }
+}
+
+@media (min-width: 1536px) {
+
+  .homepage-block-recent-issues-cover,
+  .homepage-block-recent-issues-link svg {
+    width: 16rem;
+  }
+}

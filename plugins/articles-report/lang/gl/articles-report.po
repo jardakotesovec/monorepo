@@ -1,0 +1,14 @@
+msgid ""
+msgstr ""
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.articles.displayName"
+msgstr "Informe de artigos"
+
+msgid "plugins.reports.articles.description"
+msgstr ""
+"Este complemento implementa un informe CSV que contén unha lista de artigos "
+"e a súa información."

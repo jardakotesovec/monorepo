@@ -1,0 +1,16 @@
+.messages {
+  padding-bottom: 0;
+}
+
+.messages-message {
+  padding: 1rem 1.5rem;
+  border: var(--border-width) solid;
+  border-radius: var(--radius);
+  background: var(--color-block-background);
+  color: var(--color-block-text);
+  font-weight: 600;
+}
+
+.messages-message-error {
+  border-inline-start-width: 0.5rem;
+}

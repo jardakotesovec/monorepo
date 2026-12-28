@@ -1,0 +1,14 @@
+msgid ""
+msgstr ""
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.articles.displayName"
+msgstr "Artikli raportid"
+
+msgid "plugins.reports.articles.description"
+msgstr ""
+"See plugin rakendab CSV-aruannet, mis sisaldab artiklite loendit ja nende "
+"teavet."

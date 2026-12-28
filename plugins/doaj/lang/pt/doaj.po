@@ -1,0 +1,40 @@
+msgid ""
+msgstr ""
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.doaj.displayName"
+msgstr "Plugin de Exportação DOAJ"
+
+msgid "plugins.importexport.doaj.description"
+msgstr ""
+"Exportar os metadados do artigo para o Directory of Open Access Journals "
+"(DOAJ)."
+
+msgid "plugins.importexport.doaj.registrationIntro"
+msgstr ""
+"Se pretender registar artigos através do OJS, insira a sua chave de API "
+"DOAJ. Caso contrário, poderá exportar para o formato DOAJ XML, mas terá de "
+"os submeter ao DOAJ manualmente."
+
+msgid "plugins.importexport.doaj.settings.form.apiKey"
+msgstr "Chave API DOAJ"
+
+msgid "plugins.importexport.doaj.settings.form.automaticRegistration.description"
+msgstr ""
+"O OJS depositará artigos automaticamente no DOAJ. Por favor, note que esta "
+"ação pode demorar a ser processada. Pode verificar todos os artigos não "
+"registados."
+
+msgid "plugins.importexport.doaj.register.error.mdsError"
+msgstr ""
+"O depósito não foi concluído com sucesso! A API DOAJ devolveu um erro: "
+"'{$param}'."
+
+msgid "plugins.importexport.doaj.export.contact"
+msgstr "Contactar DOAJ para inclusão"
+
+msgid "plugins.importexport.doaj.export.articles"
+msgstr "Exportar Artigos"

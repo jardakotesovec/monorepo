@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.subscriptions.displayName"
+msgstr "Tellimuste aruanne"
+
+msgid "plugins.reports.subscriptions.description"
+msgstr ""
+"See plugin loob CSV-aruande, mis sisaldab tellimuste nimekirja ja nende "
+"teavet."
+
+msgid "plugins.reports.subscriptions.institutionMailingAddress"
+msgstr "Institutsiooni postiaadress"
+
+msgid "plugins.reports.subscriptions.ipRanges"
+msgstr "IP vahemikud"

@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"Language: mn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Зарлалын нэмэлт хэрэгсэл"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Бүх сэтгүүлийн хуудсан дээр нэмэлт холбоосуудыг харуулах."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr ""
+"Зөвхөн нүүр хуудас болон зарлалын хуудсан дээр мэдээллийн холбоосуудыг "
+"харуулах."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Зөвхөн зарын хуудсан дээр мэдээллийн холбоосуудыг харуулах."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Энэ хэрэгсэл нь сэтгүүлийн зарлалуудад зориулсан RSS/Atom вэб мэдээллийг татаж үүсгэдэг."

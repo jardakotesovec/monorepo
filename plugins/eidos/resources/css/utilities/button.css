@@ -1,0 +1,76 @@
+/**
+ * Styles for button elements
+ */
+@utility button {
+  @apply tab-focus;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5em;
+  padding: 0.5em 1.25em;
+  min-height: 3rem;
+  border: var(--border-width) solid var(--color-button-text);
+  border-radius: var(--button-radius);
+  color: var(--color-button-text);
+  background: var(--color-button-background);
+  font-family: var(--font-actions);
+  font-weight: 700;
+  line-height: 1.25;
+  text-decoration: none;
+  text-align: center;
+
+  &:hover {
+    outline: var(--border-width) solid var(--color-button-text);
+  }
+
+  &[disabled] {
+    opacity: 0.5;
+
+    &:hover {
+      outline: none;
+    }
+  }
+
+  & svg {
+    flex: 0 0 1.5em;
+    width: 1.5em;
+    height: auto;
+  }
+}
+
+@utility button-highlight {
+  background: var(--color-button-text);
+  color: var(--color-button-background);
+
+  &:hover {
+    outline-width: var(--outline-width);
+    outline-offset: var(--outline-width);
+  }
+
+  &:focus-visible {
+    outline-color: var(--color-button-text);
+  }
+}
+
+@utility button-in-header {
+  background: var(--color-header-background);
+  color: var(--color-header-text);
+  border-color: var(--color-header-text);
+
+  &:hover {
+    outline-color: var(--color-header-text);
+  }
+}
+
+@utility button-highlight-in-header {
+  background: var(--color-header-text);
+  color: var(--color-header-background);
+
+  &:focus-visible {
+    outline-color: var(--color-header-text);
+  }
+}
+
+/* Tailwind only sees the templates of the theme. These are for those of the application and of plugins, too. */
+.button { @apply button; }
+.button-highlight { @apply button-highlight; }

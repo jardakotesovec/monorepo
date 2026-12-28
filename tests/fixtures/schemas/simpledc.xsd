@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  The fifteen elements of Dublin Core, http://purl.org/dc/elements/1.1/
+  Written for the tests from the text of the specification, because the published file was not at hand. It is not the
+  published schema: put that here in its place as soon as you have it. The tests need no change then.
+-->
+<schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:dc="http://purl.org/dc/elements/1.1/"
+        targetNamespace="http://purl.org/dc/elements/1.1/" elementFormDefault="qualified" attributeFormDefault="unqualified">
+  <import namespace="http://www.w3.org/XML/1998/namespace" schemaLocation="xml.xsd"/>
+
+  <element name="title" type="dc:elementType"/>
+  <element name="creator" type="dc:elementType"/>
+  <element name="subject" type="dc:elementType"/>
+  <element name="description" type="dc:elementType"/>
+  <element name="publisher" type="dc:elementType"/>
+  <element name="contributor" type="dc:elementType"/>
+  <element name="date" type="dc:elementType"/>
+  <element name="type" type="dc:elementType"/>
+  <element name="format" type="dc:elementType"/>
+  <element name="identifier" type="dc:elementType"/>
+  <element name="source" type="dc:elementType"/>
+  <element name="language" type="dc:elementType"/>
+  <element name="relation" type="dc:elementType"/>
+  <element name="coverage" type="dc:elementType"/>
+  <element name="rights" type="dc:elementType"/>
+
+  <complexType name="elementType">
+    <simpleContent>
+      <extension base="string">
+        <attribute ref="xml:lang"/>
+      </extension>
+    </simpleContent>
+  </complexType>
+</schema>

@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:52+00:00\n"
+"PO-Revision-Date: 2026-11-05 10:06+0000\n"
+"Last-Translator: Marton Horvath <horvath.marton.g@gmail.com>\n"
+"Language-Team: Italian <http://translate.pkp.sfu.ca/projects/pkp-lib/common/"
+"it/>\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "account.accept"
+msgstr "Accetta"
+
+msgid "account.delivery.email"
+msgstr "Email"
+
+msgid "account.delivery.none"
+msgstr "Off"
+
+msgid "account.delivery.app"
+msgstr "Notifica"
+
+msgid "account.token.create"
+msgstr "Genera una nuova APi key"

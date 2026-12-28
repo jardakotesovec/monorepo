@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.doaj.displayName"
+msgstr "მოდული „ექსპორტი DOAJ-ში“"
+
+msgid "plugins.importexport.doaj.settings.form.apiKey"
+msgstr "DOAJ API გასაღები"
+
+msgid "plugins.importexport.doaj.settings.form.automaticRegistration.description"
+msgstr ""
+"OJS ავტომატურად განათავსებს სტატიას DOAJ-ში. გთხოვთ მიაქციოთ ყურადღება, რომ "
+"ამას შესაძლოა დასჭირდეს გარკვეული დრო დამუშავებაზე (მაგალითად, თქვენი cron-"
+"ის პარამეტრებზე). თქვენ შეგიძლიათ შეამოწმოთ ყველა დაურეგისტრირებელი სტატია."
+
+msgid "plugins.importexport.doaj.register.error.mdsError"
+msgstr "განტავსება ვერ მოხერხდა! API DOAJ-მა დააბრუნა შეცდომა: „{$param}“."
+
+msgid "plugins.importexport.doaj.export.contact"
+msgstr "DOAJ-თან დაკავშირება ჟურნალის დასამატებლად"
+
+msgid "plugins.importexport.doaj.export.articles"
+msgstr "სტატიების ექსპორტი"

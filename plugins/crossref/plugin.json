@@ -1,0 +1,10 @@
+{
+    "name": "crossref",
+    "title": "plugins.generic.crossref.registrationAgency.name",
+    "description": "plugins.generic.crossref.description",
+    "version": "4.0.0",
+    "namespace": "Crossref\\",
+    "provider": "CrossrefPlugin",
+    "settingsName": "crossrefplugin",
+    "siteStyles": ["dist/site.css"]
+}

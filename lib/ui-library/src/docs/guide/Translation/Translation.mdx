@@ -1,0 +1,36 @@
+import {Meta} from '@storybook/addon-docs/blocks';
+
+<Meta title="Guide/Translation" />
+
+# Translation
+
+## Usage
+
+Check the [useLocalize](../?path=/docs/composables-uselocalize--docs) composable for an example displaying a translated string.
+
+Keys have to be written out: `t('common.save')`, not a key put together from parts. Where a key is needed without its text, `tk('common.save')` marks it.
+
+## In the application
+
+The messages are in the `.po` files in `lang`. The build looks for all keys in `t()` and `tk()`, and puts their messages into one file for each language. The browser loads only the one of the interface. A key without an English message is a warning of the build. A message that a language does not have is shown in English.
+
+## In Storybook
+
+The English messages are in `public/messages.js`. After a new key, run `npm run storybook-messages` in the root of OJS.
+
+# Localization - Multilingual Data
+
+## Usage
+
+Check the [useLocalize](../?path=/docs/composables-uselocalize--docs) composable for an example.
+
+Multilingual data is usually provided as a JSON object. Each key holds the locale code. The following response shows the name property of a journal in English and Canadian French.
+
+```js
+{
+	"name": {
+		"en": "Journal of Public Knowledge",
+		"fr_CA": "Journal de la connaissance du public"
+	}
+}
+```

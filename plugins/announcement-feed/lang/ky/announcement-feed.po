@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Жарыялар агымы плагини"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Агым шилтемелерин бардык журнал беттеринде көрсөтүү."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr "Агым шилтемелерин башкы бетте жана жарыялар бетинде гана көрсөтүү."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Агым шилтемелерин жарыялар бетинде гана көрсөтүү."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Бул плагин журнал жарыялары үчүн RSS/Atom веб-агымдарын түзөт."

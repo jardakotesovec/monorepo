@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.oaiMetadataFormats.oaiJats.forceJatsTemplate"
+msgstr "Παράβλεψη των εγγράφων JATS XML που έχουν μεταφορτωθεί"
+
+msgid "plugins.oaiMetadata.jats.displayName"
+msgstr "Μορφή μεταδεδομένων JATS"
+
+msgid "plugins.oaiMetadata.jats.description"
+msgstr "Δομεί τα μεταδεδομένα με τρόπο που να είναι συνεπής με τον μορφότυπο JATS XML."

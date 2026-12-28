@@ -1,0 +1,17 @@
+import {Controls, Meta, Primary, Stories} from '@storybook/addon-docs/blocks';
+
+import * as ComposerStories from './Composer.stories.js';
+
+<Meta of={ComposerStories} />
+
+# Composer
+
+An email that somebody writes, on a page or in a window. It begins with a text that the API prepares: `letter` has the templates to choose from, the values for their placeholders and what else can be inserted.
+
+The email itself is the model `message`. `createMessage()` in `message.js` makes one from a letter, and `toLetterRequest()` turns it into what the API takes.
+
+Files come from the places given as `attachmentSources`, see `components/FileAttacher/useAttachments.js`.
+
+<Primary />
+<Controls />
+<Stories />

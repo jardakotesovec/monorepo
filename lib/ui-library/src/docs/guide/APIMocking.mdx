@@ -1,0 +1,7 @@
+import {Meta} from '@storybook/addon-docs/blocks';
+
+<Meta title="Guide/API Mocking" />
+
+# API Mocking
+
+Everything in Storybook runs without the PHP server, so the API is mocked with [MSW](https://mswjs.io). `ExamplePage.stories.js` is a good example. Submissions, files, reviews and other data as the API sends them are in `mockFactories`.

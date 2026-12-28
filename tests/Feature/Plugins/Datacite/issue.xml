@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resource xmlns="http://datacite.org/schema/kernel-4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://datacite.org/schema/kernel-4 http://schema.datacite.org/meta/kernel-4/metadata.xsd">
+  <identifier identifierType="DOI">10.1234/issue</identifier>
+  <creators>
+    <creator>
+      <creatorName>Physics Today</creatorName>
+    </creator>
+  </creators>
+  <titles>
+    <title>Physics Today, Vol. 3 No. 2 (2025): The Small Ones</title>
+    <title titleType="TranslatedTitle">La physique, Vol. 3 No. 2 (2025): The Small Ones</title>
+    <title titleType="AlternativeTitle">The Small Ones</title>
+  </titles>
+  <publisher>Physics Today</publisher>
+  <publicationYear>2025</publicationYear>
+  <dates>
+    <date dateType="Updated">2025-04-01</date>
+    <date dateType="Issued">2025-03-01</date>
+  </dates>
+  <language>en</language>
+  <resourceType resourceTypeGeneral="Text">Journal Issue</resourceType>
+  <alternateIdentifiers>
+    <alternateIdentifier alternateIdentifierType="publisherId">#</alternateIdentifier>
+    <alternateIdentifier alternateIdentifierType="EISSN">2049-3630</alternateIdentifier>
+    <alternateIdentifier alternateIdentifierType="ISSN">0378-5955</alternateIdentifier>
+  </alternateIdentifiers>
+  <relatedIdentifiers>
+    <relatedIdentifier relatedIdentifierType="DOI" relationType="HasPart">10.1234/article</relatedIdentifier>
+  </relatedIdentifiers>
+  <descriptions>
+    <description descriptionType="TableOfContents">The Salt &amp; Water: A Study...12-19</description>
+  </descriptions>
+</resource>

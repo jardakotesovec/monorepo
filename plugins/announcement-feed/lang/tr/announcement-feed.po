@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Duyuru Besleme Eklentisi"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Besleme bağlantılarını tüm dergi sayfalarında göster."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr "Besleme bağlantılarını yalnızca anasayfa ve duyuru sayfasında göster."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Besleme bağlantılarını yalnızca duyuru sayfasında göster."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Bu eklenti, dergi duyuruları için RSS/Atom web akış beslemeleri üretir."

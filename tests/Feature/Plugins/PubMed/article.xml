@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ArticleSet
+PUBLIC "-//NLM//DTD PubMed 2.8//EN"
+       "https://dtd.nlm.nih.gov/ncbi/pubmed/in/PubMed.dtd">
+<ArticleSet>
+  <Article>
+    <Journal>
+      <PublisherName>Press &amp; Co</PublisherName>
+      <JournalTitle>Physics Today</JournalTitle>
+      <Issn>0378-5955</Issn>
+      <Volume>3</Volume>
+      <Issue>2</Issue>
+      <PubDate PubStatus="epublish">
+        <Year>2025</Year>
+        <Month>03</Month>
+        <Day>04</Day>
+      </PubDate>
+    </Journal>
+    <ArticleTitle>The Salt &amp; <i>Water</i>: A Study</ArticleTitle>
+    <FirstPage>12</FirstPage>
+    <LastPage>19</LastPage>
+    <ELocationID EIdType="pii">e7</ELocationID>
+    <ELocationID EIdType="doi">10.1234/article</ELocationID>
+    <Language>eng</Language>
+    <AuthorList>
+      <Author>
+        <FirstName>Jane</FirstName>
+        <LastName>Doe</LastName>
+        <AffiliationInfo>
+          <Affiliation>Salt University</Affiliation>
+        </AffiliationInfo>
+        <Identifier Source="ORCID">0000-0002-1825-0097</Identifier>
+      </Author>
+      <Author>
+        <FirstName EmptyYN="Y"/>
+        <LastName>Plato</LastName>
+      </Author>
+      <Author>
+        <CollectiveName>Sea Group</CollectiveName>
+      </Author>
+    </AuthorList>
+    <ArticleIdList>
+      <ArticleId IdType="pii">salt-7</ArticleId>
+    </ArticleIdList>
+    <History>
+      <PubDate PubStatus="received">
+        <Year>2025</Year>
+        <Month>01</Month>
+        <Day>10</Day>
+      </PubDate>
+      <PubDate PubStatus="accepted">
+        <Year>2025</Year>
+        <Month>02</Month>
+        <Day>01</Day>
+      </PubDate>
+    </History>
+    <Abstract>First.
+Second bold.</Abstract>
+    <OtherAbstract Language="eng" Type="plain-language-summary">Salt is salty.</OtherAbstract>
+    <CopyrightInformation>Copyright (c) 2025 The Authors</CopyrightInformation>
+    <CoiStatement>Jane Doe: Owns a salt mine.</CoiStatement>
+    <ObjectList>
+      <Object Type="keyword">
+        <Param Name="value">Salt</Param>
+      </Object>
+      <Object Type="keyword">
+        <Param Name="value">Water</Param>
+      </Object>
+      <Object Type="grant">
+        <Param Name="id">A-1</Param>
+        <Param Name="grantor">Science Fund</Param>
+      </Object>
+      <Object Type="grant">
+        <Param Name="id">A-2</Param>
+        <Param Name="grantor">Science Fund</Param>
+      </Object>
+    </ObjectList>
+    <ReferenceList>
+      <Reference>
+        <Citation>Bohr, N. (1913). <i>On atoms</i>.</Citation>
+</Reference>
+      <Reference>
+        <Citation>Curie, M. https://doi.org/10.5555/radium</Citation>
+</Reference>
+    </ReferenceList>
+  </Article>
+</ArticleSet>

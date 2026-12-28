@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-09-27T09:47:23-07:00\n"
+"PO-Revision-Date: 2026-09-07 14:45+0000\n"
+"Last-Translator: Elisabeth Sawatzky <ejournals.ojs@uni-muenster.de>\n"
+"Language-Team: German <http://translate.pkp.sfu.ca/projects/pkp-lib/common/"
+"de/>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "account.accept"
+msgstr "Annehmen"
+
+msgid "account.delivery.email"
+msgstr "E-Mail"
+
+msgid "account.delivery.none"
+msgstr "Aus"
+
+msgid "account.delivery.app"
+msgstr "Benachrichtigung"
+
+msgid "account.token.create"
+msgstr "Neuen API-Key erzeugen"

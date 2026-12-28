@@ -1,0 +1,19 @@
+msgid ""
+msgstr ""
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.subscriptions.institutionMailingAddress"
+msgstr "Įstaigos pašto adresas"
+
+msgid "plugins.reports.subscriptions.ipRanges"
+msgstr "IP adresų diapazonai"
+
+msgid "plugins.reports.subscriptions.displayName"
+msgstr "Prenumeratų ataskaita"
+
+msgid "plugins.reports.subscriptions.description"
+msgstr ""
+"Šis įskiepis generuoja CSV ataskaitą su prenumeratų sąrašu ir jų informacija."

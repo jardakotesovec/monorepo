@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<records xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://doaj.org/static/doaj/doajArticles.xsd">
+  <record>
+    <language>eng</language>
+    <publisher>Press &amp; Co</publisher>
+    <journalTitle>Physics Today</journalTitle>
+    <issn>0378-5955</issn>
+    <eissn>2049-3630</eissn>
+    <publicationDate>2025-03-04</publicationDate>
+    <volume>3</volume>
+    <issue>2</issue>
+    <startPage>12</startPage>
+    <endPage>19</endPage>
+    <doi>10.1234/article</doi>
+    <publisherRecordId>#</publisherRecordId>
+    <title language="eng">The Salt &amp; Water: A Study</title>
+    <title language="fre">Sel et eau</title>
+    <authors>
+      <author>
+        <name>Jane Doe</name>
+        <affiliationId>0</affiliationId>
+        <orcid_id>https://orcid.org/0000-0002-1825-0097</orcid_id>
+      </author>
+      <author>
+        <name>Plato</name>
+      </author>
+      <author>
+        <name>Sea Group</name>
+      </author>
+    </authors>
+    <affiliationsList>
+      <affiliationName affiliationId="0">Salt University</affiliationName>
+    </affiliationsList>
+    <abstract language="eng">First.
+Second bold.</abstract>
+    <abstract language="fre">Premier.</abstract>
+    <fullTextUrl format="html">https://journals.example.org/physics/article/view/#</fullTextUrl>
+    <keywords language="eng">
+      <keyword>Salt</keyword>
+      <keyword>Water</keyword>
+    </keywords>
+  </record>
+</records>

@@ -1,0 +1,69 @@
+import {
+	Primary,
+	Controls,
+	Stories,
+	Meta,
+	ArgTypes,
+} from '@storybook/addon-docs/blocks';
+
+import * as TabsStories from './Tabs.stories.js';
+import Tab from './Tab.vue';
+
+<Meta of={TabsStories} />
+
+# Tabs
+
+## Usage
+
+Use this component to display content in tabs. This component implements the `role="tablist"` specification. Once the user has navigated to the tab headings, they should be able to change tabs by using the <kbd>←</kbd> and <kbd>→</kbd> keys, or <kbd>↑</kbd> and <kbd>↓</kbd> for side tabs. Pressing the <kbd>HOME</kbd> and <kbd>END</kbd> keys should take them to the first and last tab.
+
+## Accessible label
+
+Pass a `label` to the `Tabs` component to improve the experience for assistive technology. For example, a group of settings tabs might be labeled like this:
+
+```html
+<Tabs label="Website Settings Sections">
+	<Tab>...</Tab>
+	<Tab>...</Tab>
+</Tabs>
+```
+
+A `label` is not needed when the tabs immediately follow a heading which describes the tabs.
+
+```html
+<h1>Website Settings</h1>
+<Tabs>
+	<Tab>...</Tab>
+	<Tab>...</Tab>
+</Tabs>
+```
+
+## The open tab
+
+Without more the first tab is open. `activeTab` names another one, and with `v-model:active-tab` the parent knows and changes which one it is. For tabs that are in the address of the page, see `useRouteTab`.
+
+```html
+<Tabs v-model:active-tab="activeTab">
+	<Tab id="hello" label="Hello">...</Tab>
+	<Tab id="world" label="World">...</Tab>
+</Tabs>
+```
+
+## Icon-only Tab Buttons
+
+Avoid using icon-only tabs except in rare cases. A text label is almost always easier to understand. You must still pass a `label` to a `Tab` when using the `icon` property. It will be read out by assistive technology.
+
+## Deep Nesting
+
+Avoid deeply nesting tabs. The deeper content is nested in tabs, the more work it takes to return to that content when the page is refreshed.
+
+Consider two levels a maximum.
+
+## Tabs Props
+
+<ArgTypes />
+
+## Tab Props
+
+<ArgTypes of={Tab} />
+<Stories />

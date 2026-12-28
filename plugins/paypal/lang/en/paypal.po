@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-09-30T06:56:47-07:00\n"
+"PO-Revision-Date: 2019-09-30T06:56:47-07:00\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.paymethod.paypal.displayName"
+msgstr "PayPal"
+
+msgid "plugins.paymethod.paypal.description"
+msgstr "Takes payments through PayPal. The journal needs a business account there."
+
+msgid "plugins.paymethod.paypal.settings.testMode"
+msgstr "Test Mode"
+
+msgid "plugins.paymethod.paypal.settings.testMode.description"
+msgstr "Use the sandbox of PayPal, where no real money moves. It has its own client ID and secret."
+
+msgid "plugins.paymethod.paypal.settings.clientId"
+msgstr "Client ID"
+
+msgid "plugins.paymethod.paypal.settings.clientId.description"
+msgstr "From an app that you create in the developer dashboard of PayPal, with the business account of the journal."
+
+msgid "plugins.paymethod.paypal.settings.secret"
+msgstr "Secret"
+
+msgid "plugins.paymethod.paypal.unsure"
+msgstr "The payment was not completed. If PayPal shows it as paid, do not pay again, but contact the journal."

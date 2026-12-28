@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  A list of sitemaps, https://www.sitemaps.org/protocol.html#index
+  Written for the tests from the text of the specification, because the published file was not at hand. It is not the
+  published schema: put that here in its place as soon as you have it. The tests need no change then.
+-->
+<schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:s="http://www.sitemaps.org/schemas/sitemap/0.9"
+        targetNamespace="http://www.sitemaps.org/schemas/sitemap/0.9" elementFormDefault="qualified">
+  <element name="sitemapindex">
+    <complexType>
+      <sequence>
+        <element name="sitemap" maxOccurs="50000">
+          <complexType>
+            <sequence>
+              <element name="loc">
+                <simpleType><restriction base="anyURI"><minLength value="12"/><maxLength value="2048"/></restriction></simpleType>
+              </element>
+              <element name="lastmod" minOccurs="0">
+                <simpleType><union memberTypes="date dateTime"/></simpleType>
+              </element>
+            </sequence>
+          </complexType>
+        </element>
+      </sequence>
+    </complexType>
+  </element>
+</schema>

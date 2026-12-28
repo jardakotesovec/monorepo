@@ -1,0 +1,14 @@
+import {Meta} from '@storybook/addon-docs/blocks';
+
+<Meta title="Composables/useApp" />
+
+# useApp
+
+What the interface knows about the journal or the site that is open: its languages, the stages of the workflow and the address of the help.
+
+```js
+const {getSupportedFormLocales, getAppStages} = useApp();
+
+getSupportedFormLocales(); // {en: 'English', fr_CA: 'Français'}
+getAppStages(); // [{id: 'submission', name: 'Submission'}, …]
+```

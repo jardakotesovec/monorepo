@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "公告Feed插件"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "在所有页面显示Feed链接。"
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr "在期刊首页与公告页面显示Feed链接。"
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "只在公告页面显示Feed链接。"
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "本插件用于提供期刊公告的RSS/ATOM服务。"

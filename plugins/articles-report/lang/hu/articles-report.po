@@ -1,0 +1,13 @@
+msgid ""
+msgstr ""
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.articles.displayName"
+msgstr "Cikkek jelentése"
+
+msgid "plugins.reports.articles.description"
+msgstr ""
+"Ez a plugin létrehoz egy CSV listát a cikkekről és azok információiról."

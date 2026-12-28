@@ -1,0 +1,1206 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_US\n"
+"Language-Team: \n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2019-09-27T09:47:20-07:00\n"
+"POT-Creation-Date: 2019-09-27T09:47:20-07:00\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+
+msgid "editor.submissionArchive.confirmDelete"
+msgstr "Are you sure you want to permanently delete this submission?"
+
+msgid "editor.activityLog"
+msgstr "Activity Log"
+
+msgid "editor.submissionLibrary"
+msgstr "Library"
+
+msgid "editor.submission.workflowDecision.submission"
+msgstr "Decision recorded"
+
+msgid "editor.submission.workflowDecision.submission.declined"
+msgstr "Submission declined."
+
+msgid "editor.submission.workflowDecision.submission.accepted"
+msgstr "Submission accepted."
+
+msgid "editor.submission.workflowDecision.submission.published"
+msgstr "Submission published."
+
+msgid "editor.submission.workflowDecision.submission.reviewRound"
+msgstr "Sent for a new round of reviews."
+
+msgid "editor.submission.workflowDecision.submission.production"
+msgstr "Sent to production."
+
+msgid "editor.submission.workflowDecision.submission.underReview"
+msgstr "Submission accepted for review."
+
+msgid "editor.submission.workflowDecision.changeDecision"
+msgstr "Change decision"
+
+msgid "editor.submission.workflowDecision.disallowedDecision"
+msgstr "You do not have permission to record this decision on this submission."
+
+msgid "editor.submission.workflowDecision.invalidEditor"
+msgstr "The editor was not recognized and may not have permission to record a decision on this submission."
+
+msgid "editor.submission.workflowDecision.invalidRecipients"
+msgstr "You can not send an email to the following recipients: {$names}."
+
+msgid "editor.submission.workflowDecision.invalidReviewRound"
+msgstr "This review round could not be found."
+
+msgid "editor.submission.workflowDecision.invalidReviewRoundStage"
+msgstr "A review round was provided but this decision is not taken during a review stage."
+
+msgid "editor.submission.workflowDecision.invalidReviewRoundSubmission"
+msgstr "This review round is not part of this submission."
+
+msgid "editor.submission.workflowDecision.invalidStage"
+msgstr "The submission is not at the appropriate stage of the workflow to take this decision."
+
+msgid "editor.submission.workflowDecision.noUnassignedDecisions"
+msgstr "You must be assigned to this submission in order to record an editorial decision."
+
+msgid "editor.submission.workflowDecision.requiredReviewRound"
+msgstr "A review round id must be provided in order to take this decision."
+
+msgid "editor.submission.workflowDecision.requiredDecidingEditor"
+msgstr "A recommendation can not be made unless an editor is assigned to this stage who can take a final decision."
+
+msgid "editor.submission.workflowDecision.submissionInvalid"
+msgstr "A decision could not be taken on this submission. The submission id is missing or does not match the requested submission."
+
+msgid "editor.submission.workflowDecision.typeInvalid"
+msgstr "This decision could not be found. Please provide a recognized decision type."
+
+msgid "editor.review.notInitiated"
+msgstr "The review process has not yet been initiated."
+
+msgid "editor.submission.copyediting.personalMessageToUser"
+msgstr "Message to user"
+
+msgid "editor.submission.externalReviewDescription"
+msgstr "Select files below to send them to the review stage."
+
+msgid "editor.submission.fileAuditor.form.fileRequired"
+msgstr "You must select at least one file to assign the user to."
+
+msgid "editor.submission.fileAuditor.form.messageRequired"
+msgstr "You must include a personal message."
+
+msgid "editor.submission.fileAuditor.skipEmail"
+msgstr "Do not send email to the Auditor"
+
+msgid "editor.submission.fileAuditor.form.userRequired"
+msgstr "You must select a user to assign."
+
+msgid "editor.submission.uploadSelectFiles"
+msgstr "Upload/Select Files"
+
+msgid "editor.submission.selectFiles"
+msgstr "Select Files"
+
+msgid "editor.submission.revisions"
+msgstr "Revisions"
+
+msgid "editor.submission.review.reviewersDescription"
+msgstr "Use <em>+Add Reviewer</em> to invite readers to review the submission files. The notebook icon indicates that a review has been submitted, which is then checked <em>Acknowledged</em> after it has been consulted. When reviews are overdue, a red envelope icon appears for reminding reviewers."
+
+msgid "editor.submission.addReviewer"
+msgstr "Add Reviewer"
+
+msgid "editor.submission.findAndSelectReviewerFromSuggestions"
+msgstr "Select a Reviewer from Reviewer Suggestions"
+
+msgid "editor.submission.findAndSelectReviewer"
+msgstr "Locate a Reviewer"
+
+msgid "editor.submission.findAndSelectUser"
+msgstr "Locate a User"
+
+msgid "editor.submission.fileList.includeAllStages"
+msgstr "Show files from all accessible workflow stages."
+
+msgid "editor.submission.review.currentFiles"
+msgstr "Current Review Files For Round {$round}"
+
+msgid "editor.submission.backToSearch"
+msgstr "Back to Search"
+
+msgid "editor.review.createReviewer"
+msgstr "Create New Reviewer"
+
+msgid "editor.review.enrollReviewer.short"
+msgstr "Enroll Existing User"
+
+msgid "editor.review.unassignReviewer"
+msgstr "Unassign Reviewer"
+
+msgid "editor.review.cancelReviewer"
+msgstr "Cancel Reviewer"
+
+msgid "editor.review.reinstateReviewer"
+msgstr "Reinstate Reviewer"
+
+msgid "editor.review.resendRequestReviewer"
+msgstr "Resend Review Request"
+
+msgid "editor.submissionReview.reviewType"
+msgstr "Review Type"
+
+msgid "editor.submissionReview.publicVisibility"
+msgstr "Public Visibility"
+
+msgid "editor.submissionReview.sendEmail"
+msgstr "Send an email notification to the author(s): {$authorName}"
+
+msgid "editor.submissionReview.sendEmail.editors"
+msgstr "Send an email notification to the editor(s): {$editorNames}"
+
+msgid "editor.submissionReview.skipEmail"
+msgstr "Do not send an email notification"
+
+msgid "editor.submissionReview.open"
+msgstr "Open"
+
+msgid "editor.submissionReview.anonymous"
+msgstr "Anonymous Reviewer/Disclosed Author"
+
+msgid "editor.submissionReview.doubleAnonymous"
+msgstr "Anonymous Reviewer/Anonymous Author"
+
+msgid "editor.submissionReview.restrictFiles"
+msgstr "Files To Be Reviewed"
+
+msgid "editor.submissionReview.restrictFiles.hide"
+msgstr "Close File Selection"
+
+msgid "editor.submissionReview.editReview"
+msgstr "Edit Review"
+
+msgid "editor.review.anonymousReviewer"
+msgstr "Anonymous Reviewer"
+
+msgid "editor.review.personalMessageToReviewer"
+msgstr "Email to be sent to reviewer"
+
+msgid "editor.review.importantDates"
+msgstr "Important Dates"
+
+msgid "editor.review.importantDates.notice"
+msgstr "Review due date must be greater or equal to response due date."
+
+msgid "editor.review.uploadRevision"
+msgstr "Upload Revision"
+
+msgid "editor.review.newReviewRound"
+msgstr "Require New Review Round"
+
+msgid "editor.review.NotifyAuthorRevisions"
+msgstr "Revisions will not be subject to a new round of peer reviews."
+
+msgid "editor.review.NotifyAuthorResubmit"
+msgstr "Revisions will be subject to a new round of peer reviews."
+
+msgid "editor.review.NotifyAuthorRevisions.recommendation"
+msgstr "Revisions should not be subject to a new round of peer reviews."
+
+msgid "editor.review.NotifyAuthorResubmit.recommendation"
+msgstr "Revisions should be subject to a new round of peer reviews."
+
+msgid "editor.review.dateAccepted"
+msgstr "Review Acceptance Date"
+
+msgid "editor.review.reviewsAdded"
+msgstr "Reviews added to message body."
+
+msgid "editor.review.noReviews"
+msgstr "No peer reviews to import"
+
+msgid "editor.review.reminder"
+msgstr "Review Reminder"
+
+msgid "editor.review.thankReviewer"
+msgstr "Thank Reviewer"
+
+msgid "editor.review.reminderError"
+msgstr "Error sending the message to the reviewer"
+
+msgid "editor.review.thankReviewerError"
+msgstr "Error sending thank you to reviewer"
+
+msgid "editor.review.skipEmail"
+msgstr "Do not send email to Reviewer."
+
+msgid "editor.review.sendReminder"
+msgstr "Send Reminder"
+
+msgid "editor.review.readReview"
+msgstr "Read Review"
+
+msgid "editor.review.readNewReview"
+msgstr "Read New Review"
+
+msgid "editor.review.responseDue"
+msgstr "Response due: {$date}"
+
+msgid "editor.review.requestSent"
+msgstr "Request Sent"
+
+msgid "editor.review.requestAccepted"
+msgstr "Request Accepted"
+
+msgid "editor.review.requestDeclined"
+msgstr "Request Declined"
+
+msgid "editor.review.requestCancelled"
+msgstr "Request Cancelled"
+
+msgid "editor.review.requestDeclined.tooltip"
+msgstr "The reviewer declined this review request."
+
+msgid "editor.review.requestCancelled.tooltip"
+msgstr "The editor cancelled this review request."
+
+msgid "editor.review.revertDecision"
+msgstr "Revert Decision"
+
+msgid "editor.review.reviewDue"
+msgstr "Review due: {$date}"
+
+msgid "editor.review.reviewDueDate"
+msgstr "Review Due Date"
+
+msgid "editor.review.reviewCompleted"
+msgstr "Review Completed"
+
+msgid "editor.review.reviewConfirmed"
+msgstr "Review Confirmed"
+
+msgid "editor.review.reviewSubmitted"
+msgstr "Review Submitted"
+
+msgid "editor.review.reviewViewed"
+msgstr "Review Viewed"
+
+msgid "editor.review.reviewerThanked"
+msgstr "Reviewer Thanked"
+
+msgid "editor.review.reviewerReminded"
+msgstr "Reviewer Reminded"
+
+msgid "editor.review.ReviewerResendRequest"
+msgstr "Request Resent"
+
+msgid "editor.review.reviewerComments"
+msgstr "Reviewer Comments"
+
+msgid "editor.review.reviewerForm.description.default"
+msgstr "The questions this journal asks reviewers to answer."
+
+msgid "editor.review.rateReviewer"
+msgstr "Reviewer rating"
+
+msgid "editor.review.rateReviewer.description"
+msgstr "Rate the quality of the review provided. This rating is not shared with the reviewer."
+
+msgid "editor.review.reviewerRating.none"
+msgstr "No rating"
+
+msgid "editor.review.reviewerRating.stars"
+msgstr "{$count} out of 5 stars"
+
+msgid "editor.review.reviewerRating.saved"
+msgstr "Reviewer rating saved"
+
+msgid "editor.review.mustSelect"
+msgstr "You must select a reviewer"
+
+msgid "editor.review.errorAddingReviewer"
+msgstr "There was an error adding the reviewer.  Please try again."
+
+msgid "editor.review.errorAddingReviewer.dateValidationFailed"
+msgstr "There was an error adding the reviewer as review due date must be equal or greater than responde due date."
+
+msgid "editor.review.errorDeletingReviewer"
+msgstr "There was an error deleting the reviewer.  Please try again."
+
+msgid "editor.review.errorReinstatingReviewer"
+msgstr "There was an error reinstating the reviewer.  Please try again."
+
+msgid "editor.review.errorResendingReviewerRequest"
+msgstr "There was an error requesting the reviewer to reconsider the review invitation.  Please try again."
+
+msgid "editor.review.userGroupSelect"
+msgstr "Enroll the user with this reviewer user group"
+
+msgid "editor.review.unconsiderReviewText"
+msgstr "Do you wish to mark this review as unconsidered?  The review history will be preserved."
+
+msgid "editor.review.unconsiderReview"
+msgstr "Unconsider this Review"
+
+msgid "editor.review.readConfirmation"
+msgstr "Once this review has been read, press \"Mark as Complete\" to indicate that the review process may proceed. If the reviewer has submitted their review elsewhere, press \"Modify Review\" to enter it and to upload their file, and then press \"Mark as Complete\" to proceed."
+
+msgid "editor.discussion.errorAnonymousParticipants"
+msgstr "A discussion can not be created with the selected participants because it would impact the anonymity of the review process."
+
+msgid "editor.discussion.errorNotStageParticipant"
+msgstr "A selected participant is not assigned to this stage."
+
+msgid "editor.submission.schedulePublication"
+msgstr "Schedule For Publication"
+
+msgid "editor.submission.selectCopyedingFiles"
+msgstr "Copyediting Files"
+
+msgid "editor.selectSubmissionFilesStage"
+msgstr "Select submission stage"
+
+msgid "editor.submission.productionFiles"
+msgstr "Production Files"
+
+msgid "editor.submission.selectReviewer"
+msgstr "Select Reviewer"
+
+msgid "editor.submission.taskDueDate"
+msgstr "Task Due Date"
+
+msgid "editor.submission.taskSchedule"
+msgstr "Task schedule"
+
+msgid "editor.review.enrollReviewer"
+msgstr "Enroll an Existing User as Reviewer"
+
+msgid "editor.submission.noAuditRequested"
+msgstr "No audit requested for this file"
+
+msgid "editor.submission.personalMessageToUser"
+msgstr "Email to be sent to user"
+
+msgid "editor.submission.proof.reminder"
+msgstr "Proof reminder"
+
+msgid "editor.submission.editorial.approveCopyeditDescription"
+msgstr "The copyedited file needs to be approved before it can be sent to the Production stage. Do you want to approve this file?"
+
+msgid "editor.submission.editorial.disapproveCopyeditDescription"
+msgstr "Disapproving this copyedited file will make it unavailable to send to production stage. Do you want to disapprove this file?"
+
+msgid "editor.submission.addAuditor"
+msgstr "Assign Auditor"
+
+msgid "editor.submission.copyedit.manageCopyeditFilesDescription"
+msgstr "Any files that have already been uploaded to any submission stage can be added to the Copyedit Files listing by checking the Include checkbox below and clicking Search: all available files will be listed and can be chosen for inclusion. Additional files not already uploaded to a stage can be added to the listing by clicking the Upload File link."
+
+msgid "editor.review"
+msgstr "Review"
+
+msgid "editor.review.reviewDetails"
+msgstr "Review Details"
+
+msgid "editor.review.modifyReview"
+msgstr "Modify Review"
+
+msgid "editor.review.modifyReview.description"
+msgstr "You are modifying a submitted review. All modifications will be recorded in the activity log."
+
+msgid "editor.review.submitForReviewer.description"
+msgstr "This review has not been submitted yet. Saving it here submits it on behalf of the reviewer. All later modifications will be recorded in the activity log."
+
+msgid "editor.review.submitForReviewer.confirmTitle"
+msgstr "Submit this review for the reviewer?"
+
+msgid "editor.review.submitForReviewer.confirmMessage"
+msgstr "{$reviewerName} has not submitted the review yet. You can enter it here, and saving it submits it on their behalf."
+
+msgid "editor.review.modifyReview.confirmTitle"
+msgstr "Modify this review?"
+
+msgid "editor.review.modifyReview.confirmMessage"
+msgstr "You are about to modify the review submitted by {$reviewerName}. All modifications will be recorded in the activity log."
+
+msgid "editor.review.competingInterests.declaration"
+msgstr "Declaration"
+
+msgid "editor.review.competingInterests.hasCompetingInterests"
+msgstr "I may have competing interests"
+
+msgid "editor.review.reviewerRecommendation"
+msgstr "Reviewer Recommendation"
+
+msgid "editor.review.reviewerRecommendation.description"
+msgstr "The reviewer's suggested outcome for this submission."
+
+msgid "editor.review.submittedRecommendation"
+msgstr "Submitted recommendation"
+
+msgid "editor.review.comments.openReviewWarning"
+msgstr "If this is an open peer review, this comment will also appear publicly alongside the article."
+
+msgid "editor.review.reviewLastModifiedBy"
+msgstr "Last modified by {$username}"
+
+msgid "editor.review.markAsComplete"
+msgstr "Mark as Complete"
+
+msgid "editor.review.confirmReview.title"
+msgstr "Mark this review as complete?"
+
+msgid "editor.review.confirmReview.message"
+msgstr "You can still modify this review after marking it as complete. You will have the opportunity to thank the reviewer in the next step."
+
+msgid "editor.review.confirmReview.message.publiclyVisible"
+msgstr "This review will be made publicly visible alongside the article."
+
+msgid "editor.review.confirmReview.success"
+msgstr "The review has been marked as complete."
+
+msgid "editor.review.confirmReview.incomplete"
+msgstr "This review is incomplete and cannot be marked as complete yet."
+
+msgid "editor.review.confirmReview.missingRecommendation"
+msgstr "A recommendation is required before this review can be marked as complete."
+
+msgid "editor.review.saveChanges.title"
+msgstr "Save changes to this review?"
+
+msgid "editor.review.saveChanges.message"
+msgstr "This review is publicly visible. Saving your changes will update it immediately on the public article page. All modifications will be recorded in the activity log."
+
+msgid "editor.review.noReviewFilesUploaded"
+msgstr "No Files Uploaded"
+
+msgid "editor.review.noReviewFilesUploaded.details"
+msgstr "You have not uploaded any review files."
+
+msgid "editor.review.emailReviewer"
+msgstr "Email Reviewer"
+
+msgid "editor.submission.production.productionReadyFiles"
+msgstr "Production Ready Files"
+
+msgid "editor.submission.newRound"
+msgstr "New Review Round"
+
+msgid "editor.submissionReview.recordDecision"
+msgstr "Record Editorial Decision"
+
+msgid "editor.submissionReview.recordRecommendation"
+msgstr "Record Editorial Recommendation"
+
+msgid "editor.submissionReview.recordRecommendation.notifyEditors"
+msgstr "Notify Editors"
+
+msgid "editor.submissionReview.recordRecommendation.skipEmail"
+msgstr "Do not send editors an email."
+
+msgid "editor.submissionReview.recordRecommendation.createDiscussion"
+msgstr "Create a review discussion about this recommendation."
+
+msgid "editor.submissionReview.recordRecommendation.skipDiscussion"
+msgstr "Do not create a review discussion."
+
+msgid "editor.submission.newRoundDescription"
+msgstr "You are about to create a new review round for this submission.  Files that have not been used in other review rounds are listed below."
+
+msgid "editor.submission.createNewRound"
+msgstr "Create New Review Round"
+
+msgid "editor.submission.search"
+msgstr "Search submissions, ID, authors, keywords, etc."
+
+msgid "editor.submission.searchGlobal"
+msgstr "Search submissions"
+
+msgid "editor.submission.days"
+msgstr "Days"
+
+msgid "editor.submission.daysInStage"
+msgstr "Days in Stage"
+
+msgid "editor.submission.viewSummary"
+msgstr "Summary"
+
+msgid "editor.article.reviewForms"
+msgstr "Review Forms"
+
+msgid "editor.article.selectReviewForm"
+msgstr "Select Review Form"
+
+msgid "editor.article.confirmChangeReviewForm"
+msgstr "Warning: Changing the review form will affect any answers reviewers have made using this form. Are you sure you wish to continue?"
+
+msgid "editor.submission.noReviewerFilesSelected"
+msgstr "No Files Selected"
+
+msgid "editor.submission.noReviewerFilesSelected.details"
+msgstr "You have not selected any files for the reviewer to review."
+
+msgid "submission.queries.subjectRequired"
+msgstr "A discussion subject is required."
+
+msgid "submission.queries.messageRequired"
+msgstr "A discussion message is required."
+
+msgid "submission.queries.attachedFiles"
+msgstr "Attached Files"
+
+msgid "grid.action.editQuery"
+msgstr "Edit Discussion"
+
+msgid "editor.submission.query.manageQueryNoteFilesDescription"
+msgstr "Files can be attached for inclusion in this discussion from the list below."
+
+msgid "editor.submission.selectedReviewer"
+msgstr "Selected Reviewer"
+
+msgid "editor.submission.proofreading.approveProof"
+msgstr "Approve Proof"
+
+msgid "editor.submission.proofreading.revokeProofApproval"
+msgstr "Revoke Proof Approval"
+
+msgid "editor.submission.proofreading.confirmCompletion"
+msgstr "Approve this proof to indicate proofreading is complete and the file is ready to be published."
+
+msgid "editor.submission.proofreading.confirmRemoveCompletion"
+msgstr "Revoke approval for this proof to indicate proofreading is no longer complete and the file is not ready to be published."
+
+msgid "editor.submission.revertDeclineDescription"
+msgstr "Are you sure you want to reverse the decision to decline this submission?"
+
+msgid "editor.publicIdentificationNumericNotAllowed"
+msgstr "The public identifier '{$publicIdentifier}' must not be a number."
+
+msgid "editor.publicIdentificationPatternNotAllowed"
+msgstr "The pattern {$pattern} is not allowed for the public identifier."
+
+msgid "reviewer.list.filterRating"
+msgstr "Rated at least"
+
+msgid "reviewer.list.activeReviews"
+msgstr "{$count} active"
+
+msgid "reviewer.list.activeReviewsDescription"
+msgstr "Active reviews currently assigned"
+
+msgid "reviewer.list.assignedToLastRound"
+msgstr "This reviewer completed a review in the last round."
+
+msgid "reviewer.list.completedReviews"
+msgstr "Reviews completed"
+
+msgid "reviewer.list.declinedReviews"
+msgstr "Review requests declined"
+
+msgid "reviewer.list.cancelledReviews"
+msgstr "Review requests cancelled"
+
+msgid "reviewer.list.reviewerRating"
+msgstr "Reviewer rating: {$rating}"
+
+msgid "reviewer.list.reviewerSameInstitution"
+msgstr "Same institution as author"
+
+msgid "reviewer.list.daysSinceLastAssignment"
+msgstr "{$days} days ago"
+
+msgid "reviewer.list.assignedToday"
+msgstr "Today"
+
+msgid "reviewer.list.daySinceLastAssignment"
+msgstr "Yesterday"
+
+msgid "reviewer.list.daysSinceLastAssignmentDescription"
+msgstr "Days since last review assigned"
+
+msgid "reviewer.list.averageCompletion"
+msgstr "Average days to complete review"
+
+msgid "reviewer.list.neverAssigned"
+msgstr "Never assigned"
+
+msgid "reviewer.list.reassign"
+msgstr "Reassign"
+
+msgid "reviewer.list.reassign.withName"
+msgstr "Reassign {$name}"
+
+msgid "reviewer.list.currentlyAssigned"
+msgstr "This reviewer has already been assigned to this review round."
+
+msgid "reviewer.list.warnOnAssign"
+msgstr "This reviewer is locked because they have been assigned a role which allows them to view the author's identity. Anonymous peer review can not be guaranteed. Would you like to unlock this reviewer anyway?"
+
+msgid "reviewer.list.warnOnAssignUnlock"
+msgstr "Unlock"
+
+msgid "reviewer.list.reviewInterests"
+msgstr "Reviewing Interests"
+
+msgid "reviewer.list.biography"
+msgstr "Biography"
+
+msgid "reviewer.list.empty"
+msgstr "No reviewers found"
+
+msgid "reviewer.list.showOnlyReviewersFromPreviousRound"
+msgstr "Assigned to Earlier Round"
+
+msgid "editor.decision.cancelDecision"
+msgstr "Cancel Decision"
+
+msgid "editor.decision.cancelDecision.confirmation"
+msgstr "Are you sure you want to cancel this decision?"
+
+msgid "editor.decision.completeSteps"
+msgstr "Complete the following steps to take this decision"
+
+msgid "editor.decision.dontSkipEmail"
+msgstr "Don't skip this email"
+
+msgid "editor.decision.emailSkipped"
+msgstr "This step has been skipped and no email will be sent."
+
+msgid "editor.decision.recordDecision"
+msgstr "Record Decision"
+
+msgid "editor.decision.skipEmail"
+msgstr "Skip this email"
+
+msgid "editor.decision.stepError"
+msgstr "There was a problem with the {$stepName} step."
+
+msgid "editor.review.logResponse.for"
+msgstr "Log Response for"
+
+msgid "editor.review.logResponse"
+msgstr "Log Response"
+
+msgid "editor.review.logResponse.form.responseRequired"
+msgstr "A response must be selected"
+
+msgid "editor.review.logResponse.form.option.accepted"
+msgstr "Reviewer has accepted the invitation to review"
+
+msgid "editor.review.logResponse.form.option.declined"
+msgstr "Reviewer has declined the invitation to review"
+
+msgid "editor.review.logResponse.form.detail"
+msgstr "Record the response on behalf of the reviewer"
+
+msgid "editor.review.logResponse.form.subDetail"
+msgstr "If the reviewer contacts you through email or any other means, you can record their response for them"
+
+msgid "editor.review.download"
+msgstr "Download Review Form"
+
+msgid "editor.review.authorOnly"
+msgstr "Author-Only Sections Displayed"
+
+msgid "editor.review.allSections"
+msgstr "Editor Form Shows All Review Sections"
+
+msgid "editor.home"
+msgstr "Editor Home"
+
+msgid "editor.submissionsAndPublishing"
+msgstr "Submissions and Publishing"
+
+msgid "editor.submissionQueue"
+msgstr "Submission Queue"
+
+msgid "editor.submissionArchive"
+msgstr "Submission Archive"
+
+msgid "editor.publishing"
+msgstr "Publishing"
+
+msgid "editor.publishedIssues"
+msgstr "Published Issues"
+
+msgid "editor.allSections"
+msgstr "All Sections"
+
+msgid "editor.allEditors"
+msgstr "All Editors"
+
+msgid "editor.me"
+msgstr "Me"
+
+msgid "editor.publicIdentificationExists"
+msgstr "The public identifier '{$publicIdentifier}' already exists for another object (issue, article, galley or file). Please choose unique identifiers within your journal."
+
+msgid "editor.submissionArchive.noSubmissions"
+msgstr "No submissions in the archive."
+
+msgid "editor.submissionArchive.saveChanges"
+msgstr "Save changes to archived submissions? Submissions marked for deletion will be permanently deleted from the system."
+
+msgid "editor.submissionReview.confirmDecision"
+msgstr "Are you sure you wish to record this decision?"
+
+msgid "editor.submissionReview.emailWillArchive"
+msgstr "This submission will be archived after the Notify Author email is either sent or its Skip Email button is pressed."
+
+msgid "editor.submissionReview.cannotSendToCopyediting"
+msgstr "Before sending a submission to Copyediting, use Notify Author link to inform author of decision and select the version to be sent."
+
+msgid "editor.notifyUsers"
+msgstr "Notify Users"
+
+msgid "editor.notifyUsers.allReaders"
+msgstr "All readers ({$count} users)"
+
+msgid "editor.notifyUsers.allAuthors"
+msgstr "All published authors ({$count} users)"
+
+msgid "editor.notifyUsers.allIndividualSubscribers"
+msgstr "All individual subscribers ({$count} users)"
+
+msgid "editor.notifyUsers.allInstitutionalSubscribers"
+msgstr "All institutional subscribers ({$count} users)"
+
+msgid "editor.notifyUsers.inProgress"
+msgstr "Notifying users..."
+
+msgid "editor.usersNotified"
+msgstr "Users Notified"
+
+msgid "editor.notifyUsers.allUsers"
+msgstr "Send this message to all users associated with this journal ({$count} users)"
+
+msgid "editor.notifyUsers.interestedUsers"
+msgstr "Send this message to the users associated with this journal who have indicated that they wish to receive updates ({$count} users)"
+
+msgid "editor.notifyUsers.includeToc"
+msgstr "Include the table of contents from this issue:"
+
+msgid "editor.editorAdministration"
+msgstr "Editor Administration"
+
+msgid "editor.issues.createIssue"
+msgstr "Create Issue"
+
+msgid "editor.issues.editIssue"
+msgstr "Issue Management: {$issueIdentification}"
+
+msgid "editor.issues.currentIssue"
+msgstr "Current Issue"
+
+msgid "editor.issues.numArticles"
+msgstr "Items"
+
+msgid "editor.issues.noArticles"
+msgstr "No items are currently scheduled for this issue."
+
+msgid "editor.issues.confirmDelete"
+msgstr "Are you sure you want to permanently delete this issue?"
+
+msgid "editor.issues.published"
+msgstr "Published"
+
+msgid "editor.issues.unpublished"
+msgstr "Unpublished"
+
+msgid "editor.issues.datePublished"
+msgstr "Date Published"
+
+msgid "editor.issues.datePublished.notPublished.description"
+msgstr "If left empty, the date will be set automatically when the issue is published."
+
+msgid "editor.issues.datePublished.invalid"
+msgstr "Date Published is not valid. The date must be in the format YYYY-MM-DD."
+
+msgid "editor.issues.datePublished.requiredWhenPublished"
+msgstr "Date Published is required when the issue is published."
+
+msgid "editor.issues.volumeRequired"
+msgstr "Volume is required and must be a positive, numeric value."
+
+msgid "editor.issues.numberRequired"
+msgstr "Number is required."
+
+msgid "editor.issues.yearRequired"
+msgstr "Year is required and must be a positive, numeric value."
+
+msgid "editor.issues.titleRequired"
+msgstr "Title is required for the issue."
+
+msgid "editor.issues.issueIdentificationRequired"
+msgstr "Issue identification is required. Please select at least one of the issue identification options."
+
+msgid "editor.issues.issueIdentification"
+msgstr "Issue identification"
+
+msgid "editor.issues.publicIssueIdentifier"
+msgstr "Public issue identifier"
+
+msgid "editor.issues.description"
+msgstr "Description"
+
+msgid "editor.issues.accessStatus"
+msgstr "Access status"
+
+msgid "editor.issues.accessDate"
+msgstr "Open access date"
+
+msgid "editor.issues.enableOpenAccessDate"
+msgstr "Enable delayed open access"
+
+msgid "editor.issues.coverPage"
+msgstr "Cover image"
+
+msgid "editor.issues.coverPageInstructions"
+msgstr "(Allowed formats: .gif, .jpg, or .png)"
+
+msgid "editor.issues.uploaded"
+msgstr "Uploaded"
+
+msgid "editor.issues.remove"
+msgstr "Remove"
+
+msgid "editor.issues.proofed"
+msgstr "Proofed"
+
+msgid "editor.issues.removeCoverPage"
+msgstr "Remove cover page image?"
+
+msgid "editor.issues.removeCoverImageOnDifferentContextNowAllowed"
+msgstr "The cover image you requested to delete matches an issue for a different journal. Please ensure you are working with the correct journal, you are using the correct issue ID, and try again."
+
+msgid "editor.issues.removeCoverImageFileNameMismatch"
+msgstr "The cover image you requested to delete did not match the cover image for this issue. Please reload the page and try again."
+
+msgid "editor.issues.removeCoverImageFileNotFound"
+msgstr "The cover image you requested to delete could not be found. It may have already been deleted. Try reloading the page."
+
+msgid "editor.issues.invalidCoverImageFormat"
+msgstr "Invalid cover page format. Accepted formats are .gif, .jpg, or .png."
+
+msgid "editor.issues.styleFile"
+msgstr "Stylesheet"
+
+msgid "editor.issues.invalidStyleFormat"
+msgstr "Invalid stylesheet format. Ensure that the submitted file is a valid CSS. (Note that stylesheets with comments at the beginning may be rejected.)"
+
+msgid "editor.issues.removeStyleFile"
+msgstr "Remove stylesheet?"
+
+msgid "editor.issues.coverPageCaption"
+msgstr "Cover caption"
+
+msgid "editor.issues.showCoverPage"
+msgstr "Create a cover for this issue with the following elements."
+
+msgid "editor.issues.coverPageDisplay"
+msgstr "Display"
+
+msgid "editor.issues.openAccess"
+msgstr "Open access"
+
+msgid "editor.issues.subscription"
+msgstr "Subscription"
+
+msgid "editor.issues.identification"
+msgstr "Identification"
+
+msgid "editor.issues.access"
+msgstr "Access"
+
+msgid "editor.issues.cover"
+msgstr "Cover"
+
+msgid "editor.issues.confirmIssueDelete"
+msgstr "All articles will be returned to the editing queue and all associated files will be permanently removed.  Are you sure you want to remove this issue?"
+
+msgid "editor.issues.resetIssueOrder"
+msgstr "This journal uses custom issue ordering. <a href=\"{$url}\" class=\"action\">Reset to defaults</a>"
+
+msgid "editor.issues.resetSectionOrder"
+msgstr "This issue uses custom section ordering. <a href=\"{$url}\" class=\"action\">Reset to defaults</a>"
+
+msgid "editor.issues.issueData"
+msgstr "Issue Data"
+
+msgid "editor.issues.saveChanges"
+msgstr "Save changes to table of contents?"
+
+msgid "editor.issues.default"
+msgstr "Default"
+
+msgid "editor.issues.order"
+msgstr "Order"
+
+msgid "editor.issues.publicId"
+msgstr "Public Id"
+
+msgid "editor.issues.publishIssue"
+msgstr "Publish Issue"
+
+msgid "editor.issues.unpublishIssue"
+msgstr "Unpublish Issue"
+
+msgid "editor.issues.previewIssue"
+msgstr "Preview Issue"
+
+msgid "editor.issues.preview"
+msgstr "Preview"
+
+msgid "editor.issues.confirmPublish"
+msgstr "Are you sure you want to publish the new issue?"
+
+msgid "editor.issues.confirmUnpublish"
+msgstr "Are you sure you want to unpublish this published issue?"
+
+msgid "editor.issues.confirmSetCurrentIssue"
+msgstr "Are you sure you want to set this issue as current?"
+
+msgid "editor.issues.publicArticleIdExists"
+msgstr "Unable to save public id for article:"
+
+msgid "editor.issues.noLiveIssues"
+msgstr "No Live Issues"
+
+msgid "editor.issues.open"
+msgstr "Open"
+
+msgid "editor.issues.pages"
+msgstr "Pages"
+
+msgid "editor.issues.galleys"
+msgstr "Issue Galleys"
+
+msgid "editor.issues.galley"
+msgstr "Issue Galley"
+
+msgid "editor.issues.viewingGalley"
+msgstr "Viewing Issue Galley"
+
+msgid "editor.issues.issueGalleysDescription"
+msgstr "Publish galleys with entire issue contents."
+
+msgid "editor.issues.noneIssueGalleys"
+msgstr "No issue galleys have been published."
+
+msgid "editor.issues.galleyLabelRequired"
+msgstr "An issue galley label is required."
+
+msgid "editor.issues.galleyLocaleRequired"
+msgstr "An issue galley locale is required."
+
+msgid "editor.issues.galleyPublicIdentificationExists"
+msgstr "Public issue galley identification already exists."
+
+msgid "editor.issues.backToIssueGalleys"
+msgstr "Back to issue galleys"
+
+msgid "editor.issues.confirmDeleteGalley"
+msgstr "Are you sure you want to delete this issue galley?"
+
+msgid "editor.issues.identifiers"
+msgstr "Identifiers"
+
+msgid "editor.navigation.futureIssues"
+msgstr "Future Issues"
+
+msgid "grid.action.addGalley"
+msgstr "Add galley"
+
+msgid "grid.action.publish"
+msgstr "Publish Issue"
+
+msgid "grid.action.addIssue"
+msgstr "Create Issue"
+
+msgid "grid.action.viewIssue"
+msgstr "View"
+
+msgid "grid.action.previewIssue"
+msgstr "Preview"
+
+msgid "grid.action.addIssueGalley"
+msgstr "Create Issue Galley"
+
+msgid "grid.action.setCurrentIssue"
+msgstr "Set Current Issue"
+
+msgid "editor.navigation.issueArchive"
+msgstr "Back Issues"
+
+msgid "editor.article.designateReviewVersion"
+msgstr "Designate the original file as the Review Version"
+
+msgid "editor.article.decision"
+msgstr "Decision"
+
+msgid "editor.submissions.showBy"
+msgstr "Show By"
+
+msgid "editor.submissions.submitMMDD"
+msgstr "Submit MM-DD"
+
+msgid "editor.submissions.activeAssignments"
+msgstr "Active Assignments"
+
+msgid "editor.submissions.invite"
+msgstr "Invite"
+
+msgid "editor.submissions.accept"
+msgstr "Accept"
+
+msgid "editor.submissions.noSubmissions"
+msgstr "No Submissions"
+
+msgid "editor.submissions.lastAssigned"
+msgstr "Latest"
+
+msgid "editor.submissions.averageTime"
+msgstr "Weeks"
+
+msgid "editor.submissions.lastCompleted"
+msgstr "Last Complete"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Assigned To Editor"
+
+msgid "issues.submissions.issueIds"
+msgstr "Assigned to Issue"
+
+msgid "editor.submissions.inSection"
+msgstr "In Section"
+
+msgid "editor.article.showPublicationVersion"
+msgstr "Show Scheduled Publication"
+
+msgid "editor.article.publishVersion"
+msgstr "Publish Version"
+
+msgid "editor.article.viewMetadata"
+msgstr "View Version Metadata"
+
+msgid "editor.article.editMetadata"
+msgstr "Edit Version Metadata"
+
+msgid "editor.article.scheduleForPublication"
+msgstr "Schedule for publication in"
+
+msgid "editor.article.scheduleForPublication.toBeAssigned"
+msgstr "To Be Assigned"
+
+msgid "editor.article.payment.publicationFeeNotPaid"
+msgstr "Publication Fee not paid. To schedule item for publication notify author to pay fee or waive fee."
+
+msgid "editor.article.payment.requestPayment"
+msgstr "Request Payment"
+
+msgid "editor.article.removeCoverImageFileNotFound"
+msgstr "The cover image you requested to delete could not be found. It may have already been deleted. Try reloading the page."
+
+msgid "grid.action.removeArticle"
+msgstr "Remove Article From Issue"
+
+msgid "grid.action.addReviewerRecommendation"
+msgstr "Add Recommendation"
+
+msgid "grid.action.editReviewerRecommendation"
+msgstr "Edit Recommendation"
+
+msgid "grid.action.deleteReviewerRecommendation"
+msgstr "Delete Recommendation"
+
+msgid "editor.article.remove"
+msgstr "Remove"
+
+msgid "editor.article.remove.confirm"
+msgstr "Are you sure you wish to remove this article from the issue? The article will be available for scheduling in another issue."
+
+msgid "editor.issues.invalidAccessDate"
+msgstr "Access date is not valid."
+
+msgid "editor.issues.editIssueGalley"
+msgstr "Edit Issue Galley"
+
+msgid "editor.submission.production.productionReadyFilesDescription"
+msgstr "The layout editor prepares these files for each galley and then uploads to the appropriate <span class=\"pkp_help_title\">Proofs</span> for proofreading."
+
+msgid "editor.submission.selectGalleyFiles"
+msgstr "Select Galley Files"
+
+msgid "editor.submission.editorial.finalDraftDescription"
+msgstr "Final draft files in this list are transformed by a Copyeditor into copyedited versions, uploaded below under <span class=\"pkp_help_title\">Copyediting</span>."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Any files that have already been uploaded to any submission stage can be added to the Proofreading listing by checking the Include checkbox below and clicking Search: all available files will be listed and can be chosen for inclusion."
+
+msgid "editor.publicIdentificationExistsForTheSameType"
+msgstr "The public identifier '{$publicIdentifier}' already exists for another object of the same type. Please choose unique identifiers for the objects of the same type within your journal."
+
+msgid "editor.article.coverImage"
+msgstr "Cover Image"
+
+msgid "editor.submission.workflowDecision.incomplete"
+msgstr "The submission has not been submitted yet."
+
+msgid "editor.submission.workflowDecision.declined"
+msgstr "The submission is declined. Revert this decision first."
+
+msgid "editor.submission.workflowDecision.notDeclined"
+msgstr "The submission is not declined."
+
+msgid "editor.submission.workflowDecision.published"
+msgstr "A version of the submission is published or scheduled for publication. Unpublish it first."
+
+msgid "editor.submission.workflowDecision.neverDone"
+msgstr "No version of the submission is published, or it has not been in the Done stage."
+
+msgid "editor.submission.workflowDecision.roundIsOver"
+msgstr "The submission is in another review round by now."
+
+msgid "editor.issues.alreadyPublished"
+msgstr "The issue is published already."
+
+msgid "editor.issues.notPublished"
+msgstr "The issue is not published."
+
+msgid "editor.issues.readersCannotBeNotified"
+msgstr "Readers cannot be told about the issue because the journal does not publish its content on this website."
+
+msgid "editor.issues.volumeOutOfRange"
+msgstr "Volume and year have to be numbers between 1 and 32767."
+
+msgid "editor.submission.workflowDecision.roundHasRevisions"
+msgstr "This review round cannot be cancelled, because the authors have already sent revisions in it."
+
+msgid "editor.issues.orderByDate"
+msgstr "Order by Date"
+
+msgid "editor.issues.issuePublished"
+msgstr "The issue has been published."
+
+msgid "editor.issues.shownParts"
+msgstr "Name of the Issue"
+
+msgid "editor.issues.shownParts.description"
+msgstr "What the issue is called by. What you choose here has to be filled in."
+
+msgid "editor.issues.accessDate.description"
+msgstr "From this day on, everybody can read the issue."
+
+msgid "editor.issues.publish.makeCurrent"
+msgstr "Show it as the current issue of the journal."
+
+msgid "editor.issues.publish.assignIdentifier"
+msgstr "Assign the {$title} {$value} to this issue"
+
+msgid "editor.issues.useJournalSectionOrder"
+msgstr "Use the Section Order of the Journal"

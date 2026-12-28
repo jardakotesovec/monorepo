@@ -1,0 +1,50 @@
+/* The text inside the rich-text editor. */
+html,
+body {
+	font-family: 'Noto Sans', 'Noto Kufi Arabic', Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	line-height: 24px;
+	background: #fff;
+	padding: 14px;
+	margin: 0;
+}
+
+p:first-child {
+	margin-top: 0;
+}
+
+/* A paragraph runs as its language does, whatever the direction of the interface. */
+.mce-content-body > :is(p, div, h1, h2, h3, h4, h5, h6) {
+	unicode-bidi: plaintext;
+}
+
+/* A placeholder, e.g. {$journalName}. See `noneditable_class` in FieldRichTextarea.vue. */
+.pkpTag {
+	padding: 0.5em;
+	font-size: 10px;
+	font-weight: 700;
+	text-transform: uppercase;
+	color: #6b6b6b;
+}
+
+/* Buttons in the texts of emails. */
+.btn-cell {
+	padding: 10px 20px;
+	border-radius: 5px;
+	text-align: center;
+}
+
+.btn {
+	color: white;
+	text-decoration: none;
+	font-size: 16px;
+	display: inline-block;
+}
+
+.btn-accept {
+	background-color: #28a745;
+}
+
+.btn-decline {
+	background-color: #dc3545;
+}

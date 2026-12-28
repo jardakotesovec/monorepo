@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-04-12 09:04+0000\n"
+"Last-Translator: Murari P Tapaswi <tapaswimurari@gmail.com>\n"
+"Language-Team: Marathi <http://translate.pkp.sfu.ca/projects/pkp-lib/common/"
+"mr/>\n"
+"Language: mr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "account.accept"
+msgstr "स्वीकारा"
+
+msgid "account.delivery.email"
+msgstr "ई-मेल"
+
+msgid "account.delivery.none"
+msgstr "बंद"
+
+msgid "account.delivery.app"
+msgstr "सूचना"
+
+msgid "account.token.create"
+msgstr "API key (चिन्ह) निर्माण करा"

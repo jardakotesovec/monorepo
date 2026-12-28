@@ -1,0 +1,894 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+"Language-Team: English <http://translate.pkp.sfu.ca/projects/pkp-lib/emails/en/>\n"
+"Last-Translator: Jiří Dlouhý <jiri.dlouhy@czp.cuni.cz>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-09-04 12:25+0000\n"
+"POT-Creation-Date: 2019-12-02T16:03:29-08:00\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "emails.submissionAck.subject"
+msgstr "Thank you for your submission to {$contextName}"
+
+msgid "emails.submissionAck.body"
+msgstr "<p>Dear {$recipientName},</p><p>Thank you for your submission to {$contextName}. We have received your submission, \"{$submissionTitle}\", and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a></p><p>If you have been logged out, you can login again with the username {$recipientUsername}.</p><p>If you have any questions, please contact me from your <a href=\"{$authorSubmissionUrl}\">submission dashboard</a>.</p><p>Thank you for considering {$contextName} as a venue for your work.</p>{$contextSignature}"
+
+msgid "emails.submissionAck.description"
+msgstr "This email is automatically sent to an author when they submit their submission."
+
+msgid "emails.reviewAck.subject"
+msgstr "Thank you for your review"
+
+msgid "emails.reviewAck.body"
+msgstr ""
+"<p>Dear {$recipientName},</p>\n"
+"<p>Thank you for completing your review of the submission, \"{$submissionTitle}\", for {$contextName}. We appreciate your time and expertise in contributing to the quality of the work that we publish.</p>\n"
+"<p>It has been a pleasure to work with you as a reviewer for {$contextName}, and we hope to have the opportunity to work with you again in the future.</p>\n"
+"<p>Kind regards,</p>\n"
+"<p>{$signature}</p>"
+
+msgid "emails.decision.notifyReviewers.subject"
+msgstr "Thank you for your review"
+
+msgid "emails.decision.notifyReviewers.body"
+msgstr ""
+"<p>Dear {$recipientName},</p>\n"
+"<p>Thank you for completing your review of the submission, \"{$submissionTitle}\", for {$contextName}. We appreciate your time and expertise in contributing to the quality of the work that we publish. We have shared your comments with the authors, along with our other reviewers' comments and the editor's decision.</p>\n"
+"<p>Based on the feedback we received, we have notified the authors of the following:</p>\n"
+"<p>{$decisionDescription}</p>\n"
+"<p>Your recommendation was considered alongside the recommendations of other reviewers before coming to a decision. Occasionally the editor's decision may differ from the recommendation made by one or more reviewers. The editor considers many factors, and does not take these decisions lightly. We are grateful for our reviewers' expertise and suggestions.</p>\n"
+"<p>It has been a pleasure to work with you as a reviewer for {$contextName}, and we hope to have the opportunity to work with you again in the future.</p>\n"
+"<p>Kind regards,</p>\n"
+"<p>{$signature}</p>"
+
+msgid "emails.decision.notifyOtherAuthors.subject"
+msgstr "An update regarding your submission"
+
+msgid "emails.decision.notifyOtherAuthors.body"
+msgstr ""
+"<p>The following email was sent to {$submittingAuthorName} from {$contextName} regarding \"{$submissionTitle}\".</p>\n"
+"<p>You are receiving a copy of this notification because you are identified as an author of the submission. Any instructions in the message below are intended for the submitting author, {$submittingAuthorName}, and no action is required of you at this time.</p>\n"
+"\n"
+"{$messageToSubmittingAuthor}"
+
+msgid "emails.editorDecisionSendToExternal.subject"
+msgstr "Your submission has been sent for review"
+
+msgid "emails.editorDecisionSendToExternal.body"
+msgstr "<p>Dear {$recipientName},</p><p>I am pleased to inform you that an editor has reviewed your submission, \"{$submissionTitle}\", and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>{$reviewTypeDescription} You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p>{$signature}</p>"
+
+msgid "emails.editorDecisionSendToProduction.subject"
+msgstr "Next steps for publishing your submission"
+
+msgid "emails.editorDecisionSendToProduction.body"
+msgstr "<p>Dear {$recipientName},</p><p>I am writing from {$contextName} to let you know that the editing of your submission, \"{$submissionTitle}\", is complete. Your submission will now advance to the production stage, where the final galleys will be prepared for publication. We will contact you if we need any further assistance.</p><p>If you have any questions, please contact me from your <a href=\"{$authorSubmissionUrl}\">submission dashboard</a>.</p><p>Kind regards,</p>{$signature}"
+
+msgid "emails.editorDecisionRevisions.subject"
+msgstr "Your submission has been reviewed and we encourage you to submit revisions"
+
+msgid "emails.editorDecisionRevisions.body"
+msgstr "<p>Dear {$recipientName},</p><p>Your submission \"{$submissionTitle}\" has been reviewed and we would like to encourage you to submit revisions that address the reviewers' comments. An editor will review these revisions and if they address the concerns adequately, your submission may be accepted for publication.</p><p>The reviewers' comments are included at the bottom of this email. We invite you to review the comments and provide a response to the reviewers’ feedback.</p><p>You may include clarifications, address concerns, or indicate any planned revisions. Your response will help inform the editorial decision-making process.</p><p>You can access the reviews and submit your response below</p><br/><a href=\"{$reviewRoundAuthorResponseUrl}\" style=\"display:inline-block;padding:10px 16px;background-color:#2f6fa3;color:#ffffff;text-decoration:none;font-size:14px;font-weight:600;border-radius:4px;\">Submit Author Response</a><br/><p>When you have completed your revisions, you can upload revised documents at your <a href=\"{$authorSubmissionUrl}\">submission dashboard</a>. If you have been logged out, you can login again with the username {$recipientUsername}.</p><p>If you have any questions, please contact me from your <a href=\"{$authorSubmissionUrl}\">submission dashboard</a>.</p><p>We look forward to receiving your revised submission.</p><p>Kind regards,</p>{$signature}<hr><p>The following comments were received from reviewers.</p>{$allReviewerComments}"
+
+msgid "emails.editorDecisionResubmit.subject"
+msgstr "Your submission has been reviewed - please revise and resubmit"
+
+msgid "emails.editorDecisionResubmit.body"
+msgstr "<p>Dear {$recipientName},</p><p>After reviewing your submission, \"{$submissionTitle}\", the reviewers have recommended that your submission cannot be accepted for publication in its current form. However, we would like to encourage you to submit a revised version that addresses the reviewers' comments. Your revisions will be reviewed by an editor and may be sent out for another round of peer review.</p><p>Please note that resubmitting your work does not guarantee that it will be accepted.</p><p>The reviewers' comments are included at the bottom of this email. Please respond to each point and identify what changes you have made. If you find any of the reviewer's comments inappropriate, please explain your perspective. If you have questions about the recommendations in your review, please include these in your response.</p><p>When you have completed your revisions, you can upload revised documents along with your response to the reviewers' comments <a href=\"{$authorSubmissionUrl}\">at your submission dashboard</a>. If you have been logged out, you can login again with the username {$recipientUsername}.</p><p>If you have any questions, please contact me from your <a href=\"{$authorSubmissionUrl}\">submission dashboard</a>.</p><p>We look forward to receiving your revised submission.</p><p>Kind regards,</p>{$signature}<hr><p>The following comments were received from reviewers.</p>{$allReviewerComments}"
+
+msgid "emails.editorDecisionDecline.subject"
+msgstr "Your submission has been declined"
+
+msgid "emails.editorDecisionDecline.body"
+msgstr "<p>Dear {$recipientName},</p><p>While we appreciate receiving your submission, we are unable to accept \"{$submissionTitle}\" for publication on the basis of the comments from reviewers.</p><p>The reviewers' comments are included at the bottom of this email.</p><p>Thank you for submitting to {$contextName}. Although it is disappointing to have a submission declined, I hope you find the reviewers' comments to be constructive and helpful.</p><p>You are now free to submit the work elsewhere if you choose to do so.</p><p>Kind regards,</p>{$signature}<hr><p>The following comments were received from reviewers.</p>{$allReviewerComments}"
+
+msgid "emails.editorRecommendation.subject"
+msgstr "Editor Recommendation"
+
+msgid "emails.editorRecommendation.body"
+msgstr "<p>Dear {$recipientName},</p><p>After considering the reviewers' feedback, I would like to make the following recommendation regarding the submission \"{$submissionTitle}\".</p><p>My recommendation is: {$recommendation}.</p><p>Please visit the submission's <a href=\"{$submissionUrl}\">editorial workflow</a> to act on this recommendation.</p><p>Please feel free to contact me with any questions.</p><p>Kind regards,</p><p>{$senderName}</p>"
+
+msgid "emails.copyeditRequest.subject"
+msgstr "Submission {$submissionId} is ready to be copyedited for {$contextAcronym}"
+
+msgid "emails.copyeditRequest.body"
+msgstr "<p>Dear {$recipientName},</p><p>A new submission is ready to be copyedited:</p><p><a href=\"{$submissionUrl}\">{$submissionId} — \"{$submissionTitle}\"</a><br />{$contextName}</p><p>Please follow these steps to complete this task:</p><ol><li>Click on the link above.</li><li>Open any files available under Draft Files and edit the files. Use the Copyediting Discussions area if you need to contact the editor(s) or author(s).</li><li>Save the copyedited file(s) and upload them to the Copyedited panel.</li><li>Use the Copyediting Discussions to notify the editor(s) that all files have been prepared, and that the Production process may begin.</li></ol><p>If you are unable to undertake this work at this time or have any questions, please contact me. Thank you for your contribution to {$contextName}.</p><p>Kind regards,</p>{$signature}"
+
+msgid "emails.editorDecisionNewReviewRound.subject"
+msgstr "Your submission has been sent for another round of review"
+
+msgid "emails.editorDecisionNewReviewRound.body"
+msgstr ""
+"<p>Dear {$recipientName},</p>\n"
+"<p>Your revised submission, \"{$submissionTitle}\", has been sent for a new round of peer review. \n"
+"You will hear from us with feedback from the reviewers and information about the next steps.</p>\n"
+"<p>If you have any questions, please contact me from your <a href=\"{$authorSubmissionUrl}\">submission dashboard</a>.</p>\n"
+"<p>Kind regards,</p>\n"
+"<p>{$signature}</p>\n"
+""
+
+msgid "emails.editorDecisionRevertDecline.subject"
+msgstr "We have reversed the decision to decline your submission"
+
+msgid "emails.editorDecisionRevertDecline.body"
+msgstr ""
+"<p>Dear {$recipientName},</p>\n"
+"<p>The decision to decline your submission, \"{$submissionTitle}\", has been reversed. \n"
+"An editor will complete the round of review and you will be notified when a \n"
+"decision is made.</p>\n"
+"<p>Occasionally, a decision to decline a submission will be recorded accidentally in \n"
+"our system and must be reverted. I apologize for any confusion this may have caused.</p>\n"
+"<p>We will contact you if we need any further assistance.</p>\n"
+"<p>If you have any questions, please contact me from your <a href=\"{$authorSubmissionUrl}\">submission dashboard</a>.</p>\n"
+"<p>Kind regards,</p>\n"
+"<p>{$signature}</p>\n"
+""
+
+msgid "emails.editorDecisionRevertInitialDecline.subject"
+msgstr "We have reversed the decision to decline your submission"
+
+msgid "emails.editorDecisionRevertInitialDecline.body"
+msgstr ""
+"<p>Dear {$recipientName},</p>\n"
+"<p>The decision to decline your submission, \"{$submissionTitle}\", has been reversed. \n"
+"An editor will look further at your submission before deciding whether to decline \n"
+"the submission or send it for review.</p>\n"
+"<p>Occasionally, a decision to decline a submission will be recorded accidentally in \n"
+"our system and must be reverted. I apologize for any confusion this may have caused.</p>\n"
+"<p>We will contact you if we need any further assistance.</p>\n"
+"<p>If you have any questions, please contact me from your <a href=\"{$authorSubmissionUrl}\">submission dashboard</a>.</p>\n"
+"<p>Kind regards,</p>\n"
+"<p>{$signature}</p>\n"
+""
+
+msgid "emails.editorDecisionInitialDecline.subject"
+msgstr "Your submission has been declined"
+
+msgid "emails.editorDecisionInitialDecline.body"
+msgstr "<p>Dear {$recipientName},</p><p>I’m sorry to inform you that, after reviewing your submission, \"{$submissionTitle}\", the editor has found that it does not meet our requirements for publication in {$contextName}.</p><p>I wish you success if you consider submitting your work elsewhere.</p><p>Kind regards,</p>{$signature}"
+
+msgid "emails.editorialReminder.subject"
+msgstr "Outstanding editorial tasks for {$contextName}"
+
+msgid "emails.editorialReminder.body"
+msgstr "<p>Dear {$recipientName},</p><p>You are currently assigned to {$numberOfSubmissions} submissions in <a href=\"{$contextUrl}\">{$contextName}</a>. The following submissions are <b>waiting for your response</b>.</p>{$outstandingTasks}<p>View all of your assignments in your <a href=\"{$submissionsUrl}\">submission dashboard</a>.</p><p>If you have any questions about your assignments, please contact {$contactName} at {$contactEmail}.</p>"
+
+msgid "discussion.notification.description"
+msgstr "This email is sent when a user creates a new discussion or replies to an existing discussion"
+
+msgid "emails.editorDecisionBackFromProduction.subject"
+msgstr "Your submission has been moved to copyediting"
+
+msgid "emails.editorDecisionBackFromProduction.body"
+msgstr "<p>Dear {$recipientName},</p><p>Your submission, \"{$submissionTitle}\", has been moved to the copyediting stage, where it will undergo further copyediting and formatting to prepare it for publication.</p><p>Occasionally, a submission is sent to the production stage before it is ready for the final galleys to be prepared for publication. Your submission is still forthcoming. I apologize for any confusion.</p><p>If you have any questions, please contact me from your <a href=\"{$authorSubmissionUrl}\">submission dashboard</a>.</p><p>We will contact you if we need any further assistance.</p><p>Kind regards,</p><p>{$signature}</p>"
+
+msgid "emails.editorDecisionBackFromCopyediting.subject"
+msgstr "Your submission has been moved to review"
+
+msgid "emails.editorDecisionBackFromCopyediting.body"
+msgstr "<p>Dear {$recipientName},</p><p>Your submission, \"{$submissionTitle}\", has been moved to the review stage. It will undergo further review before it can be accepted for publication.</p><p>Occasionally, a decision to accept a submission will be recorded accidentally in our system and we must send it back to review. I apologize for any confusion this has caused. We will work to complete any further review quickly so that you have a final decision as soon as possible.</p><p>We will contact you if we need any further assistance.</p><p>If you have any questions, please contact me from your <a href=\"{$authorSubmissionUrl}\">submission dashboard</a>.</p><p>Kind regards,</p><p>{$signature}</p>"
+
+msgid "emails.editorDecisionBackToSubmission.subject"
+msgstr "Your submission has been moved back to the submission stage"
+
+msgid "emails.editorDecisionBackToSubmission.body"
+msgstr "<p>Dear {$recipientName},</p><p>Your submission, \"{$submissionTitle}\", has been moved back to the submission stage. The editors will look at it again before it can be accepted for publication.</p><p>Occasionally, a decision to accept a submission will be recorded accidentally in our system and we must send it back. I apologize for any confusion this has caused. We will work quickly so that you have a final decision as soon as possible.</p><p>We will contact you if we need any further assistance.</p><p>If you have any questions, please contact me from your <a href=\"{$authorSubmissionUrl}\">submission dashboard</a>.</p><p>Kind regards,</p><p>{$signature}</p>"
+
+msgid "emails.editorDecisionCancelReviewRound.subject"
+msgstr "A review round for your submission has been cancelled"
+
+msgid "emails.editorDecisionCancelReviewRound.body"
+msgstr "<p>Dear {$recipientName},</p><p>We recently opened a new review round for your submission, \"{$submissionTitle}\". We are closing this review round now.</p><p>Occasionally, a decision to open a round of review will be recorded accidentally in our system and we must cancel this review round. I apologize for any confusion this may have caused.</p><p>We will contact you if we need any further assistance.</p><p>If you have any questions, please contact me from your <a href=\"{$authorSubmissionUrl}\">submission dashboard</a>.</p><p>Kind regards,</p><p>{$signature}</p>"
+
+msgid "emails.reviewResendRequest.subject"
+msgstr "Requesting your review again for {$contextName}"
+
+msgid "emails.reviewResendRequest.body"
+msgstr "<p>Dear {$recipientName},</p><p>Recently, you declined our request to review a submission, \"{$submissionTitle}\", for {$contextName}. I'm writing to see if you are able to conduct the review after all.</p><p>We would be grateful if you're able to perform this review, but we understand if that is not possible at this time. Either way, please <a href=\"{$reviewAssignmentUrl}\">accept or decline the request</a> by {$responseDueDate}, so that we can find an alternate reviewer.</p><p>If you have any questions, please contact me.</p><p>Kind regards,</p>{$signature}"
+
+msgid "emails.footer.unsubscribe"
+msgstr "<br><br>—<br><a href=\"{$unsubscribeUrl}\">Unsubscribe</a> from emails sent by <a href=\"{$contextUrl}\">{$contextName}</a>."
+
+msgid "emails.footer.unsubscribe.discussion"
+msgstr "<br><br>—<br>Reply to this comment at <a href=\"{$submissionUrl}\">#{$submissionId} {$authorsShort}</a> or <a href=\"{$unsubscribeUrl}\">unsubscribe</a> from emails sent by <a href=\"{$contextUrl}\">{$contextName}</a>."
+
+msgid "emails.footer.unsubscribe.automated"
+msgstr "<br><br>—<br>This is an automated message from <a href=\"{$contextUrl}\">{$contextName}</a>. You can <a href=\"{$unsubscribeUrl}\">unsubscribe</a> from this email at any time."
+
+msgid "emailTemplate.variable.unsubscribe"
+msgstr "The link to unsubscribe from this email."
+
+msgid "emails.discussion.subject"
+msgstr "A message regarding {$contextName}"
+
+msgid "emails.discussion.body"
+msgstr "Please enter your message."
+
+msgid "emails.versionCreated.subject"
+msgstr "A new version was created for \"{$submissionTitle}\""
+
+msgid "emails.versionCreated.body"
+msgstr "<p>Dear {$recipientName}, </p><p>This is an automated message to inform you that a new version of your submission, \"{$submissionTitle}\", was created. You can view this version from your submission dashboard at the following link:</p><p><a href=\"{$submissionUrl}\">\"{$submissionTitle}\"</a></p><hr><p>This is an automatic email sent from <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"
+
+msgid "emails.reviewComplete.subject"
+msgstr "Review complete: {$reviewerName} recommends {$reviewRecommendation} for #{$submissionId} {$authorsShort} — \"{$submissionTitle}\""
+
+msgid "emails.reviewComplete.body"
+msgstr "<p>Dear {$recipientName},</p><p>{$reviewerName} completed the following review:</p><p><a href=\"{$submissionUrl}\">#{$submissionId} {$authorsShort} — \"{$submissionTitle}\"</a><br /><b>Recommendation:</b> {$reviewRecommendation}<br /><b>Type:</b> {$reviewMethod}</p><p>Login to <a href=\"{$submissionUrl}\">view all files and comments</a> provided by this reviewer.</p>"
+
+msgid "emails.reviewEdit.subject"
+msgstr "Your review assignment has been changed for {$contextName}"
+
+msgid "emails.reviewEdit.body"
+msgstr "<p>Dear {$recipientName},</p><p>An editor has made changes to your review assignment for {$contextName}. Please review the details below and let us know if you have any questions.</p><p><a href=\"{$reviewAssignmentUrl}\">\"{$submissionTitle}\"</a><br /><b>Type:</b> {$reviewMethod}<br /><b>Accept or Decline By:</b> {$responseDueDate}<br /><b>Submit Review By:</b> {$reviewDueDate}</p><p>You can login to <a href=\"{$reviewAssignmentUrl}\">complete this review</a> at any time.</p>"
+
+msgid "emails.reviewConfirm.subject"
+msgstr "Review accepted: {$reviewerName} accepted review assignment for #{$submissionId} {$authorsShort} — \"{$submissionTitle}\""
+
+msgid "emails.reviewConfirm.body"
+msgstr "<p>Dear {$recipientName},</p><p>{$reviewerName} has accepted the following review:</p><p><a href=\"{$submissionUrl}\">#{$submissionId} {$authorsShort} — \"{$submissionTitle}\"</a><br /><b>Type:</b> {$reviewMethod}</p><p><b>Review Due:</b> {$reviewDueDate}</p><p>Login to <a href=\"{$submissionUrl}\">view all reviewer assignments</a> for this submission.</p><br><br>—<br>This is an automated message from <a href=\"{$contextUrl}\">{$contextName}</a>."
+
+msgid "emails.submissionSavedForLater.subject"
+msgstr "Resume your submission to {$contextName}"
+
+msgid "emails.submissionSavedForLater.body"
+msgstr "<p>Dear {$recipientName},</p><p>Your submission details have been saved in our system, but it has not yet been submitted for consideration. You can return to complete your submission at any time by following the link below.</p><p><a href=\"{$submissionWizardUrl}\">{$authorsShort} — \"{$submissionTitle}\"</a></p><hr><p>This is an automated email from <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "A new submission needs an editor to be assigned: \"{$submissionTitle}\""
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>Dear {$recipientName},</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href=\"{$submissionUrl}\">\"{$submissionTitle}\"</a><br />{$authors}</p><p><b>Abstract</b></p>{$submissionAbstract}<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"
+
+msgid "emails.submissionAckNotUser.description"
+msgstr "This email is automatically sent to authors named on a new submission who are not the submitting author."
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Submission confirmation"
+
+msgid "emails.submissionAckNotAuthor.body"
+msgstr "<p>Dear {$recipientName},</p><p>You have been named as a co-author on a submission to {$contextName}. The submitter, {$submitterName}, provided the following details:</p><p>\"{$submissionTitle}\"<br>{$authorsWithAffiliation}</p><p>If any of these details are incorrect, or you do not wish to be named on this submission, please contact me.</p><p>Thank you for considering {$contextName} as a venue for your work.</p><p>Kind regards,</p>{$contextSignature}"
+
+msgid "emails.changeProfileEmailInvitationNotify.subject"
+msgstr "Confirm account contact email change request"
+
+msgid "emails.changeProfileEmailInvitationNotify.description"
+msgstr "This email is sent to users who request a change to their email address."
+
+msgid "emails.changeProfileEmailInvitationNotify.body"
+msgstr "<p>Dear {$recipientName},</p><p>You are receiving this email because someone has requested a change of your email to {$newEmail}.</p><p>If you have made this request please <a href=\"{$acceptInvitationUrl}\">confirm</a> the email change.</p><p>You can always <a href=\"{$declineInvitationUrl}\">reject</a> this email change.</p><p>Please feel free to contact me with any questions about the submission or the review process.</p><p>Kind regards,</p>{$siteContactName}"
+
+msgid "emails.changeEmailNotice.subject"
+msgstr "The email address of your account is to be changed"
+
+msgid "emails.changeEmailNotice.body"
+msgstr "<p>Dear {$recipientName},</p><p>Someone has requested to change the email address of your account to {$newEmail}.</p><p>If this was you, there is nothing to do here: we have sent a link to the new address to confirm the change.</p><p>If it was not you, please <a href=\"{$declineInvitationUrl}\">reject</a> the change and choose a new password.</p><p>Kind regards,</p>{$siteContactName}"
+
+msgid "emails.orcidCollectAuthorId.subject"
+msgstr "Submission ORCID"
+
+msgid "emails.orcidCollectAuthorId.body"
+msgstr ""
+"Dear {$recipientName},<br/>\n"
+"<br/>\n"
+"You have been listed as an author on a manuscript submission \"{$submissionTitle}\" to {$contextName}.<br/>\n"
+"To confirm your authorship, please add your ORCID id to this submission by visiting the link provided below.<br/>\n"
+"<br/>\n"
+"<a href=\"{$authorOrcidUrl}\"><img id=\"orcid-id-logo\" src=\"https://info.orcid.org/wp-content/uploads/2020/12/ORCIDiD_icon16x16.png\" width='16' height='16' alt=\"ORCID iD icon\" style=\"display: block; margin: 0 .5em 0 0; padding: 0; float: left;\"/>Register or connect your ORCID iD</a><br/>\n"
+"<br/>\n"
+"<br>\n"
+"<a href=\"{$orcidAboutUrl}\">More information about ORCID at {$contextName}</a><br/>\n"
+"<br/>\n"
+"If you have any questions, please contact me.<br/>\n"
+"<br/>\n"
+"{$contextSignature}<br/>\n"
+""
+
+msgid "emails.orcidCollectAuthorId.description"
+msgstr "This email is sent to collect the ORCID id's from authors."
+
+msgid "emails.orcidRequestAuthorAuthorization.subject"
+msgstr "Requesting ORCID record access"
+
+msgid "emails.orcidRequestAuthorAuthorization.body"
+msgstr ""
+"Dear {$recipientName},<br>\n"
+"<br>\n"
+"You have been listed as an author on the manuscript submission \"{$submissionTitle}\" to {$contextName}.\n"
+"<br>\n"
+"<br>\n"
+"Please allow us to add your ORCID id to this submission and also to add the submission to your ORCID profile on publication.<br>\n"
+"Visit the link to the official ORCID website, login with your profile and authorize the access by following the instructions.<br>\n"
+"<br>\n"
+"<a href=\"{$authorOrcidUrl}\" style=\"display: inline-flex; align-items: center; background-color: white; text-align: center; padding: 10px 20px; text-decoration: none; border-radius: 5px; border: 2px solid #d7d4d4;\"><img id=\"orcid-id-logo\" src=\"https://info.orcid.org/wp-content/uploads/2020/12/ORCIDiD_icon16x16.png\" width='16' height='16' alt=\"ORCID iD icon\" style=\"display: block; margin: 0 .5em 0 0; padding: 0; float: left;\"/>Register or Connect your ORCID iD</a><br/>\n"
+"<br>\n"
+"<br>\n"
+"Click here to verify your account with ORCID: <a href=\"{$authorOrcidUrl}\">{$authorOrcidUrl}.</a>\n"
+"<br>\n"
+"<br>\n"
+"<a href=\"{$orcidAboutUrl}\">More about ORCID at {$contextName}</a><br/>\n"
+"<br>\n"
+"<br>\n"
+"If you have any questions, please contact me.<br>\n"
+"<br>\n"
+"{$contextSignature}<br>\n"
+""
+
+msgid "emails.orcidRequestAuthorAuthorization.description"
+msgstr "This email is sent to request ORCID record access from authors."
+
+msgid "emails.orcidRequestUpdateScope.description"
+msgstr "This email is sent to request member API OAuth scope for ORCID."
+
+msgid "emails.orcidRequestUpdateScope.subject"
+msgstr "Requesting updated ORCID record access"
+
+msgid "emails.orcidRequestUpdateScope.body"
+msgstr ""
+"Dear {$recipientName},<br>\n"
+"<br>\n"
+"You are listed as a contributor (author or reviewer) on the manuscript submission \"{$submissionTitle}\" to {$contextName}.\n"
+"<br>\n"
+"<br>\n"
+"You have previously authorized {$contextName} to list your ORCID id on the site, and we require updated permissions to add your contribution to your ORCID profile.<br>\n"
+"Visit the link to the official ORCID website, login with your profile and authorize the access by following the instructions.<br>\n"
+"<br>\n"
+"<a href=\"{$authorOrcidUrl}\" style=\"display: inline-flex; align-items: center; background-color: white; text-align: center; padding: 10px 20px; text-decoration: none; border-radius: 5px; border: 2px solid #d7d4d4;\"><img id=\"orcid-id-logo\" src=\"https://info.orcid.org/wp-content/uploads/2020/12/ORCIDiD_icon16x16.png\" width='16' height='16' alt=\"ORCID iD icon\" style=\"display: block; margin: 0 .5em 0 0; padding: 0; float: left;\"/>Register or Connect your ORCID iD</a><br/>\n"
+"<br>\n"
+"<br>\n"
+"Click here to update your account with ORCID: <a href=\"{$authorOrcidUrl}\">{$authorOrcidUrl}.</a>\n"
+"<br>\n"
+"<br>\n"
+"<a href=\"{$orcidAboutUrl}\">More about ORCID at {$contextName}</a><br/>\n"
+"<br>\n"
+"<br>\n"
+"If you have any questions, please contact me.<br>\n"
+"<br>\n"
+"{$contextSignature}<br>\n"
+""
+
+msgid "emailTemplate.variable.authorOrcidUrl"
+msgstr "ORCID OAuth authorization link"
+
+msgid "emailTemplate.variable.orcidAboutUrl"
+msgstr "URL to the page about ORCID"
+
+#, fuzzy
+msgid "orcid.orcidRequestAuthorAuthorization.name"
+msgstr "ORCID Record Access Request"
+
+msgid "orcid.orcidRequestUpdateScope.name"
+msgstr "ORCID Record Access Update Request"
+
+#, fuzzy
+msgid "orcid.orcidCollectAuthorId.name"
+msgstr "ORCID iD Request"
+
+msgid "mailable.userRoleAssignmentInvitationNotify.name"
+msgstr "User Invited to Role Notification"
+
+msgid "mailable.userRoleAssignmentInvitationNotify.description"
+msgstr "This email is sent to users that are invited to obtain certain roles"
+
+msgid "emails.userRoleAssignmentInvitationNotify.subject"
+msgstr "You are invited to new roles"
+
+msgid "emails.userRoleAssignmentInvitationNotify.body"
+msgstr "<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role</h2>    </div>    <div class='email-content'>        <p>Dear {$recipientName},</p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at {$contextName}</p>        <p>At {$contextName}, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.</p>        <div>{$existingRoles}</div>        <div>{$rolesAdded}</div>        <p>On accepting the invite, you will be redirected to {$contextName}.</p>        <p>Feel free to contact me with any questions about the process.</p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation</a></td></tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation</a></td></tr>        </table>        <p>Kind regards,</p>        <p>{$contextName}</p>    </div></div>"
+
+msgid "emails.userRoleAssignmentInvitationNotify.userGroupSection"
+msgstr "<div class='section'>    <div class='section-number'>{$sectionNumber}.</div>    <div class='section-content'>        <h2>{$sectionName}</h2>        <p>Starting from {$dateStart}</p>        <p>{$sectionEndingDate}</p>        <p>{$sectionMastheadAppear}</p>    </div></div>"
+
+msgid "mailable.userRoleEndNotify.name"
+msgstr "User Role Ended Notification"
+
+msgid "mailable.userRoleEndNotify.description"
+msgstr "The email notification sent to a user when they are removed from a role."
+
+msgid "emails.userRoleEndNotify.subject"
+msgstr "You have been removed from a role"
+
+msgid "emails.userRoleEndNotify.body"
+msgstr "<div class='email-container'>    <div class='email-header'>        <h2>Removed from a Role</h2>    </div>    <div class='email-content'>        <p>Dear {$recipientName},</p>        <p>Thank you very much for your participation in the role of {$roleRemoved} at {$contextName}.</p>        <p>This is a notice to let you know that you have been removed from the following role at {$contextName}: <b>{$roleRemoved}</b>.</p>        <p>Your account with {$contextName} is still active and any other roles you previously held are still active.</p>        <p>Feel free to contact me with any questions about the process.</p>        <p>Kind regards,</p>        <p>{$contextName}</p>    </div></div>"
+
+msgid "emailTemplate.variable.userRoleEnd.roleRemoved"
+msgstr "This is the name of the user role that has been removed"
+
+msgid "mailable.userRoleMastheadUpdateNotify.name"
+msgstr "User Role Masthead Visibility Update Notification"
+
+msgid "mailable.userRoleMastheadUpdateNotify.description"
+msgstr "The email notification sent to a user when their masthead visibility is updated for a role."
+
+msgid "emails.userRoleMastheadUpdateNotify.subject"
+msgstr "Your journal masthead visibility has been updated"
+
+msgid "emails.userRoleMastheadUpdateNotify.body"
+msgstr "<div class='email-container'>    <div class='email-header'>        <h2>Updated role masthead visibility</h2>    </div>    <div class='email-content'>        <p>Dear {$recipientName},</p>        <p>Your journal masthead visibility for the role {$roleNameAndDates} in {$contextName} has been updated.</p>        <p>New setting: {$appearOnMasthead}</p>        <p>If you have questions about this change, please contact the journal manager.</p>        <p>Kind regards,</p>        <p>{$contextName}</p>    </div></div>"
+
+msgid "emailTemplate.variable.userRoleMastheadUpdateNotify.roleNameAndDates"
+msgstr "This is the name, start and end date of the user role the masthead visibility has been updated for"
+
+msgid "emailTemplate.variable.userRoleMastheadUpdateNotify.roleNameAndDates.value"
+msgstr "{$roleName} ({$startDate} &ndash; {$endDate})"
+
+msgid "emailTemplate.variable.userRoleMastheadUpdateNotify.roleNameAndDates.startDate"
+msgstr "{$roleName} (since {$startDate})"
+
+msgid "emailTemplate.variable.userRoleMastheadUpdateNotify.roleNameAndDates.endDate"
+msgstr "{$roleName} (until {$endDate})"
+
+msgid "emailTemplate.variable.userRoleMastheadUpdateNotify.appearOnMasthead"
+msgstr "Message if the user appears on the masthead for the role."
+
+msgid "emails.userRoleAssignmentInvitationNotify.userGroupSectionEndingDate"
+msgstr "Ending at {$dateEnd}"
+
+msgid "emails.userRoleAssignmentInvitationNotify.userGroupSectionWillNotAppear"
+msgstr "Your name will not appear in the masthead of {$contextName} with the role {$sectionName}."
+
+msgid "emails.userRoleAssignmentInvitationNotify.userGroupSectionWillAppear"
+msgstr "Your name will appear in the masthead of {$contextName} with the role {$sectionName}."
+
+msgid "emails.userRoleAssignmentInvitationNotify.newlyAssignedRoles"
+msgstr "<p><h2>Newly assigned roles</h2></p>"
+
+msgid "emails.userRoleAssignmentInvitationNotify.alreadyAssignedRoles"
+msgstr "<p><h2>Already assigned roles</h2></p>"
+
+msgid "emailTemplate.variable.invitation.recipientName"
+msgstr "This is the name of the invitation recipient"
+
+msgid "emailTemplate.variable.invitation.inviterName"
+msgstr "This is the name of the sender of the invitation"
+
+msgid "emailTemplate.variable.invitation.inviterRole"
+msgstr "This is the role of the sender of the invitation"
+
+msgid "emailTemplate.variable.invitation.rolesAdded"
+msgstr "This section describes the roles that will be added to the user upon the invitation acceptance"
+
+msgid "emailTemplate.variable.invitation.existingRoles"
+msgstr "This section describes the roles that the user already has."
+
+msgid "emailTemplate.variable.invitation.acceptUrl"
+msgstr "This is the accept invitation URL"
+
+msgid "emailTemplate.variable.invitation.declineUrl"
+msgstr "This is the decline invitation URL"
+
+msgid "emails.modifyEmailSharedWithUser"
+msgstr "Modify email shared with the user"
+
+msgid "emails.reviewRound.requestAuthorResponse.subject"
+msgstr "Request For Author Response To Reviewer Feedback"
+
+msgid "emails.reviewRound.requestAuthorResponse.body"
+msgstr "<p>Hello {$recipientName},</p><p>The peer reviews for your submission titled \"{$submissionTitle}\" have now been completed. We invite you to review the comments and provide a response to the reviewers' feedback.</p><p>You can access the reviews and submit your response below.</p><p>If you have any questions, feel free to reach out.</p><br/> <br/><a href=\"{$reviewRoundAuthorResponseUrl}\" style=\"display:inline-block;padding:10px 16px;background-color:#2f6fa3;color:#ffffff;text-decoration:none;font-size:14px;font-weight:600;border-radius:4px;\">Submit Author Response</a><hr><p>The following comments were received from reviewers.</p>{$allReviewerComments}<hr><p>Kind regards,</p>{$signature}"
+
+msgid "mailable.authorPublicationPublished.subject"
+msgstr "Publication Published"
+
+msgid "mailable.authorPublicationPublished.body"
+msgstr "<p>Dear {$recipientName},</p><p>Your publication, {$publicationTitle}, to {$contextName}, has been published.</p><p>To view your publication, please visit <a href=\"{$publicationPublishedUrl}\">{$publicationPublishedUrl}</a>.</p>"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Password Reset Confirmation"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr ""
+"We have received a request to reset your password for the {$siteTitle} web site.<br />\n"
+"<br />\n"
+"If you did not make this request, please ignore this email and your password will not be changed. If you wish to reset your password, click on the below URL.<br />\n"
+"<br />\n"
+"Reset my password: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n"
+"<br />\n"
+"{$siteContactName}"
+
+msgid "emails.userRegister.subject"
+msgstr "Journal Registration"
+
+msgid "emails.userRegister.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"You have now been registered as a user with {$contextName}. This email has your username and a link to choose a password, which are needed for all work with this journal through its website. At any point, you can ask to be removed from the journal's list of users by contacting me.<br />\n"
+"<br />\n"
+"Username: {$recipientUsername}<br />\n"
+"Password: {$password}<br />\n"
+"<br />\n"
+"Thank you,<br />\n"
+"{$signature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Validate Your Account"
+
+msgid "emails.userValidateContext.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"You have created an account with {$contextName}, but before you can start using it, you need to validate your email account. To do this, simply follow the link below:<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"Thank you,<br />\n"
+"{$contextSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Validate Your Account"
+
+msgid "emails.userValidateSite.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"You have created an account with {$siteTitle}, but before you can start using it, you need to validate your email account. To do this, simply follow the link below:<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"Thank you,<br />\n"
+"{$siteSignature}"
+
+msgid "emails.reviewerRegister.subject"
+msgstr "Registration as Reviewer with {$contextName}"
+
+msgid "emails.reviewerRegister.body"
+msgstr "<p>Dear {$recipientName},</p><p>In light of your expertise, we have registered your name in the reviewer database for {$contextName}. This does not entail any form of commitment on your part, but simply enables us to approach you with a submission to possibly review. On being invited to review, you will have an opportunity to see the title and abstract of the paper in question, and you'll always be in a position to accept or decline the invitation. You can also ask at any point to have your name removed from this reviewer list.</p><p>You have a username and choose a password with the link below, which are used in all interactions with the journal through its website. You may wish, for example, to update your profile, including your reviewing interests.</p><p>Username: {$recipientUsername}<br />Password: {$password}</p><p>Thank you,</p>{$signature}"
+
+msgid "emails.issuePublishNotify.subject"
+msgstr "Just published: {$issueIdentification} of {$contextName}"
+
+msgid "emails.issuePublishNotify.body"
+msgstr "<p>Dear {$recipientName},</p><p>We are pleased to announce the publication of <a href=\"{$issueUrl}\">{$issueIdentification}</a> of {$contextName}. We invite you to read and share this work with your scholarly community.</p><p>Many thanks to our authors, reviewers, and editors for their valuable contributions, and to our readers for your continued interest.</p><div>{$issueToc}</div><p>Thank you,</p>{$signature}"
+
+msgid "emails.editorAssign.subject"
+msgstr "You have been assigned as an editor on a submission to {$contextName}"
+
+msgid "emails.editorAssign.body"
+msgstr "<p>Dear {$recipientName},</p><p>The following submission has been assigned to you to see through the editorial process.</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$authors}</p><p><b>Abstract</b></p>{$submissionAbstract}<p>If you find the submission to be relevant for {$contextName}, please forward the submission to the review stage by selecting \"Send for Review\" and then assign reviewers by clicking \"Add Reviewer\".</p><p>If the submission is not appropriate for this journal, please decline the submission.</p><p>Thank you in advance.</p><p>Kind regards,</p>{$contextSignature}"
+
+msgid "emails.editorAssignReview.body"
+msgstr "<p>Dear {$recipientName},</p><p>The following submission has been assigned to you to see through the peer review process.</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$authors}</p><p><b>Abstract</b></p>{$submissionAbstract}<p>Please login to <a href=\"{$submissionUrl}\">view the submission</a> and assign qualified reviewers. You can assign a reviewer by clicking \"Add Reviewer\".</p><p>Thank you in advance.</p><p>Kind regards,</p>{$signature}"
+
+msgid "emails.editorAssignProduction.body"
+msgstr "<p>Dear {$recipientName},</p><p>The following submission has been assigned to you to see through the production stage.</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$authors}</p><p><b>Abstract</b></p>{$submissionAbstract}<p>Please login to <a href=\"{$submissionUrl}\">view the submission</a>. Once production-ready files are available, upload them under the <strong>Publication > Galleys</strong> section. Then schedule the work for publication by clicking the <strong>Schedule for Publication</strong> button.</p><p>Thank you in advance.</p><p>Kind regards,</p>{$signature}"
+
+msgid "emails.reviewRequest.subject"
+msgstr "Invitation to review"
+
+msgid "emails.reviewRequest.body"
+msgstr "<p>Dear {$recipientName},</p><p>I believe that you would serve as an excellent reviewer for a submission to {$contextName}. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p><p>If you are able to review this submission, your review is due by {$reviewDueDate}. You can view the submission, upload review files, and submit your review by logging into the journal site and following the steps at the link below.</p><p><a href=\"{$reviewAssignmentUrl}\">{$submissionTitle}</a></p><p><b>Abstract</b></p>{$submissionAbstract}<p>Please <a href=\"{$reviewAssignmentUrl}\">accept or decline</a> the review by <b>{$responseDueDate}</b>.</p><p>You may contact me with any questions about the submission or the review process.</p><p>Thank you for considering this request. Your help is much appreciated.</p><p>Kind regards,</p>{$signature}"
+
+msgid "emails.reviewResponseOverdueAuto.subject"
+msgstr "Will you be able to review this for us?"
+
+msgid "emails.reviewResponseOverdueAuto.body"
+msgstr "<p>Dear {$recipientName},</p><p>This email is an automated reminder from {$contextName} in regards to our request for your review of the submission, \"{$submissionTitle}.\"</p><p>You are receiving this email because we have not yet received a confirmation from you indicating whether or not you are able to undertake the review of this submission.</p><p>Please let us know whether or not you are able to undertake this review by using our submission management software to accept or decline this request.</p><p>If you are able to review this submission, your review is due by {$reviewDueDate}. You can follow the review steps to view the submission, upload review files, and submit your review comments.</p><p><a href=\"{$reviewAssignmentUrl}\">{$submissionTitle}</a></p><p><b>Abstract</b></p>{$submissionAbstract}<p>Please feel free to contact me with any questions about the submission or the review process.</p><p>Thank you for considering this request. Your help is much appreciated.</p><p>Kind regards,</p>{$contextSignature}"
+
+msgid "emails.reviewRequestSubsequent.subject"
+msgstr "Request to review a revised submission"
+
+msgid "emails.reviewRequestSubsequent.body"
+msgstr "<p>Dear {$recipientName},</p><p>Thank you for your review of <a href=\"{$reviewAssignmentUrl}\">{$submissionTitle}</a>. The authors have considered the reviewers' feedback and have now submitted a revised version of their work. I'm writing to ask if you would conduct a second round of peer review for this submission.</p><p>If you are able to review this submission, your review is due by {$reviewDueDate}. You can <a href=\"{$reviewAssignmentUrl}\">follow the review steps</a> to view the submission, upload review files, and submit your review comments.</p><p><a href=\"{$reviewAssignmentUrl}\">{$submissionTitle}</a></p><p><b>Abstract</b></p>{$submissionAbstract}<p>Please <a href=\"{$reviewAssignmentUrl}\">accept or decline</a> the review by <b>{$responseDueDate}</b>.</p><p>Please feel free to contact me with any questions about the submission or the review process.</p><p>Thank you for considering this request. Your help is much appreciated.</p><p>Kind regards,</p>{$signature}"
+
+msgid "emails.reviewCancel.subject"
+msgstr "Your review for \"{$submissionTitle}\" has been cancelled"
+
+msgid "emails.reviewCancel.body"
+msgstr "<p>Dear {$recipientName},</p><p>Thank you for agreeing to review \"{$submissionTitle}\" for {$journalName}. We sincerely appreciate your willingness to contribute your time and expertise to our peer review process.</p><p>We are writing to let you know that your review is no longer required and your assignment has been cancelled. No further action is needed on your part.</p><p>We hope to have the opportunity to work with you in the future and thank you again for your support of {$journalName}.</p>{$signature}"
+
+msgid "emails.reviewerUnassign.subject"
+msgstr "Your reviewer assignment for \"{$submissionTitle}\" has been removed"
+
+msgid "emails.reviewerUnassign.body"
+msgstr "<p>Dear {$recipientName},</p><p>We are writing to let you know that you have been removed from the reviewer assignment for \"{$submissionTitle}\" in {$journalName}.</p><p>No further action is required from you. We apologise for any inconvenience this may have caused.</p><p>If you have any questions, please do not hesitate to contact us.</p>{$signature}"
+
+msgid "emails.reviewReinstate.subject"
+msgstr "Can you still review something for {$contextName}?"
+
+msgid "emails.reviewReinstate.body"
+msgstr "<p>Dear {$recipientName},</p><p>We recently cancelled our request for you to review a submission, {$submissionTitle}, for {$contextName}. We've reversed that decision and we hope that you are still able to conduct the review.</p><p>If you are able to assist with this submission's review, you can <a href=\"{$reviewAssignmentUrl}\">login to the journal</a> to view the submission, upload review files, and submit your review request.</p><p>If you have any questions, please contact me.</p><p>Kind regards,</p>{$signature}"
+
+msgid "emails.reviewDecline.subject"
+msgstr "Unable to Review"
+
+msgid "emails.reviewDecline.body"
+msgstr ""
+"Editors:<br />\n"
+"<br />\n"
+"I am afraid that at this time I am unable to review the submission, &quot;{$submissionTitle},&quot; for {$contextName}. Thank you for thinking of me, and another time feel free to call on me.<br />\n"
+"<br />\n"
+"{$senderName}"
+
+msgid "emails.reviewRemind.subject"
+msgstr "A reminder to please complete your review"
+
+msgid "emails.reviewRemind.body"
+msgstr "<p>Dear {$recipientName},</p><p>Just a gentle reminder of our request for your review of the submission, \"{$submissionTitle},\" for {$contextName}. We were expecting to have this review by {$reviewDueDate} and we would be pleased to receive it as soon as you are able to prepare it.</p><p>You can <a href=\"{$reviewAssignmentUrl}\">login to the journal</a> and follow the review steps to view the submission, upload review files, and submit your review comments.</p><p>If you need an extension of the deadline, please contact me. I look forward to hearing from you.</p><p>Thank you in advance and kind regards,</p>{$signature}"
+
+msgid "emails.reviewRemindAuto.subject"
+msgstr "A reminder to please complete your review"
+
+msgid "emails.reviewRemindAuto.body"
+msgstr "<p>Dear {$recipientName}:</p><p>This email is an automated reminder from {$contextName} in regards to our request for your review of the submission, \"{$submissionTitle}.\"</p><p>We were expecting to have this review by {$reviewDueDate} and we would be pleased to receive it as soon as you are able to prepare it.</p><p>Please <a href=\"{$reviewAssignmentUrl}\">login to the journal</a> and follow the review steps to view the submission, upload review files, and submit your review comments.</p><p>If you need an extension of the deadline, please contact me. I look forward to hearing from you.</p><p>Thank you in advance and kind regards,</p>{$contextSignature}"
+
+msgid "emails.editorDecisionAccept.subject"
+msgstr "Your submission has been accepted to {$contextName}"
+
+msgid "emails.editorDecisionAccept.body"
+msgstr "<p>Dear {$recipientName},</p><p>I am pleased to inform you that we have decided to accept your submission without further revision. After careful review, we found your submission, {$submissionTitle}, to meet or exceed our expectations. We are excited to publish your piece in {$contextName} and we thank you for choosing our journal as a venue for your work.</p><p>Your submission is now forthcoming in a future issue of {$contextName} and you are welcome to include it in your list of publications. We recognize the hard work that goes into every successful submission and we want to congratulate you on reaching this stage.</p><p>Your submission will now undergo copy editing and formatting to prepare it for publication.</p><p>You will shortly receive further instructions.</p><p>If you have any questions, please contact me from your <a href=\"{$authorSubmissionUrl}\">submission dashboard</a>.</p><p>Kind regards,</p>{$signature}"
+
+msgid "emails.editorDecisionSkipReview.subject"
+msgstr "Your submission has been sent for copyediting"
+
+msgid "emails.editorDecisionSkipReview.body"
+msgstr ""
+"<p>Dear {$recipientName},</p>\n"
+"<p>I am pleased to inform you that we have decided to accept your submission without peer review. We found your submission, {$submissionTitle}, to meet our expectations, and we do not require that work of this type undergo peer review. We are excited to publish your piece in {$contextName} and we thank you for choosing our journal as a venue for your work.</p>\n"
+"<p>Your submission is now forthcoming in a future issue of {$contextName} and you are welcome to include it in your list of publications. We recognize the hard work that goes into every successful submission and we want to congratulate you on your efforts.</p>\n"
+"<p>Your submission will now undergo copy editing and formatting to prepare it for publication. </p>\n"
+"<p>You will shortly receive further instructions.</p>\n"
+"<p>If you have any questions, please contact me from your <a href=\"{$authorSubmissionUrl}\">submission dashboard</a>.</p>\n"
+"<p>Kind regards,</p>\n"
+"<p>{$signature}</p>\n"
+""
+
+msgid "emails.layoutRequest.subject"
+msgstr "Submission {$submissionId} is ready for production at {$contextAcronym}"
+
+msgid "emails.layoutRequest.body"
+msgstr "<p>Dear {$recipientName},</p><p>A new submission is ready for layout editing:</p><p><a href=\"{$submissionUrl}\">{$submissionId} — {$submissionTitle}</a><br />{$contextName}</p><ol><li>Click on the Submission URL above.</li><li>Download the Production Ready files and use them to create the galleys according to the journal's standards.</li><li>Upload the galleys to the Publication section of the submission.</li><li>Use the  Production Discussions to notify the editor that the galleys are ready.</li></ol><p>If you are unable to undertake this work at this time or have any questions, please contact me. Thank you for your contribution to this journal.</p><p>Kind regards,</p>{$signature}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Galleys Complete"
+
+msgid "emails.layoutComplete.body"
+msgstr "<p>Dear {$recipientName},</p><p>Galleys have now been prepared for the following submission and are ready for final review.</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$contextName}</p><p>If you have any questions, please contact me.</p><p>Kind regards,</p><p>{$signature}</p>"
+
+msgid "emails.emailLink.subject"
+msgstr "Article of Possible Interest"
+
+msgid "emails.emailLink.body"
+msgstr "Thought you might be interested in seeing &quot;{$submissionTitle}&quot; by {$authors} published in Vol {$volume}, No {$number} ({$year}) of {$contextName} at &quot;{$submissionUrl}&quot;."
+
+msgid "emails.subscriptionNotify.subject"
+msgstr "Subscription Notification"
+
+msgid "emails.subscriptionNotify.body"
+msgstr ""
+"{$recipientName}:<br />\n"
+"<br />\n"
+"You have now been registered as a subscriber in our online journal management system for {$contextName}, with the following subscription:<br />\n"
+"<br />\n"
+"{$subscriptionType}<br />\n"
+"<br />\n"
+"To access content that is available only to subscribers, simply log in to the system with your username, &quot;{$recipientUsername}&quot;.<br />\n"
+"<br />\n"
+"Once you have logged in to the system you can change your profile details and password at any point.<br />\n"
+"<br />\n"
+"Please note that if you have an institutional subscription, there is no need for users at your institution to log in, since requests for subscription content will be automatically authenticated by the system.<br />\n"
+"<br />\n"
+"If you have any questions, please feel free to contact me.<br />\n"
+"<br />\n"
+"{$subscriptionSignature}"
+
+msgid "emails.openAccessNotify.subject"
+msgstr "Free to read: {$issueIdentification} of {$contextName} is now open access"
+
+msgid "emails.openAccessNotify.body"
+msgstr "<p>Dear {$recipientName},</p><p>We are pleased to inform you that <a href=\"{$issueUrl}\">{$issueIdentification}</a> of {$contextName} is now available under open access.  A subscription is no longer required to read this issue.</p><p>Thank you for your continuing interest in our work.</p>{$contextSignature}"
+
+msgid "emails.subscriptionBeforeExpiry.subject"
+msgstr "Notice of Subscription Expiry"
+
+msgid "emails.subscriptionBeforeExpiry.body"
+msgstr ""
+"{$recipientName}:<br />\n"
+"<br />\n"
+"Your {$contextName} subscription is about to expire.<br />\n"
+"<br />\n"
+"{$subscriptionType}<br />\n"
+"Expiry date: {$expiryDate}<br />\n"
+"<br />\n"
+"To ensure the continuity of your access to this journal, please go to the journal website and renew your subscription. You are able to log in to the system with your username, &quot;{$recipientUsername}&quot;.<br />\n"
+"<br />\n"
+"If you have any questions, please feel free to contact me.<br />\n"
+"<br />\n"
+"{$subscriptionSignature}"
+
+msgid "emails.subscriptionAfterExpiry.subject"
+msgstr "Subscription Expired"
+
+msgid "emails.subscriptionAfterExpiry.body"
+msgstr ""
+"{$recipientName}:<br />\n"
+"<br />\n"
+"Your {$contextName} subscription has expired.<br />\n"
+"<br />\n"
+"{$subscriptionType}<br />\n"
+"Expiry date: {$expiryDate}<br />\n"
+"<br />\n"
+"To renew your subscription, please go to the journal website. You are able to log in to the system with your username, &quot;{$recipientUsername}&quot;.<br />\n"
+"<br />\n"
+"If you have any questions, please feel free to contact me.<br />\n"
+"<br />\n"
+"{$subscriptionSignature}"
+
+msgid "emails.subscriptionAfterExpiryLast.subject"
+msgstr "Subscription Expired - Final Reminder"
+
+msgid "emails.subscriptionAfterExpiryLast.body"
+msgstr ""
+"{$recipientName}:<br />\n"
+"<br />\n"
+"Your {$contextName} subscription has expired.<br />\n"
+"Please note that this is the final reminder that will be emailed to you.<br />\n"
+"<br />\n"
+"{$subscriptionType}<br />\n"
+"Expiry date: {$expiryDate}<br />\n"
+"<br />\n"
+"To renew your subscription, please go to the journal website. You are able to log in to the system with your username, &quot;{$recipientUsername}&quot;.<br />\n"
+"<br />\n"
+"If you have any questions, please feel free to contact me.<br />\n"
+"<br />\n"
+"{$subscriptionSignature}"
+
+msgid "emails.subscriptionPurchaseIndl.subject"
+msgstr "Subscription Purchase: Individual"
+
+msgid "emails.subscriptionPurchaseIndl.body"
+msgstr ""
+"An individual subscription has been purchased online for {$contextName} with the following details.<br />\n"
+"<br />\n"
+"Subscription Type:<br />\n"
+"{$subscriptionType}<br />\n"
+"<br />\n"
+"User:<br />\n"
+"{$subscriberDetails}<br />\n"
+"<br />\n"
+"Membership Information (if provided):<br />\n"
+"{$membership}<br />\n"
+"<br />\n"
+"To view or edit this subscription, please use the following URL.<br />\n"
+"<br />\n"
+"Subscription URL: <a href=\"{$subscriptionUrl}\">{$subscriptionUrl}</a><br />\n"
+""
+
+msgid "emails.subscriptionPurchaseInstl.subject"
+msgstr "Subscription Purchase: Institutional"
+
+msgid "emails.subscriptionPurchaseInstl.body"
+msgstr ""
+"An institutional subscription has been purchased online for {$contextName} with the following details. To activate this subscription, please use the provided Subscription URL and set the subscription status to 'Active'.<br />\n"
+"<br />\n"
+"Subscription Type:<br />\n"
+"{$subscriptionType}<br />\n"
+"<br />\n"
+"Institution:<br />\n"
+"{$institutionName}<br />\n"
+"{$institutionMailingAddress}<br />\n"
+"<br />\n"
+"Domain (if provided):<br />\n"
+"{$domain}<br />\n"
+"<br />\n"
+"IP Ranges (if provided):<br />\n"
+"{$ipRanges}<br />\n"
+"<br />\n"
+"Contact Person:<br />\n"
+"{$subscriberDetails}<br />\n"
+"<br />\n"
+"Membership Information (if provided):<br />\n"
+"{$membership}<br />\n"
+"<br />\n"
+"To view or edit this subscription, please use the following URL.<br />\n"
+"<br />\n"
+"Subscription URL: <a href=\"{$subscriptionUrl}\">{$subscriptionUrl}</a><br />\n"
+""
+
+msgid "emails.subscriptionRenewIndl.subject"
+msgstr "Subscription Renewal: Individual"
+
+msgid "emails.subscriptionRenewIndl.body"
+msgstr ""
+"An individual subscription has been renewed online for {$contextName} with the following details.<br />\n"
+"<br />\n"
+"Subscription Type:<br />\n"
+"{$subscriptionType}<br />\n"
+"<br />\n"
+"User:<br />\n"
+"{$subscriberDetails}<br />\n"
+"<br />\n"
+"Membership Information (if provided):<br />\n"
+"{$membership}<br />\n"
+"<br />\n"
+"To view or edit this subscription, please use the following URL.<br />\n"
+"<br />\n"
+"Subscription URL: <a href=\"{$subscriptionUrl}\">{$subscriptionUrl}</a><br />\n"
+""
+
+msgid "emails.subscriptionRenewInstl.subject"
+msgstr "Subscription Renewal: Institutional"
+
+msgid "emails.subscriptionRenewInstl.body"
+msgstr ""
+"An institutional subscription has been renewed online for {$contextName} with the following details.<br />\n"
+"<br />\n"
+"Subscription Type:<br />\n"
+"{$subscriptionType}<br />\n"
+"<br />\n"
+"Institution:<br />\n"
+"{$institutionName}<br />\n"
+"{$institutionMailingAddress}<br />\n"
+"<br />\n"
+"Domain (if provided):<br />\n"
+"{$domain}<br />\n"
+"<br />\n"
+"IP Ranges (if provided):<br />\n"
+"{$ipRanges}<br />\n"
+"<br />\n"
+"Contact Person:<br />\n"
+"{$subscriberDetails}<br />\n"
+"<br />\n"
+"Membership Information (if provided):<br />\n"
+"{$membership}<br />\n"
+"<br />\n"
+"To view or edit this subscription, please use the following URL.<br />\n"
+"<br />\n"
+"Subscription URL: <a href=\"{$subscriptionUrl}\">{$subscriptionUrl}</a><br />\n"
+""
+
+msgid "emails.revisedVersionNotify.subject"
+msgstr "Revised Version Uploaded"
+
+msgid "emails.revisedVersionNotify.body"
+msgstr "<p>Dear {$recipientName},</p><p>The author has uploaded revisions for the submission, <b>{$authorsShort} — {$submissionTitle}</b>. </p><p>As an assigned editor, we ask that you login and <a href=\"{$submissionUrl}\">view the revisions</a> and make a decision to accept, decline or send the submission for further review.</p><br><br>—<br>This is an automated message from <a href=\"{$contextUrl}\">{$contextName}</a>."
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "Editorial activity for {$month}, {$year}"
+
+msgid "emails.statisticsReportNotification.body"
+msgstr ""
+"\n"
+"{$recipientName}, <br />\n"
+"<br />\n"
+"Your journal health report for {$month}, {$year} is now available. Your key stats for this month are below.<br />\n"
+"<ul>\n"
+"\t<li>New submissions this month: {$newSubmissions}</li>\n"
+"\t<li>Declined submissions this month: {$declinedSubmissions}</li>\n"
+"\t<li>Accepted submissions this month: {$acceptedSubmissions}</li>\n"
+"\t<li>Total submissions in the system: {$totalSubmissions}</li>\n"
+"</ul>\n"
+"Login to the journal to view more detailed <a href=\"{$editorialStatsLink}\">editorial trends</a> and <a href=\"{$publicationStatsLink}\">published article stats</a>. A full copy of this month's editorial trends is attached.<br />\n"
+"<br />\n"
+"Sincerely,<br />\n"
+"{$contextSignature}"
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.announcement.body"
+msgstr ""
+"<b>{$announcementTitle}</b><br />\n"
+"<br />\n"
+"{$announcementSummary}<br />\n"
+"<br />\n"
+"Visit our website to read the <a href=\"{$announcementUrl}\">full announcement</a>."
+
+msgid "emails.manualPaymentNotification.subject"
+msgstr "Manual Payment Notification"
+
+msgid "emails.manualPaymentNotification.body"
+msgstr "<p>A manual payment needs to be processed for the journal {$contextName} and the user &quot;{$senderUsername}&quot;.</p><p>The item being paid for is &quot;{$paymentName}&quot;.<br>The cost is {$paymentAmount} ({$paymentCurrencyCode}).</p>"
+
+msgid "emails.paymentRequestNotification.subject"
+msgstr "Payment Request Notification"
+
+msgid "emails.paymentRequestNotification.body"
+msgstr "<p>Dear {$recipientName},</p><p>Congratulations on the acceptance of your submission, {$submissionTitle}, to {$contextName}. Now that your submission has been accepted, we would like to request payment of the publication fee.</p><p>This fee covers the production costs of bringing your submission to publication. To make the payment, please visit <a href=\"{$queuedPaymentUrl}\">{$queuedPaymentUrl}</a>.</p><p>If you have any questions, please see our <a href=\"{$submissionGuidelinesUrl}\">Submission Guidelines</a></p>"
+
+msgid "emails.paymentRequestNotification.footer"
+msgstr "<br><br>—<br>This is an automated message from <a href=\"{$contextUrl}\">{$contextName}</a>."

@@ -1,0 +1,35 @@
+msgid ""
+msgstr ""
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.webfeed.displayName"
+msgstr "Verkkosyötelisäosa"
+
+msgid "plugins.generic.webfeed.blockTitle"
+msgstr "Uusimmat artikkelit"
+
+msgid "plugins.generic.webfeed.settings.all"
+msgstr "Näytä verkkosyötelinkit julkaisun kaikilla sivuilla."
+
+msgid "plugins.generic.webfeed.settings.homepageAndIssues"
+msgstr "Näytä verkkosyötelinkit vain etusivulla ja numeroiden sivuilla."
+
+msgid "plugins.generic.webfeed.settings.issue"
+msgstr "Näytä verkkosyötelinkit vain numeroiden sivuilla."
+
+msgid "plugins.generic.webfeed.settings.currentIssue"
+msgstr "Näytä kohteet uusimmassa julkaistussa numerossa."
+
+msgid "plugins.generic.webfeed.settings.recent"
+msgstr "Näytä kiinteä määrä viimeisimpiä kohteita."
+
+msgid "plugins.generic.webfeed.settings.recentArticles"
+msgstr "Näytettävien kohteiden määrä"
+
+msgid "plugins.generic.webfeed.settings.includeIdentifiers"
+msgstr ""
+"Sisällytä tunnisteet (ISBN, avainsanat, kategoriat jne.) syötteen "
+"yhteenvetoon?"

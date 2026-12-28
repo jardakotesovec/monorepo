@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<article xmlns="http://pkp.sfu.ca" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="en" date_submitted="2024-01-10" status="3" submission_progress="" current_publication_id="8" stage="production" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+  <id type="internal" advice="ignore">7</id>
+  <publication version="1" status="3" primary_contact_id="12" url_path="" seq="1" access_status="0" date_published="2024-04-02" section_ref="RES">
+    <id type="internal" advice="ignore">8</id>
+    <title locale="en">The Winter Moss</title>
+    <prefix locale="en">The</prefix>
+    <keywords locale="en">
+      <keyword><name>moss</name></keyword>
+    </keywords>
+    <authors>
+      <author primary_contact="true" include_in_browse="true" user_group_ref="Author" seq="0" id="12">
+        <givenname locale="en">Ada</givenname>
+        <familyname locale="en">Fern</familyname>
+        <rorAffiliation>
+          <ror>https://ror.org/05ek4tb53</ror>
+          <name locale="en">University of Vienna</name>
+        </rorAffiliation>
+        <affiliation>
+          <name locale="en">Garden</name>
+        </affiliation>
+        <country>CA</country>
+        <email>ada@example.org</email>
+      </author>
+    </authors>
+    <issue_identification>
+      <volume>13</volume>
+      <year>2024</year>
+    </issue_identification>
+    <pages>1</pages>
+  </publication>
+</article>

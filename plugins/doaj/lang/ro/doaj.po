@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.doaj.displayName"
+msgstr "Plugin export DOAJ"
+
+msgid "plugins.importexport.doaj.settings.form.apiKey"
+msgstr "Cheie API DOAJ"
+
+msgid "plugins.importexport.doaj.settings.form.automaticRegistration.description"
+msgstr ""
+"OJS va depune articole automat la DOAJ. Vă rugăm să rețineți că procesarea "
+"poate dura puțin timp după publicare (de exemplu, în funcție de configurația "
+"dvs. cronjob). Puteți verifica dacă există articole neînregistrate."
+
+msgid "plugins.importexport.doaj.register.error.mdsError"
+msgstr ""
+"Depunerea nu a avut succes! API-ul DOAJ a returnat o eroare: '{$param}'."
+
+msgid "plugins.importexport.doaj.export.contact"
+msgstr "Contactați DOAJ pentru includere"
+
+msgid "plugins.importexport.doaj.export.articles"
+msgstr "Export articole"

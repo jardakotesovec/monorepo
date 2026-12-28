@@ -1,0 +1,14 @@
+msgid ""
+msgstr ""
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.articles.displayName"
+msgstr "Artikuluen txostena"
+
+msgid "plugins.reports.articles.description"
+msgstr ""
+"Plugin honek artikuluen eta haien informazioaren zerrenda ematen du CSV "
+"txosten batean."

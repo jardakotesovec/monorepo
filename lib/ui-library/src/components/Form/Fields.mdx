@@ -1,0 +1,46 @@
+import {ArgTypes, Meta, Primary, Stories} from '@storybook/addon-docs/blocks';
+
+import * as FieldsStories from './Fields.stories.js';
+
+<Meta of={FieldsStories} />
+
+# Fields
+
+Every field of a form takes the props of `fieldProps` in `Form/useField.js`: name, label, description, tooltip, value, whether it is required, in which languages it is filled in, and when it shows. In a form you name them in `addFieldText()` and the other functions of [useForm](../?path=/docs/composables-useform--docs).
+
+<Primary />
+
+## A new field
+
+`useField` knows the value, the messages and the ids, and `FieldFrame` draws the label and what else stands around the input.
+
+```html
+<template>
+	<FieldFrame :field="field">
+		<input
+			:id="field.controlId"
+			v-model="field.currentValue"
+			class="pkpFormField__input"
+			:name="field.inputName"
+			:aria-describedby="field.describedBy"
+			:aria-invalid="field.isInvalid"
+		/>
+	</FieldFrame>
+</template>
+
+<script setup>
+	import FieldFrame from '@/components/Form/FieldFrame.vue';
+	import {fieldEmits, fieldProps, useField} from '@/components/Form/useField';
+
+	const props = defineProps(fieldProps);
+	const emit = defineEmits(fieldEmits);
+	const field = useField(props, emit);
+</script>
+```
+
+Add it to a form with `addField(name, {component: FieldExample, label: …})`.
+
+## Props
+
+<ArgTypes />
+<Stories />

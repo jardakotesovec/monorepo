@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.doaj.displayName"
+msgstr "Plugin exportu pro DOAJ"
+
+msgid "plugins.importexport.doaj.description"
+msgstr ""
+"Exportovat metadata článku do adresáře časopisů s otevřeným přístupem (DOAJ)."
+
+msgid "plugins.importexport.doaj.registrationIntro"
+msgstr ""
+"Chcete-li články registrovat v DOAJ přímo z OJS, zadejte svůj API klíč pro "
+"DOAJ. Bez API klíče můžete články sice exportovat ve formátu DOAJ XML, ale "
+"budete je muset do DOAJ odeslat sami."
+
+msgid "plugins.importexport.doaj.settings.form.apiKey"
+msgstr "DOAJ API klíč"
+
+msgid "plugins.importexport.doaj.settings.form.automaticRegistration.description"
+msgstr ""
+"OJS automaticky uloží články do DOAJ. Vezměte prosím na vědomí, že to může "
+"trvat krátkou dobu po zpracování publikace. Můžete si prohlédnout všechny "
+"nezaregistrované články."
+
+msgid "plugins.importexport.doaj.register.error.mdsError"
+msgstr ""
+"Uložení nebylo úspěšné! DOAJ API vrátilo následující chybu: '{$param}'."
+
+msgid "plugins.importexport.doaj.export.contact"
+msgstr "Kontaktujte DOAJ pro vložení"
+
+msgid "plugins.importexport.doaj.export.articles"
+msgstr "Exportovat články"

@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.webfeed.displayName"
+msgstr "Plugin Canal de Divulgação RSS"
+
+msgid "plugins.generic.webfeed.blockTitle"
+msgstr "Artigos mais recentes"
+
+msgid "plugins.generic.webfeed.settings.all"
+msgstr "Exibir canais em todas as páginas da revista."
+
+msgid "plugins.generic.webfeed.settings.homepageAndIssues"
+msgstr ""
+"Exibir links do feed web apenas na página inicial e nas páginas de edição."
+
+msgid "plugins.generic.webfeed.settings.issue"
+msgstr "Exibir canais somente nas páginas da edição."
+
+msgid "plugins.generic.webfeed.settings.currentIssue"
+msgstr "Exibir itens da edição atual."
+
+msgid "plugins.generic.webfeed.settings.recent"
+msgstr "Exibe um número fixo dos artigos mais recentes."
+
+msgid "plugins.generic.webfeed.settings.recentArticles"
+msgstr "Número de itens a exibir"
+
+msgid "plugins.generic.webfeed.settings.includeIdentifiers"
+msgstr ""
+"Incluir identificadores (ISBN, palavras-chave, categorias, etc.) no resumo "
+"do feed?"

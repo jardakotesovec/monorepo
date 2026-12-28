@@ -1,0 +1,14 @@
+msgid ""
+msgstr ""
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.articles.displayName"
+msgstr "Informe d'articles"
+
+msgid "plugins.reports.articles.description"
+msgstr ""
+"Aquest connector implementa un informe en format CSV que conté una llista "
+"d'articles i la informació relacionada."

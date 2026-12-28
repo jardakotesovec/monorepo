@@ -1,0 +1,1087 @@
+# Diego José Macêdo <diegojmacedo@gmail.com>, 2022, 2023, 2024, 2025.
+# Diego Abadan <diego@lepidus.com.br>, 2022.
+# Felipe Geremia Nievinski <fgnievinski@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pt_BR\n"
+"Language-Team: Portuguese (Brazil) <http://translate.pkp.sfu.ca/projects/pkp-lib/editor/pt_BR/>\n"
+"Last-Translator: Diego José Macêdo <diegojmacedo@gmail.com>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2025-05-21 06:36+0000\n"
+"POT-Creation-Date: 2019-09-30T11:54:13-07:00\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "editor.submissionArchive.confirmDelete"
+msgstr "Você tem certeza que deseja excluir esta submissão?"
+
+msgid "editor.activityLog"
+msgstr "Histórico de Atividades"
+
+msgid "editor.submissionLibrary"
+msgstr "Biblioteca da Submissão"
+
+msgid "editor.submission.workflowDecision.submission"
+msgstr "Decisão registrada"
+
+msgid "editor.submission.workflowDecision.submission.declined"
+msgstr "Submissão recusada."
+
+msgid "editor.submission.workflowDecision.submission.accepted"
+msgstr "Submissão aceita."
+
+msgid "editor.submission.workflowDecision.submission.published"
+msgstr "Submissão publicada."
+
+msgid "editor.submission.workflowDecision.submission.reviewRound"
+msgstr "Enviada para uma nova rodada de avaliações."
+
+msgid "editor.submission.workflowDecision.submission.production"
+msgstr "Enviado para editoração."
+
+msgid "editor.submission.workflowDecision.submission.underReview"
+msgstr "Submissão aceita para avaliação."
+
+msgid "editor.submission.workflowDecision.changeDecision"
+msgstr "Alterar decisão"
+
+msgid "editor.submission.workflowDecision.disallowedDecision"
+msgstr "Você não tem permissão para registrar esta decisão nesta submissão."
+
+msgid "editor.submission.workflowDecision.invalidEditor"
+msgstr "O editor não foi reconhecido e pode não ter permissão para registrar uma decisão sobre esta submissão."
+
+msgid "editor.submission.workflowDecision.invalidRecipients"
+msgstr "Você não pode enviar um e-mail para os seguintes destinatários: {$names}."
+
+msgid "editor.submission.workflowDecision.invalidReviewRound"
+msgstr "Não foi possível encontrar esta rodada de avaliação."
+
+msgid "editor.submission.workflowDecision.invalidReviewRoundStage"
+msgstr "Foi providenciada uma rodada de avaliação, mas essa decisão não é tomada durante uma fase de avaliação."
+
+msgid "editor.submission.workflowDecision.invalidReviewRoundSubmission"
+msgstr "Esta rodada de avaliação não faz parte desta submissão."
+
+msgid "editor.submission.workflowDecision.invalidStage"
+msgstr "A submissão não está no estágio apropriado do fluxo de trabalho para tomar essa decisão."
+
+msgid "editor.submission.workflowDecision.noUnassignedDecisions"
+msgstr "Você deve ser designado para esta submissão para registrar uma decisão editorial."
+
+msgid "editor.submission.workflowDecision.requiredReviewRound"
+msgstr "Um ID da rodada de avaliação deve ser fornecido para tomar essa decisão."
+
+msgid "editor.submission.workflowDecision.requiredDecidingEditor"
+msgstr "Uma recomendação não pode ser feita a menos que um editor seja designado para esta etapa que possa tomar uma decisão final."
+
+msgid "editor.submission.workflowDecision.submissionInvalid"
+msgstr "Não foi possível tomar uma decisão sobre esta submissão. O ID da submissão está ausente ou não corresponde à submissão solicitada."
+
+msgid "editor.submission.workflowDecision.typeInvalid"
+msgstr "Esta decisão não foi encontrada. Forneça um tipo de decisão reconhecido."
+
+msgid "editor.review.notInitiated"
+msgstr "A avaliação não foi iniciada."
+
+msgid "editor.submission.copyediting.personalMessageToUser"
+msgstr "Mensagem ao usuário"
+
+msgid "editor.submission.externalReviewDescription"
+msgstr "Selecione os arquivos abaixo a serem enviados a etapa de avaliação."
+
+msgid "editor.submission.fileAuditor.form.fileRequired"
+msgstr "Você deve selecionar ao menos um arquivo para designar o usuário."
+
+msgid "editor.submission.fileAuditor.form.messageRequired"
+msgstr "Você deve incluir uma mensagem pessoal."
+
+msgid "editor.submission.fileAuditor.skipEmail"
+msgstr "Não enviar mensagem para o Auditor"
+
+msgid "editor.submission.fileAuditor.form.userRequired"
+msgstr "Você deve selecionar um usuário para designar."
+
+msgid "editor.submission.uploadSelectFiles"
+msgstr "Enviar/Selecionar Arquivos"
+
+msgid "editor.submission.selectFiles"
+msgstr "Selecionar Arquivos"
+
+msgid "editor.submission.revisions"
+msgstr "Revisões"
+
+msgid "editor.submission.review.reviewersDescription"
+msgstr "Use <em>+Adicionar Avaliador</em> para convidar avaliadores para revisar os arquivos da submissão. O ícone do bloco de notas indica que uma avaliação foi submetida, que depois é marcada como <em>Reconhecida</em> após ser consultada. Quando avaliações estiverem fora do prazo, clique no ícone do envelope vermelho para notificar os avaliadores."
+
+msgid "editor.submission.addReviewer"
+msgstr "Adicionar Avaliador"
+
+msgid "editor.submission.findAndSelectReviewer"
+msgstr "Localizar um Avaliador"
+
+msgid "editor.submission.findAndSelectUser"
+msgstr "Localizar Usuário"
+
+msgid "editor.submission.fileList.includeAllStages"
+msgstr "Mostrar arquivos de todos os estágios do fluxo editorial."
+
+msgid "editor.submission.review.currentFiles"
+msgstr "Arquivos para avaliação na rodada {$round}"
+
+msgid "editor.submission.backToSearch"
+msgstr "Voltar a Busca"
+
+msgid "editor.review.createReviewer"
+msgstr "Criar Novo Avaliador"
+
+msgid "editor.review.enrollReviewer.short"
+msgstr "Designar Usuário Existente"
+
+msgid "editor.review.unassignReviewer"
+msgstr "Dispensar Avaliador"
+
+msgid "editor.review.cancelReviewer"
+msgstr "Cancelar Avaliador"
+
+msgid "editor.review.reinstateReviewer"
+msgstr "Restituir Avaliador"
+
+msgid "editor.review.resendRequestReviewer"
+msgstr "Reenviar Solicitação de Avaliação"
+
+msgid "editor.submissionReview.reviewType"
+msgstr "Tipo de avaliação"
+
+msgid "editor.submissionReview.sendEmail"
+msgstr "Enviar uma notificação por e-mail ao(s) autor(es): {$authorName}"
+
+msgid "editor.submissionReview.sendEmail.editors"
+msgstr "Enviar uma notificação por e-mail para o(s) editor(es): {$editorNames}"
+
+msgid "editor.submissionReview.skipEmail"
+msgstr "Não envie uma notificação por e-mail ao autor"
+
+msgid "editor.submissionReview.open"
+msgstr "Abrir"
+
+msgid "editor.submissionReview.anonymous"
+msgstr "Avaliador Anônimo/Autor Divulgado"
+
+msgid "editor.submissionReview.doubleAnonymous"
+msgstr "Avaliador Anônimo/Autor Anônimo"
+
+msgid "editor.submissionReview.restrictFiles"
+msgstr "Arquivos a serem avaliados"
+
+msgid "editor.submissionReview.restrictFiles.hide"
+msgstr "Fechar Seleção de Arquivos"
+
+msgid "editor.submissionReview.editReview"
+msgstr "Editar Avaliação"
+
+msgid "editor.review.anonymousReviewer"
+msgstr "Avaliador Anônimo"
+
+msgid "editor.review.personalMessageToReviewer"
+msgstr "Email para o avaliador"
+
+msgid "editor.review.importantDates"
+msgstr "Datas Importantes"
+
+msgid "editor.review.uploadRevision"
+msgstr "Envio da Avaliação"
+
+msgid "editor.review.newReviewRound"
+msgstr "Exigir Nova Rodada de Avaliação"
+
+msgid "editor.review.NotifyAuthorRevisions"
+msgstr "Solicitar ao autor modificações que não estarão sujeitas a uma nova rodada de avaliação por pares."
+
+msgid "editor.review.NotifyAuthorResubmit"
+msgstr "Solicitar modificações ao autor que estarão sujeitos a avaliação futura."
+
+msgid "editor.review.NotifyAuthorRevisions.recommendation"
+msgstr "As revisões não devem estar sujeitas a uma nova rodada de avaliação por pares."
+
+msgid "editor.review.NotifyAuthorResubmit.recommendation"
+msgstr "As revisões devem ser submetidas a uma nova rodada de avaliação por pares."
+
+msgid "editor.review.dateAccepted"
+msgstr "Data de Recebimento da Avaliação"
+
+msgid "editor.review.reviewsAdded"
+msgstr "Avaliações incluídas no corpo da mensagem."
+
+msgid "editor.review.noReviews"
+msgstr "Sem avaliações por pares para importar"
+
+msgid "editor.review.reminder"
+msgstr "Lembrete ao Avaliador"
+
+msgid "editor.review.thankReviewer"
+msgstr "Agradecer ao Avaliador"
+
+msgid "editor.review.reminderError"
+msgstr "Erro ao enviar lembrete ao avaliador"
+
+msgid "editor.review.thankReviewerError"
+msgstr "Erro ao enviar agradecimento ao avaliador"
+
+msgid "editor.review.skipEmail"
+msgstr "Não enviar e-mail ao avaliador."
+
+msgid "editor.review.sendReminder"
+msgstr "Enviar Lembrete"
+
+msgid "editor.review.readReview"
+msgstr "Ler Avaliação"
+
+msgid "editor.review.readNewReview"
+msgstr "Ler Nova Avaliação"
+
+msgid "editor.review.responseDue"
+msgstr "Prazo de resposta: {$date}"
+
+msgid "editor.review.requestSent"
+msgstr "Solicitação enviada"
+
+msgid "editor.review.requestAccepted"
+msgstr "Solicitação aceita"
+
+msgid "editor.review.requestDeclined"
+msgstr "Solicitação Recusada"
+
+msgid "editor.review.requestCancelled"
+msgstr "Solicitação Cancelada"
+
+msgid "editor.review.requestDeclined.tooltip"
+msgstr "O avaliador recusou esta solicitação de avaliação."
+
+msgid "editor.review.requestCancelled.tooltip"
+msgstr "O editor cancelou esta solicitação de avaliação."
+
+msgid "editor.review.revertDecision"
+msgstr "Reverter decisão"
+
+msgid "editor.review.reviewDue"
+msgstr "Prazo de avaliação: {$date}"
+
+msgid "editor.review.reviewDueDate"
+msgstr "Data limite para avaliação"
+
+msgid "editor.review.reviewCompleted"
+msgstr "Avaliação Completada"
+
+msgid "editor.review.reviewConfirmed"
+msgstr "Avaliação Confirmada"
+
+msgid "editor.review.reviewSubmitted"
+msgstr "Avaliação Enviada"
+
+msgid "editor.review.reviewerThanked"
+msgstr "Avaliador Recebeu Agradecimentos"
+
+msgid "editor.review.ReviewerResendRequest"
+msgstr "Solicitação Reenviada"
+
+msgid "editor.review.reviewerComments"
+msgstr "Comentários do Avaliador"
+
+msgid "editor.review.rateReviewer"
+msgstr "Classificação do avaliador"
+
+msgid "editor.review.rateReviewer.description"
+msgstr "Avalie a qualidade da avaliação fornecida. Esta avaliação não é compartilhada com o avaliador."
+
+msgid "editor.review.reviewerRating.none"
+msgstr "Sem avaliação"
+
+msgid "editor.review.mustSelect"
+msgstr "Você deve selecionar um avaliador"
+
+msgid "editor.review.errorAddingReviewer"
+msgstr "Houve um erro ao adicionar um avaliador. Por favor tente novamente."
+
+msgid "editor.review.errorDeletingReviewer"
+msgstr "Ocorreu um erro ao excluir o avaliador. Tente novamente."
+
+msgid "editor.review.errorReinstatingReviewer"
+msgstr "Houve um erro ao restituir o avaliador. Por favor tente novamente."
+
+msgid "editor.review.errorResendingReviewerRequest"
+msgstr "Ocorreu um erro ao solicitar que o(a) avaliador(a) reconsiderasse o convite para avaliação. Por favor, tente novamente."
+
+msgid "editor.review.userGroupSelect"
+msgstr "Inscrever usuário neste grupo de usuários avaliadores"
+
+msgid "editor.review.unconsiderReviewText"
+msgstr "Você gostaria de marcar esta avaliação como não considerada? O histórico de avaliação será preservado."
+
+msgid "editor.review.unconsiderReview"
+msgstr "Desconsiderar esta avaliação"
+
+#, fuzzy
+msgid "editor.review.readConfirmation"
+msgstr "Uma vez que a leitura da avaliação esteja completa, pressione \"Confirmar\" para sinalizar que o processo de avaliação pode prosseguir."
+
+msgid "editor.discussion.errorAnonymousParticipants"
+msgstr "Uma discussão não pode ser criada com os participantes selecionados por que isso impactaria o anonimato do processo de avaliação."
+
+msgid "editor.discussion.errorNotStageParticipant"
+msgstr "Um participante selecionado não está designado neste estágio."
+
+msgid "editor.submission.schedulePublication"
+msgstr "Agendar para Publicação"
+
+msgid "editor.submission.selectCopyedingFiles"
+msgstr "Arquivos da edição de texto"
+
+msgid "editor.submission.selectReviewer"
+msgstr "Selecionar avaliador"
+
+msgid "editor.submission.taskDueDate"
+msgstr "Data limite da tarefa"
+
+msgid "editor.submission.taskSchedule"
+msgstr "Cronograma de tarefas"
+
+msgid "editor.review.enrollReviewer"
+msgstr "Inscrever um usuário existente como avaliador"
+
+msgid "editor.submission.noAuditRequested"
+msgstr "Nenhuma auditoria requisitada para este arquivo"
+
+msgid "editor.submission.personalMessageToUser"
+msgstr "Email a ser enviado ao usuário"
+
+msgid "editor.submission.proof.reminder"
+msgstr "Lembrete de prova"
+
+msgid "editor.submission.editorial.approveCopyeditDescription"
+msgstr "O arquivo da edição de texto precisa ser aprovado antes de ser enviado para a etapa de editoração. Você deseja aprovar este arquivo?"
+
+msgid "editor.submission.editorial.disapproveCopyeditDescription"
+msgstr "Rejeitar este arquivo da edição de texto tornará o mesmo indisponível para envio à etapa de editoração. Você deseja rejeitar este arquivo?"
+
+msgid "editor.submission.addAuditor"
+msgstr "Designar auditor"
+
+msgid "editor.submission.copyedit.manageCopyeditFilesDescription"
+msgstr "Qualquer um dos arquivos que tenham sido carregados em qualquer etapa da submissão podem ser adicionados à listagem de Arquivos da Edição de Texto marcado-se a caixa de seleção Incluir abaixo e clicando-se em Busca: todos os arquivos disponíveis serão listados e podem ser selecionados para inclusão. Arquivos adicionais ainda não carregados para uma etapa podem ser adicionados à listagem clicando-se no link Enviar Arquivo."
+
+msgid "editor.review"
+msgstr "Avaliação"
+
+msgid "editor.review.reviewDetails"
+msgstr "Detalhes da avaliação"
+
+msgid "editor.review.noReviewFilesUploaded"
+msgstr "Sem arquivos enviados"
+
+msgid "editor.review.noReviewFilesUploaded.details"
+msgstr "Você não enviou nenhum arquivo da avaliação."
+
+msgid "editor.review.emailReviewer"
+msgstr "Email ao avaliador"
+
+msgid "editor.submission.production.productionReadyFiles"
+msgstr "Arquivos prontos para Editoração"
+
+msgid "editor.submission.newRound"
+msgstr "Nova Rodada de Avaliação"
+
+msgid "editor.submissionReview.recordDecision"
+msgstr "Gravar decisão editorial"
+
+msgid "editor.submissionReview.recordRecommendation"
+msgstr "Registrar Recomendação Editorial"
+
+msgid "editor.submissionReview.recordRecommendation.notifyEditors"
+msgstr "Notificar Editores"
+
+msgid "editor.submissionReview.recordRecommendation.skipEmail"
+msgstr "Não enviar e-mail aos editores."
+
+msgid "editor.submissionReview.recordRecommendation.createDiscussion"
+msgstr "Criar uma discussão de avaliação para esta recomendação."
+
+msgid "editor.submissionReview.recordRecommendation.skipDiscussion"
+msgstr "Não criar uma discussão de avaliação."
+
+msgid "editor.submission.newRoundDescription"
+msgstr "Você está prestes a criar uma nova rodada de avaliação para esta submissão. Os arquivos que não foram usados em outras rodadas de avaliação estão listados abaixo."
+
+msgid "editor.submission.createNewRound"
+msgstr "Criar nova rodada de avaliação"
+
+msgid "editor.article.reviewForms"
+msgstr "Formulários de Avaliação"
+
+msgid "editor.article.selectReviewForm"
+msgstr "Selecionar Formulário de Avaliação"
+
+msgid "editor.article.confirmChangeReviewForm"
+msgstr "Atenção: Alterar o formulário de avaliação afetará as respostas dadas pelos avaliadores por meio deste formulário. Deseja continuar?"
+
+msgid "editor.submission.noReviewerFilesSelected"
+msgstr "Nenhum arquivo selecionado"
+
+msgid "editor.submission.noReviewerFilesSelected.details"
+msgstr "Você ainda não selecionou arquivos para o avaliador."
+
+msgid "submission.queries.subjectRequired"
+msgstr "Um assunto para a discussão é exigido."
+
+msgid "submission.queries.messageRequired"
+msgstr "Uma mensagem para a discussão é requerida."
+
+msgid "submission.queries.attachedFiles"
+msgstr "Arquivos anexados"
+
+msgid "grid.action.editQuery"
+msgstr "Editar Comentários"
+
+msgid "editor.submission.query.manageQueryNoteFilesDescription"
+msgstr "Arquivos da lista baixo podem ser anexados para inclusão nesta discussão."
+
+msgid "editor.submission.selectedReviewer"
+msgstr "Avaliador Selecionado"
+
+msgid "editor.submission.proofreading.approveProof"
+msgstr "Aprovar Versão"
+
+msgid "editor.submission.proofreading.revokeProofApproval"
+msgstr "Revogar Aprovação"
+
+msgid "editor.submission.proofreading.confirmCompletion"
+msgstr "Aprove essa versão para indicar que a leitura de prova está completa e o arquivo pode ser publicado."
+
+msgid "editor.submission.proofreading.confirmRemoveCompletion"
+msgstr "Revogar a aprovação desta versão para indicar que a leitura de prova não está mais completa e que o arquivo não está pronto para ser publicado."
+
+msgid "editor.submission.revertDeclineDescription"
+msgstr "Tem certeza que deseja reverter a decisão de rejeitar esta submissão?"
+
+msgid "editor.publicIdentificationNumericNotAllowed"
+msgstr "O identificador público '{$publicIdentifier}' não pode ser um número."
+
+msgid "editor.publicIdentificationPatternNotAllowed"
+msgstr "O padrão {$pattern} não é permitido para o identificador público."
+
+msgid "reviewer.list.filterRating"
+msgstr "Classificação mínima"
+
+msgid "reviewer.list.activeReviews"
+msgstr "{$count} em andamento"
+
+msgid "reviewer.list.activeReviewsDescription"
+msgstr "Avaliações designadas em andamento atualmente"
+
+msgid "reviewer.list.assignedToLastRound"
+msgstr "Este avaliador completou uma avaliação na última rodada."
+
+msgid "reviewer.list.completedReviews"
+msgstr "Avaliações completas"
+
+msgid "reviewer.list.declinedReviews"
+msgstr "Pedidos de avaliação recusados"
+
+msgid "reviewer.list.cancelledReviews"
+msgstr "Solicitações de avaliação cancelada"
+
+msgid "reviewer.list.reviewerRating"
+msgstr "Classificação do avaliador: {$rating}"
+
+msgid "reviewer.list.daysSinceLastAssignment"
+msgstr "{$days} dias atrás"
+
+msgid "reviewer.list.daySinceLastAssignment"
+msgstr "Ontem"
+
+msgid "reviewer.list.daysSinceLastAssignmentDescription"
+msgstr "Dias desde a última avaliação designada"
+
+msgid "reviewer.list.averageCompletion"
+msgstr "Média de dias para completar uma avaliação"
+
+msgid "reviewer.list.neverAssigned"
+msgstr "Nunca designado"
+
+msgid "reviewer.list.reassign"
+msgstr "Reatribuir"
+
+msgid "reviewer.list.reassign.withName"
+msgstr "Reatribuir {$name}"
+
+msgid "reviewer.list.currentlyAssigned"
+msgstr "Esse avaliador já foi designado para avaliar esta rodada de avaliação."
+
+msgid "reviewer.list.warnOnAssign"
+msgstr "Esse avaliador está bloqueado porque lhe foi designado um papel que o permite visualizar a identidade do autor. A avaliação por pares cega não poderá ser garantida. Gostaria de desbloquear esse avaliador mesmo assim?"
+
+msgid "reviewer.list.warnOnAssignUnlock"
+msgstr "Desbloquear"
+
+msgid "reviewer.list.reviewInterests"
+msgstr "Áreas de atuação"
+
+msgid "reviewer.list.biography"
+msgstr "Biografia"
+
+msgid "reviewer.list.empty"
+msgstr "Não foram encontrados avaliadores"
+
+msgid "reviewer.list.showOnlyReviewersFromPreviousRound"
+msgstr "Atribuído à rodada anterior"
+
+msgid "editor.decision.cancelDecision"
+msgstr "Cancelar Decisão"
+
+msgid "editor.decision.cancelDecision.confirmation"
+msgstr "Tem certeza de que deseja cancelar esta decisão?"
+
+msgid "editor.decision.completeSteps"
+msgstr "Conclua as etapas a seguir para tomar essa decisão"
+
+msgid "editor.decision.dontSkipEmail"
+msgstr "Não ignore este e-mail"
+
+msgid "editor.decision.emailSkipped"
+msgstr "Esta etapa foi ignorada e nenhum e-mail será enviado."
+
+msgid "editor.decision.recordDecision"
+msgstr "Gravar Decisão"
+
+msgid "editor.decision.skipEmail"
+msgstr "Ignorar este e-mail"
+
+msgid "editor.decision.stepError"
+msgstr "Houve um problema na etapa {$stepName}."
+
+msgid "editor.issues.issuePublished"
+msgstr "Uma nova edição foi publicada."
+
+#~ msgid "editor.review.NotifyAuthorAccept"
+#~ msgstr "Notificar o autor que sua submissão foi aceita."
+
+#~ msgid "editor.review.NotifyAuthorDecline"
+#~ msgstr "Notificar o autor que sua submissão foi recusada."
+
+#~ msgid "editor.review.NotifyAuthorExternal"
+#~ msgstr "Notifica o autora da decisão para iniciar uma avaliação externa."
+
+#~ msgid "editor.review.personalMessageToAuthor"
+#~ msgstr "Email a ser enviado ao autor"
+
+#~ msgid "editor.review.errorUnconsideringReview"
+#~ msgstr "Ocorreu um erro ao marcar esta avaliação como desconsiderada. Tente novamente."
+
+msgid "reviewer.list.reviewerSameInstitution"
+msgstr "Mesma instituição do autor"
+
+msgid "editor.submission.findAndSelectReviewerFromSuggestions"
+msgstr "Selecione um avaliador nas sugestões do avaliador"
+
+msgid "editor.review.reviewViewed"
+msgstr "Avaliação Visualizada"
+
+msgid "editor.submission.search"
+msgstr "Pesquisar submissões, ID, autores, palavras-chave, etc."
+
+msgid "editor.submission.days"
+msgstr "Dias"
+
+msgid "editor.submission.daysInStage"
+msgstr "Dias no estágio"
+
+msgid "editor.submission.viewSummary"
+msgstr "Resumo"
+
+msgid "editor.review.logResponse.for"
+msgstr "Resposta de log para"
+
+msgid "editor.review.logResponse"
+msgstr "Resposta de log"
+
+msgid "editor.review.logResponse.form.responseRequired"
+msgstr "Uma resposta deve ser selecionada"
+
+msgid "editor.review.logResponse.form.option.accepted"
+msgstr "O avaliador aceitou o convite para avaliar"
+
+msgid "editor.review.logResponse.form.option.declined"
+msgstr "O avaliador recusou o convite para avaliar"
+
+msgid "editor.review.logResponse.form.detail"
+msgstr "Registre a resposta em nome do avaliador"
+
+msgid "editor.review.logResponse.form.subDetail"
+msgstr "Se o avaliador entrar em contato com você por e-mail ou qualquer outro meio, você poderá registrar a resposta dele"
+
+msgid "editor.review.download"
+msgstr "Baixar formulário de avaliação"
+
+msgid "editor.review.authorOnly"
+msgstr "Seções exibidas somente para autores"
+
+msgid "editor.review.allSections"
+msgstr "O formulário do editor mostra todas as seções de avaliação"
+
+msgid "editor.review.importantDates.notice"
+msgstr "A data limite da entrega da avaliação deve ser maior ou igual à data limite da resposta."
+
+msgid "editor.review.errorAddingReviewer.dateValidationFailed"
+msgstr "Ocorreu um erro ao adicionar o avaliador, pois a data de limite de entrega da avaliação deve ser igual ou maior que a data de limite da resposta."
+
+msgid "editor.home"
+msgstr "Página Inicial do Editor"
+
+msgid "editor.submissionsAndPublishing"
+msgstr "Submissões e Publicações"
+
+msgid "editor.submissionQueue"
+msgstr "Fila de Submissões"
+
+msgid "editor.submissionArchive"
+msgstr "Acervo de Submissões"
+
+msgid "editor.publishing"
+msgstr "Publicação"
+
+msgid "editor.publishedIssues"
+msgstr "Edições Publicadas"
+
+msgid "editor.allSections"
+msgstr "Todas as Seções"
+
+msgid "editor.allEditors"
+msgstr "Todos os Editores"
+
+msgid "editor.me"
+msgstr "Mim"
+
+msgid "editor.publicIdentificationExists"
+msgstr "O identificador público '{$publicIdentifier}' já existe para outro objeto (edição, artigo, composição final ou arquivo suplementar). Escolha um identificar único dentre os disponíveis em seu periódico."
+
+msgid "editor.submissionArchive.noSubmissions"
+msgstr "Nenhuma submissão no acervo."
+
+msgid "editor.submissionArchive.saveChanges"
+msgstr "Salvar alterações a submissões arquivadas? Submissões marcadas para exclusão serão excluídas permanentemente do sistema."
+
+msgid "editor.submissionReview.confirmDecision"
+msgstr "Você tem certeza que deseja registrar esta decisão?"
+
+msgid "editor.submissionReview.emailWillArchive"
+msgstr "Esta submissão será arquivada após a mensagem de Notificar Autor ser enviada ou pressionado o botão \"Não Enviar E-mail\"."
+
+msgid "editor.submissionReview.cannotSendToCopyediting"
+msgstr "Antes de enviar a submissão para a correção de texto, use o link 'Notificar Autor' para informá-lo da decisão e escolher a versão do documento a ser enviada."
+
+msgid "editor.notifyUsers"
+msgstr "Notificar Usuários"
+
+msgid "editor.notifyUsers.allReaders"
+msgstr "Todos os leitores ({$count} usuários)"
+
+msgid "editor.notifyUsers.allAuthors"
+msgstr "Todos os autores com publicações ({$count} usuários)"
+
+msgid "editor.notifyUsers.allIndividualSubscribers"
+msgstr "Todos os assinantes individuais ({$count} usuários)"
+
+msgid "editor.notifyUsers.allInstitutionalSubscribers"
+msgstr "Todos os assinantes institucionais ({$count} usuários)"
+
+msgid "editor.notifyUsers.inProgress"
+msgstr "Notificando usuários..."
+
+msgid "editor.usersNotified"
+msgstr "Usuários Notificados"
+
+msgid "editor.notifyUsers.allUsers"
+msgstr "Enviar esta mensagem a todos os usuários associados a esta revista ({$count} usuários)"
+
+msgid "editor.notifyUsers.interestedUsers"
+msgstr "Enviar esta mensagem a todos os usuários associados a esta revista que indicaram desejar receber notificações ({$count} usuários)"
+
+msgid "editor.notifyUsers.includeToc"
+msgstr "Incluir sumário da edição:"
+
+msgid "editor.editorAdministration"
+msgstr "Administração do editor"
+
+msgid "editor.issues.createIssue"
+msgstr "Incluir edição"
+
+msgid "editor.issues.editIssue"
+msgstr "Gerenciamento de Edições: {$issueIdentification}"
+
+msgid "editor.issues.currentIssue"
+msgstr "Edição Atual"
+
+msgid "editor.issues.numArticles"
+msgstr "Itens"
+
+msgid "editor.issues.noArticles"
+msgstr "Nenhum item agendado para esta edição."
+
+msgid "editor.issues.confirmDelete"
+msgstr "Deseja realmente excluir esta edição permanentemente?"
+
+msgid "editor.issues.published"
+msgstr "Publicado"
+
+msgid "editor.issues.unpublished"
+msgstr "Não publicado"
+
+msgid "editor.issues.datePublished"
+msgstr "Data de Publicação"
+
+msgid "editor.issues.volumeRequired"
+msgstr "O volume é obrigatório para a edição, devendo ser um número positivo inteiro."
+
+msgid "editor.issues.numberRequired"
+msgstr "O número é obrigatório para a edição, devendo ser um número positivo inteiro."
+
+msgid "editor.issues.yearRequired"
+msgstr "O ano é obrigatório para a edição, devendo ser um número positivo inteiro."
+
+msgid "editor.issues.titleRequired"
+msgstr "O título é obrigatório."
+
+msgid "editor.issues.issueIdentificationRequired"
+msgstr "A identificação da Edição é obrigatória. Escolha pelo menos uma das opções de identificação para a edição."
+
+msgid "editor.issues.issueIdentification"
+msgstr "Identificação da edição"
+
+msgid "editor.issues.publicIssueIdentifier"
+msgstr "Identificador público da edição"
+
+msgid "editor.issues.description"
+msgstr "Descrição"
+
+msgid "editor.issues.accessStatus"
+msgstr "Tipo de acesso"
+
+msgid "editor.issues.accessDate"
+msgstr "Data para Acesso Livre"
+
+msgid "editor.issues.enableOpenAccessDate"
+msgstr "Habilitar acesso livre adiado"
+
+msgid "editor.issues.coverPage"
+msgstr "Capa"
+
+msgid "editor.issues.coverPageInstructions"
+msgstr "(Formatos aceitáveis: .gif, .jpg ou .png )"
+
+msgid "editor.issues.uploaded"
+msgstr "Enviado"
+
+msgid "editor.issues.remove"
+msgstr "Remover"
+
+msgid "editor.issues.proofed"
+msgstr "Corrigido"
+
+msgid "editor.issues.removeCoverPage"
+msgstr "Remover capa?"
+
+msgid "editor.issues.removeCoverImageOnDifferentContextNowAllowed"
+msgstr "A imagem da capa, que você solicitou a exclusão, corresponde a um fascículo de outro periódico. Verifique se você está trabalhando com a revista correta, se está usando o ID de edição correto e tente novamente."
+
+msgid "editor.issues.removeCoverImageFileNameMismatch"
+msgstr "A imagem da capa que você solicitou para excluir não corresponde à imagem da capa dessa edição. Por favor, recarregue a página e tente denovo."
+
+msgid "editor.issues.removeCoverImageFileNotFound"
+msgstr "Não foi possível encontrar a imagem da capa que você solicitou para excluir. Ela já pode ter sido excluída. Tente recarregar a página."
+
+msgid "editor.issues.invalidCoverImageFormat"
+msgstr "Formato da imagem de capa inválida. Os formatos aceitos são .gif, .jpg ou .png."
+
+msgid "editor.issues.styleFile"
+msgstr "Folha de Estilos"
+
+msgid "editor.issues.invalidStyleFormat"
+msgstr "Formato de folha de estilo inválido. Verifique se o arquivo enviado é um CSS válido. (Observe que as folhas de estilo com comentários no início podem ser rejeitadas.)"
+
+msgid "editor.issues.removeStyleFile"
+msgstr "Excluir Folha de Estilos?"
+
+msgid "editor.issues.coverPageCaption"
+msgstr "Legenda da capa"
+
+msgid "editor.issues.showCoverPage"
+msgstr "Incluir capa personalizada para esta edição."
+
+msgid "editor.issues.coverPageDisplay"
+msgstr "Exibir"
+
+msgid "editor.issues.openAccess"
+msgstr "Acesso Livre"
+
+msgid "editor.issues.subscription"
+msgstr "Assinatura"
+
+msgid "editor.issues.identification"
+msgstr "Identificação"
+
+msgid "editor.issues.access"
+msgstr "Acesso"
+
+msgid "editor.issues.cover"
+msgstr "Capa"
+
+msgid "editor.issues.confirmIssueDelete"
+msgstr "Todos os artigos voltarão à fila de agendamento e todos os documentos associados serão excluídos permanentemente. Deseja realmente excluir esta edição?"
+
+msgid "editor.issues.resetIssueOrder"
+msgstr "Esta revista utiliza ordenação personalizada de edições. <a href=\"{$url}\" class=\"action\">Restaurar para a configuração padrão</a>"
+
+msgid "editor.issues.resetSectionOrder"
+msgstr "Esta edição usa uma ordenação de seções personalizada. <a href=\"{$url}\" class=\"action\">Restaurar ordenação padrão</a>"
+
+msgid "editor.issues.issueData"
+msgstr "Dados da edição"
+
+msgid "editor.issues.saveChanges"
+msgstr "Salvar alterações do sumário?"
+
+msgid "editor.issues.default"
+msgstr "Padrão"
+
+msgid "editor.issues.order"
+msgstr "Ordem"
+
+msgid "editor.issues.publicId"
+msgstr "Id público"
+
+msgid "editor.issues.publishIssue"
+msgstr "Publicar edição"
+
+msgid "editor.issues.unpublishIssue"
+msgstr "Despublicar edição"
+
+msgid "editor.issues.previewIssue"
+msgstr "Pré-visualizar edição"
+
+msgid "editor.issues.preview"
+msgstr "(Pré-visualizar)"
+
+msgid "editor.issues.confirmPublish"
+msgstr "Deseja realmente publicar a nova edição?"
+
+msgid "editor.issues.confirmUnpublish"
+msgstr "Deseja realmente despublicar esta edição?"
+
+msgid "editor.issues.confirmSetCurrentIssue"
+msgstr "Tem certeza que deseja definir este número como o atual?"
+
+msgid "editor.issues.publicArticleIdExists"
+msgstr "Não foi possível salvar id público para o artigo:"
+
+msgid "editor.issues.noLiveIssues"
+msgstr "Nenhuma edição em produção"
+
+msgid "editor.issues.open"
+msgstr "Aberto"
+
+msgid "editor.issues.pages"
+msgstr "Páginas"
+
+msgid "editor.issues.galleys"
+msgstr "Composições finais da edição"
+
+msgid "editor.issues.galley"
+msgstr "Composição final da edição"
+
+msgid "editor.issues.viewingGalley"
+msgstr "Vendo composição final da edição"
+
+msgid "editor.issues.issueGalleysDescription"
+msgstr "Publicar composições com o conteúdo completo da edição."
+
+msgid "editor.issues.noneIssueGalleys"
+msgstr "Nenhuma composição final de edição publicada."
+
+msgid "editor.issues.galleyLabelRequired"
+msgstr "O rótulo da composição final de edição é obrigatório."
+
+msgid "editor.issues.galleyLocaleRequired"
+msgstr "O idioma da composição final de edição é obrigatório."
+
+msgid "editor.issues.galleyPublicIdentificationExists"
+msgstr "Identificação pública de composição final de edição já existe."
+
+msgid "editor.issues.backToIssueGalleys"
+msgstr "Voltar para composições de edição"
+
+msgid "editor.issues.confirmDeleteGalley"
+msgstr "Deseja realmente excluir esta composição?"
+
+msgid "editor.issues.identifiers"
+msgstr "Identificadores"
+
+msgid "editor.navigation.futureIssues"
+msgstr "Edições futuras"
+
+msgid "grid.action.addGalley"
+msgstr "Adicionar composição final"
+
+msgid "grid.action.publish"
+msgstr "Publicar edição"
+
+msgid "grid.action.addIssue"
+msgstr "Incluir edição"
+
+msgid "grid.action.viewIssue"
+msgstr "Visualizar"
+
+msgid "grid.action.previewIssue"
+msgstr "Pré-visualizar"
+
+msgid "grid.action.addIssueGalley"
+msgstr "Criar composição da edição"
+
+msgid "grid.action.setCurrentIssue"
+msgstr "Definir Número Atual"
+
+msgid "editor.navigation.issueArchive"
+msgstr "Edições anteriores"
+
+msgid "editor.article.designateReviewVersion"
+msgstr "Designar documento original como versão para avaliação"
+
+msgid "editor.article.decision"
+msgstr "Decisão"
+
+msgid "editor.submissions.showBy"
+msgstr "Exibir por"
+
+msgid "editor.submissions.submitMMDD"
+msgstr "Enviar MM-DD"
+
+msgid "editor.submissions.activeAssignments"
+msgstr "Tarefas ativas"
+
+msgid "editor.submissions.invite"
+msgstr "Convidar"
+
+msgid "editor.submissions.accept"
+msgstr "Aceitar"
+
+msgid "editor.submissions.noSubmissions"
+msgstr "Sem submissões"
+
+msgid "editor.submissions.lastAssigned"
+msgstr "Última"
+
+msgid "editor.submissions.averageTime"
+msgstr "Dias"
+
+msgid "editor.submissions.lastCompleted"
+msgstr "Última concluída"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Designado ao Editor"
+
+msgid "issues.submissions.issueIds"
+msgstr "Atribuído a Edição"
+
+msgid "editor.submissions.inSection"
+msgstr "Na seção"
+
+msgid "editor.article.showPublicationVersion"
+msgstr "Mostrar publicação agendada"
+
+msgid "editor.article.publishVersion"
+msgstr "Publicar versão"
+
+msgid "editor.article.viewMetadata"
+msgstr "Exibir metadados da versão"
+
+msgid "editor.article.editMetadata"
+msgstr "Editar metadados da versão"
+
+msgid "editor.article.scheduleForPublication"
+msgstr "Agendar para publicação em"
+
+msgid "editor.article.scheduleForPublication.toBeAssigned"
+msgstr "A agendar"
+
+msgid "editor.article.payment.publicationFeeNotPaid"
+msgstr "A taxa para publicação do artigo não foi paga. Uma vez realizado o pagamento, será permitido agendar o artigo para publicação."
+
+msgid "editor.article.payment.requestPayment"
+msgstr "Solicitar pagamento"
+
+msgid "editor.article.removeCoverImageFileNotFound"
+msgstr "Não foi possível encontrar a imagem da capa que você solicitou para excluir. Ele já pode ter sido excluída. Tente recarregar a página."
+
+msgid "grid.action.removeArticle"
+msgstr "Remover artigo da edição"
+
+msgid "editor.article.remove"
+msgstr "Excluir"
+
+msgid "editor.article.remove.confirm"
+msgstr "Tem certeza que deseja remover este artigo da edição? O artigo estará disponível para publicação em outra edição."
+
+msgid "editor.issues.invalidAccessDate"
+msgstr "A data para acesso é inválida."
+
+msgid "editor.issues.editIssueGalley"
+msgstr "Editar composição da edição"
+
+msgid "editor.submission.production.productionReadyFilesDescription"
+msgstr "O editor de layout prepara estes arquivos para cada composição e em seguida transfere para o conjunto de <span class=\"pkp_help_title\">Provas</span> para leitura de prova."
+
+msgid "editor.submission.selectGalleyFiles"
+msgstr "Selecionar arquivos da composição"
+
+msgid "editor.submission.editorial.finalDraftDescription"
+msgstr "Rascunhos finais nesta lista são transformados por um Editor de Texto em versões editadas, transferidas abaixo em <span class=\"pkp_help_title\">Edição de Texto</span>."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Quaisquer arquivos que já tenham sido transferidos para qualquer etapa da submissão podem ser adicionados à listagem de Leitura de Prova marcando-se a caixa de seleção Incluir abaixo e clicando-se em Busca: todos os arquivos disponíveis serão listados e podem ser escolhidos para inclusão."
+
+msgid "editor.publicIdentificationExistsForTheSameType"
+msgstr "O identificador público '{$publicIdentifier}' já existe para outro objeto do mesmo tipo. Por favor, escolha identificadores únicos para os objetos do mesmo tipo dentro de sua revista."
+
+msgid "editor.article.coverImage"
+msgstr "Imagem de Capa"
+
+#~ msgid "editor.issues.invalidCoverPageFormat"
+#~ msgstr "Formato inválido. Formatos aceitáveis são .gif, .jpg ou .png. Verifique as configurações de MimeType do servidor e permissões de pastas."
+
+#~ msgid "editor.issues.hideCoverPageArchives"
+#~ msgstr "Não exibir miniatura da capa na lista de edições."
+
+#~ msgid "editor.issues.hideCoverPageCover"
+#~ msgstr "Não exibir imagem de capa antes do sumário."
+
+#~ msgid "editor.article.showCoverPage"
+#~ msgstr "Criar capa para este artigo com os seguintes elementos."
+
+#~ msgid "editor.article.hideCoverPageToc"
+#~ msgstr "Não exibir miniatura da capa no sumário."
+
+#~ msgid "editor.article.hideCoverPageAbstract"
+#~ msgstr "Não exibir capa na página de resumo de artigo."
+
+msgid "editor.issues.datePublished.notPublished.description"
+msgstr "Se o campo não for preenchido, a data será inserida automaticamente quando o número for publicado."
+
+msgid "editor.issues.datePublished.invalid"
+msgstr "A Data de Publicação não é válida. A data deve estar no formato AAAA-MM-DD."
+
+msgid "editor.issues.datePublished.requiredWhenPublished"
+msgstr "A Data de Publicação é exigida quando o número é publicado."

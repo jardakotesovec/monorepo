@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.articles.displayName"
+msgstr "논문 리포트"
+
+msgid "plugins.reports.articles.description"
+msgstr "이 플러그인은 논문 목록과 정보를 담은 CSV 파일을 제공합니다."

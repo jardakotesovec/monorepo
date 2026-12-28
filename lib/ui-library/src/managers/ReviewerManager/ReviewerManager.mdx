@@ -1,0 +1,31 @@
+import {
+	Primary,
+	Controls,
+	Stories,
+	Meta,
+	ArgTypes,
+} from '@storybook/addon-docs/blocks';
+
+import * as ReviewerManager from './ReviewerManager.stories.js';
+
+<Meta of={ReviewerManager} />
+
+# Reviewer manager
+
+The reviewers of a review round, and all that editors do with them. Which actions a review offers comes from `availableActions` in the API.
+
+## Props
+
+<ArgTypes />
+
+## Extension points for plugins
+
+For more details and examples on how to use them, check out [Plugins guide](..?path=/docs/guide-plugins--docs)
+
+The name of the Pinia store is `reviewerManager`.
+
+- `getTopItems`: Add/Change items in the top right, where the `Add Reviewer` button is.
+- `getItemActions`: Add/Change the list of actions that are displayed after clicking the 3 dots button.
+- `getItemPrimaryActions`: Add/Change one individual Action which is displayed in the ACTIONS column.
+- `getCellStatusItems`: Add/Change what components are displayed in the Reviewer status.
+- `getColumns`: Add/Change the columns being displayed in the table.

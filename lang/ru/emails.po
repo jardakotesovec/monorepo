@@ -1,0 +1,930 @@
+# Pavel Pisklakov <ppv1979@mail.ru>, 2021.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Language-Team: Russian <http://translate.pkp.sfu.ca/projects/pkp-lib/emails/ru/>\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-11-20 18:26+0000\n"
+"POT-Creation-Date: 2019-12-02T16:17:19-08:00\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "emails.submissionAck.subject"
+msgstr "Благодарим за Ваш материал в журнал «{$contextName}»"
+
+msgid "emails.submissionAck.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Благодарим Вас за отправку материала в «{$contextName}». Мы получили Ваш материал «{$submissionTitle}» и вскоре один из членов нашей редакции займётся его изучением. Вы получите письмо, когда первоначальное решение по материалу будет принято, мы также можем связаться с Вами для получения дополнительной информации.</p><p>Вы можете видеть свой материал и отслеживать его прохождение через редакционный процесс по следующей ссылке:</p><p>URL материала: <a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a></p><p>Если Вы вышли из системы, Вы можете снова войти в нее с именем пользователя {$recipientUsername}.</p><p>Если у Вас возникнут какие-то вопросы, пожалуйста, свяжитесь со мной через <a href=\"{$authorSubmissionUrl}\">страницу Вашего материала</a>.</p><p>Спасибо за выбор нашего журнала «{$contextName}» для публикации Вашей работы.</p>{$contextSignature}"
+
+msgid "emails.submissionAck.description"
+msgstr "Это письмо автоматически отправляется автору, когда он отправляет свой материал."
+
+msgid "emails.reviewAck.subject"
+msgstr "Благодарим за Вашу рецензию"
+
+msgid "emails.reviewAck.body"
+msgstr ""
+"<p>Здравствуйте, {$recipientName}!</p>\n"
+"<p>Благодарю Вас за рецензирование материала «{$submissionTitle}» для журнала «{$contextName}». Мы ценим Ваш вклад, который способствует повышению качества публикуемых нами работ.</p>\n"
+"<p>Нам было очень приятно работать с Вами в качестве рецензента журнала «{$contextName}», и мы надеемся, что в будущем у нас еще будет возможность сотрудничать с Вами.</p>\n"
+"<p>С уважением,</p>\n"
+"<p>{$signature}</p>"
+
+msgid "emails.decision.notifyReviewers.subject"
+msgstr "Благодарим за Вашу рецензию"
+
+msgid "emails.decision.notifyReviewers.body"
+msgstr ""
+"<p>Здравствуйте, {$recipientName}!</p>\n"
+"<p>Благодарю Вас за рецензирование материала «{$submissionTitle}» для журнала «{$contextName}». Мы ценим Ваш вклад, который способствует повышению качества публикуемых нами работ. Мы поделились Вашими замечаниями с авторами, а также замечаниями других рецензентов и решением редактора.</p>\n"
+"<p>На основании полученных рецензий мы уведомили авторов о следующем:</p>\n"
+"<p>{$decisionDescription}</p>\n"
+"<p>Ваши рекомендации были рассмотрены наряду с рекомендациями других рецензентов, прежде чем было принято такое решение. Иногда решение редактора может отличаться от рекомендации одного или нескольких рецензентов. Редактор учитывает множество факторов и принимает такие решения очень взвешенно. Мы благодарны нашим рецензентам за их опыт и предложения.</p>\n"
+"<p>Нам было очень приятно работать с Вами в качестве рецензента журнала «{$contextName}», и мы надеемся, что в будущем у нас еще будет возможность сотрудничать с Вами.</p>\n"
+"<p>С уважением,</p>\n"
+"<p>{$signature}</p>"
+
+msgid "emails.decision.notifyOtherAuthors.subject"
+msgstr "Обновление информации о Вашем материале"
+
+msgid "emails.decision.notifyOtherAuthors.body"
+msgstr ""
+"<p>В адрес {$submittingAuthorName} от журнала «{$contextName}» было отправлено следующее письмо относительно материала «{$submissionTitle}».</p>\n"
+"<p>Вы получили копию этого уведомления, потому что Вы указаны как автор материала. Любые инструкции в сообщении ниже предназначены для автора-отправителя ({$submittingAuthorName}) и от вас сейчас не требуется никаких действий.</p> \n"
+"\n"
+"{$messageToSubmittingAuthor}"
+
+msgid "emails.editorDecisionSendToExternal.subject"
+msgstr "Ваш материал был отправлен на рецензию"
+
+msgid "emails.editorDecisionSendToExternal.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Рады сообщить вам, что редактор рассмотрел Ваш материал «{$submissionTitle}» и решил отправить его на рецензирование. Редактор определит квалифицированных рецензентов, которые предоставят рецензии на Вашу работу.</p><p>{$reviewTypeDescription} Вы получите от нас сообщение с отзывами рецензентов и информацией о дальнейших шагах.</p><p>Обратите внимание, что отправка материала на рецензирование не гарантирует его публикацию. Мы рассмотрим рекомендации рецензентов, прежде чем примем решение о принятии материала к публикации. Вам может быть предложено внести изменения в матери ал и ответить на комментарии рецензентов, прежде чем будет принято окончательное решение.</p><p>Если у вас есть какие-либо вопросы, пожалуйста, свяжитесь со мной через страницу Вашего материала.</p><p>{$signature}</p>"
+
+msgid "emails.editorDecisionSendToProduction.subject"
+msgstr "Следующие шаги для публикации Вашего материала"
+
+msgid "emails.editorDecisionSendToProduction.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Пишу Вам от имени журнала «{$contextName}» и хочу сообщить, что редактирование Вашего материала «{$submissionTitle}» завершено. Ваш материал далее переходит на этап публикации, где будут подготовлены финальные гранки Вашего материала. Мы свяжемся с Вами, если нам потребуется Ваша помощь.</p><p>Если у Вас есть какие-то вопросы, пожалуйста, свяжитесь со мной через <a href=\"{$authorSubmissionUrl}\">страницу Вашего материала</a>.</p><p>С уважением,</p>{$signature}"
+
+msgid "emails.editorDecisionRevisions.subject"
+msgstr "Ваш материал был отрецензирован и мы предлагаем Вам прислать его откорректированную версию"
+
+msgid "emails.editorDecisionRevisions.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Ваш материал «{$submissionTitle}» был отрецензирован и мы хотели бы предложить Вам внести изменения, учитывающие замечания рецензентов. Редактор рассмотрит эти правки, и если они адекватно устранят замечания рецензентов, Ваша работа может быть принята к публикации.</p><p>Комментарии рецензентов приведены в конце этого письма. Пожалуйста, ответьте на каждый пункт замечаний рецензентов и укажите, какие изменения Вы внесли. Если Вы считаете какие-либо замечания рецензента необоснованными или неуместными, объясните свою точку зрения.</p><p>Когда Вы завершите внесение правок, загрузите изменённые документы вместе с ответами на замечания рецензентов на <a href=\"{$authorSubmissionUrl}\"> странице Вашего материала</a>. Если Вы вышли из системы, Вы можете снова войти в нее с именем пользователя {$recipientUsername}.</p><p>Если у Вас есть какие-то вопросы, пожалуйста, свяжитесь со мной через <a href=\"{$authorSubmissionUrl}\">страницу Вашего материала</a>.</p><p>Мы с нетерпением ждем получения Вашего доработанного материала.</p><p>С уважением,</p>{$signature}<hr><p>Следующие комментарии были получены от рецензентов.</p>{$allReviewerComments}"
+
+msgid "emails.editorDecisionResubmit.subject"
+msgstr "Ваш материал был отрецензирован — пожалуйста, переработайте его и отправьте заново"
+
+msgid "emails.editorDecisionResubmit.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Расссмотрев Ваш материал «{$submissionTitle}» рецензенты рекомендовали не принимать его к публикации в текущем виде. Однако, мы хотели бы предложить Вам представить переработанную версию, учитывающую замечания рецензентов. Ваши правки будут рассмотрены редактором и могут быть отправлены на повторное рецензирование.</p><p>Обратите внимание, что повторное представление Вашего материала не гарантирует, что он будет принят.</p><p>Комментарии рецензентов приведены в конце этого письма. Пожалуйста, ответьте на каждый пункт замечаний рецензентов и укажите, какие изменения Вы внесли. Если Вы считаете какие-либо замечания рецензента необоснованными или неуместными, объясните свою точку зрения. Если у вас есть вопросы по поводу рекомендаций, содержащихся в рецензиях, пожалуйста, включите их в свой ответ.</p><p>Когда Вы завершите внесение правок, загрузите изменённые документы вместе с ответами на замечания рецензентов на <a href=\"{$authorSubmissionUrl}\"> странице Вашего материала</a>. Если Вы вышли из системы, Вы можете снова войти в нее с именем пользователя {$recipientUsername}.</p><p>Если у Вас есть какие-то вопросы, пожалуйста, свяжитесь со мной через <a href=\"{$authorSubmissionUrl}\">страницу Вашего материала</a>.</p><p>Мы с нетерпением ждем получения Вашего переработанного материала.</p><p>С уважением,</p>{$signature}<hr><p>Следующие комментарии были получены от рецензентов.</p>{$allReviewerComments}"
+
+msgid "emails.editorDecisionDecline.subject"
+msgstr "Ваш материал был отклонен"
+
+msgid "emails.editorDecisionDecline.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Хотя мы ценим то, что Вы решили отправить нам свой материал для публикации, мы не можем принять «{$submissionTitle}» к публикации на основании замечаний рецензентов.</p><p>Комментарии рецензентов приведены в конце этого письма.</p><p>Благодарим Вас за подачу материала в журнал «{$contextName}». Хотя отклонение материала от публикации расстраивает, я надеюсь, что комментарии рецензентов будут для Вас конструктивными и полезными.</p><p>Вы можете отправить материал для публикации в другое место, если решите это сделать.</p><p>С уважением,</p>{$signature}<hr><p>Следующие комментарии были получены от рецензентов.</p>{$allReviewerComments}"
+
+msgid "emails.editorRecommendation.subject"
+msgstr "Рекомендация редактора"
+
+msgid "emails.editorRecommendation.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>После рассмотрения рецензий, присланных рецензентами, я бы хотел дать следующую рекомендацию относительно материала «{$submissionTitle}».</p><p>Моя рекомендация: {$recommendation}.</p><p>Пожалуйста, зайдите на страницу <a href=\"{$submissionUrl}\">«Редакционный процесс»</a> данного материала, чтобы выполнить действия, связанные с этой рекомендацией.</p><p>Если у вас есть вопросы, пожалуйста, свяжитесь со мной.</p><p>С уважением,</p><p>{$senderName}</p>"
+
+msgid "emails.copyeditRequest.subject"
+msgstr "Материал «{$submissionId}» готов к литературному редактированию для «{$contextAcronym}»"
+
+msgid "emails.copyeditRequest.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Новый материал готов к литературному редактированию:</p><p><a href=\"{$submissionUrl}\">{$submissionId} — {$submissionTitle}</a><br />Журнал «{$contextName}»</p><p>Пожалуйста, выполните следующие шаги, чтобы завершить эту задачу:</p><ol><li>Щелкните на URL материала ниже.</li><li>Откройте все файлы, доступные в панели «Черновики», и выполните их литературное редактирование. Используйте область «Обсуждения литературного редактирования», если Вам необходимо связаться с редактором или автором.</li><li>Сохраните отредактированные файлы и загрузите их в панель «Отредактированные».</li><li>Используйте «Обсуждения литературного редактирования», чтобы уведомить редактора о том, что все файлы были подготовлены и можно их запускать в производство.</li></ol><p>Если Вы не можете выполнить эту работу в данный момент или у Вас есть вопросы, пожалуйста, свяжитесь со мной. Спасибо за Ваш вклад в работу журнала «{$contextName}».</p><p>С уважением,</p>{$signature}"
+
+msgid "emails.editorDecisionNewReviewRound.subject"
+msgstr "Ваш материал был отправлен на повторный раунд рецензирования"
+
+msgid "emails.editorDecisionNewReviewRound.body"
+msgstr ""
+"<p>Здравствуйте, {$recipientName}!</p>\n"
+"<p>ВАш переработанный материал «{$submissionTitle}» был отправлен на новый раунд рецензирования. \n"
+"Вы получите от нас отзывы рецензентов и информацию о дальнейших шагах.</p>\n"
+"<p>Если у Вас есть какие-то вопросы, пожалуйста, свяжитесь со мной через <a href=\"{$authorSubmissionUrl}\">страницу Вашего материала</a>.</p>\n"
+"<p>С уважением,</p>\n"
+"<p>{$signature}</p>\n"
+""
+
+msgid "emails.editorDecisionRevertDecline.subject"
+msgstr "Мы отменили решение отклонить Ваш материал"
+
+msgid "emails.editorDecisionRevertDecline.body"
+msgstr ""
+"<p>Здравствуйте, {$recipientName}!</p>\n"
+"<p>Решение отклонить Ваш материал «{$submissionTitle}» было отменено. \n"
+"Редактор проведёт раунд рецензирования, и вы получите уведомление \n"
+"о принятом решении.</p>\n"
+"<p>Иногда решение об отклонении материала может быть случайно записано \n"
+"в нашей системе и должно быть отменено. Приношу Вам свои извинения за ту путаницу, которую эта ситуация могла вызвать.</p>\n"
+"<p>Мы свяжемся с Вами, если нам понадобится дополнительная помощь.</p>\n"
+"<p>Если у Вас есть какие-то вопросы, пожалуйста, свяжитесь со мной через <a href=\"{$authorSubmissionUrl}\">страницу Вашего материала</a>.</p>\n"
+"<p>С уважением,</p>\n"
+"<p>{$signature}</p>\n"
+""
+
+msgid "emails.editorDecisionRevertInitialDecline.subject"
+msgstr "Мы отменили решение отклонить Ваш материал"
+
+msgid "emails.editorDecisionRevertInitialDecline.body"
+msgstr ""
+"<p>Здравствуйте, {$recipientName}!</p>\n"
+"<p>Решение отклонить Ваш материал «{$submissionTitle}» было отменено. \n"
+"Редактор дополнительно изучит Ваш материал, прежде чем решит отклонить \n"
+"материал или отправить его на рецензирование.</p>\n"
+"<p>Иногда решение об отклонении материала может быть случайно записано \n"
+"в нашей системе и должно быть отменено. Приношу Вам свои извинения за ту путаницу, которую эта ситуация могла вызвать.</p>\n"
+"<p>Мы свяжемся с Вами, если нам понадобится дополнительная помощь.</p>\n"
+"<p>Если у Вас есть какие-то вопросы, пожалуйста, свяжитесь со мной через <a href=\"{$authorSubmissionUrl}\">страницу Вашего материала</a>.</p>\n"
+"<p>С уважением,</p>\n"
+"<p>{$signature}</p>\n"
+""
+
+msgid "emails.editorDecisionInitialDecline.subject"
+msgstr "Ваш материал был отклонен"
+
+msgid "emails.editorDecisionInitialDecline.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p> С сожалением вынужден Вам сообщить, что по результатам рецензирования Вашего материала «{$submissionTitle}» редактор принял решение, что он не соответствует нашим требованиям к публикации в журнале «{$contextName}».</p><p>Желаю Вам успеха, если Вы решите отправить Вашу работу в другой журнал.</p><p>С уважением,</p>{$signature}"
+
+msgid "emails.editorialReminder.subject"
+msgstr "Невыполненные редакционные задания в журнале «{$contextName}»"
+
+msgid "emails.editorialReminder.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>В настоящее время в журнале <a href=\"{$contextUrl}\">{$contextName}</a> Вам назначено материалов: {$numberOfSubmissions}. Следующие материалы <b>ждут Вашего ответа</b>.</p>{$outstandingTasks}<p>Просмтотреть все назначенные материалы Вы можете на <a href=\"{$submissionsUrl}\">странице материалов</a>.</p><p>Если у Вас есть какие-то вопросы по назначенным материалам, пожалуйста напишите по адресу {$contactEmail} ({$contactName}).</p>"
+
+msgid "discussion.notification.description"
+msgstr "Это письмо отправляется, когда пользователь создает новое обсуждение или отвечает в существующем обсуждении"
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromProduction.subject"
+msgstr "Ваш материал был возвращён на литературное редактирование"
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromProduction.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Ваш материал «{$submissionTitle}» был возвращён на этап литературного редактирования, где он пройдёт дальнейшее литературное редактирование и форматирование для подготовки к публикации.</p><p>Иногда материалы отправляются на публикацию до того, как они будут готовы к тому, чтобы их финальные гранки прошли подготовку к публикации. Редактирование Вашего материала ещё не завершено, приношу Вам свои извинения за ту путаницу, которую эта ситуация могла вызвать.</p><p>Если у Вас есть какие-то вопросы, пожалуйста, свяжитесь со мной через <a href=\"{$authorSubmissionUrl}\">страницу Вашего материала</a>.</p><p>Мы свяжемся с Вами, если нам понадобится дополнительная помощь.</p><p>С уважением,</p><p>{$signature}</p>"
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromCopyediting.subject"
+msgstr "Ваш материал был возвращён на рецензирование"
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromCopyediting.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Ваш материал «{$submissionTitle}» был возвращён на этап рецензирования. Он пройдёт дальнейшее рецензирование прежде чем будет принят к публикации.</p><p>Иногда решение о приёме материала может быть случайно записано в нашей системе и мы должны вернуть материал обратно на рецензирование. Приношу Вам свои извинения за ту путаницу, которую эта ситуация могла вызвать. Мы постараемся быстро завершить рецензирование, чтобы Вы получили окончательное решение как можно скорее.</p><p>Мы свяжемся с Вами, если нам понадобится дополнительная помощь.</p><p>Если у Вас есть какие-то вопросы, пожалуйста, свяжитесь со мной через <a href=\"{$authorSubmissionUrl}\">страницу Вашего материала</a>.</p><p>С уважением,</p><p>{$signature}</p>"
+
+msgid "emails.editorDecisionCancelReviewRound.subject"
+msgstr "Раунд рецензирования Вашего материала был отменен"
+
+msgid "emails.editorDecisionCancelReviewRound.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Недавно мы запустили новый раунд рецензирования для Вашего материала «{$submissionTitle}». Сейчас мы отменяем этот раунд рецензирования.</p><p>Иногда решение о начале раунда рецензирования может быть случайно записано в нашей системе и мы должны отменить этот раунд. Приношу Вам свои извинения за ту путаницу, которую эта ситуация могла вызвать.</p><p>Мы свяжемся с Вами, если нам понадобится дополнительная помощь.</p><p>Если у Вас есть какие-то вопросы, пожалуйста, свяжитесь со мной через <a href=\"{$authorSubmissionUrl}\">страницу Вашего материала</a>.</p><p>С уважением,</p><p>{$signature}</p>"
+
+msgid "emails.reviewResendRequest.subject"
+msgstr "Повторный запрос Вашей рецензии для журнала «{$contextName}»"
+
+msgid "emails.reviewResendRequest.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Недавно Вы отклонили наш запрос на рецензирование материала «{$submissionTitle}» для журнала «{$contextName}». Я пишу Вам, чтобы узнать, может Вы всё-таки сможете провести рецензирование этого материала.</p><p>Мы будем благодарны, если Вы сможете дать эту рецензию, но также поймём, если Вы не сможете это сделать в данный момент. В любом случае, пожалуйста, <a href=\"{$reviewAssignmentUrl}\">примите или отклоните запрос</a> до {$responseDueDate}, чтобы мы смогли найти другого рецензента.</p><p>Если у Вас есть какие-то вопросы, пожалуйста, свяжитесь со мной.</p><p>С уважением,</p>{$signature}"
+
+msgid "emails.footer.unsubscribe"
+msgstr "<br><br>—<br><a href=\"{$unsubscribeUrl}\">Отписаться</a> от писем, отправляемых журналом <a href=\"{$contextUrl}\">«{$contextName}»</a>."
+
+msgid "emails.footer.unsubscribe.discussion"
+msgstr "<br><br>—<br>Ответить на этот комментарий на <a href=\"{$submissionUrl}\">#{$submissionId} {$authorsShort}</a> или <a href=\"{$unsubscribeUrl}\">отписаться</a> от писем, отправляемых журналом <a href=\"{$contextUrl}\">«{$contextName}»</a>."
+
+msgid "emails.footer.unsubscribe.automated"
+msgstr "<br><br>—<br>Это автоматическое сообщение, отправленное из журнала <a href=\"{$contextUrl}\">«{$contextName}»</a>. Вы можете <a href=\"{$unsubscribeUrl}\">отписаться</a> от таких писем в любой момент."
+
+msgid "emailTemplate.variable.unsubscribe"
+msgstr "Ссылка для отказа от подписки на это письмо."
+
+msgid "emails.discussion.subject"
+msgstr "Сообщение о журнале «{$contextName}»"
+
+msgid "emails.discussion.body"
+msgstr "Пожалуйста, введите свое сообщение."
+
+msgid "emails.versionCreated.subject"
+msgstr "Была создана новая версия материала для «{$submissionTitle}»"
+
+msgid "emails.versionCreated.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Это автоматическое сообщение, информирующее Вас о том, что была создана новая версия Вашего материала «{$submissionTitle}». Вы можете просмотреть эту версию на странице Вашего материала по следующей ссылке:</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a></p><hr><p>Это автоматическое письмо, отправленное из журнала <a href=\"{$contextUrl}\">«{$contextName}»</a>.</p>"
+
+msgid "emails.reviewComplete.subject"
+msgstr "Рецензирование завершено: {$reviewerName} рекомендует {$reviewRecommendation} для #{$submissionId} {$authorsShort} — «{$submissionTitle}»"
+
+msgid "emails.reviewComplete.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Рецензент {$reviewerName} завершил следующую рецензию:</p><p><a href=\"{$submissionUrl}\">#{$submissionId} {$authorsShort} — «{$submissionTitle}»</a><br /><b>Рекомендация:</b> {$reviewRecommendation}<br /><b>Тип:</b> {$reviewMethod}</p><p>Войдите в систему, чтобы <a href=\"{$submissionUrl}\">просмотреть все файлы и комментарии</a>, предоставленные этим рецензентом.</p>"
+
+msgid "emails.reviewEdit.subject"
+msgstr "Изменилось Ваше задание на рецензию для журнала «{$contextName}»"
+
+msgid "emails.reviewEdit.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Редактор изменил Ваше задание на рецензирование для журнала «{$contextName}». Пожалуйста, ознакомьтесь с приведенной ниже информацией и сообщите нам, если у Вас возникнут вопросы.</p><p><a href=\"{$reviewAssignmentUrl}\">{$submissionTitle}</a><br /><b>Тип:</b> {$reviewMethod}<br /><b>Принять или отклонить до:</b> {$responseDueDate}<br /><b>Отправить рецензию до:</b> {$reviewDueDate}</p><p>Вы можете войти в систему, чтобы <a href=\"{$reviewAssignmentUrl}\">выполнить эту рецензию</a> в любой момент.</p>"
+
+msgid "emails.reviewConfirm.subject"
+msgstr "Согласие на рецензию: {$reviewerName} принимает задание на рецензию для #{$submissionId} {$authorsShort} — «{$submissionTitle}»"
+
+msgid "emails.reviewConfirm.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Рецензент {$reviewerName} дал согласие на следующую рецензию:</p><p><a href=\"{$submissionUrl}\">#{$submissionId} {$authorsShort} — «{$submissionTitle}»</a><br /><b>Тип:</b> {$reviewMethod}</p><p><b>Срок отправки рецензии:</b> {$reviewDueDate}</p><p>Войдите в системк, чтобы <a href=\"{$submissionUrl}\">просмотреть все задания на рецензию</a> для этого материала.</p><br><br>—<br>Это автоматическое сообщение, отправленное из журнала <a href=\"{$contextUrl}\">«{$contextName}»</a>."
+
+msgid "emails.submissionSavedForLater.subject"
+msgstr "Завершите отправку материала в журнал «{$contextName}»"
+
+msgid "emails.submissionSavedForLater.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Данные о Вашем материале были сохранены в нашей системе, но он еще не был отправлен на рассмотрение. Вы можете в любое время вернуться в систему для завершения отправки материала, перейдя по ссылке ниже.</p><p><a href=\"{$submissionWizardUrl}\">{$authorsShort} — «{$submissionTitle}»</a></p><hr><p>Это автоматическое письмо, отправленное из журнала <a href=\"{$contextUrl}\">«{$contextName}»</a>.</p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "Новому материалу необходимо назначить редактора: «{$submissionTitle}»"
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Следующий материал поступил в журнал, но редактор ему не назначен.</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$authors}</p><p><b>Аннотация</b></p>{$submissionAbstract}<p>Пожалуйста, назначьте редактора, который будет отвечать за материал, нажав на название материала выше и назначив редактора в разделе «Участники».</p><hr><p>Это автоматическое письмо, отправленное из журнала <a href=\"{$contextUrl}\">«{$contextName}»</a>.</p>"
+
+msgid "emails.submissionAckNotUser.description"
+msgstr "Это письмо автоматически отправляется авторам, указанным в новом материале, которые не являются автором-отправителем."
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Подтверждение отправки"
+
+msgid "emails.submissionAckNotAuthor.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Вы были указаны в качестве соавтора материала, направленного в журнал «{$contextName}». Отправитель, {$submitterName}, указал следующую информацию:</p><p>{$submissionTitle}<br>{$authorsWithAffiliation}</p><p>Если что-то в этой информации неправильно или Вы не хотите, чтобы Вас указывали в этом материале, пожалуйста, свяжитесь со мной.</p><p>Спасибо за выбор журнала «{$contextName}» для публикации Вашей работы.</p><p>С уважением,</p>{$contextSignature}"
+
+msgid "emails.manualPaymentNotification.subject"
+msgstr "Уведомление о платеже"
+
+msgid "emails.manualPaymentNotification.body"
+msgstr "Необходимо обработать ручной платеж для журнала {$contextName} и пользователя «{$senderUsername}».<br />\n<br />\nОплачиваемый элемент: «{$paymentName}».<br />\nСтоимость составляет {$paymentAmount} ({$paymentCurrencyCode}).<br />\n<br />\nЭто письмо было создано плагином Manual Payment системы Open Journal Systems."
+
+#, fuzzy
+#~ msgid "emails.reviewAck.description"
+#~ msgstr "Это письмо отправляется редактором раздела в качестве подтверждения получения рецензии на статью и благодарности рецензенту за его вклад."
+
+msgid "emails.orcidCollectAuthorId.subject"
+msgstr "ORCID материала"
+
+msgid "emails.orcidCollectAuthorId.body"
+msgstr ""
+"{$recipientName}!<br/>\n"
+"<br/>\n"
+"Вы были указаны как автор материала, отправленного в «{$contextName}».<br/>\n"
+"Чтобы подтвердить свое авторство, пожалуйста, добавьте свой идентификатор ORCID к этому материалу, перейдя по приведенной ниже ссылке.<br/>\n"
+"<br/>\n"
+"<a href=\"{$authorOrcidUrl}\"><img id=\"orcid-id-logo\" src=\"https://info.orcid.org/wp-content/uploads/2020/12/ORCIDiD_icon16x16.png\" width='16' height='16' alt=\"ORCID iD icon\" style=\"display: block; margin: 0 .5em 0 0; padding: 0; float: left;\"/>Создать или подключить ваш ORCID iD</a><br/>\n"
+"<br/>\n"
+"<br>\n"
+"<a href=\"{$orcidAboutUrl}\">Дополнительная информация об ORCID в «{$contextName}»</a><br/>\n"
+"<br/>\n"
+"Если у Вас есть какие-либо вопросы, пожалуйста, свяжитесь со мной.<br/>\n"
+"<br/>\n"
+"{$contextSignature}<br/>\n"
+""
+
+msgid "emails.orcidCollectAuthorId.description"
+msgstr "Этот шаблон письма используется для сбора идентификаторов ORCID с авторов."
+
+msgid "emails.orcidRequestAuthorAuthorization.subject"
+msgstr "Запрос доступа к записи ORCID"
+
+msgid "emails.orcidRequestAuthorAuthorization.body"
+msgstr ""
+"Уважаемый(ая) {$recipientName},<br>\n"
+"<br>\n"
+"Вы были указаны как автор материала «{$submissionTitle}», отправленного в «{$contextName}».\n"
+"<br>\n"
+"<br>\n"
+"Пожалуйста, разрешите нам добавить ваш ORCID id к этому материалу, а также добавить материал в ваш профиль ORCID после публикации.<br>\n"
+"Перейдите по ссылке на официальный сайт ORCID, войдите в систему со своей учётной записью и авторизуйте доступ, следуя инструкциям.<br>\n"
+"<br>\n"
+"<a href=\"{$authorOrcidUrl}\" style=\"display: inline-flex; align-items: center; background-color: white; text-align: center; padding: 10px 20px; text-decoration: none; border-radius: 5px; border: 2px solid #d7d4d4;\"><img id=\"orcid-id-logo\" src=\"https://info.orcid.org/wp-content/uploads/2020/12/ORCIDiD_icon16x16.png\" width='16' height='16' alt=\"ORCID iD icon\" style=\"display: block; margin: 0 .5em 0 0; padding: 0; float: left;\"/>Создать или подключить ваш ORCID iD</a><br/>\n"
+"<br>\n"
+"<br>\n"
+"Нажмите здесь, чтобы подтвердить вашу учётную запись в ORCID: <a href=\"{$authorOrcidUrl}\">{$authorOrcidUrl}.</a>\n"
+"<br>\n"
+"<br>\n"
+"<a href=\"{$orcidAboutUrl}\">Подробнее об ORCID в «{$contextName}»</a><br/>\n"
+"<br>\n"
+"<br>\n"
+"Если у вас есть какие-либо вопросы, пожалуйста, свяжитесь со мной.<br>\n"
+"<br>\n"
+"{$contextSignature}<br>\n"
+""
+
+msgid "emails.orcidRequestAuthorAuthorization.description"
+msgstr "Этот шаблон письма используется для запроса доступа к записи ORCID у авторов."
+
+msgid "emailTemplate.variable.orcidAboutUrl"
+msgstr "URL-адрес страницы об ORCID"
+
+msgid "emailTemplate.variable.authorOrcidUrl"
+msgstr "Ссылка для OAuth-авторизации ORCID"
+
+msgid "emails.userRoleAssignmentInvitationNotify.userGroupSectionEndingDate"
+msgstr "Окончание {$dateEnd}"
+
+msgid "emails.userRoleAssignmentInvitationNotify.newlyAssignedRoles"
+msgstr "<p><h2>Назначенные новые роли</h2></p>"
+
+msgid "emails.userRoleAssignmentInvitationNotify.alreadyAssignedRoles"
+msgstr "<p><h2>Уже назначенные роли</h2></p>"
+
+msgid "emailTemplate.variable.invitation.inviterRole"
+msgstr "Это роль отправителя приглашения"
+
+msgid "emails.orcidRequestUpdateScope.description"
+msgstr "Это письмо отправляется для запроса области OAuth членского API для ORCID."
+
+msgid "emails.orcidRequestUpdateScope.body"
+msgstr ""
+"Уважаемый {$recipientName},<br>\n"
+"<br>\n"
+"Вы указаны как участник (автор или рецензент) в подаче рукописи \"{$submissionTitle}\" в {$contextName}.<br>\n"
+"<br>\n"
+"Ранее вы предоставили {$contextName} разрешение указывать ваш ORCID iD на сайте, и теперь нам требуются обновлённые права для добавления вашего вклада в ваш профиль ORCID.<br>\n"
+"Перейдите по ссылке на официальный сайт ORCID, войдите в свой профиль и авторизуйте доступ, следуя инструкциям.<br>\n"
+"<br>\n"
+"<a href=\"{$authorOrcidUrl}\" style=\"display: inline-flex; align-items: center; background-color: white; text-align: center; padding: 10px 20px; text-decoration: none; border-radius: 5px; border: 2px solid #d7d4d4;\"><img id=\"orcid-id-logo\" src=\"https://info.orcid.org/wp-content/uploads/2020/12/ORCIDiD_icon16x16.png\" width='16' height='16' alt=\"ORCID iD icon\" style=\"display: block; margin: 0 .5em 0 0; padding: 0; float: left;\"/>Зарегистрируйте или подключите ваш ORCID iD</a><br/>\n"
+"<br>\n"
+"<br>\n"
+"Нажмите здесь, чтобы обновить вашу учётную запись с ORCID: <a href=\"{$authorOrcidUrl}\">{$authorOrcidUrl}.</a><br>\n"
+"<br>\n"
+"<a href=\"{$orcidAboutUrl}\">Подробнее об ORCID в {$contextName}</a><br/>\n"
+"<br>\n"
+"<br>\n"
+"Если у вас есть вопросы, пожалуйста, свяжитесь со мной.<br>\n"
+"<br>\n"
+"{$contextSignature}<br>\n"
+""
+
+msgid "mailable.userRoleAssignmentInvitationNotify.description"
+msgstr "Это письмо отправляется пользователям, которых приглашают получить определённые роли"
+
+msgid "emails.userRoleAssignmentInvitationNotify.body"
+msgstr "<div class='email-container'>         <div class='email-header'>                 <h2>Приглашение к новой роли</h2>         </div>         <div class='email-content'>                 <p>Уважаемый {$recipientName},</p>                 <p>В связи с вашей экспертизой, {$inviterName} пригласил вас принять новые роли в {$contextName}.</p>                 <p>В {$contextName} мы ценим вашу конфиденциальность. Поэтому мы предприняли шаги, чтобы полностью соответствовать требованиям GDPR. Эти шаги включают вашу ответственность за ввод собственных данных и выбор того, кто может видеть какую информацию. Дополнительную информацию о том, как мы обрабатываем ваши данные, вы можете найти в нашей Политике конфиденциальности.</p>                 <div>{$existingRoles}</div>                 <div>{$rolesAdded}</div>                 <p>После принятия приглашения вы будете перенаправлены в {$contextName}.</p>                 <p>Пожалуйста, свяжитесь со мной, если у вас есть вопросы о процессе.</p>                 <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Принять приглашение</a></td></tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Отклонить приглашение</a></td></tr>        </table>                 <p>С уважением,</p>                 <p>{$contextName}</p> </div></div>"
+
+msgid "emails.userRoleAssignmentInvitationNotify.userGroupSection"
+msgstr "<div class='section'>    <div class='section-number'>{$sectionNumber}.</div>    <div class='section-content'>        <h2>{$sectionName}</h2>        <p>Starting from {$dateStart}</p>        <p>{$sectionEndingDate}</p>        <p>{$sectionMastheadAppear}</p>    </div></div>"
+
+msgid "emails.userRoleAssignmentInvitationNotify.userGroupSectionWillAppear"
+msgstr "Ваше имя будет отображаться в выходных данных {$contextName} в качестве {$sectionName}."
+
+msgid "emails.userRoleAssignmentInvitationNotify.userGroupSectionWillNotAppear"
+msgstr "Ваше имя не будет отображаться в выходных данных {$contextName} в качестве {$sectionName}."
+
+msgid "emailTemplate.variable.invitation.recipientName"
+msgstr "Это имя получателя приглашения"
+
+msgid "emailTemplate.variable.invitation.inviterName"
+msgstr "Это имя отправителя приглашения"
+
+msgid "emailTemplate.variable.invitation.rolesAdded"
+msgstr "Этот раздел описывает роли, которые будут добавлены пользователю после принятия приглашения"
+
+msgid "emailTemplate.variable.invitation.existingRoles"
+msgstr "Этот раздел описывает роли, которые пользователь уже имеет."
+
+msgid "emailTemplate.variable.invitation.acceptUrl"
+msgstr "Это URL для принятия приглашения"
+
+msgid "emailTemplate.variable.invitation.declineUrl"
+msgstr "Это URL для отклонения приглашения"
+
+msgid "emails.changeProfileEmailInvitationNotify.subject"
+msgstr "Подтвердите запрос на изменение контактного адреса электронной почты учётной записи"
+
+msgid "emails.changeProfileEmailInvitationNotify.description"
+msgstr "Это письмо отправляется пользователям, которые запрашивают изменение своего адреса электронной почты."
+
+msgid "emails.changeProfileEmailInvitationNotify.body"
+msgstr "<p>Уважаемый {$recipientName},</p><p>Вы получили это письмо, потому что кто‑то запросил изменение вашего адреса электронной почты на {$newEmail}.</p><p>Если этот запрос сделали вы, пожалуйста, <a href=\"{$acceptInvitationUrl}\">подтвердите</a> изменение адреса.</p><p>Вы всегда можете <a href=\"{$declineInvitationUrl}\">отклонить</a> это изменение адреса.</p><p>Пожалуйста, свяжитесь со мной, если у вас есть вопросы о подаче или процессе рецензирования.</p><p>С уважением,</p>{$siteContactName}"
+
+msgid "emails.orcidRequestUpdateScope.subject"
+msgstr "Запрос обновлённого доступа к записи ORCID"
+
+msgid "orcid.orcidRequestAuthorAuthorization.name"
+msgstr "orcidRequestAuthorAuthorization"
+
+msgid "orcid.orcidRequestUpdateScope.name"
+msgstr "orcidRequestUpdateScope"
+
+msgid "orcid.orcidCollectAuthorId.name"
+msgstr "orcidCollectAuthorId"
+
+msgid "mailable.userRoleEndNotify.name"
+msgstr "Уведомление о завершении роли пользователя"
+
+msgid "mailable.userRoleEndNotify.description"
+msgstr "Уведомление по электронной почте отправляется пользователю, когда он удаляется из роли."
+
+msgid "emails.userRoleEndNotify.subject"
+msgstr "Вы были удалены из роли"
+
+msgid "emails.userRoleEndNotify.body"
+msgstr "<div class='email-container'> <div class='email-header'> <h2>Удаление из роли</h2> </div> <div class='email-content'> <p>Уважаемый(ая) {$recipientName},</p> <p>Благодарим вас за участие в роли {$roleRemoved} в {$contextName}.</p> <p>Настоящее уведомление информирует вас о том, что вы были удалены из следующей роли в {$contextName}: <b>{$roleRemoved}</b>.</p> <p>Ваша учётная запись в {$contextName} остаётся активной, и все другие роли, которые вы занимали ранее, продолжают действовать.</p> <p>Пожалуйста, свяжитесь со мной, если у вас есть вопросы о процессе.</p> <p>С уважением,</p> <p>{$contextName}</p> </div></div>"
+
+msgid "emailTemplate.variable.userRoleEnd.roleRemoved"
+msgstr "Это название пользовательской роли, которая была удалена"
+
+msgid "mailable.userRoleAssignmentInvitationNotify.name"
+msgstr "Уведомление о приглашении пользователя к роли"
+
+msgid "emails.userRoleAssignmentInvitationNotify.subject"
+msgstr "Вы приглашены к новым ролям"
+
+msgid "mailable.userRoleMastheadUpdateNotify.name"
+msgstr "Уведомление об обновлении отображения роли пользователя в выходных данных"
+
+msgid "emails.userRoleMastheadUpdateNotify.subject"
+msgstr "Отображение вас в выходных данных журнала было обновлено"
+
+msgid "emailTemplate.variable.userRoleMastheadUpdateNotify.roleNameAndDates"
+msgstr "Это название, дата начала и окончания роли пользователя, для которой было обновлено отображение в выходных данных"
+
+msgid "emailTemplate.variable.userRoleMastheadUpdateNotify.roleNameAndDates.value"
+msgstr "{$roleName} ({$startDate} &ndash; {$endDate})"
+
+msgid "emailTemplate.variable.userRoleMastheadUpdateNotify.roleNameAndDates.startDate"
+msgstr "{$roleName} (с {$startDate})"
+
+msgid "emailTemplate.variable.userRoleMastheadUpdateNotify.roleNameAndDates.endDate"
+msgstr "{$roleName} (до {$endDate})"
+
+msgid "emailTemplate.variable.userRoleMastheadUpdateNotify.appearOnMasthead"
+msgstr "Сообщение, если пользователь отображается в выходных данных для этой роли."
+
+msgid "mailable.userRoleMastheadUpdateNotify.description"
+msgstr "Уведомление по электронной почте, отправляемое пользователю при обновлении его отображения в выходных данных для роли."
+
+msgid "emails.userRoleMastheadUpdateNotify.body"
+msgstr "<div class='email-container'>     <div class='email-header'>         <h2>Отображение роли в выходных данных обновлено</h2>     </div>     <div class='email-content'>         <p>Уважаемый(ая) {$recipientName},</p>         <p>Ваше отображение в выходных данных журнала для роли {$roleNameAndDates} в {$contextName} было обновлено.</p>         <p>Новая настройка: {$appearOnMasthead}</p>         <p>Если у вас есть вопросы об этом изменении, пожалуйста, обратитесь к менеджеру журнала.</p>         <p>С уважением,</p>         <p>{$contextName}</p>     </div> </div>"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Подтверждение сброса пароля"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr ""
+"Мы получили запрос на сброс Вашего пароля на сайте «{$siteTitle}».<br />\n"
+"<br />\n"
+"Если Вы не отправляли этот запрос, пожалуйста, проигнорируйте это письмо и Ваш пароль не будет изменен. Если Вы хотите сбросить свой пароль, то щелкните по ссылке ниже.<br />\n"
+"<br />\n"
+"Сбросить мой пароль: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n"
+"<br />\n"
+"{$siteContactName}"
+
+msgid "emails.userRegister.subject"
+msgstr "Регистрация в журнале"
+
+msgid "emails.userRegister.body"
+msgstr ""
+"Здравствуйте, {$recipientName}!<br />\n"
+"<br />\n"
+"Теперь Вы зарегистрированы как пользователь в журнале «{$contextName}». В этом письме мы указали Ваши имя пользователя и пароль, которые потребуются для работы с этим журналом через сайт. Вы в любой момент можете попросить, чтобы Вас удалили из списка пользователей журнала, для этого просто свяжитесь со мной.<br />\n"
+"<br />\n"
+"Имя пользователя: {$recipientUsername}<br />\n"
+"Пароль: {$password}<br />\n"
+"<br />\n"
+"С уважением,<br />\n"
+"{$signature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Подтвердите свою учетную запись"
+
+msgid "emails.userValidateContext.body"
+msgstr ""
+"Здравствуйте, {$recipientName}!<br />\n"
+"<br />\n"
+"Вы создали учетную запись в журнале «{$contextName}», но перед тем как начать ее использовать, Вам нужно подтвердить свой адрес электронной почты. Чтобы сделать это, просто пройдите по ссылке ниже:<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"С уважением,<br />\n"
+"{$contextSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Подтвердите свою учетную запись"
+
+msgid "emails.userValidateSite.body"
+msgstr ""
+"Здравствуйте, {$recipientName}!<br />\n"
+"<br />\n"
+"Вы создали учетную запись на сайте «{$siteTitle}», но перед тем как начать её использовать, Вам нужно подтвердить адрес электронной почты. Чтобы сделать это, просто пройдите по ссылке ниже:<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"С уважением,<br />\n"
+"{$siteSignature}"
+
+msgid "emails.reviewerRegister.subject"
+msgstr "Регистрация в качестве рецензента в журнале «{$contextName}»"
+
+msgid "emails.reviewerRegister.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Принимая во внимание Ваш опыт, мы взяли на себя смелость зарегистрировать Вас в базе данных потенциальных рецензентов для журнала «{$contextName}». Это не налагает на Вас никаких обязательств, а просто позволяет нам обращаться к Вам при поступлении в наш журнал материалов, рецензентом которых Вы могли бы стать. Получив предложение дать рецензию, Вы сможете увидеть название и аннотацию рукописи в запросе, и у Вас всегда будет возможность принять или отклонить это предложение. Вы также в любой момент можете попросить, чтобы мы удалили Ваше имя из этого списка рецензентов.</p><p>Мы высылаем Вам имя пользователя и пароль, которые используются при любом взаимодействии с нашим журналом через веб-сайт. Например, Вы можете откорректировать свои данные в профиле пользователя, указав интересующую Вас как рецензента тематику.</p><p>Имя пользователя: {$recipientUsername}<br /> Пароль: {$password}</p><p>С уважением,</p>{$signature}"
+
+msgid "emails.issuePublishNotify.subject"
+msgstr "Только что опубликован: {$issueIdentification} журнала «{$contextName}»"
+
+msgid "emails.issuePublishNotify.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Журнал «{$contextName}» рад сообщить, что только что был опубликован наш последний выпуск <a href=\"{$issueUrl}\">{$issueIdentification}</a>. Мы приглашаем вас ознакомиться с материалами выпуска и поделиться этой работой с вашим научным сообществом.</p><p>Благодарим наших авторов, рецензентов и редакторов за их неоценимый вклад, а наших читателей — за постоянный интерес к нашей работе.</p><div>{$issueToc}</div><p>С уважением,</p>{$signature}"
+
+msgid "emails.editorAssign.subject"
+msgstr "Вы были назначены редактором материала в журнале «{$contextName}»"
+
+msgid "emails.editorAssign.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Вам поручен контроль прохождения через редакционный процесс следующего материала:</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$authors}</p><p><b>Аннотация</b></p>{$submissionAbstract}<p>Если Вы считаете, что данный материал соответствует тематике журнала «{$contextName}», пожалуйста, направьте его на этап рецензирования, выбрав «Отправить на рецензию», а затем назначив рецензентов, щелкнув на «Добавить рецензента».</p><p>Если материал не подходит для этого журнала, пожалуйста отклоните его.</p><p>Заранее благодарю.</p><p>С уважением,</p>{$contextSignature}"
+
+msgid "emails.editorAssignReview.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Вам поручен контроль прохождения через процесс рецензирования следующего материала.</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$authors}</p><p><b>Аннотация</b></p>{$submissionAbstract}<p>Пожалуйста, войдите в систему, чтобы <a href=\"{$submissionUrl}\">просмотреть материал</a> и назначить квалифицированных рецензентов. Вы можете назначить рецензента, щелкнув на «Добавить рецензента».</p><p>Заранее благодарю.</p><p>С уважением,</p>{$signature}"
+
+msgid "emails.editorAssignProduction.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Вам поручен контроль прохождения через процесс публикации следующего материала.</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$authors}</p><p><b>Аннотация</b></p>{$submissionAbstract}<p>Пожалуйста, войдите в систему, чтобы <a href=\"{$submissionUrl}\">просмотреть материал</a>. Когда файлы для публикации будут готовы, загрузите их в раздел <strong>Публикация > Гранки</strong>. Затем запланируйте материал к публикации, нажав на кнопку <strong>«Запланировать для публикации»</strong>.</p><p>Заранее благодарю.</p><p>С уважением,</p>{$signature}"
+
+msgid "emails.reviewRequest.subject"
+msgstr "Приглашение к рецензированию"
+
+msgid "emails.reviewRequest.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Я полагаю, что Вы могли бы быть прекрасным рецензентом для материала, который был направлен в журнал «{$contextName}». Название и аннотация статьи приведены ниже, и я надеюсь, что Вы возьметесь выполнить эту важную задачу для нас.</p><p>Если Вы можете дать рецензию, то её надо сделать к {$reviewDueDate}. Вы можете просмотреть материал, загрузить файлы рецензии и отправить Вашу рецензию, войдя в систему на сайте журнала и следуя шагам по ссылке ниже.</p><p><a href=\"{$reviewAssignmentUrl}\">{$submissionTitle}</a></p><p><b>Аннотация</b></p>{$submissionAbstract}<p>Пожалуйста, <a href=\"{$reviewAssignmentUrl}\">подтвердите Ваше согласие или откажитесь</a> от рецензирования до <b>{$responseDueDate}</b>.</p><p>Вы можете связаться со мной, если у Вас есть какие-то вопросы относительно материала или процесса рецензирования.</p><p>Благодарю Вас за рассмотрение этой просьбы. Мы высоко ценим вашу помощь.</p><p>С уважением,</p>{$signature}"
+
+msgid "emails.reviewResponseOverdueAuto.subject"
+msgstr "Сможете ли Вы сделать рецензию этого материала для нас?"
+
+msgid "emails.reviewResponseOverdueAuto.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Это письмо — автоматическое напоминание из журнала «{$contextName}» о нашем запросе Вашей рецензии на материал «{$submissionTitle}».</p><p>Вы получили это письмо, поскольку мы ещё не получили от Вас информации о том, что Вы сможете или не сможете сделать рецензию на этот материал.</p><p>Пожалуйста, воспользуйтесь нашей системой управления материалами, чтобы принять или отклонить этот запрос на рецензию и чтобы мы знали о Вашем решении.</p><p>Если Вы сможете дать рецензию на этот материал, то её нужно прислать до {$reviewDueDate}. Вы можете следовать шагам процесса рецензирования, чтобы просмотреть материал, загрузить файлы рецензии и отправить Ваши комментарии по рецензии.</p><p><a href=\"{$reviewAssignmentUrl}\">{$submissionTitle}</a></p><p><b>Аннотация</b></p>{$submissionAbstract}<p>Пожалуйста, свяжитесь со мной, если у Вас есть какие-то вопросы по материалу или процессу рецензирования.</p><p>Благодарю Вас за рассмотрение этой просьбы. Мы высоко ценим вашу помощь.</p><p>С уважением,</p>{$contextSignature}"
+
+msgid "emails.reviewRequestSubsequent.subject"
+msgstr "Запрос на рецензирование исправленного материала"
+
+msgid "emails.reviewRequestSubsequent.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Благодарю Вас за рецензирование материала <a href=\"{$reviewAssignmentUrl}\">«{$submissionTitle}»</a>. Авторы ознакомились с отзывами рецензентов и прислали откорректированную версию их работы. В связи с этим хочу спросить Вас: сможете ли Вы принять участие во втором раунде рецензирования этого материала?</p><p>Если Вы сможете дать рецензию на этот материал, то её нужно прислать до {$reviewDueDate}. Вы можете <a href=\"{$reviewAssignmentUrl}\">следовать шагам процесса рецензирования</a>, чтобы просмотреть материал, загрузить файлы рецензии и отправить Ваши комментарии по рецензии.</p><p><a href=\"{$reviewAssignmentUrl}\">{$submissionTitle}</a></p><p><b>Аннотация</b></p>{$submissionAbstract}<p>Пожалуйста, <a href=\"{$reviewAssignmentUrl}\">подтвердите Ваше согласие или откажитесь</a> от рецензирования до <b>{$responseDueDate}</b>.</p><p>Пожалуйста, свяжитесь со мной, если у Вас есть какие-то вопросы по материалу или процессу рецензирования.</p><p>Благодарю Вас за рассмотрение этой просьбы. Мы высоко ценим вашу помощь.</p><p>С уважением,</p>{$signature}"
+
+msgid "emails.reviewCancel.subject"
+msgstr "Запрос на рецензирование отменен"
+
+msgid "emails.reviewCancel.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Недавно мы просили Вас дать рецензию на материал, присланный в журнал «{$contextName}», и теперь решили отменить наш запрос на рецензирование Вами материала «{$submissionTitle}».</p><p>Мы приносим свои извинения за причиненное Вам беспокойство и надеемся, что в будущем мы сможем к Вам обратиться за помощью в рецензировании материалов для нашего журнала.</p><p>Если у Вас есть вопросы, пожалуйста, свяжитесь со мной.</p>{$signature}"
+
+msgid "emails.reviewReinstate.subject"
+msgstr "Можете ли Вы ещё отрецензировать кое-что для «{$contextName}»?"
+
+msgid "emails.reviewReinstate.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Мы недавно отменили наш запрос на Вашу рецензию для материала «{$submissionTitle}» в журнал «{$contextName}». Сейчас мы изменили это решение и надеемся, что Вы ещё можете дать эту рецензию.</p><p>Если Вы можете помочь нашему журналу с процессом рецензирования данного материала, Вы можете <a href=\"{$reviewAssignmentUrl}\">войти в систему</a>, чтобы просмотреть материал, загрузить файлы рецензии и отправить Вашу рецензию.</p><p>Если у Вас есть какие-то вопросы, пожалуйста, свяжитесь со мной.</p><p>С уважением,</p>{$signature}"
+
+msgid "emails.reviewDecline.subject"
+msgstr "Не могу дать рецензию"
+
+msgid "emails.reviewDecline.body"
+msgstr ""
+"Уважаемые редакторы!<br />\n"
+"<br />\n"
+"Боюсь, что в данный момент я не могу дать рецензию на материал «{$submissionTitle}» для журнала «{$contextName}». Благодарю вас, что обратились ко мне, в другой раз также не стесняйтесь, обращайтесь ко мне.<br />\n"
+"<br />\n"
+"{$senderName}"
+
+msgid "emails.reviewRemind.subject"
+msgstr "Напоминание о необходимости завершить рецензирование"
+
+msgid "emails.reviewRemind.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Это напоминание о нашем запросе Вашей рецензии на материал «{$submissionTitle}» для журнала «{$contextName}». Мы надеялись получить эту рецензию до {$reviewDueDate} и будем рады, если Вы как можно скорее ее подготовите.</p><p>Вы можете <a href=\"{$reviewAssignmentUrl}\">войти в систему</a> и следовать шагам процесса рецензирования: просмотреть материал, загрузить файлы рецензии и отправить Ваши комментарии по рецензии.</p><p>Если Вам нужно продлить срок отправки рецензии, пожалуйста, свяжитесь со мной. Жду вашего ответа.</p><p>Заранее спасибо и с уважением,</p>{$signature}"
+
+msgid "emails.reviewRemindAuto.subject"
+msgstr "Напоминание о необходимости завершить рецензирование"
+
+msgid "emails.reviewRemindAuto.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Это письмо — автоматическое напоминание из журнала «{$contextName}» о нашем запросе Вашей рецензии на материал «{$submissionTitle}».</p><p>Мы ожидали получить Вашу рецензию до {$reviewDueDate} и мы будем рады получить её, если Вы как можно скорее ее подготовите.</p><p>Пожалуйста, <a href=\"{$reviewAssignmentUrl}\">войдите в систему</a> и следуйте шагам процесса рецензирования, чтобы просмотреть материал, загрузить файлы рецензии и отправить Ваши комментарии по рецензии.</p><p>Если Вам нужно продлить срок отправки рецензии, пожалуйста, свяжитесь со мной. Жду вашего ответа.</p><p>Заранее спасибо и с уважением,</p>{$contextSignature}"
+
+msgid "emails.editorDecisionAccept.subject"
+msgstr "Ваш материал был принят в «{$contextName}»"
+
+msgid "emails.editorDecisionAccept.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p> Хочу Вам с радостью сообщить, что мы решили принять Ваш материал без дополнительной доработки. После тщательного рецензирования мы полагаем, что Ваш материал «{$submissionTitle}» соответствует или превосходит наши ожидания. Мы с удовольствием опубликуем его в «{$contextName}» и благодарим Вас за выбор нашего журнала для публикации.</p><p>Ваш материал будет опубликован в одном из будущих выпусков журнала «{$contextName}» и Вы сможете включить его в список своих публикаций. Мы понимаем, что каждый успешный материал — это тяжелая работа, и хотим поздравить Вас с достижением этого этапа.</p><p>Далее Ваш материал пройдёт этапы литературного редактирования и вёрстки, чтобы подготовить его к публикации.</p><p>Вскоре Вы получите дальнейшие инструкции.</p><p>Если у Вас есть какие-то вопросы, пожалуйста, свяжитесь со мной через <a href=\"{$authorSubmissionUrl}\">страницу Вашего материала</a>.</p><p>С уважением,</p>{$signature}"
+
+msgid "emails.editorDecisionSkipReview.subject"
+msgstr "Ваш материал отправлен на корректуру"
+
+msgid "emails.editorDecisionSkipReview.body"
+msgstr ""
+"<p>Уважаемый {$recipientName}!</p>\n"
+"<p>Я рад сообщить Вам, что мы решили принять Ваш материал без рецензирования. Мы считаем, что материал {$submissionTitle} полностью соответствует требованиям нашего журнала и не нуждается в дополнительной экспертной оценке. Мы рады опубликовать Ваш материал в журнале {$contextName} и благодарим Вас за выбор нашего журнала для публикации результатов Ваших исследований.</p>\n"
+"<p>Ваша статья будет опубликована в ближайшем выпуске журнала {$contextName}, и Вы сможете включить её в Ваш список публикаций. Мы понимаем, какая серьёзная работа предшествует каждой научной публикации, и хотим поздравить Вас с её успешным завершением.</p>\n"
+"<p>Теперь Ваш материал будет отредактирован и отформатирован для подготовки к публикации. </p>\n"
+"<p>В ближайшее время Вы получите от меня дальнейшие инструкции.</p>\n"
+"<p>Если у Вас возникли вопросы, пожалуйста, свяжитесь со мной из Вашего <a href=\"{$authorSubmissionUrl}\">аккаунта</a>.</p>\n"
+"<p>С уважением,</p>\n"
+"<p>{$signature}</p>\n"
+""
+
+msgid "emails.layoutRequest.subject"
+msgstr "Материал «{$submissionId}» готов к верстке в «{$contextAcronym}»"
+
+msgid "emails.layoutRequest.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Новый материал готов для верстки:</p><p><a href=\"{$submissionUrl}\">{$submissionId} — {$submissionTitle}</a><br />{$contextName}</p><ol><li>Щелкните по URL материала выше.</li><li>Скачайте «Файлы для публикации» и используйте их для создания гранок в соответствии со стандартами журнала.</li><li>Загрузите гранки в раздел «Публикация» материала.</li><li>Используйте «Обсуждения публикации», чтобы уведомить редактора о готовности гранок.</li></ol><p>Если Вы не можете выполнить эту работу в данное время или у Вас есть какие-то вопросы, пожалуйста, свяжитесь со мной. Спасибо за Ваш вклад в наш журнал.</p><p>С уважением,</p>{$signature}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Гранки сделаны"
+
+msgid "emails.layoutComplete.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Гранки для следующего материала уже свёрстаны и готовы для финальной вычитки.</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$contextName}</p><p>Если у Вас есть какие-либо вопросы, пожалуйста, свяжитесь со мной.</p><p>С уважением,</p><p>{$signature}</p>"
+
+msgid "emails.emailLink.subject"
+msgstr "Эта статья может быть Вам интересна"
+
+msgid "emails.emailLink.body"
+msgstr "Полагаем, что Вам будет интересно посмотреть материал «{$submissionTitle}» (авторы: {$authors}), опубликованную в Томе {$volume}, № {$number} ({$year}) журнала «{$contextName}» по адресу &quot;{$submissionUrl}&quot;."
+
+msgid "emails.emailLink.description"
+msgstr "Этот шаблон письма позволяет зарегистрированному читателю возможность отправить информацию о статье тому, кому она может быть интересна. Возможность доступна через «Инструменты читателя» и должна быть включена управляющим журнала на странице «Инструменты читателя: Администрирование»."
+
+msgid "emails.subscriptionNotify.subject"
+msgstr "Уведомление о подписке"
+
+msgid "emails.subscriptionNotify.body"
+msgstr ""
+"Здравствуйте, {$recipientName}!<br />\n"
+"<br />\n"
+"Вы теперь зарегистрированы в нашей онлайн-системе управления журналом как подписчик журнала «{$contextName}» со следующей подпиской:<br />\n"
+"<br />\n"
+"{$subscriptionType}<br />\n"
+"<br />\n"
+"Чтобы получить доступ к контенту, который доступен только для подписчиков, просто войдите на сайт журнала со своим именем пользователя «{$recipientUsername}».<br />\n"
+"<br />\n"
+"Как только Вы войдете в систему, Вы можете в любой момент изменить Ваш профиль пользователя и пароль.<br />\n"
+"<br />\n"
+"Пожалуйста, обратите внимание, что если у Вас есть подписка на всю организацию, то пользователям Вашей организации не нужно будет входить в систему, так как запросы на контент, предоставляемый по подписке, автоматически будут аутентифицированы системой.<br />\n"
+"<br />\n"
+"Если у Вас есть какие-либо вопросы, пожалуйста, не стесняйтесь, связывайтесь со мной.<br />\n"
+"<br />\n"
+"{$subscriptionSignature}"
+
+msgid "emails.openAccessNotify.subject"
+msgstr "Читать бесплатно: {$issueIdentification} журнала «{$contextName}» теперь в открытом доступе"
+
+msgid "emails.openAccessNotify.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Журнал «{$contextName}» рад сообщить, что выпуск <a href=\"{$issueUrl}\">{$issueIdentification}</a> теперь находится в открытом доступе. Для чтения этого номера подписка больше не требуется.</p><p>Благодарю Вас за постоянный интерес к нашей работе,</p>{$contextSignature}"
+
+msgid "emails.subscriptionBeforeExpiry.subject"
+msgstr "Уведомление об окончании срока подписки"
+
+msgid "emails.subscriptionBeforeExpiry.body"
+msgstr ""
+"Здравствуйте, {$recipientName}!<br />\n"
+"<br />\n"
+"Ваша подписка на журнал «{$contextName}» истекает в ближайшее время.<br />\n"
+"<br />\n"
+"{$subscriptionType}<br />\n"
+"Дата окончания подписки: {$expiryDate}<br />\n"
+"<br />\n"
+"Чтобы Ваш доступ к этому журналу не прерывался, пожалуйста, перейдите на сайт журнала и продлите Вашу подписку. Вы можете войти на сайт журнала со своим именем пользователя «{$recipientUsername}».<br />\n"
+"<br />\n"
+"Если у Вас есть какие-либо вопросы, пожалуйста, не стесняйтесь, связывайтесь со мной.<br />\n"
+"<br />\n"
+"{$subscriptionSignature}"
+
+msgid "emails.subscriptionAfterExpiry.subject"
+msgstr "уведомление об окончании срока подписки"
+
+msgid "emails.subscriptionAfterExpiry.body"
+msgstr ""
+"Здравствуйте, {$recipientName}!<br />\n"
+"<br />\n"
+"Закончилась Ваша подписка на «{$contextName}».<br />\n"
+"<br />\n"
+"{$subscriptionType}<br />\n"
+"Дата окончания: {$expiryDate}<br />\n"
+"<br />\n"
+"Для возобновления подписки, пожалуйста зайдите на сайт журнала. Вы можете авторизоваться в системе с помощью вашего логина &quot;{$recipientUsername}&quot;.<br />\n"
+"<br />\n"
+"Если у Вас возникли вопросы, пожалуйста, свяжитесь со мной.<br />\n"
+"<br />\n"
+"{$subscriptionSignature}"
+
+msgid "emails.subscriptionAfterExpiryLast.subject"
+msgstr "Срок подписки истек — последнее напоминание"
+
+msgid "emails.subscriptionAfterExpiryLast.body"
+msgstr ""
+"Здравствуйте, {$recipientName}!<br />\n"
+"<br />\n"
+"Срок Вашей подписки на журнал «{$contextName}» истек.<br />\n"
+"Пожалуйста, обратите внимание, что это — последнее напоминание, которое будет отправлено Вам электронной почтой.<br />\n"
+"<br />\n"
+"{$subscriptionType}<br />\n"
+"Дата окончания подписки: {$expiryDate}<br />\n"
+"<br />\n"
+"Для продления Вашей подписки, пожалуйста, перейдите на сайт журнала. Вы можете войти на сайт журнала со своим именем пользователя «{$recipientUsername}».<br />\n"
+"<br />\n"
+"Если у Вас есть какие-либо вопросы, пожалуйста, не стесняйтесь, связывайтесь со мной.<br />\n"
+"<br />\n"
+"{$subscriptionSignature}"
+
+msgid "emails.subscriptionPurchaseIndl.subject"
+msgstr "Покупка подписки: индивидуальная"
+
+msgid "emails.subscriptionPurchaseIndl.body"
+msgstr ""
+"На сайте была приобретена индивидуальная подписка на журнал «{$contextName}» со следующими деталями.<br />\n"
+"<br />\n"
+"Тип подписки:<br />\n"
+"{$subscriptionType}<br />\n"
+"<br />\n"
+"Пользователь:<br />\n"
+"{$subscriberDetails}<br />\n"
+"<br />\n"
+"Информация о членстве (если указана):<br />\n"
+"{$membership}<br />\n"
+"<br />\n"
+"Для просмотра или редактирования этой подписки, пожалуйста, используйте следующий URL.<br />\n"
+"<br />\n"
+"URL подписки: <a href=\"{$subscriptionUrl}\">{$subscriptionUrl}</a><br />\n"
+""
+
+msgid "emails.subscriptionPurchaseInstl.subject"
+msgstr "Покупка подписки: на организацию"
+
+msgid "emails.subscriptionPurchaseInstl.body"
+msgstr ""
+"На сайте была приобретена для организации подписка на журнал «{$contextName}» со следующими деталями. Для активации подписки, пожалуйста, используйте приведенный URL подписки и установите статус подписки в «Активна».<br />\n"
+"<br />\n"
+"Тип подписки:<br />\n"
+"{$subscriptionType}<br />\n"
+"<br />\n"
+"Организация:<br />\n"
+"{$institutionName}<br />\n"
+"{$institutionMailingAddress}<br />\n"
+"<br />\n"
+"Доменное имя (если указано):<br />\n"
+"{$domain}<br />\n"
+"<br />\n"
+"IP-диапазоны (если указаны):<br />\n"
+"{$ipRanges}<br />\n"
+"<br />\n"
+"Контактное лицо:<br />\n"
+"{$subscriberDetails}<br />\n"
+"<br />\n"
+"Информация о членстве (если указана):<br />\n"
+"{$membership}<br />\n"
+"<br />\n"
+"Для просмотра или редактирования этой подписки, пожалуйста, используйте следующий URL.<br />\n"
+"<br />\n"
+"URL подписки: <a href=\"{$subscriptionUrl}\">{$subscriptionUrl}</a><br />\n"
+""
+
+msgid "emails.subscriptionRenewIndl.subject"
+msgstr "Продление подписки: индивидуальная"
+
+msgid "emails.subscriptionRenewIndl.body"
+msgstr ""
+"На сайте была продлена индивидуальная подписка на журнал «{$contextName}» со следующими деталями.<br />\n"
+"<br />\n"
+"Тип подписки:<br />\n"
+"{$subscriptionType}<br />\n"
+"<br />\n"
+"Пользователь:<br />\n"
+"{$subscriberDetails}<br />\n"
+"<br />\n"
+"Информация о членстве (если указана):<br />\n"
+"{$membership}<br />\n"
+"<br />\n"
+"Для просмотра или редактирования этой подписки, пожалуйста, используйте следующий URL.<br />\n"
+"<br />\n"
+"URL подписки: <a href=\"{$subscriptionUrl}\">{$subscriptionUrl}</a><br />\n"
+""
+
+msgid "emails.subscriptionRenewInstl.subject"
+msgstr "Продление подписки: на организацию"
+
+msgid "emails.subscriptionRenewInstl.body"
+msgstr ""
+"На сайте для организации была продлена подписка на журнал «{$contextName}» со следующими деталями.<br />\n"
+"<br />\n"
+"Тип подписки:<br />\n"
+"{$subscriptionType}<br />\n"
+"<br />\n"
+"Организация:<br />\n"
+"{$institutionName}<br />\n"
+"{$institutionMailingAddress}<br />\n"
+"<br />\n"
+"Доменное имя (если указано):<br />\n"
+"{$domain}<br />\n"
+"<br />\n"
+"IP-диапазоны (если указаны):<br />\n"
+"{$ipRanges}<br />\n"
+"<br />\n"
+"Контактное лицо:<br />\n"
+"{$subscriberDetails}<br />\n"
+"<br />\n"
+"Информация о членстве (если указана):<br />\n"
+"{$membership}<br />\n"
+"<br />\n"
+"Для просмотра или редактирования этой подписки, пожалуйста, используйте следующий URL.<br />\n"
+"<br />\n"
+"URL подписки: <a href=\"{$subscriptionUrl}\">{$subscriptionUrl}</a><br />\n"
+""
+
+msgid "emails.revisedVersionNotify.subject"
+msgstr "Загружена исправленная версия"
+
+msgid "emails.revisedVersionNotify.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Автор загрузил исправленную версию для материала <b>{$authorsShort} — «{$submissionTitle}»</b>. </p><p>Как назначенного редактора мы просим Вас войти в систему, <a href=\"{$submissionUrl}\">просмотреть исправленную версию</a> и принять решение о приёме, отклонении или отправке материала на дальнейшее рецензирование.</p><br><br>—<br>Это автоматическое сообщение из журнала <a href=\"{$contextUrl}\">«{$contextName}»</a>."
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "Активность журнала за {$month} {$year} года"
+
+msgid "emails.statisticsReportNotification.body"
+msgstr ""
+"\n"
+"Здравствуйте, {$recipientName}! <br />\n"
+"<br />\n"
+"Отчёт об активности журнала за {$month} {$year} года уже доступен. Ключевые статистические параметры этого месяца приведены ниже.<br />\n"
+"<ul>\n"
+"\t<li>Новых материалов за месяц: {$newSubmissions}</li>\n"
+"\t<li>Отклонено материалов за месяц: {$declinedSubmissions}</li>\n"
+"\t<li>Принято материалов за месяц: {$acceptedSubmissions}</li>\n"
+"\t<li>Общее число материалов в системе: {$totalSubmissions}</li>\n"
+"</ul>\n"
+"Войдите в систему, чтобы посмотреть более подробные отчёты о <a href=\"{$editorialStatsLink}\">тенденциях редакции</a> и <a href=\"{$publicationStatsLink}\">статистике опубликованных статей</a>. Полная копия отчёта о тенденциях редакции за данный месяц прилагается к письму.<br />\n"
+"<br />\n"
+"С уважением,<br />\n"
+"{$contextSignature}"
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.announcement.body"
+msgstr ""
+"<b>{$announcementTitle}</b><br />\n"
+"<br />\n"
+"{$announcementSummary}<br />\n"
+"<br />\n"
+"Посетите наш веб-сайт, чтобы прочитать <a href=\"{$announcementUrl}\">объявление полностью</a>."
+
+msgid "emails.paymentRequestNotification.subject"
+msgstr "Уведомление о необходимости оплаты"
+
+msgid "emails.paymentRequestNotification.body"
+msgstr "<p>Здравствуйте, {$recipientName}!</p><p>Поздравляем с принятием Вашего материала «{$submissionTitle}» к публикации в журнале «{$contextName}». Теперь, когда Ваш материал принят, мы хотели бы попросить вас оплатить взнос за публикацию.</p><p>Эта сумма покрывает производственные расходы, связанные с подготовкой вашего материала к публикации. Чтобы произвести оплату, пожалуйста посетите <a href=\"{$queuedPaymentUrl}\">{$queuedPaymentUrl}</a>.</p><p>Если у вас есть вопросы, пожалуйста, ознакомьтесь с нашим <a href=\"{$submissionGuidelinesUrl}\">Руководством по подаче материалов</a></p>"
+
+msgid "emails.paymentRequestNotification.footer"
+msgstr "<br><br>—<br>Это автоматическое сообщение из журнала <a href=\"{$contextUrl}\">«{$contextName}»</a>."
+
+#~ msgid "mailable.subscriptionExpiredLast.description"
+#~ msgstr ""
+#~ "Здравствуйте, {$recipientName}!<br />\n"
+#~ "<br />\n"
+#~ "Срок Вашей подписки на журнал «{$contextName}» истек.<br />\n"
+#~ "<br />\n"
+#~ "{$subscriptionType}<br />\n"
+#~ "Дата окончания подписки: {$expiryDate}<br />\n"
+#~ "<br />\n"
+#~ "Для продления Вашей подписки, пожалуйста, перейдите на сайт журнала. Вы можете войти на сайт журнала со своим именем пользователя «{$recipientUsername}».<br />\n"
+#~ "<br />\n"
+#~ "Если у Вас есть какие-либо вопросы, пожалуйста, не стесняйтесь, связывайтесь со мной.<br />\n"
+#~ "<br />\n"
+#~ "{$signature}"
+
+#~ msgid "emails.editorDecisionBackToCopyediting.subject"
+#~ msgstr "Ваш материал был возвращён на корректуру"
+
+#~ msgid "emails.editorDecisionBackToSubmission.subject"
+#~ msgstr "Ваш материал был отправлен редактору на проверку"
+
+#~ msgid "emails.editorDecisionBackToSubmission.body"
+#~ msgstr ""
+#~ "<p>Уважаемый {$recipientName}!</p>\n"
+#~ "<p>Ваш материал {$submissionTitle} был возвращен на этап отправки материалов.\n"
+#~ "Редактор должен просмотреть Ваш материал перед отправкой на рецензирование.</p>\n"
+#~ "<p>Иногда решение о рецензировании материала принимается ошибочно\n"
+#~ "в нашей системе и мы должны вернуть материал на этап отправки. Я прошу прощения\n"
+#~ "за возникшую путаницу.</p><p>Мы свяжемся с Вами, если от Вас потребуются дополнительные действия.</p>\n"
+#~ "<p>Если у Вас возникли вопросы, пожалуйста, свяжитесь со мной из Вашего <a href=\"{$authorSubmissionUrl}\">аккаунта</a>.</p>\n"
+#~ "<p>С уважением,</p>\n"
+#~ "<p>{$signature}</p>\n"
+#~ ""
+
+#~ msgid "emails.editorDecisionBackToCopyediting.body"
+#~ msgstr ""
+#~ "<p>Уважаемый {$recipientName}!</p>\n"
+#~ "<p>Ваш материал {$submissionTitle} был возвращён на этап корректуры. \n"
+#~ "Он будет отредактирован и переформатирован для публикации.</p>\n"
+#~ "<p>Публикация Вашего материала планируется в одном из будущих выпусков журнала {$contextName}. Материал был возвращен на этап корректуры, поскольку он еще не готов для создания окончательных гранок.</p>\n"
+#~ "<p>Мы свяжемся с Вами, если нам понадобится дополнительная помощь.</p>\n"
+#~ "<p>Если у вас возникли вопросы, пожалуйста, свяжитесь со мной из вашего <a href=\"{$authorSubmissionUrl}\">аккаунта</a>.</p>\n"
+#~ "<p>С уважением,</p>\n"
+#~ "<p>{$signature}</p>\n"
+#~ ""
+
+#~ msgid "emails.notification.subject"
+#~ msgstr "Новое уведомление с сайта «{$contextName}»"
+
+#~ msgid "emails.notification.body"
+#~ msgstr ""
+#~ "Вы получили новое уведомление с сайта «{$contextName}»:<br />\n"
+#~ "<br />\n"
+#~ "{$notificationContents}<br />\n"
+#~ "<br />\n"
+#~ "Ссылка: {$notificationUrl}<br />\n"
+#~ "<br />\n"
+#~ "{$contextSignature}\n"
+#~ "<hr />{$unsubscribeLink}"

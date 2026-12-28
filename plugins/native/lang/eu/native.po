@@ -1,0 +1,40 @@
+# Oihan Odriozola <oodriozola@euskaltzaindia.eus>, 2025.
+# Informatikaria <informatikaria@ueu.eus>, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-05-27 13:35+0000\n"
+"Last-Translator: Informatikaria <informatikaria@ueu.eus>\n"
+"Language-Team: Basque <http://translate.pkp.sfu.ca/projects/ojs/"
+"importexport-native/eu/>\n"
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "plugins.importexport.native.displayName"
+msgstr "XML plugin natiboa"
+
+msgid "plugins.importexport.native.description"
+msgstr ""
+"Inportatu eta esportatu artikuluak eta zenbakiak OJSren jatorrizko XML "
+"formatuan (natiboan)."
+
+msgid "plugins.importexport.native.import"
+msgstr "Inportatu"
+
+msgid "plugins.importexport.native.exportSubmissions"
+msgstr "Esportatu artikuluak"
+
+msgid "plugins.importexport.native.exportIssues"
+msgstr "Esportatu zenbakiak"
+
+msgid "plugins.importexport.common.error.invalidFileExtension"
+msgstr "Fitxategi-luzapen baliogabea duen azaleko irudi bat zehaztu da."
+
+msgid "plugins.importexport.native.import.error.issueIdentificationDuplicate"
+msgstr ""
+"Lehendik existitzen den {$issueId} IDa duen zenbakia bat dator emandako \""
+"{$issueIdentification}\" zenbaki-identifikazioarekin. Zenbaki hori ez da "
+"aldatuko, baina artikuluak gehituko dira."

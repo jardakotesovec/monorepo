@@ -1,0 +1,97 @@
+.publication-facts {
+  max-width: 20rem;
+  margin-block: 1.5rem;
+  font-size: 0.875rem;
+}
+
+.publication-facts-title {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid;
+  border-radius: var(--radius, 0.25rem);
+  font-size: 1.125rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.publication-facts[open] > .publication-facts-title {
+  border-end-start-radius: 0;
+  border-end-end-radius: 0;
+}
+
+/* As the label on food: black on white in every theme. */
+.publication-facts-label {
+  padding: 0.5rem;
+  border: 2px solid #000;
+  border-top: 0;
+  background: #fff;
+  color: #000;
+}
+
+.publication-facts-table {
+  width: 100%;
+  border-top: 8px solid #000;
+  border-collapse: collapse;
+
+  & th {
+    text-align: start;
+    font-weight: 400;
+  }
+
+  & thead th {
+    padding-block: 0.25rem;
+    border-bottom: 3px solid #000;
+    font-size: 0.75rem;
+    vertical-align: bottom;
+  }
+
+  & tbody :is(th, td) {
+    padding-block: 0.25rem;
+    border-bottom: 1px solid #000;
+  }
+
+  & tbody tr:not(.publication-facts-main) th {
+    padding-inline-start: 1rem;
+  }
+
+  & :is(th, td):not(:first-child) {
+    padding-inline-start: 0.5rem;
+  }
+
+  & :is(th, td):last-child:not(:first-child) {
+    text-align: end;
+  }
+}
+
+.publication-facts-table .publication-facts-main > :is(th, td:nth-child(2)),
+.publication-facts-list dt {
+  font-weight: 700;
+}
+
+.publication-facts-list > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  padding-block: 0.25rem;
+  border-bottom: 1px solid #000;
+}
+
+.publication-facts-editors {
+  padding-block: 0.25rem;
+  border-bottom: 5px solid #000;
+}
+
+.publication-facts-more {
+  padding-top: 0.5rem;
+}
+
+.publication-facts-label :is(.publication-facts-link, .publication-facts-editors a) {
+  display: inline-block;
+  min-width: 1.5rem;
+  min-height: 1.5rem;
+  color: #006798;
+  text-decoration: underline;
+}
+
+.publication-facts-interests dt {
+  font-weight: 600;
+}

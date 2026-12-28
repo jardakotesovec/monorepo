@@ -1,0 +1,14 @@
+msgid ""
+msgstr ""
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.articles.displayName"
+msgstr "รายงานบทความ"
+
+msgid "plugins.reports.articles.description"
+msgstr ""
+"ส่วนเสริมนี้จัดทำรายงานในรูปแบบ CSV "
+"ซึ่งประกอบด้วยรายการบทความและข้อมูลที่เกี่ยวข้อง"

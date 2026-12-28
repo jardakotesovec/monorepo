@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Plugin pro poskytování oznámení o novinkách"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Zobrazit odkazy na oznámení na všech stránkách časopisu."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr "Zobrazit odkazy na oznámení pouze na úvodní stránce a stránce novinek."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Zobrazit odkazy na oznámení pouze na stránce novinek."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Tento plugin vytváří RSS/Atom web syndikace novinek na stránkách časopisu."

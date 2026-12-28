@@ -1,0 +1,49 @@
+msgid ""
+msgstr ""
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.datacite.settings.form.username"
+msgstr "Колдонуучу аты (символ)"
+
+msgid "plugins.importexport.datacite.settings.form.testMode.description"
+msgstr ""
+"DOI каттоо үчүн DataCite тест системасын колдонуңуз. Сураныч, продукцияда "
+"муну өчүрүүнү унутпаңыз."
+
+msgid "plugins.importexport.datacite.settings.form.testUsername"
+msgstr "Тесттик колдонуучу аты"
+
+msgid "plugins.importexport.datacite.settings.form.testPassword"
+msgstr "Тесттик сырсөз"
+
+msgid "plugins.importexport.datacite.settings.form.testDOIPrefix"
+msgstr "Тесттик DOI префикси"
+
+msgid "plugins.importexport.datacite.settings.form.testDOIPrefixRequired"
+msgstr ""
+"DOI каттоо үчүн тест системасын колдонууда тесттик DOI префикси талап "
+"кылынат."
+
+msgid "plugins.generic.datacite.description"
+msgstr "DataCite метадайындарын жайгаштырууну жана экспорттоону башкарат"
+
+msgid "plugins.generic.datacite.registrationAgency.name"
+msgstr "DataCite"
+
+msgid "plugins.importexport.datacite.intro"
+msgstr ""
+""
+"\t\tЭгерде сиз DataCite аркылуу DOIлерди каттагыңыз келсе, <a href=\"https"
+"://datacite.org/contact\" target=\"_blank\">DataCite башкы баракчасы</a> "
+"аркылуу Башкаруучу Агент менен байланышыңыз, ал сизди жергиликтүү DataCite "
+"мүчөсүнө багыттайт. Мүчө уюм менен байланыш түзгөндөн кийин, сизге туруктуу "
+"идентификаторлорду (DOI) түзүү жана байланышкан метадайындарды каттоо үчүн "
+"DataCite кызматына кирүү мүмкүнчүлүгү берилет. Эгерде сиздин өзүңүздүн "
+"колдонуучу атыңыз жана сырсөзүңүз жок болсо, DataCite XML форматына "
+"экспорттой аласыз, бирок OJS ичинен DataCite менен DOIлериңизди каттай "
+"албайсыз. Сураныч, DataCite каттоо кызматынын талаптарына байланыштуу сырсөз "
+"ачык текст түрүндө, б.а. шифрленбестен сакталаарын эске алыңыз.\n"
+"\t"

@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.webfeed.displayName"
+msgstr "افزونه بازخوراند وب"
+
+msgid "plugins.generic.webfeed.settings.issue"
+msgstr "نمایش بازخوراند وب فقط بر روی صفحات شماره مجله"
+
+msgid "plugins.generic.webfeed.settings.currentIssue"
+msgstr "نمایش موارد بر روی شماره جاری مجله"

@@ -1,0 +1,82 @@
+msgid ""
+msgstr ""
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.browse"
+msgstr "Navegar"
+
+msgid "plugins.block.browse.displayName"
+msgstr "Bloco de Navegação"
+
+msgid "plugins.block.browse.category"
+msgstr "Categorias"
+
+msgid "plugins.block.developedBy.displayName"
+msgstr "Bloco \"Desenvolvido Por\""
+
+msgid "plugins.block.developedBy.blockTitle"
+msgstr "Desenvolvido por"
+
+msgid "plugins.block.information.displayName"
+msgstr "Bloco Informações"
+
+msgid "plugins.block.information.link"
+msgstr "Informações"
+
+msgid "plugins.block.languageToggle.displayName"
+msgstr "Alteração de idioma"
+
+msgid "plugins.block.makeSubmission.displayName"
+msgstr "Bloco \"Nova Submissão\""
+
+msgid "plugins.block.makeSubmission.linkLabel"
+msgstr "Nova Submissão"
+
+msgid "plugins.block.subscription.displayName"
+msgstr "Plugin Bloco de Subscrição"
+
+msgid "plugins.block.subscription.blockTitle"
+msgstr "Subscrição"
+
+msgid "plugins.block.subscription.providedBy"
+msgstr "Acesso fornecido por: {$institutionName}"
+
+msgid "plugins.block.subscription.comingFromIP"
+msgstr "IP de proveniência: {$ip}"
+
+msgid "plugins.block.subscription.loginToVerifySubscription"
+msgstr ""
+"Aceda ao sistema para visualizar recursos disponíveis apenas a subscritores."
+
+msgid "plugins.block.subscription.subscriptionRequired"
+msgstr "É necessária uma subscrição para aceder a alguns recursos."
+
+msgid "plugins.block.subscription.subscriptionRequired.learnMore"
+msgstr "Saber Mais"
+
+msgid "plugins.generic.customBlockManager.customBlocks"
+msgstr "Blocos Personalizados"
+
+msgid "plugins.generic.customBlockManager.blockName"
+msgstr "Nome do Bloco"
+
+msgid "plugins.generic.customBlockManager.addBlock"
+msgstr "Adicionar Bloco"
+
+msgid "plugins.generic.customBlockManager.noneCreated"
+msgstr "Nenhum bloco personalizado criado."
+
+msgid "plugins.generic.customBlock.content"
+msgstr "Conteúdo"
+
+msgid "plugins.generic.customBlock.nameSuffix"
+msgstr "(Bloco personalizado)"
+
+msgid "plugins.generic.customBlock.showName"
+msgstr "Mostrar nome"
+
+msgid "plugins.generic.customBlock.showName.description"
+msgstr "Mostrar o nome deste bloco por cima do conteúdo do bloco."

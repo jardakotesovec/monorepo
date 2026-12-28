@@ -1,0 +1,111 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.pfl.displayName"
+msgstr "Módulo Publication Facts Label"
+
+msgid "plugins.generic.pfl.percentage"
+msgstr "{$num}%"
+
+msgid "plugins.generic.pfl.academicSociety.fieldLabel"
+msgstr "Nombre de la sociedad o acrónimo (límite de 18 caracteres incluyendo espacios)"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart"
+msgstr "Fecha de inicio"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart.description"
+msgstr "Si su revista no utilizaba el flujo editorial de OJS antes de una fecha concreta, especifíquela aquí para excluir los envíos previos a dicha fecha de la recolección de estadísticas. Publication Facts Label no se mostrará en los envíos anteriores a esta fecha."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj"
+msgstr "Directory of Open Access Journals"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline"
+msgstr "MEDLINE"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex"
+msgstr "Latindex"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.scholar"
+msgstr "Google Scholar"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj.validationFailed"
+msgstr "No se ha podido verificar la indexación de la revista en DOAJ. Asegúrese de que su revista esté indexada y de que el ISSN esté bien configurado en los ajustes de la revista."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline.validationFailed"
+msgstr "No se ha podido verificar la indexación de la revista en MEDLINE. Asegúrese de que su revista esté indexada y de que el ISSN esté bien configurado en los ajustes de la revista."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex.validationFailed"
+msgstr "No se ha podido verificar la indexación de la revista en Latindex. Asegúrese de que su revista esté indexada y de que el ISSN esté bien configurado en los ajustes de la revista."
+
+msgid "plugins.generic.pfl.scopus.description"
+msgstr "Vaya a la página <a href=\"https://www.scopus.com/sources.uri?zone=TopNavBar&origin=\" target=\"_new\">Fuentes</a> de Scopus y seleccione \"Title\" en el menú desplegable. Introduzca el título de la revista y, si está indexada, aparecerá como \"Result.\" Si la revista no está indexada, consulte el <a target=\"_new\" href=\"https://www.elsevier.com/solutions/scopus/how-scopus-works/content/content-policy-and-selection\">proceso</a> que hay que seguir para su inclusión. Haga clic en el título y copie la URL de la página aquí:"
+
+msgid "plugins.generic.pfl.wos.description"
+msgstr "Vaya a la página de <a href=\"https://mjl.clarivate.com/search-results\" target=\"_new\">Web of Science</a> e introduzca el nombre de la revista en la caja de búsqueda. Si la revista está indexada en Web of Science aparecerá como \"Result.\" Si la revista no está indexada, consulte el <a target=\"_new\" href=\"https://clarivate.com/products/scientific-and-academic-research/research-discovery-and-workflow-solutions/webofscience-platform/web-of-science-core-collection/editorial-selection-process/\">proceso</a> que hay que seguir para su inclusión. Copie la URL desde \"Share This Journal\" y péguela aquí:"
+
+msgid "plugins.generic.pfl.label.publicationFacts"
+msgstr "Publication Facts"
+
+msgid "plugins.generic.pfl.label.metric"
+msgstr "Métrico"
+
+msgid "plugins.generic.pfl.label.thisArticle"
+msgstr "Este artículo"
+
+msgid "plugins.generic.pfl.label.otherArticles"
+msgstr "Otros artículos"
+
+msgid "plugins.generic.pfl.label.peerReviewers"
+msgstr "Revisores/as por pares"
+
+msgid "plugins.generic.pfl.label.authorStatements"
+msgstr "Declaraciones del autor/a"
+
+msgid "plugins.generic.pfl.label.dataAvailability"
+msgstr "Disponibilidad de los datos"
+
+msgid "plugins.generic.pfl.label.externalFunding"
+msgstr "Financiación externa"
+
+msgid "plugins.generic.pfl.label.competingInterests"
+msgstr "Conflictos de interés"
+
+msgid "plugins.generic.pfl.label.forThisJournal"
+msgstr "Esta revista"
+
+msgid "plugins.generic.pfl.label.otherJournals"
+msgstr "Otras revistas"
+
+msgid "plugins.generic.pfl.label.articlesAccepted"
+msgstr "Artículos aceptados"
+
+msgid "plugins.generic.pfl.label.daysToPublication"
+msgstr "Días hasta la publicación"
+
+msgid "plugins.generic.pfl.label.indexedIn"
+msgstr "Indexada en"
+
+msgid "plugins.generic.pfl.label.editorAndBoard"
+msgstr "<a href=\"{$url}\">Lista</a> del equipo editorial"
+
+msgid "plugins.generic.pfl.label.academicSociety"
+msgstr "Sociedad"
+
+msgid "plugins.generic.pfl.label.publisher"
+msgstr "Editorial"
+
+msgid "plugins.generic.pfl.label.informationIcon"
+msgstr "Página de información de los datos de publicación."
+
+msgid "plugins.generic.pfl.label.notAvailable"
+msgstr "N/D"
+
+msgid "plugins.generic.pfl.label.yes"
+msgstr "Sí"
+
+msgid "plugins.generic.pfl.label.no"
+msgstr "No"

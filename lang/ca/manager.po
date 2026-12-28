@@ -1,0 +1,5408 @@
+# Jordi LC <jordi.lacruz@uab.cat>, 2021, 2023, 2024.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ca\n"
+"Language-Team: Catalan <http://translate.pkp.sfu.ca/projects/pkp-lib/manager/ca/>\n"
+"Last-Translator: Jordi LC <jordi.lacruz@uab.cat>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2024-04-26 18:03+0000\n"
+"POT-Creation-Date: 2019-11-19T10:49:40+00:00\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "manager.website.information"
+msgstr "Informació"
+
+msgid "manager.website.appearance"
+msgstr "Aparença"
+
+msgid "manager.website.imageFileRequired"
+msgstr "Heu d'introduir un fitxer d'imatge. Comproveu que hàgiu seleccionat un fitxer carregat."
+
+msgid "manager.announcements"
+msgstr "Avisos"
+
+msgid "manager.announcements.confirmDelete"
+msgstr "Segur que voleu suprimir de manera permanent l'avís {$title}?"
+
+msgid "manager.announcements.create"
+msgstr "Crea un avís nou"
+
+msgid "manager.announcements.createTitle"
+msgstr "Crea"
+
+msgid "manager.announcements.dateExpire"
+msgstr "Venciment"
+
+msgid "manager.announcements.datePublish"
+msgstr "Publicat"
+
+msgid "manager.announcements.deleteAnnouncement"
+msgstr "Eliminar avís"
+
+msgid "manager.announcements.edit"
+msgstr "Edita l’avís"
+
+msgid "manager.announcements.editTitle"
+msgstr "Edita"
+
+msgid "manager.announcements.form.dateExpireDayIncompleteDate"
+msgstr "Seleccioneu un any i/o un mes a més del dia per a la data de venciment."
+
+msgid "manager.announcements.form.dateExpire"
+msgstr "Data de venciment"
+
+msgid "manager.announcements.form.dateExpireInstructions"
+msgstr "L'avís es mostrarà als lectors/ores fins a aquesta data. Deixeu aquest camp en blanc si voleu que l'avís es mostri indefinidament."
+
+msgid "manager.announcements.form.dateExpireMonthIncompleteDate"
+msgstr "Seleccioneu un any i/o un dia a més del mes per a la data de venciment."
+
+msgid "manager.announcements.form.dateExpireValid"
+msgstr "Seleccioneu una data vàlida per al venciment de l’avís."
+
+msgid "manager.announcements.form.dateExpireYearIncompleteDate"
+msgstr "Seleccioneu un mes i/o un dia a més de l’any per a la data de venciment."
+
+msgid "manager.announcements.form.description"
+msgstr "Avís"
+
+msgid "manager.announcements.form.descriptionInstructions"
+msgstr "Text complet de l’avís."
+
+msgid "manager.announcements.form.descriptionRequired"
+msgstr "Heu d’introduir una descripció per a l’avís."
+
+msgid "manager.announcements.form.descriptionShortInstructions"
+msgstr "Descripció breu que es mostrarà juntament amb el títol de l’avís."
+
+msgid "manager.announcements.form.descriptionShortRequired"
+msgstr "Heu d’introduir una descripció breu per a l’avís."
+
+msgid "manager.announcements.form.descriptionShort"
+msgstr "Descripció breu"
+
+msgid "manager.announcements.form.saveAndCreateAnother"
+msgstr "Desa’l i crea’n un altre"
+
+msgid "manager.announcements.form.titleRequired"
+msgstr "Heu d’introduir un títol per a l’avís."
+
+msgid "manager.announcements.form.title"
+msgstr "Títol"
+
+msgid "manager.announcements.form.typeId"
+msgstr "Tipus"
+
+msgid "manager.announcements.form.typeIdValid"
+msgstr "Seleccioneu un tipus d’avís vàlid."
+
+msgid "manager.announcements.noneCreated"
+msgstr "No s’ha creat cap avís."
+
+msgid "manager.announcements.title"
+msgstr "Títol"
+
+msgid "manager.announcements.type"
+msgstr "Tipus"
+
+msgid "manager.announcementTypes"
+msgstr "Tipus d’avís"
+
+msgid "manager.announcementTypes.confirmDelete"
+msgstr "Advertiment! Tots els avisos pertanyents a aquest tipus d'avís també s'eliminaran. Esteu segur/a que voleu eliminar aquest avís de manera permanent?"
+
+msgid "manager.announcementTypes.create"
+msgstr "Crea un tipus d’avís"
+
+msgid "manager.announcementTypes.createTitle"
+msgstr "Crea"
+
+msgid "manager.announcementTypes.edit"
+msgstr "Edita el tipus d’avís"
+
+msgid "manager.announcementTypes.editTitle"
+msgstr "Edita"
+
+msgid "manager.announcementTypes.form.saveAndCreateAnother"
+msgstr "Desa’l i crea’n un altre"
+
+msgid "manager.announcementTypes.form.typeNameExists"
+msgstr "Ja existeix un tipus d’avís amb aquest nom."
+
+msgid "manager.announcementTypes.form.typeName"
+msgstr "Nom"
+
+msgid "manager.announcementTypes.form.typeNameRequired"
+msgstr "Cal que introduïu un nom per al tipus d’avís."
+
+msgid "manager.announcementTypes.noneCreated"
+msgstr "No s’ha creat cap tipus d’avís."
+
+msgid "manager.announcementTypes.typeName"
+msgstr "Tipus d’avís"
+
+msgid "manager.dois.actions.deposit.all"
+msgstr ""
+
+msgid "manager.dois.actions.deposit.label"
+msgstr ""
+
+msgid "manager.dois.actions.deposit.prompt"
+msgstr ""
+
+msgid "manager.dois.actions.markRegistered.label"
+msgstr ""
+
+msgid "manager.dois.actions.markRegistered.prompt"
+msgstr ""
+
+msgid "manager.dois.actions.markUnregistered.label"
+msgstr ""
+
+msgid "manager.dois.actions.markUnregistered.prompt"
+msgstr ""
+
+msgid "manager.dois.actions.markStale.label"
+msgstr ""
+
+msgid "manager.dois.actions.markStale.prompt"
+msgstr ""
+
+msgid "manager.dois.actions.export.label"
+msgstr ""
+
+msgid "manager.dois.actions.export.prompt"
+msgstr ""
+
+msgid "manager.dois.actions.assign.label"
+msgstr ""
+
+msgid "manager.dois.actions.assign.prompt"
+msgstr ""
+
+msgid "manager.dois.actions.depositAll.label"
+msgstr ""
+
+msgid "manager.dois.actions.depositAll.prompt"
+msgstr ""
+
+msgid "manager.dois.actions.description"
+msgstr ""
+
+msgid "manager.dois.actions.bulkActions"
+msgstr ""
+
+msgid "manager.dois.depositStatus"
+msgstr ""
+
+msgid "manager.dois.publicationStatus"
+msgstr ""
+
+msgid "manager.dois.registration.submittedDescription"
+msgstr ""
+
+msgid "manager.dois.registration.manuallyMarkedRegistered"
+msgstr ""
+
+msgid "manager.dois.registration.notSubmittedDescription"
+msgstr ""
+
+msgid "manager.dois.registration.notPublishedDescription"
+msgstr ""
+
+msgid "manager.dois.registration.viewError"
+msgstr ""
+
+msgid "manager.dois.registration.viewError.title"
+msgstr ""
+
+msgid "manager.dois.registration.viewRecord"
+msgstr ""
+
+msgid "manager.dois.registration.viewRecord.title"
+msgstr ""
+
+msgid "manager.dois.update.success"
+msgstr ""
+
+msgid "manager.dois.registration.depositDois"
+msgstr ""
+
+msgid "manager.dois.status.needsDoi"
+msgstr ""
+
+msgid "manager.dois.status.unregistered"
+msgstr ""
+
+msgid "manager.dois.status.submitted"
+msgstr ""
+
+msgid "manager.dois.status.registered"
+msgstr ""
+
+msgid "manager.dois.status.error"
+msgstr ""
+
+msgid "manager.dois.status.error.filterTitle"
+msgstr ""
+
+msgid "manager.dois.status.stale"
+msgstr ""
+
+msgid "manager.dois.filters.doiAssigned"
+msgstr ""
+
+msgid "manager.dois.status.needsDoi.description"
+msgstr ""
+
+msgid "manager.dois.filters.doiAssigned.description"
+msgstr ""
+
+msgid "manager.dois.status.unregistered.description"
+msgstr ""
+
+msgid "manager.dois.status.submitted.description"
+msgstr ""
+
+msgid "manager.dois.status.registered.description"
+msgstr ""
+
+msgid "manager.dois.status.error.description"
+msgstr ""
+
+msgid "manager.dois.status.stale.description"
+msgstr ""
+
+msgid "manager.dois.update.failedCreation"
+msgstr ""
+
+msgid "manager.dois.update.partialFailure"
+msgstr ""
+
+msgid "manager.dois.notification.exportSuccess"
+msgstr ""
+
+msgid "manager.dois.notification.markRegisteredSuccess"
+msgstr ""
+
+msgid "manager.dois.notification.markUnregisteredSuccess"
+msgstr ""
+
+msgid "manager.dois.notification.markStaleSuccess"
+msgstr ""
+
+msgid "manager.dois.notification.assignDoisSuccess"
+msgstr ""
+
+msgid "manager.dois.notification.depositQueuedSuccess"
+msgstr ""
+
+msgid "manager.dois.help.statuses.title"
+msgstr ""
+
+msgid "manager.dois.settings.relocated"
+msgstr ""
+
+msgid "manager.dois.settings.prefixRequired"
+msgstr ""
+
+msgid "doi.exceptions.missingPrefix"
+msgstr ""
+
+msgid "manager.genres.alertDelete"
+msgstr ""
+
+msgid "manager.institutions.edit"
+msgstr ""
+
+msgid "manager.institutions.form.ror"
+msgstr ""
+
+msgid "manager.institutions.form.ror.description"
+msgstr ""
+
+msgid "manager.institutions.form.ipRanges"
+msgstr ""
+
+msgid "manager.institutions.form.ipRangesInstructions"
+msgstr ""
+
+msgid "manager.institutions.deleteInstitution"
+msgstr ""
+
+msgid "manager.institutions.confirmDelete"
+msgstr ""
+
+msgid "manager.institutions.invalidIPRange"
+msgstr ""
+
+msgid "manager.publication.submissionStage"
+msgstr "Tramesa"
+
+msgid "manager.publication.reviewStage"
+msgstr "Revisió"
+
+msgid "manager.publication.editorialStage"
+msgstr "Edició"
+
+msgid "manager.publication.productionStage"
+msgstr "Producció"
+
+msgid "manager.publication.emails"
+msgstr "Correus electrònics"
+
+msgid "manager.publication.reviewerGuidance"
+msgstr "Guia per a revisors/es"
+
+msgid "manager.publication.reviewReminders.success"
+msgstr "S'han actualitzat els detalls de recordatori de revisió."
+
+msgid "manager.dois.title"
+msgstr ""
+
+msgid "manager.dois.registrationAgency.errorMessagePreamble"
+msgstr ""
+
+msgid "manager.emails.addEmail"
+msgstr "Afegir plantilla"
+
+msgid "manager.emails.createEmail"
+msgstr "Crea un missatge de correu electrònic"
+
+msgid "manager.emails.data"
+msgstr "Dades de plantilla de correu electrònic"
+
+msgid "manager.emails.details"
+msgstr "Detalls de plantilla"
+
+msgid "manager.emails.disable"
+msgstr "Inhabilita"
+
+msgid "manager.emails.disable.message"
+msgstr "Ara es desactivarà aquesta plantilla de missatge de correu electrònic.  Els processos del sistema que facin servir aquesta plantilla ho deixaran de fer.  Voleu confirmar aquesta operació?"
+
+msgid "manager.emails.editTestExample"
+msgstr "Edita l’exemple de missatge de correu electrònic de prova"
+
+msgid "manager.emails.emailTemplate"
+msgstr "Plantilla de missatge de correu electrònic"
+
+msgid "manager.emails.emailTemplates"
+msgstr "Plantilles de correu electrònic"
+
+msgid "manager.emails.otherTemplates"
+msgstr "Altres plantilles"
+
+msgid "manager.emails.emailTemplate.contextRequired"
+msgstr "Heu de proporcionar una ID de context quan afegiu una plantilla de correu electrònic."
+
+msgid "manager.emails.enabled"
+msgstr "Habilita aquesta plantilla de missatge de correu electrònic"
+
+msgid "manager.emails.enable"
+msgstr "Habilita"
+
+msgid "manager.emails.enable.message"
+msgstr "Ara s'activarà aquest correu electrònic.  Voleu confirmar aquesta operació?"
+
+msgid "manager.emails.form.emailKeyRequired"
+msgstr "Heu d'introduir-hi una clau per al missatge de correu electrònic que no contingui espais ni caràcters especials."
+
+msgid "manager.emails.form.bodyRequired"
+msgstr "Heu d’introduir un cos per al missatge de correu electrònic."
+
+msgid "manager.emails.form.subjectRequired"
+msgstr "Heu d’introduir un assumpte per al missatge de correu electrònic."
+
+msgid "manager.emails"
+msgstr "Plantilles de missatges de correu electrònic"
+
+msgid "manager.emails.resetAll"
+msgstr "Reiniciar-ho tot"
+
+msgid "manager.emails.resetAll.message"
+msgstr "Si restabliu totes les plantilles, es perdran totes les modificacions fetes a les plantilles de missatge de correu electrònic.  Voleu confirmar aquesta operació?"
+
+msgid "manager.emails.reset.message"
+msgstr "Si restabliu aquesta plantilla, totes les dades del missatge es restabliran als valors per defecte i es perdran totes les modificacions.  Voleu confirmar aquesta operació?"
+
+msgid "manager.emails.resetToDefault"
+msgstr "Reinicia als valors predeterminats"
+
+msgid "manager.emails.sentFrom"
+msgstr "Enviat des de"
+
+msgid "manager.emails.sentTo"
+msgstr "Enviat a"
+
+msgid "manager.export.usersToCsv.label"
+msgstr "Exportar a Excel/CSV"
+
+msgid "manager.export.usersToCsv.description"
+msgstr "Seleccioneu els usuaris/àries que s'han d'exportar a l'arxiu Excel/CSV."
+
+msgid "manager.filesBrowser"
+msgstr "Navegador de fitxers"
+
+msgid "manager.files.confirmDelete"
+msgstr "Voleu eliminar aquest fitxer o directori? Per poder eliminar un directori cal que estigui buit."
+
+msgid "manager.files.createDir"
+msgstr "Crea un directori"
+
+msgid "manager.files.emptyDir"
+msgstr "No s’ha trobat cap fitxer en aquest directori."
+
+msgid "manager.files.indexOfDir"
+msgstr "Índex de {$dir}"
+
+msgid "manager.files.parentDir"
+msgstr "Directori principal"
+
+msgid "manager.files.uploadedFiles"
+msgstr "Fitxers penjats"
+
+msgid "manager.files.uploadFile"
+msgstr "Carregar arxiu"
+
+msgid "manager.groups.confirmDelete"
+msgstr "Segur que voleu eliminar aquest grup?"
+
+msgid "manager.groups.createTitle"
+msgstr "Crear un títol"
+
+msgid "manager.groups.editTitle"
+msgstr "Editar el títol"
+
+msgid "manager.groups.form.groupTitleRequired"
+msgstr "Heu d’introduir un títol de grup."
+
+msgid "manager.groups.membership.addMember"
+msgstr "Afegeix un membre"
+
+msgid "manager.groups.membership.confirmDelete"
+msgstr "Esteu segur/a que voleu suprimir aquest membre del grup?"
+
+msgid "manager.groups.membership"
+msgstr "Membres"
+
+msgid "manager.groups.membership.noneCreated"
+msgstr "Aquest grup no té cap membre."
+
+msgid "manager.groups.membership.noUsers"
+msgstr "No s’ha trobat cap usuari/usuària."
+
+msgid "manager.groups.title"
+msgstr "Títol"
+
+msgid "manager.importExport"
+msgstr "Importació i exportació de dades"
+
+msgid "manager.language.reloadLocalizedDefaultSettings"
+msgstr "Torna a carregar els valors predeterminats"
+
+msgid "manager.languages.alternateLocaleInstructions"
+msgstr "Aquest sistema permet introduir determinades informacions crítiques en diverses llengües addicionals. Per utilitzar aquesta característica, seleccioneu configuracions regionals alternatives i trieu alguna de les opcions que es mostren a continuació."
+
+msgid "manager.languages.supportedLocalesInstructions"
+msgstr "Seleccioneu totes les configuracions regionals que seran compatibles amb el lloc web mitjançant un menú de selecció de llengua que apareixerà a totes les pàgines. Aquest menú només es mostrarà si heu seleccionat més d'una configuració regional."
+
+msgid "manager.payment.timestamp"
+msgstr "Data i hora"
+
+msgid "manager.people.existingUserRequired"
+msgstr "Heu d'introduir un usuari/ària ja existent."
+
+msgid "manager.people.confirmUnenroll"
+msgstr "Voleu donar de baixa aquest usuari/usuària?"
+
+msgid "manager.people.createUser"
+msgstr "Crea un usuari/usuària nou"
+
+msgid "manager.people.createUserGeneratePassword"
+msgstr "Genera una contrasenya aleatòria."
+
+msgid "manager.people.createUserSendNotify"
+msgstr "Envia a l’usuari/usuària un missatge de correu electrònic de benvinguda amb el seu nom d’usuari i la seva contrasenya."
+
+msgid "manager.people.disable"
+msgstr "Inhabilita"
+
+msgid "manager.people.doNotEnroll"
+msgstr "Sense cap rol"
+
+msgid "manager.people.editProfile"
+msgstr "Edició del perfil"
+
+msgid "manager.people.editUser"
+msgstr "Edita l’usuari/usuària"
+
+msgid "manager.people.emailUsers.emailSelectedUsers"
+msgstr "Envia un missatge de correu electrònic als usuaris/usuàries seleccionats"
+
+msgid "manager.people.emailUsers.emailUsersEnrolledAs"
+msgstr "Envia un missatge de correu electrònic als usuaris/usuàries donats d’alta com a"
+
+msgid "manager.people.emailUsers"
+msgstr "Envia un missatge de correu electrònic als usuaris/usuàries"
+
+msgid "manager.people.emailUsers.selectLocale"
+msgstr "Selecciona una configuració regional"
+
+msgid "manager.people.emailUsers.selectUsers"
+msgstr "Seleccioneu els usuaris/usuàries als quals voleu enviar un missatge de correu electrònic activant les caselles de selecció que hi ha al costat dels seus noms"
+
+msgid "manager.people.enable"
+msgstr "Habilita"
+
+msgid "manager.people.enroll"
+msgstr "Dóna d’alta l’usuari/usuària"
+
+msgid "manager.people.enrollment"
+msgstr "Altes"
+
+msgid "manager.people.enrollSelected"
+msgstr "Dóna d’alta els usuaris/usuàries seleccionats"
+
+msgid "manager.people.enrollSyncRole"
+msgstr "Sincronitza el rol"
+
+msgid "manager.people.enrollSync"
+msgstr "Sincronització d’altes"
+
+msgid "manager.people.enrollUserAsDescription"
+msgstr "Podeu assignar i desassignar rols als usuaris/usuàries en qualsevol moment."
+
+msgid "manager.people.enrollUserAs"
+msgstr "Dóna d’alta l’usuari/usuària com a"
+
+msgid "manager.people.invalidUser"
+msgstr "L’usuari/usuària sol·licitat no existeix."
+
+msgid "manager.people.mergeUser"
+msgstr "Fusiona l’usuari/usuària"
+
+msgid "manager.people.mergeUsers.confirm"
+msgstr "Esteu segur/a que voleu fusionar els comptes seleccionats amb nom d'usuari «{$oldAccountCount}» amb el compte amb nom d'usuari «{$newUsername}»?  Si ho feu, els comptes seleccionats amb nom d'usuari {$oldAccountCount} deixaran d'existir. Aquesta acció és irreversible."
+
+msgid "manager.people.mergeUsers"
+msgstr "Fusió d’usuaris/usuàries"
+
+msgid "manager.people.mustChooseRole"
+msgstr "Seleccioneu un rol a la part superior de la pàgina abans de fer clic a «Assigneu un rol a l'usuari/ària»."
+
+msgid "manager.people.mustProvideName"
+msgstr "Indiqueu un cognom per a l’usuari/usuària com a mínim."
+
+msgid "manager.people.noMatchingUsers"
+msgstr "No s’han trobat usuaris/àries."
+
+msgid "manager.people.noneEnrolled"
+msgstr "No hi ha cap usuari/usuària donat d’alta."
+
+msgid "manager.people"
+msgstr "Persones"
+
+msgid "manager.people.remove"
+msgstr "Suprimeix"
+
+msgid "manager.people.saveAndCreateAnotherUser"
+msgstr "Desa’l i crea’n un altre"
+
+msgid "manager.people.signedInAs"
+msgstr "Actualment esteu connectat com a {$username}"
+
+msgid "manager.people.signInAs"
+msgstr "Inicia la sessió com a"
+
+msgid "manager.people.signInAsUser"
+msgstr "Inicia la sessió com a usuari/usuària"
+
+msgid "manager.people.syncUsers"
+msgstr "Sincronització de les altes d’usuari/usuària"
+
+msgid "manager.people.unenroll"
+msgstr "Dóna de baixa"
+
+msgid "manager.people.userCreatedSuccessfully"
+msgstr "L’usuari/usuària s’ha creat amb èxit."
+
+msgid "manager.people.userMustChangePassword"
+msgstr "Demana a l’usuari/usuària que canviï la contrasenya quan torni a iniciar la sessió."
+
+msgid "manager.plugins.action"
+msgstr "Acció:"
+
+msgid "manager.plugins.disable"
+msgstr "Inhabilita"
+
+msgid "manager.plugins.enable"
+msgstr "Habilita"
+
+msgid "manager.plugins.pluginManagement"
+msgstr "Administració dels connectors"
+
+msgid "manager.plugins.sitePlugin"
+msgstr "Aquest mòdul s'utilitza a tot el lloc web. Només l'administrador/a del lloc web pot administrar aquest mòdul."
+
+msgid "manager.plugins"
+msgstr "Connectors del sistema"
+
+msgid "manager.readingTools"
+msgstr "Eines de lectura"
+
+msgid "manager.userSearch.searchByName"
+msgstr "Cercar usuari/ària per nom"
+
+msgid "manager.representative.inUse"
+msgstr "No podeu eliminar aquest representant perquè està assignat a les metadades de mercat per a un o més formats de publicació d'aquesta tramesa."
+
+msgid "manager.reviewerSearch.change"
+msgstr "Canviar"
+
+msgid "manager.reviewerSearch.searchByName"
+msgstr "Cerca un revisor/a pel nom"
+
+msgid "manager.reviewerSearch.searchByName.short"
+msgstr "Cerca per nom"
+
+msgid "manager.reviewerSearch.interests"
+msgstr "Interessos de revisió"
+
+msgid "manager.reviewerSearch.form.instructions"
+msgstr "Utilitzeu el formulari següent per establir els valors màxims per als termes que voleu cercar.  El formulari està precompletat amb les mitjanes calculades de cada camp."
+
+msgid "manager.roles"
+msgstr "Rols"
+
+msgid "manager.setup.statistics"
+msgstr ""
+
+msgid "manager.settings.statistics.geoUsageStats"
+msgstr ""
+
+msgid "manager.settings.statistics.geoUsageStats.description"
+msgstr ""
+
+msgid "manager.settings.statistics.geoUsageStats.disabled"
+msgstr ""
+
+msgid "manager.settings.statistics.geoUsageStats.countryLevel"
+msgstr ""
+
+msgid "manager.settings.statistics.geoUsageStats.regionLevel"
+msgstr ""
+
+msgid "manager.settings.statistics.geoUsageStats.cityLevel"
+msgstr ""
+
+msgid "manager.settings.statistics.institutionUsageStats"
+msgstr ""
+
+msgid "manager.settings.statistics.institutionUsageStats.description"
+msgstr ""
+
+msgid "manager.settings.statistics.institutionUsageStats.enable"
+msgstr ""
+
+msgid "manager.settings.statistics.publicSushiApi"
+msgstr ""
+
+msgid "manager.settings.statistics.publicSushiApi.description"
+msgstr ""
+
+msgid "manager.settings.statistics.publicSushiApi.public"
+msgstr ""
+
+#, fuzzy
+msgid "manager.statistics.reports"
+msgstr "Generador d’informes"
+
+msgid "manager.statistics.reports.description"
+msgstr "El sistema genera informes que fan un seguiment dels detalls relacionats amb l'ús del lloc i de les comunicacions durant un període determinat de temps. Els informes es generen en format CSV. Aquest format es pot visualitzar amb una aplicació de full de càlcul."
+
+msgid "manager.statistics.reports.month.label"
+msgstr "Feu servir el format AAAAMM."
+
+msgid "manager.statistics.reports.day.label"
+msgstr "Feu servir el format AAAAMMDD."
+
+msgid "manager.affiliationAndSupport"
+msgstr "Patrocinadors"
+
+msgid "manager.setup.dois"
+msgstr ""
+
+msgid "manager.setup.dois.setup"
+msgstr ""
+
+msgid "manager.setup.dois.registration"
+msgstr ""
+
+msgid "doi.manager.setup.automaticDeposit"
+msgstr ""
+
+msgid "doi.manager.setup.automaticDeposit.enable"
+msgstr ""
+
+msgid "doi.manager.setup.automaticDeposit.description"
+msgstr ""
+
+msgid "doi.manager.settings.doiPrefix.description"
+msgstr "El prefix DOI l'assignen les agències de registre (p. ex.,<a href=\"http://www.crossref.org\" target=\"_new\">Crossref</a>) i segueix el format 10.xxxx (p. ex., 10.1234):"
+
+msgid "doi.manager.settings.doiCreationTime.label"
+msgstr ""
+
+msgid "doi.manager.settings.doiCreationTime.description"
+msgstr ""
+
+msgid "doi.manager.settings.doiCreationTime.publication"
+msgstr ""
+
+msgid "doi.manager.settings.doiCreationTime.never"
+msgstr ""
+
+msgid "manager.setup.doiPrefix"
+msgstr ""
+
+msgid "doi.manager.settings.doiObjects"
+msgstr "Contingut de la revista"
+
+msgid "doi.manager.settings.doiPrefix.required"
+msgstr ""
+
+msgid "doi.manager.settings.doiSuffix"
+msgstr "Sufix DOI"
+
+msgid "doi.manager.settings.doiSuffix.pattern"
+msgstr ""
+
+msgid "doi.manager.settings.doiSuffix.custom"
+msgstr ""
+
+msgid "doi.manager.settings.enabledDoiTypes.error"
+msgstr ""
+
+msgid "doi.manager.settings.doiSuffix.description"
+msgstr "El sufix DOI pot tenir qualsevol forma, però ha de ser únic entre tots els objectes publicables amb el mateix prefix DOI assignat:"
+
+msgid "doi.manager.settings.doiSuffixDefault"
+msgstr "Utilitzar patrons predeterminats."
+
+msgid "doi.manager.settings.doiSuffixManual"
+msgstr ""
+
+msgid "doi.manager.settings.doiSuffixUserDefined"
+msgstr ""
+
+msgid "doi.manager.settings.registrationAgency.noPluginsEnabled.label"
+msgstr ""
+
+msgid "doi.manager.settings.registrationAgency.noPluginsEnabled.description"
+msgstr ""
+
+msgid "doi.manager.settings.doiVersioning"
+msgstr ""
+
+msgid "doi.authorization.enabledRequired"
+msgstr ""
+
+msgid "doi.manager.versions.countStatement"
+msgstr ""
+
+msgid "doi.manager.versions.view"
+msgstr ""
+
+msgid "doi.manager.versions.modalTitle"
+msgstr ""
+
+msgid "doi.editor.doiSuffixInvalidCharacters"
+msgstr ""
+
+msgid "manager.setup.publishing"
+msgstr "Detalls de publicació"
+
+msgid "manager.setup.publishingDescription"
+msgstr "El nom de l’organització que publica la revista apareix a la pàgina «Sobre la revista»."
+
+msgid "manager.setup.additionalContent"
+msgstr "Contingut addicional"
+
+msgid "manager.setup.additionalContent.description"
+msgstr "Tot el que introduïu aquí apareixerà a la pàgina d'inici."
+
+msgid "manager.setup.advanced"
+msgstr "Avançat"
+
+msgid "manager.setup.copyrightNotice"
+msgstr "Avís de drets d'autor"
+
+msgid "manager.setup.copyrightNotice.description"
+msgstr "Demanar que els autors/es acceptin el següent avís de drets d'autor com a part del procés de tramesa."
+
+msgid "manager.setup.authorGuidelines"
+msgstr "Directrius per a l’autor/a"
+
+msgid "manager.setup.authorGuidelines.description"
+msgstr "Les directrius recomanades inclouen estàndards de format i bibliografia juntament amb exemples de formats de citació habituals per utilitzar-se a les trameses."
+
+msgid "manager.setup.disableSubmissions"
+msgstr "Deshabilitar trameses"
+
+msgid "manager.setup.checklist"
+msgstr "Llista de comprovació"
+
+msgid "manager.setup.competingInterests"
+msgstr "Conflicte d’interessos"
+
+msgid "manager.setup.errorDeletingItem"
+msgstr "S’ha produït un error en suprimir aquest element."
+
+msgid "manager.setup.favicon"
+msgstr "Icona de web (Favicon)"
+
+msgid "manager.setup.homepageImage"
+msgstr "Imatge de la pàgina d'inici"
+
+msgid "manager.setup.homepageImage.description"
+msgstr "Carregueu una imatge per mostrar-la de manera destacada a la pàgina d'inici."
+
+msgid "manager.setup.homepageImageInvalid"
+msgstr "Ha fallat la càrrega de la imatge per a la capçalera de la pàgina inicial, o bé el format no és vàlid. Els formats acceptats són .gif, .jpg i .png."
+
+msgid "manager.setup.homeTitleImageInvalid"
+msgstr "Ha fallat la càrrega de la imatge del títol per a la capçalera de la pàgina inicial, o bé el format no és vàlid. Els formats acceptats són .gif, .jpg i .png."
+
+msgid "manager.setup.information.descriptionTitle"
+msgstr "Descripcions"
+
+msgid "manager.setup.layout.sidebar"
+msgstr "Barra lateral"
+
+msgid "manager.setup.layout.sidebar.invalidBlock"
+msgstr "El bloc {$name} no s'ha pogut trobar. Assegureu-vos que el mòdul està instal·lat i habilitat."
+
+msgid "manager.setup.loggingAndAuditing"
+msgstr "Registre i control"
+
+msgid "manager.setup.logo"
+msgstr "Logo"
+
+msgid "manager.setup.noTemporaryFile"
+msgstr "L'arxiu que heu carregat no s'ha trobat. Intenteu carregar-lo de nou."
+
+msgid "manager.setup.notifications"
+msgstr "Notificació de la tramesa de l'autor/a"
+
+msgid "manager.setup.notifications.copySpecifiedAddress"
+msgstr "Enviar una còpia a aquesta adreça de correu electrònic"
+
+msgid "manager.setup.notifyAllAuthors"
+msgstr ""
+
+msgid "manager.setup.notifyAllAuthors.description"
+msgstr ""
+
+msgid "manager.setup.notifyAllAuthors.allAuthors"
+msgstr ""
+
+msgid "manager.setup.notifyAllAuthors.assignedAuthors"
+msgstr ""
+
+msgid "manager.setup.submissionsNotifications"
+msgstr "Notificacions"
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact"
+msgstr "Notificar el contacte principal"
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.enabled"
+msgstr "Sí, enviar una còpia a {$email}"
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.disabled"
+msgstr "No"
+
+msgid "manager.setup.notifications.copySubmissionAckAddress"
+msgstr "No notificar"
+
+msgid "manager.setup.notifications.copySubmissionAckAddress.description"
+msgstr "S'enviarà una còpia del correu d'agraïment per la tramesa a totes les adreces incloses aquí. Separeu les diferents adreces de correu electrònic amb una coma. Exemple: one@example.com,two@example.com"
+
+msgid "manager.setup.notifications.copySubmissionAckAddress.invalid"
+msgstr "Una o més d'aquestes adreces de correu electrònic no són vàlides."
+
+msgid "manager.setup.notifications.description"
+msgstr "S'envia automàticament un correu electrònic als autors/es per agrair-los la seva tramesa. S'hauria d'haver enviat còpies d'aquest correu  a les persones següents:"
+
+msgid "manager.setup.notifyUsers"
+msgstr "Notificar"
+
+msgid "manager.setup.notifyUsers.description"
+msgstr "Seleccioneu els usuaris/àries que haurien de rebre la vostra notificació de correu electrònic."
+
+msgid "manager.setup.notifyUsers.copyDetails"
+msgstr "Enviar-me una còpia d'aquest correu electrònic a {$email}."
+
+msgid "manager.setup.notifyUsers.send"
+msgstr "Enviar correu electrònic"
+
+msgid "manager.setup.notifyUsers.confirm"
+msgstr "Esteu a punt d'enviar un correu electrònic a {$total} usuaris/àries. Segur que voleu enviar-lo?"
+
+msgid "manager.setup.notifyUsers.sending"
+msgstr "Enviant correu electrònic. No sortiu de la pàgina fins que l'enviament s'hagi completat."
+
+msgid "manager.setup.notifyUsers.sent"
+msgstr "El correu electrònic s'ha enviat correctament a tots els destinataris."
+
+msgid "manager.setup.notifyUsers.sendAnother"
+msgstr "Enviar un altre correu electrònic"
+
+msgid "manager.setup.openAccessPolicy"
+msgstr "Política d'accés obert"
+
+msgid "manager.setup.openAccessPolicy.description"
+msgstr "Si oferiu accés lliure immediat a tot el contingut publicat hauríeu d'introduir una descripció de la vostra política d'accés obert."
+
+msgid "manager.setup.pageHeaderLogoImageInvalid"
+msgstr "Ha fallat la càrrega de la imatge utilitzada com a logotip per a la capçalera de la pàgina, o bé el format no és vàlid. Els formats acceptats són .gif, .jpg i .png."
+
+msgid "manager.setup.pageFooter"
+msgstr "Peu de pàgina"
+
+msgid "manager.setup.pageFooter.description"
+msgstr "Introduïu qualsevol imatge, text o codi HTML que vulgueu que aparegui al peu del lloc web."
+
+msgid "manager.setup.peerReview.description"
+msgstr "Resumiu la política d'avaluació d'experts i els processos per a lectors/es i autors/es. Sovint aquesta descripció inclou el nombre de revisors/es involucrats habitualment en la revisió d'una tramesa, els criteris pels quals es regeixen per avaluar-les, el temps previst per dur-les a terme i els principis utilitzats per seleccionar revisors/es."
+
+msgid "manager.setup.principalContact"
+msgstr "Contacte principal"
+
+msgid "manager.setup.principalContactDescription"
+msgstr "Introduïu els detalls de contacte habituals per a la direcció editorial, per a la direcció administrativa o per al personal administratiu, els quals es mostraran en la part accessible públicament del lloc web."
+
+msgid "manager.setup.privacyStatement"
+msgstr "Declaració de privacitat"
+
+msgid "manager.setup.dateTime"
+msgstr "Data i hora"
+
+msgid "manager.setup.dateTime.descriptionTitle"
+msgstr "Formats de data i hora"
+
+msgid "manager.setup.dateTime.description"
+msgstr "Trieu el format preferit per a les dates i les hores. Podeu introduir un format personalitzat mitjançant els <a href='http://php.net/manual/en/datetime.format.php#refsect1-datetime.format-parameters'>caràcters de format</a> especials."
+
+msgid "manager.setup.dateTime.longDate"
+msgstr "Data"
+
+msgid "manager.setup.dateTime.shortDate"
+msgstr "Data (curta)"
+
+msgid "manager.setup.dateTime.time"
+msgstr "Hora"
+
+msgid "manager.setup.dateTime.longDateTime"
+msgstr "Data i hora"
+
+msgid "manager.setup.dateTime.shortDateTime"
+msgstr "Data i hora (curtes)"
+
+msgid "manager.setup.dateTime.custom"
+msgstr "Personalitzat"
+
+msgid "manager.setup.privacyStatement.description"
+msgstr "Aquesta declaració apareixerà durant el registre d'usuari/ària i la tramesa de l'autor/a, i també en la pàgina de privacitat disponible públicament. En algunes jurisdiccions és obligatori que mostreu com tracteu les dades dels usuaris/àries en aquesta declaració de privacitat."
+
+msgid "manager.setup.reviewOptions.defaultReviewResponseTime"
+msgstr "Data límit de resposta predeterminada"
+
+msgid "manager.setup.reviewOptions.defaultReviewCompletionTime"
+msgstr "Data límit de finalització predeterminada"
+
+msgid "manager.setup.reviewOptions.numWeeksPerResponse"
+msgstr "Nombre de setmanes per acceptar o rebutjar una sol·licitud de revisió."
+
+msgid "manager.setup.reviewOptions.neverSendReminder"
+msgstr "No m'ho recordis"
+
+msgid "manager.setup.reviewOptions.noteOnModification"
+msgstr "Els elements predeterminats es poden modificar per a cada revisió durant el procés editorial."
+
+msgid "manager.setup.reviewOptions.reminders.response"
+msgstr "Recordatori de resposta"
+
+msgid "manager.setup.reviewOptions.reminders.response.description"
+msgstr "Enviar un recordatori per correu electrònic si el revisor/a no ha respost a una sol·licitud de revisió diversos dies després de la data límit de resposta."
+
+msgid "manager.setup.reviewOptions.reminders.submit"
+msgstr "Recordatori de revisió"
+
+msgid "manager.setup.reviewOptions.reminders.submit.description"
+msgstr "Enviar un recordatori per correu electrònic si el revisor/a no ha emès una recomanació dins d'aquests dies després de la data límit de revisió."
+
+msgid "manager.setup.reviewOptions.reviewMode"
+msgstr "Mode de revisió predeterminat"
+
+msgid "manager.setup.reviewOptions.showAnonymousReviewLink"
+msgstr "Mostrar un enllaç per <button type=\"button\">garantir que tots els arxius s'han anonimitzat</button> durant la càrrega"
+
+msgid "manager.setup.sponsors.note"
+msgstr "Relació amb els patrocinadors i descripció de polítiques"
+
+msgid "manager.setup.sponsors.description"
+msgstr "Exemples: associacions acadèmiques, departaments universitaris, cooperatives, etc. Els patrocinadors es mostren públicament."
+
+msgid "manager.setup.styleSheetDescription"
+msgstr "Els desenvolupadors/ores web amb experiència poden carregar un arxiu de full d'estil en cascada (CSS) per personalitzar més l'aparença del lloc web."
+
+msgid "manager.setup.technicalSupportContact"
+msgstr "Contacte de suport tècnic"
+
+msgid "manager.setup.technicalSupportContactDescription"
+msgstr "Una persona de contacte que pot donar assistència a editors/es, autors/es i revisors/es amb problemes a l'hora d'enviar, editar, revisar o publicar material."
+
+msgid "manager.setup.theme"
+msgstr "Tema"
+
+msgid "manager.setup.institutions"
+msgstr ""
+
+msgid "manager.setup.theme.description"
+msgstr "Trieu un tema d'entre els mòduls de tema disponibles."
+
+msgid "manager.setup.theme.notFound"
+msgstr "El tema que heu seleccionat no està instal·lat o habilitat."
+
+msgid "manager.setup.workflow.beginSubmissionHelp.description"
+msgstr ""
+
+msgid "manager.setup.workflow.uploadFilesHelp.description"
+msgstr ""
+
+msgid "manager.setup.workflow.contributorsHelp.description"
+msgstr ""
+
+msgid "manager.setup.workflow.detailsHelp.description"
+msgstr ""
+
+msgid "manager.setup.workflow.forTheEditorsHelp.description"
+msgstr ""
+
+msgid "manager.setup.workflow.reviewHelp.description"
+msgstr ""
+
+msgid "manager.setup.workflow.guidance"
+msgstr ""
+
+msgid "manager.setup.submissionPreparationChecklist"
+msgstr "Llista de verificació per preparar trameses"
+
+#, fuzzy
+msgid "manager.setup.submissionPreparationChecklistDescription"
+msgstr "Abans de fer una tramesa a la revista, els autors/ores han de marcar com a complets tots els elements de la llista de verificació per a la preparació de la tramesa. Aquesta llista de verificació també apareix a les directrius per als autors/ores, dins la pàgina «Sobre la revista». A continuació podeu editar la llista de verificació, però tingueu en compte que els autors/ores n’han d’activar tots els elements per poder continuar amb la tramesa."
+
+#, fuzzy
+msgid "manager.sections.form.deactivateSection"
+msgstr "Desactivar aquesta secció i no permetre que s'hi facin noves trameses."
+
+msgid "manager.sections.confirmDeactivateSection"
+msgstr "Segur que voleu desactivar aquesta secció?"
+
+msgid "manager.sections.confirmActivateSection"
+msgstr "Segur que voleu activar aquesta secció?"
+
+msgid "manager.sections.form.assignEditors"
+msgstr ""
+
+msgid "manager.sections.form.assignEditors.description"
+msgstr ""
+
+msgid "manager.sections.form.assignEditorAs"
+msgstr ""
+
+msgid "manager.categories.form.assignEditors.description"
+msgstr ""
+
+msgid "manager.siteAccessOptions.siteAccessOptions"
+msgstr "Opcions d'accés del lloc"
+
+msgid "manager.statistics.statistics.count.value"
+msgstr "{$count} ({$percentage}%)"
+
+msgid "manager.statistics.statistics.totalNewValue"
+msgstr "{$numTotal} ({$numNew} nou)"
+
+msgid "manager.users"
+msgstr "Usuaris/àries"
+
+msgid "plugins.categories.metadata"
+msgstr "Mòduls de metadades"
+
+msgid "plugins.categories.metadata.description"
+msgstr "Els mòduls de metadades implementen estàndards addicionals de metadades."
+
+msgid "plugins.categories.auth"
+msgstr "Connectors d’autorització"
+
+msgid "plugins.categories.blocks"
+msgstr "Connectors de bloc"
+
+msgid "plugins.categories.blocks.description"
+msgstr "Els connectors de bloc són components connectables de la interfície d’usuari/usuària, com ara les eines de les barres laterals."
+
+msgid "plugins.categories.gateways.description"
+msgstr "Els connectors de passarel·la proporcionen dades actives als sistemes externs."
+
+msgid "plugins.categories.gateways"
+msgstr "Connectors de passarel·la"
+
+msgid "plugins.categories.generic"
+msgstr "Connectors genèrics"
+
+msgid "plugins.categories.importexport.description"
+msgstr "Podeu utilitzar els connectors d’importació i exportació per a transferir continguts a altres sistemes i des d’altres sistemes."
+
+msgid "plugins.categories.importexport"
+msgstr "Connectors d’importació i exportació"
+
+msgid "plugins.categories.paymethod.description"
+msgstr "Els connectors de mètode de pagament us proporcionen diversos sistemes per a processar els pagaments en línia."
+
+msgid "plugins.categories.paymethod"
+msgstr "Connectors de pagament"
+
+msgid "plugins.categories.reports.description"
+msgstr "Els connectors per a informes implementen diversos tipus d’informes i extractes de dades per a administradors/es de conferències."
+
+msgid "plugins.categories.reports"
+msgstr "Connectors per a informes"
+
+msgid "plugins.categories.themes.description"
+msgstr "Podeu utilitzar els connectors de tema per a canviar l’aparença del sistema."
+
+msgid "plugins.categories.themes"
+msgstr "Connectors de tema"
+
+msgid "plugins.categories.oaiMetadataFormats"
+msgstr "Mòduls de format de metadades OAI"
+
+msgid "plugins.categories.oaiMetadataFormats.description"
+msgstr "Aquests mòduls de format expressen metadades en les comunicacions OAI."
+
+msgid "plugins.categories.pubIds"
+msgstr "Mòduls d'identificació pública"
+
+msgid "plugins.categories.pubIds.description"
+msgstr "Aquests mòduls implementen la compatibilitat amb identificadors públics."
+
+msgid "manager.plugins.copyError"
+msgstr "El mòdul no s'ha copiat correctament. És possible que es tracti d'un problema de permisos. Comproveu que el servidor web pot escriure al directori de mòduls (inclosos els subdirectoris), però recordeu de tornar a protegir-lo més endavant."
+
+msgid "manager.plugins.delete"
+msgstr "Elimina"
+
+msgid "manager.plugins.installConfirm"
+msgstr "Segur que voleu instal·lar aquest mòdul?"
+
+msgid "manager.plugins.upgradeConfirm"
+msgstr "Segur que voleu actualitzar aquest mòdul?"
+
+msgid "grid.action.installPlugin"
+msgstr "Instal·lar o actualitzar aquest mòdul"
+
+msgid "manager.plugins.deleteConfirm"
+msgstr "Esteu segur/a que voleu eliminar aquest mòdul del sistema?"
+
+msgid "manager.plugins.deleteDescription"
+msgstr "Fent clic a Elimina, elimineu el mòdul del sistema de fitxers del servidor."
+
+msgid "manager.plugins.deleteError"
+msgstr "El mòdul «{$pluginName}» no es pot eliminar del sistema de fitxers. És possible que es tracti d'un problema de permisos. Comproveu que el servidor web pot escriure al directori de mòduls (inclosos els subdirectoris), però recordeu de tornar a protegir-lo més endavant."
+
+msgid "manager.plugins.deleteSuccess"
+msgstr "S'ha eliminat el mòdul «{$pluginName}» correctament"
+
+msgid "manager.plugins.description"
+msgstr "Des d'aquesta pàgina l'administrador/a de la revista pot revisar i configurar els mòduls que hi ha instal·lats. Els mòduls es divideixen en categories, segons la seva funció. A continuació hi ha la llista de les categories i, dins de cadascuna, hi ha els grups de mòduls que s'hi inclouen."
+
+msgid "manager.plugins.doesNotExist"
+msgstr "El mòdul «{$pluginName}» no existeix"
+
+msgid "manager.plugins.fileSelectError"
+msgstr "Primer seleccioneu un fitxer"
+
+msgid "manager.plugins.upload"
+msgstr "Carregar un mòdul nou"
+
+msgid "manager.plugins.uploadDescription"
+msgstr "Aquest formulari us permet carregar i instal·lar un mòdul nou. Assegureu-vos que el mòdul està comprimit com a arxiu .tar.gz."
+
+msgid "manager.plugins.uploadFailed"
+msgstr "Assegureu-vos que heu seleccionat un arxiu per carregar."
+
+msgid "manager.plugins.installed"
+msgstr "Mòduls instal·lats"
+
+msgid "manager.plugins.pluginGallery"
+msgstr "Galeria de mòduls"
+
+msgid "manager.plugins.pluginGallery.overview"
+msgstr "Vista general"
+
+msgid "manager.plugins.pluginGallery.installation"
+msgstr "Instal·lació"
+
+msgid "manager.plugins.pluginGallery.latestCompatible"
+msgstr "Última versió compatible"
+
+msgid "manager.plugins.pluginGallery.certifications.official"
+msgstr "Oficial"
+
+msgid "manager.plugins.pluginGallery.certifications.official.description"
+msgstr "Aquest mòdul el desenvolupa i el manté l'equip de Public Knowledge Project."
+
+msgid "manager.plugins.pluginGallery.certifications.reviewed"
+msgstr "Revisat"
+
+msgid "manager.plugins.pluginGallery.certifications.reviewed.description"
+msgstr "Aquest mòdul ha estat revisat i aprovat per l'equip de Public Knowledge Project."
+
+msgid "manager.plugins.pluginGallery.certifications.partner"
+msgstr "Soci"
+
+msgid "manager.plugins.pluginGallery.certifications.partner.description"
+msgstr "Aquest mòdul el proporciona un dels nostres socis desenvolupadors."
+
+msgid "manager.plugins.pluginGallery.maintainer"
+msgstr "Mantenidor/a"
+
+msgid "manager.plugins.pluginGallery.version"
+msgstr "v{$version} publicada el {$date}"
+
+msgid "manager.plugins.pluginGallery.homepage"
+msgstr "Pàgina d'inici"
+
+msgid "manager.plugins.pluginGallery.summary"
+msgstr "Sumari"
+
+msgid "manager.plugins.pluginGallery.status"
+msgstr "Estat"
+
+msgid "manager.plugins.noInstalledVersion"
+msgstr "El mòdul encara no s'ha instal·lat."
+
+msgid "manager.plugins.noCompatibleVersion"
+msgstr "Actualment no hi ha disponible cap versió compatible d'aquest mòdul."
+
+msgid "manager.plugins.installedVersionNewer"
+msgstr "Mòdul ja instal·lat i és una versió més recent que la que hi ha disponible a la galeria."
+
+msgid "manager.plugins.installedVersionOlder"
+msgstr "Mòdul ja instal·lat, però podeu actualitzar-lo a una versió més recent."
+
+msgid "manager.plugins.installedVersionNewest"
+msgstr "El mòdul ja ha estat instal·lat i actualitzat."
+
+msgid "manager.plugins.installedVersionNewer.short"
+msgstr "Més recent que la versió disponible"
+
+msgid "manager.plugins.installedVersionOlder.short"
+msgstr "Pot actualitzar-se"
+
+msgid "manager.plugins.installedVersionNewest.short"
+msgstr "Actualitzat"
+
+msgid "manager.plugins.noCompatibleVersion.short"
+msgstr "No disponible"
+
+msgid "manager.plugins.installFailed"
+msgstr "S'ha produït un error durant la instal·lació {$errorString}"
+
+msgid "manager.plugins.installSuccessful"
+msgstr "La versió {$versionNumber} s'ha instal·lat correctament"
+
+msgid "manager.plugins.invalidPluginArchive"
+msgstr "El fitxer de mòduls que heu carregat no conté cap carpeta que es correspongui amb el nom del mòdul."
+
+msgid "manager.plugins.wrongCategory"
+msgstr "El mòdul que heu carregat no correspon a la categoria del mòdul actualitzat."
+
+msgid "manager.plugins.wrongName"
+msgstr "L’arxiu version.xml del mòdul actualitzat conté el nom d'un mòdul que no correspon al nom del mòdul actualitzat."
+
+msgid "manager.plugins.pleaseInstall"
+msgstr "El mòdul no existeix.  Instal·leu-lo"
+
+msgid "manager.plugins.pleaseUpgrade"
+msgstr "El mòdul ja existeix, però aquesta versió és més nova que la que teniu instal·lada.  Actualitzeu-lo"
+
+msgid "manager.plugins.settings"
+msgstr "Configuració"
+
+msgid "manager.plugins.upgrade"
+msgstr "Actualitza"
+
+msgid "manager.plugins.upgradeDescription"
+msgstr "Aquest formulari us permet actualitzar un mòdul.  Comproveu que el mòdul estigui comprimit com a fitxer .tar.gz."
+
+msgid "manager.plugins.upgradeFailed"
+msgstr "S'ha produït un error durant l'actualització. {$errorString}"
+
+msgid "manager.plugins.upgradeSuccessful"
+msgstr "Actualització correcta a la versió {$versionString}"
+
+msgid "manager.plugins.uploadError"
+msgstr "Hi ha hagut un error durant la càrrega del fitxer"
+
+msgid "manager.plugins.uploadPluginDir"
+msgstr "Seleccioneu el fitxer del mòdul"
+
+msgid "manager.plugins.versionFileInvalid"
+msgstr "El fitxer version.xml del directori de mòduls conté dades invàlides."
+
+msgid "manager.plugins.versionFileNotFound"
+msgstr "No s’ha trobat l'arxiu version.xml al directori de mòduls"
+
+msgid "notification.localeEnabled"
+msgstr "S'ha activat la configuració regional."
+
+msgid "notification.localeDisabled"
+msgstr "S'ha desactivat la configuració regional."
+
+msgid "notification.primaryLocaleDefined"
+msgstr "S'ha establert {$locale} com a configuració regional principal."
+
+msgid "notification.localeInstalled"
+msgstr "Totes les configuracions regionals seleccionades s'han instal·lat i activat."
+
+msgid "notification.localeUninstalled"
+msgstr "S'ha desinstal·lat la configuració regional {$locale}."
+
+msgid "notification.localeReloaded"
+msgstr "S'ha actualitzat la configuració regional {$locale}."
+
+msgid "notification.localeSettingsSaved"
+msgstr "S'han desat els paràmetres de configuració regional."
+
+msgid "notification.localeSettingsCannotBeSaved"
+msgstr "No s'ha pogut desar la configuració d'idioma. Com a mínim ha d'activar-se un idioma per a cada opció"
+
+msgid "notification.editedUser"
+msgstr "Usuari/ària editat."
+
+msgid "manager.distribution.license"
+msgstr "Llicència"
+
+msgid "manager.distribution.license.other"
+msgstr "URL d'una altra llicència"
+
+msgid "manager.distribution.licenseTerms"
+msgstr "Termes de la llicència"
+
+msgid "manager.distribution.licenseTerms.description"
+msgstr "Introduïu els termes de llicència pública que voleu mostrar en les obres publicades."
+
+msgid "manager.distribution.customHeaders"
+msgstr "Etiquetes personalitzades"
+
+msgid "manager.distribution.customHeaders.description"
+msgstr "Afegir etiquetes HTML personalitzades, també conegudes com a metaetiquetes, que voleu que s'insereixin a la capçalera de cada pàgina. Consulteu-ho amb un assessor tècnic abans d'afegir les etiquetes."
+
+msgid "manager.paymentMethod"
+msgstr "Pagaments"
+
+msgid "manager.paymentMethod.title"
+msgstr "Mètodes de pagament"
+
+msgid "manager.paymentMethod.none"
+msgstr "No s'ha seleccionat cap mètode de pagament"
+
+msgid "manager.paymentMethod.method"
+msgstr "Mètode de pagament"
+
+msgid "manager.paymentMethod.currency"
+msgstr "Moneda"
+
+msgid "settings.roles.roleOptions"
+msgstr "Opcions de rol"
+
+msgid "settings.roles.permitSelfRegistration"
+msgstr "Permetre l'autoregistre d'usuaris/àries"
+
+msgid "settings.roles.recommendOnly"
+msgstr "Aquest rol només pot recomanar una decisió de revisió i necessita que un editor/a autoritzat registri una decisió final."
+
+msgid "settings.roles.roleName"
+msgstr "Nom del rol"
+
+msgid "settings.roles.roleAbbrev"
+msgstr "Abreviació"
+
+msgid "settings.roles.assignedStages"
+msgstr "Fases assignades"
+
+msgid "settings.roles.stages"
+msgstr "Fases"
+
+msgid "settings.roles.roleDetails"
+msgstr "Detalls del rol"
+
+msgid "settings.roles.from"
+msgstr "Nivell de permisos"
+
+msgid "settings.roles.removeText"
+msgstr "Sou a punt d'eliminar el rol d'aquest context. Aquesta operació també eliminarà les configuracions relacionades i totes les assignacions d'usuaris/àries a aquest rol. Voleu continuar?"
+
+msgid "settings.roles.nameRequired"
+msgstr "Heu d'establir el nom del rol."
+
+msgid "settings.roles.abbrevRequired"
+msgstr "Heu d'establir l'abreviatura del rol."
+
+msgid "settings.roles.uniqueName"
+msgstr "Heu d'establir un nom únic per al rol."
+
+msgid "settings.roles.uniqueAbbrev"
+msgstr "Heu d'establir una abreviatura única per al rol."
+
+msgid "settings.roles.roleIdRequired"
+msgstr "Heu d'establir un nivell de permisos per al rol."
+
+msgid "settings.roles.stageIdRequired"
+msgstr "Heu d'establir una fase per assignar."
+
+msgid "settings.roles.permitMetadataEdit"
+msgstr "Permetre l'edició de metadades de tramesa."
+
+msgid "settings.libraryFiles.fileRequired"
+msgstr "Heu d'introduir-hi un fitxer de biblioteca. Comproveu que hàgiu seleccionat un fitxer carregat."
+
+msgid "settings.libraryFiles.nameRequired"
+msgstr "Heu d'introduir un nom per al fitxer de biblioteca."
+
+msgid "settings.libraryFiles.typeRequired"
+msgstr "Heu d'introduir un tipus de fitxer per al fitxer de biblioteca."
+
+msgid "settings.libraryFiles.category.contracts"
+msgstr "Contractes"
+
+msgid "settings.libraryFiles.category.marketing"
+msgstr "Màrqueting"
+
+msgid "settings.libraryFiles.category.permissions"
+msgstr "Permisos"
+
+msgid "settings.libraryFiles.category.reports"
+msgstr "Informes"
+
+msgid "settings.libraryFiles.category.other"
+msgstr "Altres"
+
+msgid "settings.libraryFiles.public.viewInstructions"
+msgstr "<p>Aquest arxiu de biblioteca podrà descarregar-se si s'ha activat l'\"accés públic\" a <blockquote>{$downloadUrl}</blockquote></p>"
+
+msgid "settings.libraryFiles.public.selectLibraryFiles"
+msgstr "Seleccioneu els arxius de biblioteca per adjuntar"
+
+msgid "grid.action.addGenre"
+msgstr "Afegeix un gènere"
+
+msgid "grid.action.editGenre"
+msgstr "Edita aquest gènere"
+
+msgid "grid.action.deleteGenre"
+msgstr "Elimina aquest gènere"
+
+msgid "grid.action.restoreGenres"
+msgstr "Restableix els gèneres a la configuració per defecte"
+
+msgid "manager.setup.genres.label"
+msgstr "Tipus d'arxiu"
+
+msgid "manager.setup.genres.dependent"
+msgstr "Aquests són arxius subordinats, com imatges mostrades per un arxiu HTML, i no es mostraran amb el contingut publicat."
+
+msgid "manager.setup.genres.supplementary"
+msgstr "Aquests són arxius addicionals, com conjunts de dades i materials d'investigació, i es mostraran per separat dels arxius de publicació principals."
+
+msgid "manager.setup.genres.key"
+msgstr "Contrasenya"
+
+msgid "manager.setup.genres.key.description"
+msgstr "Un identificador simbòlic curt per a aquest gènere."
+
+msgid "manager.setup.genres.key.exists"
+msgstr "La contrasenya ja existeix."
+
+msgid "manager.setup.genres.key.alphaNumeric"
+msgstr "La contrasenya només pot contenir caràcters alfanumèrics, guions i guions baixos, i ha de començar i acabar amb un caràcter alfanumèric."
+
+msgid "manager.setup.genres.metatadata"
+msgstr "Metadades de l'arxiu"
+
+msgid "manager.setup.genres.metatadata.description"
+msgstr "Seleccioneu el tipus de metadades per a aquests arxius. Hauríeu de seleccionar \"document\" per als arxius de publicació principals, com els PDF descarregables, de manera que aquests arxius reben les metadades des de la publicació. Si no escolliu \"contingut addicional\" per a la majoria de la resta d'arxius. \"Material gràfic\" és apropiat per a arxius que requereixin crèdits diferents, per a peus de foto i per a metadades de llicència."
+
+msgid "manager.setup.genres.submitRequired.label"
+msgstr ""
+
+msgid "manager.setup.genres.submitRequired.description"
+msgstr ""
+
+msgid "manager.setup.genres.submitRequired.yes"
+msgstr ""
+
+msgid "manager.setup.genres.submitRequired.no"
+msgstr ""
+
+msgid "manager.settings.wizard"
+msgstr "Assistent de configuració"
+
+msgid "manager.users.roleRequired"
+msgstr "Heu d'associar com a mínim un rol a aquest usuari."
+
+msgid "manager.website"
+msgstr "Lloc web"
+
+msgid "manager.website.title"
+msgstr "Configuració del lloc web"
+
+msgid "manager.workflow"
+msgstr "Circuit de treball"
+
+msgid "manager.workflow.title"
+msgstr "Configuració del circuit de treball"
+
+msgid "manager.distribution"
+msgstr "Distribució"
+
+msgid "manager.distribution.title"
+msgstr "Configuració de la distribució"
+
+msgid "manager.reviewForms"
+msgstr "Formularis de revisió"
+
+msgid "manager.reviewForms.confirmActivate"
+msgstr "Segur que voleu activar aquest formulari de revisió? Un cop assignat a una revisió ja no podreu desactivar-lo."
+
+msgid "manager.reviewForms.confirmDeactivate"
+msgstr "Segur que voleu desactivar aquest formulari de revisió? Si ho feu ja no estarà disponible per a noves assignacions de revisió."
+
+msgid "manager.reviewForms.confirmCopy"
+msgstr "Segur que voleu crear una còpia d'aquest formulari de revisió?"
+
+msgid "manager.reviewForms.completed"
+msgstr "Completat"
+
+msgid "manager.reviewForms.confirmDelete"
+msgstr "Segur que voleu eliminar aquest formulari de revisió?"
+
+msgid "manager.reviewForms.create"
+msgstr "Crear un formulari de revisió"
+
+msgid "manager.reviewForms.description"
+msgstr "Descripció i instruccions"
+
+msgid "manager.reviewForms.edit"
+msgstr "Formulari de revisió"
+
+msgid "manager.reviewForms.form.titleRequired"
+msgstr "El formulari de revisió necessita un títol."
+
+msgid "manager.reviewForms.inReview"
+msgstr "En revisió"
+
+msgid "manager.reviewForms.list.description"
+msgstr "Els formularis d'avaluació per experts que s'hagin creat aquí es presentaran als revisors/es perquè els completin en lloc del formulari predeterminat, que consisteix en dos quadres de text lliure, el primer per a \"autor/a i editor/a\" i el segon per a l'\"editor\". Els formularis de revisió poden assignar-se a una secció editorial concreta i els editors/es podran triar quin formulari utilitzar quan assignin la revisió. En tots els casos, els editors/es tindran l'opció d'incloure les revisions en la correspondència amb l'autor/a."
+
+msgid "manager.reviewForms.noneChosen"
+msgstr "Cap / Revisió de formulari lliure"
+
+msgid "manager.reviewForms.noneCreated"
+msgstr "No s'ha creat cap formulari de revisió."
+
+msgid "manager.reviewForms.noneUsed"
+msgstr "No s'ha utilitzat cap formulari de revisió."
+
+msgid "manager.reviewForms.preview"
+msgstr "Previsualitzar el formulari"
+
+msgid "manager.reviewForms.reviewFormData"
+msgstr "Dades del formulari de revisió"
+
+msgid "manager.reviewForms.title"
+msgstr "Títol"
+
+msgid "manager.reviewFormElement.changeType"
+msgstr "Canviant el tipus d'element del formulari..."
+
+msgid "manager.reviewFormElements"
+msgstr "Elements del formulari"
+
+msgid "manager.reviewFormElements.addResponseItem"
+msgstr "Afegir selecció"
+
+msgid "manager.reviewFormElements.checkboxes"
+msgstr "Caselles de selecció (podeu triar-ne una o vàries)"
+
+msgid "manager.reviewFormElements.chooseType"
+msgstr "Escolliu el tipus d'element"
+
+msgid "manager.reviewFormElements.confirmDelete"
+msgstr "Confirmeu l'eliminació d'un element de formulari ja publicat..."
+
+msgid "manager.reviewFormElements.copyTo"
+msgstr "Còpia a:"
+
+msgid "manager.reviewFormElements.create"
+msgstr "Crear un element nou"
+
+msgid "manager.reviewFormElements.dropdownbox"
+msgstr "Menú desplegable"
+
+msgid "manager.reviewFormElements.edit"
+msgstr "Editar element de formulari"
+
+msgid "manager.reviewFormElements.elementType"
+msgstr "Tipus d'element"
+
+msgid "manager.reviewFormElements.form.elementTypeRequired"
+msgstr "És necessari un tipus d'element per a aquest element del formulari."
+
+msgid "manager.reviewFormElements.form.questionRequired"
+msgstr "És necessària una pregunta per a l'element del formulari."
+
+msgid "manager.reviewFormElements.noneCreated"
+msgstr "No s'ha creat cap element del formulari."
+
+msgid "manager.reviewFormElements.possibleResponse"
+msgstr "Selecció"
+
+msgid "manager.reviewFormElements.question"
+msgstr "Element"
+
+msgid "manager.reviewFormElements.description"
+msgstr "Descripció"
+
+msgid "manager.reviewFormElements.radiobuttons"
+msgstr "Botons d'opció (només podeu triar-ne un)"
+
+msgid "manager.reviewFormElements.required"
+msgstr "És necessari que els revisors/es completin l'element"
+
+msgid "manager.reviewFormElements.included"
+msgstr "Inclòs en el missatge a l'autor/a"
+
+msgid "manager.reviewFormElements.smalltextfield"
+msgstr "Quadre de text de paraula única"
+
+msgid "manager.reviewFormElements.textarea"
+msgstr "Quadre de text ampliat"
+
+msgid "manager.reviewFormElements.textfield"
+msgstr "Quadre de text de línia única"
+
+msgid "manager.reviewFormElements.viewable"
+msgstr "Visible (per a autors/es)"
+
+msgid "grid.action.createReviewForm"
+msgstr "Crear un nou formulari de revisió"
+
+msgid "manager.setup.competingInterests.required"
+msgstr "Sol·licitar una declaració de conflictes d'interès durant l'avaluació d'experts."
+
+msgid "manager.setup.licenseURLDescription"
+msgstr "URL a la pàgina web amb la descripció de la llicència, si està disponible."
+
+msgid "manager.setup.metadata.submission"
+msgstr "Formulari de tramesa"
+
+msgid "manager.setup.metadata.coverage.enable"
+msgstr "Habilitar les metadades de cobertura"
+
+msgid "manager.setup.metadata.coverage.noRequest"
+msgstr "No sol·licitar metadades de cobertura a l'autor/a durant la tramesa."
+
+msgid "manager.setup.metadata.coverage.request"
+msgstr "Sol·licitar a l'autor/a que proposi metadades de cobertura durant la tramesa."
+
+msgid "manager.setup.metadata.coverage.require"
+msgstr "Sol·licitar a l'autor/a que proposi metadades de cobertura abans d'acceptar la seva tramesa."
+
+msgid "manager.setup.metadata.keywords.description"
+msgstr "Les paraules clau normalment són termes d'entre una i tres paraules que es fan servir per indicar els temes principals de la tramesa."
+
+msgid "manager.setup.metadata.keywords.enable"
+msgstr "Habilitar les metadades de paraules clau"
+
+msgid "manager.setup.metadata.keywords.noRequest"
+msgstr "No sol·licitar paraules clau als autors/es durant la tramesa."
+
+msgid "manager.setup.metadata.keywords.request"
+msgstr "Sol·licitar als autors/es que proposin paraules clau durant la tramesa."
+
+msgid "manager.setup.metadata.keywords.require"
+msgstr "Sol·licitar als autors/es que proposin paraules clau abans d'acceptar la seva tramesa."
+
+msgid "manager.setup.metadata.rights.description"
+msgstr "Qualsevol dret sobre la tramesa, que pot incloure drets de propietat intel·lectual (DPI), drets d'autor i diversos drets de propietat."
+
+msgid "manager.setup.metadata.rights.enable"
+msgstr "Habilitar les metadades de drets"
+
+msgid "manager.setup.metadata.rights.noRequest"
+msgstr "No sol·licitar una declaració de drets a l'autor/a durant la tramesa."
+
+msgid "manager.setup.metadata.rights.request"
+msgstr "Sol·licitar a l'autor/a que declari qualsevol dret d'accés previ durant la tramesa."
+
+msgid "manager.setup.metadata.rights.require"
+msgstr "Sol·licitar a l'autor/a que declari qualsevol dret d'accés previ abans d'acceptar la seva tramesa."
+
+msgid "manager.setup.metadata.source.description"
+msgstr "La font pot ser una ID, com per exemple DOI, o un altre treball o recurs dels quals es derivi la tramesa."
+
+msgid "manager.setup.metadata.source.enable"
+msgstr "Habilitar les metadades de font"
+
+msgid "manager.setup.metadata.source.noRequest"
+msgstr "No sol·licitar una font URL a l'autor/a durant la tramesa."
+
+msgid "manager.setup.metadata.source.request"
+msgstr "Sol·licitar a l'autor/a que proporcioni una font URL durant la tramesa."
+
+msgid "manager.setup.metadata.source.require"
+msgstr "Sol·licitar a l'autor/a que proporcioni una font URL abans d'acceptar la seva tramesa."
+
+msgid "manager.setup.metadata.subjects.description"
+msgstr "Les matèries seran paraules clau, frases clau o codis de classificació que descriguin el tema de la tramesa."
+
+msgid "manager.setup.metadata.subjects.enable"
+msgstr "Habilitar les metadades de matèria"
+
+msgid "manager.setup.metadata.subjects.noRequest"
+msgstr "No sol·licitar matèries a l'autor/a durant la tramesa."
+
+msgid "manager.setup.metadata.subjects.request"
+msgstr "Sol·licitar a l'autor/a que proporcioni matèries durant la tramesa."
+
+msgid "manager.setup.metadata.subjects.require"
+msgstr "Sol·licitar a l'autor/a que proporcioni matèries abans d'acceptar la seva tramesa."
+
+msgid "manager.setup.metadata.type.description"
+msgstr "La naturalesa o el gènere del contingut principal de la tramesa. La tipologia normalment és \"Text\", però també podria ser \"Conjunt de dades\", \"Imatge\" o qualsevol de les <a target=\"_blank\" href=\"http://dublincore.org/documents/dcmi-type-vocabulary/#section-7-dcmi-type-vocabulary\">tipologies Dublin Core</a>."
+
+msgid "manager.setup.metadata.type.enable"
+msgstr "Habilitar metadades de tipologia"
+
+msgid "manager.setup.metadata.type.noRequest"
+msgstr "No sol·licitar la tipologia a l'autor/a durant la tramesa."
+
+msgid "manager.setup.metadata.type.request"
+msgstr "Sol·licitar a l'autor/a que proporcioni la tipologia durant la tramesa."
+
+msgid "manager.setup.metadata.type.require"
+msgstr "Sol·licitar a l'autor/a que proporcioni la tipologia abans d'acceptar la seva tramesa."
+
+msgid "manager.setup.metadata.disciplines.description"
+msgstr "Les disciplines són tipus d'estudis o branques de coneixement tal com són descrites per facultats universitàries o societats acadèmiques."
+
+msgid "manager.setup.metadata.disciplines.enable"
+msgstr "Habilitar metadades de disciplines"
+
+msgid "manager.setup.metadata.disciplines.noRequest"
+msgstr "No sol·licitar disciplines a l'autor/a durant la tramesa."
+
+msgid "manager.setup.metadata.disciplines.request"
+msgstr "Sol·licitar a l'autor/a que proporcioni disciplines durant la tramesa."
+
+msgid "manager.setup.metadata.disciplines.require"
+msgstr "Sol·licitar a l'autor/a que proporcioni disciplines abans d'acceptar la seva tramesa."
+
+msgid "manager.setup.metadata.agencies.description"
+msgstr "Les agències de finançament poden indicar la font dels fons de recerca o altres suports institucionals que hagin facilitat la recerca."
+
+msgid "manager.setup.metadata.agencies.enable"
+msgstr "Habilitar metadades d'agències de finançament"
+
+msgid "manager.setup.metadata.agencies.noRequest"
+msgstr "No sol·licitar agències de finançament a l'autor/a durant la tramesa."
+
+msgid "manager.setup.metadata.agencies.request"
+msgstr "Sol·licitar a l'autor/a que declari les agències de finançament durant la tramesa."
+
+msgid "manager.setup.metadata.agencies.require"
+msgstr "Sol·licitar a l'autor/a que declari les agències de finançament abans d'acceptar la seva tramesa."
+
+msgid "manager.setup.metadata.citations.description"
+msgstr "Recopilar les referències de la tramesa en un camp separat. Això pot ser necessari per ajustar-se a serveis de rastreig de citacions com Crossref."
+
+msgid "manager.setup.metadata.citations.enable"
+msgstr "Habilitar metadades de referències"
+
+msgid "manager.setup.metadata.citations.noRequest"
+msgstr "No sol·licitar referències a l'autor/a durant la tramesa."
+
+msgid "manager.setup.metadata.citations.request"
+msgstr "Sol·licitar a l'autor/a que proporcioni referències durant la tramesa."
+
+msgid "manager.setup.metadata.citations.require"
+msgstr "Sol·licitar a l'autor/a que proporcioni referències abans d'acceptar la seva tramesa."
+
+msgid "manager.setup.metadata.dataAvailability.description"
+msgstr ""
+
+msgid "manager.setup.metadata.dataAvailability.enable"
+msgstr ""
+
+msgid "manager.setup.metadata.dataAvailability.noRequest"
+msgstr ""
+
+msgid "manager.setup.metadata.dataAvailability.request"
+msgstr ""
+
+msgid "manager.setup.metadata.dataAvailability.require"
+msgstr ""
+
+msgid "plugins.importexport.common.validationErrors"
+msgstr "Errors de validació:"
+
+msgid "plugins.importexport.common.warningsEncountered"
+msgstr "Alertes trobades:"
+
+msgid "plugins.importexport.common.errorsOccured"
+msgstr "Errors trobats:"
+
+msgid "plugins.importexport.common.id"
+msgstr "Id: {$id}"
+
+msgid "plugins.importexport.common.error.unknownElement"
+msgstr "Element desconegut {$param}"
+
+msgid "plugins.importexport.common.error.unknownGenre"
+msgstr "Gènere desconegut {$param}"
+
+msgid "plugins.importexport.common.error.unknownEncoding"
+msgstr "Codificació desconeguda {$param}"
+
+msgid "plugins.importexport.common.error.encodingError"
+msgstr "El contingut no està codificat com a {$param}"
+
+msgid "plugins.importexport.common.error.unknownUserGroup"
+msgstr "Grup d'usuari desconegut {$param}"
+
+msgid "plugins.importexport.common.error.userGroupMissing"
+msgstr "Falta el grup d'usuari/ària per al nom de l'autor/a {$param}"
+
+msgid "plugins.importexport.common.error.missingGivenName"
+msgstr "L'autor/a {$authorName} no té el nom en l'idioma {$localeName} de la tramesa. La tramesa no es pot importar sense aquesta informació."
+
+msgid "plugins.importexport.common.error.unknownUploader"
+msgstr "Carregador {$param} desconegut"
+
+msgid "plugins.importexport.common.error.temporaryFileFailed"
+msgstr "L'arxiu temporal {$dest} no es pot crear des de {$source}"
+
+msgid "plugins.importexport.common.error.filesizeMismatch"
+msgstr "La mida de l'arxiu proporcionat \"{$expected}\" i la mida actual \"{$actual}\" no coincideixen"
+
+msgid "plugins.importexport.common.error.duplicateRevisionForSubmission"
+msgstr "La revisió \"{$revisionId}\" de l'arxiu \"{$fileId}\" crearia un registre duplicat"
+
+msgid "plugins.importexport.native.error.submissionFileImportFailed"
+msgstr "L'arxiu de tramesa no s'ha pogut importar"
+
+msgid "plugins.importexport.native.error.submissionFileSkipped"
+msgstr "L'arxiu de l'enviament {$id} s'ha omès perquè està adjunt a un registre que no s'importarà, com una assignació de revisió o una discussió."
+
+msgid "plugins.importexport.user.importExportErrors"
+msgstr "Errors d'importació/exportació:"
+
+msgid "plugins.importexport.user.error.userHasNoPassword"
+msgstr "L'usuari/ària importat \"{$username}\" no té contrasenya. Reviseu el format d'importació XML. L'usuari/ària no s'ha importat."
+
+msgid "plugins.importexport.user.error.passwordHasBeenChanged"
+msgstr "La contrasenya de l'usuari/ària importat \"{$username}\" no s'ha pogut importar tal qual. S'ha enviat una nova contrasenya al correu electrònic de l'usuari/ària. L'usuari/ària s'ha importat."
+
+msgid "plugins.importexport.user.error.plainPasswordNotValid"
+msgstr "L'usuari/ària importat \"{$username}\" té una contrasenya en text pla que no és válida. L'usuari/ària no s'ha importat."
+
+msgid "plugins.importexport.user.error.usernameEmailMismatch"
+msgstr "L'usuari/ària \"{$username}\" i el correu electrònic \"{$email}\" no coincideixen amb el mateix usuari/ària ja existent."
+
+msgid "plugins.importexport.common.settings.form.testMode.label"
+msgstr ""
+
+msgid "manager.navigationMenus.form.title"
+msgstr "Títol"
+
+msgid "manager.navigationMenus.form.path"
+msgstr "Ruta"
+
+msgid "manager.navigationMenus"
+msgstr "Menú de navegació"
+
+msgid "manager.navigationMenus.form.viewInstructions"
+msgstr "<p>Aquesta pàgina serà accessible a <blockquote>{$pagesPath}</blockquote>... on %PATH% és la ruta introduida anteriorment. <strong>Nota:</strong> Dues pàgines diferents no poden tenir la mateixa ruta. Utilitzar rutes construïdes dins del sistema podria provocar que perdéssiu l'accés a funcions importants.</p>"
+
+msgid "manager.navigationMenus.form.content"
+msgstr "Contingut"
+
+msgid "manager.navigationMenus.form.pathRegEx"
+msgstr "El camp de la ruta només pot contenir caràcters alfanumèrics i '.', '/', '-', i '_'."
+
+msgid "manager.navigationMenus.form.duplicatePath"
+msgstr "Aquesta ruta ja existeix per a un altre element del menú de navegació."
+
+msgid "manager.navigationMenus.form.duplicateTitles"
+msgstr "Aquest títol ja existeix per a un altre menú de navegació."
+
+msgid "manager.navigationMenus.form.titleRequired"
+msgstr "El títol és obligatori"
+
+msgid "manager.navigationMenuItems"
+msgstr "Elements del menú de navegació"
+
+msgid "manager.navigationMenus.assignedMenuItems"
+msgstr "Elements del menú assignats"
+
+msgid "manager.navigationMenus.unassignedMenuItems"
+msgstr "Elements del menú no assignats"
+
+msgid "manager.navigationMenus.form.navigationMenuArea"
+msgstr "Àrees de navegació de tema actives"
+
+msgid "manager.navigationMenus.form.navigationMenuAreaMessage"
+msgstr "Seleccioneu una àrea de navegació"
+
+msgid "manager.navigationMenus.form.menuAssigned"
+msgstr "Ja s'ha assignat un menú de navegació a aquesta àrea."
+
+msgid "manager.navigationMenus.form.url"
+msgstr "URL"
+
+msgid "manager.navigationMenus.form.customUrlError"
+msgstr "Heu de proporcionar una URL"
+
+msgid "manager.navigationMenus.form.conditionalDisplay"
+msgstr "Més informació sobre quan es mostrarà o ocultarà aquest element del menú."
+
+msgid "manager.navigationMenus.form.submenuWarning"
+msgstr "Quan un element del menú obre un submenú, aquest enllaç podria no funcionar en tots els dispositius. Per exemple, si existeix un element \"Quant a\" que obre uns submenús \"Contacte\" i \"Equip editorial\", l'enllaç \"Quant a\" podria no ser accessible en tots els dispositius. En el menú predeterminat se soluciona creant un segon element del menú, \"Quant a la revista\", que apareix en el submenú."
+
+msgid "manager.navigationMenus.form.navigationMenuItemType"
+msgstr "Tipus de menú de navegació"
+
+msgid "manager.navigationMenus.form.navigationMenuItemTypeMessage"
+msgstr "Seleccioneu un tipus de menú de navegació o personalitzeu-ne un al vostre gust"
+
+msgid "manager.navigationMenus.customPage"
+msgstr "Pàgina personalitzada"
+
+msgid "manager.navigationMenus.customPage.description"
+msgstr "Crear una pàgina personalitzada en el vostre lloc i enllaçar-la des del menú de navegació."
+
+msgid "manager.navigationMenus.remoteUrl"
+msgstr "URL remota"
+
+msgid "manager.navigationMenus.remoteUrl.description"
+msgstr "Enllaç a qualsevol URL d'un altre lloc, com per exemple https://pkp.sfu.ca."
+
+msgid "manager.navigationMenus.about.description"
+msgstr "Enllaç a una pàgina que mostri el contingut de \"Quant a la revista\" a Configuració > Revista"
+
+msgid "manager.navigationMenus.about.conditionalWarning"
+msgstr "Aquest enllaç només es mostrarà si heu completat la secció \"Quant a la revista\" que hi ha a Configuració > Revista."
+
+msgid "manager.navigationMenus.submissions.description"
+msgstr "Enllaç a la pàgina que mostra les instruccions de tramesa."
+
+msgid "manager.navigationMenus.current.description"
+msgstr "Enllaç al número actual."
+
+msgid "manager.navigationMenus.archives.description"
+msgstr "Enllaç a l'arxiu de números anteriors."
+
+msgid "manager.navigationMenus.announcements.description"
+msgstr "Enllaç a la pàgina que mostra els avisos."
+
+msgid "manager.navigationMenus.announcements.conditionalWarning"
+msgstr "Aquest enllaç només es mostrarà si heu activat els avisos a Configuració > Lloc web."
+
+msgid "manager.navigationMenus.login.description"
+msgstr "Enllaç a la pàgina d'inici de sessió."
+
+msgid "manager.navigationMenus.register.description"
+msgstr "Enllaç a la pàgina de registre d'usuari/ària."
+
+msgid "manager.navigationMenus.dashboard.description"
+msgstr "Enllaç al panell editorial."
+
+msgid "manager.navigationMenus.profile.description"
+msgstr "Enllaç a la pàgina de perfil d'usuari/ària."
+
+msgid "manager.navigationMenus.administration.description"
+msgstr "Enllaç a les eines d'administració globals del lloc."
+
+msgid "manager.navigationMenus.administration.conditionalWarning"
+msgstr "Aquest enllaç només es mostrarà als usuaris/àries administradors."
+
+msgid "manager.navigationMenus.logOut.description"
+msgstr "Enllaç per tancar la sessió de l'usuari/ària."
+
+msgid "manager.navigationMenus.loggedOut.conditionalWarning"
+msgstr "Aquest enllaç només es mostrarà quan l'usuari/ària hagi iniciat la sessió."
+
+msgid "manager.navigationMenus.loggedIn.conditionalWarning"
+msgstr "Aquest enllaç només es mostrarà quan l'usuari/ària NO hagi iniciat la sessió."
+
+msgid "manager.navigationMenus.contact.description"
+msgstr "Enllaç a una pàgina que mostri la informació de contacte."
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Aquest enllaç només es mostrarà si heu completat la informació de contacte que hi ha a Configuració > Contacte."
+
+msgid "manager.navigationMenus.form.typeMissing"
+msgstr "Seleccioneu un tipus de menú de navegació."
+
+msgid "manager.navigationMenus.subscriptions.conditionalWarning"
+msgstr "Aquest enllaç només es mostrarà si l'opció de pagaments s'ha activat a Configuració > Distribució > Pagaments."
+
+msgid "manager.navigationMenus.search.description"
+msgstr "Enllaç a la pàgina de cerca."
+
+msgid "manager.navigationMenus.privacyStatement.description"
+msgstr "Enllaç a la pàgina que mostra la declaració de privacitat."
+
+msgid "manager.navigationMenus.privacyStatement.conditionalWarning"
+msgstr "Aquest enllaç només es mostrarà si heu introduït una declaració de privacitat a Configuració > Flux de treball > Trameses."
+
+msgid "grid.category.add"
+msgstr "Afegir categoria"
+
+msgid "grid.category.edit"
+msgstr "Editar categoria"
+
+msgid "grid.category.name"
+msgstr "Nom"
+
+msgid "grid.category.urlWillBe"
+msgstr "L'URL de la categoria serà: {$sampleUrl}"
+
+msgid "grid.category.pathAlphaNumeric"
+msgstr "La ruta de la categoria ha de tenir només lletres i números."
+
+msgid "grid.category.pathExists"
+msgstr "La ruta de la categoria ja existeix. Introduïu una ruta única."
+
+msgid "grid.category.description"
+msgstr "Descripció"
+
+msgid "grid.category.parentCategory"
+msgstr "Categoria mare"
+
+msgid "grid.category.removeText"
+msgstr "Segur que voleu eliminar aquesta categoria?"
+
+msgid "grid.category.nameRequired"
+msgstr "Introduïu un nom de la categoria."
+
+msgid "grid.category.categoryDetails"
+msgstr "Detalls de la categoria"
+
+msgid "stats.allUsers"
+msgstr "Tots els usuaris/àries"
+
+msgid "stats.city"
+msgstr "Ciutat"
+
+msgid "stats.views"
+msgstr ""
+
+msgid "stats.downloads"
+msgstr ""
+
+msgid "stats.views.timelineInterval"
+msgstr ""
+
+msgid "stats.downloads.timelineInterval"
+msgstr ""
+
+msgid "stats.countWithYearlyAverage"
+msgstr "{$count} ({$average}/any)"
+
+msgid "stats.daily"
+msgstr "Diàriament"
+
+msgid "stats.dateRange"
+msgstr "Rang de dates"
+
+msgid "stats.dateRange.allDates"
+msgstr "Totes les dates"
+
+msgid "stats.dateRange.apply"
+msgstr "Aplicar"
+
+msgid "stats.dateRange.change"
+msgstr "Canviar el rang de dates"
+
+msgid "stats.dateRange.customRange"
+msgstr "Rang personalitzat"
+
+msgid "stats.dateRange.dateDoesNotExist"
+msgstr "Una de les dates introduïdes no existeix."
+
+msgid "stats.dateRange.from"
+msgstr "Des de"
+
+msgid "stats.dateRange.instructions"
+msgstr "Introduïu cada data en format AAAA-MM-DD. Per exemple, per indicar la data 15 de gener de 2019 poseu 2019-01-15."
+
+msgid "stats.dateRange.invalidDate"
+msgstr "El format de la data no és vàlid. Introduïu les dates en format AAAA-MM-DD."
+
+msgid "stats.dateRange.invalidDateRange"
+msgstr "La data d'inici ha de ser anterior a la data de finalització."
+
+msgid "stats.dateRange.invalidEndDateMax"
+msgstr "La data de finalització no hauria de ser posterior a {$date}."
+
+msgid "stats.dateRange.invalidStartDateMin"
+msgstr "La data d'inici no hauria de ser anterior a {$date}."
+
+msgid "stats.dateRange.last12Months"
+msgstr "Últims 12 mesos"
+
+msgid "stats.dateRange.last30Days"
+msgstr "Últims 30 dies"
+
+msgid "stats.dateRange.last90Days"
+msgstr "Últims 90 dies"
+
+msgid "stats.dateRange.lastTwoYears"
+msgstr "Últims dos anys"
+
+msgid "stats.dateRange.lastYear"
+msgstr "Últim any"
+
+msgid "stats.dateRange.sinceDate"
+msgstr "Des de {$date}"
+
+msgid "stats.dateRange.thisYear"
+msgstr "Any actual"
+
+msgid "stats.dateRange.to"
+msgstr "Fins a"
+
+msgid "stats.dateRange.untilDate"
+msgstr "Fins a {$date}"
+
+msgid "stats.description.acceptRejectRate"
+msgstr "El tant per cent per al rang de dates seleccionat es calcula per a trameses que van ser enviades durant aquest rang de dates i que van rebre una decisió final.<br><br>Posem per cas, per exemple, que es van fer deu trameses durant aquest rang de dates: quatre van ser acceptades, quatre rebutjades i dues encara esperen una decisió final.<br><br>La taxa d'acceptació serà del 50% (4 de 8 trameses) perquè les dues trameses que no han obtingut una decisió final no es comptabilitzen."
+
+msgid "stats.description.daysToDecision"
+msgstr "El nombre de dies que la majoria de trameses triguen a rebre la primera decisió editorial, com rebutjar-les immediatament o enviar-les a revisió.<br><br>Aquestes xifres indiquen que el 80% de les trameses assoleixen una decisió dins del període de dies seleccionat.<br><br>Aquesta estadística intenta descriure el termini en què la majoria dels autors/es que facin una tramesa a la revista rebran una decisió."
+
+msgid "stats.description.submissionsSkipped"
+msgstr ""
+
+msgid "stats.descriptionForStat"
+msgstr "Descripció per a {$stat}"
+
+msgid "stats.editorialActivity"
+msgstr "Activitat editorial"
+
+msgid "stats.file.type.primaryFile"
+msgstr ""
+
+msgid "stats.file.type.suppFile"
+msgstr ""
+
+msgid "stats.fileViews"
+msgstr "Visualitzacions d'arxiu"
+
+msgid "stats.html"
+msgstr "HTML"
+
+msgid "stats.monthly"
+msgstr "Mensualment"
+
+msgid "stats.pdf"
+msgstr "PDF"
+
+msgid "stats.geographic.ccAttribution"
+msgstr ""
+
+msgid "stats.geographic.tooltip.label"
+msgstr ""
+
+msgid "stats.downloadReport.betweenDates"
+msgstr ""
+
+msgid "stats.downloadReport.allFilters"
+msgstr ""
+
+msgid "stats.publications.downloadReport.downloadFiles"
+msgstr ""
+
+msgid "stats.publications.downloadReport.downloadFiles.description"
+msgstr ""
+
+msgid "stats.publications.downloadReport.downloadGeographic"
+msgstr ""
+
+msgid "stats.publications.downloadReport.downloadGeographic.description"
+msgstr ""
+
+msgid "stats.region"
+msgstr "Província"
+
+msgid "stats.searchSubmissionDescription"
+msgstr "Cercar per títol, autor/a i ID"
+
+msgid "stats.submissionsActive"
+msgstr "Trameses actives"
+
+msgid "stats.timeline"
+msgstr ""
+
+msgid "stats.timeline.downloadReport.description"
+msgstr ""
+
+msgid "stats.timeline.downloadReport.downloadTimeline"
+msgstr ""
+
+msgid "stats.timelineInterval"
+msgstr ""
+
+msgid "stats.timelineType"
+msgstr ""
+
+msgid "stats.total"
+msgstr "Total"
+
+msgid "stats.unique"
+msgstr ""
+
+msgid "stats.totalWithinDateRange"
+msgstr "Total dins del rang de dates"
+
+msgid "stats.trends"
+msgstr "Tendències"
+
+msgid "stats.unknown"
+msgstr ""
+
+msgid "stats.userStatistics"
+msgstr "Estadístiques d'usuari/ària"
+
+msgid "stats.name.submissionsReceived"
+msgstr "Trameses rebudes"
+
+msgid "stats.name.submissionsSkipped"
+msgstr ""
+
+msgid "stats.name.submissionsInProgress"
+msgstr ""
+
+msgid "stats.name.submissionsImported"
+msgstr ""
+
+msgid "stats.name.submissionsAccepted"
+msgstr "Trameses acceptades"
+
+msgid "stats.name.submissionsDeclined"
+msgstr "Trameses rebutjades"
+
+msgid "stats.name.submissionsDeclinedDeskReject"
+msgstr "Trameses rebutjades (abans de revisió)"
+
+msgid "stats.name.submissionsDeclinedPostReview"
+msgstr "Trameses rebutjades (després de revisió)"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Trameses publicades"
+
+msgid "stats.name.daysToDecision"
+msgstr "Dies fins a la primera decisió editorial"
+
+msgid "stats.name.daysToAccept"
+msgstr "Dies fins a l'acceptació"
+
+msgid "stats.name.daysToReject"
+msgstr "Dies fins al rebuig"
+
+msgid "stats.name.acceptanceRate"
+msgstr "Taxa d'acceptació"
+
+msgid "stats.name.declineRate"
+msgstr "Taxa de rebuig"
+
+msgid "stats.name.declinedDeskRate"
+msgstr "Taxa de rebuig abans de revisió"
+
+msgid "stats.name.declinedReviewRate"
+msgstr "Taxa de rebuig després de revisió"
+
+msgid "plugins.importexport.native.processFailed"
+msgstr "El procés ha fallat. Reviseu a sota els errors/advertències."
+
+msgid "plugins.importexport.native.export.submissions.results"
+msgstr "Exportar els resultats de les trameses"
+
+msgid "plugins.importexport.native.export.download.results"
+msgstr "Descarregar l'arxiu exportat"
+
+msgid "plugins.importexport.native.export.completed"
+msgstr "L'exportació s'ha completat correctament."
+
+msgid "plugins.importexport.native.export.completed.downloadFile"
+msgstr "Descarregar l'arxiu exportat amb el botó de sota."
+
+msgid "plugins.importexport.native.common.any"
+msgstr "Elements genèrics"
+
+msgid "plugins.importexport.native.common.error.filter.configuration.count"
+msgstr "Configuració de filtre errònia [{$filterName}]: {$filterCount} casos. N'hi hauria d'haver només un."
+
+msgid "plugins.importexport.common.cliError"
+msgstr "ERROR:"
+
+msgid "plugins.importexport.common.error.unknownContext"
+msgstr "La ruta de revista especificada, \"{$contextPath}\", no existeix."
+
+msgid "plugins.importexport.submission.cli.display"
+msgstr "\"{$submissionId}\" - \"{$submissionTitle}\""
+
+msgid "plugins.importexport.author.exportFailed"
+msgstr "El procés ha fallat en analitzar els autors/ores"
+
+msgid "plugins.importexport.publication.exportFailed"
+msgstr "El procés ha fallat en analitzar les publicacions"
+
+msgid "emailTemplate.variable.allReviewersComments"
+msgstr ""
+
+msgid "emailTemplate.variable.authorsWithAffiliation"
+msgstr ""
+
+msgid "emailTemplate.variable.context.passwordLostUrl"
+msgstr "L'URL a una pàgina perquè l'usuari/ària pugui recuperar la contrasenya"
+
+msgid "emailTemplate.variable.context.submissionsUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.context.userProfileUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.decision.name"
+msgstr ""
+
+msgid "emailTemplate.variable.decision.description"
+msgstr ""
+
+msgid "emailTemplate.variable.decision.stage"
+msgstr ""
+
+msgid "emailTemplate.variable.decision.round"
+msgstr ""
+
+msgid "emailTemplate.variable.discussion.subject"
+msgstr ""
+
+msgid "emailTemplate.variable.discussion.content"
+msgstr ""
+
+msgid "emailTemplate.variable.editorialReminder.outstandingTasks"
+msgstr ""
+
+msgid "emailTemplate.variable.editorialReminder.numberOfSubmissions"
+msgstr ""
+
+msgid "emailTemplate.variable.recipient.userFullName"
+msgstr "El nom complet del destinatari/ària o tots els destinataris/àries"
+
+msgid "emailTemplate.variable.recipient.username"
+msgstr "El nom d'usuari/ària del destinatari/ària o tots els destinataris/àries"
+
+msgid "emailTemplate.variable.recipient.reviewDueDate"
+msgstr ""
+
+msgid "emailTemplate.variable.recipient.responseDueDate"
+msgstr ""
+
+msgid "emailTemplate.variable.recipient.reviewAssignmentUrl"
+msgstr "L'URL a l'assignació de revisió"
+
+msgid "emailTemplate.variable.recommendation"
+msgstr ""
+
+msgid "emailTemplate.variable.review.assignedDate"
+msgstr ""
+
+msgid "emailTemplate.variable.review.method"
+msgstr ""
+
+msgid "emailTemplate.variable.review.recommendation"
+msgstr ""
+
+msgid "emailTemplate.variable.review.round"
+msgstr ""
+
+msgid "emailTemplate.variable.review.files"
+msgstr ""
+
+msgid "emailTemplate.variable.review.name"
+msgstr ""
+
+msgid "emailTemplate.variable.reviewType"
+msgstr ""
+
+msgid "emailTemplate.variable.reviewType.doubleAnonymous"
+msgstr ""
+
+msgid "emailTemplate.variable.reviewType.anonymous"
+msgstr ""
+
+msgid "emailTemplate.variable.reviewType.open"
+msgstr ""
+
+msgid "emailTemplate.variable.sender.senderName"
+msgstr "El nom complet del remitent"
+
+msgid "emailTemplate.variable.sender.senderEmail"
+msgstr "L'adreça de correu electrònic del remitent"
+
+msgid "emailTemplate.variable.sender.signature"
+msgstr "La signatura del correu electrònic del remitent"
+
+msgid "emailTemplate.variable.site.siteContactName"
+msgstr "El nom complet del contacte principal del lloc web"
+
+msgid "emailTemplate.variable.site.siteContactEmail"
+msgstr ""
+
+msgid "emailTemplate.variable.site.siteSignature"
+msgstr ""
+
+msgid "emailTemplate.variable.stageAssignment.editors"
+msgstr "Els editors/ores assignats a aquesta tramesa que poden prendre una decisió"
+
+msgid "emailTemplate.variable.submission.submissionTitle"
+msgstr "El títol de la tramesa"
+
+msgid "emailTemplate.variable.submission.submissionId"
+msgstr "El número d'ID únic de la tramesa"
+
+msgid "emailTemplate.variable.submission.submissionAbstract"
+msgstr "El resum de la tramesa"
+
+msgid "emailTemplate.variable.submission.authorsShort"
+msgstr ""
+
+msgid "emailTemplate.variable.submission.authors"
+msgstr "Noms abreujats dels autors/ores"
+
+msgid "emailTemplate.variable.submission.authorSubmissionUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.submission.submissionUrl"
+msgstr "L'URL a la tramesa en la interfície d'administració editorial"
+
+msgid "emailTemplate.variable.submission.submissionPublishedUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.submission.submissionWizardUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.submission.submittingAuthorName"
+msgstr ""
+
+msgid "emailTemplate.variable.passwordResetUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.password"
+msgstr ""
+
+msgid "mailable.reviewerReinstate.name"
+msgstr ""
+
+msgid "mailable.reviewerResendRequest.name"
+msgstr ""
+
+msgid "emailTemplate.variable.submitterName"
+msgstr ""
+
+msgid "emailTemplate.variable.announcementTitle"
+msgstr ""
+
+msgid "emailTemplate.variable.announcementSummary"
+msgstr ""
+
+msgid "emailTemplate.variable.announcementUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.newSubmissions"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.declinedSubmissions"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.acceptedSubmissions"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.otherSubmissions"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.totalSubmissions"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.month"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.year"
+msgstr ""
+
+msgid "emailTemplate.variable.issue.issueIdentification"
+msgstr ""
+
+msgid "emailTemplate.variable.issue.issuePublishedUrl"
+msgstr ""
+
+msgid "mailTemplate.variable.statisticsReportNotify.year"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.editorialStatsLink"
+msgstr ""
+
+msgid "mailable.reviewerReinstate.description"
+msgstr ""
+
+msgid "mailable.reviewerResendRequest.description"
+msgstr ""
+
+msgid "mailable.reviewerUnassign.name"
+msgstr ""
+
+msgid "mailable.reviewerUnassign.description"
+msgstr ""
+
+msgid "mailable.validateEmailSite.name"
+msgstr ""
+
+msgid "mailable.validateEmailSite.description"
+msgstr ""
+
+msgid "mailable.decision.notifyOtherAuthors.name"
+msgstr ""
+
+msgid "mailable.decision.notifyOtherAuthors.description"
+msgstr ""
+
+msgid "mailable.decision.notifyOtherAuthors.variable.message.description"
+msgstr ""
+
+msgid "mailable.decision.notifyReviewer.name"
+msgstr ""
+
+msgid "mailable.decision.notifyReviewer.description"
+msgstr ""
+
+msgid "mailable.decision.notifyReviewer.variable.decisionDescription"
+msgstr ""
+
+msgid "mailable.decision.notifyReviewer.variable.decisionDescription.accept"
+msgstr ""
+
+msgid "mailable.decision.notifyReviewer.variable.decisionDescription.decline"
+msgstr ""
+
+msgid "mailable.decision.notifyReviewer.variable.decisionDescription.pendingRevisions"
+msgstr ""
+
+msgid "mailable.decision.notifyReviewer.variable.decisionDescription.resubmit"
+msgstr ""
+
+msgid "mailable.decision.notifyReviewer.variable.decisionDescription.unassigned"
+msgstr ""
+
+msgid "mailable.decision.accept.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.accept.notifyAuthor.description"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.decision.backToCopyediting.notifyAuthor.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.decision.backToCopyediting.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.backFromCopyediting.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.backFromCopyediting.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.cancelReviewRound.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.cancelReviewRound.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.decline.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.decline.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.newReviewRound.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.newReviewRound.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.requestRevisions.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.requestRevisions.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.resubmit.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.resubmit.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.revertDecline.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.revertDecline.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.revertInitialDecline.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.revertInitialDecline.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.sendExternalReview.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.sendExternalReview.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.sendToProduction.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.sendToProduction.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.skipReview.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.skipReview.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.recommendation.notifyEditors.name"
+msgstr ""
+
+msgid "mailable.decision.recommendation.notifyEditors.description"
+msgstr ""
+
+msgid "mailable.reviewConfirm.name"
+msgstr ""
+
+msgid "mailable.reviewConfirm.description"
+msgstr "Aquest missatge de correu electrònic té un revisor com a remitent i s'envia a l'editor de secció en resposta a una sol·licitud de revisió per a notificar-li que ha acceptat encarregar-se d'aquesta tasca i que la trametrà abans de la data indicada."
+
+msgid "mailable.reviewDecline.name"
+msgstr ""
+
+msgid "mailable.reviewDecline.description"
+msgstr "Aquest missatge de correu electrònic té un revisor com a remitent i s'envia a l'editor de secció en resposta a una sol·licitud de revisió per a notificar-li que rebutja encarregar-se d'aquesta tasca."
+
+msgid "mailable.reviewRemind.name"
+msgstr ""
+
+msgid "mailable.reviewRemind.description"
+msgstr ""
+
+msgid "mailable.reviewRemindAuto.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.reviewRemindAuto.description"
+msgstr "Aquest missatge de correu electrònic s’envia automàticament quan se supera la data de venciment per a una revisió (vegeu les opcions de revisió del pas 2 de la configuració de la revista) i s'ha inhabilitat l'accés per a revisors en un clic. Les tasques planificades han d'estar habilitades i configurades (vegeu el fitxer de configuració del lloc)."
+
+msgid "mailable.reviewAcknowledgement.name"
+msgstr ""
+
+msgid "mailable.reviewAcknowledgement.description"
+msgstr ""
+
+msgid "mailable.reviewResponseOverdueAuto.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.reviewResponseOverdueAuto.description"
+msgstr "Aquest missatge de correu electrònic té com a remitent l'editor de secció i s'envia a un possible revisor perquè accepti o rebutgi la revisió d'una tramesa. Proporciona la informació següent relativa a la tramesa: títol i resum, data de venciment per a la revisió i mode d'accés a la tramesa. Aquest missatge s'utilitza si s'ha seleccionat el procés de revisió estàndard en el pas 2 de la configuració de la revista."
+
+msgid "mailable.reviewRequest.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.reviewRequest.description"
+msgstr "Aquest missatge de correu electrònic de l'editor de secció s'adreça a un revisor/a per sol·licitar-li que accepti o rebutgi la tasca de revisió d'una tramesa. El correu dona informació sobre la tramesa, com el títol i el resum, la data límit per fer la revisió i com accedir-hi. Aquest missatge s'utilitza quan s'ha seleccionat el procés de revisió estàndard a Gestió > Configuració > Flux de treball > Revisió."
+
+msgid "mailable.reviewRequestSubsequent.name"
+msgstr ""
+
+msgid "mailable.reviewRequestSubsequent.description"
+msgstr "Aquest correu electrònic de l'editor/a de secció a un revisor/a sol·licita que el revisor/a accepti o rebutgi la tasca de revisió d'una tramesa per a una segona, o posterior, ronda de revisió. El correu dona informació sobre la tramesa, com el títol i el resum, la data límit de revisió i la manera d'accedir-hi. Aquest missatge s'utilitza quan el procés de revisió estàndard s'ha seleccionat a Gestió > Configuració > Flux de treball > Revisió."
+
+msgid "plugins.importexport.common.error.currentPublicationNullOrMissing"
+msgstr ""
+
+msgid "plugins.importexport.common.error.submissionChildFailed"
+msgstr ""
+
+msgid "mailable.editorialReminder.name"
+msgstr ""
+
+msgid "mailable.editorialReminder.description"
+msgstr ""
+
+msgid "mailable.passwordResetRequested.name"
+msgstr ""
+
+msgid "mailable.passwordResetRequested.description"
+msgstr "Aquest missatge de correu electrònic s'envia a un usuari registrat si ha indicat que no recorda la seva contrasenya o que no pot iniciar la sessió. Inclou un URL per a la reinicialització de la contrasenya."
+
+msgid "mailable.userRegister.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.userRegister.description"
+msgstr "Aquest missatge de correu electrònic s'envia a un usuari que s'acaba de registrar a la revista per a donar-li la benvinguda al sistema i fer-li arribar el seu nom d'usuari i la seva contrasenya."
+
+msgid "mailable.reviewerRegister.name"
+msgstr ""
+
+msgid "mailable.reviewerRegister.description"
+msgstr "Aquest missatge de correu electrònic s'envia a un revisor que s'acaba de registrar per a donar-li la benvinguda al sistema i fer-li arribar el seu nom d'usuari i la seva contrasenya."
+
+msgid "mailable.submissionSavedForLater.name"
+msgstr ""
+
+msgid "mailable.submissionSavedForLater.description"
+msgstr ""
+
+msgid "mailable.submissionAck.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.submissionAck.description"
+msgstr "Si està activat, aquest correu electrònic s'envia automàticament als autors/ores quan completen el procés de tramesa d'un manuscrit a la revista. Proporciona informació sobre el seguiment de la tramesa durant el procés editorial i agraeix a l'autor/a la seva contribució a la revista."
+
+msgid "mailable.submissionAckNotAuthor.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.submissionAckNotAuthor.description"
+msgstr "Aquest correu electrònic, quan està habilitat, s'envia automàticament als altres autors/ores que no són usuaris/àries a l'OMP especificats durant el procés de tramesa."
+
+msgid "mailable.discussionSubmission.name"
+msgstr ""
+
+msgid "mailable.discussionSubmission.description"
+msgstr ""
+
+msgid "mailable.discussionReview.name"
+msgstr ""
+
+msgid "mailable.discussionReview.description"
+msgstr ""
+
+msgid "mailable.discussionCopyediting.name"
+msgstr ""
+
+msgid "mailable.discussionCopyediting.description"
+msgstr ""
+
+msgid "mailable.discussionProduction.name"
+msgstr ""
+
+msgid "mailable.discussionProduction.description"
+msgstr ""
+
+msgid "mailable.revisedVersionNotify.name"
+msgstr ""
+
+msgid "mailable.revisedVersionNotify.description"
+msgstr "Aquest correu electrònic s'envia automàticament a l'editor/a assignat quan l'autor/a carrega una versió revisada d'un article."
+
+msgid "mailable.announcementNotify.name"
+msgstr ""
+
+msgid "mailable.announcementNotify.description"
+msgstr "Aquest correu electrònic s'envia quan es crea un avís nou."
+
+msgid "mailable.statisticsReportNotify.name"
+msgstr ""
+
+msgid "mailable.editReviewNotify.name"
+msgstr ""
+
+msgid "mailable.editReviewNotify.description"
+msgstr ""
+
+msgid "mailable.reviewCompleteNotifyEditors.name"
+msgstr ""
+
+msgid "mailable.reviewCompleteNotifyEditors.description"
+msgstr ""
+
+msgid "manager.people.authSource"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.decision.backToReview.notifyAuthor.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.decision.backToReview.notifyAuthor.description"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.decision.backToSubmission.notifyAuthor.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.decision.backToSubmission.notifyAuthor.description"
+msgstr ""
+
+msgid "manager.manageEmails"
+msgstr ""
+
+msgid "manager.manageEmailTemplates.description"
+msgstr ""
+
+msgid "manager.mailables.addTemplates"
+msgstr ""
+
+msgid "manager.mailables.templates"
+msgstr ""
+
+msgid "manager.mailables.editTemplate"
+msgstr ""
+
+msgid "manager.mailables.removeTemplate"
+msgstr ""
+
+msgid "manager.mailables.removeTemplate.confirm"
+msgstr ""
+
+msgid "manager.mailables.resetTemplate"
+msgstr ""
+
+msgid "manager.mailables.resetTemplate.confirm"
+msgstr ""
+
+msgid "manager.mailables.search"
+msgstr ""
+
+msgid "manager.emailTemplate.name.description"
+msgstr ""
+
+msgid "manager.newSubmission"
+msgstr ""
+
+msgid "manager.newSubmission.description"
+msgstr ""
+
+msgid "manager.submissionAck.description"
+msgstr ""
+
+msgid "manager.submissionAck.off"
+msgstr ""
+
+msgid "manager.submissionAck.submittingAuthor"
+msgstr ""
+
+msgid "manager.submissionAck.allAuthors"
+msgstr ""
+
+msgid "manager.editorialDecisions"
+msgstr ""
+
+msgid "manager.editorialDecisions.description"
+msgstr ""
+
+msgid "manager.forEditors"
+msgstr ""
+
+msgid "manager.forEditors.description"
+msgstr ""
+
+msgid "manager.editorialStatistics"
+msgstr ""
+
+msgid "manager.editorialStatistics.description"
+msgstr ""
+
+msgid "manager.editorialStatistics.on"
+msgstr ""
+
+msgid "manager.editorialStatistics.off"
+msgstr ""
+
+msgid "manager.submitWithCategories.description"
+msgstr ""
+
+msgid "manager.submitWithCategories.yes"
+msgstr ""
+
+msgid "manager.submitWithCategories.no"
+msgstr ""
+
+msgid "mailable.copyeditRequest.name"
+msgstr ""
+
+msgid "mailable.editorAssign.name"
+msgstr ""
+
+msgid "mailable.layoutRequest.name"
+msgstr ""
+
+msgid "mailable.system"
+msgstr ""
+
+msgid "mailable.versionCreated.name"
+msgstr ""
+
+msgid "mailable.reviewComplete.name"
+msgstr ""
+
+msgid "mailable.reviewEdit.name"
+msgstr ""
+
+msgid "mailable.submissionAckOtherAuthors.name"
+msgstr ""
+
+msgid "mailable.editorAssigned.name"
+msgstr ""
+
+msgid "mailable.editorAssigned.description"
+msgstr ""
+
+msgid "mailable.editorAssignedManual.name"
+msgstr ""
+
+msgid "mailable.submissionNeedsEditor.name"
+msgstr ""
+
+msgid "manager.statistics.statistics.registeredUsers"
+msgstr "Usuaris/àries registrats"
+
+msgid "manager.setup.metadata.coverage"
+msgstr "Cobertura"
+
+msgid "manager.setup.metadata.coverage.description"
+msgstr "La cobertura normalment indica una localització espacial de treball (el nom d'un lloc o les coordinades geogràfiques), un període temporal (una etiqueta de període, una data o un rang de dates) o una jurisdicció (com per exemple una entitat administrativa)."
+
+msgid "mailable.manualPaymentNotify.name"
+msgstr "Notificació de pagament manual"
+
+msgid "emailTemplate.variable.manualPayment.senderUsername"
+msgstr "El nom d'usuari/ària de la persona que ha fet el pagament"
+
+msgid "manager.payment.item"
+msgstr "Element"
+
+msgid "manager.importExport.status.done"
+msgstr "Completada"
+
+msgid "manager.importExport.status.failed"
+msgstr "Ha fallat"
+
+msgid "manager.importExport.runs"
+msgstr "Resultats"
+
+msgid "manager.importExport.messages"
+msgstr "Missatges"
+
+msgid "manager.importExport.errors"
+msgstr "Errors"
+
+msgid "manager.statistics.reports.counter.institution"
+msgstr "Lectors/es"
+
+msgid "manager.statistics.reports.from"
+msgstr "Des de"
+
+msgid "manager.statistics.reports.users"
+msgstr "Usuaris/àries"
+
+msgid "manager.setup.permissions"
+msgstr "Permisos"
+
+#~ msgid "manager.publication.libraryDescription"
+#~ msgstr "Aquests fitxers s'han preparat per utilitzar-los com a plantilles i guies i formen part dels <span class=\"pkp_help_title\">Documents enviats</span>."
+
+#~ msgid "manager.navigation"
+#~ msgstr "Navegació"
+
+#~ msgid "manager.reviewerSearch.advancedSearch"
+#~ msgstr "Cerca avançada de revisor/a"
+
+#~ msgid "manager.reviewerSearch.advancedSearch.short"
+#~ msgstr "Cerca avançada"
+
+#~ msgid "manager.statistics.reports.today"
+#~ msgstr "Avui"
+
+#~ msgid "manager.setup.dependentGenre"
+#~ msgstr "Gèneres dependents"
+
+#~ msgid "manager.setup.sponsors"
+#~ msgstr "Organitzacions patrocinadores"
+
+#~ msgid "manager.setup.contributors.note"
+#~ msgstr "Podeu afegir una nota per descriure la política i la relació que heu establert amb les vostres fonts de finançament, que apareixerà amb la llista de Fonts de finançament a la vostra pàgina d'Informació personal."
+
+#~ msgid "manager.setup.pageHeaderTitleImageInvalid"
+#~ msgstr "Ha fallat la càrrega de la imatge del títol per a la capçalera de la pàgina inicial, o bé el format no és vàlid. Els formats acceptats són .gif, .jpg i .png."
+
+#~ msgid "manager.setup.selectOne"
+#~ msgstr "Seleccioneu una de les opcions següents:"
+
+#~ msgid "manager.plugins.install"
+#~ msgstr "Instal·la un mòdul nou"
+
+#~ msgid "manager.plugins.installDescription"
+#~ msgstr "Aquest formulari us permet carregar i instal·lar un mòdul nou.  Comproveu que el mòdul estigui comprimit com a fitxer .tar.gz."
+
+#~ msgid "manager.paymentMethod.description"
+#~ msgstr "Trieu un mètode de pagament de la llista.  S'actualitzarà la secció següent."
+
+#~ msgid "grid.content.navigation.footer"
+#~ msgstr "Peu de pàgina"
+
+#~ msgid "grid.content.navigation.footer.noneExist"
+#~ msgstr "No hi ha cap peu de pàgina."
+
+#~ msgid "grid.content.navigation.footer.addCategory"
+#~ msgstr "Afegeix categoria"
+
+#~ msgid "grid.action.deleteFooterCategory"
+#~ msgstr "Elimina la categoria del peu de pàgina"
+
+#~ msgid "grid.content.navigation.footer.FooterLink"
+#~ msgstr "Enllaços al peu de pàgina"
+
+#~ msgid "grid.content.navigation.footer.editCategory"
+#~ msgstr "Edita categoria"
+
+#~ msgid "grid.content.navigation.footer.deleteCategory"
+#~ msgstr "Esborra categoria"
+
+#~ msgid "grid.content.navigation.footer.deleteCategoryConfirm"
+#~ msgstr "Esteu segurs que voleu suprimir aquesta categoria? Aquesta acció no es pot desfer. També s'eliminaran els enllaços a aquesta categoria."
+
+#~ msgid "grid.content.navigation.footer.titleRequired"
+#~ msgstr "Cal que introduïu un títol."
+
+#~ msgid "grid.content.navigation.footer.descriptionRequired"
+#~ msgstr "Heu d'introduir-hi una descripció."
+
+#~ msgid "grid.content.navigation.footer.pathRequired"
+#~ msgstr "Heu d'introduir-hi una ruta única."
+
+#~ msgid "grid.content.navigation.footer.pathInUse"
+#~ msgstr "Ja hi ha una altra categoria que utilitza aquesta ruta."
+
+#~ msgid "grid.action.addFooterCategoryLink"
+#~ msgstr "Afegeix una nova categoria de peu de pàgina"
+
+#~ msgid "grid.action.editFooterCategory"
+#~ msgstr "Edita la categoria del peu de pàgina"
+
+#~ msgid "grid.content.navigation.socialMedia"
+#~ msgstr "Mitjans socials"
+
+#~ msgid "grid.content.navigation.socialMedia.platform"
+#~ msgstr "Plataforma"
+
+#~ msgid "grid.content.navigation.socialMedia.code"
+#~ msgstr "Bloc de codi social per compartir"
+
+#~ msgid "grid.content.navigation.socialMedia.platformRequired"
+#~ msgstr "Heu d'introduir un títol per a la plataforma (Facebook, Google+, etc.)."
+
+#~ msgid "grid.content.navigation.socialMedia.codeRequired"
+#~ msgstr "Heu d'introduir el codi que voleu que s'utilitzi per mostrar aquesta xarxa social."
+
+#~ msgid "grid.content.navigation.socialMedia.addSocialLink"
+#~ msgstr "Afegeix un enllaç al mitjà social"
+
+#~ msgid "grid.content.navigation.socialMedia.includeInCatalog"
+#~ msgstr "Vols que s'utilitzi per a cada element publicat en el catàleg?"
+
+#~ msgid "grid.content.navigation.socialMedia.inCatalog"
+#~ msgstr "S'ha utilitzat al catàleg"
+
+#~ msgid "grid.action.addMedia"
+#~ msgstr "Afegeix un tipus de mitjà social"
+
+#~ msgid "notification.addedFooterCategory"
+#~ msgstr "S'ha afegit la categoria."
+
+#~ msgid "notification.editedFooterCategory"
+#~ msgstr "S'ha editat la categoria."
+
+#~ msgid "notification.removedFooterCategory"
+#~ msgstr "S'ha eliminat la categoria."
+
+#~ msgid "notification.addedSocialMedia"
+#~ msgstr "S'ha afegit la xarxa social."
+
+#~ msgid "notification.editedSocialMedia"
+#~ msgstr "S'ha editat la xarxa social."
+
+#~ msgid "notification.removedSocialMedia"
+#~ msgstr "S'ha eliminat la xarxa social."
+
+#~ msgid "manager.setup.metadata.success"
+#~ msgstr "Les metadades de la tramesa s'han actualitzat correctament."
+
+#~ msgid "manager.distribution.license.success"
+#~ msgstr "S'han actualitzat els detalls de llicència. "
+
+#~ msgid "manager.setup.theme.success"
+#~ msgstr "S'ha actualitzat el tema. <a href=\"{$url}\" target=\"_blank\">Veure'l ara</a>"
+
+#~ msgid "manager.setup.authorGuidelines.success"
+#~ msgstr "Les directrius per a autors/es s'han actualitzat correctament."
+
+#~ msgid "manager.setup.appearance.success"
+#~ msgstr "S'ha actualitzat la configuració d'aparença."
+
+#~ msgid "manager.emails.editEmail.success"
+#~ msgstr "S'ha modificat la plantilla de correu electrònic."
+
+#~ msgid "manager.emails.addEmail.success"
+#~ msgstr "S'ha afegit la plantilla de correu electrònic."
+
+#~ msgid "manager.publication.reviewSetup.success"
+#~ msgstr "S'ha actualitzat la configuració de revisió."
+
+#~ msgid "manager.publication.reviewerGuidance.success"
+#~ msgstr "S'ha actualitzat la guia per a revisors/es."
+
+#~ msgid "manager.publication.emailSetup.success"
+#~ msgstr "S'ha actualitzat la configuració de correu electrònic."
+
+#~ msgid "emailTemplate.variable.submission.authorsFull"
+#~ msgstr "Noms complets dels autors/ores"
+
+#, fuzzy
+#~ msgid "emails.reviewRemind.body"
+#~ msgstr "Aquest missatge de correu electrònic té un editor de secció com a remitent i s'envia a un revisor per a recordar-li que ha superat la data de venciment per a lliurar la revisió."
+
+msgid "manager.setup.competingInterests.requireAuthors"
+msgstr "Demana als autors/ores que presentin una declaració de conflictes d’interessos (CI) juntament amb la tramesa."
+
+msgid "manager.setup.masthead"
+msgstr "Capçalera"
+
+msgid "plugins.importexport.common.validation"
+msgstr "Validar el XML abans de l'exportació i el registre."
+
+msgid "manager.distribution.access"
+msgstr "Accés"
+
+msgid "manager.distribution.copyrightYearBasis.description"
+msgstr "Trieu la manera en què es seleccionarà la data de drets d'autor per defecte d'un article. Aquesta elecció podrà modificar-se manualment en cada cas. Si el vostre model de publicació és article per article, no feu servir la data de publicació del número."
+
+msgid "manager.distribution.copyrightYearBasis.issue"
+msgstr "Utilitzar la data de publicació del número"
+
+msgid "manager.distribution.copyrightYearBasis.submission"
+msgstr "Utilitzar la data de publicació de l'article"
+
+msgid "manager.distribution.publication"
+msgstr "Publicació"
+
+msgid "manager.distribution.publishingMode"
+msgstr "Mode de publicació"
+
+msgid "manager.distribution.publishingMode.none"
+msgstr "L'OJS no s'ha d'utilitzar per publicar continguts de la revista en línia."
+
+msgid "manager.distribution.publishingMode.openAccess"
+msgstr "La revista ofereix accés lliure al seu contingut."
+
+msgid "manager.distribution.publishingMode.subscription"
+msgstr "Tothom que vulgui accedir a una part o a la totalitat dels continguts de la revista, hi ha d'estar subscrit."
+
+msgid "manager.setup.enableDois.description"
+msgstr "Permetre que s'assignin DOI a obres publicades en aquesta revista."
+
+msgid "doi.manager.settings.doiObjectsRequired"
+msgstr "Seleccioneu els elements als quals s'assignarà un DOI. La majoria de revistes assignen DOI als articles, però potser voleu assignar DOI a tots els elements publicats."
+
+msgid "doi.manager.settings.doiSuffixLegacy"
+msgstr "Fer servir patrons predeterminats.<br />%j.v%vi%i per a números<br />%j.v%vi%i.%a per a articles<br />%j.v%vi%i.%a.g%g per a galerades."
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "En arribar a la fase d'edició"
+
+msgid "manager.website.archiving"
+msgstr "Arxivant"
+
+msgid "manager.files.note"
+msgstr "Nota: El Navegador de fitxers és una funció avançada que us permet visualitzar i manipular directament els fitxers i els directoris associats amb una revista."
+
+msgid "manager.journalManagement"
+msgstr "Administració de la revista"
+
+msgid "manager.language.ui"
+msgstr "Interfície d’usuari"
+
+msgid "manager.language.submissions"
+msgstr "Trameses"
+
+msgid "manager.language.forms"
+msgstr "Formularis"
+
+msgid "manager.language.confirmDefaultSettingsOverwrite"
+msgstr "Aquesta acció reemplaça els paràmetres de la revista específics per a aquesta configuració regional"
+
+msgid "manager.languages.languageInstructions"
+msgstr "L'OJS es pot posar a disposició dels usuaris/àries en qualsevol de les llengües compatibles. L’OJS també pot funcionar com a sistema multilingüe, en què l’usuari/ària pot seleccionar la llengua de cada pàgina i introduir determinades dades en diverses llengües addicionals.<br /><br />Si alguna de les llengües compatibles amb l’OJS no apareix llistada a continuació, n’heu de sol·licitar la instal·lació a l’administrador/a del lloc web. Consulteu la documentació de l’OJS per obtenir més informació sobre com instal·lar llengües addicionals."
+
+msgid "manager.languages.noneAvailable"
+msgstr "No hi ha cap llengua addicional disponible. Si voleu utilitzar llengües addicionals per a aquesta revista, poseu-vos en contacte amb l’administrador/a del lloc."
+
+msgid "manager.languages.primaryLocaleInstructions"
+msgstr "Aquesta és la llengua predeterminada per al lloc web de la revista."
+
+msgid "manager.managementPages"
+msgstr "Pàgines d’administració"
+
+msgid "manager.payment.action"
+msgstr "Acció"
+
+msgid "manager.payment.addPayment"
+msgstr "Afegeix un pagament"
+
+msgid "manager.payment.amount"
+msgstr "Quantitat"
+
+msgid "manager.payment.authorFees"
+msgstr "Quotes dels autors/ores"
+
+msgid "manager.payment.authorFeesDescription"
+msgstr "Les opcions seleccionades, juntament amb la descripció i la quota corresponents (que podeu editar a continuació), apareixen al pas 1 del procés de tramesa, a la pàgina «Sobre la revista», secció «Trameses», i també en els passos que requereixin fer pagaments."
+
+msgid "manager.payment.currencymessage"
+msgstr "L’OJS no fa conversions de moneda. Si accepteu pagaments per les subscripcions, assegureu-vos que la moneda de la subscripció coincideixi amb la que s’indica aquí."
+
+msgid "manager.payment.description"
+msgstr "Descripció"
+
+msgid "manager.payment.details"
+msgstr "Detalls"
+
+msgid "manager.payment.editSubscription"
+msgstr "Edita la subscripció"
+
+msgid "manager.payment.enable"
+msgstr "Habilita"
+
+msgid "manager.payment.feePaymentOptions"
+msgstr "Opcions per al pagament de quotes"
+
+msgid "manager.payment.form.numeric"
+msgstr "Tots els costos han de ser valors numèrics positius (s’admeten decimals)"
+
+msgid "manager.payment.generalFees"
+msgstr "Quotes generals"
+
+msgid "manager.payment.generalFeesDescription"
+msgstr "Els membres de l’associació apareixeran en la secció «Sobre la revista», sota l'apartat «Polítiques»."
+
+msgid "manager.payment.generalOptions"
+msgstr "Opcions generals"
+
+msgid "manager.payment.noPayments"
+msgstr "Sense pagaments"
+
+msgid "manager.payment.notFound"
+msgstr "No s’ha trobat"
+
+msgid "manager.payment.options"
+msgstr "Opcions"
+
+msgid "manager.payment.options.acceptSubscriptionPayments"
+msgstr "Amb aquesta casella s'activen els pagaments per a les subscripcions. Això permet l’administrador/a (de subscripcions) gestionar-ne els tipus, els costos i la durada."
+
+msgid "subscriptionManager.subscription.confirmRemove"
+msgstr "Segur que voleu eliminar aquesta subscripció?"
+
+msgid "manager.payment.options.enablePayments"
+msgstr "Feu clic aquí per habilitar el mòdul «Pagaments». Empleneu el formulari que es mostra a continuació per configurar els paràmetres del pagament. Nota: els usuaris/àries han d’iniciar la sessió per poder fer pagaments."
+
+msgid "manager.payment.options.fee"
+msgstr "Quota"
+
+msgid "manager.payment.options.feeDescription"
+msgstr "Descripció de la quota"
+
+msgid "manager.payment.options.feeName"
+msgstr "Nom de la quota"
+
+msgid "manager.payment.options.membershipFee"
+msgstr "Afiliació a l’associació"
+
+msgid "manager.payment.options.onlypdf"
+msgstr "Restringeix l’accés només a la versió PDF dels números i dels articles"
+
+msgid "manager.payment.options.publicationFee"
+msgstr "Publicació de l’article"
+
+msgid "manager.payment.options.purchaseArticleFee"
+msgstr "Compra l'article"
+
+msgid "manager.payment.options.purchaseIssueFee"
+msgstr "Compra el número"
+
+msgid "manager.payment.options.text"
+msgstr "Descripció del mètode de pagament"
+
+msgid "manager.payment.paymentId"
+msgstr "Id. del pagament"
+
+msgid "manager.payment.paymentMethod"
+msgstr "Mètode de pagament"
+
+msgid "manager.payment.paymentMethod.description"
+msgstr "Des d’aquesta pantalla podeu configurar qualsevol dels mòduls de mètodes de pagament següents."
+
+msgid "manager.payment.paymentMethods"
+msgstr "Mètodes de pagament de la quota"
+
+msgid "manager.payment.paymentType"
+msgstr "Tipus de pagament"
+
+msgid "manager.payment.readerFees"
+msgstr "Quotes per als lectors/ores"
+
+msgid "manager.payment.readerFeesDescription"
+msgstr "Les opcions seleccionades, juntament amb la descripció i la quota corresponents (que podeu editar a continuació), apareixen a la pàgina «Sobre la revista», secció «Polítiques», i també en els passos que requereixen fer pagaments."
+
+msgid "manager.payment.records"
+msgstr "Registres"
+
+msgid "manager.paymentTypes"
+msgstr "Tipus de pagament"
+
+msgid "manager.payment.userName"
+msgstr "Id. del pagament"
+
+msgid "manager.people.allEnrolledUsers"
+msgstr "Usuaris/àries donats d’alta en aquesta revista"
+
+msgid "manager.people.allJournals"
+msgstr "Totes les revistes"
+
+msgid "manager.people.allSiteUsers"
+msgstr "Dóna d’alta un usuari/ària d’aquest lloc en aquesta revista"
+
+msgid "manager.people.showNoRole"
+msgstr "Mostra els usuaris/àries sense rol"
+
+msgid "manager.people.allUsers"
+msgstr "Tots els usuaris/àries donats d’alta"
+
+msgid "manager.people.confirmRemove"
+msgstr "Voleu eliminar aquest usuari/ària d’aquesta revista? Amb aquesta acció es dóna de baixa l’usuari/ària de tots els rols de la revista."
+
+msgid "manager.people.emailUsers.selectTemplate"
+msgstr "Selecciona una plantilla"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Dóna d’alta un usuari/ària existent"
+
+msgid "manager.people.enrollSyncJournal"
+msgstr "Amb la revista"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Seleccioneu un usuari/ària (o més d'un) que vulgueu fusionar amb un altre compte d’usuari/ària (p. ex. un usuari/ària que tingui dos comptes). Amb aquesta acció s'elimina el primer compte que hagueu seleccionat, i les seves trameses, assignacions, etc. s’assignen al segon compte."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Seleccioneu l’usuari/ària al qual vulgueu assignar les característiques de l’usuari/ària anterior (autories, encàrrecs d’edició, etc.)."
+
+msgid "manager.people.roleEnrollment"
+msgstr "Donar-se d'alta com a {$role}"
+
+msgid "manager.people.syncUserDescription"
+msgstr "La sincronització d’altes dona d’alta tots els usuaris/àries que tinguin el rol indicat a la revista indicada amb el mateix rol en aquesta revista. Aquesta funció us permet sincronitzar un grup comú d’usuaris/àries entre diverses revistes (p. ex. els revisors/ores)."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "No demanar resums"
+
+msgid "manager.sections.assigned"
+msgstr "Els editors/ores d'aquesta secció"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Esteu segur/a que voleu eliminar aquesta secció de manera permanent?"
+
+msgid "manager.sections.alertDelete"
+msgstr "Abans d'eliminar aquesta secció heu de moure els articles enviats a ella a d'altres seccions."
+
+msgid "manager.sections.create"
+msgstr "Crea una secció"
+
+msgid "manager.section.sectionEditorInstructions"
+msgstr "Afegiu un editor/a de secció perquè se li assignin les trameses de forma automàtica. (De forma alternativa, els editors/ores de secció es poden assignar manualment quan entra una tramesa). En cas que hagueu decidit afegir un editor/a de secció, se li pot assignar automàticament una supervisió de la revisió (avaluació d'experts/ertes) o de l’edició (correcció d'originals, maquetació i correcció de proves) de les trameses d’aquesta secció. Els editors/ores de secció es creen fent clic a «Editors/ores de secció», a la secció «Rols» de l'apartat «Administració de la revista»."
+
+msgid "manager.sections.editorRestriction"
+msgstr "Només els editors/ores i els editors/ores de secció poden fer trameses."
+
+msgid "manager.sections.editors"
+msgstr "Editors/ores de secció"
+
+msgid "manager.sections.confirmDeactivateSection.error"
+msgstr "Ha d'estar activa com a mínim una secció. Visiteu la configuració del flux de treball per deshabilitar totes les trameses a la revista."
+
+msgid "manager.sections.form.abbrevRequired"
+msgstr "Heu d’introduir un títol abreujat per a la secció"
+
+msgid "manager.sections.form.mustAllowPermission"
+msgstr "Comproveu que s’hagi activat com a mínim una casella de selecció per a cada assignació a l’editor/a de secció."
+
+msgid "manager.sections.form.reviewFormId"
+msgstr "Comproveu que hàgiu seleccionat un formulari de revisió vàlid."
+
+msgid "manager.sections.form.titleRequired"
+msgstr "Heu d’introduir un títol per a la secció."
+
+msgid "manager.sections.hideTocAuthor"
+msgstr "Omet els noms dels autors/ores en els elements de secció de la taula de continguts dels números."
+
+msgid "manager.sections.hideTocTitle"
+msgstr "Omet el títol d’aquesta secció de la taula de continguts dels números."
+
+msgid "manager.sections.identifyType"
+msgstr "Identifica els elements publicats en aquesta secció com a"
+
+msgid "manager.sections.identifyTypeExamples"
+msgstr "(Per exemple, \"Article avaluat per experts/ertes\", \"Ressenya de llibre sense revisió\", \"Comentari d'un convidat\", etc.)"
+
+msgid "manager.sections.indexed"
+msgstr "Elements indexats"
+
+msgid "manager.sections.noneCreated"
+msgstr "No s’ha creat cap secció."
+
+msgid "manager.sections.open"
+msgstr "Trameses obertes"
+
+msgid "manager.sections.policy"
+msgstr "Política de la secció"
+
+msgid "manager.sections.readingTools"
+msgstr "Eines de lectura"
+
+msgid "manager.sections.reviewed"
+msgstr "Avaluades per experts/ertes"
+
+msgid "manager.sections.submissionIndexing"
+msgstr "No s’inclouran a la indexació de la revista"
+
+msgid "manager.sections.submissionReview"
+msgstr "No seran avaluats per experts/ertes"
+
+msgid "manager.section.submissionsToThisSection"
+msgstr "Trameses fetes a aquesta secció de la revista"
+
+msgid "manager.sections.unassigned"
+msgstr "Editors/ores de secció disponibles"
+
+msgid "manager.sections.wordCount"
+msgstr "Recompte de paraules"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "Limitar el recompte de paraules dels resums per a aquesta secció (0 si no el voleu limitar)"
+
+msgid "manager.setup"
+msgstr "Configuració"
+
+msgid "manager.setup.homepageContent"
+msgstr "Contingut de la pàgina d'inici de la revista"
+
+msgid "manager.setup.homepageContentDescription"
+msgstr "La pàgina d'inici de la revista consta dels enllaços de navegació per defecte. S'hi pot afegir contingut addicional mitjançant una o totes les opcions següents, que apareixeran en l'ordre mostrat."
+
+msgid "manager.setup.useStyleSheet"
+msgstr "Full d'estil de la revista"
+
+msgid "manager.setup.contextName"
+msgstr "Nom de la revista"
+
+msgid "manager.setup.pageHeader"
+msgstr "Capçalera de la revista"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Contingut"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Afegeix un element «Sobre...»"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Afegeix un element «Llista de verificació»"
+
+msgid "manager.setup.addItem"
+msgstr "Afegeix un element"
+
+msgid "manager.setup.addItemtoAboutJournal"
+msgstr "Afegeix un element a la pàgina «Sobre la revista»"
+
+msgid "manager.setup.addNavItem"
+msgstr "Afegeix un element"
+
+msgid "manager.setup.addReviewerDatabaseLink"
+msgstr "Afegeix un enllaç nou a la base de dades"
+
+msgid "manager.setup.addSponsor"
+msgstr "Afegeix una organització patrocinadora"
+
+msgid "manager.setup.alternateHeader"
+msgstr "Capçalera de pàgina alternativa"
+
+msgid "manager.setup.alternateHeaderDescription"
+msgstr "Si ho preferiu, en lloc d’inserir un títol i un logotip com a capçalera de pàgina, podeu inserir una capçalera en format HTML en el quadre de text que hi ha a continuació. Deixeu aquest quadre en blanc si no voleu utilitzar aquesta opció."
+
+msgid "manager.setup.announcements"
+msgstr "Avisos"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Introducció"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Introduïu la informació addicional que vulgueu que vegin els lectors/ores a la pàgina «Avisos»."
+
+msgid "manager.setup.appearInAboutJournal"
+msgstr "(Apareixerà a «Sobre la revista») "
+
+msgid "manager.setup.competingInterests.requireReviewers"
+msgstr "Demana als revisors/ores que incloguin una declaració de CI per cada avaluació d'experts/ertes que trametin."
+
+msgid "manager.setup.history"
+msgstr "Història de la revista"
+
+msgid "manager.setup.historyDescription"
+msgstr "Aquest text apareix a la pàgina «Sobre la revista» del lloc web de la revista i es pot utilitzar per descriure canvis en títols, el consell de redacció i altres elements rellevants per a la història de la publicació de la revista."
+
+msgid "manager.setup.currentIssue"
+msgstr "Número actual"
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Pas 5. Personalitzar la visualització"
+
+msgid "manager.setup.details"
+msgstr "Detalls"
+
+msgid "manager.setup.details.description"
+msgstr "Nom de la revista, ISSN, contactes, patrocinadors i motors de cerca."
+
+msgid "manager.setup.disableUserRegistration"
+msgstr "L’administrador/a de la revista registra tots els usuaris/àries. Els editors/ores i els editors/ores de secció només poden registrar els revisors/ores."
+
+msgid "manager.setup.discipline"
+msgstr "Disciplines i subdisciplines acadèmiques"
+
+msgid "manager.setup.disciplineDescription"
+msgstr "Aquesta opció és útil si la revista travessa els límits d’una disciplina o si els autors/ores trameten elements multidisciplinaris."
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(P. ex. història, educació, sociologia, psicologia, estudis culturals, dret)"
+
+msgid "manager.setup.disciplineProvideExamples"
+msgstr "Indiqueu exemples de disciplines acadèmiques rellevants per a aquesta revista"
+
+msgid "manager.setup.displayCurrentIssue"
+msgstr "Afegeix la taula de continguts per al número actual (si està disponible)."
+
+msgid "manager.setup.editorDecision"
+msgstr "Decisió de l’editor/a"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Adreça de retorn"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "S’enviarà un missatge d’error a aquesta adreça cada vegada que no s’hagi pogut entregar un missatge de correu electrònic."
+
+msgid "manager.setup.emailBounceAddress.disabled"
+msgstr "Per activar aquesta opció, l’administrador/a del lloc web ha d’activar l’opció <code>allow_envelope_sender</code> en l'arxiu de configuració de l’OJS. És possible que es necessiti una configuració addicional del servidor perquè el programa admeti aquesta funció (és possible que no tots els servidors la permetin), tal com s'indica a la documentació de l'OJS."
+
+msgid "manager.setup.emails"
+msgstr "Identificació per correu electrònic"
+
+msgid "manager.setup.emailSignature"
+msgstr "Signatura"
+
+msgid "manager.setup.emailSignature.description"
+msgstr "Els correus electrònics enviats automàticament en nom de la revista tindran la següent signatura."
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Habilitar els avisos"
+
+msgid "manager.setup.enableAnnouncements.description"
+msgstr "És possible publicar avisos per informar els lectors/ores sobre notícies i esdeveniments relacionats amb la revista. Els avisos publicats apareixen a la pàgina «Avisos»."
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Mostrar a la pàgina d'inici"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Quantitat d'avisos que es mostraran a la pàgina d'inici. Deixeu-ho buit si no en voleu mostrar cap."
+
+msgid "manager.setup.enableUserRegistration"
+msgstr "Els visitants poden registrar un compte d'usuari/ària a la revista."
+
+msgid "manager.setup.focusAndScope"
+msgstr "Objectius i temàtica"
+
+msgid "manager.setup.focusAndScope.description"
+msgstr "Descriure a autors/es, lectors/es i bibliotecaris/àries la gamma d'articles i altres elements que publicarà la revista."
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Instruccions per a la indexació d’obres per part dels autors/ores"
+
+msgid "manager.setup.forAuthorsToIndexTheirWorkDescription"
+msgstr "L'OJS s'adhereix al Protocol for metadata Harvesting de l'<a href=\"http://www.openarchives.org/\" target=\"_blank\">Open Archives Initiative</a>, que és un estàndard cada vegada més utilitzat a nivell mundial per oferir un accés ben indexat a recursos electrònics de recerca. Els autors/ores utilitzen plantilles semblants per proporcionar les metadades de les seves trameses. L’administrador/a de la revista ha de seleccionar les categories per a la indexació i també ha de proporcionar exemples rellevants als autors/ores per ajudar-los a indexar les seves obres. Els termes s’han de separar amb punt i coma (p. ex. terme1; terme2). Les entrades s’han d’introduir com a exemples utilitzant les formes «p. ex.» o «per exemple»."
+
+msgid "manager.setup.form.issnInvalid"
+msgstr "El ISSN especificat no és vàlid."
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Heu d’introduir l'adreça electrònica del contacte principal."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Heu d’introduir el nom del contacte principal."
+
+msgid "manager.setup.form.journalInitialsRequired"
+msgstr "Heu d’introduir les inicials de la revista."
+
+msgid "manager.setup.form.journalTitleRequired"
+msgstr "Heu d’introduir el títol de la revista."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Heu d’introduir el nombre de revisors/ores per a cada tramesa."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Heu d’introduir l’adreça electrònica de suport."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Heu d’introduir el nom de suport."
+
+msgid "manager.setup.generalInformation"
+msgstr "Informació general"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Pas 1. Concreció dels detalls"
+
+msgid "manager.setup.guidelines"
+msgstr "Directrius"
+
+msgid "manager.setup.guidingSubmissions"
+msgstr "Pas 3. Guia per a les trameses"
+
+msgid "manager.setup.identity"
+msgstr "Identitat de la revista"
+
+msgid "manager.setup.includeCreativeCommons"
+msgstr "Les revistes que ofereixen accés obert immediat o retardat han d'incloure una llicència Creative Commons en el moment adequat amb tot el treball publicat."
+
+msgid "manager.setup.information"
+msgstr "Informació"
+
+msgid "manager.setup.information.description"
+msgstr "La secció «Informació» de la barra lateral inclou descripcions breus de la revista per a bibliotecaris/àries i per a autors/ores i lectors/ores potencials."
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Per als autors/ores"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Per als bibliotecaris/àries"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Per a lectors/ores"
+
+msgid "manager.setup.initialIssue"
+msgstr "Número inicial"
+
+msgid "manager.setup.initialIssueDescription"
+msgstr "Segons el format seleccionat, identifiqueu el número, el volum o l’any del primer número que es publicarà a l’OJS:"
+
+msgid "manager.setup.institution"
+msgstr "Institució"
+
+msgid "manager.setup.itemsDescription"
+msgstr "A més dels elements ja existents («Inici», «Sobre la revista», «Àrea personal», etc.), podeu afegir altres elements a la barra de navegació que hi ha a la part superior de la pàgina."
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Elements per pàgina"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Limitar el nombre d'elements (per exemple, de trameses, d'usuaris/àries o d'assignacions editorials) que es mostren en una llista abans d'haver de passar a una altra pàgina amb els elements que venen a continuació."
+
+msgid "manager.setup.journalAbbreviation"
+msgstr "Abreviació de la revista"
+
+msgid "manager.setup.journalArchiving"
+msgstr "Arxivament de la revista"
+
+msgid "manager.setup.contextSummary"
+msgstr "Índex de la revista"
+
+msgid "manager.setup.contextAbout"
+msgstr "Sobre la revista"
+
+msgid "manager.setup.contextAbout.description"
+msgstr "Inclogui qualsevol informació sobre la revista que pugui ser d'interès per a lectors/es, autors/es o revisors/es, com per exemple: política d'accés obert, focus i àmbit de la revista, avís de drets d'autor, divulgació del patrocini, història de la revista, declaració de privacitat o si està inclosa en algun sistema d'arxius LOCKSS o CLOCKSS."
+
+msgid "manager.setup.journalHomepageContent"
+msgstr "Contingut de la pàgina inicial de la revista"
+
+msgid "manager.setup.journalHomepageContentDescription"
+msgstr "Per defecte, la pàgina inicial està constituïda per enllaços de navegació. No obstant això, hi podeu afegir continguts addicionals si seleccioneu una o més de les opcions que hi ha a continuació. Aquests continguts apareixen en l’ordre mostrat. Observeu que sempre es pot accedir al número actual fent clic a l’enllaç «Últim número» de la barra de navegació."
+
+msgid "manager.setup.journalHomepageHeader"
+msgstr "Capçalera de la pàgina inicial de la revista"
+
+msgid "manager.setup.journalHomepageHeader.altText"
+msgstr "Capçalera de la pàgina inicial de la revista"
+
+msgid "manager.setup.journalHomepageHeaderDescription"
+msgstr "Podeu carregar una versió gràfica del títol i del logotip de la revista (en format .gif, .jpg o .png) per a la pàgina inicial, perquè reemplaci el text que es mostra per defecte."
+
+msgid "manager.setup.contextInitials"
+msgstr "Inicials de la revista"
+
+msgid "manager.setup.selectCountry"
+msgstr "Seleccioneu el país en què s'ubica la revista o el país de l'adreça postal de la revista o de l'editorial."
+
+msgid "manager.setup.journalLayout"
+msgstr "Maquetació de la revista"
+
+msgid "manager.setup.journalLayoutDescription"
+msgstr "Trieu un tema per a la revista i seleccioneu-ne els components de maquetació aquí. També podeu carregar un full d’estil per a la revista perquè substitueixi les dades dels fulls d’estil de tot el sistema i el full d’estil del tema, en cas que n’hàgiu seleccionat un."
+
+msgid "manager.setup.journalLogo"
+msgstr "Logotip de la revista"
+
+msgid "manager.setup.journalLogo.altText"
+msgstr "Logotip de la revista"
+
+msgid "manager.setup.journalPageFooter"
+msgstr "Peu de pàgina de la revista"
+
+msgid "manager.setup.journalPageFooterDescription"
+msgstr "Aquest és el peu de pàgina de la vostra revista. Si el voleu canviar o actualitzar, enganxeu-ne el codi HTML corresponent en el quadre de text que hi ha a continuació. Per exemple, el peu de pàgina de la revista podria ser una altra barra de navegació, un comptador, etc. Aquest peu de pàgina apareix a totes les pàgines."
+
+msgid "manager.setup.journalPolicies"
+msgstr "Pas 2. Polítiques de la revista"
+
+msgid "manager.setup.journalSetup"
+msgstr "Configuració de la revista"
+
+msgid "manager.setup.journalSetupUpdated"
+msgstr "S’ha actualitzat la configuració de la revista."
+
+msgid "manager.setup.journalStyleSheetInvalid"
+msgstr "El format del full d’estil per a la revista no és vàlid. El format admès és .css."
+
+msgid "manager.setup.journalTheme"
+msgstr "Tema de la revista"
+
+msgid "manager.setup.journalThumbnail"
+msgstr "Miniatura de la revista"
+
+msgid "manager.setup.journalThumbnail.description"
+msgstr "Un petit logotip o representació de la revista que es pot usar en el llistat de revistes."
+
+msgid "manager.setup.contextTitle"
+msgstr "Títol de la revista"
+
+msgid "manager.setup.labelName"
+msgstr "Nom de l’etiqueta"
+
+msgid "manager.setup.lists"
+msgstr "Llistes"
+
+msgid "manager.setup.plnPluginEnable"
+msgstr "Habilitar el mòdul PKP PN"
+
+msgid "manager.setup.plnDescription"
+msgstr "PKP Preservation Network (PN) proporciona serveis de preservació gratuïts per a qualsevol revista OJS que compleixi unes normes bàsiques."
+
+msgid "manager.setup.plnSettingsDescription"
+msgstr "Mostrar la <button>configuració del mòdul</button> per acceptar els termes d'ús de PKP PN."
+
+msgid "manager.setup.plnPluginArchiving"
+msgstr "PKP Preservation Network (PN)"
+
+msgid "manager.setup.plnPluginNotInstalled"
+msgstr "PKP Preservation Network (PN) proporciona serveis de preservació gratuïts per a qualsevol revista OJS que compleixi unes normes bàsiques. El mòdul PKP PN per a OJS 3 està actualment en desenvolupament i estarà disponible a la galeria de mòduls ben aviat."
+
+msgid "manager.setup.otherLockss"
+msgstr "LOCKSS i CLOCKSS"
+
+msgid "manager.setup.lockssEnable"
+msgstr "Habiliteu LOCKSS per emmagatzemar i distribuir el contingut de la revista en biblioteques col·laboradores a través d'una pàgina de <a href=\"{$lockssUrl}\" target=\"_blank\">manifest editorial</a> LOCKSS."
+
+msgid "manager.setup.lockssLicenseLabel"
+msgstr "Descripció de llicència LOCKSS"
+
+msgid "manager.setup.lockssRegister"
+msgstr "Identifiqueu entre 6 i 10 biblioteques perquè registrin la revista i l’emmagatzemin a la memòria cau. Per exemple, cerqueu institucions on treballin els editors/ores o altres membres del consell o bé institucions que ja facin servir el sistema LOCKSS. Consulteu <a href=\"http://www.lockss.org/community/\" target=\"_blank\">la comunitat LOCKSS</a>."
+
+msgid "manager.setup.lockssTitle"
+msgstr "LOCKSS"
+
+msgid "manager.setup.clockssEnable"
+msgstr "Permetre que CLOCKSS emmagatzemi i distribueixi el contingut de la revista entre les biblioteques participants a través d'una pàgina CLOCKSS de <a href=\"{$clockssUrl}\" target=\"_blank\">manifest editorial</a>."
+
+msgid "manager.setup.clockssLicenseLabel"
+msgstr "Descripció de la llicència CLOCKSS"
+
+msgid "manager.setup.clockssRegister"
+msgstr "Registreu-vos en el servei CLOCKSS visitant la <a href=\"http://clockss.org/\" target=\"_blank\">pàgina web de CLOCKSS</a>."
+
+msgid "manager.setup.clockssTitle"
+msgstr "CLOCKSS"
+
+msgid "manager.setup.look"
+msgstr "Aparença"
+
+msgid "manager.setup.look.description"
+msgstr "Capçalera, contingut, capçalera de revistes, peu de pàgina, barra de navegació i full d’estil per a la pàgina inicial."
+
+msgid "manager.setup.management"
+msgstr "Administració"
+
+msgid "manager.setup.management.description"
+msgstr "Accés i seguretat, planificació, avisos, correcció d'originals, maquetació i correcció de proves."
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Administració de les etapes editorials bàsiques"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Configuració de l’administració i de la publicació"
+
+msgid "manager.setup.managingTheJournal"
+msgstr "Pas 4. Administrar la revista"
+
+msgid "manager.setup.navigationBar"
+msgstr "Barra de navegació"
+
+msgid "manager.setup.navigationBarDescription"
+msgstr "Afegiu o elimineu elements addicionals de la barra de navegació."
+
+msgid "manager.setup.navItemIsAbsolute"
+msgstr "L’adreça URL ha de ser absoluta (p. ex. «http:\\\\www.exemple.com»), i no pas un camí relatiu al lloc (p. ex. «/manager/setup»)"
+
+msgid "manager.setup.navItemIsLiteral"
+msgstr "El valor de l’etiqueta ha de ser una cadena literal (p. ex. «Configuració de la revista»), i no pas una clau de missatge d’ubicació (p. ex. «manager.setup»)"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "No s’ha carregat cap fitxer d’imatge."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "No s’ha carregat cap full d’estil."
+
+msgid "manager.setup.note"
+msgstr "Nota"
+
+msgid "manager.setup.notifications.submissionAckDisabled"
+msgstr "<strong>Nota:</strong> El correu electrònic justificant de recepció de la tramesa està desactivat. Per utilitzar aquesta funció, habiliteu el missatge de correu electrònic de CONFIRMACIÓ en l'apartat de correu electrònic."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Enllaços"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Limitar el nombre d'enllaços que es mostren en les pàgines posteriors en una llista."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN en línia"
+
+msgid "manager.setup.pageNumberIdentifier"
+msgstr "Opcions per als números de pàgina"
+
+msgid "manager.setup.policies"
+msgstr "Polítiques"
+
+msgid "manager.setup.policies.description"
+msgstr "Temàtica, avaluació d'experts/ertes, seccions, privacitat, seguretat i altres temes addicionals."
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN en paper"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Instruccions per a la correcció de proves"
+
+msgid "manager.setup.proofingInstructionsDescription"
+msgstr "Les instruccions per a la correcció de proves es fan arribar als correctors/ores de proves, als autors/ores, als maquetistes i als editors/ores de secció durant l’etapa d’edició de trameses. A continuació s’ofereix un exemple d’instruccions en format HTML, que l'administrador/a de la revista pot editar o reemplaçar (en format HTML o en text net) en qualsevol moment."
+
+msgid "manager.setup.publicationSchedule"
+msgstr "Planficació de publicació"
+
+msgid "manager.setup.publicationScheduleDescription"
+msgstr "És possible publicar col·lectivament elements de la revista com a part d’un número amb una taula de continguts específica per a aquesta part. De forma alternativa, es poden publicar elements de manera individual tan bon punt estiguin llestos, afegint-los a la taula de continguts del volum «actual». Informeu els lectors/ores, a la pàgina «Sobre la revista», del sistema utilitzat i de la freqüència de publicació prevista."
+
+msgid "manager.setup.publicationScheduling"
+msgstr "Procés de planificació de publicacions"
+
+msgid "manager.setup.publicIdentifier"
+msgstr "Identificació dels continguts de la revista"
+
+msgid "manager.setup.publisher"
+msgstr "Institució publicadora"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Enllaços de referència"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Els usuaris/àries han d’estar registrats i han d’haver iniciat la sessió per poder visualitzar els continguts d’accés lliure."
+
+msgid "manager.setup.restrictSiteAccess"
+msgstr "Els usuaris/àries han d’estar registrats i han d’haver iniciat la sessió per poder visualitzar el lloc de la revista."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Directrius de revisió"
+
+msgid "manager.setup.reviewOptions"
+msgstr "Opcions de revisió"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Recordatoris de correu automàtics"
+
+msgid "manager.setup.reviewOptions.automatedRemindersDisabled"
+msgstr "Per enviar recordatoris de correu electrònic automàtics, l’administrador/a del lloc ha d’habilitar l’opció <tt>scheduled_tasks</tt> de l'arxiu de configuració de l’OJS. És possible que es necessiti una configuració addicional del servidor perquè el programa admeti aquesta funció (és possible que no tots els servidors la permetin), tal com s'indica a la documentació de l'OJS."
+
+msgid "manager.setup.reviewOptions.numWeeksPerReview"
+msgstr "Temps mitjà de què disposaran els revisors/ores"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr "Després de cada revisió, els editors/ores han de puntuar els revisors/ores segons una escala de qualitat de cinc punts."
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Restringir l'accés a l'arxiu"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Els revisors/ores només tenen accés al fitxer de la tramesa si han acceptat revisar-la."
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "Accés per als revisors/ores"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Accés per a revisors/ores en un clic"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.description"
+msgstr "Es pot enviar un enllaç segur als revisors/ores en el correu electrònic d'invitació, que els farà iniciar sessió automàticament quan el cliquin."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Incloure un enllaç segur en el correu electrònic d'invitació per a revisors/ores."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "Valoració dels revisors/ores"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "Recordatoris per a la revisió"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "Política de revisió"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Indexació per als motors de cerca"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Ajudeu els motors de cerca a trobar i mostrar el seu lloc web. Us animem a enviar el <a href=\"{$sitemapUrl}\" target=\"_blank\">mapa del lloc</a>."
+
+msgid "manager.setup.searchDescription.description"
+msgstr "Proporcioneu una breu descripció de la revista (50-300 caràcters) que els cercadors puguin mostrar quan la revista aparegui en els resultats d'una cerca."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Seccions i editors/ores de secció"
+
+msgid "manager.setup.sectionsDefaultSectionDescription"
+msgstr "(Si no s’afegeix cap secció, les trameses s’assignen per defecte a la secció «Articles».)"
+
+msgid "manager.setup.sectionsDescription"
+msgstr "Per crear o modificar seccions de la revista (com ara articles, ressenyes literàries, etc.), entreu a l’Administració de seccions.<br /><br />Els autors/ores que facin trameses a la revista han de designar..."
+
+msgid "manager.setup.selectEditorDescription"
+msgstr "L’editor/a de la revista que segueix tot el procés editorial."
+
+msgid "manager.setup.selectSectionDescription"
+msgstr "La secció de la revista adequada per a la tramesa."
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Mostra sempre els enllaços a les galerades i indica l’accés restringit."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Accés al lloc"
+
+msgid "manager.setup.siteAccess.viewContent"
+msgstr "Veure el contingut de l'article"
+
+msgid "manager.setup.stepsToJournalSite"
+msgstr "Cinc passos per crear el lloc web d’una revista"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(P. ex. fotosíntesi, forats negres, teorema dels quatre colors, fórmula de Bayes)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Paraules clau"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Indiqueu exemples de paraules clau o temes que poden fer servir de guia als autors/ores"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Directrius per a les trameses"
+
+msgid "manager.setup.submissions"
+msgstr "Trameses"
+
+msgid "manager.setup.submissions.description"
+msgstr "Directrius per a l’autor/a, drets d’autoria i indexació (inclòs el registre)."
+
+msgid "manager.setup.disableSubmissions.description"
+msgstr "Impedir que els usuaris/àries enviïn nous articles a la revista. Les trameses es poden deshabilitar individualment per a cada secció de la revista a la pàgina de configuració de <a href=\"{$url}\">seccions de la revista</a>."
+
+msgid "manager.setup.disableSubmissions.notAccepting"
+msgstr "La revista no accepta trameses en aquest moment. Visiteu la configuració del flux de treball per habilitar les trameses."
+
+msgid "manager.setup.enableOai"
+msgstr "Habilitar OAI"
+
+msgid "manager.setup.enableOai.description"
+msgstr "Proporcioneu metadades per a serveis d'indexació de tercers a través de la <a href=\"https://www.openarchives.org/\">iniciativa d'arxius oberts</a>."
+
+msgid "manager.setup.typeExamples"
+msgstr "(p. ex. recerca històrica, mètode quasiexperimental, anàlisi literària, enquesta/entrevista)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Tipus (mètode/enfocament)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Indiqueu exemples de tipus, mètodes i enfocaments de recerca rellevants per a aquest camp"
+
+msgid "manager.setup.uniqueIdentifier"
+msgstr "Identificador únic"
+
+msgid "manager.setup.uniqueIdentifierDescription"
+msgstr "És possible etiquetar els articles i els números de la revista amb un número o una cadena d’identificació utilitzant un sistema de registre com ara el Digital Object Identifier System (DOI)."
+
+msgid "manager.setup.useEditorialReviewBoard"
+msgstr "La revista compta amb un consell de redacció o de revisió."
+
+msgid "manager.setup.useThumbnail"
+msgstr "Miniatura"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Imatge del títol"
+
+msgid "manager.setup.userRegistration"
+msgstr "Registre d’usuaris/àries"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Text del títol"
+
+msgid "manager.statistics.statistics"
+msgstr "Estadístiques de la revista"
+
+msgid "manager.statistics.statistics.articleViews"
+msgstr "Recompte de visualitzacions de l’article (només per a autors/ores)"
+
+msgid "manager.statistics.statistics.count.accept"
+msgstr "Accepta"
+
+msgid "manager.statistics.statistics.count.decline"
+msgstr "Rebutja"
+
+msgid "manager.statistics.statistics.count.revise"
+msgstr "Torna a enviar"
+
+msgid "manager.statistics.statistics.daysPerReview"
+msgstr "Dies per a la revisió"
+
+msgid "manager.statistics.statistics.daysToPublication"
+msgstr "Dies per a la publicació"
+
+msgid "manager.statistics.statistics.description"
+msgstr "L’OJS calcula les estadístiques següents per a cada revista: Els «dies per a la revisió» es calculen entre la data de tramesa (o de la designació de la versió de revisió) i la decisió de l’editor/a inicial, mentre que els «dies per a la publicació» es calculen entre la primera càrrega d’una tramesa acceptada i la seva publicació."
+
+msgid "manager.statistics.statistics.itemsPublished"
+msgstr "Elements publicats"
+
+msgid "manager.statistics.statistics.makePublic"
+msgstr "Marqueu els elements que estaran disponibles per als lectors/ores a la pàgina «Sobre la revista»."
+
+msgid "manager.statistics.statistics.note"
+msgstr "Nota: És possible que els percentatges per a les trameses avaluades per persones expertes no sumin el 100%, atès que els articles que s'han tornat a enviar poden estar en estat d’acceptats, rebutjats o en procés."
+
+msgid "manager.statistics.statistics.numIssues"
+msgstr "Números publicats"
+
+msgid "manager.statistics.statistics.numSubmissions"
+msgstr "Total de trameses"
+
+msgid "manager.statistics.statistics.peerReviewed"
+msgstr "Avaluats per experts/ertes"
+
+msgid "manager.statistics.statistics.registeredReaders"
+msgstr "Lectors/ores registrats"
+
+msgid "manager.statistics.statistics.reviewerCount"
+msgstr "Núm. d’assignacions"
+
+msgid "manager.statistics.statistics.reviewers"
+msgstr "Revisors/ores"
+
+msgid "manager.statistics.statistics.reviewerScore"
+msgstr "Valoració de l’editor/a"
+
+msgid "manager.statistics.statistics.reviewsPerReviewer"
+msgstr "Núm. de revisions"
+
+msgid "manager.statistics.statistics.selectSections"
+msgstr "Seleccioneu les seccions de la revista per a les quals vulgueu calcular les estadístiques relatives a l'avaluació d'experts/ertes."
+
+msgid "manager.statistics.statistics.subscriptions"
+msgstr "Subscripcions"
+
+msgid "manager.statistics.reports.defaultReport.articleDownloads"
+msgstr "Descàrregues de fitxers d'articles"
+
+msgid "manager.statistics.reports.defaultReport.articleAbstract"
+msgstr "Visualitzacions de les pàgines de resum dels articles"
+
+msgid "manager.statistics.reports.defaultReport.articleAbstractAndDownloads"
+msgstr "Resum i descàrregues dels articles"
+
+msgid "manager.statistics.reports.defaultReport.journalIndexPageViews"
+msgstr "Visualitzacions de la pàgina principal de la revista"
+
+msgid "manager.statistics.reports.defaultReport.issuePageViews"
+msgstr "Visualitzacions de la taula de continguts del número"
+
+msgid "manager.subscriptionPolicies"
+msgstr "Polítiques de subscripció"
+
+msgid "manager.subscriptionPolicies.delayedOpenAccess"
+msgstr "Accés obert diferit"
+
+msgid "manager.subscriptionPolicies.enableSubscriptionExpiryReminderBeforeMonthsValid"
+msgstr "Utilitzeu la casella de verificació proporcionada, si us plau."
+
+msgid "manager.subscriptionPolicies.expiry"
+msgstr "Venciment de la subscripció"
+
+msgid "manager.subscriptionPolicies.expiryDescription"
+msgstr "Després que venci la subscripció, podeu denegar l’accés als lectors/ores a tot el contingut que requereix subscripció, o bé podeu triar que hi continuïn tenint accés si els continguts s'han publicat abans de la data de venciment."
+
+msgid "manager.subscriptionPolicies.expiryFull"
+msgstr "Venciment total"
+
+msgid "manager.subscriptionPolicies.expiryFullDescription"
+msgstr "Després que venci la subscripció, els lectors/ores ja no tenen accés als continguts que requereixin subscripció."
+
+msgid "manager.subscriptionPolicies.expiryPartial"
+msgstr "Venciment parcial"
+
+msgid "manager.subscriptionPolicies.expiryPartialDescription"
+msgstr "Els lectors/ores no tenen accés al contingut que requereixi subscripció i que s'hagi publicat recentment, però sí que poden accedir al contingut que s'hagi publicat abans de la data de venciment de la subscripció."
+
+msgid "manager.subscriptionPolicies.xMonths"
+msgstr "{$x} mesos"
+
+msgid "manager.subscriptionPolicies.xWeeks"
+msgstr "{$x} setmanes"
+
+msgid "manager.subscriptionPolicies.expiryReminderAfterMonths"
+msgstr "Notificar-ho als usuaris/àries per correu electrònic quan la subscripció ja hagi caducat"
+
+msgid "manager.subscriptionPolicies.expiryReminderAfterWeeks"
+msgstr "Notificar-ho als usuaris/àries per correu electrònic quan la subscripció ja hagi caducat."
+
+msgid "manager.subscriptionPolicies.expiryReminderBeforeMonths"
+msgstr "Notificar-ho als usuaris/àries per correu electrònic abans que la subscripció caduqui."
+
+msgid "manager.subscriptionPolicies.expiryReminderBeforeWeeks"
+msgstr "Notificar-ho als usuaris/àries per correu electrònic abans que la subscripció caduqui."
+
+msgid "manager.subscriptionPolicies.expiryReminders"
+msgstr "Recordatoris del venciment de les subscripcions"
+
+msgid "manager.subscriptionPolicies.expiryRemindersDescription"
+msgstr "És possible enviar recordatoris automàtics per correu electrònic (que l'administrador/a de la revista pot editar en les plantilles de missatges de correu electrònic de l’OJS) als subscriptors/ores abans i després del venciment d’una subscripció."
+
+msgid "manager.subscriptionPolicies.expiryRemindersDisabled"
+msgstr "<strong>Nota:</strong> Per activar aquestes opcions, l’administrador/a del lloc ha d’habilitar l’opció <tt>scheduled_tasks</tt> del fitxer de configuració de l’OJS. És possible que es necessiti una configuració addicional del servidor perquè el programa admeti aquesta funció (és possible que no tots els servidors la permetin), tal com s'indica a la documentació de l'OJS."
+
+msgid "manager.subscriptionPolicies.expirySelectOne"
+msgstr "Seleccioneu una de les opcions següents:"
+
+msgid "manager.subscriptionPolicies.htmlInstructions"
+msgstr "Si utilitzeu HTML en àrees de text (p. ex. per indicar la mida o el color de la lletra), tingueu en compte que els «retorns» es tractaran com a <tt>&lt;br&gt;</tt>. L’editor d’HTML funciona amb el navegador Firefox."
+
+msgid "manager.subscriptionPolicies.numMonthsAfterSubscriptionExpiryReminderValid"
+msgstr "Seleccioneu un valor vàlid per al nombre de mesos després del venciment de la subscripció."
+
+msgid "manager.subscriptionPolicies.numMonthsBeforeSubscriptionExpiryReminderValid"
+msgstr "Seleccioneu un valor vàlid per al nombre de mesos abans del venciment de la subscripció."
+
+msgid "manager.subscriptionPolicies.numWeeksAfterSubscriptionExpiryReminderValid"
+msgstr "Seleccioneu un valor vàlid per al nombre de setmanes després de la subscripció."
+
+msgid "manager.subscriptionPolicies.numWeeksBeforeSubscriptionExpiryReminderValid"
+msgstr "Seleccioneu un valor vàlid per al nombre de setmanes abans del venciment de la subscripció."
+
+msgid "manager.subscriptionPolicies.openAccessNotificationDescription"
+msgstr "Els usuaris/àries registrats tenen l'opció de rebre per correu electrònic taules de continguts quan un número esdevingui d'accés obert."
+
+msgid "manager.subscriptionPolicies.openAccessNotificationDisabled"
+msgstr "<strong>Nota:</strong> per activar aquesta opció, l’administrador/a del lloc ha d’habilitar l’opció <tt>scheduled_tasks</tt> al fitxer de configuració de l’OJS. És possible que es necessiti una configuració addicional del servidor perquè el programa admeti aquesta funció (és possible que no tots els servidors la permetin), tal com s'indica a la documentació de l'OJS."
+
+msgid "manager.subscriptionPolicies.onlinePaymentNotifications"
+msgstr "Notificacions de pagament en línia"
+
+msgid "manager.subscriptionPolicies.onlinePaymentNotificationsDescription"
+msgstr "És possible enviar notificacions automàtiques per correu electrònic (que l'administrador/a de la revista pot editar en les plantilles de missatges de correu electrònic de l’OJS) a l'administrador de subscripcions en completar-se els pagaments de les subscripcions en línia."
+
+msgid "manager.subscriptionPolicies.enableSubscriptionOnlinePaymentNotificationPurchaseIndividual"
+msgstr "Notifica l'administrador/a de les subscripcions per correu electrònic quan es compri en línia una subscripció individual."
+
+msgid "manager.subscriptionPolicies.enableSubscriptionOnlinePaymentNotificationPurchaseInstitutional"
+msgstr "Notifica l'administrador/a de subscripcions per correu electrònic quan es compri en línia una subscripció institucional (recomanat)."
+
+msgid "manager.subscriptionPolicies.enableSubscriptionOnlinePaymentNotificationRenewIndividual"
+msgstr "Notifica l'administrador/a de subscripcions per correu electrònic quan es renovi en línia una subscripció individual."
+
+msgid "manager.subscriptionPolicies.enableSubscriptionOnlinePaymentNotificationRenewInstitutional"
+msgstr "Notifica l'administrador/a de subscripcions per correu electrònic quan es renovi en línia una subscripció institucional."
+
+msgid "manager.subscriptionPolicies.onlinePaymentPurchaseInstitutionalDescription"
+msgstr "<strong>Nota:</strong> Pel que fa a les subscripcions institucionals que s'hagin comprat en línia, l'administrador/a de subscripcions n'ha d'haver aprovat el domini, els intervals IP i l'activació."
+
+msgid "manager.subscriptionPolicies.onlinePaymentDisabled"
+msgstr "<strong>Nota:</strong> Per habilitar aquestes opcions, l'administrador/a de la revista ha d'habilitar el mòdul de pagaments en línia, inclosos els pagaments en línia de les subscripcions, a «Quotes dels lectors/ores»."
+
+msgid "manager.subscriptionPolicies.openAccessOptions"
+msgstr "Opcions d'accés obert per a les revistes que requereixen subscripció"
+
+msgid "manager.subscriptionPolicies.openAccessOptionsDescription"
+msgstr "Les revistes que requereixen subscripció poden oferir «accés lliure diferit» als seus continguts publicats i també permetre l'«autoarxivament per part dels autors/ores». Aquestes dues opcions augmenten la quantitat de lectors/ores i les citacions dels continguts de la revista."
+
+msgid "manager.subscriptionPolicies.subscriptionAdditionalInformation"
+msgstr "Informació de les subscripcions"
+
+msgid "manager.subscriptionPolicies.subscriptionAdditionalInformationDescription"
+msgstr "Els tipus de subscripció i la descripció de les quotes apareixen de manera automàtica a la secció «Subscripcions» de la pàgina «Sobre la revista», juntament amb el nom i la informació de contacte de l’administrador/a de subscripcions. També podeu afegir informació addicional relativa a les subscripcions, com ara els mètodes de pagament o les ajudes per a subscriptors/ores de països en vies de desenvolupament."
+
+msgid "manager.subscriptionPolicies.subscriptionContact"
+msgstr "Administrador/a de subscripcions"
+
+msgid "manager.subscriptionPolicies.subscriptionContactDescription"
+msgstr "Contacte llistat a la secció «Subscripcions» de la pàgina «Sobre la revista»."
+
+msgid "manager.subscriptionPolicies.subscriptionContactEmailValid"
+msgstr "Introduïu una adreça de correu electrònic vàlida."
+
+msgid "manager.subscriptions"
+msgstr "Subscripcions"
+
+msgid "manager.individualSubscriptions"
+msgstr "Subscripcions individuals"
+
+msgid "manager.institutionalSubscriptions"
+msgstr "Subscripcions institucionals"
+
+msgid "manager.subscriptions.confirmRenew"
+msgstr "Segur que voleu renovar la subscripció?"
+
+msgid "manager.subscriptions.confirmDelete"
+msgstr "Esteu segur/a que voleu eliminar aquesta subscripció?"
+
+msgid "manager.subscriptions.summary"
+msgstr "Resum de subscripcions"
+
+msgid "manager.subscriptions.create"
+msgstr "Crea una subscripció nova"
+
+msgid "manager.subscriptions.createTitle"
+msgstr "Crea"
+
+msgid "manager.subscriptions.renew"
+msgstr "Renova"
+
+msgid "manager.subscriptions.dateEnd"
+msgstr "Finalitza"
+
+msgid "manager.subscriptions.dateEndSearch"
+msgstr "Data de finalització"
+
+msgid "manager.subscriptions.dateStart"
+msgstr "Inici"
+
+msgid "manager.subscriptions.dateStartSearch"
+msgstr "Data d’inici"
+
+msgid "manager.subscriptions.domain"
+msgstr "Domini"
+
+msgid "manager.subscriptions.edit"
+msgstr "Edita la subscripció"
+
+msgid "manager.subscriptions.editTitle"
+msgstr "Edita"
+
+msgid "manager.subscriptions.withStatus"
+msgstr "Amb l'estat"
+
+msgid "manager.subscriptions.allStatus"
+msgstr "Totes"
+
+msgid "manager.subscriptions.form.status"
+msgstr "Estat"
+
+msgid "manager.subscriptions.form.statusRequired"
+msgstr "Heu d’introduir un estat de subscripció."
+
+msgid "manager.subscriptions.form.statusValid"
+msgstr "Seleccioneu un estat de subscripció vàlid."
+
+msgid "manager.subscriptions.form.typeId"
+msgstr "Tipus de subscripció"
+
+msgid "manager.subscriptions.form.typeIdRequired"
+msgstr "Heu d’introduir un tipus de subscripció."
+
+msgid "manager.subscriptions.form.typeIdValid"
+msgstr "Seleccioneu un tipus de subscripció vàlid."
+
+msgid "manager.subscriptions.form.institution"
+msgstr "Institució"
+
+msgid "manager.subscriptions.form.institutionIdValid"
+msgstr "Seleccioneu una institució vàlida."
+
+msgid "manager.subscriptions.form.dateStart"
+msgstr "Data d’inici"
+
+msgid "manager.subscriptions.form.dateStartRequired"
+msgstr "Heu d’introduir una data d’inici per a la subscripció."
+
+msgid "manager.subscriptions.form.dateStartValid"
+msgstr "Seleccioneu una data d’inici vàlida per a la subscripció."
+
+msgid "manager.subscriptions.form.dateEnd"
+msgstr "Data de finalització"
+
+msgid "manager.subscriptions.form.dateEndRequired"
+msgstr "Heu d’introduir una data de finalització per a la subscripció."
+
+msgid "manager.subscriptions.form.dateStartEmpty"
+msgstr "Aquest tipus de subscripció no caduca, per tant no cal especificar una data d'inici."
+
+msgid "manager.subscriptions.form.dateEndEmpty"
+msgstr "Aquest tipus de subscripció no caduca, per tant no cal especificar una data de finalització."
+
+msgid "manager.subscriptions.form.dateEndValid"
+msgstr "Seleccioneu una data de finalització vàlida per a la subscripció."
+
+msgid "manager.subscriptions.form.userProfileInstructions"
+msgstr "Nota: Tots els canvis següents s'apliquen al perfil de sistema de l’usuari/ària."
+
+msgid "manager.subscriptions.form.userId"
+msgstr "Usuari/ària"
+
+msgid "manager.subscriptions.form.userContact"
+msgstr "Contacte"
+
+msgid "manager.subscriptions.form.userIdRequired"
+msgstr "Heu d'introduir un usuari/ària vàlid."
+
+msgid "manager.subscriptions.form.userIdValid"
+msgstr "Seleccioneu un usuari/ària vàlid."
+
+msgid "manager.subscriptions.form.userCountryValid"
+msgstr "Seleccioneu un país vàlid."
+
+msgid "manager.subscriptions.form.notifyEmail"
+msgstr "Envia un missatge de correu electrònic a l’usuari/ària amb el seu nom d’usuari/ària i els detalls de la subscripció."
+
+msgid "manager.subscriptions.form.notifyEmailValid"
+msgstr "Utilitzeu la casella de selecció."
+
+msgid "manager.subscriptions.form.membership"
+msgstr "Afiliació"
+
+msgid "manager.subscriptions.form.referenceNumber"
+msgstr "Número de referència"
+
+msgid "manager.subscriptions.form.membershipInstructions"
+msgstr "Introduïu informació relativa a l'afiliació si el tipus de subscripció requereix que els subscriptors/ores pertanyin a una associació o organització."
+
+msgid "manager.subscriptions.form.membershipRequired"
+msgstr "El tipus de subscripció seleccionat requereix informació d'afiliació."
+
+msgid "manager.subscriptions.form.notes"
+msgstr "Notes"
+
+msgid "manager.subscriptions.form.domain"
+msgstr "Domini"
+
+msgid "manager.subscriptions.form.institutionName"
+msgstr "Nom de la institució"
+
+msgid "manager.subscriptions.form.institutionNameRequired"
+msgstr "Heu d'introduir el nom de la institució."
+
+msgid "manager.subscriptions.form.institutionMailingAddress"
+msgstr "Adreça postal"
+
+msgid "manager.subscriptions.form.domainInstructions"
+msgstr "Si introduïu el domini aquí, els intervals IP són opcionals.<br />Els valors vàlids són noms de domini (p. ex., lib.sfu.ca)."
+
+msgid "manager.subscriptions.form.domainIPRangeRequired"
+msgstr "El tipus de subscripció seleccionat requereix un domini i/o un interval IP per a l’autenticació de la subscripció."
+
+msgid "manager.subscriptions.form.domainValid"
+msgstr "Introduïu un domini vàlid."
+
+msgid "manager.subscriptions.form.ipRange"
+msgstr "Intervals IP"
+
+msgid "manager.subscriptions.form.ipRangeItem"
+msgstr "&#8226;"
+
+msgid "manager.subscriptions.form.ipRangeInstructions"
+msgstr "Si introduïu l'interval IP aquí, el domini és opcional.<br />Els valors vàlids inclouen una adreça IP (p. ex., 142.58.103.1), un interval IP (p. ex., 142.58.103.1 - 142.58.103.4), un interval IP amb comodí '*' (p. ex., 142.58.*.*), i un interval IP amb CIDR (p. ex., 142.58.100.0/24)."
+
+msgid "manager.subscriptions.form.ipRangeValid"
+msgstr "Introduïu un interval IP vàlid."
+
+msgid "manager.subscriptions.form.deleteIpRange"
+msgstr "Suprimeix"
+
+msgid "manager.subscriptions.form.addIpRange"
+msgstr "Afegeix"
+
+msgid "manager.subscriptions.form.saveAndCreateAnother"
+msgstr "Desa'l i crea'n un altre"
+
+msgid "manager.subscriptions.form.subscriptionContactRequired"
+msgstr "Per poder enviar una notificació per correu electrònic a l’usuari/ària, heu d’introduir el nom i el correu electrònic de contacte de la subscripció a la configuració de la revista."
+
+msgid "manager.subscriptions.form.subscriptionExists"
+msgstr "Aquest usuari/ària ja està subscrit a aquesta revista."
+
+msgid "manager.subscriptions.form.typeRequired"
+msgstr "S'ha de crear un tipus de subscripció abans de poder fer noves subscripcions."
+
+msgid "manager.subscriptions.form.institutionRequired"
+msgstr "S'ha de crear una institució abans de fer una subscripció nova."
+
+msgid "manager.subscriptions.ipRange"
+msgstr "Interval IP"
+
+msgid "manager.subscriptions.membership"
+msgstr "Afiliació"
+
+msgid "manager.subscriptions.referenceNumber"
+msgstr "Número de referència"
+
+msgid "manager.subscriptions.notes"
+msgstr "Notes"
+
+msgid "manager.subscriptions.noneCreated"
+msgstr "No hi ha cap subscripció"
+
+msgid "manager.subscriptions.selectContact"
+msgstr "Selecciona un subscriptor/a"
+
+msgid "manager.subscriptions.selectUser"
+msgstr "Selecciona un usuari/ària"
+
+msgid "manager.subscriptions.selectSubscriber.desc"
+msgstr "S’atorguen automàticament privilegis d’accés en virtut de subscriptors/es als administradors/es de la revista, als editors/es, als editors/es de secció, als maquetistes, als correctors/es d'originals i als correctors/es de proves."
+
+msgid "manager.subscriptions.select"
+msgstr "Selecciona"
+
+msgid "manager.subscriptions.subscriptionCreatedSuccessfully"
+msgstr "La subscripció s’ha creat correctament."
+
+msgid "manager.subscriptions.subscriptionType"
+msgstr "Tipus de subscripció"
+
+msgid "manager.subscriptions.user"
+msgstr "Usuari/ària"
+
+msgid "manager.subscriptions.contact"
+msgstr "Nom del contacte"
+
+msgid "manager.subscriptions.institutionName"
+msgstr "Nom de la institució"
+
+msgid "manager.subscriptionTypes"
+msgstr "Tipus de subscripcions"
+
+msgid "manager.subscriptionTypes.confirmDelete"
+msgstr "Avís! Aquesta acció també elimina totes les subscripcions que pertanyin a aquest tipus de subscripció. Esteu segur/a que voleu continuar i eliminar aquest tipus de subscripció?"
+
+msgid "manager.subscriptionTypes.cost"
+msgstr "Cost"
+
+msgid "manager.subscriptionTypes.subscriptions"
+msgstr "Subscripcions"
+
+msgid "manager.subscriptionTypes.individual"
+msgstr "Individuals"
+
+msgid "manager.subscriptionTypes.institutional"
+msgstr "Institucional"
+
+msgid "manager.subscriptionTypes.create"
+msgstr "Crea un tipus de subscripció nou"
+
+msgid "manager.subscriptionTypes.createTitle"
+msgstr "Crea"
+
+msgid "manager.subscriptionTypes.duration"
+msgstr "Duració"
+
+msgid "manager.subscriptionTypes.edit"
+msgstr "Edita el tipus de subscripció"
+
+msgid "manager.subscriptionTypes.editTitle"
+msgstr "Edita"
+
+msgid "manager.subscriptionTypes.form.cost"
+msgstr "Cost"
+
+msgid "manager.subscriptionTypes.form.costInstructions"
+msgstr "Introduïu un valor numèric (p. ex. 40 o 40,00) sense cap símbol (p. ex. €)."
+
+msgid "manager.subscriptionTypes.form.costNumeric"
+msgstr "El cost ha de ser un valor numèric positiu."
+
+msgid "manager.subscriptionTypes.form.costRequired"
+msgstr "Heu d’introduir un cost."
+
+msgid "manager.subscriptionTypes.form.currency"
+msgstr "Moneda"
+
+msgid "manager.subscriptionTypes.form.currencyRequired"
+msgstr "Heu d’introduir la moneda."
+
+msgid "manager.subscriptionTypes.form.currencyValid"
+msgstr "Seleccioneu una moneda vàlida."
+
+msgid "manager.subscriptionTypes.form.description"
+msgstr "Descripció"
+
+msgid "manager.subscriptionTypes.form.nonExpiring.expiresAfter"
+msgstr "Venç després de"
+
+msgid "manager.subscriptionTypes.form.nonExpiring.months"
+msgstr "mesos (p. ex. 12)"
+
+msgid "manager.subscriptionTypes.form.nonExpiring.neverExpires"
+msgstr "No venç mai"
+
+msgid "manager.subscriptionTypes.form.nonExpiringValid"
+msgstr "Utilitzeu les opcions disponibles."
+
+msgid "manager.subscriptionTypes.form.duration"
+msgstr "Duració"
+
+msgid "manager.subscriptionTypes.form.durationInstructions"
+msgstr "Nombre de mesos que dura la subscripció (p. ex. 12)."
+
+msgid "manager.subscriptionTypes.form.durationNumeric"
+msgstr "La durada ha de ser un valor numèric positiu."
+
+msgid "manager.subscriptionTypes.form.durationRequired"
+msgstr "Heu d’introduir una durada."
+
+msgid "manager.subscriptionTypes.form.format"
+msgstr "Format"
+
+msgid "manager.subscriptionTypes.form.formatRequired"
+msgstr "Heu d’introduir el format del tipus de subscripció."
+
+msgid "manager.subscriptionTypes.form.formatValid"
+msgstr "Seleccioneu un format de tipus de subscripció vàlid."
+
+msgid "manager.subscriptionTypes.form.subscriptions"
+msgstr "Subscripcions"
+
+msgid "manager.subscriptionTypes.form.individual"
+msgstr "Individual (els usuaris/àries s'han de validar mitjançant l'inici de sessió)"
+
+msgid "manager.subscriptionTypes.form.institutional"
+msgstr "Institucional (els usuaris/àries s'han de validar mitjançant l’autenticació de domini o d’IP)"
+
+msgid "manager.subscriptionTypes.form.institutionalValid"
+msgstr "Utilitzeu les opcions disponibles."
+
+msgid "manager.subscriptionTypes.form.membership"
+msgstr "Les subscripcions necessiten informació sobre l'afiliació (p. ex., una associació, una organització, un consorci, etc.)"
+
+msgid "manager.subscriptionTypes.form.membershipValid"
+msgstr "Utilitzeu la casella de selecció."
+
+msgid "manager.subscriptionTypes.form.options"
+msgstr "Opcions"
+
+msgid "manager.subscriptionTypes.form.public"
+msgstr "No mostris aquest tipus de subscripció públicament <br />(p. ex. a la secció «Subscripcions» de la pàgina «Sobre la revista»)."
+
+msgid "manager.subscriptionTypes.form.publicValid"
+msgstr "Utilitzeu la casella de selecció."
+
+msgid "manager.subscriptionTypes.form.saveAndCreateAnotherType"
+msgstr "Desa'l i crea'n un altre"
+
+msgid "manager.subscriptionTypes.form.typeName"
+msgstr "Nom del tipus de subscripció"
+
+msgid "manager.subscriptionTypes.form.typeNameExists"
+msgstr "Ja existeix un tipus de subscripció amb aquest nom."
+
+msgid "manager.subscriptionTypes.form.typeNameRequired"
+msgstr "Heu d’introduir un nom de tipus de subscripció."
+
+msgid "manager.subscriptionTypes.name"
+msgstr "Tipus de subscripció"
+
+msgid "manager.subscriptionTypes.noneCreated"
+msgstr "No s’ha creat cap tipus de subscripció."
+
+msgid "manager.subscriptionTypes.subscriptionTypeCreatedSuccessfully"
+msgstr "El tipus de subscripció s’ha creat correctament."
+
+msgid "manager.navigationMenus.subscriptions.description"
+msgstr "Enllaç a una pàgina on es descriuen les subscripcions disponibles."
+
+msgid "manager.navigationMenus.mySubscriptions.description"
+msgstr "Enllaç a una pàgina on es descriuen les subscripcions actuals i anteriors del visitant."
+
+msgid "manager.navigationMenus.mySubscriptions.conditionalWarning"
+msgstr "Aquest enllaç només es mostra quan el visitant ha iniciat la sessió."
+
+msgid "manager.setup.categories"
+msgstr "Categories"
+
+msgid "manager.setup.categories.description"
+msgstr "Seleccioneu les categories que considereu més adequades de la llista anterior. Els lectors/ores poden fer cerques per categoria en el conjunt d'articles i números que componen la revista."
+
+msgid "grid.category.path"
+msgstr "Ruta"
+
+msgid "grid.action.addSection"
+msgstr "Afegir secció"
+
+msgid "manager.setup.section.description"
+msgstr "Els articles inclosos en números ja publicats d'una revista s'organitzen en seccions, normalment per temes o per tipus de contingut (p. ex.: articles de revisió, de recerca, etc.)."
+
+msgid "settings.roles.gridDescription"
+msgstr "Els rols són grups d'usuaris/àries de la revista que tenen accés a diferents nivells de permisos i fluxos de treball associats dins la revista. Hi ha cinc nivells de permisos diferents: 1) els administradors/es de la revista tenen accés total a la revista (tot el contingut i la configuració); 2) els editors/es de secció tenen accés complet al contingut que se'ls assigni; 3) els assistents/es de la revista tenen accés limitat a totes les trameses que un editor/a els hagi assignat explícitament; 4) els revisors/es poden veure i actuar sobre les trameses que tinguin assignades per revisar; i 5) els autors/es poden veure i interactuar amb una quantitat limitada d'informació de les seves trameses. Addicionalment, hi ha cinc fases diferents a les quals els rols poden tenir accés: tramesa, revisió interna, revisió, edició i producció."
+
+msgid "manager.publication.library"
+msgstr "Biblioteca de l'editor/a"
+
+msgid "manager.setup.copyrightYearBasis"
+msgstr "Establir l'any dels drets d'autor de l'article a"
+
+msgid "manager.setup.copyrightYearBasis.article"
+msgstr "Article: l'any per defecte provindrà de la data de publicació de l'article, com en el cas dels articles \"en premsa\"."
+
+msgid "manager.setup.copyrightYearBasis.issue"
+msgstr "Número: l'any per defecte provindrà de la data de publicació del número."
+
+msgid "manager.setup.resetPermissions"
+msgstr "Reinicia permisos d'article"
+
+msgid "manager.setup.resetPermissions.confirm"
+msgstr "Segur que voleu reiniciar les dades sobre permisos de tots els articles? Aquesta acció no es pot desfer."
+
+msgid "manager.setup.resetPermissions.description"
+msgstr "Eliminar la declaració de drets d'autoria i la informació de la llicència de tots els articles publicats i tornar-les a establir segons la configuració predeterminada actual de la revista. Això eliminarà permanentment tots els drets d'autoria i informació de llicència associats prèviament als articles. En alguns casos potser no estarà permès legalment canviar la llicència d'una obra ja publicada per una altra diferent. Per tant, aneu amb compte quan feu servir aquesta eina i consulteu amb alguna persona experta en temes legals si teniu dubtes respecte als drets que teniu sobre els articles publicats a la vostra revista."
+
+msgid "manager.setup.resetPermissions.success"
+msgstr "Els permisos de l'article s'han reiniciat correctament."
+
+msgid "grid.genres.title.short"
+msgstr "Components"
+
+msgid "grid.genres.title"
+msgstr "Components de l'article"
+
+msgid "grid.genres.description"
+msgstr "Aquests components s'utilitzen per anomenar els arxius i es presenten en un menú desplegable en els arxius carregats. Els gèneres designats ## permeten a l'usuari/ària associar l'arxiu tant amb la tramesa completa 99Z com amb un component particular per número (p. ex.: 02)."
+
+msgid "plugins.importexport.common.settings"
+msgstr "Configuració"
+
+msgid "plugins.importexport.common.settings.DOIPluginSettings"
+msgstr "Configuració del mòdul DOI"
+
+msgid "plugins.importexport.common.export.articles"
+msgstr "Articles"
+
+msgid "plugins.importexport.common.export.issues"
+msgstr "Números"
+
+msgid "plugins.importexport.common.export.representations"
+msgstr "Galerades"
+
+msgid "plugins.importexport.common.missingRequirements"
+msgstr "No es compleixen els requisits del mòdul"
+
+msgid "plugins.importexport.common.error.DOIsNotAvailable"
+msgstr "Per utilitzar aquest mòdul heu d'anar a la categoria de mòduls \"Identificador públic\", activar i configurar el mòdul DOI i especificar-hi un prefix DOI vàlid."
+
+msgid "plugins.importexport.common.error.pluginNotConfigured"
+msgstr "El mòdul no està configurat completament."
+
+msgid "plugins.importexport.common.error.noDOIContentObjects"
+msgstr "No hi ha cap element publicable seleccionat per assignar-li DOI en el mòdul d'identificador públic DOI, per la qual cosa no hi ha possibilitat de dipositar o d'exportar en aquest mòdul."
+
+msgid "plugins.importexport.common.settings.form.password"
+msgstr "Contrasenya"
+
+msgid "plugins.importexport.common.filter.issue"
+msgstr "Qualsevol número"
+
+msgid "plugins.importexport.common.status.any"
+msgstr "Qualsevol estat"
+
+msgid "plugins.importexport.common.status.notDeposited"
+msgstr "No dipositat"
+
+msgid "plugins.importexport.common.status.markedRegistered"
+msgstr "Marcar com a registrat"
+
+msgid "plugins.importexport.common.status.registered"
+msgstr "Registrat"
+
+msgid "plugins.importexport.common.action"
+msgstr "Acció"
+
+msgid "plugins.importexport.common.action.export"
+msgstr "Exportar"
+
+msgid "plugins.importexport.common.action.markRegistered"
+msgstr "Marcar com a registrats"
+
+msgid "plugins.importexport.common.action.register"
+msgstr "Registra"
+
+msgid "plugins.importexport.common.error.noObjectsSelected"
+msgstr "Cap objecte seleccionat."
+
+msgid "plugins.importexport.common.error.validation"
+msgstr "Els objectes seleccionats no es poden convertir."
+
+msgid "plugins.importexport.common.invalidXML"
+msgstr "XML invàlid:"
+
+msgid "plugins.importexport.common.export.error.outputFileNotWritable"
+msgstr "L'arxiu de sortida {$param} no és editable."
+
+msgid "plugins.importexport.common.export.error.inputFileNotReadable"
+msgstr "L'arxiu d'entrada {$param} no es pot llegir."
+
+msgid "plugins.importexport.common.register.error.mdsError"
+msgstr "El registre no es correcte! El servidor de registre del DOI ha retornat un error: '{$param}'."
+
+msgid "plugins.importexport.common.register.success"
+msgstr "Registre correcte!"
+
+msgid "plugins.importexport.common.validation.success"
+msgstr "Validació correcta!"
+
+msgid "plugins.importexport.common.validation.fail"
+msgstr "Validació incorrecta."
+
+msgid "plugins.importexport.common.senderTask.warning.noDOIprefix"
+msgstr "Falta el prefix DOI per a la revista amb la ruta {$path}."
+
+msgid "plugins.importexport.common.error.unknownObjects"
+msgstr "Els objectes especificats no es poden trobar."
+
+msgid "manager.setup.notifications.copyPrimaryContact"
+msgstr "Enviar una còpia al contacte principal especificat en la configuració de la revista."
+
+msgid "stats.contextStats"
+msgstr "Estadístiques de la revista"
+
+msgid "stats.context.tooltip.text"
+msgstr "Nombre de visitants que visualitzen la pàgina d'inici de la revista."
+
+msgid "stats.context.tooltip.label"
+msgstr "Quant a les estadístiques de la revista"
+
+msgid "stats.context.downloadReport.description"
+msgstr "Descarregar un full de càlcul CSV/Excel amb les estadístiques d'ús d'aquesta revista que coincideixin amb els paràmetres següents."
+
+msgid "stats.context.downloadReport.downloadContext.description"
+msgstr "Nombre de visualitzacions de la pàgina d'inici de la revista."
+
+msgid "stats.context.downloadReport.downloadContext"
+msgstr "Descarregar revista"
+
+msgid "stats.issueStats"
+msgstr "Estadístiques del número"
+
+msgid "stats.issues.details"
+msgstr "Visualitzacions i descàrregues"
+
+msgid "stats.issues.searchIssueDescription"
+msgstr "Cercar per títol, volum i número"
+
+msgid "stats.issues.none"
+msgstr "No s'ha trobat cap número amb estadístiques d'ús que coincideixin amb aquests paràmetres."
+
+msgid "stats.issues.downloadReport.description"
+msgstr "Descarregar un full de càlcul CSV/Excel amb les estadístiques d'ús que coincideixin amb els paràmetres següents."
+
+msgid "stats.issues.downloadReport.downloadIssues.description"
+msgstr "Número de visualitzacions del sumari i de les descàrregues de les galerades de cada número."
+
+msgid "stats.issues.downloadReport.downloadIssues"
+msgstr "Descarregar números"
+
+msgid "stats.issues.countOfTotal"
+msgstr "{$count} de {$total} números"
+
+msgid "stats.issues.tooltip.label"
+msgstr "Quant a les estadístiques del número"
+
+msgid "stats.issues.tooltip.text"
+msgstr "<strong>Visualitzacions</strong>: número de visitants que visualitzen el sumari del número.<br><strong>Descàrregues</strong>: número de descàrregues de la galerada del número, si n'hi ha."
+
+msgid "stats.publicationStats"
+msgstr "Estadístiques de l'article"
+
+msgid "stats.publications.details"
+msgstr "Detalls de l'article"
+
+msgid "stats.publications.none"
+msgstr "No s'ha trobat cap article amb estadístiques d'ús que coincideixin amb aquests paràmetres."
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Visualitzacions totals del resum per data"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Visualitzacions totals de l'arxiu per data"
+
+msgid "stats.publications.countOfTotal"
+msgstr "{$count} de {$total} articles"
+
+msgid "stats.publications.abstracts"
+msgstr "Resums"
+
+msgid "stats.publications.galleys"
+msgstr "Arxius"
+
+msgid "stats.publications.downloadReport.description"
+msgstr "Descarregar un full de càlcul CSV/Excel amb les estadístiques d'ús dels articles que coincideixin amb els paràmetres següents."
+
+msgid "stats.publications.downloadReport.downloadSubmissions"
+msgstr "Descarregar articles"
+
+msgid "stats.publications.downloadReport.downloadSubmissions.description"
+msgstr "Número de visualitzacions del resum i descàrregues d'arxiu de cada article."
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.description"
+msgstr "Enviar una còpia del correu electrònic d'agraïment per la tramesa al contacte principal de la revista."
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.disabled.description"
+msgstr "No s'ha definit el contacte principal d'aquesta revista. Podeu introduir-lo en la <a href=\"{$url}\">configuració de la revista</a>."
+
+msgid "plugins.importexport.native.export.issues.results"
+msgstr "Exportar els resultats dels números"
+
+msgid "plugins.importexport.issue.cli.display"
+msgstr "\"{$issueId}\" - \"{$issueIdentification}\""
+
+msgid "plugins.importexport.issueGalleys.exportFailed"
+msgstr "El procés ha fallat en analitzar les galerades del número"
+
+msgid "emailTemplate.variable.context.contextName"
+msgstr "El nom de la revista"
+
+msgid "emailTemplate.variable.context.contextUrl"
+msgstr "L'URL a la pàgina d'inici de la revista"
+
+msgid "emailTemplate.variable.context.contactName"
+msgstr "El nom del contacte principal de la revista"
+
+msgid "emailTemplate.variable.context.contextAcronym"
+msgstr "Inicials de la revista"
+
+msgid "emailTemplate.variable.context.contextSignature"
+msgstr "La signatura per als correus electrònics automatitzats de la revista"
+
+msgid "emailTemplate.variable.context.contactEmail"
+msgstr "L'adreça de correu electrònic del contacte principal de la revista"
+
+msgid "emailTemplate.variable.context.mailingAddress"
+msgstr "Adreça postal de la revista"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "El nom del tipus de pagament"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "L'import del pagament"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "La moneda de l'import del pagament, per exemple USD"
+
+msgid "emailTemplate.variable.site.siteTitle"
+msgstr "Nom del lloc web quan s'allotja més d'una revista"
+
+msgid "emailTemplate.variable.subscription.subscriberDetails"
+msgstr "Nom, filiació, número de telèfon i adreça electrònica del subscriptor/a"
+
+msgid "emailTemplate.variable.subscription.subscriptionSignature"
+msgstr "Detalls de contacte de l'administrador/a de subscripcions"
+
+msgid "emailTemplate.variable.subscription.subscriptionUrl"
+msgstr "URL de la pàgina de subscripció"
+
+msgid "emailTemplate.variable.subscription.expiryDate"
+msgstr "Data en què finalitza la subscripció"
+
+msgid "emailTemplate.variable.subscription.subscriptionType"
+msgstr "Resum del nom, tipus, durada i cost de la subscripció"
+
+msgid "emailTemplate.variable.subscription.membership"
+msgstr "Informació sobre l'abonament del subscriptor/a"
+
+msgid "emailTemplate.variable.subscription.institutionName"
+msgstr "Nom de la institució subscriptora"
+
+msgid "emailTemplate.variable.subscription.institutionMailingAddress"
+msgstr "Correu electrònic de la institució subscriptora"
+
+msgid "emailTemplate.variable.subscription.domain"
+msgstr "Nom del domini de les adreces IP vàlides d'aquesta subscripció"
+
+msgid "emailTemplate.variable.subscription.ipRanges"
+msgstr "Rangs d'IP vàlids d'aquesta subscripció"
+
+msgid "emailTemplate.variable.queuedPaymentUrl"
+msgstr "URL de la pàgina en què l'autor/a pot fer el pagament"
+
+msgid "emailTemplate.variable.submissionGuidelinesUrl"
+msgstr "URL de les directrius de tramesa"
+
+msgid "emailTemplate.variable.statisticsReportNotify.publicationStatsLink"
+msgstr "Enllaç a la pàgina d'estadístiques d'articles publicats"
+
+msgid "emailTemplate.variable.issueId"
+msgstr "ID del número"
+
+msgid "mailable.statisticsReportNotify.description"
+msgstr "Aquest correu electrònic s'envia mensualment a editors/ores i administradors/ores de la revista per oferir-los una visió general de la salut del sistema."
+
+msgid "mailable.validateEmailContext.name"
+msgstr "Validar el correu electrònic (registre a la revista)"
+
+msgid "mailable.validateEmailContext.description"
+msgstr "Aquest correu s'envia automàticament als nous usuaris/àries quan es registren a la revista si a la configuració es demana que l'adreça de correu electrònic ha de validar-se."
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.description"
+msgstr "Aquest mòdul permet l'assignació d'identificadors d'objectes digitals (DOI) a números, articles i galerades en OJS."
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "doi.manager.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.description"
+msgstr "Configureu el mòdul DOI per poder administrar i utilitzar els DOI a OJS:"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Seleccioneu els objectes de publicació que tindran assignats identificadors d'objectes digitals (DOI):"
+
+msgid "doi.manager.settings.enableRepresentationDoi"
+msgstr "Galerades de l'article"
+
+msgid "doi.manager.settings.galleysWithDescription"
+msgstr "Galerades de l'article, com per exemple un PDF publicat"
+
+msgid "doi.manager.settings.doiPrefix"
+msgstr "Prefix DOI"
+
+msgid "doi.manager.settings.doiPrefixPattern"
+msgstr "El prefix DOI és obligatori i ha de seguir el format 10.xxxx."
+
+msgid "doi.manager.settings.doiSuffixPattern"
+msgstr "Introduïu un patró de sufix personalitzat per a cada tipus de publicació. El patró de sufix personalitzat ha d'utilitzar els següents símbols per generar un sufix:<br><br> <code>%j</code> inicials de la revista<br> <code>%v</code> volum<br> <code>%i</code> número<br> <code>%Y</code> any<br> <code>%a</code> ID de l'article<br> <code>%g</code> ID de la galerada<br> <code>%p</code> número de pàgina<br> <code>%x</code> identificador personalitzat<br><br> Tingueu en compte que els patrons de sufix personalitzat sovint porten problemes en generar i dipositar els DOI. Quan els feu servir, verifiqueu acuradament que els editors/ores poden generar els DOI i dipositar-los en una agència de registre com per exemple Crossref. "
+
+msgid "doi.manager.settings.doiSuffixPattern.example"
+msgstr "Per exemple, vol%viss%ipp%p crearia un DOI del tipus 10.1234/vol3iss2pp230"
+
+msgid "doi.manager.settings.doiSuffixPattern.issues"
+msgstr "per a números"
+
+msgid "doi.manager.settings.doiSuffixPattern.submissions"
+msgstr "per a articles"
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "per a galerades"
+
+msgid "doi.manager.settings.doiIssueSuffixPatternRequired"
+msgstr "Introduïu el patró del sufix DOI per a números."
+
+msgid "doi.manager.settings.doiSubmissionSuffixPatternRequired"
+msgstr "Introduïu el patró del sufix DOI per a articles."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Introduïu el patró del sufix DOI per a galerades."
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Reassignar els DOI"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Si canvieu la configuració del DOI, els DOI que ja s'havien assignat no es veuran afectats. Quan la configuració del DOI s'hagi guardat podeu fer servir aquest botó per netejar tots els DOI existents, d'aquesta manera la configuració nova s'aplicarà en els objectes ja existents."
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Segur que voleu eliminar tots els DOI existents?"
+
+msgid "doi.manager.settings.doiAssignJournalWide"
+msgstr "Assignar DOI"
+
+msgid "doi.manager.settings.doiAssignJournalWide.description"
+msgstr "Assignar DOI a tots els objectes publicats de la revista que no en tinguin. Aquesta acció no es pot utilitzar amb la configuració de sufix individual. Si heu modificat la configuració del DOI de més amunt, guardeu els canvis abans de iniciar aquesta acció. El procés d'assignació de DOI pot trigar força, en funció del número d'objectes publicats de la revista."
+
+msgid "doi.manager.settings.doiAssignJournalWide.confirm"
+msgstr "Segur que voleu assignar DOI a tots els objectes publicats que no en tinguin?"
+
+msgid "doi.manager.settings.registrationAgency"
+msgstr "Agència de registre"
+
+msgid "doi.manager.settings.registrationAgency.description"
+msgstr "Seleccioneu l'agència de registre que voleu fer servir per dipositar els DOI."
+
+msgid "doi.manager.settings.registrationAgency.none"
+msgstr "Cap"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.description"
+msgstr "El DOI ha de començar amb {$prefix}."
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Assignar"
+
+msgid "doi.editor.doiObjectTypeIssue"
+msgstr "número"
+
+msgid "doi.editor.doiObjectTypeSubmission"
+msgstr "article"
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "galerada"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "El DOI no es pot assignar perquè manca el sufix personalitzat."
+
+msgid "doi.editor.missingIssue"
+msgstr "No podeu generar un DOI fins que aquesta publicació s'assigni a un número."
+
+msgid "doi.editor.missingParts"
+msgstr "No podeu generar un DOI perquè manquen una o més parts del patró del DOI. Hauríeu d'assignar la publicació a un número, establir un identificador editorial o introduir els números de pàgina."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "El DOI no es pot assignar perquè conté un patró no resolt."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Això és una previsualització del DOI. Seleccioneu la casella de selecció i guardeu el formulari per assignar el DOI."
+
+msgid "doi.editor.assigned"
+msgstr "El DOI s'ha assignat a aquest {$pubObjectType}."
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "El sufix DOI proporcionat ja està en ús en un altre element publicat. Introduïu un sufix DOI únic per a cada element."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Netejar"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Segur que voleu eliminar el DOI existent?"
+
+msgid "doi.editor.clearIssueObjectsDoi"
+msgstr "Netejar els DOI dels objectes del número"
+
+msgid "doi.editor.clearIssueObjectsDoi.confirm"
+msgstr "Segur que voleu eliminar els DOI dels objectes del número existents?"
+
+msgid "doi.editor.clearIssueObjectsDoi.description"
+msgstr "Feu servir l'opció següent per netejar els DOI de tots els objectes (articles i galerades) planificats actualment per a aquest número."
+
+msgid "doi.editor.assignDoi"
+msgstr "Assignar el DOI {$pubId} a aquest {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "El DOI no es pot assignar perquè manca el sufix personalitzat."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "El DOI {$pubId} no es pot assignar perquè conté un patró no resolt."
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "S'ha assignat el DOI {$pubId}. Per editar-lo, visiteu la <a href=\"{$doiManagementLink}\">pàgina de gestió del DOI</a>."
+
+msgid "doi.editor.assignDoi.toBeAssigned"
+msgstr "El DOI {$pubId} s'assignarà a la publicació."
+
+msgid "doi.editor.missingPrefix"
+msgstr "El DOI ha de començar amb {$doiPrefix}."
+
+msgid "doi.editor.preview.publication"
+msgstr "El DOI d'aquesta publicació serà {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "No s'ha assignat cap DOI a aquesta publicació."
+
+msgid "doi.editor.preview.galleys"
+msgstr "Galerada: {$galleyLabel}"
+
+msgid "doi.editor.preview.objects"
+msgstr "Element"
+
+msgid "api.galley.403.publicationDidNotMatch"
+msgstr "La galerada que heu sol·licitat no forma part d'aquesta publicació."
+
+msgid "api.galley.403.canEditPublishedDoi"
+msgstr "Només es poden editar els DOI després que una publicació/galerada s'hagi publicat"
+
+msgid "api.issue.400.invalidDoi"
+msgstr "El DOI enviat no és vàlid"
+
+msgid "api.issue.403.canEditPublishedDoi"
+msgstr "Només es poden editar els DOI després de la publicació"
+
+msgid "api.issue.404.issuesNotFound"
+msgstr "No s'han trobat els números que heu sol·licitat"
+
+msgid "doi.manager.submissionDois"
+msgstr "DOI de l'article"
+
+msgid "doi.manager.issueDois"
+msgstr "DOI del número"
+
+msgid "mailable.decision.initialDecline.notifyAuthor.description"
+msgstr "Aquest correu electrònic notifica a l'autor/a que la seva tramesa s'ha rebutjat prèviament a la fase de revisió, perquè la tramesa no compleix els requisits de publicació de la revista."
+
+msgid "manager.institutions.noContext"
+msgstr "No s'ha pogut trobar la revista d'aquesta institució."
+
+msgid "mailable.subscriptionNotify.name"
+msgstr "Notificació de subscripció"
+
+msgid "mailable.subscriptionNotify.description"
+msgstr "Aquest missatge de correu electrònic notifica a un lector que l'administrador l'ha subscrit al sistema. Proporciona l'URL de la revista i també instruccions per a accedir-hi."
+
+msgid "mailable.subscriptionExpiresSoon.name"
+msgstr "La subscripció caduca aviat"
+
+msgid "mailable.subscriptionExpiresSoon.description"
+msgstr "Aquest missatge de correu electrònic notifica a un subscriptor que la seva subscripció és a punt de vèncer. Proporciona l'URL de la revista i instruccions per a accedir-hi."
+
+msgid "mailable.subscriptionExpired.name"
+msgstr "Subscripció caducada"
+
+msgid "mailable.subscriptionExpired.description"
+msgstr "Aquest missatge de correu electrònic notifica a un subscriptor que la seva subscripció ha vençut. Proporciona l'URL de la revista i també instruccions per a accedir-hi."
+
+msgid "mailable.subscriptionExpiredLast.name"
+msgstr "Última subscripció caducada"
+
+msgid "mailable.subscriptionExpiredLast.description"
+msgstr "Aquest missatge de correu electrònic notifica a un subscriptor que la seva subscripció ha vençut. Proporciona l'URL de la revista i també instruccions per a accedir-hi."
+
+msgid "mailable.subscriptionPurchaseIndividual.name"
+msgstr "Adquirir subscripció individual"
+
+msgid "mailable.subscriptionPurchaseIndividual.description"
+msgstr "Aquest correu electrònic notifica a l'administrador/a de subscripcions que s'ha adquirit una subscripció individual en línia. El correu proporciona un resum de la informació sobre la subscripció i un enllaç d'accés ràpid a la subscripció adquirida."
+
+msgid "mailable.subscriptionPurchaseInstitutional.name"
+msgstr "Adquirir subscripció institucional"
+
+msgid "mailable.subscriptionPurchaseInstitutional.description"
+msgstr "Aquest correu electrònic notifica a l'administrador/a de subscripcions que s'ha adquirit una subscripció institucional en línia. El correu proporciona un resum de la informació sobre la subscripció i un enllaç d'accés ràpid a la subscripció adquirida."
+
+msgid "mailable.subscriptionRenewIndividual.name"
+msgstr "Renovar subscripció individual"
+
+msgid "mailable.subscriptionRenewIndividual.description"
+msgstr "Aquest correu notifica a l'administrador/a de subscripcions que una subscripció individual s'ha renovat en línia. El correu proporciona un resum de la informació sobre la subscripció i un enllaç d'accés ràpid a la subscripció renovada."
+
+msgid "mailable.subscriptionRenewInstitutional.name"
+msgstr "Renovar subscripció institucional"
+
+msgid "mailable.subscriptionRenewInstitutional.description"
+msgstr "Aquest correu notifica a l'administrador/a de subscripcions que una subscripció institucional s'ha renovat en línia. El correu proporciona un resum de la informació sobre la subscripció i un enllaç d'accés ràpid a la subscripció renovada."
+
+msgid "mailable.openAccessNotify.name"
+msgstr "Notificació d'accés obert"
+
+msgid "mailable.openAccessNotify.description"
+msgstr "Aquest missatge de correu electrònic s'envia als lectors que han sol·licitat rebre una notificació per correu electrònic quan es publiqui un número en format d'accés obert."
+
+msgid "mailable.issuePublishNotify.name"
+msgstr "Notificació de número publicat"
+
+msgid "mailable.issuePublishNotify.description"
+msgstr "Aquest correu electrònic s'envia automàticament als usuaris/àries registrats quan es publica un número nou."
+
+msgid "manager.manageEmails.description"
+msgstr "Editar els missatges enviats per correu electrònic des de la revista."
+
+msgid "mailable.layoutComplete.name"
+msgstr "Galerades completes"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Nova versió creada"
+
+msgid "mailable.publicationVersionNotify.description"
+msgstr "Aquest correu electrònic notifica automàticament als editors/ores que s'ha creat una versió nova de la tramesa."
+
+msgid "mailable.submissionNeedsEditor.description"
+msgstr "Aquest correu electrònic s'envia als gestors/ores de la revista quan es fa una tramesa nova i no hi ha editors/ores assignats."
+
+msgid "mailable.paymentRequest.name"
+msgstr "Sol·licitud de pagament"
+
+msgid "mailable.paymentRequest.description"
+msgstr "Aquest correu electrònic automàtic s'envia a l'autor/a per demanar-li el pagament de la taxa de publicació quan la seva tramesa s'accepta."
+
+#~ msgid "manager.setup.metadata.coverage"
+#~ msgstr "Cobertura"
+
+#~ msgid "manager.setup.metadata.coverage.description"
+#~ msgstr "Fa referència a la ubicació geoespacial, a la cobertura cronològica o històrica i/o a les característiques de la mostra de recerca."
+
+#~ msgid "manager.setup.customTags"
+#~ msgstr "Etiquetes personalitzades"
+
+#~ msgid "manager.setup.customTagsDescription"
+#~ msgstr "Etiquetes personalitzades de capçalera HTML que s’inseriran a la capçalera de totes les pàgines (p. ex. etiquetes META)."
+
+#~ msgid "manager.setup.enablePublicIssueId"
+#~ msgstr "S’utilitzen identificadors personalitzats per identificar números."
+
+#~ msgid "manager.setup.publishingMode"
+#~ msgstr "Accés al contingut de la revista"
+
+#~ msgid "manager.statistics.statistics.registeredUsers"
+#~ msgstr "Usuaris/àries registrats"
+
+#~ msgid "manager.subscriptionPolicies.expiryReminderAfterWeeks1"
+#~ msgstr "Notifica els subscriptors/ores per correu electrònic"
+
+#~ msgid "manager.subscriptionPolicies.expiryReminderAfterWeeks2"
+#~ msgstr "setmana/es després del venciment de la subscripció."
+
+#~ msgid "manager.subscriptionPolicies.expiryReminderBeforeWeeks1"
+#~ msgstr "Notifica els subscriptors/ores per correu electrònic"
+
+#~ msgid "manager.subscriptionPolicies.expiryReminderBeforeWeeks2"
+#~ msgstr "setmana/es abans del venciment de la subscripció."
+
+#~ msgid "manager.subscriptionPolicies.expiryReminderAfterMonths1"
+#~ msgstr "Notificar els subscriptors/es per correu electrònic"
+
+#~ msgid "manager.subscriptionPolicies.expiryReminderAfterMonths2"
+#~ msgstr "mes(os) després del venciment de la subscripció"
+
+#~ msgid "manager.subscriptionPolicies.expiryReminderBeforeMonths1"
+#~ msgstr "Notificar els subscriptors/es per correu electrònic"
+
+#~ msgid "manager.subscriptionPolicies.expiryReminderBeforeMonths2"
+#~ msgstr "mes(os) abans del venciment de la subscripció"
+
+#~ msgid "manager.setup.userAccess.success"
+#~ msgstr "S'han actualitzat els detalls d'accés de l'usuari/àri per a aquesta revista."
+
+#~ msgid "manager.setup.searchEngineIndexing.success"
+#~ msgstr "S'ha actualitzat la configuració d'indexació de cercadors."
+
+#~ msgid "manager.setup.privacyStatement.success"
+#~ msgstr "S'ha actualitzat la declaració de privacitat."
+
+#~ msgid "manager.setup.masthead.success"
+#~ msgstr "S'han actualitzat els detalls de la capçalera d'aquesta revista."
+
+#~ msgid "manager.setup.lists.success"
+#~ msgstr "S'ha actualitzat la configuració de llistats d'aquesta revista."
+
+#~ msgid "manager.setup.information.success"
+#~ msgstr "S'ha actualitzat la informació d'aquesta revista."
+
+#~ msgid "manager.setup.contact.success"
+#~ msgstr "S'han actualitzat els detalls de contacte d'aquesta revista."
+
+#~ msgid "manager.setup.archiving.success"
+#~ msgstr "S'han actualitzat els detalls d'emmagatzematge d'aquesta revista."
+
+#~ msgid "manager.setup.announcements.success"
+#~ msgstr "S'ha actualitzat la configuració dels avisos."
+
+#~ msgid "manager.payment.success"
+#~ msgstr "S'ha actualitzat la configuració de pagament."
+
+#~ msgid "manager.distribution.publishingMode.success"
+#~ msgstr "S'han actualitzat els detalls de publicació."
+
+#~ msgid "doi.manager.settings.enablePublicationDoi"
+#~ msgstr "Articles"
+
+msgid "plugins.importexport.common.error.import.issueGalleyFileMissing"
+msgstr "No s'ha pogut importar la galerada del número, en falta l'arxiu."
+
+msgid "plugins.importexport.common.error.issueGalleyFileMissing"
+msgstr "No s'ha pogut exportar la galerada del número {$id}, no se n'ha pogut trobar l'arxiu en la ruta \"{$path}\"."
+
+msgid "plugins.importexport.common.error.issueCoverImageMissing"
+msgstr "No s'ha exportat la imatge de coberta del número {$id}, no se n'ha trobat l'arxiu en la ruta \"{$path}\"."

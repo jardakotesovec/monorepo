@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.webfeed.displayName"
+msgstr "Módulo para fuentes RSS/Atom"
+
+msgid "plugins.generic.webfeed.blockTitle"
+msgstr "Últimas publicaciones"
+
+msgid "plugins.generic.webfeed.settings.all"
+msgstr ""
+"Mostrar los enlaces a los canales web en todas las páginas de la aplicación."
+
+msgid "plugins.generic.webfeed.settings.homepageAndIssues"
+msgstr ""
+"Mostrar los enlaces a los canales web solo en las páginas de inicio y del "
+"número."
+
+msgid "plugins.generic.webfeed.settings.issue"
+msgstr "Mostrar enlaces al feed sólo en las páginas interiores."
+
+msgid "plugins.generic.webfeed.settings.currentIssue"
+msgstr "Mostrar elementos del número actual."
+
+msgid "plugins.generic.webfeed.settings.recent"
+msgstr "Mostrar un número fijo de las publicaciones más recientes."
+
+msgid "plugins.generic.webfeed.settings.recentArticles"
+msgstr "Número de publicaciones que se debe mostrar"
+
+msgid "plugins.generic.webfeed.settings.includeIdentifiers"
+msgstr ""
+"¿Incluir identificadores (ISBN, palabras clave, categorías, etc.) en el "
+"resumen del canal?"

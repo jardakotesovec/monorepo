@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.doaj.displayName"
+msgstr "\"Doaj экспорттау\" модулі"
+
+msgid "plugins.importexport.doaj.settings.form.apiKey"
+msgstr "DOAJ API кілті"
+
+msgid "plugins.importexport.doaj.settings.form.automaticRegistration.description"
+msgstr ""
+"OJS мақалаларды DOAJ-ке автоматты түрде сақтайды. Бұл өңдеуден белгілі бір "
+"уақытты қажет етуі мүмкін екенін ескеріңіз (мысалы, cronjob параметрлеріне "
+"байланысты). Сіз барлық тіркелмеген мақалаларды тексере аласыз."
+
+msgid "plugins.importexport.doaj.register.error.mdsError"
+msgstr ""
+"Депозит сәтсіз аяқталды! DOAJ API келесі қате кодын қайтарды: \"{$param}\"."
+
+msgid "plugins.importexport.doaj.export.contact"
+msgstr "Журналды қосу үшін DOAJ-бен хабарласыңыз"
+
+msgid "plugins.importexport.doaj.export.articles"
+msgstr "Мақалаларды экспорттау"

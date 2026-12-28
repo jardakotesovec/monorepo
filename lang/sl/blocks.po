@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.browse"
+msgstr "Brskaj"
+
+msgid "plugins.block.browse.displayName"
+msgstr "Brskalni blok"
+
+msgid "plugins.block.browse.category"
+msgstr "Kategorije"
+
+msgid "plugins.block.developedBy.displayName"
+msgstr "Blok \"Razvil\""
+
+msgid "plugins.block.developedBy.blockTitle"
+msgstr "Razvil"
+
+msgid "plugins.block.information.displayName"
+msgstr "Informacijski blok"
+
+msgid "plugins.block.information.link"
+msgstr "Informacije"
+
+msgid "plugins.block.languageToggle.displayName"
+msgstr "Blok za spreminjanje jezika"
+
+msgid "plugins.block.makeSubmission.displayName"
+msgstr "Blok za oddajo prispevka"
+
+msgid "plugins.block.makeSubmission.linkLabel"
+msgstr "Oddaj nov prispevek"
+
+msgid "plugins.block.subscription.displayName"
+msgstr "Blok za naročnine"
+
+msgid "plugins.block.subscription.blockTitle"
+msgstr "Naročnina"
+
+msgid "plugins.block.subscription.providedBy"
+msgstr "Dostop zagotavlja: {$institutionName}"
+
+msgid "plugins.block.subscription.comingFromIP"
+msgstr "Dostopano iz: {$ip}"
+
+msgid "plugins.block.subscription.loginToVerifySubscription"
+msgstr "Prijava za dostop do vsebin dostopnih le naročnikom."
+
+msgid "plugins.block.subscription.subscriptionRequired"
+msgstr "Za določene vsebine je potrebna naročnina."
+
+msgid "plugins.block.subscription.subscriptionRequired.learnMore"
+msgstr "Več"
+
+msgid "plugins.generic.customBlockManager.customBlocks"
+msgstr "Uporabniški bloki"
+
+msgid "plugins.generic.customBlockManager.blockName"
+msgstr "Ime bloka"
+
+msgid "plugins.generic.customBlockManager.addBlock"
+msgstr "Dodaj blok"
+
+msgid "plugins.generic.customBlockManager.noneCreated"
+msgstr "Ni nobenega uporabniškega bloka."
+
+msgid "plugins.generic.customBlock.content"
+msgstr "Vsebina"
+
+msgid "plugins.generic.customBlock.nameSuffix"
+msgstr "(Uporabniški blok)"
+
+msgid "plugins.generic.customBlock.showName"
+msgstr "Prikaži ime"
+
+msgid "plugins.generic.customBlock.showName.description"
+msgstr "Prikaži ime bloka nad vsebino bloka."

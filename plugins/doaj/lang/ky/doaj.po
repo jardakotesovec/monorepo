@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.doaj.description"
+msgstr ""
+"Макалалардын метаберилиштерин Ачык жеткиликтүү журналдар каталогуна (DOAJ) "
+"экспорттоо."
+
+msgid "plugins.importexport.doaj.settings.form.apiKey"
+msgstr "DOAJ API ачкычы"
+
+msgid "plugins.importexport.doaj.register.error.mdsError"
+msgstr "Жүктөө ийгиликсиз болду! DOAJ API ката кайтарды: '{$param}'."
+
+msgid "plugins.importexport.doaj.displayName"
+msgstr "DOAJ экспорт плагини"
+
+msgid "plugins.importexport.doaj.registrationIntro"
+msgstr ""
+"Макалаларды OJS аркылуу түздөн-түз DOAJда каттоо үчүн DOAJ API ачкычыңызды "
+"киргизиңиз. API ачкычы болбосо да, макалаларды DOAJ XML форматында "
+"экспорттой аласыз, бирок аларды DOAJга өзүңүз жөнөтүшүңүз керек болот."
+
+msgid "plugins.importexport.doaj.settings.form.automaticRegistration.description"
+msgstr ""
+"OJS макалаларды автоматтык түрдө DOAJга жүктөйт. Бул жарыялангандан кийин "
+"иштетүү үчүн бир аз убакыт талап кылынышы мүмкүн (мисалы, cronjob "
+"конфигурациясына жараша). Бардык катталбаган макалаларды текшере аласыз."
+
+msgid "plugins.importexport.doaj.export.contact"
+msgstr "DOAJ менен байланышып, кошуу өтүнүчүн жөнөтүү"
+
+msgid "plugins.importexport.doaj.export.articles"
+msgstr "Макалаларды экспорттоо"

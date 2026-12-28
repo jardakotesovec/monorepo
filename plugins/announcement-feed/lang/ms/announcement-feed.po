@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Plugin Suapan Pengumuman"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Paparkan pautan suapan di semua halaman jurnal."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr "Paparkan pautan suapan hanya di laman utama dan halaman pengumuman."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Paparkan pautan suapan hanya di halaman pengumuman."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Plugin ini menghasilkan suapan sindikasi web RSS/Atom untuk pengumuman jurnal."

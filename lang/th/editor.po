@@ -1,0 +1,992 @@
+# Apichaya <apichaya_cc@thonburi-u.ac.th>, 2024.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Language-Team: Thai <http://translate.pkp.sfu.ca/projects/pkp-lib/editor/th/>\n"
+"Last-Translator: Apichaya <apichaya_cc@thonburi-u.ac.th>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2024-10-20 04:17+0000\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "reviewer.list.warnOnAssignUnlock"
+msgstr "ปลดล็อค"
+
+msgid "reviewer.list.reviewInterests"
+msgstr "ความสนใจในการทบทวน"
+
+msgid "reviewer.list.biography"
+msgstr "ประวัติ"
+
+msgid "reviewer.list.empty"
+msgstr "ไม่พบผู้รีวิว"
+
+msgid "reviewer.list.showOnlyReviewersFromPreviousRound"
+msgstr "มอบหมายในรอบก่อนหน้า"
+
+msgid "editor.decision.cancelDecision"
+msgstr "ยกเลิกการตัดสินใจ"
+
+msgid "editor.submissionArchive.confirmDelete"
+msgstr "คุณแน่ใจหรือว่าต้องการลบบทความนี้อย่างถาวร?"
+
+msgid "editor.activityLog"
+msgstr "บันทึกกิจกรรม"
+
+msgid "editor.submissionLibrary"
+msgstr "ห้องสมุด"
+
+msgid "editor.submission.workflowDecision.submission"
+msgstr "การตัดสินใจถูกบันทึกแล้ว"
+
+msgid "editor.submission.workflowDecision.submission.declined"
+msgstr "การส่งงานถูกปฏิเสธ"
+
+msgid "editor.submission.workflowDecision.submission.accepted"
+msgstr "การส่งงานได้รับการยอมรับ"
+
+msgid "editor.submission.workflowDecision.submission.published"
+msgstr "การส่งงานถูกตีพิมพ์แล้ว"
+
+msgid "editor.submission.workflowDecision.submission.reviewRound"
+msgstr "ส่งไปยังรอบการทบทวนใหม่"
+
+msgid "editor.submission.workflowDecision.submission.production"
+msgstr "ส่งไปยังการผลิต"
+
+msgid "editor.submission.workflowDecision.submission.underReview"
+msgstr "การส่งงานได้รับการยอมรับสำหรับการทบทวน"
+
+msgid "editor.submission.workflowDecision.changeDecision"
+msgstr "เปลี่ยนการตัดสินใจ"
+
+msgid "editor.submission.workflowDecision.disallowedDecision"
+msgstr "คุณไม่มีสิทธิ์ในการบันทึกการตัดสินใจนี้กับการส่งงานนี้"
+
+msgid "editor.submission.workflowDecision.invalidEditor"
+msgstr "ไม่สามารถรับรู้บรรณาธิการ และอาจไม่มีสิทธิ์บันทึกการตัดสินใจในการส่งงานนี้"
+
+msgid "editor.submission.workflowDecision.invalidRecipients"
+msgstr "ไม่สามารถส่งอีเมลถึงผู้รับต่อไปนี้ได้: {$names}."
+
+msgid "editor.submission.workflowDecision.invalidReviewRound"
+msgstr "ไม่พบรอบการทบทวนนี้"
+
+msgid "editor.submission.workflowDecision.invalidReviewRoundStage"
+msgstr "รอบการทบทวนถูกระบุ แต่การตัดสินใจนี้ไม่ได้เกิดขึ้นในขั้นตอนการทบทวน"
+
+msgid "editor.submission.workflowDecision.invalidReviewRoundSubmission"
+msgstr "รอบการทบทวนนี้ไม่ได้เป็นส่วนหนึ่งของการส่งงานนี้"
+
+msgid "editor.submission.workflowDecision.invalidStage"
+msgstr "การส่งงานนี้ไม่ได้อยู่ในขั้นตอนที่เหมาะสมของเวิร์กโฟลว์เพื่อทำการตัดสินใจนี้"
+
+msgid "editor.submission.workflowDecision.noUnassignedDecisions"
+msgstr "คุณต้องได้รับมอบหมายการส่งงานนี้เพื่อบันทึกการตัดสินใจทางบรรณาธิการ"
+
+msgid "editor.submission.workflowDecision.requiredReviewRound"
+msgstr "ต้องระบุไอดีของรอบการทบทวนเพื่อทำการตัดสินใจนี้"
+
+msgid "editor.submission.workflowDecision.requiredDecidingEditor"
+msgstr "ไม่สามารถให้คำแนะนำได้ เว้นแต่จะมีบรรณาธิการที่ได้รับมอบหมายให้ตัดสินใจขั้นสุดท้ายในขั้นตอนนี้"
+
+msgid "editor.submission.workflowDecision.submissionInvalid"
+msgstr "ไม่สามารถตัดสินใจเกี่ยวกับการส่งงานนี้ได้ ไอดีการส่งงานหายไปหรือไม่ตรงกับการส่งงานที่ร้องขอ"
+
+msgid "editor.submission.workflowDecision.typeInvalid"
+msgstr "ไม่พบการตัดสินใจนี้ กรุณาระบุประเภทการตัดสินใจที่เป็นที่รู้จัก"
+
+msgid "editor.review.notInitiated"
+msgstr "กระบวนการทบทวนยังไม่ได้เริ่มต้น"
+
+msgid "editor.submission.copyediting.personalMessageToUser"
+msgstr "ข้อความถึงผู้ใช้"
+
+msgid "editor.submission.externalReviewDescription"
+msgstr "เลือกไฟล์ด้านล่างเพื่อส่งไปยังขั้นตอนการทบทวน"
+
+msgid "editor.submission.fileAuditor.form.fileRequired"
+msgstr "คุณต้องเลือกไฟล์อย่างน้อยหนึ่งไฟล์เพื่อมอบหมายให้กับผู้ใช้"
+
+msgid "editor.submission.fileAuditor.form.messageRequired"
+msgstr "คุณต้องรวมข้อความส่วนตัว"
+
+msgid "editor.submission.fileAuditor.skipEmail"
+msgstr "ไม่ต้องส่งอีเมลไปยังผู้ตรวจสอบ"
+
+msgid "editor.submission.fileAuditor.form.userRequired"
+msgstr "คุณต้องเลือกผู้ใช้เพื่อมอบหมาย"
+
+msgid "editor.submission.uploadSelectFiles"
+msgstr "อัปโหลด/เลือกไฟล์"
+
+msgid "editor.submission.revisions"
+msgstr "การแก้ไข"
+
+msgid "editor.submission.review.reviewersDescription"
+msgstr "ใช้ <em>+เพิ่มผู้รีวิว</em> เพื่อเชิญผู้อ่านมาทบทวนไฟล์การส่งงาน ไอคอนโน้ตบุ๊กแสดงว่ามีการส่งการทบทวนแล้ว ซึ่งจะถูกทำเครื่องหมาย <em>รับทราบ</em> หลังจากที่มีการตรวจสอบแล้ว เมื่อการทบทวนเกินกำหนด ไอคอนซองจดหมายสีแดงจะปรากฏขึ้นเพื่อเตือนผู้รีวิว"
+
+msgid "editor.submission.addReviewer"
+msgstr "เพิ่มผู้รีวิว"
+
+msgid "editor.submission.findAndSelectReviewer"
+msgstr "ค้นหาและเลือกผู้รีวิว"
+
+msgid "editor.submission.findAndSelectUser"
+msgstr "ค้นหาและเลือกผู้ใช้"
+
+msgid "editor.submission.fileList.includeAllStages"
+msgstr "แสดงไฟล์จากทุกขั้นตอนของเวิร์กโฟลว์ที่สามารถเข้าถึงได้"
+
+msgid "editor.submission.review.currentFiles"
+msgstr "ไฟล์ทบทวนปัจจุบันสำหรับรอบที่ {$round}"
+
+msgid "editor.submission.backToSearch"
+msgstr "กลับไปยังการค้นหา"
+
+msgid "editor.review.createReviewer"
+msgstr "สร้างผู้รีวิวใหม่"
+
+msgid "editor.review.enrollReviewer.short"
+msgstr "ลงทะเบียนผู้ใช้ที่มีอยู่"
+
+msgid "editor.review.unassignReviewer"
+msgstr "ยกเลิกการมอบหมายผู้รีวิว"
+
+msgid "editor.review.cancelReviewer"
+msgstr "ยกเลิกผู้รีวิว"
+
+msgid "editor.review.reinstateReviewer"
+msgstr "คืนสถานะผู้รีวิว"
+
+msgid "editor.review.resendRequestReviewer"
+msgstr "ส่งคำขอทบทวนอีกครั้ง"
+
+msgid "editor.submissionReview.reviewType"
+msgstr "ประเภทการทบทวน"
+
+msgid "editor.submissionReview.sendEmail"
+msgstr "ส่งอีเมลแจ้งเตือนถึงผู้เขียน: {$authorName}"
+
+msgid "editor.submissionReview.sendEmail.editors"
+msgstr "ส่งอีเมลแจ้งเตือนถึงบรรณาธิการ: {$editorNames}"
+
+msgid "editor.submissionReview.skipEmail"
+msgstr "ไม่ต้องส่งอีเมลแจ้งเตือน"
+
+msgid "editor.submissionReview.open"
+msgstr "เปิด"
+
+msgid "editor.submissionReview.anonymous"
+msgstr "ผู้รีวิวไม่ระบุตัวตน/ผู้เขียนที่เปิดเผยชื่อ"
+
+msgid "editor.submissionReview.doubleAnonymous"
+msgstr "ผู้รีวิวไม่ระบุตัวตน/ผู้เขียนไม่ระบุตัวตน"
+
+msgid "editor.submissionReview.restrictFiles"
+msgstr "ไฟล์ที่ต้องทบทวน"
+
+msgid "editor.submissionReview.restrictFiles.hide"
+msgstr "ปิดการเลือกไฟล์"
+
+msgid "editor.submissionReview.editReview"
+msgstr "แก้ไขการทบทวน"
+
+msgid "editor.review.anonymousReviewer"
+msgstr "ผู้รีวิวไม่ระบุตัวตน"
+
+msgid "editor.review.personalMessageToReviewer"
+msgstr "อีเมลที่จะส่งถึงผู้รีวิว"
+
+msgid "editor.review.importantDates"
+msgstr "วันที่สำคัญ"
+
+msgid "editor.review.uploadRevision"
+msgstr "อัปโหลดการแก้ไข"
+
+msgid "editor.review.newReviewRound"
+msgstr "ต้องการรอบการทบทวนใหม่"
+
+msgid "editor.review.NotifyAuthorRevisions"
+msgstr "การแก้ไขจะไม่ต้องผ่านรอบการทบทวนเพื่อนใหม่"
+
+msgid "editor.review.NotifyAuthorResubmit"
+msgstr "การแก้ไขจะต้องผ่านรอบการทบทวนเพื่อนใหม่"
+
+msgid "editor.review.NotifyAuthorRevisions.recommendation"
+msgstr "การแก้ไขไม่ควรต้องผ่านรอบการทบทวนเพื่อนใหม่"
+
+msgid "editor.review.NotifyAuthorResubmit.recommendation"
+msgstr "การแก้ไขควรต้องผ่านรอบการทบทวนเพื่อนใหม่"
+
+msgid "editor.review.dateAccepted"
+msgstr "วันที่ยอมรับการทบทวน"
+
+msgid "editor.review.reviewsAdded"
+msgstr "การทบทวนถูกเพิ่มลงในเนื้อหาข้อความแล้ว"
+
+msgid "editor.review.noReviews"
+msgstr "ไม่มีการทบทวนจากเพื่อนให้เลือกนำเข้า"
+
+msgid "editor.review.reminder"
+msgstr "การแจ้งเตือนการทบทวน"
+
+msgid "editor.review.thankReviewer"
+msgstr "ขอบคุณผู้รีวิว"
+
+msgid "editor.review.reminderError"
+msgstr "เกิดข้อผิดพลาดในการส่งการแจ้งเตือนการทบทวน"
+
+msgid "editor.review.thankReviewerError"
+msgstr "เกิดข้อผิดพลาดในการส่งข้อความขอบคุณถึงผู้รีวิว"
+
+msgid "editor.review.skipEmail"
+msgstr "ไม่ต้องส่งอีเมลถึงผู้รีวิว"
+
+msgid "editor.review.sendReminder"
+msgstr "ส่งการแจ้งเตือน"
+
+msgid "editor.review.readReview"
+msgstr "อ่านการทบทวน"
+
+msgid "editor.review.readNewReview"
+msgstr "อ่านการทบทวนใหม่"
+
+msgid "editor.review.responseDue"
+msgstr "กำหนดการตอบกลับ: {$date}"
+
+msgid "editor.review.requestSent"
+msgstr "คำขอถูกส่งแล้ว"
+
+msgid "editor.review.requestAccepted"
+msgstr "คำขอถูกยอมรับแล้ว"
+
+msgid "editor.review.requestDeclined"
+msgstr "คำขอถูกปฏิเสธ"
+
+msgid "editor.review.requestCancelled"
+msgstr "คำขอถูกยกเลิกแล้ว"
+
+msgid "editor.review.requestDeclined.tooltip"
+msgstr "ผู้รีวิวปฏิเสธคำขอทบทวนนี้"
+
+msgid "editor.review.requestCancelled.tooltip"
+msgstr "บรรณาธิการยกเลิกคำขอทบทวนนี้"
+
+msgid "editor.review.reviewDue"
+msgstr "กำหนดการทบทวน: {$date}"
+
+msgid "editor.review.reviewDueDate"
+msgstr "วันที่ครบกำหนดการทบทวน"
+
+msgid "editor.review.reviewCompleted"
+msgstr "การทบทวนเสร็จสมบูรณ์แล้ว"
+
+msgid "editor.review.reviewConfirmed"
+msgstr "การทบทวนถูกยืนยันแล้ว"
+
+msgid "editor.review.reviewSubmitted"
+msgstr "การทบทวนถูกส่งแล้ว"
+
+msgid "editor.review.reviewerThanked"
+msgstr "ขอบคุณผู้รีวิวแล้ว"
+
+msgid "editor.review.ReviewerResendRequest"
+msgstr "คำขอถูกส่งซ้ำแล้ว"
+
+msgid "editor.review.reviewerComments"
+msgstr "ความคิดเห็นของผู้รีวิว"
+
+msgid "editor.review.rateReviewer"
+msgstr "ให้คะแนนผู้รีวิว"
+
+msgid "editor.review.rateReviewer.description"
+msgstr "ให้คะแนนคุณภาพของการทบทวนที่ได้รับ คะแนนนี้จะไม่ถูกแชร์กับผู้รีวิว"
+
+msgid "editor.review.reviewerRating.none"
+msgstr "ไม่มีการให้คะแนน"
+
+msgid "editor.review.mustSelect"
+msgstr "คุณต้องเลือกผู้รีวิว"
+
+msgid "editor.review.errorAddingReviewer"
+msgstr "เกิดข้อผิดพลาดในการเพิ่มผู้รีวิว กรุณาลองใหม่อีกครั้ง"
+
+msgid "editor.review.errorDeletingReviewer"
+msgstr "เกิดข้อผิดพลาดในการลบผู้รีวิว กรุณาลองใหม่อีกครั้ง"
+
+msgid "editor.review.errorReinstatingReviewer"
+msgstr "เกิดข้อผิดพลาดในการคืนสถานะผู้รีวิว กรุณาลองใหม่อีกครั้ง"
+
+msgid "editor.review.errorResendingReviewerRequest"
+msgstr "เกิดข้อผิดพลาดในการขอให้ผู้รีวิวพิจารณาคำเชิญทบทวนใหม่ กรุณาลองใหม่อีกครั้ง"
+
+msgid "editor.review.userGroupSelect"
+msgstr "ลงทะเบียนผู้ใช้ในกลุ่มผู้รีวิวนี้"
+
+msgid "editor.review.unconsiderReviewText"
+msgstr "คุณต้องการทำเครื่องหมายการทบทวนนี้ว่าไม่พิจารณาแล้วหรือไม่? ประวัติการทบทวนจะถูกเก็บรักษาไว้"
+
+msgid "editor.review.unconsiderReview"
+msgstr "ยกเลิกการพิจารณาการทบทวนนี้"
+
+#, fuzzy
+msgid "editor.review.readConfirmation"
+msgstr "เมื่อการทบทวนนี้ถูกอ่านแล้ว กรุณากด \"ยืนยัน\" เพื่อแสดงว่ากระบวนการทบทวนสามารถดำเนินต่อได้ หากผู้รีวิวส่งการทบทวนที่อื่น คุณสามารถอัปโหลดไฟล์ด้านล่างและกด \"ยืนยัน\" เพื่อดำเนินการต่อ"
+
+msgid "editor.discussion.errorAnonymousParticipants"
+msgstr "ไม่สามารถสร้างการอภิปรายกับผู้เข้าร่วมที่เลือกได้เนื่องจากจะส่งผลต่อการไม่ระบุตัวตนของกระบวนการรีวิว"
+
+msgid "editor.discussion.errorNotStageParticipant"
+msgstr "ผู้เข้าร่วมที่เลือกไม่ได้ถูกกำหนดให้กับขั้นตอนนี้"
+
+msgid "editor.submission.schedulePublication"
+msgstr "กำหนดเวลาสำหรับการตีพิมพ์"
+
+msgid "editor.submission.selectCopyedingFiles"
+msgstr "ไฟล์การแก้ไขสำเนา"
+
+msgid "editor.submission.selectReviewer"
+msgstr "เลือกผู้รีวิว"
+
+msgid "editor.submission.taskDueDate"
+msgstr "กำหนดส่งงาน"
+
+msgid "editor.submission.taskSchedule"
+msgstr "กำหนดการงาน"
+
+msgid "editor.review.enrollReviewer"
+msgstr "ลงทะเบียนผู้ใช้ที่มีอยู่เป็นผู้รีวิว"
+
+msgid "editor.submission.noAuditRequested"
+msgstr "ไม่มีการร้องขอการตรวจสอบสำหรับไฟล์นี้"
+
+msgid "editor.submission.personalMessageToUser"
+msgstr "อีเมลที่จะส่งให้ผู้ใช้"
+
+msgid "editor.submission.proof.reminder"
+msgstr "การเตือนการตรวจสอบสำเนา"
+
+msgid "editor.submission.editorial.approveCopyeditDescription"
+msgstr "ไฟล์ที่แก้ไขสำเนาต้องได้รับการอนุมัติก่อนที่จะส่งไปยังขั้นตอนการผลิต คุณต้องการอนุมัติไฟล์นี้หรือไม่?"
+
+msgid "editor.submission.editorial.disapproveCopyeditDescription"
+msgstr "การไม่อนุมัติไฟล์ที่แก้ไขสำเนานี้จะทำให้ไม่สามารถส่งไปยังขั้นตอนการผลิตได้ คุณต้องการไม่อนุมัติไฟล์นี้หรือไม่?"
+
+msgid "editor.submission.addAuditor"
+msgstr "มอบหมายผู้ตรวจสอบบัญชี"
+
+msgid "editor.submission.selectFiles"
+msgstr "เลือกไฟล์"
+
+msgid "editor.review.revertDecision"
+msgstr "ย้อนกลับการตัดสินใจ"
+
+msgid "editor.review"
+msgstr "การทบทวน"
+
+msgid "editor.submission.copyedit.manageCopyeditFilesDescription"
+msgstr "ไฟล์ใด ๆ ที่อัปโหลดแล้วในขั้นตอนการส่งใด ๆ สามารถเพิ่มในรายการไฟล์การแก้ไขสำเนาได้โดยการเลือกกล่อง 'Include' ด้านล่างและคลิกค้นหา: ไฟล์ที่มีอยู่ทั้งหมดจะถูกแสดงและสามารถเลือกเพื่อรวมได้ ไฟล์เพิ่มเติมที่ยังไม่ได้อัปโหลดไปยังขั้นตอนใด ๆ สามารถเพิ่มได้โดยการคลิกลิงก์อัปโหลดไฟล์"
+
+msgid "editor.review.reviewDetails"
+msgstr "รายละเอียดการทบทวน"
+
+msgid "editor.review.noReviewFilesUploaded"
+msgstr "ไม่มีไฟล์ที่อัปโหลด"
+
+msgid "editor.review.noReviewFilesUploaded.details"
+msgstr "คุณยังไม่ได้อัปโหลดไฟล์การทบทวนใด ๆ"
+
+msgid "editor.review.emailReviewer"
+msgstr "ส่งอีเมลไปยังผู้รีวิว"
+
+msgid "editor.submission.production.productionReadyFiles"
+msgstr "ไฟล์ที่พร้อมสำหรับการผลิต"
+
+msgid "editor.submission.newRound"
+msgstr "รอบการทบทวนใหม่"
+
+msgid "editor.submissionReview.recordDecision"
+msgstr "บันทึกการตัดสินใจทางบรรณาธิการ"
+
+msgid "editor.submissionReview.recordRecommendation"
+msgstr "บันทึกคำแนะนำทางบรรณาธิการ"
+
+msgid "editor.submissionReview.recordRecommendation.notifyEditors"
+msgstr "แจ้งบรรณาธิการ"
+
+msgid "editor.submissionReview.recordRecommendation.skipEmail"
+msgstr "ไม่ต้องส่งอีเมลถึงบรรณาธิการ"
+
+msgid "editor.submissionReview.recordRecommendation.createDiscussion"
+msgstr "สร้างการอภิปรายเกี่ยวกับคำแนะนำนี้"
+
+msgid "editor.submissionReview.recordRecommendation.skipDiscussion"
+msgstr "ไม่ต้องสร้างการอภิปราย"
+
+msgid "editor.submission.newRoundDescription"
+msgstr "คุณกำลังจะสร้างรอบการทบทวนใหม่สำหรับบทความนี้ ไฟล์ที่ไม่ได้ใช้ในรอบการทบทวนอื่นจะแสดงอยู่ด้านล่าง"
+
+msgid "editor.submission.createNewRound"
+msgstr "สร้างรอบการทบทวนใหม่"
+
+msgid "editor.article.reviewForms"
+msgstr "แบบฟอร์มการทบทวน"
+
+msgid "editor.article.selectReviewForm"
+msgstr "เลือกแบบฟอร์มการทบทวน"
+
+msgid "editor.article.confirmChangeReviewForm"
+msgstr "คำเตือน: การเปลี่ยนแบบฟอร์มการทบทวนจะส่งผลต่อคำตอบใด ๆ ที่ผู้รีวิวได้กรอกไว้ในแบบฟอร์มนี้ คุณแน่ใจหรือว่าต้องการดำเนินการต่อ?"
+
+msgid "editor.submission.noReviewerFilesSelected"
+msgstr "ไม่มีไฟล์ที่เลือก"
+
+msgid "editor.submission.noReviewerFilesSelected.details"
+msgstr "คุณยังไม่ได้เลือกไฟล์ใด ๆ ให้ผู้รีวิวทบทวน"
+
+msgid "submission.queries.subjectRequired"
+msgstr "จำเป็นต้องมีหัวข้อการอภิปราย"
+
+msgid "submission.queries.messageRequired"
+msgstr "จำเป็นต้องมีข้อความอภิปราย"
+
+msgid "submission.queries.attachedFiles"
+msgstr "ไฟล์ที่แนบมา"
+
+msgid "grid.action.editQuery"
+msgstr "แก้ไขการอภิปราย"
+
+msgid "editor.submission.query.manageQueryNoteFilesDescription"
+msgstr "ไฟล์สามารถแนบเพื่อรวมในการอภิปรายนี้ได้จากรายการด้านล่าง"
+
+msgid "editor.submission.selectedReviewer"
+msgstr "ผู้รีวิวที่เลือก"
+
+msgid "editor.submission.proofreading.approveProof"
+msgstr "อนุมัติการตรวจสอบสำเนา"
+
+msgid "editor.submission.proofreading.revokeProofApproval"
+msgstr "ยกเลิกการอนุมัติการตรวจสอบสำเนา"
+
+msgid "editor.submission.proofreading.confirmCompletion"
+msgstr "อนุมัติการตรวจสอบสำเนานี้เพื่อบ่งบอกว่าการตรวจสอบเสร็จสมบูรณ์และไฟล์พร้อมที่จะตีพิมพ์แล้ว"
+
+msgid "editor.submission.proofreading.confirmRemoveCompletion"
+msgstr "ยกเลิกการอนุมัติการตรวจสอบสำเนาเพื่อบ่งบอกว่าการตรวจสอบไม่เสร็จสมบูรณ์และไฟล์ยังไม่พร้อมที่จะตีพิมพ์"
+
+msgid "editor.submission.revertDeclineDescription"
+msgstr "คุณแน่ใจหรือไม่ว่าต้องการย้อนกลับการตัดสินใจที่จะปฏิเสธบทความนี้?"
+
+msgid "editor.publicIdentificationNumericNotAllowed"
+msgstr "ตัวระบุสาธารณะ '{$publicIdentifier}' ต้องไม่เป็นตัวเลข"
+
+msgid "editor.publicIdentificationPatternNotAllowed"
+msgstr "รูปแบบ {$pattern} ไม่ได้รับอนุญาตสำหรับตัวระบุสาธารณะ"
+
+msgid "reviewer.list.filterRating"
+msgstr "คะแนนอย่างน้อย"
+
+msgid "reviewer.list.activeReviews"
+msgstr "{$count} กำลังดำเนินการ"
+
+msgid "reviewer.list.activeReviewsDescription"
+msgstr "การทบทวนที่กำลังดำเนินการที่ได้รับมอบหมายอยู่ในปัจจุบัน"
+
+msgid "reviewer.list.assignedToLastRound"
+msgstr "ผู้รีวิวนี้ได้ทำการทบทวนในรอบก่อนหน้าแล้ว"
+
+msgid "reviewer.list.completedReviews"
+msgstr "การทบทวนที่เสร็จสมบูรณ์"
+
+msgid "reviewer.list.declinedReviews"
+msgstr "คำขอทบทวนที่ถูกปฏิเสธ"
+
+msgid "reviewer.list.cancelledReviews"
+msgstr "คำขอทบทวนที่ถูกยกเลิก"
+
+msgid "reviewer.list.reviewerRating"
+msgstr "คะแนนของผู้รีวิว: {$rating}"
+
+msgid "reviewer.list.daysSinceLastAssignment"
+msgstr "{$days} วันที่ผ่านมา"
+
+msgid "reviewer.list.daySinceLastAssignment"
+msgstr "เมื่อวานนี้"
+
+msgid "reviewer.list.daysSinceLastAssignmentDescription"
+msgstr "จำนวนวันที่ผ่านมาแล้วตั้งแต่การมอบหมายการทบทวนครั้งล่าสุด"
+
+msgid "reviewer.list.averageCompletion"
+msgstr "เฉลี่ยจำนวนวันที่ใช้ในการทบทวนให้เสร็จสมบูรณ์"
+
+msgid "reviewer.list.neverAssigned"
+msgstr "ไม่เคยได้รับมอบหมาย"
+
+msgid "reviewer.list.reviewerSameInstitution"
+msgstr "สถาบันเดียวกับผู้เขียน"
+
+msgid "reviewer.list.reassign"
+msgstr "มอบหมายใหม่"
+
+msgid "reviewer.list.reassign.withName"
+msgstr "มอบหมายใหม่ให้กับ {$name}"
+
+msgid "reviewer.list.warnOnAssign"
+msgstr "ผู้รีวิวนี้ถูกล็อคเนื่องจากได้รับมอบหมายบทบาทที่สามารถมองเห็นตัวตนของผู้เขียนได้ การทบทวนโดยไม่ระบุตัวตนจึงไม่สามารถรับประกันได้ คุณต้องการปลดล็อคผู้รีวิวนี้หรือไม่?"
+
+msgid "editor.decision.cancelDecision.confirmation"
+msgstr "คุณแน่ใจหรือไม่ว่าต้องการยกเลิกการตัดสินใจนี้?"
+
+msgid "editor.decision.completeSteps"
+msgstr "ดำเนินการตามขั้นตอนต่อไปนี้เพื่อทำการตัดสินใจนี้"
+
+msgid "editor.decision.dontSkipEmail"
+msgstr "อย่าข้ามอีเมลนี้"
+
+msgid "editor.decision.emailSkipped"
+msgstr "ขั้นตอนนี้ถูกข้ามและจะไม่มีการส่งอีเมล"
+
+msgid "editor.decision.recordDecision"
+msgstr "บันทึกการตัดสินใจ"
+
+msgid "editor.decision.skipEmail"
+msgstr "ข้ามอีเมลนี้"
+
+msgid "editor.decision.stepError"
+msgstr "มีปัญหาเกิดขึ้นในขั้นตอน {$stepName}"
+
+msgid "editor.home"
+msgstr "หน้าหลักบรรณาธิการ"
+
+msgid "editor.submissionQueue"
+msgstr "คิวบทความ"
+
+msgid "editor.publishedIssues"
+msgstr "ฉบับที่เผยแพร่แล้ว"
+
+msgid "editor.issues.numArticles"
+msgstr "รายการ"
+
+msgid "editor.issues.noArticles"
+msgstr "ยังไม่มีรายการที่กำหนดให้เผยแพร่ในฉบับนี้"
+
+msgid "editor.issues.coverPage"
+msgstr "ภาพปก"
+
+msgid "editor.submissionsAndPublishing"
+msgstr "การส่งบทความและการเผยแพร่"
+
+msgid "editor.submissionArchive"
+msgstr "คลังบทความ"
+
+msgid "editor.publishing"
+msgstr "การเผยแพร่"
+
+msgid "editor.allSections"
+msgstr "ทุกหมวด"
+
+msgid "editor.allEditors"
+msgstr "บรรณาธิการทั้งหมด"
+
+msgid "editor.me"
+msgstr "ฉัน"
+
+msgid "editor.publicIdentificationExists"
+msgstr "รหัสสาธารณะ '{$publicIdentifier}' ถูกใช้กับรายการอื่นแล้ว เช่น ฉบับวารสาร บทความ ไฟล์เผยแพร่ หรือไฟล์ โปรดใช้รหัสที่ไม่ซ้ำกันภายในวารสาร"
+
+msgid "editor.submissionArchive.noSubmissions"
+msgstr "ไม่มีบทความในคลัง"
+
+msgid "editor.submissionArchive.saveChanges"
+msgstr "ต้องการบันทึกการเปลี่ยนแปลงของบทความในคลังหรือไม่? บทความที่ทำเครื่องหมายเพื่อลบจะถูกลบออกจากระบบอย่างถาวร"
+
+msgid "editor.submissionReview.confirmDecision"
+msgstr "คุณแน่ใจหรือไม่ว่าต้องการบันทึกผลการตัดสินใจนี้?"
+
+msgid "editor.submissionReview.emailWillArchive"
+msgstr "บทความนี้จะถูกย้ายไปยังคลังหลังจากส่งอีเมลแจ้งผู้เขียน หรือกดปุ่มข้ามการส่งอีเมล"
+
+msgid "editor.submissionReview.cannotSendToCopyediting"
+msgstr "ก่อนส่งบทความไปยังขั้นตอนตรวจแก้ต้นฉบับ ให้ใช้ลิงก์แจ้งผู้เขียนเพื่อแจ้งผลการตัดสินใจ และเลือกฉบับที่จะส่งต่อ"
+
+msgid "editor.notifyUsers"
+msgstr "แจ้งผู้ใช้"
+
+msgid "editor.notifyUsers.allReaders"
+msgstr "ผู้อ่านทั้งหมด ({$count} คน)"
+
+msgid "editor.notifyUsers.allAuthors"
+msgstr "ผู้เขียนที่มีผลงานเผยแพร่แล้วทั้งหมด ({$count} คน)"
+
+msgid "editor.notifyUsers.allIndividualSubscribers"
+msgstr "สมาชิกแบบรายบุคคลทั้งหมด ({$count} คน)"
+
+msgid "editor.notifyUsers.allInstitutionalSubscribers"
+msgstr "สมาชิกแบบสถาบันทั้งหมด ({$count} คน)"
+
+msgid "editor.notifyUsers.inProgress"
+msgstr "กำลังแจ้งผู้ใช้..."
+
+msgid "editor.usersNotified"
+msgstr "แจ้งผู้ใช้แล้ว"
+
+msgid "editor.notifyUsers.allUsers"
+msgstr "ส่งข้อความนี้ถึงผู้ใช้ทั้งหมดที่เกี่ยวข้องกับวารสารนี้ ({$count} คน)"
+
+msgid "editor.notifyUsers.interestedUsers"
+msgstr "ส่งข้อความนี้ถึงผู้ใช้ที่เกี่ยวข้องกับวารสารและเลือกไว้ว่าต้องการรับข่าวสาร ({$count} คน)"
+
+msgid "editor.notifyUsers.includeToc"
+msgstr "แนบสารบัญของฉบับนี้:"
+
+msgid "editor.editorAdministration"
+msgstr "การจัดการสำหรับบรรณาธิการ"
+
+msgid "editor.issues.createIssue"
+msgstr "สร้างฉบับวารสาร"
+
+msgid "editor.issues.editIssue"
+msgstr "จัดการฉบับวารสาร: {$issueIdentification}"
+
+msgid "editor.issues.currentIssue"
+msgstr "ฉบับปัจจุบัน"
+
+msgid "editor.issues.confirmDelete"
+msgstr "คุณแน่ใจหรือไม่ว่าต้องการลบฉบับวารสารนี้อย่างถาวร?"
+
+msgid "editor.issues.published"
+msgstr "เผยแพร่แล้ว"
+
+msgid "editor.issues.unpublished"
+msgstr "ยังไม่เผยแพร่"
+
+msgid "editor.issues.datePublished"
+msgstr "วันที่เผยแพร่"
+
+msgid "editor.issues.volumeRequired"
+msgstr "ต้องระบุปีที่ และต้องเป็นตัวเลขที่มากกว่า 0"
+
+msgid "editor.issues.numberRequired"
+msgstr "ต้องระบุฉบับที่ และต้องเป็นตัวเลขที่มากกว่า 0"
+
+msgid "editor.issues.yearRequired"
+msgstr "ต้องระบุปี และต้องเป็นตัวเลขที่มากกว่า 0"
+
+msgid "editor.issues.titleRequired"
+msgstr "ต้องระบุชื่อฉบับวารสาร"
+
+msgid "editor.issues.issueIdentificationRequired"
+msgstr "ต้องระบุข้อมูลสำหรับระบุฉบับวารสาร โปรดเลือกอย่างน้อยหนึ่งตัวเลือก"
+
+msgid "editor.issues.issueIdentification"
+msgstr "ข้อมูลระบุฉบับวารสาร"
+
+msgid "editor.issues.publicIssueIdentifier"
+msgstr "รหัสสาธารณะของฉบับวารสาร"
+
+msgid "editor.issues.description"
+msgstr "คำอธิบาย"
+
+msgid "editor.issues.accessStatus"
+msgstr "สถานะการเข้าถึง"
+
+msgid "editor.issues.accessDate"
+msgstr "วันที่เปิดให้เข้าถึง"
+
+msgid "editor.issues.enableOpenAccessDate"
+msgstr "เปิดให้เข้าถึงแบบเสรีภายหลัง"
+
+msgid "editor.issues.coverPageInstructions"
+msgstr "(รูปแบบที่รองรับ: .gif, .jpg หรือ .png)"
+
+msgid "editor.issues.uploaded"
+msgstr "อัปโหลดแล้ว"
+
+msgid "editor.issues.remove"
+msgstr "ลบ"
+
+msgid "editor.issues.proofed"
+msgstr "ตรวจพิสูจน์แล้ว"
+
+msgid "editor.issues.removeCoverPage"
+msgstr "ลบภาพปกหรือไม่?"
+
+msgid "editor.issues.removeCoverImageOnDifferentContextNowAllowed"
+msgstr "ภาพปกที่ต้องการลบเป็นของฉบับวารสารในวารสารอื่น โปรดตรวจสอบว่ากำลังดำเนินการกับวารสารที่ถูกต้อง ใช้รหัสฉบับวารสารถูกต้อง แล้วลองอีกครั้ง"
+
+msgid "editor.issues.removeCoverImageFileNameMismatch"
+msgstr "ภาพปกที่ต้องการลบไม่ตรงกับภาพปกของฉบับนี้ โปรดโหลดหน้าใหม่แล้วลองอีกครั้ง"
+
+msgid "editor.issues.removeCoverImageFileNotFound"
+msgstr "ไม่พบภาพปกที่ต้องการลบ อาจถูกลบไปแล้ว โปรดโหลดหน้าใหม่แล้วลองอีกครั้ง"
+
+msgid "editor.issues.invalidCoverImageFormat"
+msgstr "รูปแบบภาพปกไม่ถูกต้อง รองรับเฉพาะ .gif, .jpg หรือ .png"
+
+msgid "editor.issues.styleFile"
+msgstr "ไฟล์รูปแบบการแสดงผล"
+
+msgid "editor.issues.invalidStyleFormat"
+msgstr "รูปแบบไฟล์ CSS ไม่ถูกต้อง โปรดตรวจสอบว่าไฟล์ที่ส่งเป็น CSS ที่ใช้งานได้ (ไฟล์ที่มีความคิดเห็นอยู่ตอนต้นอาจถูกปฏิเสธ)"
+
+msgid "editor.issues.removeStyleFile"
+msgstr "ลบไฟล์รูปแบบการแสดงผลหรือไม่?"
+
+msgid "editor.issues.coverPageCaption"
+msgstr "คำบรรยายภาพปก"
+
+msgid "editor.issues.showCoverPage"
+msgstr "สร้างปกสำหรับฉบับนี้โดยใช้องค์ประกอบต่อไปนี้"
+
+msgid "editor.issues.coverPageDisplay"
+msgstr "การแสดงผล"
+
+msgid "editor.issues.openAccess"
+msgstr "เปิดให้เข้าถึงแบบเสรี"
+
+msgid "editor.issues.subscription"
+msgstr "สำหรับสมาชิก"
+
+msgid "editor.issues.identification"
+msgstr "ข้อมูลระบุฉบับ"
+
+msgid "editor.issues.access"
+msgstr "การเข้าถึง"
+
+msgid "editor.issues.cover"
+msgstr "ปก"
+
+msgid "editor.issues.confirmIssueDelete"
+msgstr "บทความทั้งหมดจะถูกส่งกลับไปยังคิวแก้ไข และไฟล์ที่เกี่ยวข้องทั้งหมดจะถูกลบอย่างถาวร คุณแน่ใจหรือไม่ว่าต้องการลบฉบับนี้?"
+
+msgid "editor.issues.resetIssueOrder"
+msgstr "วารสารนี้มีการจัดลำดับฉบับแบบกำหนดเอง <a href=\"{$url}\" class=\"action\">กลับเป็นค่าเริ่มต้น</a>"
+
+msgid "editor.issues.resetSectionOrder"
+msgstr "ฉบับนี้มีการจัดลำดับหมวดแบบกำหนดเอง <a href=\"{$url}\" class=\"action\">กลับเป็นค่าเริ่มต้น</a>"
+
+msgid "editor.issues.issueData"
+msgstr "ข้อมูลฉบับวารสาร"
+
+msgid "editor.issues.saveChanges"
+msgstr "ต้องการบันทึกการเปลี่ยนแปลงของสารบัญหรือไม่?"
+
+msgid "editor.issues.default"
+msgstr "ค่าเริ่มต้น"
+
+msgid "editor.issues.order"
+msgstr "ลำดับ"
+
+msgid "editor.issues.publicId"
+msgstr "รหัสสาธารณะ"
+
+msgid "editor.issues.publishIssue"
+msgstr "เผยแพร่ฉบับวารสาร"
+
+msgid "editor.issues.unpublishIssue"
+msgstr "ยกเลิกการเผยแพร่ฉบับวารสาร"
+
+msgid "editor.issues.previewIssue"
+msgstr "ดูตัวอย่างฉบับวารสาร"
+
+msgid "editor.issues.preview"
+msgstr "ดูตัวอย่าง"
+
+msgid "editor.issues.confirmPublish"
+msgstr "คุณแน่ใจหรือไม่ว่าต้องการเผยแพร่ฉบับใหม่นี้?"
+
+msgid "editor.issues.confirmUnpublish"
+msgstr "คุณแน่ใจหรือไม่ว่าต้องการยกเลิกการเผยแพร่ฉบับนี้?"
+
+msgid "editor.issues.confirmSetCurrentIssue"
+msgstr "คุณแน่ใจหรือไม่ว่าต้องการกำหนดฉบับนี้เป็นฉบับปัจจุบัน?"
+
+msgid "editor.issues.publicArticleIdExists"
+msgstr "ไม่สามารถบันทึกรหัสสาธารณะของบทความได้:"
+
+msgid "editor.issues.noLiveIssues"
+msgstr "ไม่มีฉบับที่เผยแพร่อยู่"
+
+msgid "editor.issues.open"
+msgstr "เปิด"
+
+msgid "editor.issues.pages"
+msgstr "หน้า"
+
+msgid "editor.issues.galleys"
+msgstr "ไฟล์เผยแพร่ของฉบับ"
+
+msgid "editor.issues.galley"
+msgstr "ไฟล์เผยแพร่ของฉบับ"
+
+msgid "editor.issues.viewingGalley"
+msgstr "กำลังดูไฟล์เผยแพร่ของฉบับ"
+
+msgid "editor.issues.issueGalleysDescription"
+msgstr "เผยแพร่ไฟล์ที่รวมเนื้อหาทั้งหมดของฉบับ"
+
+msgid "editor.issues.noneIssueGalleys"
+msgstr "ยังไม่มีไฟล์เผยแพร่ของฉบับ"
+
+msgid "editor.issues.galleyLabelRequired"
+msgstr "ต้องระบุชื่อไฟล์เผยแพร่ของฉบับ"
+
+msgid "editor.issues.galleyLocaleRequired"
+msgstr "ต้องระบุภาษาของไฟล์เผยแพร่ของฉบับ"
+
+msgid "editor.issues.galleyPublicIdentificationExists"
+msgstr "มีรหัสสาธารณะของไฟล์เผยแพร่ฉบับนี้อยู่แล้ว"
+
+msgid "editor.issues.backToIssueGalleys"
+msgstr "กลับไปยังไฟล์เผยแพร่ของฉบับ"
+
+msgid "editor.issues.confirmDeleteGalley"
+msgstr "คุณแน่ใจหรือไม่ว่าต้องการลบไฟล์เผยแพร่ของฉบับนี้?"
+
+msgid "editor.issues.identifiers"
+msgstr "รหัสระบุ"
+
+msgid "editor.navigation.futureIssues"
+msgstr "ฉบับในอนาคต"
+
+msgid "grid.action.addGalley"
+msgstr "เพิ่มไฟล์เผยแพร่"
+
+msgid "grid.action.publish"
+msgstr "เผยแพร่ฉบับวารสาร"
+
+msgid "grid.action.addIssue"
+msgstr "สร้างฉบับวารสาร"
+
+msgid "grid.action.viewIssue"
+msgstr "ดู"
+
+msgid "grid.action.previewIssue"
+msgstr "ดูตัวอย่าง"
+
+msgid "grid.action.addIssueGalley"
+msgstr "สร้างไฟล์เผยแพร่ของฉบับ"
+
+msgid "grid.action.setCurrentIssue"
+msgstr "กำหนดเป็นฉบับปัจจุบัน"
+
+msgid "editor.navigation.issueArchive"
+msgstr "ฉบับย้อนหลัง"
+
+msgid "editor.article.designateReviewVersion"
+msgstr "กำหนดไฟล์ต้นฉบับเป็นฉบับสำหรับการประเมิน"
+
+msgid "editor.article.decision"
+msgstr "ผลการตัดสินใจ"
+
+msgid "editor.submissions.showBy"
+msgstr "แสดงตาม"
+
+msgid "editor.submissions.submitMMDD"
+msgstr "วันที่ส่ง MM-DD"
+
+msgid "editor.submissions.activeAssignments"
+msgstr "งานที่กำลังรับผิดชอบ"
+
+msgid "editor.submissions.invite"
+msgstr "เชิญ"
+
+msgid "editor.submissions.accept"
+msgstr "รับ"
+
+msgid "editor.submissions.noSubmissions"
+msgstr "ไม่มีบทความ"
+
+msgid "editor.submissions.lastAssigned"
+msgstr "ล่าสุด"
+
+msgid "editor.submissions.averageTime"
+msgstr "สัปดาห์"
+
+msgid "editor.submissions.lastCompleted"
+msgstr "เสร็จล่าสุด"
+
+msgid "editor.submissions.assignedTo"
+msgstr "มอบหมายให้บรรณาธิการ"
+
+msgid "issues.submissions.issueIds"
+msgstr "กำหนดไว้ในฉบับ"
+
+msgid "editor.submissions.inSection"
+msgstr "อยู่ในหมวด"
+
+msgid "editor.article.showPublicationVersion"
+msgstr "ดูฉบับที่กำหนดเผยแพร่"
+
+msgid "editor.article.publishVersion"
+msgstr "เผยแพร่ฉบับนี้"
+
+msgid "editor.article.viewMetadata"
+msgstr "ดูข้อมูลเมตาของฉบับ"
+
+msgid "editor.article.editMetadata"
+msgstr "แก้ไขข้อมูลเมตาของฉบับ"
+
+msgid "editor.article.scheduleForPublication"
+msgstr "กำหนดให้เผยแพร่ใน"
+
+msgid "editor.article.scheduleForPublication.toBeAssigned"
+msgstr "ยังไม่ได้กำหนด"
+
+msgid "editor.article.payment.publicationFeeNotPaid"
+msgstr "ยังไม่ได้ชำระค่าธรรมเนียมการเผยแพร่ หากต้องการกำหนดบทความนี้เพื่อเผยแพร่ ให้แจ้งผู้เขียนชำระค่าธรรมเนียมหรือยกเว้นค่าธรรมเนียม"
+
+msgid "editor.article.payment.requestPayment"
+msgstr "ขอให้ชำระเงิน"
+
+msgid "editor.article.removeCoverImageFileNotFound"
+msgstr "ไม่พบภาพปกที่ต้องการลบ อาจถูกลบไปแล้ว โปรดโหลดหน้าใหม่แล้วลองอีกครั้ง"
+
+msgid "grid.action.removeArticle"
+msgstr "นำบทความออกจากฉบับ"
+
+msgid "editor.article.remove"
+msgstr "นำออก"
+
+msgid "editor.article.remove.confirm"
+msgstr "คุณแน่ใจหรือไม่ว่าต้องการนำบทความนี้ออกจากฉบับ? บทความจะยังสามารถนำไปกำหนดเผยแพร่ในฉบับอื่นได้"
+
+msgid "editor.issues.invalidAccessDate"
+msgstr "วันที่เปิดให้เข้าถึงไม่ถูกต้อง"
+
+msgid "editor.issues.editIssueGalley"
+msgstr "แก้ไขไฟล์เผยแพร่ของฉบับ"
+
+msgid "editor.submission.production.productionReadyFilesDescription"
+msgstr "บรรณาธิการจัดรูปแบบจะเตรียมไฟล์เหล่านี้สำหรับไฟล์เผยแพร่แต่ละรายการ แล้วอัปโหลดไปยัง <span class=\"pkp_help_title\">ไฟล์พิสูจน์</span> ที่เกี่ยวข้องเพื่อดำเนินการพิสูจน์อักษร"
+
+msgid "editor.submission.selectGalleyFiles"
+msgstr "เลือกไฟล์เผยแพร่"
+
+msgid "editor.submission.editorial.finalDraftDescription"
+msgstr "ไฟล์ร่างฉบับสมบูรณ์ในรายการนี้จะได้รับการตรวจแก้โดยผู้ตรวจแก้ต้นฉบับ และอัปโหลดฉบับที่ตรวจแก้แล้วไว้ด้านล่างในส่วน <span class=\"pkp_help_title\">การตรวจแก้ต้นฉบับ</span>"
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "ไฟล์ที่เคยอัปโหลดไว้ในขั้นตอนใดของการส่งบทความสามารถเพิ่มลงในรายการพิสูจน์อักษรได้ โดยเลือกช่องรวมด้านล่างแล้วคลิกค้นหา ระบบจะแสดงไฟล์ทั้งหมดที่มีให้เลือกเพื่อเพิ่มลงในรายการ"
+
+msgid "editor.publicIdentificationExistsForTheSameType"
+msgstr "รหัสสาธารณะ '{$publicIdentifier}' ถูกใช้กับรายการประเภทเดียวกันแล้ว โปรดใช้รหัสที่ไม่ซ้ำกันสำหรับรายการประเภทเดียวกันภายในวารสาร"
+
+msgid "editor.article.coverImage"
+msgstr "ภาพปก"
+
+msgid "editor.issues.datePublished.notPublished.description"
+msgstr "หากเว้นว่าง ระบบจะกำหนดวันที่โดยอัตโนมัติเมื่อเผยแพร่ฉบับวารสาร"
+
+msgid "editor.issues.datePublished.invalid"
+msgstr "วันที่เผยแพร่ไม่ถูกต้อง ต้องอยู่ในรูปแบบ YYYY-MM-DD"
+
+msgid "editor.issues.datePublished.requiredWhenPublished"
+msgstr "ต้องระบุวันที่เผยแพร่เมื่อเผยแพร่ฉบับวารสาร"
+
+msgid "editor.issues.issuePublished"
+msgstr "เผยแพร่ฉบับวารสารแล้ว"

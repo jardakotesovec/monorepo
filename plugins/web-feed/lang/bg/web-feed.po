@@ -1,0 +1,37 @@
+msgid ""
+msgstr ""
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.webfeed.displayName"
+msgstr "Плъгин за RSS емисия на броя"
+
+msgid "plugins.generic.webfeed.blockTitle"
+msgstr "Последни статии"
+
+msgid "plugins.generic.webfeed.settings.all"
+msgstr "Показва връзки към емисията на всички страници на списанието."
+
+msgid "plugins.generic.webfeed.settings.homepageAndIssues"
+msgstr ""
+"Показване на връзки към уеб емисии само на началната страница и на "
+"страниците на броя."
+
+msgid "plugins.generic.webfeed.settings.issue"
+msgstr "Показва връзки към емисията само на страниците на списанието."
+
+msgid "plugins.generic.webfeed.settings.currentIssue"
+msgstr "Показва съдържание от последния актуален брой на списанието."
+
+msgid "plugins.generic.webfeed.settings.recent"
+msgstr "Показва показва фиксиран брой от последно добавените елементи."
+
+msgid "plugins.generic.webfeed.settings.recentArticles"
+msgstr "Брой елементи за показване"
+
+msgid "plugins.generic.webfeed.settings.includeIdentifiers"
+msgstr ""
+"Включване на идентификатори (ISBN, ключови думи, категории и т.н.) в "
+"резюмето на емисията?"

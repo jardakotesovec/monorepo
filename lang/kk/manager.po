@@ -1,0 +1,5177 @@
+# Beibarys <beibarys_sultan@mail.ru>, 2022.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: kk_KZ\n"
+"Language-Team: Kazakh <http://translate.pkp.sfu.ca/projects/pkp-lib/manager/kk_KZ/>\n"
+"Last-Translator: Beibarys <beibarys_sultan@mail.ru>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2022-05-03 22:42+0000\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 3.9.1\n"
+
+msgid "manager.website.information"
+msgstr "Информация"
+
+msgid "manager.website.appearance"
+msgstr "Сыртқы түрі"
+
+msgid "manager.website.imageFileRequired"
+msgstr "Кескін файлы қажет. Файлды таңдағаныңызға және жүктеп салғаныңызға көз жеткізіңіз."
+
+msgid "manager.announcements"
+msgstr "Хабарландырулар"
+
+msgid "manager.announcements.confirmDelete"
+msgstr "\"{$title}\" хабарландыруды біржола жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "manager.announcements.create"
+msgstr "Жаңа хабарландыруды енгізу"
+
+msgid "manager.announcements.createTitle"
+msgstr "Енгізу"
+
+msgid "manager.announcements.dateExpire"
+msgstr "жарамды"
+
+msgid "manager.announcements.datePublish"
+msgstr "Жарияланған"
+
+msgid "manager.announcements.deleteAnnouncement"
+msgstr "Хабарландыруды өшіру"
+
+msgid "manager.announcements.edit"
+msgstr "Хабарландыруға өзгеріс енгізу"
+
+msgid "manager.announcements.editTitle"
+msgstr "Өзгеріс енгізу"
+
+msgid "manager.announcements.form.dateExpireDayIncompleteDate"
+msgstr "Тек жарамдылық мерзімінің күнін емес, жылды және/немесе айды таңдаңыз."
+
+msgid "manager.announcements.form.dateExpire"
+msgstr "Жарамды уақыты"
+
+msgid "manager.announcements.form.dateExpireInstructions"
+msgstr "Осы күнге дейін хабарландыру оқырмандарға көрсетіледі. Хабарландыруды шексіз жұмыс істейтінін қаласаңыз, өрісті бос қалдырыңыз."
+
+msgid "manager.announcements.form.dateExpireMonthIncompleteDate"
+msgstr "Тек жарамдылық мерзімі аяқталған айды емес, жылды және/немесе күнді таңдаңыз."
+
+msgid "manager.announcements.form.dateExpireValid"
+msgstr "Хабарландырудың мерзімі аяқталуы үшін белгілі бір күнді таңдаңыз."
+
+msgid "manager.announcements.form.dateExpireYearIncompleteDate"
+msgstr "Тек жарамдылық мерзімінің жылын емес, айды және/немесе күнді таңдаңыз."
+
+msgid "manager.announcements.form.description"
+msgstr "Хабарлама"
+
+msgid "manager.announcements.form.descriptionInstructions"
+msgstr "Хабарламаның толық мәтіні."
+
+msgid "manager.announcements.form.descriptionRequired"
+msgstr "Жарнаманың сипаттамасы қажет."
+
+msgid "manager.announcements.form.descriptionShortInstructions"
+msgstr "Жарнама тақырыбымен бірге пайда болатын қысқаша сипаттама."
+
+msgid "manager.announcements.form.descriptionShortRequired"
+msgstr "Жарнаманың қысқаша сипаттамасы қажет."
+
+msgid "manager.announcements.form.descriptionShort"
+msgstr "Қысқаша сипаттама"
+
+msgid "manager.announcements.form.saveAndCreateAnother"
+msgstr "Сақтау және басқасын енгізу"
+
+msgid "manager.announcements.form.titleRequired"
+msgstr "Хабарлама атауы міндетті түрде."
+
+msgid "manager.announcements.form.title"
+msgstr "тақырып"
+
+msgid "manager.announcements.form.typeId"
+msgstr "Түрі"
+
+msgid "manager.announcements.form.typeIdValid"
+msgstr "Хабарламаның дұрыс түрін таңдаңыз."
+
+msgid "manager.announcements.noneCreated"
+msgstr "Хабарламалар жасалмаған."
+
+msgid "manager.announcements.title"
+msgstr "Тақырып"
+
+msgid "manager.announcements.type"
+msgstr "Түрі"
+
+msgid "manager.announcementTypes"
+msgstr "Хабарлама түрлері"
+
+msgid "manager.announcementTypes.confirmDelete"
+msgstr "Назар аударыңыз! Осы түрдегі барлық хабарламалар да жойылады. Жалғастыруды және осы хабарлама түрін жоюды қалайсыз ба?"
+
+msgid "manager.announcementTypes.create"
+msgstr "Хабарлама түрін құру"
+
+msgid "manager.announcementTypes.createTitle"
+msgstr "Енгізу"
+
+msgid "manager.announcementTypes.edit"
+msgstr "Хабарлама түрін өңдеу"
+
+msgid "manager.announcementTypes.editTitle"
+msgstr "Өңдеу"
+
+msgid "manager.announcementTypes.form.saveAndCreateAnother"
+msgstr "Сақтау және басқасын енгізу"
+
+msgid "manager.announcementTypes.form.typeNameExists"
+msgstr "Бұл атаудағы хабарламаның түрі бұрыннан бар."
+
+msgid "manager.announcementTypes.form.typeName"
+msgstr "Атауы"
+
+msgid "manager.announcementTypes.form.typeNameRequired"
+msgstr "Хабарлама түрінің атауы міндетті түрде қажет."
+
+msgid "manager.announcementTypes.noneCreated"
+msgstr "Хабарламалардың түрлері енгізілмеді."
+
+msgid "manager.announcementTypes.typeName"
+msgstr "Хабарламалар түрлері"
+
+msgid "manager.dois.actions.deposit.all"
+msgstr "Барлығын қосымша орынға енгізіңіз"
+
+msgid "manager.dois.actions.deposit.label"
+msgstr "DOIды енгізу"
+
+msgid "manager.dois.actions.deposit.prompt"
+msgstr "Сіз {$count} элементтерге арналған DOI метадеректер жазбаларын {$registrationAgency} қызметіне жібергелі жатырсыз. Бұл жазбаларды сақтағыңыз келетініне сенімдісіз бе?"
+
+msgid "manager.dois.actions.markRegistered.label"
+msgstr "DOI-ді тіркелген деп белгілеңіз"
+
+msgid "manager.dois.actions.markRegistered.prompt"
+msgstr "Сіз {$count} элементтер үшін DOI метадеректер жазбаларын тіркелген деп белгілегіңіз келеді. Бұл жазбаларды тіркелген деп белгілеу керек пе?"
+
+msgid "manager.dois.actions.markUnregistered.label"
+msgstr ""
+
+msgid "manager.dois.actions.markUnregistered.prompt"
+msgstr ""
+
+msgid "manager.dois.actions.markStale.label"
+msgstr ""
+
+msgid "manager.dois.actions.markStale.prompt"
+msgstr ""
+
+msgid "manager.dois.actions.export.label"
+msgstr "DOIды экспорттау"
+
+msgid "manager.dois.actions.export.prompt"
+msgstr "Сіз {$registrationAgency} жүйесіндегі {$count} элементтер үшін DOI метадеректер жазбаларын экспорттамақсыз. Бұл жазбаларды экспорттағыңыз келетініне сенімдісіз бе?"
+
+msgid "manager.dois.actions.assign.label"
+msgstr "DOI тағайындаңыз"
+
+msgid "manager.dois.actions.assign.prompt"
+msgstr "Сіз {$count} элементтерге жаңа DOI тағайындайсыз, осылайша талаптарға сәйкес келетін кез келген элемент бұрын тағайындалмаған болса, DOI алады. Осы жазбаларға DOI тағайындағыңыз келетініне сенімдісіз бе?"
+
+msgid "manager.dois.actions.depositAll.label"
+msgstr "Барлық DOIды сақтаңыз"
+
+msgid "manager.dois.actions.depositAll.prompt"
+msgstr "Сіз {$registrationAgency} сайтында сақталатын барлық DOI метадеректер жазбаларын жоспарлағалы тұрсыз. Жауап алынған кезде әрбір элементтің жеке күйі жаңартылады. Осы элементтердің барлығын сақтауды шынымен қалайсыз ба?"
+
+msgid "manager.dois.actions.description"
+msgstr ""
+
+msgid "manager.dois.actions.bulkActions"
+msgstr ""
+
+msgid "manager.dois.depositStatus"
+msgstr "Сақтау мәртебесі"
+
+msgid "manager.dois.publicationStatus"
+msgstr "Жарияланым мәртебесі"
+
+msgid "manager.dois.registration.submittedDescription"
+msgstr "Бұл элементке арналған метадеректер {$registrationAgency} жіберілді."
+
+msgid "manager.dois.registration.manuallyMarkedRegistered"
+msgstr ""
+
+msgid "manager.dois.registration.notSubmittedDescription"
+msgstr "Бұл элементке арналған метадеректер {$registrationAgency} қызметіне жіберілмеді."
+
+msgid "manager.dois.registration.notPublishedDescription"
+msgstr "Бұл элемент жарияланбайынша сақтауға болмайды."
+
+msgid "manager.dois.registration.viewError"
+msgstr "Қатені көрсету"
+
+msgid "manager.dois.registration.viewError.title"
+msgstr "Тіркеу қатесі туралы хабарлама"
+
+msgid "manager.dois.registration.viewRecord"
+msgstr "Жазбаны көрсету"
+
+msgid "manager.dois.registration.viewRecord.title"
+msgstr "Сәтті тіркеу туралы хабарлама"
+
+msgid "manager.dois.update.success"
+msgstr "DOI сәтті жаңартылды"
+
+msgid "manager.dois.registration.depositDois"
+msgstr "DOIды сақтау"
+
+msgid "manager.dois.status.needsDoi"
+msgstr "DOI қажет"
+
+msgid "manager.dois.status.unregistered"
+msgstr "Тіркелмеген"
+
+msgid "manager.dois.status.submitted"
+msgstr "Жіберілді"
+
+msgid "manager.dois.status.registered"
+msgstr "Тіркелген"
+
+msgid "manager.dois.status.error"
+msgstr "Қате"
+
+msgid "manager.dois.status.error.filterTitle"
+msgstr ""
+
+msgid "manager.dois.status.stale"
+msgstr "Күшін жойды"
+
+msgid "manager.dois.filters.doiAssigned"
+msgstr ""
+
+msgid "manager.dois.status.needsDoi.description"
+msgstr ""
+
+msgid "manager.dois.filters.doiAssigned.description"
+msgstr ""
+
+msgid "manager.dois.status.unregistered.description"
+msgstr ""
+
+msgid "manager.dois.status.submitted.description"
+msgstr ""
+
+msgid "manager.dois.status.registered.description"
+msgstr ""
+
+msgid "manager.dois.status.error.description"
+msgstr ""
+
+msgid "manager.dois.status.stale.description"
+msgstr ""
+
+msgid "manager.dois.update.failedCreation"
+msgstr ""
+
+msgid "manager.dois.update.partialFailure"
+msgstr "Кейбір DOIды жаңалау мүмкін болмады."
+
+msgid "manager.dois.notification.exportSuccess"
+msgstr "Элементтер сәтті экспортталды"
+
+msgid "manager.dois.notification.markRegisteredSuccess"
+msgstr "Тіркелген элементтер ретінде сәтті белгіленді"
+
+msgid "manager.dois.notification.markUnregisteredSuccess"
+msgstr ""
+
+msgid "manager.dois.notification.markStaleSuccess"
+msgstr ""
+
+msgid "manager.dois.notification.assignDoisSuccess"
+msgstr "Элементтер жаңа DOI тағайындады"
+
+msgid "manager.dois.notification.depositQueuedSuccess"
+msgstr "Элементтер сәтті сақталды"
+
+msgid "manager.dois.help.statuses.title"
+msgstr ""
+
+msgid "manager.dois.settings.relocated"
+msgstr ""
+
+msgid "manager.dois.settings.prefixRequired"
+msgstr ""
+
+msgid "doi.exceptions.missingPrefix"
+msgstr ""
+
+msgid "manager.genres.alertDelete"
+msgstr "Бұл компонент жойылмас бұрын, соған байланысты жіберу файлдарын басқа компонентпен байланыстыру керек."
+
+msgid "manager.institutions.edit"
+msgstr ""
+
+msgid "manager.institutions.form.ror"
+msgstr ""
+
+msgid "manager.institutions.form.ror.description"
+msgstr ""
+
+msgid "manager.institutions.form.ipRanges"
+msgstr ""
+
+msgid "manager.institutions.form.ipRangesInstructions"
+msgstr ""
+
+msgid "manager.institutions.deleteInstitution"
+msgstr ""
+
+msgid "manager.institutions.confirmDelete"
+msgstr ""
+
+msgid "manager.institutions.invalidIPRange"
+msgstr ""
+
+msgid "manager.publication.submissionStage"
+msgstr "Жіберілуде"
+
+msgid "manager.publication.reviewStage"
+msgstr "Рецензенттеу"
+
+msgid "manager.publication.editorialStage"
+msgstr "Редакциялау"
+
+msgid "manager.publication.productionStage"
+msgstr "Жариялану"
+
+msgid "manager.publication.emails"
+msgstr "Электрондық хаттар"
+
+msgid "manager.publication.reviewerGuidance"
+msgstr "Рецензенттерге арналған нұсқаулық"
+
+msgid "manager.publication.reviewReminders.success"
+msgstr "Рецензенттерге арналған еске салғыш параметрлері жаңартылды."
+
+msgid "manager.dois.title"
+msgstr "DOI"
+
+msgid "manager.dois.registrationAgency.errorMessagePreamble"
+msgstr "{$registrationAgency} оның себебі туралы ақпаратпен келесі қатені қайтарды:"
+
+msgid "manager.emails.addEmail"
+msgstr "Үлгіні қосыңыз"
+
+msgid "manager.emails.createEmail"
+msgstr "Хат жасау"
+
+msgid "manager.emails.data"
+msgstr "Электрондық пошта үлгісі деректері"
+
+msgid "manager.emails.details"
+msgstr "Үлгі мәліметтері"
+
+msgid "manager.emails.disable"
+msgstr "Өшіру"
+
+msgid "manager.emails.disable.message"
+msgstr "Сіз бұл электрондық пошта үлгісін өшіргелі жатырсыз. Жүйеде осы үлгіні пайдаланатын процестер болса, олар енді оны пайдалана алмайды. Бұл әрекетті растағыңыз келе ме?"
+
+msgid "manager.emails.editTestExample"
+msgstr "Сынақ электрондық поштасын өңдеңіз"
+
+msgid "manager.emails.emailTemplate"
+msgstr "Хат үлгісі"
+
+msgid "manager.emails.emailTemplates"
+msgstr "Хат үлгілері"
+
+msgid "manager.emails.otherTemplates"
+msgstr "Басқа үлгілер"
+
+msgid "manager.emails.emailTemplate.contextRequired"
+msgstr "Электрондық пошта үлгісін қосқанда мәтінмән идентификаторын көрсету керек."
+
+msgid "manager.emails.enabled"
+msgstr "Осы электрондық пошта үлгісін қосыңыз"
+
+msgid "manager.emails.enable"
+msgstr "Қосу"
+
+msgid "manager.emails.enable.message"
+msgstr "Сіз осы электрондық пошта үлгісін қосқалы жатырсыз. Бұл әрекетті растағыңыз келе ме?"
+
+msgid "manager.emails.form.emailKeyRequired"
+msgstr "Электрондық пошта хабары үшін бос орындар немесе арнайы таңбаларды қамтымайтын бірегей электрондық поштаның кілті қажет."
+
+msgid "manager.emails.form.bodyRequired"
+msgstr "Электрондық поштаның негізгі мәтіні қажет."
+
+msgid "manager.emails.form.subjectRequired"
+msgstr "Электрондық поштаның тақырыбы міндетті түрде көрсетіледі."
+
+msgid "manager.emails"
+msgstr "Әзірленген Emailдар"
+
+msgid "manager.emails.resetAll"
+msgstr "Барлығын қалпына келтіру"
+
+msgid "manager.emails.resetAll.message"
+msgstr "Барлық үлгілерді қалпына келтірсеңіз, электрондық пошта үлгілеріне жасалған барлық өзгертулер жоғалады. Бұл әрекетті растағыңыз келе ме?"
+
+msgid "manager.emails.reset.message"
+msgstr "Бұл үлгіні қалпына келтірсеңіз, барлық хабар деректері әдепкі мәндерімен ауыстырылады, барлық өзгерістер жойылады. Бұл әрекетті растағыңыз келе ме?"
+
+msgid "manager.emails.resetToDefault"
+msgstr "Әдепкі қалпына қайта орнату"
+
+msgid "manager.emails.sentFrom"
+msgstr "Жіберуші"
+
+msgid "manager.emails.sentTo"
+msgstr "Қабылдаушы"
+
+msgid "manager.export.usersToCsv.label"
+msgstr "Excel/CSV файлына экспорттау"
+
+msgid "manager.export.usersToCsv.description"
+msgstr "Excel/CSV файлына экспорттау үшін пайдаланушыларды таңдаңыз."
+
+msgid "manager.filesBrowser"
+msgstr "Браузер файлдары"
+
+msgid "manager.files.confirmDelete"
+msgstr "Осы файлды немесе каталогты жою керек пе? Жоюға әрекеттенбес бұрын жойылатын каталог бос болуы керек екенін ескеріңіз."
+
+msgid "manager.files.createDir"
+msgstr "Каталог құру"
+
+msgid "manager.files.emptyDir"
+msgstr "Бұл каталогта файлдар жоқ."
+
+msgid "manager.files.indexOfDir"
+msgstr "Каталог мазмұны {$dir}"
+
+msgid "manager.files.parentDir"
+msgstr "Негізгі анықтамалық"
+
+msgid "manager.files.uploadedFiles"
+msgstr "Жүктелген файлдар"
+
+msgid "manager.files.uploadFile"
+msgstr "Файл жүктеу"
+
+msgid "manager.groups.confirmDelete"
+msgstr "Бұл топты шынымен жойғыңыз келе ме?"
+
+msgid "manager.groups.createTitle"
+msgstr "Атау жазыңыз"
+
+msgid "manager.groups.editTitle"
+msgstr "Атауын жазу"
+
+msgid "manager.groups.form.groupTitleRequired"
+msgstr "Топтың атауы міндетті."
+
+msgid "manager.groups.membership.addMember"
+msgstr "Топ мүшесін қосу"
+
+msgid "manager.groups.membership.confirmDelete"
+msgstr "Осы топ мүшелігін шынымен жойғыңыз келе ме?"
+
+msgid "manager.groups.membership"
+msgstr "Мүше"
+
+msgid "manager.groups.membership.noneCreated"
+msgstr "Бұл топта бірде-бір мүше жоқ."
+
+msgid "manager.groups.membership.noUsers"
+msgstr "Пайдаланушылар табылмады."
+
+msgid "manager.groups.title"
+msgstr "Атауы"
+
+msgid "manager.importExport"
+msgstr "Деректерді импорттау/экспорттау"
+
+msgid "manager.language.reloadLocalizedDefaultSettings"
+msgstr "Әдепкі мәндерді қайта жүктеп алыңыз"
+
+msgid "manager.languages.alternateLocaleInstructions"
+msgstr "Бұл жүйе кейбір маңызды ақпаратты бір уақытта бірнеше тілде енгізуге мүмкіндік береді. Бұл мүмкіндікті қосу үшін балама тілдерді таңдап, төмендегі опциялардың бірін таңдаңыз."
+
+msgid "manager.languages.supportedLocalesInstructions"
+msgstr "Әр бетте пайда болатын тілді таңдау мәзірі арқылы сайтта қолдау көрсетілетін барлық тілдерді таңдаңыз. Бұл мәзір бірнеше тіл таңдалған жағдайда ғана көрсетіледі."
+
+msgid "manager.payment.timestamp"
+msgstr "Күн /уақыты"
+
+msgid "manager.people.existingUserRequired"
+msgstr "Сіз бұрыннан бар пайдаланушыны енгізуіңіз керек."
+
+msgid "manager.people.confirmUnenroll"
+msgstr "Бұл пайдаланушыны тағайындаудан бас тарту керек пе?"
+
+msgid "manager.people.createUser"
+msgstr "Жаңа пайдаланушыны енгізу"
+
+msgid "manager.people.createUserGeneratePassword"
+msgstr "Кездейсоқ құпия сөзді енгізіңіз."
+
+msgid "manager.people.createUserSendNotify"
+msgstr "Пайдаланушыға пайдаланушы аты мен құпия сөзді қамтитын сәлемдесу электрондық поштасын жіберіңіз."
+
+msgid "manager.people.disable"
+msgstr "Өшіру"
+
+msgid "manager.people.doNotEnroll"
+msgstr "Ролсіз"
+
+msgid "manager.people.editProfile"
+msgstr "Профильді өңдеу"
+
+msgid "manager.people.editUser"
+msgstr "Қолданушыны өңдеу"
+
+msgid "manager.people.emailUsers.emailSelectedUsers"
+msgstr "Таңдалған пайдаланушыларға электрондық хаттар жіберу"
+
+msgid "manager.people.emailUsers.emailUsersEnrolledAs"
+msgstr "Рөлге тағайындалған пайдаланушыларға электрондық хаттарды жіберіңіз"
+
+msgid "manager.people.emailUsers"
+msgstr "Пайдаланушыларға электрондық хаттар жіберу"
+
+msgid "manager.people.emailUsers.selectLocale"
+msgstr "Тілді таңдаңыз"
+
+msgid "manager.people.emailUsers.selectUsers"
+msgstr "Аттарының жанындағы құсбелгіні қою арқылы электрондық поштаны жібергіңіз келетін пайдаланушыларды таңдаңыз"
+
+msgid "manager.people.enable"
+msgstr "Қосу"
+
+msgid "manager.people.enroll"
+msgstr "Пайдаланушыны тағайындаңыз"
+
+msgid "manager.people.enrollment"
+msgstr "Мақсат"
+
+msgid "manager.people.enrollSelected"
+msgstr "Таңдалған пайдаланушыларды тағайындаңыз"
+
+msgid "manager.people.enrollSyncRole"
+msgstr "Рөлді синхрондау"
+
+msgid "manager.people.enrollSync"
+msgstr "белгілеуді синхрондау"
+
+msgid "manager.people.enrollUserAsDescription"
+msgstr "Пайдаланушыларды кез келген уақытта кез келген рөлге тағайындауға немесе кез келген рөлге тағайындаудан шығаруға болады."
+
+msgid "manager.people.enrollUserAs"
+msgstr "Рөлге тағайындау"
+
+msgid "manager.people.invalidUser"
+msgstr "Кешіріңіз, бұл пайдаланушы жоқ."
+
+msgid "manager.people.mergeUser"
+msgstr "Біріктіру"
+
+msgid "manager.people.mergeUsers.confirm"
+msgstr "Таңдалған {$oldAccountCount} есептік жазбаларын \"{$newUsername}\" пайдаланушы аты бар тіркелгіге біріктіргіңіз келетініне сенімдісіз бе? Таңдалған {$oldAccountCount} есептік жазбалары енді болмайды. Бұл әрекетті қайтара алмайсыз."
+
+msgid "manager.people.mergeUsers"
+msgstr "Қолданушыларды біріктіру"
+
+msgid "manager.people.mustChooseRole"
+msgstr "«Пайдаланушыны тағайындау» түймесін баспас бұрын беттің жоғарғы жағындағы рөлді таңдаңыз."
+
+msgid "manager.people.mustProvideName"
+msgstr "Алдымен пайдаланушының тегін енгізіңіз."
+
+msgid "manager.people.noMatchingUsers"
+msgstr "Сәйкес келетін пайдаланушылар жоқ."
+
+msgid "manager.people.noneEnrolled"
+msgstr "Ешқандай тағайындалған пайдаланушы жоқ."
+
+msgid "manager.people"
+msgstr "Адамдар"
+
+msgid "manager.people.remove"
+msgstr "Өшіру"
+
+msgid "manager.people.saveAndCreateAnotherUser"
+msgstr "Сақтау және басқасын жасау"
+
+msgid "manager.people.signedInAs"
+msgstr "Сіз қазір {$username} ретінде жүйеге кірдіңіз"
+
+msgid "manager.people.signInAs"
+msgstr "ретінде кіру"
+
+msgid "manager.people.signInAsUser"
+msgstr "Қолданушы ретінде жүйеге кіріңіз"
+
+msgid "manager.people.syncUsers"
+msgstr "Қолданушы тағайындауларын синхрондау"
+
+msgid "manager.people.unenroll"
+msgstr "Белгілеуді алып тастау"
+
+msgid "manager.people.userCreatedSuccessfully"
+msgstr "Пайдаланушы сәтті құрылды."
+
+msgid "manager.people.userMustChangePassword"
+msgstr "Пайдаланушыдан келесі рет кірген кезде құпия сөзін өзгертуді талап етіңіз."
+
+msgid "manager.plugins.action"
+msgstr "Әрекет:"
+
+msgid "manager.plugins.disable"
+msgstr "Өшіру"
+
+msgid "manager.plugins.enable"
+msgstr "Қосу"
+
+msgid "manager.plugins.pluginManagement"
+msgstr "Модульдерді басқару"
+
+msgid "manager.plugins.sitePlugin"
+msgstr "Бұл модуль сайттың барлығына қолданылады. Бұл модульді тек сайт әкімшісі басқара алады."
+
+msgid "manager.plugins"
+msgstr "Жүйелік модульдер"
+
+msgid "manager.readingTools"
+msgstr "Оқырман құралдары"
+
+msgid "manager.userSearch.searchByName"
+msgstr "Пайдаланушыны аты бойынша іздеңіз"
+
+msgid "manager.representative.inUse"
+msgstr "Сіз бұл өкілді жоя алмайсыз, өйткені олар осы мазмұн үшін бір немесе бірнеше жарияланым форматындағы метадеректерді жылжыту үшін тағайындалған."
+
+msgid "manager.reviewerSearch.change"
+msgstr "Өзгерту"
+
+msgid "manager.reviewerSearch.searchByName"
+msgstr "Рецензентті аты бойынша іздеу"
+
+msgid "manager.reviewerSearch.searchByName.short"
+msgstr "Аты бойынша іздеу"
+
+msgid "manager.reviewerSearch.interests"
+msgstr "Рецензенттің қызығушылығы"
+
+msgid "manager.reviewerSearch.form.instructions"
+msgstr "Іздегіңіз келетін терминдердің максималды мәнін орнату үшін төмендегі форманы пайдаланыңыз. Бұл пішін осы өрістер үшін есептелген орташа мәндермен алдын ала толтырылған."
+
+msgid "manager.roles"
+msgstr "Ролдері"
+
+msgid "manager.setup.statistics"
+msgstr ""
+
+msgid "manager.settings.statistics.geoUsageStats"
+msgstr ""
+
+msgid "manager.settings.statistics.geoUsageStats.description"
+msgstr ""
+
+msgid "manager.settings.statistics.geoUsageStats.disabled"
+msgstr ""
+
+msgid "manager.settings.statistics.geoUsageStats.countryLevel"
+msgstr ""
+
+msgid "manager.settings.statistics.geoUsageStats.regionLevel"
+msgstr ""
+
+msgid "manager.settings.statistics.geoUsageStats.cityLevel"
+msgstr ""
+
+msgid "manager.settings.statistics.institutionUsageStats"
+msgstr ""
+
+msgid "manager.settings.statistics.institutionUsageStats.description"
+msgstr ""
+
+msgid "manager.settings.statistics.institutionUsageStats.enable"
+msgstr ""
+
+msgid "manager.settings.statistics.publicSushiApi"
+msgstr ""
+
+msgid "manager.settings.statistics.publicSushiApi.description"
+msgstr ""
+
+msgid "manager.settings.statistics.publicSushiApi.public"
+msgstr ""
+
+msgid "manager.statistics.reports"
+msgstr "Есептер"
+
+msgid "manager.statistics.reports.description"
+msgstr "Жүйе берілген уақыт кезеңінде сайт пен материалдарды пайдалануға қатысты мәліметтерді қадағалауға көмектесетін есептерді жасайды. Есептер CSV форматында жасалады, ол электрондық кестені қарауды талап етеді."
+
+msgid "manager.statistics.reports.month.label"
+msgstr "ЖЖЖЖММ форматын пайдаланыңыз."
+
+msgid "manager.statistics.reports.day.label"
+msgstr "ЖЖЖЖММ форматын пайдаланыңыз."
+
+msgid "manager.affiliationAndSupport"
+msgstr "Демеушілік"
+
+msgid "manager.setup.dois"
+msgstr "DOI"
+
+msgid "manager.setup.dois.setup"
+msgstr "Параметр"
+
+msgid "manager.setup.dois.registration"
+msgstr "Тіркеу"
+
+msgid "doi.manager.setup.automaticDeposit"
+msgstr "Автоматты сақтау"
+
+msgid "doi.manager.setup.automaticDeposit.enable"
+msgstr "Автоматты сақталу параметрін қосу"
+
+msgid "doi.manager.setup.automaticDeposit.description"
+msgstr "DOI конфигурацияланған тіркеу агенттігіне автоматты түрде сақталуы керек пе."
+
+msgid "doi.manager.settings.doiPrefix.description"
+msgstr "Мұны <a href=\"https://www.crossref.org\" target=\"_new\">Crossref</a> немесе <a href=\"https://datacite.org\" target=\"new\">DataCite</a> сияқты DOI тіркеу агенттігі тағайындайды. Мысалы: 10.xxxx"
+
+msgid "doi.manager.settings.doiCreationTime.label"
+msgstr "Автоматты DOI құру"
+
+msgid "doi.manager.settings.doiCreationTime.description"
+msgstr "Жариялау процесінің қай кезеңінде DOI құрылуы керек?"
+
+msgid "doi.manager.settings.doiCreationTime.publication"
+msgstr "Жариялау кезінде"
+
+msgid "doi.manager.settings.doiCreationTime.never"
+msgstr "Ешқашан"
+
+msgid "manager.setup.doiPrefix"
+msgstr "DOI префиксі"
+
+msgid "doi.manager.settings.doiObjects"
+msgstr "DOI бар элементтер"
+
+msgid "doi.manager.settings.doiPrefix.required"
+msgstr ""
+
+msgid "doi.manager.settings.doiSuffix"
+msgstr "DOI суффиксі"
+
+msgid "doi.manager.settings.doiSuffix.pattern"
+msgstr ""
+
+msgid "doi.manager.settings.doiSuffix.custom"
+msgstr ""
+
+msgid "doi.manager.settings.enabledDoiTypes.error"
+msgstr ""
+
+msgid "doi.manager.settings.doiSuffix.description"
+msgstr "DOI кез келген форманы қабылдай алады, бірақ бірдей DOI префиксі тағайындалған барлық жарияланған нысандар арасында бірегей болуы керек:"
+
+msgid "doi.manager.settings.doiSuffixDefault"
+msgstr "Әдепкі шаблонды пайдаланыңыз."
+
+msgid "doi.manager.settings.doiSuffixManual"
+msgstr ""
+
+msgid "doi.manager.settings.doiSuffixUserDefined"
+msgstr ""
+
+msgid "doi.manager.settings.registrationAgency.noPluginsEnabled.label"
+msgstr "Тіркеу агенттіктері қамтылмаған"
+
+msgid "doi.manager.settings.registrationAgency.noPluginsEnabled.description"
+msgstr "DOI автоматты түрде жасалуы және тіркеу агенттігіне сақталуы мүмкін. Бұл мүмкіндікті пайдалану үшін сәйкес тіркеу агенттігінен плагинді тауып, орнатыңыз."
+
+msgid "doi.manager.settings.doiVersioning"
+msgstr ""
+
+msgid "doi.authorization.enabledRequired"
+msgstr ""
+
+msgid "doi.manager.versions.countStatement"
+msgstr ""
+
+msgid "doi.manager.versions.view"
+msgstr ""
+
+msgid "doi.manager.versions.modalTitle"
+msgstr ""
+
+msgid "doi.editor.doiSuffixInvalidCharacters"
+msgstr ""
+
+msgid "manager.setup.publishing"
+msgstr "Журнал жарияланымы туралы ақпарат"
+
+msgid "manager.setup.publishingDescription"
+msgstr "Бұл ақпарат үшінші тарап мұрағаттау жүйелеріне берілген метадеректерге қосылуы мүмкін."
+
+msgid "manager.setup.additionalContent"
+msgstr "Қосымша контент"
+
+msgid "manager.setup.additionalContent.description"
+msgstr "Мұнда енгізілген кез келген нәрсе негізгі бетте пайда болады."
+
+msgid "manager.setup.advanced"
+msgstr "Кеңейтілген"
+
+msgid "manager.setup.copyrightNotice"
+msgstr "Авторлық құқықты беру шарттары"
+
+msgid "manager.setup.copyrightNotice.description"
+msgstr "Материалды жіберген кезде авторлардан келесі авторлық құқықты беру шарттарын қабылдауды талап етіңіз."
+
+msgid "manager.setup.authorGuidelines"
+msgstr "Авторларға арналған нұсқаулық"
+
+msgid "manager.setup.authorGuidelines.description"
+msgstr "Ұсынылатын форматтыі тәжірибелері, соның ішінде мәтіндік және библиографиялық дәйексөздерге арналған пішімдеу стандарттары, сонымен қатар жіберілімде жиі кездесетін дәйексөзді форматтау мысалдары."
+
+msgid "manager.setup.disableSubmissions"
+msgstr "Материалды жіберу мүмкіндігін өшіру"
+
+msgid "manager.setup.checklist"
+msgstr "Бақылау тізімі"
+
+msgid "manager.setup.competingInterests"
+msgstr "Мүдделер қақтығысы"
+
+msgid "manager.setup.errorDeletingItem"
+msgstr "Бұл нысанды жою кезінде қате орын болды."
+
+msgid "manager.setup.favicon"
+msgstr "Favicon"
+
+msgid "manager.setup.homepageImage"
+msgstr "Негізгі беттегі сурет"
+
+msgid "manager.setup.homepageImage.description"
+msgstr "Негізгі бетте көрсету үшін суретті жүктеңіз."
+
+msgid "manager.setup.homepageImageInvalid"
+msgstr "Негізгі бет немесе жүктеп алу үшін жарамсыз сурет форматы орындалмады. Рұқсат етілген форматтар: .gif, .jpg немесе .png."
+
+msgid "manager.setup.homeTitleImageInvalid"
+msgstr "Негізгі бет тақырыбының кескін форматы жарамсыз немесе жүктелмеді. Рұқсат етілген форматтар: .gif, .jpg немесе .png."
+
+msgid "manager.setup.information.descriptionTitle"
+msgstr "Сипаттамалар"
+
+msgid "manager.setup.layout.sidebar"
+msgstr "Бүйіріндегі панель"
+
+msgid "manager.setup.layout.sidebar.invalidBlock"
+msgstr "{$name} блогын табу мүмкін емес. Модульдің орнатылғанын және қосылғанын тексеріңіз."
+
+msgid "manager.setup.loggingAndAuditing"
+msgstr "Журналды тіркеу және тексеру"
+
+msgid "manager.setup.logo"
+msgstr "Логотип"
+
+msgid "manager.setup.noTemporaryFile"
+msgstr "Серверге жүктеп салған файлды табу мүмкін емес. Қайта жүктеп алып көріңіз."
+
+msgid "manager.setup.notifications"
+msgstr "Авторға жіберу туралы хабарлама"
+
+msgid "manager.setup.notifications.copySpecifiedAddress"
+msgstr "Осы электрондық мекенжайға көшірмені жіберіңіз"
+
+msgid "manager.setup.notifyAllAuthors"
+msgstr "Барлық авторларға хабарлау"
+
+msgid "manager.setup.notifyAllAuthors.description"
+msgstr "Редакциялық шешім шыққан кезде электрондық пошта хабарламасын кім алуы керек?"
+
+msgid "manager.setup.notifyAllAuthors.allAuthors"
+msgstr "Барлық авторларға электрондық пошта арқылы хабарлама жіберіңіз."
+
+#, fuzzy
+msgid "manager.setup.notifyAllAuthors.assignedAuthors"
+msgstr "Жұмыс үрдісіне тағайындалған авторларға ғана электрондық поштамен хат жіберіңіз. Әдетте, бұл жіберуші автор."
+
+msgid "manager.setup.submissionsNotifications"
+msgstr "Хабарландырулар"
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact"
+msgstr "Негізгі контактіге хабарлау"
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.enabled"
+msgstr "Иә, көшірмесін {$email} поштасына жіберіңіз"
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.disabled"
+msgstr "Жоқ"
+
+msgid "manager.setup.notifications.copySubmissionAckAddress"
+msgstr "Кез келген адамға хабарлау"
+
+msgid "manager.setup.notifications.copySubmissionAckAddress.description"
+msgstr "Материалды жіберуді растау хатының көшірмесі осы өрісте енгізілген электрондық пошта мекенжайларының кез келгеніне жіберіледі. Әртүрлі электрондық пошта мекенжайларды үтірмен бөліңіз. Мысалы: one@example.com, Two@example.com"
+
+msgid "manager.setup.notifications.copySubmissionAckAddress.invalid"
+msgstr "Осы электрондық пошта мекенжайларының біреуі немесе бірнешеуі жарамсыз."
+
+msgid "manager.setup.notifications.description"
+msgstr "Авторларға олардың жіберілгенін растайтын электрондық пошта автоматты түрде жіберіледі. Осы электрондық поштаның көшірмелерін келесі мекенжайларға жіберуге болады:"
+
+msgid "manager.setup.notifyUsers"
+msgstr "Хабардар етіңіз"
+
+msgid "manager.setup.notifyUsers.description"
+msgstr "Электрондық пошта хабарландыруыңызды алатын пайдаланушыларды таңдаңыз."
+
+msgid "manager.setup.notifyUsers.copyDetails"
+msgstr "Осы электрондық поштаның көшірмесін менің {$email} поштама жіберіңіз."
+
+msgid "manager.setup.notifyUsers.send"
+msgstr "Хат жіберу"
+
+msgid "manager.setup.notifyUsers.confirm"
+msgstr "Сіз {$total} пайдаланушыға электрондық хат жібергелі жатырсыз. Осы электрондық хатты шынымен жібергіңіз келе ме?"
+
+msgid "manager.setup.notifyUsers.sending"
+msgstr "Біз хат жібереміз. Жіберу аяқталмайынша басқа беттерге ауыспаңыз."
+
+msgid "manager.setup.notifyUsers.sent"
+msgstr "Электрондық хат электрондық пошта арқылы барлық алушыларға сәтті жіберілді."
+
+msgid "manager.setup.notifyUsers.sendAnother"
+msgstr "Басқа электрондық хатты жіберіңіз"
+
+msgid "manager.setup.openAccessPolicy"
+msgstr "Ашық жүйе ережелері"
+
+msgid "manager.setup.openAccessPolicy.description"
+msgstr "Егер журнал оқырмандарға барлық жарияланған мазмұнға бірден тегін қол жеткізуді қамтамасыз етсе, сіз Ашық қолжетімділік саясатының сипаттамасын енгізе аласыз."
+
+msgid "manager.setup.pageHeaderLogoImageInvalid"
+msgstr "Бет тақырыбына арналған логотип кескінінің форматы жарамсыз немесе жүктелмеді. Рұқсат етілген форматтар: .gif, .jpg немесе .png."
+
+msgid "manager.setup.pageFooter"
+msgstr "Беттің төменгі колонтитулы"
+
+msgid "manager.setup.pageFooter.description"
+msgstr "Сайтыңыздың төменгі жағында пайда болғыңыз келетін кескіндерді, мәтінді немесе HTML кодын енгізіңіз."
+
+msgid "manager.setup.peerReview.description"
+msgstr "Оқырмандар мен авторлар үшін журналдың рецензия саясатын және шолу процесін сипаттаңыз. Бұл сипаттама әдетте материалды қарап шығатын рецензенттер санын, рецензенттерден материалды бағалауды сұрайтын критерийлерді, шолулардың болжалды уақытын және рецензенттерді қалай таңдауды қамтиды."
+
+msgid "manager.setup.principalContact"
+msgstr "Байланыстағы тұлға (жалпы сұрақтар)"
+
+msgid "manager.setup.principalContactDescription"
+msgstr "Байланыстағы тұлғаның мәліметтерін енгізіңіз, әдетте бас редактор, басқарушы редактор немесе әкімшілік қызметкер. Бұл деректер сайтта жалпыға қолжетімді түрде көрсетілуі мүмкін."
+
+msgid "manager.setup.privacyStatement"
+msgstr "Құпиялылық мәлімдемесі"
+
+msgid "manager.setup.dateTime"
+msgstr "Күні және уақыты"
+
+msgid "manager.setup.dateTime.descriptionTitle"
+msgstr "Күн және уақыт форматтары"
+
+msgid "manager.setup.dateTime.description"
+msgstr "Қалаған күн мен уақыт форматын таңдаңыз. Пайдаланушы форматын арнайы <a href='http://php.net/manual/en/datetime.format.php#refsect1-datetime.format-parameters'>формат таңбаларын</a> пайдаланып енгізуге болады."
+
+msgid "manager.setup.dateTime.longDate"
+msgstr "Күні"
+
+msgid "manager.setup.dateTime.shortDate"
+msgstr "Күн (қысқа)"
+
+msgid "manager.setup.dateTime.time"
+msgstr "Уақыт"
+
+msgid "manager.setup.dateTime.longDateTime"
+msgstr "Күні мен уақыты"
+
+msgid "manager.setup.dateTime.shortDateTime"
+msgstr "Күні мен уақыты (қысқаша)"
+
+msgid "manager.setup.dateTime.custom"
+msgstr "Пайдаланушы форматы"
+
+msgid "manager.setup.privacyStatement.description"
+msgstr "Бұл мәлімдеме пайдаланушыны тіркеу, авторларға жіберу кезінде және жалпыға ортақ \"Құпиялылық\" бетінде пайда болады. Кейбір елдерде сізден заң бойынша осы \"Құпиялылық\" мәлімдемесінде пайдаланушы деректерін қалай өңдейтініңізді ашу қажет."
+
+msgid "manager.setup.reviewOptions.defaultReviewResponseTime"
+msgstr "Рецензия беруге келісім мерзімі"
+
+msgid "manager.setup.reviewOptions.defaultReviewCompletionTime"
+msgstr "Рецензия берудің аяқталу күні"
+
+msgid "manager.setup.reviewOptions.numWeeksPerResponse"
+msgstr "Рецензияны жазуға жауап ретінде келісу немесе бас тарту апталары."
+
+msgid "manager.setup.reviewOptions.neverSendReminder"
+msgstr "Ешқашан еске түсірмеу"
+
+msgid "manager.setup.reviewOptions.noteOnModification"
+msgstr "Әдепкі мәндерді редакциялау процесінде әрбір шолу үшін өзгертуге болады."
+
+msgid "manager.setup.reviewOptions.reminders.response"
+msgstr "Келісім туралы ескерту"
+
+msgid "manager.setup.reviewOptions.reminders.response.description"
+msgstr "Рецензент сұрауға жауап беру мерзімі өткеннен кейінгі келесі күндер ішінде тексеру сұрауына жауап бермесе, еске салғышты жіберіңіз."
+
+msgid "manager.setup.reviewOptions.reminders.submit"
+msgstr "Рецензия беру туралы еске салу"
+
+msgid "manager.setup.reviewOptions.reminders.submit.description"
+msgstr "Тексеру мерзімі өткеннен кейінгі келесі күндер ішінде рецензент ұсыныс жібермеген болса, еске салу керек."
+
+msgid "manager.setup.reviewOptions.reviewMode"
+msgstr "Әдепкі рецензиялау режимі"
+
+msgid "manager.setup.reviewOptions.showAnonymousReviewLink"
+msgstr "Жүктеп салу кезінде <button type=\"button\">барлық файлдардың анонимді болуын қалай қамтамасыз етуге болады</button> сілтемесін көрсету"
+
+msgid "manager.setup.sponsors.note"
+msgstr "Ереженің сипаттамасы және демеушілермен қарым-қатынасы"
+
+msgid "manager.setup.sponsors.description"
+msgstr "Мысалдар: ғалымдар қоғамдары, жоғары оқу орындарының бөлімдері, бірлестіктер, т.б. Демеушілер сайттағы қоғамдық доменде көрсетіледі."
+
+msgid "manager.setup.styleSheetDescription"
+msgstr "Тәжірибелі веб-әзірлеушілер сайттың көрінісі мен сезімін одан әрі өзгерту үшін CSS файлын жүктей алады."
+
+msgid "manager.setup.technicalSupportContact"
+msgstr "Байланыс тұлғасы (техникалық қолдау)"
+
+msgid "manager.setup.technicalSupportContactDescription"
+msgstr "Редакторларға, авторларға және рецензенттерге материалды жіберу, өңдеу, қарау немесе жариялау кезінде туындауы мүмкін кез келген мәселелер бойынша көмектесе алатын байланыс тұлғасы."
+
+msgid "manager.setup.theme"
+msgstr "Тақырып"
+
+msgid "manager.setup.institutions"
+msgstr ""
+
+msgid "manager.setup.theme.description"
+msgstr "Жаңа тақырыптарды осы беттің жоғарғы жағындағы «Модульдер» қойындысынан орнатуға болады."
+
+msgid "manager.setup.theme.notFound"
+msgstr "Сіз таңдаған тақырып орнатылмаған немесе қосылмаған."
+
+msgid "manager.setup.workflow.beginSubmissionHelp.description"
+msgstr ""
+
+msgid "manager.setup.workflow.uploadFilesHelp.description"
+msgstr ""
+
+msgid "manager.setup.workflow.contributorsHelp.description"
+msgstr ""
+
+msgid "manager.setup.workflow.detailsHelp.description"
+msgstr ""
+
+msgid "manager.setup.workflow.forTheEditorsHelp.description"
+msgstr ""
+
+msgid "manager.setup.workflow.reviewHelp.description"
+msgstr ""
+
+msgid "manager.setup.workflow.guidance"
+msgstr ""
+
+msgid "manager.setup.submissionPreparationChecklist"
+msgstr "Контрольный список подготовки материала к отправке"
+
+#, fuzzy
+msgid "manager.setup.submissionPreparationChecklistDescription"
+msgstr "При отправке в журнал авторам будет предложено проверить соответствие материала всем пунктам «Контрольного списка подготовки материала к отправке» и отметить их как выполненные, прежде чем они отправят материал. Этот контрольный список также отображается в «Руководстве для авторов» на странице «О журнале». Список можно отредактировать ниже, но все пункты этого списка должны быть отмечены, прежде чем авторы смогут продолжить отправку материала."
+
+#, fuzzy
+msgid "manager.sections.form.deactivateSection"
+msgstr "Бұл бөлімді өшіріп, оған жаңа материалдарды жіберуге тыйым салыңыз."
+
+msgid "manager.sections.confirmDeactivateSection"
+msgstr "Осы бөлімді өшіргіңіз келетініне сенімдісіз бе?"
+
+msgid "manager.sections.confirmActivateSection"
+msgstr "Осы бөлімді қосқыңыз келетініне сенімдісіз бе?"
+
+msgid "manager.sections.form.assignEditors"
+msgstr ""
+
+msgid "manager.sections.form.assignEditors.description"
+msgstr ""
+
+msgid "manager.sections.form.assignEditorAs"
+msgstr ""
+
+msgid "manager.categories.form.assignEditors.description"
+msgstr ""
+
+msgid "manager.siteAccessOptions.siteAccessOptions"
+msgstr "Сайтқа кіру параметрлері"
+
+msgid "manager.statistics.statistics.count.value"
+msgstr "{$count} ({$percentage}%)"
+
+msgid "manager.statistics.statistics.totalNewValue"
+msgstr "{$numTotal} ({$numNew} жаңа)"
+
+msgid "manager.statistics.statistics.registeredUsers"
+msgstr "Тіркелген пайдаланушылар"
+
+msgid "manager.users"
+msgstr "Пайдаланушылар"
+
+msgid "plugins.categories.metadata"
+msgstr "Метадеректер модульдері"
+
+msgid "plugins.categories.metadata.description"
+msgstr "Метадеректер модульдері қосымша метадеректер стандарттарын жүзеге асырады."
+
+msgid "plugins.categories.auth"
+msgstr "Авторизация модульдері"
+
+msgid "plugins.categories.blocks"
+msgstr "Блок модульдері"
+
+msgid "plugins.categories.blocks.description"
+msgstr "Блок модульдері әртүрлі бүйірлік тақта құралдары сияқты қосылатын UI құрамдастары болып табылады."
+
+msgid "plugins.categories.gateways.description"
+msgstr "Шлюз модульдері сыртқы жүйелерге нақты уақыттағы деректерді береді."
+
+msgid "plugins.categories.gateways"
+msgstr "Шлюз модульдері"
+
+msgid "plugins.categories.generic"
+msgstr "Жалпы мақсаттағы модульдер"
+
+msgid "plugins.categories.importexport.description"
+msgstr "Импорттау/Экспорттау модульдерін басқа жүйелермен мазмұнды алмасу үшін пайдалануға болады."
+
+msgid "plugins.categories.importexport"
+msgstr "Импорт/экспорт модульдері"
+
+msgid "plugins.categories.paymethod.description"
+msgstr "Төлем әдісінің модульдері әртүрлі онлайн төлемдерді өңдеу әдістеріне қолдауды жүзеге асырады."
+
+msgid "plugins.categories.paymethod"
+msgstr "Төлем модульдері"
+
+msgid "plugins.categories.reports.description"
+msgstr "Есеп модульдері есептердің әртүрлі түрлерін жүзеге асыру және деректерді шығару үшін пайдаланылады."
+
+msgid "plugins.categories.reports"
+msgstr "Есеп модульдері"
+
+msgid "plugins.categories.themes.description"
+msgstr "Тақырыптық модульдерді жүйенің сыртқы түрін өзгерту үшін пайдалануға болады."
+
+msgid "plugins.categories.themes"
+msgstr "Тақырыптық модульдер"
+
+msgid "plugins.categories.oaiMetadataFormats"
+msgstr "OAI метадеректерін форматтау модульдері"
+
+msgid "plugins.categories.oaiMetadataFormats.description"
+msgstr "Бұл форматтың модулі OAI коммуникациялары үшін метадеректерді түрлендіреді."
+
+msgid "plugins.categories.pubIds"
+msgstr "Ашық идентификатор модульдері"
+
+msgid "plugins.categories.pubIds.description"
+msgstr "Бұл модульдер жалпыға ортақ идентификаторды қолдауды жүзеге асырады."
+
+msgid "manager.plugins.copyError"
+msgstr "Модульді көшіру сәтсіз аяқталды. Бұл рұқсат мәселесіне байланысты болуы мүмкін. Веб-сервердің «plugins» каталогына (ішкі каталогтарды қоса) жаза алатынына көз жеткізіңіз, бірақ содан кейін тиісті рұқсаттармен каталогты қорғауды ұмытпаңыз."
+
+msgid "manager.plugins.delete"
+msgstr "Модульді өшіру"
+
+msgid "manager.plugins.installConfirm"
+msgstr "Бұл модульді орнатқыңыз келетініне сенімдісіз бе?"
+
+msgid "manager.plugins.upgradeConfirm"
+msgstr "Осы модульді жаңартқыңыз келетініне сенімдісіз бе?"
+
+msgid "grid.action.installPlugin"
+msgstr "Бұл модульді орнатыңыз немесе жаңартыңыз"
+
+msgid "manager.plugins.deleteConfirm"
+msgstr "Бұл модульді жүйеден шынымен жойғыңыз келе ме?"
+
+msgid "manager.plugins.deleteDescription"
+msgstr "«Жою» түймесін басу арқылы модульді сервердің файлдық жүйесінен жояды."
+
+msgid "manager.plugins.deleteError"
+msgstr "'{$pluginName}' плагинін файлдық жүйеден жою мүмкін емес. Бұл рұқсат мәселесіне байланысты болуы мүмкін. Веб-сервердің «plugins» каталогына (ішкі каталогтарды қоса) жаза алатынына көз жеткізіңіз, бірақ содан кейін тиісті рұқсаттармен каталогты қорғауды ұмытпаңыз."
+
+msgid "manager.plugins.deleteSuccess"
+msgstr "\"{$pluginName}\" плагині сәтті жойылды"
+
+msgid "manager.plugins.description"
+msgstr "Бұл бет менеджерге ағымдағы орнатылған модульдерді көруге және мүмкін конфигурациялауға мүмкіндік береді. Модульдер функцияларына қарай жіктеледі. Санаттардың тізімі төменде берілген; белгілі бір санатты басу арқылы сіз осы санаттағы модульдердің ағымдағы жинағын көресіз."
+
+msgid "manager.plugins.doesNotExist"
+msgstr "\"{$pluginName}\" плагині жоқ"
+
+msgid "manager.plugins.fileSelectError"
+msgstr "Алдымен файлды таңдаңыз"
+
+msgid "manager.plugins.upload"
+msgstr "Жаңа модульді жүктеңіз"
+
+msgid "manager.plugins.uploadDescription"
+msgstr "Бұл форма жаңа модульді жүктеп салуға және орнатуға мүмкіндік береді. Модуль файлының .tar.gz пішімінде қысылғанына көз жеткізіңіз."
+
+msgid "manager.plugins.uploadFailed"
+msgstr "Жүктеп салынатын файл таңдалғанына көз жеткізіңіз."
+
+msgid "manager.plugins.installed"
+msgstr "Орнатылған модульдер"
+
+msgid "manager.plugins.pluginGallery"
+msgstr "Модуль галереясы"
+
+msgid "manager.plugins.pluginGallery.overview"
+msgstr "Жалпы шолу"
+
+msgid "manager.plugins.pluginGallery.installation"
+msgstr "Орнату"
+
+msgid "manager.plugins.pluginGallery.latestCompatible"
+msgstr "Ең соңғы үйлесімді шығарылым"
+
+msgid "manager.plugins.pluginGallery.certifications.official"
+msgstr "Ресми"
+
+msgid "manager.plugins.pluginGallery.certifications.official.description"
+msgstr "Бұл модульді «Public Knowledge Project» жобасының тобы әзірлейді және жүргізеді."
+
+msgid "manager.plugins.pluginGallery.certifications.reviewed"
+msgstr "рецензияланған"
+
+msgid "manager.plugins.pluginGallery.certifications.reviewed.description"
+msgstr "Бұл модульді «Public Knowledge Project» жобасының тобы қарады және бекітті."
+
+msgid "manager.plugins.pluginGallery.certifications.partner"
+msgstr "Серіктестік"
+
+msgid "manager.plugins.pluginGallery.certifications.partner.description"
+msgstr "Бұл модульді біздің серіктестеріміздің бірі қамтамасыз етеді."
+
+msgid "manager.plugins.pluginGallery.maintainer"
+msgstr "Әзірлеуші"
+
+msgid "manager.plugins.pluginGallery.version"
+msgstr "{$version} нұсқасы {$date} күні шықты"
+
+msgid "manager.plugins.pluginGallery.homepage"
+msgstr "Негізгі бет"
+
+msgid "manager.plugins.pluginGallery.summary"
+msgstr "Жалпы информация"
+
+msgid "manager.plugins.pluginGallery.status"
+msgstr "Күй"
+
+msgid "manager.plugins.noInstalledVersion"
+msgstr "Модуль әлі орнатылмаған."
+
+msgid "manager.plugins.noCompatibleVersion"
+msgstr "Қазіргі уақытта бұл модуль үшін үйлесімді нұсқа жоқ."
+
+msgid "manager.plugins.installedVersionNewer"
+msgstr "Модуль әлдеқашан орнатылған және оның нұсқасы галереяда қол жетімді нұсқадан жаңарақ."
+
+msgid "manager.plugins.installedVersionOlder"
+msgstr "Модуль әлдеқашан орнатылған, бірақ оны жаңарақ нұсқаға жаңартуға болады."
+
+msgid "manager.plugins.installedVersionNewest"
+msgstr "Модуль орнатылған және оның нұсқасы жаңартылған."
+
+msgid "manager.plugins.installedVersionNewer.short"
+msgstr "Қолжетімді нұсқадан жаңарақ"
+
+msgid "manager.plugins.installedVersionOlder.short"
+msgstr "Жаңартуға болады"
+
+msgid "manager.plugins.installedVersionNewest.short"
+msgstr "Нақты"
+
+msgid "manager.plugins.noCompatibleVersion.short"
+msgstr "Қолжетімсіз"
+
+msgid "manager.plugins.installFailed"
+msgstr "Орнату сәтсіз аяқталды. {$errorString}"
+
+msgid "manager.plugins.installSuccessful"
+msgstr "{$versionNumber} нұсқасы сәтті орнатылды"
+
+msgid "manager.plugins.invalidPluginArchive"
+msgstr "Сайтқа жүктеп салынған модуль мұрағатында модуль атауына сәйкес каталог жоқ."
+
+msgid "manager.plugins.wrongCategory"
+msgstr "Жүктелген модуль жаңартылып жатқан модуль санатына сәйкес келмейді."
+
+msgid "manager.plugins.wrongName"
+msgstr "Жүктелген модульдегі version.xml файлында жаңартылып жатқан модуль атауына сәйкес келмейтін модуль атауы бар."
+
+msgid "manager.plugins.pleaseInstall"
+msgstr "Модуль жоқ. \"Орнату\" түймесін пайдаланыңыз"
+
+msgid "manager.plugins.pleaseUpgrade"
+msgstr "Модуль бұрыннан бар, бірақ оның нұсқасы сайтта орнатылғаннан жаңарақ. \"Жаңартуды\" пайдаланыңыз"
+
+msgid "manager.plugins.settings"
+msgstr "Параметрлер"
+
+msgid "manager.plugins.upgrade"
+msgstr "Жаңарту модулі"
+
+msgid "manager.plugins.upgradeDescription"
+msgstr "Бұл форма модульді жаңартуға мүмкіндік береді. Модуль файлының .tar.gz форматына архивталғанына көз жеткізіңіз."
+
+msgid "manager.plugins.upgradeFailed"
+msgstr "Жаңарту сәтсіз аяқталды. {$errorString}"
+
+msgid "manager.plugins.upgradeSuccessful"
+msgstr "{$versionString} нұсқасына сәтті жаңартылды"
+
+msgid "manager.plugins.uploadError"
+msgstr "Файлды жүктеу қатесі"
+
+msgid "manager.plugins.uploadPluginDir"
+msgstr "Модуль файлын таңдаңыз"
+
+msgid "manager.plugins.versionFileInvalid"
+msgstr "Модуль каталогындағы version.xml файлында жарамсыз ақпарат бар."
+
+msgid "manager.plugins.versionFileNotFound"
+msgstr "version.xml модуль каталогында табылмады"
+
+msgid "notification.localeEnabled"
+msgstr "Тіл қамтылған."
+
+msgid "notification.localeDisabled"
+msgstr "Тіл өшірілген."
+
+msgid "notification.primaryLocaleDefined"
+msgstr "{$locale} негізгі тіл ретінде орнатылған."
+
+msgid "notification.localeInstalled"
+msgstr "Барлық таңдалған тілдер орнатылған және белсендірілген."
+
+msgid "notification.localeUninstalled"
+msgstr "{$locale} тілі өшірілді."
+
+msgid "notification.localeReloaded"
+msgstr "{$locale} тілі {$contextName} үшін жүктелген."
+
+msgid "notification.localeSettingsSaved"
+msgstr "Тіл параметрлері сақталады."
+
+msgid "notification.localeSettingsCannotBeSaved"
+msgstr "Тіл параметрлерін сақтау мүмкін емес. Әрбір параметр үшін кемінде бір тіл қосулы болуы керек"
+
+msgid "notification.editedUser"
+msgstr "Пайдаланушы өңделді."
+
+msgid "manager.distribution.license"
+msgstr "Лицензия"
+
+msgid "manager.distribution.license.other"
+msgstr "Басқа лицензияның URL мекенжайы"
+
+msgid "manager.distribution.licenseTerms"
+msgstr "Лицензия шарттары"
+
+msgid "manager.distribution.licenseTerms.description"
+msgstr "Жарияланған жұмысыңыздың жанында көрсеткіңіз келетін жалпыға қолжетімді лицензия шарттарын енгізіңіз."
+
+msgid "manager.distribution.customHeaders"
+msgstr "Пайдаланушы тегтері"
+
+msgid "manager.distribution.customHeaders.description"
+msgstr "Әрбір беттің бас тегіне қосқыңыз келетін мета тегтер деп те аталатын теңшелетін HTML тегтерін қосыңыз. Бұл тегтерді қоспас бұрын техникалық сарапшымен кеңесіңіз."
+
+msgid "manager.paymentMethod"
+msgstr "Төлемдер"
+
+msgid "manager.paymentMethod.title"
+msgstr "Төлем әдістері"
+
+msgid "manager.paymentMethod.none"
+msgstr "Төлем әдісі таңдалмады"
+
+msgid "manager.paymentMethod.method"
+msgstr "Төлем тәсілі"
+
+msgid "manager.paymentMethod.currency"
+msgstr "Валюта"
+
+msgid "settings.roles.roleOptions"
+msgstr "Рөл параметрлері"
+
+msgid "settings.roles.permitSelfRegistration"
+msgstr "Пайдаланушының өзін-өзі тіркеуіне рұқсат беріңіз"
+
+msgid "settings.roles.recommendOnly"
+msgstr "Бұл рөл тек рецензенттің шешімін ұсынуға мүмкіндік береді, түпкілікті шешімді жазу үшін тиісті құқықтары бар редактордың қатысуы талап етіледі."
+
+msgid "settings.roles.roleName"
+msgstr "Рөлдің атауы"
+
+msgid "settings.roles.roleAbbrev"
+msgstr "Қысқарту"
+
+msgid "settings.roles.assignedStages"
+msgstr "Белгіленген кезеңдер"
+
+msgid "settings.roles.stages"
+msgstr "Кезеңдер"
+
+msgid "settings.roles.roleDetails"
+msgstr "Рөл туралы мәліметтер"
+
+msgid "settings.roles.from"
+msgstr "Құқық деңгейі"
+
+msgid "settings.roles.removeText"
+msgstr "Сіз бұл рөлді осы мәтінмәннен алып тастағалы жатырсыз. Бұл әрекет осы рөлге қатысты пайдаланушы параметрлері мен тағайындауларын да жояды. Жалғастырғыңыз келе ме?"
+
+msgid "settings.roles.nameRequired"
+msgstr "Рөл атын орнатуыңыз керек."
+
+msgid "settings.roles.abbrevRequired"
+msgstr "Рөлдің аббревиатурасын орнату керек."
+
+msgid "settings.roles.uniqueName"
+msgstr "Бірегей рөл атауын орнату керек."
+
+msgid "settings.roles.uniqueAbbrev"
+msgstr "Бірегей рөлдік аббревиатураны беру керек."
+
+msgid "settings.roles.roleIdRequired"
+msgstr "Рөлдің рұқсат деңгейін орнатуыңыз қажет."
+
+msgid "settings.roles.stageIdRequired"
+msgstr "Тапсырманың маңызды кезеңін орнату керек."
+
+msgid "settings.roles.permitMetadataEdit"
+msgstr "Материалдың метадеректерін өңдеуге рұқсат беріңіз."
+
+msgid "settings.libraryFiles.fileRequired"
+msgstr "Кітапхана файлы қажет. Файлды таңдап, сайтқа жүктеп салғаныңызға көз жеткізіңіз."
+
+msgid "settings.libraryFiles.nameRequired"
+msgstr "Бұл кітапхана файлының атауы қажет."
+
+msgid "settings.libraryFiles.typeRequired"
+msgstr "Бұл кітапхана файлы үшін файл түрі қажет."
+
+msgid "settings.libraryFiles.category.contracts"
+msgstr "Келісімшарттар"
+
+msgid "settings.libraryFiles.category.marketing"
+msgstr "Маркетинг"
+
+msgid "settings.libraryFiles.category.permissions"
+msgstr "Рұқсаттар"
+
+msgid "settings.libraryFiles.category.reports"
+msgstr "Есептер"
+
+msgid "settings.libraryFiles.category.other"
+msgstr "Басқа"
+
+msgid "settings.libraryFiles.public.viewInstructions"
+msgstr "<p>Егер \"Ашық қолжетімділік\" қосулы болса, бұл кітапхана файлын мына жерден жүктеп алуға болады: <blockquote>{$downloadUrl}</blockquote></p>"
+
+msgid "settings.libraryFiles.public.selectLibraryFiles"
+msgstr "Тіркеу үшін кітапхана файлдарын таңдаңыз"
+
+msgid "grid.action.addGenre"
+msgstr "Компонент қосыңыз"
+
+msgid "grid.action.editGenre"
+msgstr "Бұл компонентті өңдеңіз"
+
+msgid "grid.action.deleteGenre"
+msgstr "Бұл компонентті өшіріңіз"
+
+msgid "grid.action.restoreGenres"
+msgstr "Компоненттерді әдепкі параметрлерге қайтару"
+
+msgid "manager.setup.genres.label"
+msgstr "Файл түрі"
+
+msgid "manager.setup.genres.dependent"
+msgstr "Бұл HTML файлы ретінде көрінетін кескіндер  сияқты тәуелді файлдар, сондықтан жарияланған мазмұн тізімінде көрсетілмейді."
+
+msgid "manager.setup.genres.supplementary"
+msgstr "Бұл деректер жинақтары және зерттеу материалдары сияқты қосымша файлдар, сондықтан олар негізгі жарияланым файлдарынан бөлек көрсетіледі."
+
+msgid "manager.setup.genres.key"
+msgstr "Кілт"
+
+msgid "manager.setup.genres.key.description"
+msgstr "Бұл жанрға арналған қосымша қысқа таңба идентификаторы."
+
+msgid "manager.setup.genres.key.exists"
+msgstr "Кілт бұрыннан бар."
+
+msgid "manager.setup.genres.key.alphaNumeric"
+msgstr "Кілтте тек әріптер, сандар, астын сызулар, сызықшалар болуы мүмкін; әріппен немесе санмен басталуы және аяқталуы керек."
+
+msgid "manager.setup.genres.metatadata"
+msgstr "Файлдың метадеректері"
+
+msgid "manager.setup.genres.metatadata.description"
+msgstr "Бұл файлдар қабылдай алатын метадеректер түрін таңдаңыз. Жүктеп алынатын PDF файлы сияқты жарияланымның негізгі файлдары үшін «Құжат» таңдалуы керек, осылайша бұл файлдар жарияланымнан метадеректерді иеленеді. Әйтпесе, көптеген файл түрлері үшін \"Қосымша мазмұнды\" таңдаңыз. \"Өнер туындысы\" бөлек атрибуцияны, қолтаңбаны және лицензия метадеректерін қажет ететін файлдарға сәйкес келеді."
+
+msgid "manager.setup.genres.submitRequired.label"
+msgstr ""
+
+msgid "manager.setup.genres.submitRequired.description"
+msgstr ""
+
+msgid "manager.setup.genres.submitRequired.yes"
+msgstr ""
+
+msgid "manager.setup.genres.submitRequired.no"
+msgstr ""
+
+msgid "manager.settings.wizard"
+msgstr "Параметрлер мастері"
+
+msgid "manager.users.roleRequired"
+msgstr "Осы пайдаланушымен байланыстырылуы тиіс кемінде бір рөлді таңдауыңыз қажет."
+
+msgid "manager.website"
+msgstr "Веб-сайт"
+
+msgid "manager.website.title"
+msgstr "Веб-сайт параметрі"
+
+msgid "manager.workflow"
+msgstr "Жұмыс процесі"
+
+msgid "manager.workflow.title"
+msgstr "Жұмыс процесі параметрлері"
+
+msgid "manager.distribution"
+msgstr "Тарату"
+
+msgid "manager.distribution.title"
+msgstr "Тарату параметрі"
+
+msgid "manager.reviewForms"
+msgstr "Рецензия формалары"
+
+msgid "manager.reviewForms.confirmActivate"
+msgstr "Осы рецензия формасын іске қосқыңыз келетініне сенімдісіз бе? Ол рецензиялауға тағайындалғаннан кейін оны өшіре алмайсыз."
+
+msgid "manager.reviewForms.confirmDeactivate"
+msgstr "Осы рецензия формасын шынымен өшіргіңіз келе ме? Ол бұдан былай жаңа рецензия үшін қолжетімді болмайды."
+
+msgid "manager.reviewForms.confirmCopy"
+msgstr "Осы рецензия формасының көшірмесін жасағыңыз келетініне сенімдісіз бе?"
+
+msgid "manager.reviewForms.completed"
+msgstr "Толтырылды"
+
+msgid "manager.reviewForms.confirmDelete"
+msgstr "Осы рецензия формасын шынымен жойғыңыз келе ме?"
+
+msgid "manager.reviewForms.create"
+msgstr "Рецензия формасын енгізіңіз"
+
+msgid "manager.reviewForms.description"
+msgstr "Сипаттама және нұсқаулар"
+
+msgid "manager.reviewForms.edit"
+msgstr "Рецензия формасы"
+
+msgid "manager.reviewForms.form.titleRequired"
+msgstr "Тақырып рецензия формасы үшін қажет."
+
+msgid "manager.reviewForms.inReview"
+msgstr "Рецензиялауда"
+
+msgid "manager.reviewForms.list.description"
+msgstr "Осы жерде жасалған рецензия формасы әдепкі форманың орнына толтыру үшін рецензенттерге көрсетіледі. Әдепкі форма екі мәтіндік өрістен тұрады: біріншісі - \"Авторға және редакторға\" және екіншісі - \"Редакторға\". Рецензия формасы жарияланымның белгілі бір бөліміне тағайындалуы мүмкін және редакторлардың рецензияны тағайындау кезінде арнайы форманы таңдау мүмкіндігі бар. Барлық жағдайларда, редакторлардың автормен хат алмасуға алынған пікірлерді қосу мүмкіндігі бар."
+
+msgid "manager.reviewForms.noneChosen"
+msgstr "Жоқ / Рецензия формасы тегін"
+
+msgid "manager.reviewForms.noneCreated"
+msgstr "Рецензия формасы енгізілмеді."
+
+msgid "manager.reviewForms.noneUsed"
+msgstr "Рецензия формаларының ешқайсысы пайдаланылмаған."
+
+msgid "manager.reviewForms.preview"
+msgstr "Алдына-ала қарау формасы"
+
+msgid "manager.reviewForms.reviewFormData"
+msgstr "Рецензия формасының  деректері"
+
+msgid "manager.reviewForms.title"
+msgstr "Атауы"
+
+msgid "manager.reviewFormElement.changeType"
+msgstr "Форма элементінің түрі өзгертілуде..."
+
+msgid "manager.reviewFormElements"
+msgstr "Форма элементі"
+
+msgid "manager.reviewFormElements.addResponseItem"
+msgstr "Таңдауды қосу"
+
+msgid "manager.reviewFormElements.checkboxes"
+msgstr "Белгілер (бір немесе бірнеше опцияларды таңдауға болады)"
+
+msgid "manager.reviewFormElements.chooseType"
+msgstr "Түр элементін таңдаңыз"
+
+msgid "manager.reviewFormElements.confirmDelete"
+msgstr "Жарияланған форма элементін жоюды растау..."
+
+msgid "manager.reviewFormElements.copyTo"
+msgstr "Көшіріп алу:"
+
+msgid "manager.reviewFormElements.create"
+msgstr "Жаңа элементті енгізу"
+
+msgid "manager.reviewFormElements.dropdownbox"
+msgstr "Ашылмалы тізім"
+
+msgid "manager.reviewFormElements.edit"
+msgstr "Форманың элементін өңдеу"
+
+msgid "manager.reviewFormElements.elementType"
+msgstr "Элемент түрі"
+
+msgid "manager.reviewFormElements.form.elementTypeRequired"
+msgstr "Форма элементі үшін элемент түрін таңдау керек."
+
+msgid "manager.reviewFormElements.form.questionRequired"
+msgstr "Форма элементіне сәйкес сұрақты енгізу керек."
+
+msgid "manager.reviewFormElements.noneCreated"
+msgstr "Форма элементтері жасалмаған."
+
+msgid "manager.reviewFormElements.possibleResponse"
+msgstr "Таңдау"
+
+msgid "manager.reviewFormElements.question"
+msgstr "Элемент"
+
+msgid "manager.reviewFormElements.description"
+msgstr "Сипаттамасы"
+
+msgid "manager.reviewFormElements.radiobuttons"
+msgstr "Радио түймелері (тек бір опцияны таңдауға болады)"
+
+msgid "manager.reviewFormElements.required"
+msgstr "Рецензент элементті толтыруы керек"
+
+msgid "manager.reviewFormElements.included"
+msgstr "Авторға жолдаған хабарламада"
+
+msgid "manager.reviewFormElements.smalltextfield"
+msgstr "Бір сөзді енгізуге арналған мәтіндік өріс"
+
+msgid "manager.reviewFormElements.textarea"
+msgstr "Кеңейтілген мәтін өрісі"
+
+msgid "manager.reviewFormElements.textfield"
+msgstr "Бір жолды енгізу өрісі"
+
+msgid "manager.reviewFormElements.viewable"
+msgstr "Көрінетін (авторларға арналған)"
+
+msgid "grid.action.createReviewForm"
+msgstr "Жаңа рецензия формасын жасаңыз"
+
+msgid "manager.setup.competingInterests.required"
+msgstr "Рецензиялау  кезінде бәсекелес мүдделер туралы мәлімдемені сұраңыз."
+
+msgid "manager.setup.licenseURLDescription"
+msgstr "Лицензияны сипаттайтын веб-беттің URL мекенжайы (бар болса)."
+
+msgid "manager.setup.metadata.submission"
+msgstr "Материалды жіберу формасы"
+
+msgid "manager.setup.metadata.coverage"
+msgstr "Қамту"
+
+msgid "manager.setup.metadata.coverage.description"
+msgstr "Қолдану саласы әдетте жұмыстың геокеңістіктік орнын (жер атауы немесе географиялық координаттар), уақыт кезеңін (кезең атауы, күні немесе күндер ауқымы) немесе юрисдикцияны (әкімшілік бөлімшенің атауы сияқты) сипаттайды."
+
+msgid "manager.setup.metadata.coverage.enable"
+msgstr "Метадеректерге қол жеткізуді қосыңыз"
+
+msgid "manager.setup.metadata.coverage.noRequest"
+msgstr "Жіберу кезінде автордан метадеректерді қамтуды сұрамаңыз."
+
+msgid "manager.setup.metadata.coverage.request"
+msgstr "Автордан жіберу кезінде метадеректердегі аумақты көрсетуді сұраңыз."
+
+msgid "manager.setup.metadata.coverage.require"
+msgstr "Автордан олардың жіберуін қабылдамас бұрын метадеректерге қамтуды міндетті түрде қосуды талап етіңіз."
+
+msgid "manager.setup.metadata.keywords.description"
+msgstr "Кілтсөздер әдетте материалдың негізгі тақырыптарын көрсету үшін қолданылатын бір немесе үш сөз тіркестері болып табылады."
+
+msgid "manager.setup.metadata.keywords.enable"
+msgstr "Кілтсөз метадеректерін қосыңыз"
+
+msgid "manager.setup.metadata.keywords.noRequest"
+msgstr "Жіберу кезінде автордан кілт сөздерді сұрамаңыз."
+
+msgid "manager.setup.metadata.keywords.request"
+msgstr "Жіберу кезінде автордан кілт сөздерді сұраңыз."
+
+msgid "manager.setup.metadata.keywords.require"
+msgstr "Автордан өз материалын қабылдамас бұрын кілт сөздерді міндетті түрде көрсетуін талап етіңіз."
+
+msgid "manager.setup.metadata.rights.description"
+msgstr "Сіз жіберген материалға қолданылатын кез келген құқықтар зияткерлік меншік құқықтарын, авторлық құқықтарды және әртүрлі меншік құқықтарын қамтуы мүмкін."
+
+msgid "manager.setup.metadata.rights.enable"
+msgstr "Метадеректерге құқықтарды қосыңыз"
+
+msgid "manager.setup.metadata.rights.noRequest"
+msgstr "Өтініш беру кезінде автордан құқықтар туралы ақпаратты сұрамаңыз."
+
+msgid "manager.setup.metadata.rights.request"
+msgstr "Автордан материалды жіберу кезінде бұрыннан бар құқықтар туралы ақпарат беруін сұраңыз."
+
+msgid "manager.setup.metadata.rights.require"
+msgstr "Автордан осы материалды қабылдамас бұрын материалға бұрыннан бар құқықтар туралы ақпаратты көрсетуін талап ету."
+
+msgid "manager.setup.metadata.source.description"
+msgstr "Дереккөз осы материалдың негізінде жатқан басқа жұмыстың немесе ресурстың DOI сияқты идентификаторы болуы мүмкін."
+
+msgid "manager.setup.metadata.source.enable"
+msgstr "Дереккөзді метадеректерге қосыңыз"
+
+msgid "manager.setup.metadata.source.noRequest"
+msgstr "Мазмұнды жіберген кезде автордан бастапқы URL мекенжайын сұрамаңыз."
+
+msgid "manager.setup.metadata.source.request"
+msgstr "Автордан материалды жіберген кезде дереккөздің URL мекенжайын беруін сұраңыз."
+
+msgid "manager.setup.metadata.source.require"
+msgstr "Автордан осы материалды қабылдамас бұрын дереккөздің URL мекенжайын көрсетуді талап етіңіз."
+
+msgid "manager.setup.metadata.subjects.description"
+msgstr "Тақырыптар жіберу тақырыбын сипаттайтын кілт сөздер, негізгі сөз тіркестері немесе жіктеу кодтары болуы мүмкін."
+
+msgid "manager.setup.metadata.subjects.enable"
+msgstr "Тақырыптарды метадеректерге қосыңыз"
+
+msgid "manager.setup.metadata.subjects.noRequest"
+msgstr "Материалды жіберу кезінде тақырыпты автордан сұрауға болмайды."
+
+msgid "manager.setup.metadata.subjects.request"
+msgstr "Автордан материалды жіберген кезде тақырыптарды көрсетуін сұраңыз."
+
+msgid "manager.setup.metadata.subjects.require"
+msgstr "Автордан осы материалды қабылдамас бұрын тақырыптарды міндетті түрде көрсетуін талап етіңіз."
+
+msgid "manager.setup.metadata.type.description"
+msgstr "Өтінімнің негізгі мазмұнының сипаты немесе жанры. Әдетте түрі \"Text\" болып табылады, бірақ сонымен қатар \"Dataset\", \"Image\" немесе кез келген <a target=\"_blank\" href=\"http://dublincore.org/documents/dcmi-type-vocabulary/#section-7-dcmi-type-vocabulary\">Dublin Core түрі</a> болуы мүмкін."
+
+msgid "manager.setup.metadata.type.enable"
+msgstr "Метадеректер түрін қосыңыз"
+
+msgid "manager.setup.metadata.type.noRequest"
+msgstr "Мазмұнды жіберген кезде автордан түрін сұрамаңыз."
+
+msgid "manager.setup.metadata.type.request"
+msgstr "Автордан материалды тапсыру кезінде түрін көрсетуін сұраңыз."
+
+msgid "manager.setup.metadata.type.require"
+msgstr "Автордан осы материалды қабылдамас бұрын түрін көрсетуді талап етіңіз."
+
+msgid "manager.setup.metadata.disciplines.description"
+msgstr "Пәндер – университет факультеттері мен ғылыми қоғамдарды сипаттайтын оқу түрлері немесе білім саласы."
+
+msgid "manager.setup.metadata.disciplines.enable"
+msgstr "Метадеректерге пәндерді қосыңыз"
+
+msgid "manager.setup.metadata.disciplines.noRequest"
+msgstr "Материалды жіберу кезінде автордан тәртіпті сұрамаңыз."
+
+msgid "manager.setup.metadata.disciplines.request"
+msgstr "Автордан материалды тапсыру кезінде пәндерді көрсетуін сұраңыз."
+
+msgid "manager.setup.metadata.disciplines.require"
+msgstr "Бұл материалды қабылдамас бұрын автордан пәндерді көрсетуін талап етіңіз."
+
+msgid "manager.setup.metadata.agencies.description"
+msgstr "Қолдау көрсететін ұйымдар зерттеуді қаржыландыру көзін немесе зерттеуге берілген басқа да институционалдық қолдауды көрсете алады."
+
+msgid "manager.setup.metadata.agencies.enable"
+msgstr "Метадеректерге қолдау көрсететін ұйымдарды қосыңыз"
+
+msgid "manager.setup.metadata.agencies.noRequest"
+msgstr "Материалды жіберу кезінде автордан қолдау көрсететін ұйымдарды сұрамаңыз."
+
+msgid "manager.setup.metadata.agencies.request"
+msgstr "Автордан материалды жіберу кезінде қолдау көрсететін ұйымдарды көрсетуін сұраңыз."
+
+msgid "manager.setup.metadata.agencies.require"
+msgstr "Осы материалды қабылдамас бұрын автордан қолдау көрсететін ұйымдарды көрсетуін талап етіңіз."
+
+msgid "manager.setup.metadata.citations.description"
+msgstr "Ұсынылған материалдың библиографиялық анықтамаларын жеке өріске жазыңыз. Бұл Crossref сияқты дәйексөздерді бақылау қызметтерімен жұмыс істеу үшін қажет болуы мүмкін."
+
+msgid "manager.setup.metadata.citations.enable"
+msgstr "Библиографиялық сілтемелерді метадеректерге қосыңыз"
+
+msgid "manager.setup.metadata.citations.noRequest"
+msgstr "Материалды жіберу кезінде автордан библиографиялық сілтемелерді сұрамаңыз."
+
+msgid "manager.setup.metadata.citations.request"
+msgstr "Материалды тапсыру кезінде автордан библиографиялық сілтемелер беруін сұраңыз."
+
+msgid "manager.setup.metadata.citations.require"
+msgstr "Осы материалды қабылдамас бұрын автордан библиографиялық сілтемелерді көрсетуді талап етіңіз."
+
+msgid "manager.setup.metadata.dataAvailability.description"
+msgstr ""
+
+msgid "manager.setup.metadata.dataAvailability.enable"
+msgstr ""
+
+msgid "manager.setup.metadata.dataAvailability.noRequest"
+msgstr ""
+
+msgid "manager.setup.metadata.dataAvailability.request"
+msgstr ""
+
+msgid "manager.setup.metadata.dataAvailability.require"
+msgstr ""
+
+msgid "plugins.importexport.common.validationErrors"
+msgstr "Тексеру қателері:"
+
+msgid "plugins.importexport.common.warningsEncountered"
+msgstr "Ескертулер:"
+
+msgid "plugins.importexport.common.errorsOccured"
+msgstr "Туындаған қателер:"
+
+msgid "plugins.importexport.common.id"
+msgstr "Id: {$id}"
+
+msgid "plugins.importexport.common.error.unknownElement"
+msgstr "Белгісіз элемент {$param}"
+
+msgid "plugins.importexport.common.error.unknownGenre"
+msgstr "Белгісіз жанр {$param}"
+
+msgid "plugins.importexport.common.error.unknownEncoding"
+msgstr "Белгісіз кодтау {$param}"
+
+msgid "plugins.importexport.common.error.encodingError"
+msgstr "Контенттің коды сәйкес келмейді {$param}"
+
+msgid "plugins.importexport.common.error.unknownUserGroup"
+msgstr "Белгісіз қолданушы тобы {$param}"
+
+msgid "plugins.importexport.common.error.userGroupMissing"
+msgstr "\"{$param}\" атты автор үшін арнаулы топ көрсетілмеген"
+
+msgid "plugins.importexport.common.error.missingGivenName"
+msgstr "Автордың ({$authorName}) жіберу тілінде ({$localeName}) аты жоқ. Материалды бұл ақпаратсыз импорттау мүмкін емес."
+
+msgid "plugins.importexport.common.error.unknownUploader"
+msgstr "Белгісіз жүктеуші {$param}"
+
+msgid "plugins.importexport.common.error.temporaryFileFailed"
+msgstr "{$dest} уақытша файлын {$source} арқылы жасау мүмкін емес"
+
+msgid "plugins.importexport.common.error.filesizeMismatch"
+msgstr "Көрсетілген файл өлшемі \"{$expected}\" мен \"{$actual}\" нақты өлшемі сәйкес келмейді"
+
+msgid "plugins.importexport.common.error.duplicateRevisionForSubmission"
+msgstr "\"{$fileId}\" файлы үшін \"{$revisionId}\" жаңа нұсқасы қайталанатын жазба жасайды"
+
+msgid "plugins.importexport.native.error.submissionFileImportFailed"
+msgstr "Материалдық файлды импорттау мүмкін емес"
+
+msgid "plugins.importexport.native.error.submissionFileSkipped"
+msgstr "{$id} мазмұн файлы алынып тасталды, себебі ол импортталмайтын жазбаға тіркелген, мысалы, шолу немесе талқылау тапсырмасы."
+
+msgid "plugins.importexport.user.importExportErrors"
+msgstr "Импорт/экспорт қателері:"
+
+msgid "plugins.importexport.user.error.userHasNoPassword"
+msgstr "Импортталған \"{$username}\" пайдаланушысында құпия сөз жоқ. Импорттау үшін XML файлыңыздың пішімін тексеріңіз. Пайдаланушы импортталмаған."
+
+msgid "plugins.importexport.user.error.passwordHasBeenChanged"
+msgstr "Импортталған '{$username}' пайдаланушы құпия сөзін бұл формада импорттау мүмкін емес. Жаңа құпия сөз пайдаланушының электрондық пошта мекенжайына жіберілді. Пайдаланушы импортталды."
+
+msgid "plugins.importexport.user.error.plainPasswordNotValid"
+msgstr "Импортталған \"{$username}\" пайдаланушысының талаптарға сай келмейтін қарапайым құпия сөзі бар. Пайдаланушы импортталмаған."
+
+msgid "plugins.importexport.user.error.usernameEmailMismatch"
+msgstr "\"{$username}\" пайдаланушы аты және \"{$email}\" электрондық пошта мекенжайы екі түрлі қолданыстағы пайдаланушыларға тиесілі."
+
+msgid "plugins.importexport.common.settings.form.testMode.label"
+msgstr ""
+
+msgid "manager.navigationMenus.form.title"
+msgstr "Тақырыбы"
+
+msgid "manager.navigationMenus.form.path"
+msgstr "Жолы"
+
+msgid "manager.navigationMenus"
+msgstr "Шарлау"
+
+msgid "manager.navigationMenus.form.viewInstructions"
+msgstr "<p>Бұл бет мына жерде қолжетімді болады: <blockquote>{$pagesPath}</blockquote>...мұндағы %PATH% — жоғарыда енгізілген жол. <strong>Назар аударыңыз:</strong> Әрбір бетке жол бірегей болуы керек. Жүйеге ендірілген жолдарды пайдалану маңызды функцияларға қол жеткізуді жоғалтуға әкелуі мүмкін.</p>"
+
+msgid "manager.navigationMenus.form.content"
+msgstr "Мазмұны"
+
+msgid "manager.navigationMenus.form.pathRegEx"
+msgstr "Жол өрісінде тек әріптер, сандар, «.», «/», «-» және «_» болуы керек."
+
+msgid "manager.navigationMenus.form.duplicatePath"
+msgstr "Бұл жол басқа шарлау мәзірінің элементі үшін әлдеқашан орнатылған."
+
+msgid "manager.navigationMenus.form.duplicateTitles"
+msgstr "Бұл тақырып басқа шарлау мәзірінде бұрыннан бар."
+
+msgid "manager.navigationMenus.form.titleRequired"
+msgstr "Тақырып қажет"
+
+msgid "manager.navigationMenuItems"
+msgstr "Навигация мәзірінің элементтері"
+
+msgid "manager.navigationMenus.assignedMenuItems"
+msgstr "Тағайындалған мәзір элементтері"
+
+msgid "manager.navigationMenus.unassignedMenuItems"
+msgstr "Тағайындалмаған мәзір элементтері"
+
+msgid "manager.navigationMenus.form.navigationMenuArea"
+msgstr "Белсенді тақырыпты шарлау аумақтары"
+
+msgid "manager.navigationMenus.form.navigationMenuAreaMessage"
+msgstr "Шарлау аймағын таңдаңыз"
+
+msgid "manager.navigationMenus.form.menuAssigned"
+msgstr "Бұл аймақта оған тағайындалған шарлау мәзірі бар."
+
+msgid "manager.navigationMenus.form.url"
+msgstr "URL"
+
+msgid "manager.navigationMenus.form.customUrlError"
+msgstr "URL мекенжайын енгізуіңіз керек"
+
+msgid "manager.navigationMenus.form.conditionalDisplay"
+msgstr "Бұл мәзір элементінің қашан көрсетілетіні немесе жасырылғаны туралы қосымша ақпарат алыңыз."
+
+msgid "manager.navigationMenus.form.submenuWarning"
+msgstr "Мәзір элементі ішкі мәзірді ашқанда, барлық құрылғылар ондағы сілтемені орындай алмайды. Мысалы, егер сізде «Байланыс» және «Қайта қарау» бар ішкі мәзірді ашатын «Журнал туралы» элементі болса, «Журнал туралы» сілтемесі барлық құрылғыларда қолжетімді болмауы мүмкін. Әдепкі мәзірде бұл ішкі мәзірде пайда болатын «Осы журнал туралы» екінші мәзір элементін жасау арқылы өңделеді."
+
+msgid "manager.navigationMenus.form.navigationMenuItemType"
+msgstr "Навигация мәзірінің түрі"
+
+msgid "manager.navigationMenus.form.navigationMenuItemTypeMessage"
+msgstr "Өз түріңізді жасау үшін шарлау мәзірінің түрін немесе \"Пайдаланушы\" опциясын таңдаңыз"
+
+msgid "manager.navigationMenus.customPage"
+msgstr "Пайдаланушы беті"
+
+msgid "manager.navigationMenus.customPage.description"
+msgstr "Сайтыңызда өз парақшаңызды енгізіңіз және оған навигация мәзірінде сілтеме қосыңыз."
+
+msgid "manager.navigationMenus.remoteUrl"
+msgstr "Сыртқы URL"
+
+msgid "manager.navigationMenus.remoteUrl.description"
+msgstr "Басқа сайттағы кез келген URL мекенжайына сілтеме, мысалы, https://pkp.sfu.ca."
+
+msgid "manager.navigationMenus.about.description"
+msgstr "Параметрлер > Журнал тармағында «Журнал туралы» мазмұнын көрсететін бетке сілтеме"
+
+msgid "manager.navigationMenus.about.conditionalWarning"
+msgstr "Бұл сілтеме Параметрлер > Журнал ішіндегі «Журнал туралы» бөлімін аяқтаған жағдайда ғана көрсетіледі."
+
+msgid "manager.navigationMenus.submissions.description"
+msgstr "Жіберу нұсқауларын көрсететін бетке сілтеме."
+
+msgid "manager.navigationMenus.current.description"
+msgstr "Ағымдағы шығарылымға сілтеме."
+
+msgid "manager.navigationMenus.archives.description"
+msgstr "Шығарылым мұрағатына сілтеме."
+
+msgid "manager.navigationMenus.announcements.description"
+msgstr "Хабарламалар көрсетілетін бетке сілтеме."
+
+msgid "manager.navigationMenus.announcements.conditionalWarning"
+msgstr "Бұл сілтеме Параметрлер > Веб-сайтта хабарламаларды қосқанда ғана көрсетіледі."
+
+msgid "manager.navigationMenus.login.description"
+msgstr "Жүйеге кіру бетіне сілтеме."
+
+msgid "manager.navigationMenus.register.description"
+msgstr "Пайдаланушыны тіркеу бетіне сілтеме."
+
+msgid "manager.navigationMenus.dashboard.description"
+msgstr "Редакцияның жеке кабинетіне сілтеме."
+
+msgid "manager.navigationMenus.profile.description"
+msgstr "Пайдаланушының профиль бетіне сілтеме."
+
+msgid "manager.navigationMenus.administration.description"
+msgstr "Сайтты басқару құралдарына сілтеме."
+
+msgid "manager.navigationMenus.administration.conditionalWarning"
+msgstr "Бұл сілтеме тек әкімшілік құқықтары бар пайдаланушыларға көрсетіледі."
+
+msgid "manager.navigationMenus.logOut.description"
+msgstr "Пайдаланушыны жүйеден шығаруға сілтеме."
+
+msgid "manager.navigationMenus.loggedOut.conditionalWarning"
+msgstr "Бұл сілтеме кіруші жүйеге әлдеқашан кірген жағдайда ғана көрсетіледі."
+
+msgid "manager.navigationMenus.loggedIn.conditionalWarning"
+msgstr "Бұл сілтеме кіруші әлі жүйеге кірмеген жағдайда ғана көрсетіледі."
+
+msgid "manager.navigationMenus.contact.description"
+msgstr "Байланыс ақпаратын көрсететін бетке сілтеме."
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Бұл сілтеме Параметрлер > Контакт ішіндегі «Байланыс мәліметтері» бөлімін аяқтасаңыз ғана көрсетіледі."
+
+msgid "manager.navigationMenus.form.typeMissing"
+msgstr "Навигациялық мәзір түрін таңдаңыз."
+
+msgid "manager.navigationMenus.subscriptions.conditionalWarning"
+msgstr "Бұл сілтеме \"Параметрлер > Тарату > Төлемдер\" бөлімінде төлемдер қосылған жағдайда ғана көрсетіледі."
+
+msgid "manager.navigationMenus.search.description"
+msgstr "Іздеу бетіне сілтеме."
+
+msgid "manager.navigationMenus.privacyStatement.description"
+msgstr "Құпиялық туралы мәлімдемені көрсететін бетке сілтеме."
+
+msgid "manager.navigationMenus.privacyStatement.conditionalWarning"
+msgstr "Бұл сілтеме Құпиялық мәлімдемесін Параметрлер > Жұмыс процесі > Мазмұн тармағында енгізген болсаңыз ғана көрсетіледі."
+
+msgid "grid.category.add"
+msgstr "Санатты қосыңыз"
+
+msgid "grid.category.edit"
+msgstr "Санатты өңдеу"
+
+msgid "grid.category.name"
+msgstr "Атауы"
+
+msgid "grid.category.urlWillBe"
+msgstr "Санат URL мекенжайы: {$sampleUrl}"
+
+msgid "grid.category.pathAlphaNumeric"
+msgstr "Санат жолында тек әріптер мен сандар болуы керек."
+
+msgid "grid.category.pathExists"
+msgstr "Мұндай санат жолы бұрыннан бар. Ерекше жолды енгізіңіз."
+
+msgid "grid.category.description"
+msgstr "Сипаттама"
+
+msgid "grid.category.parentCategory"
+msgstr "ата-аналар санаты"
+
+msgid "grid.category.removeText"
+msgstr "Осы санатты шынымен жойғыңыз келе ме?"
+
+msgid "grid.category.nameRequired"
+msgstr "Санат атауын енгізіңіз."
+
+msgid "grid.category.categoryDetails"
+msgstr "Санат туралы ақпарат"
+
+msgid "stats.allUsers"
+msgstr "Барлық пайдаланушылар"
+
+msgid "stats.city"
+msgstr "Қала"
+
+msgid "stats.views"
+msgstr ""
+
+msgid "stats.downloads"
+msgstr ""
+
+msgid "stats.views.timelineInterval"
+msgstr ""
+
+msgid "stats.downloads.timelineInterval"
+msgstr ""
+
+msgid "stats.countWithYearlyAverage"
+msgstr "{$count} ({$average}/жыл)"
+
+msgid "stats.daily"
+msgstr "Күнделікті"
+
+msgid "stats.dateRange"
+msgstr "Күн аралығы"
+
+msgid "stats.dateRange.allDates"
+msgstr "Барлық күндер"
+
+msgid "stats.dateRange.apply"
+msgstr "Қолдану"
+
+msgid "stats.dateRange.change"
+msgstr "Күндер аралығын өзгерту"
+
+msgid "stats.dateRange.customRange"
+msgstr "Пайдаланушы диапазоны"
+
+msgid "stats.dateRange.dateDoesNotExist"
+msgstr "Енгізілген күндердің бірі де жоқ."
+
+msgid "stats.dateRange.from"
+msgstr "-нен"
+
+msgid "stats.dateRange.instructions"
+msgstr "Әр күнді ЖЖЖЖ-АА-КК пішімінде енгізіңіз. Мысалы, күнді 2019 жылдың 15 қаңтарына орнатқыңыз келсе, 2019-01-15 енгізіңіз."
+
+msgid "stats.dateRange.invalidDate"
+msgstr "Уақыт форматы жарамсыз. Әрбір күн ЖЖЖЖ-АА-КК форматында болуы керек."
+
+msgid "stats.dateRange.invalidDateRange"
+msgstr "Басталу күні аяқталу күнінен бұрын болуы керек."
+
+msgid "stats.dateRange.invalidEndDateMax"
+msgstr "Аяқталу күні {$date}-тен кеш болмауы керек."
+
+msgid "stats.dateRange.invalidStartDateMin"
+msgstr "Басталу күні {$date} күнінен ерте болмауы керек."
+
+msgid "stats.dateRange.last12Months"
+msgstr "Соңғы 12 ай"
+
+msgid "stats.dateRange.last30Days"
+msgstr "Соңғы 30 күн"
+
+msgid "stats.dateRange.last90Days"
+msgstr "Соңғы 90 күн"
+
+msgid "stats.dateRange.lastTwoYears"
+msgstr "Соңғы 2 жыл"
+
+msgid "stats.dateRange.lastYear"
+msgstr "Соңғы жыл"
+
+msgid "stats.dateRange.sinceDate"
+msgstr "{$date} бастап"
+
+msgid "stats.dateRange.thisYear"
+msgstr "Жыл басынан бүгінгі күнге дейін"
+
+msgid "stats.dateRange.to"
+msgstr "-ге"
+
+msgid "stats.dateRange.untilDate"
+msgstr "{$date} дейін"
+
+msgid "stats.description.acceptRejectRate"
+msgstr "Таңдалған күндер диапазоны үшін пайыздық мөлшерлеме осы кезеңде жіберілген және соңғы шешім қабылданған хабарлар негізінде есептеледі.<br><br>Мысалы, осы кезеңде 10 ұсыныс жіберілген жағдайды қарастырыңыз: оның төртеуі қабылданды, төртеуі қабылданбады, ал екеуі соңғы шешімді күтуде.<br><br>Қабылдау көрсеткіші 50% (8 ұсыныстың 4-і) болады, өйткені әлі аяқталмаған екі өтініш есепке алынбайды."
+
+msgid "stats.description.daysToDecision"
+msgstr "Бірден қабылдамау немесе қарауға жіберу сияқты көптеген жіберілімдерге алғашқы редакциялық шешімін алу үшін қажет күндер саны.<br><br>Бұл жіберілімдердің 80%-ына мұндай шешімді алу үшін қанша уақыт кететінін көрсетеді.<br ><br>Бұл статистика журналыңызға материал жіберген авторлардың көпшілігінің шешімді күту уақытын сипаттайды."
+
+msgid "stats.description.submissionsSkipped"
+msgstr "Бұған әлі орындалып жатқан және импортталған сынды басқа жиындарда есептелмейтін материалдар кіреді."
+
+msgid "stats.descriptionForStat"
+msgstr "{$stat} сипаттамасы"
+
+msgid "stats.editorialActivity"
+msgstr "Редакциялық іс-әрекет"
+
+msgid "stats.file.type.primaryFile"
+msgstr ""
+
+msgid "stats.file.type.suppFile"
+msgstr ""
+
+msgid "stats.fileViews"
+msgstr "Файлдың қаралуы"
+
+msgid "stats.html"
+msgstr "HTML"
+
+msgid "stats.monthly"
+msgstr "Ай сайын"
+
+msgid "stats.pdf"
+msgstr "PDF"
+
+msgid "stats.geographic.ccAttribution"
+msgstr ""
+
+msgid "stats.geographic.tooltip.label"
+msgstr ""
+
+msgid "stats.downloadReport.betweenDates"
+msgstr ""
+
+msgid "stats.downloadReport.allFilters"
+msgstr ""
+
+msgid "stats.publications.downloadReport.downloadFiles"
+msgstr ""
+
+msgid "stats.publications.downloadReport.downloadFiles.description"
+msgstr ""
+
+msgid "stats.publications.downloadReport.downloadGeographic"
+msgstr ""
+
+msgid "stats.publications.downloadReport.downloadGeographic.description"
+msgstr ""
+
+msgid "stats.region"
+msgstr "Аймақ"
+
+msgid "stats.searchSubmissionDescription"
+msgstr "Атауы, авторы және идентификаторы бойынша іздеу"
+
+msgid "stats.submissionsActive"
+msgstr "Белсенді материалдар"
+
+msgid "stats.timeline"
+msgstr ""
+
+msgid "stats.timeline.downloadReport.description"
+msgstr ""
+
+msgid "stats.timeline.downloadReport.downloadTimeline"
+msgstr ""
+
+msgid "stats.timelineInterval"
+msgstr ""
+
+msgid "stats.timelineType"
+msgstr ""
+
+msgid "stats.total"
+msgstr "Барлығы"
+
+msgid "stats.unique"
+msgstr ""
+
+msgid "stats.totalWithinDateRange"
+msgstr "Жалпы уақыт аралығындағы"
+
+msgid "stats.trends"
+msgstr "Трендтер"
+
+msgid "stats.unknown"
+msgstr ""
+
+msgid "stats.userStatistics"
+msgstr "Пайдаланушы статистикасы"
+
+msgid "stats.name.submissionsReceived"
+msgstr "Алынған материалдар"
+
+msgid "stats.name.submissionsSkipped"
+msgstr "Басқа материалдар"
+
+msgid "stats.name.submissionsInProgress"
+msgstr ""
+
+msgid "stats.name.submissionsImported"
+msgstr ""
+
+msgid "stats.name.submissionsAccepted"
+msgstr "Материалдар қабылданды"
+
+msgid "stats.name.submissionsDeclined"
+msgstr "Материалдар қабылданбады"
+
+msgid "stats.name.submissionsDeclinedDeskReject"
+msgstr "Қабылданбаған материалдар (бірден)"
+
+msgid "stats.name.submissionsDeclinedPostReview"
+msgstr "Қабылданбаған материалдар (қараудан кейін)"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Жарияланған материалдар"
+
+msgid "stats.name.daysToDecision"
+msgstr "Алғашқы редакциялық шешім қабылдаудан бірнеше күн бұрын"
+
+msgid "stats.name.daysToAccept"
+msgstr "Қабылдауға дейінгі күндер"
+
+msgid "stats.name.daysToReject"
+msgstr "Бас тартудан бірнеше күн бұрын"
+
+msgid "stats.name.acceptanceRate"
+msgstr "Қабылданғандардың пайызы"
+
+msgid "stats.name.declineRate"
+msgstr "Қабылданбағандардың пайызы"
+
+msgid "stats.name.declinedDeskRate"
+msgstr "Бірден бас тартылғандардың пайызы"
+
+msgid "stats.name.declinedReviewRate"
+msgstr "Қарап шыққаннан кейінгі қабылданбағандар пайызы"
+
+msgid "plugins.importexport.native.processFailed"
+msgstr "Процесс қатемен аяқталды. Қате/ескерту хабарлары төменде көрсетілген."
+
+msgid "plugins.importexport.native.export.submissions.results"
+msgstr "Жіберілгендердің экспорттық нәтижелері"
+
+msgid "plugins.importexport.native.export.download.results"
+msgstr "Экспортталған файлды жүктеп алыңыз"
+
+msgid "plugins.importexport.native.export.completed"
+msgstr "Экспорттау табысты аяқталды."
+
+msgid "plugins.importexport.native.export.completed.downloadFile"
+msgstr "Төмендегі түймені пайдаланып экспортталған файлды жүктеп алыңыз."
+
+msgid "plugins.importexport.native.common.any"
+msgstr "Жалпы элементтер"
+
+msgid "plugins.importexport.native.common.error.filter.configuration.count"
+msgstr "Қате сүзгі конфигурациясы [{$filterName}]: {$filterCount} даналары. Біреуі ғана болуы керек."
+
+msgid "plugins.importexport.common.cliError"
+msgstr "ҚАТЕ:"
+
+msgid "plugins.importexport.common.error.unknownContext"
+msgstr "Көрсетілген журнал жолы \"{$contextPath}\" жоқ."
+
+msgid "plugins.importexport.submission.cli.display"
+msgstr "\"{$submissionId}\" - \"{$submissionTitle}\""
+
+msgid "plugins.importexport.author.exportFailed"
+msgstr "Авторларды талдау кезінде қате орын алды"
+
+msgid "plugins.importexport.publication.exportFailed"
+msgstr "Жарияланымды талдау кезінде қате орын алды"
+
+msgid "emailTemplate.variable.allReviewersComments"
+msgstr "Барлық пікірлер аяқталған шолулардан алынған. Рецензент атаулары анонимді пікірлер үшін жасырылған"
+
+msgid "emailTemplate.variable.authorsWithAffiliation"
+msgstr ""
+
+msgid "emailTemplate.variable.context.passwordLostUrl"
+msgstr "Пайдаланушы жоғалған құпия сөзді қалпына келтіре алатын беттің URL мекенжайы"
+
+#, fuzzy
+msgid "emailTemplate.variable.context.submissionsUrl"
+msgstr "Барлық пайдаланушы тағайындаған жіберулерді көру үшін URL мекенжайы."
+
+msgid "emailTemplate.variable.context.userProfileUrl"
+msgstr ""
+
+#, fuzzy
+msgid "emailTemplate.variable.decision.name"
+msgstr "Қабылданған шешімнің атауы."
+
+#, fuzzy
+msgid "emailTemplate.variable.decision.description"
+msgstr "Қабылданған шешімнің сипаттамасы."
+
+#, fuzzy
+msgid "emailTemplate.variable.decision.stage"
+msgstr "Шешім қабылданған редакциялық жұмыс үрдісіндегі қадам."
+
+#, fuzzy
+msgid "emailTemplate.variable.decision.round"
+msgstr "Шешім қайта қарау қадамымен байланысты болса, бұл шешім қабылданған шолу кезеңі."
+
+msgid "emailTemplate.variable.discussion.subject"
+msgstr ""
+
+msgid "emailTemplate.variable.discussion.content"
+msgstr ""
+
+msgid "emailTemplate.variable.editorialReminder.outstandingTasks"
+msgstr ""
+
+msgid "emailTemplate.variable.editorialReminder.numberOfSubmissions"
+msgstr ""
+
+msgid "emailTemplate.variable.recipient.userFullName"
+msgstr "Алушының немесе барлық алушылардың аты-жөні"
+
+msgid "emailTemplate.variable.recipient.username"
+msgstr "Алушының немесе барлық алушылардың логині"
+
+msgid "emailTemplate.variable.recipient.reviewDueDate"
+msgstr ""
+
+msgid "emailTemplate.variable.recipient.responseDueDate"
+msgstr ""
+
+msgid "emailTemplate.variable.recipient.reviewAssignmentUrl"
+msgstr "Қарап шығуға арналған тапсырманың URL мекенжайы"
+
+msgid "emailTemplate.variable.recommendation"
+msgstr "Ұсынылған шешім, мысалы, жіберуді қабылдау"
+
+msgid "emailTemplate.variable.review.assignedDate"
+msgstr ""
+
+msgid "emailTemplate.variable.review.method"
+msgstr ""
+
+msgid "emailTemplate.variable.review.recommendation"
+msgstr ""
+
+msgid "emailTemplate.variable.review.round"
+msgstr ""
+
+msgid "emailTemplate.variable.review.files"
+msgstr ""
+
+msgid "emailTemplate.variable.review.name"
+msgstr ""
+
+#, fuzzy
+msgid "emailTemplate.variable.reviewType"
+msgstr "Қос анонимді немесе жалпыға бірдей сияқты әдепкі тексеру әдісінің сипаттамасы."
+
+msgid "emailTemplate.variable.reviewType.doubleAnonymous"
+msgstr "Бұл журнал екі рет анонимді рецензия жасайды. Рецензенттер сіз немесе сіздің үлескерлеріңіз туралы сәйкестендіру ақпаратын көрмейді. Сол сияқты, сіз жіберуіңізді кім қарағанын білмейсіз және рецензенттерден тікелей естімейтін боласыз."
+
+msgid "emailTemplate.variable.reviewType.anonymous"
+msgstr "Бұл журнал «анонимді рецензенттердің» рецензиясын жүргізеді. Сіздің атыңыз бен бірлескен авторларыңыздың аты-жөні рецензенттерге көрінетін болады; дегенмен, шолушылардың жеке басы анонимді болып қала береді."
+
+msgid "emailTemplate.variable.reviewType.open"
+msgstr "Бұл журнал ашық рецензия жүргізеді. Тексерушілер сіздің атыңызды және серіктестікіңізді, сондай-ақ серіктестеріңіздің аттары мен серіктестігін көреді. Сол сияқты, сіз рецензенттердің аты-жөні мен байланыстарын көресіз."
+
+msgid "emailTemplate.variable.sender.senderName"
+msgstr "Жіберушінің аты-жөні"
+
+msgid "emailTemplate.variable.sender.senderEmail"
+msgstr "Жіберушінің электрондық пошта мекенжайы"
+
+msgid "emailTemplate.variable.sender.signature"
+msgstr "Электрондық поштадағы жіберушінің қолы"
+
+msgid "emailTemplate.variable.site.siteContactName"
+msgstr "Сайттың негізгі байланыс тұлғасының аты-жөні"
+
+msgid "emailTemplate.variable.site.siteContactEmail"
+msgstr "Сайттың негізгі байланыс электрондық пошта мекенжайы"
+
+msgid "emailTemplate.variable.site.siteSignature"
+msgstr "Автоматтандырылған электрондық поштаға арналған веб-сайттың электрондық поштадағы жауап"
+
+msgid "emailTemplate.variable.stageAssignment.editors"
+msgstr "Бұл материалға редакторлар тағайындалған, кім шеше алады"
+
+msgid "emailTemplate.variable.submission.submissionTitle"
+msgstr "Материал атауы"
+
+msgid "emailTemplate.variable.submission.submissionId"
+msgstr "Бірегей материал идентификаторы"
+
+msgid "emailTemplate.variable.submission.submissionAbstract"
+msgstr "Материалдың аннотациясы"
+
+#, fuzzy
+msgid "emailTemplate.variable.submission.authorsShort"
+msgstr "Қысқа жол түріндегі автор есімдері"
+
+msgid "emailTemplate.variable.submission.authors"
+msgstr "Авторлардың толық аты-жөні"
+
+msgid "emailTemplate.variable.submission.authorSubmissionUrl"
+msgstr "Жіберуге автордың URL мекенжайы"
+
+msgid "emailTemplate.variable.submission.submissionUrl"
+msgstr "Түзету серверіндегі материалдың URL мекенжайы"
+
+msgid "emailTemplate.variable.submission.submissionPublishedUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.submission.submissionWizardUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.submission.submittingAuthorName"
+msgstr "Жіберу жұмыс процесіне тағайындалған автор аттары. Бұл әдетте өтініш беруші болып табылады"
+
+msgid "emailTemplate.variable.passwordResetUrl"
+msgstr "Құпия сөзді қалпына келтіруді растау үшін пайдаланушыға жіберілетін хэштелген URL мекенжайы"
+
+msgid "emailTemplate.variable.password"
+msgstr ""
+
+msgid "mailable.reviewerReinstate.name"
+msgstr "Рецензент қайта тағайындалды"
+
+msgid "mailable.reviewerResendRequest.name"
+msgstr ""
+
+msgid "emailTemplate.variable.submitterName"
+msgstr ""
+
+msgid "emailTemplate.variable.announcementTitle"
+msgstr ""
+
+msgid "emailTemplate.variable.announcementSummary"
+msgstr ""
+
+msgid "emailTemplate.variable.announcementUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.newSubmissions"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.declinedSubmissions"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.acceptedSubmissions"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.otherSubmissions"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.totalSubmissions"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.month"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.year"
+msgstr ""
+
+msgid "emailTemplate.variable.issue.issueIdentification"
+msgstr ""
+
+msgid "emailTemplate.variable.issue.issuePublishedUrl"
+msgstr ""
+
+msgid "mailTemplate.variable.statisticsReportNotify.year"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.editorialStatsLink"
+msgstr ""
+
+msgid "mailable.reviewerReinstate.description"
+msgstr "Бұл хат жойылған рецензент редактор болып қайта тағайындалғанда жіберіледі."
+
+msgid "mailable.reviewerResendRequest.description"
+msgstr ""
+
+msgid "mailable.reviewerUnassign.name"
+msgstr "Рецензент ретінде тағайындау жойылды"
+
+msgid "mailable.reviewerUnassign.description"
+msgstr "Бұл электрондық хабар өңдеуші рецензент тапсырмасынан бас тартқанда жіберіледі."
+
+msgid "mailable.validateEmailSite.name"
+msgstr "Электрондық пошта мекенжайын тексеру (веб-сайт)"
+
+msgid "mailable.validateEmailSite.description"
+msgstr "Бұл электрондық пошта жаңа пайдаланушы электрондық поштаны растауды қажет ететін сайтқа тіркелген кезде автоматты түрде жіберіледі."
+
+msgid "mailable.decision.notifyOtherAuthors.name"
+msgstr "Басқа авторларға хабарлау"
+
+msgid "mailable.decision.notifyOtherAuthors.description"
+msgstr "Бұл электрондық хат қолданушы ретінде тағайындалмаған материал авторларына шешім қабылданғаны туралы хабарлау үшін жіберіледі. Әдетте бұл жіберуші автордан басқалары."
+
+msgid "mailable.decision.notifyOtherAuthors.variable.message.description"
+msgstr "Авторға жіберілген электрондық хаттың көшірмесі"
+
+msgid "mailable.decision.notifyReviewer.name"
+msgstr ""
+
+msgid "mailable.decision.notifyReviewer.description"
+msgstr "Бұл электрондық хатты редактор рецензентке өзі қарап шыққан материал бойынша шешім қабылданғаны туралы хабарлау үшін жібереді."
+
+#, fuzzy
+msgid "mailable.decision.notifyReviewer.variable.decisionDescription"
+msgstr "Осы шешім туралы рецензенттерге жіберілген электрондық пошта хабарламасында жариялануы тиіс осы шешімнің қысқаша сипаттамасы."
+
+msgid "mailable.decision.notifyReviewer.variable.decisionDescription.accept"
+msgstr "Біз бұл материалды түзетусіз қабылдауды таңдадық."
+
+msgid "mailable.decision.notifyReviewer.variable.decisionDescription.decline"
+msgstr "Біз бұл материалды қабылдамау туралы шешім қабылдадық."
+
+msgid "mailable.decision.notifyReviewer.variable.decisionDescription.pendingRevisions"
+msgstr "Біз авторларды түзетулер енгізуге шақырдық."
+
+msgid "mailable.decision.notifyReviewer.variable.decisionDescription.resubmit"
+msgstr "Біз авторларды одан әрі қарау үшін өңделген нұсқасын ұсынуға шақырдық."
+
+msgid "mailable.decision.notifyReviewer.variable.decisionDescription.unassigned"
+msgstr ""
+
+msgid "mailable.decision.accept.notifyAuthor.name"
+msgstr "Материал қабылданды"
+
+msgid "mailable.decision.accept.notifyAuthor.description"
+msgstr "Бұл электрондық хат авторға жұмыстарының жарияланымға қабылданғаны туралы хабарлайды."
+
+#, fuzzy
+msgid "mailable.decision.backToCopyediting.notifyAuthor.name"
+msgstr "Материал өңдеуге қайтарылды"
+
+#, fuzzy
+msgid "mailable.decision.backToCopyediting.notifyAuthor.description"
+msgstr "Бұл электрондық хат авторға жұмыстарының өңдеуге қайтарылғаны туралы хабарлайды."
+
+msgid "mailable.decision.backFromCopyediting.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.backFromCopyediting.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.cancelReviewRound.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.cancelReviewRound.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.decline.notifyAuthor.name"
+msgstr "Материал қабылданбады"
+
+msgid "mailable.decision.decline.notifyAuthor.description"
+msgstr "Бұл электрондық хат авторға олардың материалының сараптамадан кейін қабылданбағаны туралы хабарлайды."
+
+#, fuzzy
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Материал қабылданбады"
+
+msgid "mailable.decision.newReviewRound.notifyAuthor.name"
+msgstr "Рецензиялаудың жаңа кезеңі басталды"
+
+msgid "mailable.decision.newReviewRound.notifyAuthor.description"
+msgstr "Бұл электрондық хат авторға оның материалын қараудың жаңа кезеңі басталғаны туралы хабарлайды."
+
+msgid "mailable.decision.requestRevisions.notifyAuthor.name"
+msgstr "Сұралған өзгертулер"
+
+msgid "mailable.decision.requestRevisions.notifyAuthor.description"
+msgstr "Бұл электрондық хат авторды тексеру кезінде автордан түзетулерді сұрау шешімі туралы хабарлайды."
+
+msgid "mailable.decision.resubmit.notifyAuthor.name"
+msgstr "Қайта рецензиялауға жіберіңіз"
+
+msgid "mailable.decision.resubmit.notifyAuthor.description"
+msgstr "Бұл электрондық хат авторды олардың материалына қатысты «қарау және қайта жіберу» шешімі туралы хабарлайды."
+
+msgid "mailable.decision.revertDecline.notifyAuthor.name"
+msgstr "Қабылданбаған материалды қалпына келтіріңіз"
+
+msgid "mailable.decision.revertDecline.notifyAuthor.description"
+msgstr "Бұл электрондық хат авторды қарап шыққаннан кейін жіберуден бас тарту туралы алдыңғы шешімнің күші жойылғаны туралы хабарлайды."
+
+msgid "mailable.decision.revertInitialDecline.notifyAuthor.name"
+msgstr "Материал қалпына келтірілмей-ақ қабылданбады"
+
+msgid "mailable.decision.revertInitialDecline.notifyAuthor.description"
+msgstr "Бұл электрондық хат автордың материалды қараусыз жіберуден бас тарту туралы алдыңғы шешімнің күші жойылғанын хабарлайды."
+
+msgid "mailable.decision.sendExternalReview.notifyAuthor.name"
+msgstr "Қарауға жіберілді"
+
+msgid "mailable.decision.sendExternalReview.notifyAuthor.description"
+msgstr "Бұл электрондық хат авторға олардың материалы қарау кезеңіне жіберіліп жатқаны туралы хабарлайды."
+
+msgid "mailable.decision.sendToProduction.notifyAuthor.name"
+msgstr "Шығаруға жіберілді"
+
+msgid "mailable.decision.sendToProduction.notifyAuthor.description"
+msgstr "Бұл электрондық хат авторға олардың қолданбасы шығару сатысына жіберіліп жатқаны туралы хабарлайды."
+
+msgid "mailable.decision.skipReview.notifyAuthor.name"
+msgstr "Қарап шығу өткізіп жіберілді"
+
+msgid "mailable.decision.skipReview.notifyAuthor.description"
+msgstr "Бұл электрондық хат авторға материалының тікелей өңдеу кезеңіне жіберілетінін және қаралмайтынын хабарлайды."
+
+msgid "mailable.decision.recommendation.notifyEditors.name"
+msgstr "Ұсыныс жасалды"
+
+msgid "mailable.decision.recommendation.notifyEditors.description"
+msgstr "Бұл хабар Аға редакторға немесе Бөлім редакторына олардың тағайындалған материалдың біріне редакциялық ұсыныс жасалғаны туралы хабарлайды. Бұл хабар редакторға тек редакциялық шешімді ұсынуға рұқсат етілген және уәкілетті редактордан редакциялық шешімдер қабылдауды талап еткенде пайдаланылады. Бұл опцияны мүшелерге жұмыстарын тағайындау кезінде таңдауға болады."
+
+msgid "mailable.reviewConfirm.name"
+msgstr "Қарап шығуды растау"
+
+msgid "mailable.reviewConfirm.description"
+msgstr "Тексеруші тексеру сұрауын қабылдағанда, бұл электрондық пошта арқылы жауап автоматты түрде жіберіледі"
+
+msgid "mailable.reviewDecline.name"
+msgstr "Қабылданбауды қарап шығу"
+
+msgid "mailable.reviewDecline.description"
+msgstr "Бұл электрондық хатты материалды қабылдамауға шешім қабылданған кезде тексеруші жібереді"
+
+msgid "mailable.reviewRemind.name"
+msgstr "Қайта қарауды еске салу"
+
+msgid "mailable.reviewRemind.description"
+msgstr ""
+
+msgid "mailable.reviewRemindAuto.name"
+msgstr "Қарап шығу туралы еске салғыш (Automated)"
+
+msgid "mailable.reviewRemindAuto.description"
+msgstr "Тексеруші тексеру мерзімі аяқталмаған кезде бұл электрондық хатты автоматты түрде жібереді."
+
+msgid "mailable.reviewAcknowledgement.name"
+msgstr ""
+
+msgid "mailable.reviewAcknowledgement.description"
+msgstr ""
+
+msgid "mailable.reviewResponseOverdueAuto.name"
+msgstr ""
+
+msgid "mailable.reviewResponseOverdueAuto.description"
+msgstr "Бұл электрондық пошта шолушының қарауды растау күні өткен кезде автоматты түрде жіберіледі (Параметрлер> Жұмыс үрдісі> Қарау бөліміндегі Қарау опцияларын қараңыз) және шолушының сілтеме арқылы тікелей қатынасы өшірілген. Жоспарланған тапсырмалар қосылып, конфигурациялануы керек (сайттың конфигурация файлын қараңыз)."
+
+msgid "mailable.reviewRequest.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.reviewRequest.description"
+msgstr "Бұл электрондық хатта жылғы редактор-бөлімнің сын-пікір жазушысына өтіну қарай сын-пікір жазушысына қабылдауға немесе қабылдамауға міндетті сараптау бойынша ұсыну."
+
+msgid "mailable.reviewRequestSubsequent.name"
+msgstr ""
+
+msgid "mailable.reviewRequestSubsequent.description"
+msgstr "Это письмо редактора раздела, отправляемое рецензенту, с запросом согласия или отказа от выполнения рецензирования материала во втором или последующих раундах рецензирования. В письме приводится информация о материале, такая как название и аннотация, срок выполнения рецензии и как получить доступ к самому материалу. Это сообщение используется, если выбран стандартный процесс рецензирования в Управление > Настройки > Рабочий процесс > Рецензирование."
+
+msgid "plugins.importexport.common.error.currentPublicationNullOrMissing"
+msgstr ""
+
+msgid "plugins.importexport.common.error.submissionChildFailed"
+msgstr ""
+
+msgid "mailable.editorialReminder.name"
+msgstr ""
+
+msgid "mailable.editorialReminder.description"
+msgstr ""
+
+msgid "mailable.passwordResetRequested.name"
+msgstr ""
+
+msgid "mailable.passwordResetRequested.description"
+msgstr "Бұл электрондық пошта тіркелген қолданушыға парольді ұмытып қалғанын немесе сайтқа кіре алмайтындығын айтқан кезде жіберіледі. Хатта пайдаланушы құпия сөзін қалпына келтіре алатын сілтеме (URL) бар."
+
+msgid "mailable.userRegister.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.userRegister.description"
+msgstr "Бұл хат жаңадан тіркелген пайдаланушыға жіберіледі, оны жүйеде қарсы алады және оған сайтқа кіру үшін пайдаланушы аты мен құпия сөзді айтады."
+
+msgid "mailable.reviewerRegister.name"
+msgstr ""
+
+msgid "mailable.reviewerRegister.description"
+msgstr "Бұл электрондық пошта жаңадан тіркелген шолушыға жіберіледі, оны жүйеде қарсы алады және сайтқа кіру үшін пайдаланушы аты мен құпия сөзді береді."
+
+msgid "mailable.submissionSavedForLater.name"
+msgstr ""
+
+msgid "mailable.submissionSavedForLater.description"
+msgstr ""
+
+msgid "mailable.submissionAck.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.submissionAck.description"
+msgstr "Бұл хат (егер қосылған болса) журналға материалды жіберу процесін аяқтаған кезде авторға автоматты түрде жіберіледі. Хатта материалдың редакциялық процесс арқылы өтуін қадағалау туралы ақпарат бар және жіберілген материал үшін авторға алғыс айтылады."
+
+msgid "mailable.submissionAckNotAuthor.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.submissionAckNotAuthor.description"
+msgstr "Бұл электрондық пошта, егер ол қосылған болса, жіберуде көрсетілген авторларға автоматты түрде жіберіледі, олар жіберуші автор емес."
+
+msgid "mailable.discussionSubmission.name"
+msgstr ""
+
+msgid "mailable.discussionSubmission.description"
+msgstr ""
+
+msgid "mailable.discussionReview.name"
+msgstr ""
+
+msgid "mailable.discussionReview.description"
+msgstr ""
+
+msgid "mailable.discussionCopyediting.name"
+msgstr ""
+
+msgid "mailable.discussionCopyediting.description"
+msgstr ""
+
+msgid "mailable.discussionProduction.name"
+msgstr ""
+
+msgid "mailable.discussionProduction.description"
+msgstr ""
+
+msgid "mailable.revisedVersionNotify.name"
+msgstr ""
+
+msgid "mailable.revisedVersionNotify.description"
+msgstr "Бұл мақала автордың мақаланың жаңартылған нұсқасын жүктеген кезде автоматты түрде тағайындалған редакторға жіберіледі."
+
+msgid "mailable.announcementNotify.name"
+msgstr ""
+
+msgid "mailable.announcementNotify.description"
+msgstr "Бұл электрондық пошта жаңа тізім жасалған кезде жіберіледі."
+
+msgid "mailable.statisticsReportNotify.name"
+msgstr ""
+
+msgid "mailable.editReviewNotify.name"
+msgstr ""
+
+msgid "mailable.editReviewNotify.description"
+msgstr ""
+
+msgid "mailable.reviewCompleteNotifyEditors.name"
+msgstr ""
+
+msgid "mailable.reviewCompleteNotifyEditors.description"
+msgstr ""
+
+msgid "manager.people.authSource"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.decision.backToReview.notifyAuthor.name"
+msgstr "Материал қайта қарауға жіберілді"
+
+#, fuzzy
+msgid "mailable.decision.backToReview.notifyAuthor.description"
+msgstr "Бұл электрондық хат авторға олардың материалы қайта қарау кезеңіне жіберілгенін хабарлайды."
+
+#, fuzzy
+msgid "mailable.decision.backToSubmission.notifyAuthor.name"
+msgstr "Материал кері жіберілді"
+
+#, fuzzy
+msgid "mailable.decision.backToSubmission.notifyAuthor.description"
+msgstr "Бұл электрондық хат авторға олардың материалы жіберу кезеңіне қайтарылғаны туралы хабарлайды."
+
+msgid "manager.manageEmails"
+msgstr ""
+
+msgid "manager.manageEmailTemplates.description"
+msgstr ""
+
+msgid "manager.mailables.addTemplates"
+msgstr ""
+
+msgid "manager.mailables.templates"
+msgstr ""
+
+msgid "manager.mailables.editTemplate"
+msgstr ""
+
+msgid "manager.mailables.removeTemplate"
+msgstr ""
+
+msgid "manager.mailables.removeTemplate.confirm"
+msgstr ""
+
+msgid "manager.mailables.resetTemplate"
+msgstr ""
+
+msgid "manager.mailables.resetTemplate.confirm"
+msgstr ""
+
+msgid "manager.mailables.search"
+msgstr ""
+
+msgid "manager.emailTemplate.name.description"
+msgstr ""
+
+msgid "manager.newSubmission"
+msgstr ""
+
+msgid "manager.newSubmission.description"
+msgstr ""
+
+msgid "manager.submissionAck.description"
+msgstr ""
+
+msgid "manager.submissionAck.off"
+msgstr ""
+
+msgid "manager.submissionAck.submittingAuthor"
+msgstr ""
+
+msgid "manager.submissionAck.allAuthors"
+msgstr ""
+
+msgid "manager.editorialDecisions"
+msgstr ""
+
+msgid "manager.editorialDecisions.description"
+msgstr ""
+
+msgid "manager.forEditors"
+msgstr ""
+
+msgid "manager.forEditors.description"
+msgstr ""
+
+msgid "manager.editorialStatistics"
+msgstr ""
+
+msgid "manager.editorialStatistics.description"
+msgstr ""
+
+msgid "manager.editorialStatistics.on"
+msgstr ""
+
+msgid "manager.editorialStatistics.off"
+msgstr ""
+
+msgid "manager.submitWithCategories.description"
+msgstr ""
+
+msgid "manager.submitWithCategories.yes"
+msgstr ""
+
+msgid "manager.submitWithCategories.no"
+msgstr ""
+
+msgid "mailable.copyeditRequest.name"
+msgstr ""
+
+msgid "mailable.editorAssign.name"
+msgstr ""
+
+msgid "mailable.layoutRequest.name"
+msgstr ""
+
+msgid "mailable.system"
+msgstr ""
+
+msgid "mailable.versionCreated.name"
+msgstr ""
+
+msgid "mailable.reviewComplete.name"
+msgstr ""
+
+msgid "mailable.reviewEdit.name"
+msgstr ""
+
+msgid "mailable.submissionAckOtherAuthors.name"
+msgstr ""
+
+msgid "mailable.editorAssigned.name"
+msgstr ""
+
+msgid "mailable.editorAssigned.description"
+msgstr ""
+
+msgid "mailable.editorAssignedManual.name"
+msgstr ""
+
+msgid "mailable.submissionNeedsEditor.name"
+msgstr ""
+
+msgid "manager.payment.item"
+msgstr "Элемент"
+
+msgid "manager.importExport.status.done"
+msgstr "Аяқталды"
+
+msgid "manager.importExport.runs"
+msgstr "Нәтижелер"
+
+msgid "manager.importExport.messages"
+msgstr "Хабарламалар"
+
+msgid "manager.statistics.reports.counter.institution"
+msgstr "Оқырмандар"
+
+msgid "manager.statistics.reports.from"
+msgstr "-нен"
+
+msgid "manager.statistics.reports.users"
+msgstr "Пайдаланушылар"
+
+msgid "manager.setup.permissions"
+msgstr "Құқықтар"
+
+#~ msgid "doi.manager.settings.doiSuffixLegacyUser"
+#~ msgstr "Пайдаланушы анықтаған бұрын қол жетімді үлгі. Енді қолданылмайды."
+
+#~ msgid "doi.manager.settings.enableFor"
+#~ msgstr "{$objects} DOI-ге тағайындалады"
+
+#~ msgid "manager.setup.enableDois.enable"
+#~ msgstr "DOIды қосу"
+
+#~ msgid "mailable.discussionMessage.description"
+#~ msgstr "Бұл электрондық хабар талқылауға жаңа хабар қосылғанда автоматты түрде талқылауға қатысушыларға жіберіледі."
+
+#~ msgid "mailable.discussionMessage.name"
+#~ msgstr "Жаңа пост талқылауда"
+
+#~ msgid "emailTemplate.variable.recipient.submissionReviewUrl"
+#~ msgstr "Тексеру тапсырмасының URL мекенжайы"
+
+#, fuzzy
+#~ msgid "emails.reviewRemind.body"
+#~ msgstr "Бұл электрондық хатты Редактор рецензентке материалдардың қарастырылуы тиіс екенін еске салу үшін жібереді"
+
+msgid "manager.setup.competingInterests.requireAuthors"
+msgstr "Требовать от авторов представлять Декларацию о конфликте интересов вместе с отправляемым материалом."
+
+msgid "manager.setup.masthead"
+msgstr "Шығыс деректер"
+
+msgid "plugins.importexport.common.validation"
+msgstr "Проверять XML перед экспортом и регистрацией."
+
+msgid "manager.distribution.access"
+msgstr "Қол жетімді"
+
+msgid "manager.distribution.copyrightYearBasis.description"
+msgstr "Мақалаға авторлық құқық күнін анықтаудың әдепкі әдісін таңдаңыз. Бұл әдепкі мәнді әр жағдайда өзгертуге болады. Егер сіз мақалаларды «редакцияға түскен күнінен бастап» жарияласаңыз, басылымның жарияланған күнін пайдаланбаңыз."
+
+msgid "manager.distribution.copyrightYearBasis.issue"
+msgstr "Шығарылымның жарияланған күнін қолдану"
+
+msgid "manager.distribution.copyrightYearBasis.submission"
+msgstr "Мақаланың жарияланған күнін қолданыңыз"
+
+msgid "manager.distribution.publication"
+msgstr "Басылым"
+
+msgid "manager.distribution.publishingMode"
+msgstr "Жариялау ережесі"
+
+msgid "manager.distribution.publishingMode.none"
+msgstr "OJS журналының мазмұнын желіде жариялау үшін қолданылмайды."
+
+msgid "manager.distribution.publishingMode.openAccess"
+msgstr "Журнал оның мазмұнына ашық қолжетімділікті қамтамасыз етеді."
+
+msgid "manager.distribution.publishingMode.subscription"
+msgstr "Журнал мазмұнының кейбіріне немесе барлығына қол жеткізу үшін жазылуды қажет етеді."
+
+msgid "manager.setup.enableDois.description"
+msgstr "Сандық нысан идентификаторларын (DOI) мақалаларға, шығарылымдарға және галлелерге тағайындаңыз."
+
+#, fuzzy
+msgid "doi.manager.settings.doiObjectsRequired"
+msgstr "DOI-ы тағайындалуы керек нысандарды таңдаңыз."
+
+msgid "doi.manager.settings.doiSuffixLegacy"
+msgstr "Әдеттегі үлгілерді пайдаланыңыз.<br />%j.v%vi%i шығарылымдар үшін<br />%j.v%vi%i.%a мақалалар үшін<br />%j.v%vi%i.%a.G%G галлеялар үшін."
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "Көшірмені өңдеу кезеңінде"
+
+msgid "manager.website.archiving"
+msgstr "Мұрағатталуда"
+
+msgid "manager.files.note"
+msgstr "Ескерту: Файл менеджері - бұл журналға байланысты файлдар мен каталогтарды тікелей қарауға және басқаруға мүмкіндік беретін қосымша мүмкіндік."
+
+msgid "manager.journalManagement"
+msgstr "Журналды басқару"
+
+msgid "manager.language.ui"
+msgstr "Қолданушы интерфейсі"
+
+msgid "manager.language.submissions"
+msgstr "Жіберілген материалдар"
+
+msgid "manager.language.forms"
+msgstr "Формалар"
+
+msgid "manager.language.confirmDefaultSettingsOverwrite"
+msgstr "Бұл қандай да бір тілге байланысты журнал параметрлерін қайта анықтайды"
+
+msgid "manager.languages.languageInstructions"
+msgstr "OJS пайдаланушыларға жүйе қолдайтын кез келген тілде қол жетімді болуы мүмкін. Сонымен қатар, OJS көп тілді жүйе ретінде әрекет ете алады, бұл пайдаланушыларға әр беттегі тілдер арасында ауысуға және бірнеше қосымша тілдерді нақты деректерді енгізуге мүмкіндік береді. <br /> <br /> Егер қолдау көрсетілетін OJS төменде көрсетілмесе, сайт әкімшісінен сайтты басқару интерфейсінен тіл орнатуды сұраңыз. Жаңа тілдерді қолдауды қосу бойынша нұсқауларды OJS құжаттамасынан қараңыз."
+
+msgid "manager.languages.noneAvailable"
+msgstr "Кешіріңіз, қосымша тілдер жоқ. Егер сіз осы журналға қосымша тілдерді қосқыңыз келсе, сайт әкімшісіне хабарласыңыз."
+
+msgid "manager.languages.primaryLocaleInstructions"
+msgstr "Бұл тіл журналдың сайты үшін бастапқы тіл болады."
+
+msgid "manager.managementPages"
+msgstr "Басқару беттері"
+
+msgid "manager.payment.action"
+msgstr "Әрекет"
+
+msgid "manager.payment.addPayment"
+msgstr "Төлемді енгізіңіз"
+
+msgid "manager.payment.amount"
+msgstr "Сомасы"
+
+msgid "manager.payment.authorFees"
+msgstr "Авторлық төлемдер"
+
+msgid "manager.payment.authorFeesDescription"
+msgstr "Авторлық төлемдерді қосу үшін төмендегі төлем сомаларын енгізіңіз."
+
+msgid "manager.payment.currencymessage"
+msgstr "OJS валюталық айырбастауды жүзеге асырмайды. Егер сіз жазылым үшін төлемдерді қабылдайтын болсаңыз, жазылым үшін төлем валютасы осы жерде көрсетілген валютаға сәйкес келетініне көз жеткізіңіз."
+
+msgid "manager.payment.description"
+msgstr "Сипаттама"
+
+msgid "manager.payment.details"
+msgstr "Толық мәліметтер"
+
+msgid "manager.payment.editSubscription"
+msgstr "Жазылымды өңдеу"
+
+msgid "manager.payment.enable"
+msgstr "Қосу"
+
+msgid "manager.payment.feePaymentOptions"
+msgstr "Төлем параметрлері"
+
+msgid "manager.payment.form.numeric"
+msgstr "Барлық бағалар оң сандар болуы керек (бөлшек мәндерді қолдануға болады)"
+
+msgid "manager.payment.generalFees"
+msgstr "Жалпы төлемдер"
+
+msgid "manager.payment.generalFeesDescription"
+msgstr "«Қауымдастырылған мүшелік» сілтемесі «Ережелер» бөліміндегі «Журнал туралы» бетінде пайда болады."
+
+msgid "manager.payment.generalOptions"
+msgstr "Жалпы параметрлер"
+
+msgid "manager.payment.noPayments"
+msgstr "Төлемдер жоқ"
+
+msgid "manager.payment.notFound"
+msgstr "Табылмады"
+
+msgid "manager.payment.options"
+msgstr "Параметрлер"
+
+msgid "manager.payment.options.acceptSubscriptionPayments"
+msgstr "Бұл жазылым түрлерін, құнын және ұзақтығын журналдың \"Жазылым менеджері\" басқаратын \"Жазылымдар\" бөліміндегі төлемдерді қосады."
+
+msgid "subscriptionManager.subscription.confirmRemove"
+msgstr "Осы жазылымды жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "manager.payment.options.enablePayments"
+msgstr "Бұл журнал үшін төлемдер қосылады. Төлем жасау үшін пайдаланушылар сайтқа өз тіркелгісін пайдаланып кіруі керек екенін ескеріңіз."
+
+msgid "manager.payment.options.fee"
+msgstr "Төлем"
+
+msgid "manager.payment.options.feeDescription"
+msgstr "Төлем сипаттамасы"
+
+msgid "manager.payment.options.feeName"
+msgstr "Төлем атауы"
+
+msgid "manager.payment.options.membershipFee"
+msgstr "Қауымдастырылған мүшелік"
+
+msgid "manager.payment.options.onlypdf"
+msgstr "Шығарылымдар мен мақалалардың PDF нұсқаларына ғана қол жеткізуді шектеу"
+
+msgid "manager.payment.options.publicationFee"
+msgstr "Мақаланы өңдеу ақысы"
+
+msgid "manager.payment.options.purchaseArticleFee"
+msgstr "Мақала сатып алу"
+
+msgid "manager.payment.options.purchaseIssueFee"
+msgstr "Сатып алу мәселесі"
+
+msgid "manager.payment.options.text"
+msgstr "Төлем әдісінің сипаттамасы"
+
+msgid "manager.payment.paymentId"
+msgstr "Төлем идентификаторы"
+
+msgid "manager.payment.paymentMethod"
+msgstr "Төлем тәсілі"
+
+msgid "manager.payment.paymentMethod.description"
+msgstr "Бұл беттен төмендегі төлем әдістері модульдерінің кез келгенін конфигурациялауға болады."
+
+msgid "manager.payment.paymentMethods"
+msgstr "Төлем әдістері"
+
+msgid "manager.payment.paymentType"
+msgstr "Төлем түрі"
+
+msgid "manager.payment.readerFees"
+msgstr "Оқырман төлемдері"
+
+msgid "manager.payment.readerFeesDescription"
+msgstr "Таңдалған түрлеріне байланысты сипаттамасы мен бағалары бірге (төменде өзгертілуі мүмкін) \"Ережелер\" бөлімінде «Журнал туралы» бетінде, сондай-ақ төлем қажет болатын барлық жерде пайда болады."
+
+msgid "manager.payment.records"
+msgstr "Жазбалар"
+
+msgid "manager.paymentTypes"
+msgstr "Төлем түрлері"
+
+msgid "manager.payment.userName"
+msgstr "Төлем идентификаторы"
+
+msgid "manager.people.allEnrolledUsers"
+msgstr "Бұл журналға тіркелген пайдаланушылар"
+
+msgid "manager.people.allJournals"
+msgstr "Барлық журналдар"
+
+msgid "manager.people.allSiteUsers"
+msgstr "Осы сайттан пайдаланушыны журналға жазыңыз"
+
+msgid "manager.people.showNoRole"
+msgstr "Рөлі жоқ қолданушыларды көрсету"
+
+msgid "manager.people.allUsers"
+msgstr "Барлық тіркелген қолданушылар"
+
+msgid "manager.people.confirmRemove"
+msgstr "Бұл қолданушы осы журналдан жойылсын ба? Бұл әрекет осы тарихтағы қолданушыға тағайындалған барлық рөлдерді болдырмайды."
+
+msgid "manager.people.emailUsers.selectTemplate"
+msgstr "Үлгіні таңдаңыз"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Бар қолданушыны тіркеу"
+
+msgid "manager.people.enrollSyncJournal"
+msgstr "Журналмен"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Басқа пайдаланушы тіркелгісіне қосылу үшін пайдаланушыны (немесе бірнеше) таңдаңыз (мысалы, біреудің екі есептік жазбасы болғанда). Алдымен таңдалған есептік жазбалар жойылады және барлық байланысты мазмұн, редакциялық тапсырмалар және т.б. екінші есептік жазбаға қосылады."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Алдыңғы пайдаланушылардың авторлық құқығын, олардың редакторлық тапсырмаларын және т.б. беру үшін пайдаланушыны таңдаңыз."
+
+msgid "manager.people.roleEnrollment"
+msgstr "{$role} рөлін тағайындау"
+
+msgid "manager.people.syncUserDescription"
+msgstr "Тапсырмаларды синхрондау белгілі бір журналда белгілі бір рөл тағайындалған барлық пайдаланушыларды сол журналдағы сол рөлге жазады. Бұл мүмкіндік журналдар арасында пайдаланушылардың жалпы жиынтығын (мысалы, рецензенттерді) синхрондауға мүмкіндік береді."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Аннотация қажет емес"
+
+msgid "manager.sections.assigned"
+msgstr "Бұл бөлімнің редакторлары"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Бұл бөлімді біржола жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "manager.sections.alertDelete"
+msgstr "Бұл бөлімді жоймас бұрын, оған жіберілген мақалаларды басқа бөлімдерге көшіру керек."
+
+msgid "manager.sections.create"
+msgstr "Бөлімді құру"
+
+msgid "manager.section.sectionEditorInstructions"
+msgstr "Мақалалар бөлім редакторына автоматты түрде тағайындалуы үшін осы бөлімге бөлім өңдегішін қосыңыз. (Немесе бөлім редакторлары тауарды алғаннан кейін қолмен тағайындалуы мүмкін). Егер бөлім редакторы тағайындалса, оған автоматты түрде осы бөлімге жіберілген материалдар үшін ШОЛУ процесін және / немесе ӨҢДЕУ процесін (әдеби редакциялау, макет және түзету) бақылау үшін тағайындалуы мүмкін. Бөлім редакторлары Журналдарды басқару бөліміндегі Рөлдер айдарындағы Бөлім редакторлары сілтемесін басу арқылы жасалады."
+
+msgid "manager.sections.editorRestriction"
+msgstr "Мақалаларды тек редакторлар мен бөлім редакторлары жібере алады."
+
+msgid "manager.sections.editors"
+msgstr "Бөлім редакторлары"
+
+msgid "manager.sections.confirmDeactivateSection.error"
+msgstr "Кем дегенде бір бөлім белсенді болуы керек. Бұл журналға материалдарды жіберуді өшіру үшін жұмыс процесінің параметрлеріне өтіңіз."
+
+msgid "manager.sections.form.abbrevRequired"
+msgstr "Бөлім тақырыбының аббревиатурасы қажет"
+
+msgid "manager.sections.form.mustAllowPermission"
+msgstr "Әрбір бөлім өңдегішінің тапсырмасы үшін кемінде бір құсбелгі қойылғанын тексеріңіз."
+
+msgid "manager.sections.form.reviewFormId"
+msgstr "Дұрыс рецензия формасын таңдағаныңызға көз жеткізіңіз."
+
+msgid "manager.sections.form.titleRequired"
+msgstr "Бөлімге тақырып қажет."
+
+msgid "manager.sections.hideTocAuthor"
+msgstr "Осы бөлімдегі материалдардың авторларының аты-жөнін шығарылымдар мазмұнынан алып тастау."
+
+msgid "manager.sections.hideTocTitle"
+msgstr "Мәселелердің мазмұнынан осы бөлімнің тақырыбын алып тастау."
+
+msgid "manager.sections.identifyType"
+msgstr "Осы бөлімде жарияланған материалдарды келесідей белгілеңіз"
+
+msgid "manager.sections.identifyTypeExamples"
+msgstr "(Мысалы, «Рецензияланған мақала», «Кітапқа шолу», «Маман пікірі» т.б.)"
+
+msgid "manager.sections.indexed"
+msgstr "Индекстелуде"
+
+msgid "manager.sections.noneCreated"
+msgstr "Бөлімдер құрылмаған."
+
+msgid "manager.sections.open"
+msgstr "Материалдарды қабылдау үшін ашық"
+
+msgid "manager.sections.policy"
+msgstr "Бөлім ережесі"
+
+msgid "manager.sections.readingTools"
+msgstr "Оқырман құралдары"
+
+msgid "manager.sections.reviewed"
+msgstr "Рецензиялануда"
+
+msgid "manager.sections.submissionIndexing"
+msgstr "Журналды индекстеу кезінде есепке алынбайды"
+
+msgid "manager.sections.submissionReview"
+msgstr "Рецензияланбайды"
+
+msgid "manager.section.submissionsToThisSection"
+msgstr "Журналдың осы бөліміне жіберілген материалдар"
+
+msgid "manager.sections.unassigned"
+msgstr "Қолжетімді бөлім редакторлары"
+
+msgid "manager.sections.wordCount"
+msgstr "Сөздер саны"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "Осы бөлім үшін аннотациядағы сөздердің санын шектеу (0-шектеусіз)"
+
+msgid "manager.setup"
+msgstr "Журнал баптаулары"
+
+msgid "manager.setup.homepageContent"
+msgstr "Журналдың негізгі бетінің мазмұны"
+
+msgid "manager.setup.homepageContentDescription"
+msgstr "Әдепкі журналдың басты беті навигациялық сілтемелерден тұрады. Негізгі беттегі қосымша мазмұнды келесі опциялардың бірін немесе бірнешеуін пайдаланып қосуға болады, олар бетте көрсетілген ретпен пайда болады."
+
+msgid "manager.setup.useStyleSheet"
+msgstr "Журнал стильдерінің кестесі"
+
+msgid "manager.setup.contextName"
+msgstr "Журнал атауы"
+
+msgid "manager.setup.pageHeader"
+msgstr "Верхний колонтитул страницы журнала"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Контент"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Добавить информацию о журнале"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Добавить элемент в контрольный список"
+
+msgid "manager.setup.addItem"
+msgstr "Добавить элемент"
+
+msgid "manager.setup.addItemtoAboutJournal"
+msgstr "Добавить элемент на страницу «О журнале»"
+
+msgid "manager.setup.addNavItem"
+msgstr "Добавить элемент"
+
+msgid "manager.setup.addReviewerDatabaseLink"
+msgstr "Добавить новую ссылку на базу данных"
+
+msgid "manager.setup.addSponsor"
+msgstr "Добавить организацию-спонсора"
+
+msgid "manager.setup.alternateHeader"
+msgstr "Альтернативный заголовок"
+
+msgid "manager.setup.alternateHeaderDescription"
+msgstr "В качестве альтернативы, вместо названия и логотипа, в текстовое поле ниже может быть вставлена HTML-версия заголовка. Оставьте текстовое поле пустым, если альтернативный заголовок не нужен."
+
+msgid "manager.setup.announcements"
+msgstr "Объявления"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Описание"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Введите любую информацию, которая будет показана на странице «Объявления»."
+
+msgid "manager.setup.appearInAboutJournal"
+msgstr "(появится в разделе «О журнале») "
+
+msgid "manager.setup.competingInterests.requireReviewers"
+msgstr "Требовать от рецензентов представлять Декларацию о конфликте интересов с каждой отправляемой рецензией."
+
+msgid "manager.setup.history"
+msgstr "История журнала"
+
+msgid "manager.setup.historyDescription"
+msgstr "Этот текст появится в разделе «О журнале» на сайте, он может быть использован для описания изменения названий журнала, состава редакции и другой информации, связанной с историей публикации журнала."
+
+msgid "manager.setup.currentIssue"
+msgstr "Текущий выпуск"
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Шаг 5. Настройка внешнего вида"
+
+msgid "manager.setup.details"
+msgstr "Детали"
+
+msgid "manager.setup.details.description"
+msgstr "Название журнала, ISSN, контакты, спонсоры и поисковые машины."
+
+msgid "manager.setup.disableUserRegistration"
+msgstr "Управляющий журнала будет регистрировать всех пользователей. Редакторы или редакторы разделов могут регистрировать учетные записи для рецензентов."
+
+msgid "manager.setup.discipline"
+msgstr "Академические дисциплины и разделы дисциплин"
+
+msgid "manager.setup.disciplineDescription"
+msgstr "Полезно использовать, когда журнал выходит за рамки одной дисциплины и/или авторы присылают междисциплинарные материалы."
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(Например: История; Образование; Социология; Психология; Культурология; Право)"
+
+msgid "manager.setup.disciplineProvideExamples"
+msgstr "Приведите примеры соответствующих академических дисциплин для этого журнала"
+
+msgid "manager.setup.displayCurrentIssue"
+msgstr "Добавить содержание для текущего выпуска (если оно доступно)."
+
+msgid "manager.setup.editorDecision"
+msgstr "Решение редакции"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Адрес для ошибок"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "В случае возникновения проблем с доставкой письма электронной почты сообщение об ошибке будет направлено на этот адрес."
+
+msgid "manager.setup.emailBounceAddress.disabled"
+msgstr "Чтобы отправлять недоставленные письма на адрес для ошибок, администратор сайта должен включить параметр <code>allow_envelope_sender</code> в конфигурационном файле сайта. Также может потребоваться настройка сервера, описание этой настройки приведено в документации OJS."
+
+msgid "manager.setup.emails"
+msgstr "Идентификация в письме электронной почты"
+
+msgid "manager.setup.emailSignature"
+msgstr "Подпись"
+
+#, fuzzy
+msgid "manager.setup.emailSignature.description"
+msgstr "Подготовленные письма, отправляемые системой от имени журнала, будут содержать следующую подпись, добавленную в конце письма."
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Включить объявления"
+
+msgid "manager.setup.enableAnnouncements.description"
+msgstr "Объявления можно публиковать, чтобы информировать читателей о новостях и событиях журнала. Опубликованные объявления будут появляться на странице «Объявления»."
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Показывать на главной странице"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Сколько объявлений показывать на главной странице. Оставьте поле пустым, если вы не хотите показывать объявления на главной странице."
+
+msgid "manager.setup.enableUserRegistration"
+msgstr "Посетители могут зарегистрировать учетную запись в журнале."
+
+msgid "manager.setup.focusAndScope"
+msgstr "Концепция журнала"
+
+msgid "manager.setup.focusAndScope.description"
+msgstr "Опишите для авторов, читателей и библиотек диапазон статей и других материалов, которые будет публиковать журнал."
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Для авторов, чтобы проиндексировать их работу"
+
+msgid "manager.setup.forAuthorsToIndexTheirWorkDescription"
+msgstr "OJS поддерживает протокол сбора метаданных <a href=\"http://www.openarchives.org/\" target=\"_blank\">Open Archives Initiative</a>, который становится стандартом для обеспечения хорошо индексированного доступа к электронным исследовательским ресурсам в мировом масштабе. Авторы будут использовать аналогичный шаблон для предоставления метаданных о своем материале. Управляющий журналом должен выбрать категории для индексирования и предоставить авторам соответствующие примеры, чтобы помочь в индексировании их работ."
+
+msgid "manager.setup.form.issnInvalid"
+msgstr "Указан некорректный ISSN."
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Байланысатын адамның электрондық пошта мекенжайы қажет."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Байланысатын адамның аты -жөні қажет."
+
+msgid "manager.setup.form.journalInitialsRequired"
+msgstr "Журнал атауының қысқартылуы қажет."
+
+msgid "manager.setup.form.journalTitleRequired"
+msgstr "Журналдың атауы міндетті."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Бір материалға рецензенттер саны қажет."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Техникалық қолдау көрсететін адамның электрондық пошта мекенжайы қажет."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Техникалық қолдау көрсететін адамның аты -жөні міндетті."
+
+msgid "manager.setup.generalInformation"
+msgstr "жалпы ақпарат"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Қадам 1. Журнал туралы мәліметтер"
+
+msgid "manager.setup.guidelines"
+msgstr "Басқару"
+
+msgid "manager.setup.guidingSubmissions"
+msgstr "3 -қадам. Материалдарды жіберу"
+
+msgid "manager.setup.identity"
+msgstr "Журналдың сәйкестігі"
+
+msgid "manager.setup.includeCreativeCommons"
+msgstr "Тиісті уақытта жұртшылыққа дереу немесе уақытша ашылатын журналдарда жарияланған барлық жұмыстарға Creative Commons лицензиясын қосыңыз."
+
+msgid "manager.setup.information"
+msgstr "Ақпарат"
+
+msgid "manager.setup.information.description"
+msgstr "Кітапханаларға, әлеуетті авторлар мен оқырмандарға арналған журналдың қысқаша сипаттамасы. Сипаттамалар «Ақпарат» блогы қосылған кезде сайттың бүйірлік тақтасында болады."
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Авторлар үшін"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Кітапханалар үшін"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Оқырмандар үшін"
+
+msgid "manager.setup.initialIssue"
+msgstr "Бірінші басылым"
+
+msgid "manager.setup.initialIssueDescription"
+msgstr "Таңдалған форматқа байланысты OJS көмегімен шығарылатын бірінші нөмірдің шығарылымын, томын және / немесе шығарылған жылын көрсетіңіз:"
+
+msgid "manager.setup.institution"
+msgstr "Ұйым"
+
+msgid "manager.setup.itemsDescription"
+msgstr "Шарлау тақтасының элементтерін беттің жоғарғы жағында пайда болатын ағымдағы жиынға қосуға болады (Басты, Туралы, Пайдаланушы беті және т.б.)."
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Әр бетке арналған элементтер"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Тізімде көрсетілген элементтер санын (мазмұн, пайдаланушылар немесе өңдеу тапсырмалары сияқты) шектеңіз. Келесі бетте келесі элементтер көрсетіледі."
+
+msgid "manager.setup.journalAbbreviation"
+msgstr "Журнал атауының қысқартылуы"
+
+msgid "manager.setup.journalArchiving"
+msgstr "Журналды мұрағаттау"
+
+msgid "manager.setup.contextSummary"
+msgstr "Журналға шолу"
+
+msgid "manager.setup.contextAbout"
+msgstr "Журнал туралы"
+
+msgid "manager.setup.contextAbout.description"
+msgstr "Мұнда журнал туралы оқырмандарға, авторларға немесе рецензенттерге қызықты болуы мүмкін кез келген ақпаратты қосыңыз. Бұған ашық қатынау ережелері, журнал тұжырымдамасы, авторлық құқықты беру шарттары, демеушілер туралы ақпарат, журнал тарихы, құпиялылық туралы мәлімдеме және LOCKSS немесе CLOCKSS мұрағаттау жүйесіне материалды енгізу кіреді."
+
+msgid "manager.setup.journalHomepageContent"
+msgstr "Журналдың негізгі бетінің мазмұны"
+
+msgid "manager.setup.journalHomepageContentDescription"
+msgstr "Журналдың негізгі беті, әдетте, навигациялық сілтемелерден тұрады. Негізгі беттегі қосымша мазмұн бетте көрсетілген ретпен пайда болатын келесі опциялардың біреуін немесе бірнешеуін қосуға болады. Назар аударыңыз, ағымдағы шығарылым әрқашан шарлау жолағындағы Ағымдағы мәселе сілтемесінен қол жетімді."
+
+msgid "manager.setup.journalHomepageHeader"
+msgstr "Журналдың басты бетінің атауы"
+
+msgid "manager.setup.journalHomepageHeader.altText"
+msgstr "Журналдың басты бетінің атауы"
+
+msgid "manager.setup.journalHomepageHeaderDescription"
+msgstr "Журналдың атауы мен логотипінің графикалық нұсқасын (.gif, .jpg немесе .png форматындағы файл түрінде) негізгі бетке жүктеуге болады. Бұл нұсқа мәтіннің әдепкі нұсқасын алмастырады."
+
+msgid "manager.setup.contextInitials"
+msgstr "Журнал атауының қысқартылуы"
+
+msgid "manager.setup.selectCountry"
+msgstr "Бұл журнал орналасқан елді немесе журналдың немесе баспаның пошталық мекен -жайын таңдаңыз."
+
+msgid "manager.setup.journalLayout"
+msgstr "Журнал макеті"
+
+msgid "manager.setup.journalLayoutDescription"
+msgstr "Мұнда журналдың тақырыбы мен орналасу компоненттерін таңдаңыз. Журнал стилі кестесі сайтқа жүктелуі мүмкін және жүйелік мәнер кестелері мен тақырып стилі кестесі (егер тақырып таңдалса) орнатқан мәнерді ауыстыру үшін пайдаланылуы мүмкін."
+
+msgid "manager.setup.journalLogo"
+msgstr "Логотип журнала"
+
+msgid "manager.setup.journalLogo.altText"
+msgstr "Логотип журнала"
+
+msgid "manager.setup.journalPageFooter"
+msgstr "Нижний колонтитул страницы журнала"
+
+msgid "manager.setup.journalPageFooterDescription"
+msgstr "Это нижний колонтитул вашего журнала. Чтобы изменить или обновить нижний колонтитул, вставьте код HTML в текстовое поле ниже. В колонтитуле, например, может быть другая панель навигации, счетчик и т. д. Этот нижний колонтитул будет показываться на каждой странице."
+
+msgid "manager.setup.journalPolicies"
+msgstr "Шаг 2. Правила журнала"
+
+msgid "manager.setup.journalSetup"
+msgstr "Настройка журнала"
+
+msgid "manager.setup.journalSetupUpdated"
+msgstr "Ваша настройка журнала была обновлена."
+
+msgid "manager.setup.journalStyleSheetInvalid"
+msgstr "Неверный формат таблицы стилей журнала. Разрешен формат .css."
+
+msgid "manager.setup.journalTheme"
+msgstr "Тема оформления журнала"
+
+msgid "manager.setup.journalThumbnail"
+msgstr "Миниатюра журнала"
+
+msgid "manager.setup.journalThumbnail.description"
+msgstr "Маленький логотип или обложка журнала, которые могут использоваться в списке журналов."
+
+msgid "manager.setup.contextTitle"
+msgstr "Название журнала"
+
+msgid "manager.setup.labelName"
+msgstr "Название метки"
+
+msgid "manager.setup.lists"
+msgstr "Списки"
+
+msgid "manager.setup.plnPluginEnable"
+msgstr "Включить модуль PKP PN"
+
+msgid "manager.setup.plnDescription"
+msgstr "Сеть архивирования PKP (PKP Preservation Network, PKP PN) предоставляет бесплатные сервисы архивирования для любых журналов на OJS, удовлетворяющих нескольким базовым критериям."
+
+msgid "manager.setup.plnSettingsDescription"
+msgstr "Посмотрите <button>настройки модуля</button>, чтобы принять условия использования PKP PN."
+
+msgid "manager.setup.plnPluginArchiving"
+msgstr "Сеть архивирования PKP (PKP Preservation Network, PKP PN)"
+
+msgid "manager.setup.plnPluginNotInstalled"
+msgstr "Сеть архивирования PKP (PKP Preservation Network, PKP PN) предоставляет бесплатные сервисы архивирования для любых журналов на OJS, удовлетворяющих нескольким базовым критериям. Модуль PKP PN для OJS 3 сейчас находится в разработке и будет вскоре доступен в галерее модулей."
+
+msgid "manager.setup.otherLockss"
+msgstr "LOCKSS и CLOCKSS"
+
+msgid "manager.setup.lockssEnable"
+msgstr "Включить LOCKSS для хранения и распространения контента журнала по участвующим библиотекам через страницу <a href=\"{$lockssUrl}\" target=\"_blank\">Манифеста издателя</a> LOCKSS."
+
+msgid "manager.setup.lockssLicenseLabel"
+msgstr "Описание лицензии LOCKSS"
+
+msgid "manager.setup.lockssRegister"
+msgstr "Журналды тіркейтін және кэштейтін 6-10 кітапхананы анықтаңыз. Мысалы, редакторлар немесе редакциялық алқа мүшелері жұмыс істейтін ұйымдарға және / немесе LOCKSS -пен айналысатын ұйымдарға хабарласыңыз. Толығырақ ақпарат алу үшін <a href=\"http://www.lockss.org/community/\" target=\"_blank\"> LOCKSS қауымдастығын </a> қараңыз."
+
+msgid "manager.setup.lockssTitle"
+msgstr "LOCKSS"
+
+msgid "manager.setup.clockssEnable"
+msgstr "Включить CLOCKSS для хранения и распространения контента журнала по участвующим библиотекам через страницу <a href=\"{$clockssUrl}\" target=\"_blank\">Манифеста издателя</a> CLOCKSS."
+
+msgid "manager.setup.clockssLicenseLabel"
+msgstr "Описание лицензии CLOCKSS"
+
+msgid "manager.setup.clockssRegister"
+msgstr "Подпишитесь на сервис CLOCKSS, посетив <a href=\"http://clockss.org/\" target=\"_blank\">веб-сайт CLOCKSS</a>."
+
+msgid "manager.setup.clockssTitle"
+msgstr "CLOCKSS"
+
+msgid "manager.setup.look"
+msgstr "Внешний вид журнала"
+
+msgid "manager.setup.look.description"
+msgstr "Верхний колонтитул главной страницы, контент, колонтитулы журнала, панель навигации и таблица стилей."
+
+msgid "manager.setup.management"
+msgstr "Управление"
+
+msgid "manager.setup.management.description"
+msgstr "Доступ и безопасность, планирование, объявления, литературное редактирование, верстка и корректура."
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Управление основными шагами редакционного процесса"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Управление и настройка процесса публикации"
+
+msgid "manager.setup.managingTheJournal"
+msgstr "Шаг 4. Управление журналом"
+
+msgid "manager.setup.navigationBar"
+msgstr "Панель навигации"
+
+msgid "manager.setup.navigationBarDescription"
+msgstr "Добавить или удалить дополнительные элементы панели навигации."
+
+msgid "manager.setup.navItemIsAbsolute"
+msgstr "URL — это абсолютный URL (например, «http://www.example.com»), а не относительный путь на сайте (например, «/manager/setup»)"
+
+msgid "manager.setup.navItemIsLiteral"
+msgstr "Значение метки — текстовая строка (например, «Настройка журнала»), а не ключ сообщения для локализации (например, «manager.setup»)"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Файл изображения не загружен."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Таблица стилей не загружена."
+
+msgid "manager.setup.note"
+msgstr "Примечание"
+
+msgid "manager.setup.notifications.submissionAckDisabled"
+msgstr "<strong>Обратите внимание:</strong> Отправка письма с подтверждением отправки материала в журнал сейчас отключена. Чтобы использовать эту возможность, включите письмо «Подтверждение отправки» в разделе «Письма электронной почты»."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Ссылки на страницы"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Ограничение числа ссылок, показываемых на последующих страницах в списке."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN онлайн-версии"
+
+msgid "manager.setup.pageNumberIdentifier"
+msgstr "Настройка нумерации страниц"
+
+msgid "manager.setup.policies"
+msgstr "Правила"
+
+msgid "manager.setup.policies.description"
+msgstr "Концепция журнала, рецензирование, разделы, конфиденциальность, безопасность и дополнительная информация о журнале."
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN печатной версии"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Руководство по корректуре"
+
+msgid "manager.setup.proofingInstructionsDescription"
+msgstr "Руководство по корректуре будет доступно корректорам, авторам, верстальщикам и редакторам разделов на этапе редактирования материала. Ниже приведен набор инструкций по умолчанию в формате HTML, который может быть в любой момент изменен или заменен управляющим журнала (в формате HTML или простого текста)."
+
+msgid "manager.setup.publicationSchedule"
+msgstr "Планирование публикаций"
+
+msgid "manager.setup.publicationScheduleDescription"
+msgstr "Материалы журнала могут публиковаться вместе, как часть выпуска со своим собственным содержанием. В качестве альтернативы, отдельные материалы могут публиковаться по мере готовности, добавляясь в содержание «текущего» тома. Опишите читателям (на странице «О журнале») систему публикации, которую использует этот журнал, и ожидаемую периодичность публикации."
+
+msgid "manager.setup.publicationScheduling"
+msgstr "Планирование выпусков"
+
+msgid "manager.setup.publicIdentifier"
+msgstr "Идентификация контента журнала"
+
+msgid "manager.setup.publisher"
+msgstr "Издатель"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Вставка гиперссылок на источники"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Пользователи должны быть зарегистрированы и войти в систему под своей учетной записью, чтобы просмотреть находящийся в открытом доступе контент."
+
+msgid "manager.setup.restrictSiteAccess"
+msgstr "Пользователи должны быть зарегистрированы и войти в систему под своей учетной записью, чтобы просматривать сайт журнала."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Руководство для рецензентов"
+
+msgid "manager.setup.reviewOptions"
+msgstr "Параметры рецензирования"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Автоматические напоминания по электронной почте"
+
+msgid "manager.setup.reviewOptions.automatedRemindersDisabled"
+msgstr "Для отправки автоматических писем-напоминаний, администратор сайта должен включить параметр <tt>scheduled_tasks</tt> в конфигурационном файле OJS. Также может потребоваться дополнительная настройка сервера, описание настройки приведено в документации OJS."
+
+msgid "manager.setup.reviewOptions.numWeeksPerReview"
+msgstr "Число недель на выполнение рецензии"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr "Редакторы будут оценивать качество работы рецензентов по пятибалльной шкале после каждой рецензии."
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Ограничить доступ к файлам"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Рецензенты не получат доступ к файлам материала до тех пор, пока не согласятся его рецензировать."
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "Доступ рецензента"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Прямой доступ для рецензента"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.description"
+msgstr "Рецензентам может быть отправлена безопасная ссылка в письме-приглашении, по которой можно получить доступ к рецензированию материала без входа в систему. Для доступа к другим страницам необходимо будет войти в систему."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Добавить безопасную ссылку в письмо-приглашение для рецензентов."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "Рейтинги рецензентов"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "Напоминания рецензентам"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "Правила рецензирования"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Индексация для поиска"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Помогите поисковым машинам вроде Google находить и показывать ваш сайт. Рекомендуется отправить <a href=\"{$sitemapUrl}\" target=\"_blank\">карту вашего сайта</a>."
+
+msgid "manager.setup.searchDescription.description"
+msgstr "Введите краткое описание (50-300 знаков) журнала, которое будут отображать поисковые машины, при показе журнала в своих результатах выдачи."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Разделы и редакторы разделов"
+
+msgid "manager.setup.sectionsDefaultSectionDescription"
+msgstr "(Если разделы не добавлены, то все отправляемые материалы направляются в раздел «Статьи» по умолчанию.)"
+
+msgid "manager.setup.sectionsDescription"
+msgstr "Для создания или изменения разделов журнала (например, «Статьи», «Обзоры книг» и т. д.), перейдите в «Управление разделами».<br /><br />Авторы при отправке материалов в журнал смогут выбрать..."
+
+msgid "manager.setup.selectEditorDescription"
+msgstr "Редактор журнала, который будет контролировать прохождение материала через редакционный процесс."
+
+msgid "manager.setup.selectSectionDescription"
+msgstr "Раздел журнала, в котором будет расссматриваться данный материал."
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Всегда показывать ссылки на гранки и уведомлять об ограниченном доступе."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Доступ к сайту"
+
+msgid "manager.setup.siteAccess.viewContent"
+msgstr "Показывать содержимое статей"
+
+msgid "manager.setup.stepsToJournalSite"
+msgstr "Пять шагов к веб-сайту журнала"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(Например, Фотосинтез; Черные дыры; Проблема четырех красок; Теория Байеса)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Ключевые слова"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Введите примеры ключевых слов или тем, на которые могут ориентироваться авторы"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Руководство по отправке материала"
+
+msgid "manager.setup.submissions"
+msgstr "Отправка материалов"
+
+msgid "manager.setup.submissions.description"
+msgstr "Руководство для авторов, авторские права и индексирование (включая регистрацию)."
+
+msgid "manager.setup.disableSubmissions.description"
+msgstr "Запрещает пользователям отправлять новые статьи в журнал. Отправка материалов может быть отключена для отдельных разделов журнала на странице настроек <a href=\"{$url}\">разделов журнала</a>."
+
+msgid "manager.setup.disableSubmissions.notAccepting"
+msgstr "Этот журнал в данное время не принимает материалы. Зайдите в настройки рабочего процесса, чтобы разрешить отправку материалов."
+
+msgid "manager.setup.enableOai"
+msgstr "Включить OAI"
+
+msgid "manager.setup.enableOai.description"
+msgstr "Предоставлять метаданные сервисам индексирования сторонних разработчиков через <a href=\"https://www.openarchives.org/\">Open Archives Initiative</a>."
+
+msgid "manager.setup.typeExamples"
+msgstr "(Например, Историческая справка; Квазиэкспериментальный; Литературный анализ; Исследование/Опрос)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Тип (метод/подход)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Введите примеры соответствующих типов исследования, методов и подходов для данной области"
+
+msgid "manager.setup.uniqueIdentifier"
+msgstr "Уникальный идентификатор"
+
+msgid "manager.setup.uniqueIdentifierDescription"
+msgstr "Статьи и выпуски могут быть помечены идентификационным номером или строкой, используя такую систему регистрации, как система Digital Object Identifier (DOI)."
+
+msgid "manager.setup.useEditorialReviewBoard"
+msgstr "Журнал будет использовать редакционную коллегию/коллегию рецензентов."
+
+msgid "manager.setup.useThumbnail"
+msgstr "Миниатюра"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Изображение заголовка"
+
+msgid "manager.setup.userRegistration"
+msgstr "Регистрация пользователей"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Текст заголовка"
+
+msgid "manager.statistics.statistics"
+msgstr "Статистика журнала"
+
+msgid "manager.statistics.statistics.articleViews"
+msgstr "Количество просмотров статьи (только для авторов)"
+
+msgid "manager.statistics.statistics.count.accept"
+msgstr "Принято"
+
+msgid "manager.statistics.statistics.count.decline"
+msgstr "Отклонено"
+
+msgid "manager.statistics.statistics.count.revise"
+msgstr "Отправлено после доработки"
+
+msgid "manager.statistics.statistics.daysPerReview"
+msgstr "Дней на рецензию"
+
+msgid "manager.statistics.statistics.daysToPublication"
+msgstr "Дней на публикацию"
+
+msgid "manager.statistics.statistics.description"
+msgstr "OJS рассчитывает следующую статистику для каждого журнала. Значение «Дней на рецензию» отсчитывается с даты отправки материала (или назначения версии для рецензирования) до принятия первоначального решения редакции, в то время как значение «Дней на публикацию» рассчитывается для принятых материалов с момента их загрузки на сайт до момента их публикации."
+
+msgid "manager.statistics.statistics.itemsPublished"
+msgstr "Опубликовано материалов"
+
+msgid "manager.statistics.statistics.makePublic"
+msgstr "Отметьте параметры, которые будут доступны читателям на странице «О журнале»."
+
+msgid "manager.statistics.statistics.note"
+msgstr "Примечание: Сумма процентов для рецензируемых материалов может быть не равна 100%, так как повторно отправленные материалы могут быть либо приняты, либо отклонены, либо все еще быть в работе."
+
+msgid "manager.statistics.statistics.numIssues"
+msgstr "Опубликовано выпусков"
+
+msgid "manager.statistics.statistics.numSubmissions"
+msgstr "Отправлено материалов"
+
+msgid "manager.statistics.statistics.peerReviewed"
+msgstr "Отрецензировано"
+
+msgid "manager.statistics.statistics.registeredReaders"
+msgstr "Зарегистрированные читатели"
+
+msgid "manager.statistics.statistics.reviewerCount"
+msgstr "Назначено рецензентам"
+
+msgid "manager.statistics.statistics.reviewers"
+msgstr "Рецензенты"
+
+msgid "manager.statistics.statistics.reviewerScore"
+msgstr "Оценка редактором"
+
+msgid "manager.statistics.statistics.reviewsPerReviewer"
+msgstr "Количество рецензий"
+
+msgid "manager.statistics.statistics.selectSections"
+msgstr "Выберите разделы для вычисления статистики по рецензированию для этого журнала."
+
+msgid "manager.statistics.statistics.subscriptions"
+msgstr "Подписки"
+
+msgid "manager.statistics.reports.defaultReport.articleDownloads"
+msgstr "Скачивания файла статьи"
+
+msgid "manager.statistics.reports.defaultReport.articleAbstract"
+msgstr "Просмотры страницы аннотации статьи"
+
+msgid "manager.statistics.reports.defaultReport.articleAbstractAndDownloads"
+msgstr "Скачивания и просмотры аннотации статьи"
+
+msgid "manager.statistics.reports.defaultReport.journalIndexPageViews"
+msgstr "Просмотры главной страницы журнала"
+
+msgid "manager.statistics.reports.defaultReport.issuePageViews"
+msgstr "Просмотры страницы с содержанием выпуска"
+
+msgid "manager.subscriptionPolicies"
+msgstr "Правила подписки"
+
+msgid "manager.subscriptionPolicies.delayedOpenAccess"
+msgstr "Отложенный открытый доступ"
+
+msgid "manager.subscriptionPolicies.enableSubscriptionExpiryReminderBeforeMonthsValid"
+msgstr "Пожалуйста, поставьте галочку."
+
+msgid "manager.subscriptionPolicies.expiry"
+msgstr "Окончание срока подписки"
+
+msgid "manager.subscriptionPolicies.expiryDescription"
+msgstr "По окончании срока подписки читателям может быть запрещен доступ ко всему контенту, предоставляемому по подписке, или доступ может быть сохранен только к предоставляемому по подписке контенту, который был опубликован до даты окончания срока подписки."
+
+msgid "manager.subscriptionPolicies.expiryFull"
+msgstr "Полное окончание подписки"
+
+msgid "manager.subscriptionPolicies.expiryFullDescription"
+msgstr "По окончании срока подписки читателям будет запрещен доступ ко всему контенту, предоставляемому по подписке."
+
+msgid "manager.subscriptionPolicies.expiryPartial"
+msgstr "Частичное окончание подписки"
+
+msgid "manager.subscriptionPolicies.expiryPartialDescription"
+msgstr "По окончании срока подписки читателям будет запрещен доступ к недавно опубликованному контенту, предоставляемому по подписке, но они сохранят доступ к предоставляемому по подписке контенту, который был опубликован до даты окончания срока подписки."
+
+msgid "manager.subscriptionPolicies.xMonths"
+msgstr "{$x} месяцев"
+
+msgid "manager.subscriptionPolicies.xWeeks"
+msgstr "{$x} недель"
+
+msgid "manager.subscriptionPolicies.expiryReminderAfterMonths"
+msgstr "Уведомить подписчиков по электронной почте после окончания срока подписки"
+
+msgid "manager.subscriptionPolicies.expiryReminderAfterWeeks"
+msgstr "Уведомить подписчиков по электронной почте после окончания срока подписки."
+
+msgid "manager.subscriptionPolicies.expiryReminderBeforeMonths"
+msgstr "Уведомить подписчиков по электронной почте до окончания срока подписки."
+
+msgid "manager.subscriptionPolicies.expiryReminderBeforeWeeks"
+msgstr "Уведомить подписчиков по электронной почте до окончания срока подписки."
+
+msgid "manager.subscriptionPolicies.expiryReminders"
+msgstr "Напоминания об окончании срока подписки"
+
+msgid "manager.subscriptionPolicies.expiryRemindersDescription"
+msgstr "Автоматические напоминания по электронной почте (доступные для редактирования управляющими журналов в разделе «Письма электронной почты» OJS) могут быть отправлены подписчикам до и после истечения срока их подписки."
+
+msgid "manager.subscriptionPolicies.expiryRemindersDisabled"
+msgstr "<strong>Обратите внимание:</strong> Чтобы активировать эти параметры, администратор сайта должен включить параметр <tt>scheduled_tasks</tt> в конфигурационном файле OJS. Также может потребоваться дополнительная настройка сервера для поддержки этой возможности (выполнить такую настройку может быть невозможно на конкретном сервере), описание этой настройки приведено в документации OJS."
+
+msgid "manager.subscriptionPolicies.expirySelectOne"
+msgstr "Выберите одно из следующих:"
+
+msgid "manager.subscriptionPolicies.htmlInstructions"
+msgstr "HTML можно использовать в поле ввода (для изменения размера шрифта, цвета и т. д.), нажатие «Enter» будет рассматриваться как <tt>&lt;br&gt;</tt>; редактор HTML работает c браузерами Firefox."
+
+msgid "manager.subscriptionPolicies.numMonthsAfterSubscriptionExpiryReminderValid"
+msgstr "Пожалуйста, выберите правильное значение для числа месяцев после окончания срока подписки."
+
+msgid "manager.subscriptionPolicies.numMonthsBeforeSubscriptionExpiryReminderValid"
+msgstr "Пожалуйста, выберите правильное значение для числа месяцев до окончания срока подписки."
+
+msgid "manager.subscriptionPolicies.numWeeksAfterSubscriptionExpiryReminderValid"
+msgstr "Пожалуйста, выберите правильное значение для числа недель после окончания срока подписки."
+
+msgid "manager.subscriptionPolicies.numWeeksBeforeSubscriptionExpiryReminderValid"
+msgstr "Пожалуйста, выберите правильное значение для числа недель до окончания срока подписки."
+
+msgid "manager.subscriptionPolicies.openAccessNotificationDescription"
+msgstr "Зарегистрированные читатели будут иметь возможность получить содержание выпуска по электронной почте, когда выпуск появится в открытом доступе."
+
+msgid "manager.subscriptionPolicies.openAccessNotificationDisabled"
+msgstr "<strong>Обратите внимание:</strong> Чтобы активировать этот параметр, администратор сайта должен включить параметр <tt>scheduled_tasks</tt> в конфигурационном файле OJS. Также может потребоваться дополнительная настройка сервера для поддержки этой возможности (выполнить такую настройку может быть невозможно на конкретном сервере), описание этой настройки приведено в документации OJS."
+
+msgid "manager.subscriptionPolicies.onlinePaymentNotifications"
+msgstr "Уведомления об онлайн-платежах"
+
+msgid "manager.subscriptionPolicies.onlinePaymentNotificationsDescription"
+msgstr "Автоматические уведомления по электронной почте (доступные для редактирования управляющими журналов в разделе «Письма электронной почты» OJS) могут быть отправлены менеджеру по подписке после завершения онлайн-платежа за подписку."
+
+msgid "manager.subscriptionPolicies.enableSubscriptionOnlinePaymentNotificationPurchaseIndividual"
+msgstr "Уведомить менеджера по подписке по электронной почте об онлайн-покупке индивидуальной подписки."
+
+msgid "manager.subscriptionPolicies.enableSubscriptionOnlinePaymentNotificationPurchaseInstitutional"
+msgstr "Уведомить менеджера по подписке по электронной почте об онлайн-покупке подписки на организацию (рекомендуется)."
+
+msgid "manager.subscriptionPolicies.enableSubscriptionOnlinePaymentNotificationRenewIndividual"
+msgstr "Уведомить менеджера по подписке по электронной почте об онлайн-покупке продления индивидуальной подписки."
+
+msgid "manager.subscriptionPolicies.enableSubscriptionOnlinePaymentNotificationRenewInstitutional"
+msgstr "Уведомить менеджера по подписке по электронной почте об онлайн-покупке продления подписки на организацию."
+
+msgid "manager.subscriptionPolicies.onlinePaymentPurchaseInstitutionalDescription"
+msgstr "<strong>Обратите внимание:</strong> Приобретенная онлайн подписка на организацию требует подтверждения предоставленного домена и диапазонов IP-адресов и требует активации подписки менеджером по подписке."
+
+msgid "manager.subscriptionPolicies.onlinePaymentDisabled"
+msgstr "<strong>Обратите внимание:</strong> Для включения этих параметров управляющий журнала должен включить модуль онлайн-платежей, включая онлайн-платежи за подписку в разделе «Платежи читателя»."
+
+msgid "manager.subscriptionPolicies.openAccessOptions"
+msgstr "Настройки открытого доступа для журналов с платной подпиской"
+
+msgid "manager.subscriptionPolicies.openAccessOptionsDescription"
+msgstr "Журналы с платной подпиской могут предоставлять «отложенный открытый доступ» к своему опубликованному контенту, а также разрешать «самостоятельное создание архива автором» (все это увеличивает читательскую аудиторию и количество цитирований контента)."
+
+msgid "manager.subscriptionPolicies.subscriptionAdditionalInformation"
+msgstr "Информация о подписке"
+
+msgid "manager.subscriptionPolicies.subscriptionAdditionalInformationDescription"
+msgstr "Типы подписок и структура платежей будет отображаться на странице подписок, вместе с именем и контактной информацией менеджера по подписке. Здесь также можно добавить дополнительную информацию о подписках, такую как методы оплаты или способы поддержки подписчиков из развивающихся стран."
+
+msgid "manager.subscriptionPolicies.subscriptionContact"
+msgstr "Менеджер по подписке"
+
+msgid "manager.subscriptionPolicies.subscriptionContactDescription"
+msgstr "Эта информация о контактном лице будет показана на странице подписок для пользователей наряду с запросами, связанными с подписками."
+
+msgid "manager.subscriptionPolicies.subscriptionContactEmailValid"
+msgstr "Пожалуйста, введите правильный адрес электронной почты."
+
+msgid "manager.subscriptions"
+msgstr "Подписки"
+
+msgid "manager.individualSubscriptions"
+msgstr "Индивидуальные подписки"
+
+msgid "manager.institutionalSubscriptions"
+msgstr "Подписки на организацию"
+
+msgid "manager.subscriptions.confirmRenew"
+msgstr "Вы уверены, что хотите продлить эту подписку?"
+
+msgid "manager.subscriptions.confirmDelete"
+msgstr "Вы уверены, что хотите удалить эту подписку?"
+
+msgid "manager.subscriptions.summary"
+msgstr "Общая информация о подписках"
+
+msgid "manager.subscriptions.create"
+msgstr "Создать новую подписку"
+
+msgid "manager.subscriptions.createTitle"
+msgstr "Создать"
+
+msgid "manager.subscriptions.renew"
+msgstr "Продлить"
+
+msgid "manager.subscriptions.dateEnd"
+msgstr "Конец"
+
+msgid "manager.subscriptions.dateEndSearch"
+msgstr "Дата окончания"
+
+msgid "manager.subscriptions.dateStart"
+msgstr "Начало"
+
+msgid "manager.subscriptions.dateStartSearch"
+msgstr "Дата начала"
+
+msgid "manager.subscriptions.domain"
+msgstr "Домен"
+
+msgid "manager.subscriptions.edit"
+msgstr "Редактировать подписку"
+
+msgid "manager.subscriptions.editTitle"
+msgstr "Редактировать"
+
+msgid "manager.subscriptions.withStatus"
+msgstr "Со статусом"
+
+msgid "manager.subscriptions.allStatus"
+msgstr "Все"
+
+msgid "manager.subscriptions.form.status"
+msgstr "Статус"
+
+msgid "manager.subscriptions.form.statusRequired"
+msgstr "Статус подписки обязателен."
+
+msgid "manager.subscriptions.form.statusValid"
+msgstr "Пожалуйста, выберите правильный статус подписки."
+
+msgid "manager.subscriptions.form.typeId"
+msgstr "Тип подписки"
+
+msgid "manager.subscriptions.form.typeIdRequired"
+msgstr "Тип подписки обязателен."
+
+msgid "manager.subscriptions.form.typeIdValid"
+msgstr "Пожалуйста, выберите правильный тип подписки."
+
+msgid "manager.subscriptions.form.institution"
+msgstr ""
+
+msgid "manager.subscriptions.form.institutionIdValid"
+msgstr ""
+
+msgid "manager.subscriptions.form.dateStart"
+msgstr "Дата начала"
+
+msgid "manager.subscriptions.form.dateStartRequired"
+msgstr "Дата начала подписки обязательна."
+
+msgid "manager.subscriptions.form.dateStartValid"
+msgstr "Пожалуйста, выберите правильную дату начала подписки."
+
+msgid "manager.subscriptions.form.dateEnd"
+msgstr "Дата окончания"
+
+msgid "manager.subscriptions.form.dateEndRequired"
+msgstr "Дата окончания подписки обязательна."
+
+msgid "manager.subscriptions.form.dateStartEmpty"
+msgstr "Срок действия этого типа подписки не ограничен; пожалуйста, не указывайте дату начала подписки."
+
+msgid "manager.subscriptions.form.dateEndEmpty"
+msgstr "Срок действия этого типа подписки не ограничен; пожалуйста, не указывайте дату окончания подписки."
+
+msgid "manager.subscriptions.form.dateEndValid"
+msgstr "Пожалуйста, выберите правильную дату окончания подписки."
+
+msgid "manager.subscriptions.form.userProfileInstructions"
+msgstr "Обратите внимание: Все изменения ниже отразятся в профиле пользователя во всей системе."
+
+msgid "manager.subscriptions.form.userId"
+msgstr "Пользователь"
+
+msgid "manager.subscriptions.form.userContact"
+msgstr "Контакт"
+
+msgid "manager.subscriptions.form.userIdRequired"
+msgstr "Пользователь обязателен."
+
+msgid "manager.subscriptions.form.userIdValid"
+msgstr "Пожалуйста, выберите правильного пользователя."
+
+msgid "manager.subscriptions.form.userCountryValid"
+msgstr "Пожалуйста, выберите правильную страну."
+
+msgid "manager.subscriptions.form.notifyEmail"
+msgstr "Отправить пользователю письмо с его именем пользователя и информацией о подписке."
+
+msgid "manager.subscriptions.form.notifyEmailValid"
+msgstr "Пожалуйста, поставьте галочку."
+
+msgid "manager.subscriptions.form.membership"
+msgstr "Членство"
+
+msgid "manager.subscriptions.form.referenceNumber"
+msgstr "Регистрационный номер"
+
+msgid "manager.subscriptions.form.membershipInstructions"
+msgstr "Введите информацию о членстве, если выбранный тип подписки требует, чтобы подписчики были членами ассоциации или организации."
+
+msgid "manager.subscriptions.form.membershipRequired"
+msgstr "Выбранный тип подписки требует информацию о членстве."
+
+msgid "manager.subscriptions.form.notes"
+msgstr "Примечания"
+
+msgid "manager.subscriptions.form.domain"
+msgstr "Домен"
+
+msgid "manager.subscriptions.form.institutionName"
+msgstr "Название организации"
+
+msgid "manager.subscriptions.form.institutionNameRequired"
+msgstr "Название организации обязательно."
+
+msgid "manager.subscriptions.form.institutionMailingAddress"
+msgstr "Почтовый адрес"
+
+msgid "manager.subscriptions.form.domainInstructions"
+msgstr "Если здесь введен домен, то диапазон IP-адресов вводить необязательно. <br />Допустимые значения — доменные имена (например, lib.sfu.ca)."
+
+msgid "manager.subscriptions.form.domainIPRangeRequired"
+msgstr "Выбранный тип подписки требует указания домена и/или диапазона IP-адресов для аутентификации по подписке."
+
+msgid "manager.subscriptions.form.domainValid"
+msgstr "Пожалуйста, введите правильное доменное имя."
+
+msgid "manager.subscriptions.form.ipRange"
+msgstr "Диапазон IP-адресов"
+
+msgid "manager.subscriptions.form.ipRangeItem"
+msgstr "&#8226;"
+
+msgid "manager.subscriptions.form.ipRangeInstructions"
+msgstr "Если здесь введен диапазон IP-адресов, то указание домена необязательно.<br />Допустимыми значениями являются IP-адрес (например, 142.58.103.1), диапазон IP-адресов (например, 142.58.103.1 - 142.58.103.4), диапазон IP-адресов с символом подстановки «*» (например, 142.58.*.*) и диапазон IP-адресов с маской при бесклассовой маршрутизации (например, 142.58.100.0/24)."
+
+msgid "manager.subscriptions.form.ipRangeValid"
+msgstr "Пожалуйста, введите правильный диапазон IP-адресов."
+
+msgid "manager.subscriptions.form.deleteIpRange"
+msgstr "Удалить"
+
+msgid "manager.subscriptions.form.addIpRange"
+msgstr "Добавить"
+
+msgid "manager.subscriptions.form.saveAndCreateAnother"
+msgstr "Сохранить и создать новый"
+
+msgid "manager.subscriptions.form.subscriptionContactRequired"
+msgstr "Для отправки пользователю письма с уведомлением при настройке журнала должны быть указаны имя контактного лица по подписке и его адрес электронной почты."
+
+msgid "manager.subscriptions.form.subscriptionExists"
+msgstr "Этот пользователь уже имеет подписку на этот журнал."
+
+msgid "manager.subscriptions.form.typeRequired"
+msgstr "Тип подписки должен быть создан до того, как будут сделаны новые подписки."
+
+msgid "manager.subscriptions.form.institutionRequired"
+msgstr ""
+
+msgid "manager.subscriptions.ipRange"
+msgstr "Диапазон IP-адресов"
+
+msgid "manager.subscriptions.membership"
+msgstr "Членство"
+
+msgid "manager.subscriptions.referenceNumber"
+msgstr "Регистрационный номер"
+
+msgid "manager.subscriptions.notes"
+msgstr "Примечания"
+
+msgid "manager.subscriptions.noneCreated"
+msgstr "Нет подписок"
+
+msgid "manager.subscriptions.selectContact"
+msgstr "Выберите контактное лицо для подписки"
+
+msgid "manager.subscriptions.selectUser"
+msgstr "Выберите пользователя"
+
+msgid "manager.subscriptions.selectSubscriber.desc"
+msgstr "Права доступа по подписке автоматически предоставляются управляющим журналов, редакторам, редакторам разделов, верстальщикам, литературным редакторам и корректорам данного журнала."
+
+msgid "manager.subscriptions.select"
+msgstr "Выбрать"
+
+msgid "manager.subscriptions.subscriptionCreatedSuccessfully"
+msgstr "Подписка успешно создана."
+
+msgid "manager.subscriptions.subscriptionType"
+msgstr "Тип подписки"
+
+msgid "manager.subscriptions.user"
+msgstr "Пользователь"
+
+msgid "manager.subscriptions.contact"
+msgstr "Имя контактного лица"
+
+msgid "manager.subscriptions.institutionName"
+msgstr "Название организации"
+
+msgid "manager.subscriptionTypes"
+msgstr "Типы подписок"
+
+msgid "manager.subscriptionTypes.confirmDelete"
+msgstr "Внимание! Все подписки этого типа также будут удалены. Вы уверены, что хотите продолжить и удалить этот тип подписки?"
+
+msgid "manager.subscriptionTypes.cost"
+msgstr "Цена"
+
+msgid "manager.subscriptionTypes.subscriptions"
+msgstr "Подписки"
+
+msgid "manager.subscriptionTypes.individual"
+msgstr "Индивидуальная"
+
+msgid "manager.subscriptionTypes.institutional"
+msgstr "На организацию"
+
+msgid "manager.subscriptionTypes.create"
+msgstr "Создать новый тип подписки"
+
+msgid "manager.subscriptionTypes.createTitle"
+msgstr "Создать"
+
+msgid "manager.subscriptionTypes.duration"
+msgstr "Продолжительность"
+
+msgid "manager.subscriptionTypes.edit"
+msgstr "Редактировать тип подписки"
+
+msgid "manager.subscriptionTypes.editTitle"
+msgstr "Редактировать"
+
+msgid "manager.subscriptionTypes.form.cost"
+msgstr "Цена"
+
+msgid "manager.subscriptionTypes.form.costInstructions"
+msgstr "Введите число (например, 40 или 40.00) без символа валюты (например, $)."
+
+msgid "manager.subscriptionTypes.form.costNumeric"
+msgstr "Цена должна быть положительным числом."
+
+msgid "manager.subscriptionTypes.form.costRequired"
+msgstr "Цена обязательна."
+
+msgid "manager.subscriptionTypes.form.currency"
+msgstr "Валюта"
+
+msgid "manager.subscriptionTypes.form.currencyRequired"
+msgstr "Валюта обязательна."
+
+msgid "manager.subscriptionTypes.form.currencyValid"
+msgstr "Пожалуйста, выберите правильную валюту."
+
+msgid "manager.subscriptionTypes.form.description"
+msgstr "Описание"
+
+msgid "manager.subscriptionTypes.form.nonExpiring.expiresAfter"
+msgstr "Истекает через"
+
+msgid "manager.subscriptionTypes.form.nonExpiring.months"
+msgstr "месяцев (например, 12)"
+
+msgid "manager.subscriptionTypes.form.nonExpiring.neverExpires"
+msgstr "Никогда не истекает"
+
+msgid "manager.subscriptionTypes.form.nonExpiringValid"
+msgstr "Пожалуйста, выберите один из предложенных вариантов."
+
+msgid "manager.subscriptionTypes.form.duration"
+msgstr "Продолжительность"
+
+msgid "manager.subscriptionTypes.form.durationInstructions"
+msgstr "Количество месяцев действия подписки (например, 12)."
+
+msgid "manager.subscriptionTypes.form.durationNumeric"
+msgstr "Продолжительность должна быть положительным числом."
+
+msgid "manager.subscriptionTypes.form.durationRequired"
+msgstr "Продолжительность обязательна."
+
+msgid "manager.subscriptionTypes.form.format"
+msgstr "Формат"
+
+msgid "manager.subscriptionTypes.form.formatRequired"
+msgstr "Формат типа подписки обязателен."
+
+msgid "manager.subscriptionTypes.form.formatValid"
+msgstr "Пожалуйста, выберите правильный формат типа подписки."
+
+msgid "manager.subscriptionTypes.form.subscriptions"
+msgstr "Подписки"
+
+msgid "manager.subscriptionTypes.form.individual"
+msgstr "Индивидуальная (пользователи проверяются по входу в систему под своей учетной записью)"
+
+msgid "manager.subscriptionTypes.form.institutional"
+msgstr "На организацию (пользователи проверяются по домену или IP-адресу)"
+
+msgid "manager.subscriptionTypes.form.institutionalValid"
+msgstr "Пожалуйста, выберите один из предложенных вариантов."
+
+msgid "manager.subscriptionTypes.form.membership"
+msgstr "Подписки требуют информацию о членстве (например, в ассоциации, организации, консорциуме и т. д.)"
+
+msgid "manager.subscriptionTypes.form.membershipValid"
+msgstr "Пожалуйста, поставьте галочку."
+
+msgid "manager.subscriptionTypes.form.options"
+msgstr "Параметры"
+
+msgid "manager.subscriptionTypes.form.public"
+msgstr "Не делать этот тип подписки доступным всем или видимым на веб-сайте."
+
+msgid "manager.subscriptionTypes.form.publicValid"
+msgstr "Пожалуйста, поставьте галочку."
+
+msgid "manager.subscriptionTypes.form.saveAndCreateAnotherType"
+msgstr "Сохранить и создать новый"
+
+msgid "manager.subscriptionTypes.form.typeName"
+msgstr "Имя типа"
+
+msgid "manager.subscriptionTypes.form.typeNameExists"
+msgstr "Тип подписки с таким именем уже существует."
+
+msgid "manager.subscriptionTypes.form.typeNameRequired"
+msgstr "Имя типа подписки обязательно."
+
+msgid "manager.subscriptionTypes.name"
+msgstr "Тип подписки"
+
+msgid "manager.subscriptionTypes.noneCreated"
+msgstr "Типы подписки не были созданы."
+
+msgid "manager.subscriptionTypes.subscriptionTypeCreatedSuccessfully"
+msgstr "Тип подписки успешно создан."
+
+msgid "manager.navigationMenus.subscriptions.description"
+msgstr "Ссылка на страницу, описывающую предлагаемые вами подписки."
+
+msgid "manager.navigationMenus.mySubscriptions.description"
+msgstr "Ссылка на страницу, описывающую текущие и прошлые подписки пользователя."
+
+msgid "manager.navigationMenus.mySubscriptions.conditionalWarning"
+msgstr "Эта ссылка будет показываться только в случае, когда посетитель уже вошел в систему."
+
+msgid "manager.setup.categories"
+msgstr "Категории"
+
+msgid "manager.setup.categories.description"
+msgstr "Выберите наиболее подходящие категории из списка, приведенного выше. Читатели смогут просматривать статьи по категориям из полного набора категорий журнала."
+
+msgid "grid.category.path"
+msgstr "Путь"
+
+msgid "grid.action.addSection"
+msgstr "Добавить раздел"
+
+msgid "manager.setup.section.description"
+msgstr "Статьи в опубликованных выпусках журнала организуются в разделы, обычно по теме или типу контента (например, «Статьи-рецензии», «Исследования» и т. д.)."
+
+msgid "settings.roles.gridDescription"
+msgstr "Роли — это группы пользователей в журнале, которым предоставляется доступ с разными уровнями прав, эти группы связаны с разными рабочими процессам в журнале. Есть пять разных уровней прав: Управляющие журналом имеют доступ ко всему в журнале (ко всему контенту и настройкам); Редакторы разделов имеют полный доступ ко всему назначенному им контенту; Ассистенты журнала имеют ограниченный доступ ко всем материалам, которые были им явно назначены редактором; Рецензенты могут видеть и рецензировать те материалы, которые им были назначены; Авторы могут видеть и взаимодействовать с определенной информацией об их собственных материалах, отправленных в журнал. Кроме того, есть пять разных этапов назначений, к которым роли могут иметь доступ: Отправка, Внутреннее рецензирование, Рецензирование, Редактирование и Публикация."
+
+msgid "manager.publication.library"
+msgstr "Библиотека издателя"
+
+msgid "manager.setup.copyrightYearBasis"
+msgstr "Год авторского права новой статьи определяется"
+
+msgid "manager.setup.copyrightYearBasis.article"
+msgstr "По статье: год по умолчанию будет браться из даты публикации статьи, как в «публикации-по-ходу»."
+
+msgid "manager.setup.copyrightYearBasis.issue"
+msgstr "По выпуску: год по умолчанию будет браться из даты публикации выпуска."
+
+msgid "manager.setup.resetPermissions"
+msgstr "Сбросить разрешения для статей"
+
+msgid "manager.setup.resetPermissions.confirm"
+msgstr "Вы уверены, что хотите сбросить данные о разрешениях для всех статей? Это действие нельзя будет отменить."
+
+msgid "manager.setup.resetPermissions.description"
+msgstr "Удаляет информацию о копирайте и о лицензии для каждой опубликованной статьи, возвращая их к текущим настройкам по умолчанию для журнала. Это действие навсегда удаляет всю предыдущую информацию о лицензии и копирайте, прикрепленную к статьям. В некоторых случаях у вас может не быть юридических прав изменять лицензию для работы, опубликованной ранее под другой лицензией. Пожалуйста, будьте осторожны, используя этот инструмент, проконсультируйтесь с экспертами-юристами, если вы не уверены в тех правах, которые у вас есть на статьи, опубликованные в вашем журнале."
+
+msgid "manager.setup.resetPermissions.success"
+msgstr "Разрешения для статей были успешно сброшены."
+
+msgid "grid.genres.title.short"
+msgstr "Компоненты"
+
+msgid "grid.genres.title"
+msgstr "Компоненты статьи"
+
+msgid "grid.genres.description"
+msgstr "Эти компоненты используются для задания имен файлам и отображаются в выпадающем меню на загружаемых файлах. Обозначенные ## жанры позволяют пользователю связывать файл либо со всем отправленным материалом 99Z, либо с конкретным компонентом по номеру (например, 02)."
+
+msgid "plugins.importexport.common.settings"
+msgstr "Настройки"
+
+msgid "plugins.importexport.common.settings.DOIPluginSettings"
+msgstr "Настройки модуля DOI"
+
+msgid "plugins.importexport.common.export.articles"
+msgstr "Статьи"
+
+msgid "plugins.importexport.common.export.issues"
+msgstr "Выпуски"
+
+msgid "plugins.importexport.common.export.representations"
+msgstr "Гранки"
+
+msgid "plugins.importexport.common.missingRequirements"
+msgstr "Требования модуля не выполнены"
+
+msgid "plugins.importexport.common.error.DOIsNotAvailable"
+msgstr "Для того чтобы использовать этот модуль, пожалуйста, перейдите в категорию модулей «Модули открытых идентификаторов», включите и настройте модуль DOI и укажите там верный префикс DOI."
+
+msgid "plugins.importexport.common.error.pluginNotConfigured"
+msgstr "Модуль не полностью настроен."
+
+msgid "plugins.importexport.common.error.noDOIContentObjects"
+msgstr "Нет опубликованных объектов, которые были выбраны для назначения DOI в модуле открытых идентификаторов DOI, поэтому невозможно депонировать или экспортировать в этом модуле."
+
+msgid "plugins.importexport.common.settings.form.password"
+msgstr "Пароль"
+
+msgid "plugins.importexport.common.filter.issue"
+msgstr "Любой выпуск"
+
+msgid "plugins.importexport.common.status.any"
+msgstr "Любой статус"
+
+msgid "plugins.importexport.common.status.notDeposited"
+msgstr "Не депонирован"
+
+msgid "plugins.importexport.common.status.markedRegistered"
+msgstr "Отмечен как зарегистрированный"
+
+msgid "plugins.importexport.common.status.registered"
+msgstr "Зарегистрирован"
+
+msgid "plugins.importexport.common.action"
+msgstr "Действие"
+
+msgid "plugins.importexport.common.action.export"
+msgstr "Экспорт"
+
+msgid "plugins.importexport.common.action.markRegistered"
+msgstr "Отметить как зарегистрированный"
+
+msgid "plugins.importexport.common.action.register"
+msgstr "Зарегистрировать"
+
+msgid "plugins.importexport.common.error.noObjectsSelected"
+msgstr "Нет выбранных объектов."
+
+msgid "plugins.importexport.common.error.validation"
+msgstr "Невозможно конвертировать выбранные объекты."
+
+msgid "plugins.importexport.common.invalidXML"
+msgstr "Неправильный XML:"
+
+msgid "plugins.importexport.common.export.error.outputFileNotWritable"
+msgstr "Выходной файл {$param} не доступен для записи."
+
+msgid "plugins.importexport.common.export.error.inputFileNotReadable"
+msgstr "Входной файл {$param} не доступен для чтения."
+
+msgid "plugins.importexport.common.register.error.mdsError"
+msgstr "Регистрация завершилась неудачей! Сервер регистрации DOI вернул ошибку: «{$param}»."
+
+msgid "plugins.importexport.common.register.success"
+msgstr "Регистрация прошла успешно!"
+
+msgid "plugins.importexport.common.validation.success"
+msgstr "Проверка прошла успешно!"
+
+msgid "plugins.importexport.common.validation.fail"
+msgstr "Проверка завершилась неудачей."
+
+msgid "plugins.importexport.common.senderTask.warning.noDOIprefix"
+msgstr "Отсутствует префикс DOI для журнала с адресом {$path}."
+
+msgid "plugins.importexport.common.error.unknownObjects"
+msgstr "Указанные объекты не удается найти."
+
+msgid "manager.setup.notifications.copyPrimaryContact"
+msgstr "Отправить копию основному контактному лицу, указанному в настройках журнала."
+
+msgid "stats.contextStats"
+msgstr ""
+
+msgid "stats.context.tooltip.text"
+msgstr ""
+
+msgid "stats.context.tooltip.label"
+msgstr ""
+
+msgid "stats.context.downloadReport.description"
+msgstr ""
+
+msgid "stats.context.downloadReport.downloadContext.description"
+msgstr ""
+
+msgid "stats.context.downloadReport.downloadContext"
+msgstr ""
+
+msgid "stats.issueStats"
+msgstr ""
+
+msgid "stats.issues.details"
+msgstr ""
+
+msgid "stats.issues.searchIssueDescription"
+msgstr ""
+
+msgid "stats.issues.none"
+msgstr ""
+
+msgid "stats.issues.downloadReport.description"
+msgstr ""
+
+msgid "stats.issues.downloadReport.downloadIssues.description"
+msgstr ""
+
+msgid "stats.issues.downloadReport.downloadIssues"
+msgstr ""
+
+msgid "stats.issues.countOfTotal"
+msgstr ""
+
+msgid "stats.issues.tooltip.label"
+msgstr ""
+
+msgid "stats.issues.tooltip.text"
+msgstr ""
+
+msgid "stats.publicationStats"
+msgstr "Статистика по статьям"
+
+msgid "stats.publications.details"
+msgstr "Информация о статье"
+
+msgid "stats.publications.none"
+msgstr "Не найдено статей со статистикой использования, которая соответствует данным параметрам."
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Общее число просмотров аннотации по датам"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Общее число просмотров файлов по датам"
+
+msgid "stats.publications.countOfTotal"
+msgstr "{$count} из {$total} статей"
+
+msgid "stats.publications.abstracts"
+msgstr "Аннотации"
+
+msgid "stats.publications.galleys"
+msgstr "Файлы"
+
+msgid "stats.publications.downloadReport.description"
+msgstr ""
+
+msgid "stats.publications.downloadReport.downloadSubmissions"
+msgstr ""
+
+msgid "stats.publications.downloadReport.downloadSubmissions.description"
+msgstr ""
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.description"
+msgstr "Отправить копию письма-подтверждения отправки материала на адрес основного контактного лица журнала."
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.disabled.description"
+msgstr "Основное контактное лицо для этого журнала не указано. Вы можете ввести основное контактное лицо в <a href=\"{$url}\">настройках журнала</a>."
+
+msgid "plugins.importexport.native.export.issues.results"
+msgstr "Результаты экспорта выпусков"
+
+msgid "plugins.importexport.issue.cli.display"
+msgstr "«{$issueId}» — «{$issueIdentification}»"
+
+msgid "plugins.importexport.issueGalleys.exportFailed"
+msgstr "Процесс разбора гранок выпуска завершился с ошибкой"
+
+msgid "emailTemplate.variable.context.contextName"
+msgstr "Журнал атауы"
+
+msgid "emailTemplate.variable.context.contextUrl"
+msgstr "Журналдың басты бетіне сілтеме"
+
+msgid "emailTemplate.variable.context.contactName"
+msgstr "Журналдың негізгі байланыс тұлғасының аты"
+
+msgid "emailTemplate.variable.context.contextAcronym"
+msgstr ""
+
+msgid "emailTemplate.variable.context.contextSignature"
+msgstr "Автоматтандырылған электрондық пошталарға арналған журналдың электрондық жауабы"
+
+msgid "emailTemplate.variable.context.contactEmail"
+msgstr "Журналдың негізгі байланыс тұлғасының электрондық поштасының мекенжайы"
+
+msgid "emailTemplate.variable.context.mailingAddress"
+msgstr ""
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Төлем түрінің атауы"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Төлем сомасы"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Төлем сомасының валютасы, мысалы, АҚШ доллары"
+
+msgid "emailTemplate.variable.site.siteTitle"
+msgstr "Егер бірнеше журнал орналастырылса, веб-сайттың атауы"
+
+msgid "emailTemplate.variable.subscription.subscriberDetails"
+msgstr "Абоненттің аты, байланысы, телефон нөмірі мен электрондық поштасы"
+
+msgid "emailTemplate.variable.subscription.subscriptionSignature"
+msgstr "Жазылым менеджерінің байланыс мәліметтері"
+
+msgid "emailTemplate.variable.subscription.subscriptionUrl"
+msgstr "Жазылымның URL мекенжайы"
+
+msgid "emailTemplate.variable.subscription.expiryDate"
+msgstr "Жазылым аяқталатын күн"
+
+msgid "emailTemplate.variable.subscription.subscriptionType"
+msgstr "Жазылым түрі, атауы, ұзақтығы және құны туралы қысқаша мәлімет"
+
+msgid "emailTemplate.variable.subscription.membership"
+msgstr "Абоненттің мүшелігі туралы мәліметтер"
+
+msgid "emailTemplate.variable.subscription.institutionName"
+msgstr ""
+
+msgid "emailTemplate.variable.subscription.institutionMailingAddress"
+msgstr ""
+
+msgid "emailTemplate.variable.subscription.domain"
+msgstr ""
+
+msgid "emailTemplate.variable.subscription.ipRanges"
+msgstr ""
+
+msgid "emailTemplate.variable.queuedPaymentUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.submissionGuidelinesUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.publicationStatsLink"
+msgstr ""
+
+msgid "emailTemplate.variable.issueId"
+msgstr ""
+
+msgid "mailable.statisticsReportNotify.description"
+msgstr ""
+
+msgid "mailable.validateEmailContext.name"
+msgstr "Электрондық поштаны тексеру (журналға тіркеу)"
+
+msgid "mailable.validateEmailContext.description"
+msgstr "Бұл электрондық пошта журналды тіркеу кезінде жаңа пайдаланушыға автоматты түрде жіберіледі, егер параметрлер электрондық пошта мекенжайын растауды қажет етсе."
+
+msgid "doi.displayName"
+msgstr "\"DOI\" модулі"
+
+msgid "doi.description"
+msgstr "Сандық объектілердің идентификаторларын (Digital Object Identifier) OJS-тегі журнал басылымдарына, мақалаларға және электрондық жазбаны беруді қамтиды."
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "doi.manager.displayName"
+msgstr "ДОИ-лар"
+
+msgid "doi.manager.settings.description"
+msgstr "OJS-те DOI-ді қолдану және басқару үшін \"DOI\" модулін орнатыңыз:"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Берілген сандық нысандардың идентификаторлары бар жарияланатын нысандарды таңдаңыз (Digital Object Identifier, DOI) :"
+
+msgid "doi.manager.settings.enableRepresentationDoi"
+msgstr "Электрондық жазба"
+
+msgid "doi.manager.settings.galleysWithDescription"
+msgstr ""
+
+msgid "doi.manager.settings.doiPrefix"
+msgstr "DOI Префиксі"
+
+msgid "doi.manager.settings.doiPrefixPattern"
+msgstr "DOI префиксі міндетті және 10.xxxx түрінде болуы керек."
+
+msgid "doi.manager.settings.doiSuffixPattern"
+msgstr "DOI жұрнақтарын құру үшін төменде келтірілген үлгіні пайдаланыңыз. Журнал аббревиатурасы үшін %j, том нөмірі үшін %v, басылым нөмірі үшін %i, жыл үшін %Y, OJS-тегі мақаланың ID үшін %a, OJS-Тегі Gran ID үшін %g, OJS-тегі файл идентификаторы үшін %f, бет нөмірі үшін %p және \"жеке жұрнақ\"үшін %x қолданыңыз."
+
+msgid "doi.manager.settings.doiSuffixPattern.example"
+msgstr "Мысалы, val%viss%ipp%p DOI  тіркесінің мүмкін мәні: 10.1234/vol3iss2pp230"
+
+msgid "doi.manager.settings.doiSuffixPattern.issues"
+msgstr "басылымдар үшін"
+
+msgid "doi.manager.settings.doiSuffixPattern.submissions"
+msgstr "мақалалар үшін"
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "электрондық жазба үшін"
+
+msgid "doi.manager.settings.doiIssueSuffixPatternRequired"
+msgstr "Басылымдар үшін DOI жұрнағының үлгісін енгізіңіз."
+
+msgid "doi.manager.settings.doiSubmissionSuffixPatternRequired"
+msgstr "Мақалалар үшін DOI жұрнағының үлгісін енгізіңіз."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Электрондық жазбалар үшін DOI жұрнағының үлгісін енгізіңіз."
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "DOIs қайта тағайындау"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Егер сіз DOI конфигурациясын өзгертсеңіз, онда ол бұрын тағайындалған DOI-ге әсер етпейді. DOI конфигурациясын аяқтағаннан кейін, жаңа параметрлері бар нысандарды қолдану үшін барлық қолданыстағы DOI-ді осы батырманың көмегімен жойыңыз."
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Сіз барлық қолданыстағы DOI-ді жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "doi.manager.settings.doiAssignJournalWide"
+msgstr "DOI тағайындау"
+
+msgid "doi.manager.settings.doiAssignJournalWide.description"
+msgstr "DOI тағайындалмаған журналдың барлық жарияланған объектілеріне DOI  идентификаторын тағайындаңыз. Бұл әрекетті жеке жұрнақ орнатумен пайдалануға болмайды. Егер сіз жоғарыда DOI конфигурациясын өзгерткен болсаңыз, осы әрекетті бастамас бұрын өзгертулеріңізді сақтаңыз. Журналда жарияланған объектілердің санына байланысты DOI тағайындау ұзақ уақыт алуы мүмкін."
+
+msgid "doi.manager.settings.doiAssignJournalWide.confirm"
+msgstr "Сіз DOI идентификаторы тағайындалмаған барлық жарияланған нысандарға DOI идентификаторын тағайындағыңыз келетініне сенімдісіз бе?"
+
+msgid "doi.manager.settings.registrationAgency"
+msgstr "Тіркеу агенттігі"
+
+msgid "doi.manager.settings.registrationAgency.description"
+msgstr "DOI енгізу кезінде пайдаланғыңыз келетін тіркеу агенттігін таңдаңыз."
+
+msgid "doi.manager.settings.registrationAgency.none"
+msgstr "Ештене"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI {$prefix}-пен басталуы тиіс."
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Тағайындау"
+
+msgid "doi.editor.doiObjectTypeIssue"
+msgstr "журнал басылымы"
+
+msgid "doi.editor.doiObjectTypeSubmission"
+msgstr "мақала"
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "Электрондық жазба"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI-ді тағайындау мүмкін емес, өйткені қолданушы жұрнағы көрсетілмеген."
+
+msgid "doi.editor.missingIssue"
+msgstr "Бұл мақала белгілі бір журнал басылымына тағайындалғанға дейін сіз DOI идентификаторын орната алмайсыз."
+
+msgid "doi.editor.missingParts"
+msgstr "Сіз DOI идентификаторын тағайындай алмайсыз, өйткені DOI идентификаторы үлгісі үшін мәліметтер жетіспейді. Сізге мақаланы белгілі бір журнал басылымына тағайындау, баспагердің жеке куәлігін орнату немесе бет нөмірлерін енгізу қажет болуы мүмкін."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI-ді тағайындау мүмкін емес, өйткені оның құрамында реттелмеген үлгі бар."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Сіз DOI идентификаторын алдын ала көре аласыз. Белгіні орнатып, DOI тағайындау үшін пішінді сақтаңыз."
+
+msgid "doi.editor.assigned"
+msgstr "DOI тағайындалған {$pubObjectType}."
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Сіз енгізген DOI жұрнағы басқа мақалалардың бірінде орнатылған. Әр элемент үшін бірегей DOI жұрнағын енгізіңіз."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Өшіру"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "DOI идентификаторын жою керек пе?"
+
+msgid "doi.editor.clearIssueObjectsDoi"
+msgstr "Басылым объектілерінен DOI жою"
+
+msgid "doi.editor.clearIssueObjectsDoi.confirm"
+msgstr "Басылым объектілерінен қолданыстағы DOI-ді жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "doi.editor.clearIssueObjectsDoi.description"
+msgstr "Осы параметрді осы нөмірге жариялау үшін жоспарланған барлық объектілердің (мақалалар мен мақалалардың электрондық жазбалары) DOI идентификаторын жою үшін пайдаланыңыз."
+
+msgid "doi.editor.assignDoi"
+msgstr "DOI идентификаторын {$pubId} {$pubObjectType} мақаласына тағайындау"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI-ді тағайындау мүмкін емес, өйткені қолданушы жұрнағы көрсетілмеген."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI {$pubId} тағайындалуы мүмкін емес, өйткені оның құрамында реттелмеген DOI үлгісі бар."
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI {$pubId} тағайындалды."
+
+msgid "doi.editor.assignDoi.toBeAssigned"
+msgstr "Жариялау кезінде DOI {$pubId} тағайындалады."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI идентификаторы {$doiPrefix} префиксімен басталуы керек."
+
+msgid "doi.editor.preview.publication"
+msgstr "Мақаланың DOI идентификаторы: {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "DOI бұл басылымға берілмеген."
+
+msgid "doi.editor.preview.galleys"
+msgstr "Электронды жазба: {$galleyLabel}"
+
+msgid "doi.editor.preview.objects"
+msgstr "Элемент"
+
+msgid "api.galley.403.publicationDidNotMatch"
+msgstr "Сіз сұраған Галерея осы жарияланымның бөлігі емес."
+
+msgid "api.galley.403.canEditPublishedDoi"
+msgstr "Жарияланымнан / галереядан кейін тек DOI-ді өңдеуге болады"
+
+msgid "api.issue.400.invalidDoi"
+msgstr "Ұсынылған DOI жарамсыз"
+
+msgid "api.issue.403.canEditPublishedDoi"
+msgstr "Жарияланым жарияланғаннан кейін тек DOI-ді өңдеуге болады"
+
+msgid "api.issue.404.issuesNotFound"
+msgstr "Сіз сұраған мәселелер табылған жоқ"
+
+msgid "doi.manager.submissionDois"
+msgstr "Мақала DOI"
+
+msgid "doi.manager.issueDois"
+msgstr "DOI беру"
+
+msgid "mailable.decision.initialDecline.notifyAuthor.description"
+msgstr "Бұл электрондық пошта авторға олардың материалының журналдың жариялау талаптарына сәйкес келмейтіндіктен, қарау кезеңіне дейін жіберілгені туралы хабарлайды."
+
+msgid "manager.institutions.noContext"
+msgstr ""
+
+msgid "mailable.subscriptionNotify.name"
+msgstr ""
+
+msgid "mailable.subscriptionNotify.description"
+msgstr "Бұл электрондық пошта тіркелген оқырманға менеджердің оған жазылым жасағанын хабарлайды. Электрондық пошта журналдың URL мекенжайын және кіру нұсқауларын қамтиды."
+
+msgid "mailable.subscriptionExpiresSoon.name"
+msgstr ""
+
+msgid "mailable.subscriptionExpiresSoon.description"
+msgstr "Бұл электрондық пошта жазылушыға жазылу мерзімі жақында аяқталатынын хабарлайды. Электрондық пошта журналдың URL мекенжайын және кіру нұсқауларын қамтиды."
+
+msgid "mailable.subscriptionExpired.name"
+msgstr ""
+
+msgid "mailable.subscriptionExpired.description"
+msgstr "Бұл электрондық пошта жазылушының жазылу мерзімі аяқталғанын хабарлайды. Электрондық пошта журналдың URL мекенжайын және кіру нұсқауларын қамтиды."
+
+msgid "mailable.subscriptionExpiredLast.name"
+msgstr ""
+
+msgid "mailable.subscriptionExpiredLast.description"
+msgstr "Бұл хат жазылушыға оның жазылу мерзімі аяқталғанын хабарлайды. Хатта журналдың URL мекенжайы және кіру нұсқаулары бар."
+
+msgid "mailable.subscriptionPurchaseIndividual.name"
+msgstr ""
+
+msgid "mailable.subscriptionPurchaseIndividual.description"
+msgstr "Это письмо уведомляет менеджера по подписке, что через сайт была куплена индивидуальная подписка. В письме содержится общая информация о подписке и ссылка быстрого доступа к приобретенной подписке."
+
+msgid "mailable.subscriptionPurchaseInstitutional.name"
+msgstr ""
+
+msgid "mailable.subscriptionPurchaseInstitutional.description"
+msgstr "Бұл электрондық пошта жазылу менеджеріне ұйым арқылы жазылу сайт арқылы сатып алынғанын хабарлайды. Хатта жазылым туралы жалпы ақпарат және сатып алынған жазылымға жылдам қатынасу сілтемесі бар."
+
+msgid "mailable.subscriptionRenewIndividual.name"
+msgstr ""
+
+msgid "mailable.subscriptionRenewIndividual.description"
+msgstr "Бұл электрондық пошта жазылым менеджеріне сайт арқылы жеке жазылым жаңартылғанын хабарлайды. Хатта жазылым туралы жалпы ақпарат және жаңартылған жазылымға жылдам қол жеткізуге арналған сілтеме бар."
+
+msgid "mailable.subscriptionRenewInstitutional.name"
+msgstr ""
+
+msgid "mailable.subscriptionRenewInstitutional.description"
+msgstr "Бұл электрондық пошта жазылу менеджеріне ұйымның жазылымы сайт арқылы жаңартылғанын хабарлайды. Хатта жазылым туралы жалпы ақпарат және жаңартылған жазылымға жылдам қол жеткізуге арналған сілтеме бар."
+
+msgid "mailable.openAccessNotify.name"
+msgstr ""
+
+msgid "mailable.openAccessNotify.description"
+msgstr "Бұл хат электронды поштаның нөмірі қоғамдық доменде пайда болғандығы туралы хабарлама алуға тіркелген оқырмандарға жіберіледі."
+
+msgid "mailable.issuePublishNotify.name"
+msgstr ""
+
+msgid "mailable.issuePublishNotify.description"
+msgstr ""
+
+msgid "manager.manageEmails.description"
+msgstr ""
+
+msgid "mailable.layoutComplete.name"
+msgstr ""
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr ""
+
+msgid "mailable.publicationVersionNotify.description"
+msgstr ""
+
+msgid "mailable.submissionNeedsEditor.description"
+msgstr ""
+
+msgid "mailable.paymentRequest.name"
+msgstr ""
+
+msgid "mailable.paymentRequest.description"
+msgstr ""
+
+#~ msgid "doi.manager.settings.enablePublicationDoi"
+#~ msgstr "Мақалалар"
+
+#~ msgid "emailTemplate.variable.context.principalContactSignature"
+#~ msgstr "Автоматтандырылған электрондық хаттарға арналған журналдың электрондық қолы"

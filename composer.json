@@ -1,0 +1,68 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "pkp/ojs",
+    "type": "project",
+    "description": "Open Journal Systems: journal management and publishing.",
+    "license": "GPL-3.0-or-later",
+    "require": {
+        "php": "^8.4",
+        "ext-curl": "*",
+        "ext-dom": "*",
+        "ext-fileinfo": "*",
+        "ext-gd": "*",
+        "ext-intl": "*",
+        "ext-mbstring": "*",
+        "ext-pdo": "*",
+        "ext-simplexml": "*",
+        "ext-xmlwriter": "*",
+        "ext-zip": "*",
+        "dedoc/scramble": "^0.13",
+        "geoip2/geoip2": "^3.0",
+        "gettext/gettext": "^5.7",
+        "laravel/framework": "^13.17",
+        "laravel/sanctum": "^4.3",
+        "laravel/tinker": "^3.0",
+        "mpdf/mpdf": "^8.2.5",
+        "seboettg/citeproc-php": "^2.7.1",
+        "symfony/html-sanitizer": "^7.4 || ^8.0",
+        "symfony/intl": "^8.2"
+    },
+    "require-dev": {
+        "brianium/paratest": "^7.20",
+        "fakerphp/faker": "^1.23",
+        "larastan/larastan": "^3.16",
+        "laravel/pint": "^1.27",
+        "mockery/mockery": "^1.6",
+        "nunomaduro/collision": "^8.6",
+        "phpunit/phpunit": "^12.5"
+    },
+    "replace": {
+        "citation-style-language/styles": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": { "Tests\\": "tests/" }
+    },
+    "scripts": {
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ],
+        "lint": "pint",
+        "analyse": "phpstan analyse --memory-limit=3G --no-progress",
+        "test": "sh tests/run.sh"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": { "php-http/discovery": true }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

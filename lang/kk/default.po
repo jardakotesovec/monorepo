@@ -1,0 +1,290 @@
+# Beibarys <beibarys_sultan@mail.ru>, 2022.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: kk_KZ\n"
+"Language-Team: Kazakh <http://translate.pkp.sfu.ca/projects/pkp-lib/default/kk_KZ/>\n"
+"Last-Translator: Beibarys <beibarys_sultan@mail.ru>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2022-02-08 03:37+0000\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 3.9.1\n"
+
+msgid "default.groups.name.siteAdmin"
+msgstr "Сайт администраторы"
+
+msgid "default.groups.plural.siteAdmin"
+msgstr "Сайт администраторлары"
+
+msgid "default.groups.name.productionEditor"
+msgstr "Шығарушы редактор"
+
+msgid "default.groups.plural.productionEditor"
+msgstr "Шығарушы редакторлар"
+
+msgid "default.groups.abbrev.productionEditor"
+msgstr "ШығРед"
+
+msgid "default.groups.name.copyeditor"
+msgstr "Әдеби редактор"
+
+msgid "default.groups.plural.copyeditor"
+msgstr "Әдеби редакторлар"
+
+msgid "default.groups.abbrev.copyeditor"
+msgstr "ӘдРед"
+
+msgid "default.groups.name.proofreader"
+msgstr "Түзетуші"
+
+msgid "default.groups.plural.proofreader"
+msgstr "Түзетушілер"
+
+msgid "default.groups.abbrev.proofreader"
+msgstr "Түз"
+
+msgid "default.groups.name.designer"
+msgstr "Дизайнер"
+
+msgid "default.groups.plural.designer"
+msgstr "Дизайнерлер"
+
+msgid "default.groups.abbrev.designer"
+msgstr "Дизайн"
+
+msgid "default.groups.name.internalReviewer"
+msgstr "Ішкі рецензент"
+
+msgid "default.groups.plural.internalReviewer"
+msgstr "Ішкі рецензенттер"
+
+msgid "default.groups.abbrev.internalReviewer"
+msgstr "ІшкіРец"
+
+msgid "default.groups.name.marketing"
+msgstr "Маркетинг және сату бойынша үйлестіруші"
+
+msgid "default.groups.plural.marketing"
+msgstr "Маркетинг және сату бойынша үйлестірушілер"
+
+msgid "default.groups.abbrev.marketing"
+msgstr "МжС"
+
+msgid "default.groups.name.funding"
+msgstr "Қор бойынша үйлестіруші"
+
+msgid "default.groups.plural.funding"
+msgstr "Қорлар бойынша үйлестірушілер"
+
+msgid "default.groups.abbrev.funding"
+msgstr "ҚорБҮ"
+
+msgid "default.groups.name.indexer"
+msgstr "Индексатор"
+
+msgid "default.groups.plural.indexer"
+msgstr "Индексаторлар"
+
+msgid "default.groups.abbrev.indexer"
+msgstr "Инд"
+
+msgid "default.groups.name.layoutEditor"
+msgstr "Орналасу редакторы"
+
+msgid "default.groups.plural.layoutEditor"
+msgstr "Орналасу редакторлары"
+
+msgid "default.groups.abbrev.layoutEditor"
+msgstr "ОР"
+
+msgid "default.groups.name.author"
+msgstr "Автор"
+
+msgid "default.groups.plural.author"
+msgstr "Авторлар"
+
+msgid "default.groups.abbrev.author"
+msgstr "Авт"
+
+msgid "default.groups.name.translator"
+msgstr "Аудармашы"
+
+msgid "default.groups.plural.translator"
+msgstr "Аудармашылар"
+
+msgid "default.groups.abbrev.translator"
+msgstr "Аударм"
+
+msgid "default.groups.name.reader"
+msgstr "Оқырман"
+
+msgid "default.groups.plural.reader"
+msgstr "Оқырмандар"
+
+msgid "default.groups.abbrev.reader"
+msgstr "Оқыр"
+
+msgid "default.genres.other"
+msgstr "Басқа"
+
+msgid "default.genres.multimedia"
+msgstr "Мультимедиа"
+
+msgid "default.genres.image"
+msgstr "Сурет"
+
+msgid "default.genres.styleSheet"
+msgstr "HTML стиль кестесі"
+
+#, fuzzy
+msgid "default.contextSettings.emailSignature"
+msgstr "<br/><hr /><br/><p><a href=\"{$contextUrl}\">{$contextName}</a></p><p>{$mailingAddress}</p><p>{$contactName}, <a href=\"mailto:{$contactEmail}\">{$contactEmail}</a></p>"
+
+msgid "default.submission.step.beforeYouBegin"
+msgstr ""
+
+msgid "default.submission.step.uploadFiles"
+msgstr ""
+
+msgid "default.submission.step.contributors"
+msgstr ""
+
+msgid "default.submission.step.details"
+msgstr ""
+
+msgid "default.submission.step.forTheEditors"
+msgstr ""
+
+msgid "default.submission.step.review"
+msgstr ""
+
+msgid "section.default.title"
+msgstr "Мақалалар"
+
+msgid "section.default.abbrev"
+msgstr "ART"
+
+msgid "section.default.policy"
+msgstr "Бөлімнің негізгі ережелері"
+
+msgid "default.genres.article"
+msgstr "Мақала мәтіні"
+
+msgid "default.contextSettings.authorGuidelines"
+msgstr ""
+
+msgid "default.contextSettings.checklist"
+msgstr ""
+
+msgid "default.contextSettings.privacyStatement"
+msgstr "<p>Электронды журналға енгізілген атаулар мен электрондық пошта мекенжайлары тек қана осы журналда айқындалған мақсаттар үшін ғана пайдаланылады</p>"
+
+msgid "default.contextSettings.openAccessPolicy"
+msgstr "Журнал мазмұны білім алмасудың ашық қағидасына сәйкес көпшілікке қолжетімді."
+
+msgid "default.contextSettings.forReaders"
+msgstr "Біз журнал оқырмандарын журналдың жаңа санының шығу хабарламасына тіркелуін сұраймыз. Ол үшін <a href=\"{$indexUrl}/{$contextPath}/user/register\">Тіркелу</a>сілтемесіне өтіңіз. Жүйеге тіркелгеннен кейін оқырманның электрондық поштасына журналдың жаңа саны туралы хабарлама келіп отырады. Сіздің электрондық поштаңыз өзге мақсаттарда пайдаланылмайтындығына көз жеткізу үшін <a href=\"{$indexUrl}/{$contextPath}/about/privacy\">Құпиялылық мәлімдемесі</a> бөлімімен танысыңыз."
+
+msgid "default.contextSettings.forAuthors"
+msgstr "Егер редакцияға жаңа мақала жібергіңіз келсе <a href=\"{$indexUrl}/{$contextPath}/about\">«Журнал туралы ақпарат»</a> бөлімімен танысуыңызды сұраймыз. Бұл жерде сіз Журнал ережелерімен қатар <a href=\"{$indexUrl}/{$contextPath}/about/submissions#authorGuidelines\">Авторлар нұсқаулығы</a> туралы ақпарат ала аласыз. Авторлар ең алдымен жүйеге <a href=\"{$indexUrl}/index/login\">енуі</a> немесе жүйеге тіркелмеген жағдайда <a href=\"{$indexUrl}/{$contextPath}/user/register\">тіркелуі</a> тиіс. Мақаланы редакцияға жіберу 5 қадамнан тұрады."
+
+msgid "default.contextSettings.forLibrarians"
+msgstr "Біз кітапхана қызметкерлері бұл журналды өз кітапханаларындағы электрондық журналдарының тізіміне енгізеді деген үміттеміз. Айта кету керек, бұл журналдың ашық баспа жүйесі кітапханаларға өздерінің электронды журналдарын орналастыруға мүмкіндік береді, олардың редакциясына оқытушылар мен ғалымдар қатысады (толығырақ <a href= \"http://pkp.sfu.ca/ojs\" >Open Journal Systems</a>."
+
+msgid "default.contextSettings.lockssLicense"
+msgstr "Жүйеде тіркелген кітапханалар арасында үлестірілген мұрағат жүйесін орнату және кітапханаларға деректерді сақтау және қалпына келтіру мүмкіндігін қамтамасыз ететін тұрақты журнал мұрағаттарын құру мақсатында LOCKSS жүйесі қолданылады. <a href=\"http://www.lockss.org/\">Толығырақ...</a>"
+
+msgid "default.contextSettings.clockssLicense"
+msgstr "Жүйеде тіркелген кітапханалар арасында үлестірілген мұрағат жүйесін орнату және кітапханаларға деректерді сақтау және қалпына келтіру мүмкіндігін қамтамасыз ететін тұрақты журнал мұрағаттарын құру мақсатында LOCKSS жүйесі қолданылады. <a href=\"http://www.lockss.org/\">Толығырақ...</a>"
+
+msgid "default.groups.name.manager"
+msgstr "Журнал меңгерушісі"
+
+msgid "default.groups.plural.manager"
+msgstr "Журнал басқармасы"
+
+msgid "default.groups.abbrev.manager"
+msgstr "ЖМ"
+
+msgid "default.groups.name.editor"
+msgstr "Журнал редакторы"
+
+msgid "default.groups.plural.editor"
+msgstr "Журнал редакторлары"
+
+msgid "default.groups.abbrev.editor"
+msgstr "ЖР"
+
+msgid "default.groups.name.guestEditor"
+msgstr "Өзге редактор"
+
+msgid "default.groups.plural.guestEditor"
+msgstr "Өзге редакторлар"
+
+msgid "default.groups.abbrev.guestEditor"
+msgstr "ӨРед"
+
+msgid "default.groups.name.sectionEditor"
+msgstr "Бөлім редакторы"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "Бөлім редакторлары"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "БР"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Хабарлама меңгерушісі"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Хабарлама басқармасы"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "ХМ"
+
+msgid "default.genres.researchInstrument"
+msgstr "Зерттеу құралдары"
+
+msgid "default.genres.researchMaterials"
+msgstr "Зерттеу материалдары"
+
+msgid "default.genres.researchResults"
+msgstr "Зерттеу нәтижелері"
+
+msgid "default.genres.transcripts"
+msgstr "Транскрипттер"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Деректерді талдау"
+
+msgid "default.genres.dataSet"
+msgstr "Деректер жиыны"
+
+msgid "default.genres.sourceTexts"
+msgstr "Мәтіннің түпнұсқасы"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Рецензент"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Рецензенттер"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "Рец"
+
+#~ msgid "default.contextSettings.checklist.bibliographicRequirements"
+#~ msgstr "Мақала мәтіні <a href=\"{$indexUrl}/{$contextPath}/about/submissions#authorGuidelines\" target=\"_new\">авторлар нұсқаулығында</a> көрсетілген барлық стилистикалық және библиографиялық талаптарға сәйкес келеді."
+
+#~ msgid "default.contextSettings.checklist.fileFormat"
+#~ msgstr "Құжат OpenOffice, Microsoft Word немесе RTF файл пішімдерінің бірінде жазылған."
+
+#~ msgid "default.contextSettings.checklist.notPreviouslyPublished"
+#~ msgstr "Бұл жұмыс бұрын соңды жарияланбаған, сонымен қатар басқа журнал редакцияларында да жариялауға ұсынылмаған (немесе редактордың анықтама бөлімінде толығырақ түсініктеме берілген)."
+
+#~ msgid "default.contextSettings.checklist.submissionAppearance"
+#~ msgstr "Мәтін бірінші өлшемдегі жоларалық интервалмен және 12-ші қаріппен терілген; Сөз тіркестерін ерекшелеу мақсатында курсив қолданылған (URL адрестерден өзге); суреттер мен кестелер мәтіннің мазмұнына сәйкес орналастырылған."
+
+#~ msgid "default.contextSettings.checklist.addressesLinked"
+#~ msgstr "Мүмкіндігінше барлық пайдаланылған сілтемелерде интернет-адрестер (URL) толықтай көрсетілген."

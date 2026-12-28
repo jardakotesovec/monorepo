@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Vtičnik za vir z obvestili"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Prikaži povezavo za vir na vseh straneh revije."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr "Prikaži povezavo za vir le na domači strani in strani z obvestili."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Prikaži povezavo za vir le na strani z obvestili."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Vtičnik pripravi RSS/Atom vir za objavljanje obvestil revije."

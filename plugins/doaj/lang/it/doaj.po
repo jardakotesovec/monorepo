@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.doaj.displayName"
+msgstr "Plugin di esportazione per DOAJ"
+
+msgid "plugins.importexport.doaj.settings.form.apiKey"
+msgstr "Chiave API DOAJ"
+
+msgid "plugins.importexport.doaj.settings.form.automaticRegistration.description"
+msgstr ""
+"OJS depositerà in automatico gli articoli in DOAJ. Si prega di considerare "
+"che è necessario un certo tempo a partire dalla pubblicazione per poter "
+"processare la registrazione. Potrà controllare tutti gli articoli non "
+"registrati."
+
+msgid "plugins.importexport.doaj.register.error.mdsError"
+msgstr ""
+"Il deposito non è andato a buon fine! L'API DOAJ ha dato come errore: "
+"'{$param}'."
+
+msgid "plugins.importexport.doaj.export.contact"
+msgstr "Suggerisci la rivista a DOAJ"
+
+msgid "plugins.importexport.doaj.export.articles"
+msgstr "Esporta articoli"

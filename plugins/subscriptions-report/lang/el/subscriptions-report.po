@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.subscriptions.displayName"
+msgstr "Αναφορά συνδρομών"
+
+msgid "plugins.reports.subscriptions.description"
+msgstr ""
+"Αυτό το πρόσθετο δημιουργεί μια αναφορά τύπου CSV που περιέχει τη λίστα των "
+"συνδρομών και τις πληροφορίες τους."
+
+msgid "plugins.reports.subscriptions.institutionMailingAddress"
+msgstr "Διεύθυνση ηλεκτρονικού ταχυδρομείου του ιδρύματος"
+
+msgid "plugins.reports.subscriptions.ipRanges"
+msgstr "Εύρος ΙΡ"

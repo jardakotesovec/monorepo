@@ -1,0 +1,64 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.doaj.displayName"
+msgstr "DOAJ Export Plugin"
+
+msgid "plugins.importexport.doaj.description"
+msgstr "Export article metadata to the Directory of Open Access Journals (DOAJ)."
+
+msgid "plugins.importexport.doaj.registrationIntro"
+msgstr ""
+"To register articles with DOAJ directly from OJS, enter your DOAJ API key. "
+"Without an API key, you can still export articles in DOAJ XML format, but "
+"you will need to submit them to DOAJ yourself."
+
+msgid "plugins.importexport.doaj.settings.form.apiKey"
+msgstr "DOAJ API Key"
+
+msgid "plugins.importexport.doaj.settings.form.automaticRegistration.description"
+msgstr ""
+"Deposit newly published articles to DOAJ automatically. Deposits are "
+"sent once a day, so an article may take up to a day after publication to "
+"reach DOAJ."
+
+msgid "plugins.importexport.doaj.register.error.mdsError"
+msgstr ""
+"Deposit was not successful! The DOAJ API returned an error: '{$param}'."
+
+msgid "plugins.generic.doaj.displayName"
+msgstr "DOAJ Plugin"
+
+msgid "plugins.generic.doaj.description"
+msgstr "Handles registration of articles or article versions with DOAJ."
+
+msgid "plugins.importexport.doaj.error.noTitle"
+msgstr "The article has no title."
+
+msgid "plugins.importexport.doaj.error.noIssn"
+msgstr "DOAJ knows a journal by its ISSN, and there is none. Enter it in the settings of the journal."
+
+msgid "plugins.importexport.doaj.error.unauthorized"
+msgstr "DOAJ does not accept the API key. Check it in the settings of the DOAJ plugin."
+
+msgid "plugins.importexport.doaj.error.unavailable"
+msgstr "DOAJ could not be reached, although it was tried several times. Register the article again later."
+
+msgid "plugins.importexport.doaj.error.noVersionOfRecord"
+msgstr "It is not in the file, because it has no published Version of Record."
+
+msgid "plugins.importexport.doaj.export.articles"
+msgstr "Export articles"
+
+msgid "plugins.importexport.doaj.articles"
+msgstr "Articles at DOAJ"
+
+msgid "plugins.importexport.doaj.submit.success"
+msgstr "Articles submitted successfully"
+
+msgid "plugins.importexport.doaj.export.contact"
+msgstr "Contact DOAJ for inclusion"

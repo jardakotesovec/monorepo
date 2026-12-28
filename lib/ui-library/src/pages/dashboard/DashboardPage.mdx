@@ -1,0 +1,37 @@
+import {
+	Primary,
+	Controls,
+	Stories,
+	Meta,
+	ArgTypes,
+} from '@storybook/addon-docs/blocks';
+
+import * as DashboardPage from './DashboardPage.stories.js';
+
+<Meta of={DashboardPage} />
+
+# DashboardPage page
+
+Used for listing submissions for editors and authors as well as review assignments for reviewers.
+
+## Props
+
+<ArgTypes />
+
+## Extension points for plugins
+
+For more details and examples on how to use them, check out [Plugins guide](..?path=/docs/guide-plugins--docs)
+
+The name of the Pinia store is `dashboard`.
+
+Each function gets one object. `list` in it is `editorial`, `reviewAssignments` or `mySubmissions`.
+
+- `getLeftControls({list, view})`: Controls above the table on the left, next to the `Filters` button.
+- `getRightControls({list, view})`: Controls above the table on the right, next to the search field.
+- `getColumns({list})`: Columns of the table.
+- `getSubmissionActivity({submission})`: Content of the editorial activity column for editors and authors.
+- `canOpenSubmission({submission})`: Whether the row has the button that opens the submission.
+- `getReviewAssignmentActivity({reviewAssignment})`: Text of the editorial activity column for reviewers.
+- `getReviewAssignmentAction({reviewAssignment})`: Label of the button that opens a review for the reviewer, or null.
+- `getReviewIndicatorProps({reviewAssignment})`: The circle that shows the state of a review.
+- `getReviewPopoverProps({reviewAssignment})`: The popover that opens from the circle.

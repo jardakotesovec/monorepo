@@ -1,0 +1,132 @@
+msgid ""
+msgstr ""
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.description"
+msgstr ""
+"Este plugin permite a atribuição dos Nomes Uniformes de Recursos a edições, "
+"artigos e composições finais no OJS."
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Escolha a quais objetos serão atribuídos URNs."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Selecione os objetos de publicação que terão Nomes de Recursos Uniformes "
+"(URN) atribuídos:"
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Edições"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "URNs serão atribuídos a artigos"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Composições"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "Prefixo URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"O prefixo URN é a parte fixa, inalterável do URN (ex.: \"urn:nbn:de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "Sufixo URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Use o padrão digitado abaixo para gerar sufixos URN. Use %j para as iniciais da revista, %v para o número do volume, %i para o número da edição, %Y para o ano, %a para o ID do artigo do OJS, %g para o ID da composição final, %p para o número da página e %x para \"Identificador personalizado\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "para edições"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "para artigos"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "para composições"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Informe um padrão de sufixo URN para edições."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Informe um padrão de sufixo URN para artigos."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Informe um padrão de sufixo URN para composições."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Use os padrões predefinidos."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr ""
+"%j.v%vi%i para edições <br />%j.v%vi%i.%a para artigos <br />%j.v%vi%i.%a.g"
+"%g para composições finais."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Insira um sufixo URN individual para cada item publicado. Você encontrará um "
+"campo de entrada URN adicional de cada item na página de metadados."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Número de verificação"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"O número de verificação será automaticamente calculado e incluído no final, "
+"como o último dígito de um URN."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "URL do Resolvedor"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(por exemplo, https://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Limpar URNs"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Caso altere as configurações de URN, os já designados não serão afetados. "
+"Uma vez salva a configuração URN alterada, use este botão para limpar todos "
+"os URNs existente, para que as novas configurações tenham efeito sobre "
+"objetos existentes."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Deseja realmente excluir todos os URNs existentes?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr ""
+"O URN não pode ser atribuído porque o sufixo personalizado está faltando."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Adicione Número de Verificação"
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr ""
+"Você não pode gerar um URN até que esta publicação tenha sido atribuída a "
+"uma edição."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr ""
+"Você não pode gerar um URN porque uma ou mais partes do padrão URN estão com "
+"dados ausentes. Pode ser necessário atribuir a publicação a uma edição, "
+"definir um ID de editor ou inserir números de páginas."
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "O URN deve começar com {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Limpar URNs de objetos de edição"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Tem certeza de que deseja excluir os URNs de objetos de edição existentes?"
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "O padrão de prefixo URN deve ser na forma \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;."

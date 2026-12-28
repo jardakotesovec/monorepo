@@ -1,0 +1,12 @@
+{
+    "name": "urn",
+    "title": "plugins.pubIds.urn.displayName",
+    "description": "plugins.pubIds.urn.description",
+    "version": "2.0.0",
+    "namespace": "Urn\\",
+    "provider": "UrnPlugin",
+    "settingsName": "urnpubidplugin",
+    "scripts": [
+        "dist/editorial.js"
+    ]
+}

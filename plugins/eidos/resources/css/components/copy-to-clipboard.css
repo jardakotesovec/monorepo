@@ -1,0 +1,17 @@
+/** Says for a moment that the address is copied, inside of the button. */
+.copied {
+  position: absolute;
+  top: 50%;
+  inset-inline-end: 0.5rem;
+  transform: translateY(-50%);
+  padding: 0.5em;
+  font-size: 0.875rem;
+  line-height: 1;
+  background: var(--color-button-text);
+  color: var(--color-button-background);
+  border-radius: var(--radius);
+
+  &[hidden] {
+    display: none;
+  }
+}

@@ -1,0 +1,711 @@
+# TAKASHI IMAGIRE <imagire@gmail.com>, 2021.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Language-Team: Japanese <http://translate.pkp.sfu.ca/projects/pkp-lib/emails/ja/>\n"
+"Last-Translator: Bjorn-Ole Kamm <pkp_trans@b-ok.de>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2024-06-22 05:53+0000\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "emails.submissionAck.subject"
+msgstr "{$contextName}への投稿のお礼"
+
+msgid "emails.submissionAck.body"
+msgstr "<p>{$recipientName}様</p><p>雑誌『{$contextName}』に原稿「{$submissionTitle}」をご投稿いただき、ありがとうございました。編集部がすぐに拝見します。最初の決定が下りましたらメールをお送りし、さらに詳しい情報をご連絡させていただくことがあります。</p><p>本誌が使用しているオンライン雑誌管理システムでは、雑誌のウェブサイトにログインすることにより、編集過程の進捗状況を確認することができます。</p><p>原稿のURL: <a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a></p><p>ログアウトした場合は、{$recipientUsername}というユーザー名で再度ログインできます。 </p><p>何かご不明な点がございましたら、<a href=\"{$authorSubmissionUrl}\">投稿ダッシュボード</a>からご連絡ください。</p><p>研究成果の発表の場として、本誌をご検討いただき、誠にありがとうございました。</p>{$contextSignature}"
+
+msgid "emails.submissionAck.description"
+msgstr "このメールは、著者が投稿を提出すると自動的に送信されます。"
+
+msgid "emails.reviewAck.subject"
+msgstr "論文査読のお礼"
+
+msgid "emails.reviewAck.body"
+msgstr ""
+"<p>{$recipientName}様:</p>\n"
+"<p>雑誌『{$contextName}』への投稿原稿「{$submissionTitle}」の査読をしていただき、ありがとうございました。本誌が発行する論文の品質向上に対する貴殿の貢献に対し感謝いたします。</p>\n"
+"<p>{$contextName} の査読者としてあなたと協力ができて光栄でした。今後もまた機会があることを願っています。</p>\n"
+"<p>よろしくお願いいたします。</p>\n"
+"<p>{$signature}</p>"
+
+msgid "emails.decision.notifyReviewers.subject"
+msgstr "論文査読のお礼"
+
+msgid "emails.decision.notifyReviewers.body"
+msgstr ""
+"<p>{$recipientName}様:</p>\n"
+"<p>雑誌『{$contextName}』への投稿原稿「{$submissionTitle}」の査読をしていただき、ありがとうございました。本誌が発行する論文の品質向上に対する貴殿の貢献に対し感謝いたします。あなたのコメントは、他の査読者のコメントや編集者の決定とともに著者と共有しました。</p>\n"
+"<p>受け取ったフィードバックに基づいて、著者に次のことを通知しました:</p>\n"
+"<p>{$decisionDescription}</p>\n"
+"<p>あなたの推奨事項は、決定を下す前に他の査読者の推奨事項と併せて検討されました。編集者の決定は、1 人以上の査読者の推奨事項と異なる場合があります。編集者は多くの要素を考慮し、これらの決定を軽々しく下すことはありません。査読者の専門知識と提案に感謝します。</p>\n"
+"<p>{$contextName} の査読者としてあなたと協力ができて光栄でした。今後もまた機会があることを願っています。</p>\n"
+"<p>よろしくお願いいたします。</p>\n"
+"<p>{$signature}</p>"
+
+msgid "emails.decision.notifyOtherAuthors.subject"
+msgstr "投稿に関する最新情報"
+
+msgid "emails.decision.notifyOtherAuthors.body"
+msgstr ""
+"<p>下記のメールは、「{$submissionTitle}」に関して『{$contextName}』から {$submittingAuthorName} に送信されました。</p>\n"
+"<p>貴方はこの投稿の著者として識別されているため、この通知のコピーを受け取っています。以下のメッセージ内の指示は、投稿者 {$submittingAuthorName} に向けたものであり、現時点では貴方に必要な操作はありません。</p>\n"
+"\n"
+"{$messageToSubmittingAuthor}"
+
+msgid "emails.editorDecisionSendToExternal.subject"
+msgstr "投稿が査読に送られました"
+
+msgid "emails.editorDecisionSendToExternal.body"
+msgstr "<p>{$recipientName} 様</p><p>編集者が貴方の投稿「{$submissionTitle}」をレビューし、査読に送ることを決定したことをお知らせします。編集者は、貴方の投稿に対するフィードバックを提供する適格な査読者を特定します。</p><p>{$reviewTypeDescription} 査読者からのフィードバックと次の手順に関する情報は、後日ご連絡いたします。</p><p>投稿を査読に送っても、必ず公開されるわけではありませんのでご注意ください。投稿の公開を承認する前に、査読者の推奨事項を考慮します。最終決定を下す前に、修正や査読者のコメントへの対応を求められる場合があります。</p><p>質問がある場合は、投稿ダッシュボードからご連絡ください。</p><p>{$signature}</p>"
+
+msgid "emails.editorDecisionSendToProduction.subject"
+msgstr "投稿物を公開するための次のステップ"
+
+msgid "emails.editorDecisionSendToProduction.body"
+msgstr "<p>{$recipientName} 様</p><p>私は『{$contextName}』から、貴方の投稿「{$submissionTitle}」の編集が完了したことをお知らせするためにこのメールをお送りします。貴方の投稿はこれから制作段階に進み、出版に向けて最終校正が準備されます。さらにサポートが必要な場合はご連絡いたします。</p><p>ご質問がある場合は、<a href=\"{$authorSubmissionUrl}\">投稿ダッシュボード</a>からご連絡ください。</p><p>よろしくお願いいたします。</p>{$signature}"
+
+msgid "emails.editorDecisionRevisions.subject"
+msgstr "投稿は査読済み・修正版提出のお勧め"
+
+msgid "emails.editorDecisionRevisions.body"
+msgstr "<p>{$recipientName} 様、</p><p>提出された投稿「{$submissionTitle}」は査読されました。査読者のコメントに対応した修正版を提出していただくようお願いいたします。編集者が修正版をレビューし、懸念事項が適切に解決されていれば、投稿された論文は出版される可能性があります。</p><p>査読者のコメントはこのメールの下部に記載されています。査読者のコメントの各ポイントに対応し、どのような変更を加えたかを明記してください。査読者のコメントが不当または不適切であると思われる場合は、その見解を説明してください。</p><p>修正が完了したら、<a href=\"{$authorSubmissionUrl}\">投稿ダッシュボード</a>で、修正した文書と査読者のコメントへの対応説明文をアップロードできます。ログアウトしている場合は、ユーザー名 {$recipientUsername} で再度ログインできます。</p><p>ご質問がある場合は、<a href=\"{$authorSubmissionUrl}\">投稿ダッシュボード</a>からご連絡ください。</p><p>修正された投稿物をお待ちしております。</p><p>よろしくお願いいたします。</p>{$signature} <hr><p>査読者から以下のコメントを受け取りました。</p>{$allReviewerComments}"
+
+msgid "emails.editorDecisionResubmit.subject"
+msgstr "投稿は査読済み・修正して再提出してください"
+
+msgid "emails.editorDecisionResubmit.body"
+msgstr "<p>{$recipientName} 様、</p><p>貴方の投稿「{$submissionTitle}」を査読した結果、査読者は、現在の形式では投稿を出版に受け入れることはできないと勧告しました。ただし、査読者のコメントに対応した改訂版を提出することをお勧めします。修正版は編集者によってレビューされ、別の査読者に送られる場合があります。</p><p>論文を再提出しても、受け入れられる保証はありません。</p><p>査読者のコメントはこのメールの下部に記載されています。各ポイントに対応し、どのような変更を加えたかを明記してください。査読者のコメントが不適切と思われる場合は、その見解を説明してください。査読の推奨事項について質問がある場合は、対応説明文にその点を含めてください。</p><p>修正が完了したら、査読者のコメントへの対応とともに、修正した論文を <a href=\"{$authorSubmissionUrl}\">投稿ダッシュボード</a>にアップロードできます。ログアウトしている場合は、ユーザー名 {$recipientUsername} で再度ログインできます。</p><p>ご質問がある場合は、<a href=\"{$authorSubmissionUrl}\">投稿ダッシュボード</a>からご連絡ください。</p><p>修正された投稿物をお待ちしております。</p><p>よろしくお願いいたします。</p>{$signature}<hr><p>査読者から以下のコメントを受け取りました。</p>{$allReviewerComments}"
+
+msgid "emails.editorDecisionDecline.subject"
+msgstr "投稿は不採用されました"
+
+msgid "emails.editorDecisionDecline.body"
+msgstr "<p>{$recipientName} 様</p><p>ご投稿をいただき、ありがとうございます。しかし、査読者のコメントにより、「{$submissionTitle}」の公開は認められません。</p><p>査読者のコメントはこのメールの下部に記載されています。</p><p>『{$contextName}』にご投稿いただきありがとうございます。ご投稿が不採用されたのは残念ですが、査読者のコメントが建設的で役立つものであったことを願っております。</p><p>ご希望であれば、他の場所にご投稿いただくこともできます。</p><p>よろしくお願いいたします。</p>{$signature}<hr><p>査読者から以下のコメントを受け取りました。</p>{$allReviewerComments}"
+
+msgid "emails.editorRecommendation.subject"
+msgstr "編集者の査読結果"
+
+msgid "emails.editorRecommendation.body"
+msgstr "<p>{$recipientName} 様</p><p>査読者のフィードバックを考慮し、投稿「{$submissionTitle}」に関して次の推奨事項を提示したいと思います。</p><p>推奨事項は次のとおりです: {$recommendation}。</p><p>この推奨事項に従うには、投稿物の <a href=\"{$submissionUrl}\">編集ワークフロー</a> にアクセスしてください。</p><p>ご質問がございましたら、お気軽にお問い合わせください。</p><p>よろしくお願いいたします。</p><p>{$senderName}</p>"
+
+msgid "emails.copyeditRequest.subject"
+msgstr "投稿{$submissionId} は {$contextAcronym} 用に原稿整理される準備ができています"
+
+msgid "emails.copyeditRequest.body"
+msgstr "<p>{$recipientName} 様、</p><p>新しい投稿が原稿整理の準備が整いました:</p><p><a href=\"{$submissionUrl}\">{$submissionId} — 「{$submissionTitle}」</a><br />{$contextName}</p><p>このタスクを完了するには、次の手順に従ってください:</p><ol><li>以下の投稿 URL をクリックしてください。</li><li>下書きファイルの下にあるファイルを開き、ファイルを編集してください。編集者または著者に連絡する必要がある場合は、原稿整理ディスカッションを使用してください。</li><li>原稿整理されたファイルを保存し、原稿整理済みパネルにアップロードしてください。</li><li>原稿整理ディスカッションを使用して、すべてのファイルが準備され、制作プロセスを開始できることを編集者に通知してください。</li></ol><p>現時点でこの作業を実行できない場合、または質問がある場合は、私に連絡してください。 『{$contextName}』へのご貢献に感謝いたします。</p><p>よろしくお願いいたします。</p>{$signature}"
+
+msgid "emails.editorDecisionNewReviewRound.subject"
+msgstr "投稿は、再度の査読に送られました"
+
+msgid "emails.editorDecisionNewReviewRound.body"
+msgstr ""
+"<p>{$recipientName} 様</p>\n"
+"<p>修正された投稿「{$submissionTitle}」は、新たな査読に送られました。\n"
+"査読者からのフィードバックと次のステップに関する情報をお知らせします。</p>\n"
+"<p>ご質問がある場合は、<a href=\"{$authorSubmissionUrl}\">投稿ダッシュボード</a>からご連絡ください。</p>\n"
+"<p>よろしくお願いいたします。</p>\n"
+"<p>{$signature}</p>\n"
+""
+
+msgid "emails.editorDecisionRevertDecline.subject"
+msgstr "投稿を不採用するという決定を覆しました"
+
+msgid "emails.editorDecisionRevertDecline.body"
+msgstr ""
+"<p>{$recipientName} 様</p>\n"
+"<p>投稿「{$submissionTitle}」を不採用する決定が取り消されました。\n"
+"編集者が査読ラウンドうを完了し、決定が下されたら通知されます。</p>\n"
+"<p>時折、投稿を不採用する決定が誤ってシステムに記録され、\n"
+"元に戻す必要がある場合があります。これにより混乱が生じた場合はお詫び申し上げます。</p>\n"
+"<p>さらにサポートが必要な場合はご連絡いたします。</p>\n"
+"<p>ご質問がある場合は、<a href=\"{$authorSubmissionUrl}\">投稿ダッシュボード</a>からご連絡ください。</p>\n"
+"<p>よろしくお願いいたします。</p>\n"
+"<p>{$signature}</p>\n"
+""
+
+msgid "emails.editorDecisionRevertInitialDecline.subject"
+msgstr "投稿を不採用するという決定を覆しました"
+
+msgid "emails.editorDecisionRevertInitialDecline.body"
+msgstr ""
+"<p>{$recipientName} 様</p>\n"
+"<p>投稿「{$submissionTitle}」を不採用する決定が取り消されました。\n"
+"編集者は、投稿をさらに検討した上で、投稿を不採用するか、査読に送るかを決定します。</p>\n"
+"<p>時折、投稿を不採用する決定が誤ってシステムに記録され、元に戻す必要がある場合があります。これにより混乱が生じた場合はお詫び申し上げます。</p>\n"
+"<p>さらにサポートが必要な場合はご連絡いたします。</p>\n"
+"<p>ご質問がある場合は、<a href=\"{$authorSubmissionUrl}\">投稿ダッシュボード</a>からご連絡ください。</p>\n"
+"<p>よろしくお願いいたします。</p>\n"
+"<p>{$signature}</p>\n"
+""
+
+msgid "emails.editorDecisionInitialDecline.subject"
+msgstr "投稿は不採用されました"
+
+msgid "emails.editorDecisionInitialDecline.body"
+msgstr "<p>{$recipientName} 様</p><p>申し訳ありませんが、ご提出いただいた投稿「{$submissionTitle}」を査読した結果、編集者が『{$contextName}』での出版要件を満たしていないことが判明しました。</p><p>他の場所での論文の提出をご検討の場合は、成功をお祈りいたします。</p><p>よろしくお願いいたします。</p>{$signature}"
+
+msgid "emails.editorialReminder.subject"
+msgstr "『{$contextName}』の未完了の編集タスク"
+
+msgid "emails.editorialReminder.body"
+msgstr "<p>{$recipientName} 様、</p><p>現在、<a href=\"{$contextUrl}\">『{$contextName}』</a> の {$numberOfSubmissions} 件の投稿物が割り当てられています。下記の投稿物は <b>貴方の対応を待っています</b>。</p>{$outstandingTasks}<p>すべての割当は、<a href=\"{$submissionsUrl}\">投稿ダッシュボード</a>で確認できます。</p><p>割当についてご質問がある場合は、{$contactName}（{$contactEmail}）までお問い合わせください。</p>"
+
+msgid "discussion.notification.description"
+msgstr "このメールは、ユーザーが新しいディスカッションを作成したり、既存のディスカッションに返信したりしたときに送信されます"
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromProduction.subject"
+msgstr "投稿は原稿整理に送り返されました"
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromProduction.body"
+msgstr "<p>{$recipientName} 様</p><p>ご提出いただいた投稿「{$submissionTitle}」は原稿整理段階に戻されました。ここでさらに原稿整理とフォーマットが行われ、出版の準備が整います。</p><p>場合によっては、最終的な校正刷りの準備が整う前に、制作段階に送られることがあります。ご提出いただいた原稿はまだ出版準備中です。ご迷惑をおかけして申し訳ございません。</p><p>ご質問がある場合は、<a href=\"{$authorSubmissionUrl}\">投稿ダッシュボード</a>からご連絡ください。</p><p>さらにサポートが必要な場合はご連絡いたします。</p><p>よろしくお願いいたします。</p><p>{$signature}</p>"
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromCopyediting.subject"
+msgstr "投稿は査読に返送されました"
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromCopyediting.body"
+msgstr "<p>{$recipientName} 様</p><p>ご提出いただいた投稿「{$submissionTitle}」は、査読段階に戻されました。公開に承認される前に、さらに査読が行われます。</p><p>場合によっては、提出された投稿を承認する決定が誤ってシステムに記録され、査読に送り返さなければならないことがあります。この件で混乱が生じたことをお詫び申し上げます。できるだけ早く最終決定を下していただけるよう、さらなる査読を迅速に完了できるよう努めてまいります。</p><p>さらにサポートが必要な場合は、ご連絡いたします。</p><p>ご質問がある場合は、<a href=\"{$authorSubmissionUrl}\">投稿ダッシュボード</a>からご連絡ください。</p><p>よろしくお願いいたします。</p><p>{$signature}</p>"
+
+msgid "emails.editorDecisionCancelReviewRound.subject"
+msgstr "投稿の査読ラウンドはキャンセルされました"
+
+msgid "emails.editorDecisionCancelReviewRound.body"
+msgstr "<p>{$recipientName} 様</p><p>先日、貴方の投稿「{$submissionTitle}」の新しい査読ラウンドを開始しました。現在、この査読 ラウンドを終了しています。</p><p>査読ラウンドを開始するという決定が誤ってシステムに記録され、この査読ラウンドをキャンセルしなければならない場合があります。これにより混乱が生じた場合はお詫び申し上げます。</p><p>さらにサポートが必要な場合はご連絡いたします。</p><p>ご質問がある場合は、<a href=\"{$authorSubmissionUrl}\">投稿ダッシュボード</a>からご連絡ください。</p><p>よろしくお願いいたします。</p><p>{$signature}</p>"
+
+msgid "emails.reviewResendRequest.subject"
+msgstr "『{$contextName} 』のための査読を再度お願いします"
+
+msgid "emails.reviewResendRequest.body"
+msgstr "<p>{$recipientName} 様</p><p>先日、『{$contextName}』の提出物「{$submissionTitle}」の査読依頼を却下されました。このたびは、貴方が査読を実施できるかどうか確認するためにこのメールをお送りしています。</p><p>この査読を実施していただける場合は大変ありがたいのですが、現時点では不可能な場合も承知しております。いずれにせよ、{$responseDueDate} までに <a href=\"{$reviewAssignmentUrl}\">リクエストを承認または却下</a>していただき、代わりの査読者を見つけられるようにしてください。</p><p>ご質問がある場合は、私にご連絡ください。</p><p>よろしくお願いいたします。</p>{$signature}"
+
+msgid "emails.footer.unsubscribe"
+msgstr "<br><br>—<br><a href=\"{$unsubscribeUrl}\">『{$contextName}』</a> からのメールの配信解除します。"
+
+msgid "emails.footer.unsubscribe.discussion"
+msgstr "<br><br>—<br>このコメントに <a href=\"{$submissionUrl}\">#{$submissionId} {$authorsShort}</a> で返信するか、<a href=\"{$unsubscribeUrl}\">『{$contextName}』</a> からのメールを配信解除してください。"
+
+msgid "emails.footer.unsubscribe.automated"
+msgstr "<br><br>—<br>これは <a href=\"{$contextUrl}\">『{$contextName}』</a> からの自動メッセージです。このメールはいつでも <a href=\"{$unsubscribeUrl}\">配信解除</a> できます。"
+
+msgid "emailTemplate.variable.unsubscribe"
+msgstr "このメールの登録を解除するためのリンク。"
+
+msgid "emails.discussion.subject"
+msgstr "{$contextName}に関するメッセージ"
+
+msgid "emails.discussion.body"
+msgstr "メッセージを入力してください。"
+
+msgid "emails.versionCreated.subject"
+msgstr "「{$submissionTitle}」の新しいバージョンが作成されました"
+
+msgid "emails.versionCreated.body"
+msgstr "<p>{$recipientName} 様、</p><p>これは、投稿「{$submissionTitle}」の新しいバージョンが作成されたことをお知らせする自動メッセージです。このバージョンは、次のリンクにある投稿ダッシュボードから表示できます:</p><p><a href=\"{$submissionUrl}\">「{$submissionTitle}」</a></p><hr><p>これは、<a href=\"{$contextUrl}\">『{$contextName}』</a> から送信された自動メールです。</p>"
+
+msgid "emails.reviewComplete.subject"
+msgstr "査読完了: {$reviewerName} さんが #{$submissionId} {$authorsShort} — 「{$submissionTitle} 」に対して {$reviewRecommendation} を推奨しています"
+
+msgid "emails.reviewComplete.body"
+msgstr "<p>{$recipientName} 様、</p><p>{$reviewerName} さんが下記の査読を完了しました:</p><p><a href=\"{$submissionUrl}\">#{$submissionId} {$authorsShort} — 「{$submissionTitle}」</a><br /><b>推奨事項:</b> {$reviewRecommendation}<br /><b>タイプ:</b> {$reviewMethod}</p><p>この査読者が提供した <a href=\"{$submissionUrl}\">すべてのファイルとコメントを表示</a>するには、ログインしてください。</p>"
+
+msgid "emails.reviewEdit.subject"
+msgstr "『{$contextName}』のための査読割当が変更されました"
+
+msgid "emails.reviewEdit.body"
+msgstr "<p>{$recipientName} 様、</p><p>編集者が『{$contextName}』のための査読割当に変更を加えました。以下の詳細を確認し、質問がある場合はお知らせください。</p><p><a href=\"{$reviewAssignmentUrl}\">「{$submissionTitle}」</a><br /><b>タイプ:</b> {$reviewMethod}<br /><b>承認または拒否期限:</b> {$responseDueDate}<br /><b>査読の送信期限:</b> {$reviewDueDate}</p><p>いつでもログインして <a href=\"{$reviewAssignmentUrl}\">この査読を完了</a>できます。</p>"
+
+msgid "emails.reviewConfirm.subject"
+msgstr "査読依頼の受諾: {$reviewerName} が #{$submissionId} {$authorsShort} — 「{$submissionTitle} 」の査読割当を承認しました"
+
+msgid "emails.reviewConfirm.body"
+msgstr "<p>{$recipientName} 様、</p><p>{$reviewerName} さんが下記の査読を承認しました:</p><p><a href=\"{$submissionUrl}\">#{$submissionId} {$authorsShort} — 「{$submissionTitle}」</a><br /><b>タイプ:</b> {$reviewMethod}</p><p><b>査読期限:</b> {$reviewDueDate}</p><p>この投稿の <a href=\"{$submissionUrl}\">すべての査読者の割当を表示</a>するには、ログインしてください。</p><br><br>—<br>これは <a href=\"{$contextUrl}\">『{$contextName}』</a> からの自動メッセージです。"
+
+msgid "emails.submissionSavedForLater.subject"
+msgstr "『{$contextName}』への投稿を再開する"
+
+msgid "emails.submissionSavedForLater.body"
+msgstr "<p>{$recipientName} 様</p><p>ご提出いただいた内容はシステムに保存されていますが、まだ査読に送られていません。以下のリンクをたどることで、いつでも戻って投稿を完了することができます。</p><p><a href=\"{$submissionWizardUrl}\">{$authorsShort} — 「{$submissionTitle}」</a></p><hr><p>これは <a href=\"{$contextUrl}\">『{$contextName}』</a> からの自動送信メールです。</p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "新規投稿には担当編集者が必要: 「{$submissionTitle}」"
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>{$recipientName} 様、</p><p>下記の投稿は送信されましたが、編集者が割り当てられていません。</p><p><a href=\"{$submissionUrl}\">「{$submissionTitle}」</a><br />{$authors}</p><p><b>概要</b></p>{$submissionAbstract}<p>上記のタイトルをクリックし、[参加者] セクションで編集者を割り当てることで、投稿の責任者となる編集者を割り当ててください。</p><hr><p>これは <a href=\"{$contextUrl}\">『{$contextName}』</a> からの自動送信メールです。</p>"
+
+msgid "emails.submissionAckNotUser.description"
+msgstr "このメールは、新しい投稿に名前が記載されているが、投稿者本人ではない著者に自動的に送信されます。"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "投稿のお礼"
+
+msgid "emails.submissionAckNotAuthor.body"
+msgstr "<p>{$recipientName} 様</p><p>貴方は、『{$contextName}』への投稿の共著者として登録されていました。投稿者 {$submitterName} は、下記の詳細を提供しました:</p><p>{$submissionTitle}'',{$authorsWithAffiliation}</p><p>これらの詳細のいずれかが間違っている場合、またはこの投稿に名前を載せたくない場合は、私に連絡してください。</p><p>貴方の研究の場として『{$contextName}』をご検討いただきありがとうございます。</p><p>よろしくお願いいたします。</p>{$contextSignature}"
+
+#, fuzzy
+#~ msgid "emails.reviewAck.description"
+#~ msgstr "このメールは、セクション編集者から査読者に査読が完了したことを確認し、その貢献に感謝するものです。"
+
+msgid "emails.orcidCollectAuthorId.body"
+msgstr ""
+"{$recipientName}様 いつもお世話になっております。<br/>\n"
+"<br/>\n"
+"あなたは{$contextName}に投稿された原稿の著者として記載されています。<br/>。\n"
+"あなたが著者であることを確認するために、以下のリンクにアクセスして、この投稿にあなたのORCID IDを追加していただけないでしょうか。<br/>\n"
+"<br/>\n"
+"<a href=\"{$authorOrcidUrl}\"><img id=\"orcid-id-logo\" src=\"https://info.orcid.org/wp-content/uploads/2020/12/ORCIDiD_icon16x16.png\" width='16' height='16' alt=\"ORCID iD icon\" style=\"display: block; margin: 0 .5em 0 0; padding: 0; float: left;\"/>ORCID iDを登録または接続する</a><br/>\n"
+"<br/>\n"
+"<br>\n"
+"<a href=\"{$orcidAboutUrl}\">ORCIDについての詳しい情報は {$contextName}をご覧ください。</a><br/>\n"
+"<br/>\n"
+"ご不明な点がございましたら、お気軽にお問い合わせいただければと思います。<br/>\n"
+"<br/>\n"
+"{$contextSignature}<br/>\n"
+""
+
+msgid "emails.orcidRequestAuthorAuthorization.body"
+msgstr ""
+"{$recipientName}様 いつもお世話になっております。<br>\n"
+"<br>\n"
+"{$recipientName}様は、{$contextName}に投稿された原稿「{$submissionTitle}」の著者として登録されております。\n"
+"<br>\n"
+"<br>\n"
+"この投稿にあなたのORCID IDを追加して、出版時に投稿をあなたのORCIDプロファイルに追加することを許可していただけないでしょうか。<br>\n"
+"ORCIDの公式サイトへのリンクにアクセスして、あなたのプロフィールでログインし、その先の指示に従ってアクセスを承認していただければと思います。<br>\n"
+"<a href=\"{$authorOrcidUrl}\"><img id=\"orcid-id-logo\" src=\"https://info.orcid.org/wp-content/uploads/2020/12/ORCIDiD_icon16x16.png\" width='16' height='16' alt=\"ORCID iD icon\" style=\"display: block; margin: 0 .5em 0 0; padding: 0; float: left;\"/>ORCID iDを登録または接続する</a><br/>\n"
+"<br>\n"
+"<br>\n"
+"<a href=\"{$orcidAboutUrl}\">ORCIDについての詳細は{$contextName}</a><br/>をご覧ください。<br/>\n"
+"<br>\n"
+"ご不明な点がございましたら、お気軽にお問い合わせいただければと思います。<br>\n"
+"<br>\n"
+"{$contextSignature}<br>\n"
+""
+
+msgid "emails.orcidRequestAuthorAuthorization.description"
+msgstr "このメールテンプレートは、著者にORCIDレコードへのアクセスを要求するために使用されます。"
+
+msgid "emails.orcidRequestAuthorAuthorization.subject"
+msgstr "ORCIDレコードへのアクセスを要求する"
+
+msgid "emails.orcidCollectAuthorId.description"
+msgstr "このメールテンプレートは、著者からORCID IDを収集するために使用されます。"
+
+msgid "emails.orcidCollectAuthorId.subject"
+msgstr "投稿 ORCID"
+
+msgid "emailTemplate.variable.authorOrcidUrl"
+msgstr "ORCID OAuth認証リンク"
+
+msgid "emailTemplate.variable.orcidAboutUrl"
+msgstr "ORCIDに関するページのURL"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "パスワードリセットの確認"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr ""
+"{$siteTitle}のウェブサイトにログインするパスワードのリセット依頼を受け取りました。<br />\n"
+"<br />\n"
+"リセット依頼をした覚えがない場合は、申し訳ありませんが、このメールを無視し、パスワードは変更しないでください。パスワードのリセットを希望される場合は、下記のURLをクリックしてください。<br />\n"
+"<br />\n"
+"パスワードのリセット: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n"
+"<br />\n"
+"{$siteContactName}"
+
+msgid "emails.userRegister.subject"
+msgstr "新規ユーザーの登録"
+
+msgid "emails.userRegister.body"
+msgstr ""
+"{$recipientName}様<br />\n"
+"<br />\n"
+"雑誌『{$contextName}』への登録ありがとうございました。ユーザー名とパスワードは、この雑誌のすべての処理で必要となりますので、大切に保管してください。どの時点でも、私に連絡することで、雑誌のユーザーリストからの削除を依頼することができます。<br />\n"
+"<br />\n"
+"ユーザー名: {$recipientUsername}<br />\n"
+"パスワード: {$password}<br />\n"
+"<br />\n"
+"よろしくお願いいたします。<br />\n"
+"{$signature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "アカウントの確認"
+
+msgid "emails.userValidateContext.body"
+msgstr ""
+"{$recipientName}様<br />\n"
+"<br />\n"
+"雑誌『{$contextName}』用のアカウントを作成しました。このアカウントを有効にするには、メールアドレスの確認が必要です。以下のリンクをクリックして確認してください。<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"ありがとうございました。<br />\n"
+"{$contextSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "アカウントの確認"
+
+msgid "emails.userValidateSite.body"
+msgstr ""
+"{$recipientName}様<br />\n"
+"<br />\n"
+"{$siteTitle}でアカウントを作成しました。このアカウントを有効にするには、メールアドレスの確認が必要です。以下のリンクをクリックして確認してください。<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"ありがとうございました。<br />\n"
+"{$siteSignature}"
+
+msgid "emails.reviewerRegister.subject"
+msgstr "ユーザー名『{$contextName}』で査読者として登録されました"
+
+msgid "emails.reviewerRegister.body"
+msgstr "<p>突然のメールをお許しください。</p><p>貴殿の専門性に鑑み、失礼ですが私どもの雑誌『{$contextName}』の査読者データベースにあなたの氏名を登録させていただきました。これによりあなたに何らかの義務が発生することはありません。ただ、できたら査読をお願いできるようにしておきたかっただけです。査読をお願いする場合は、対象となる論文のタイトルと要旨を見る機会を持っていただきます。もちろん、査読の依頼に応じるか否かの判断は常に貴殿に委ねられます。また、任意の時点で、この査読者リストから貴殿の氏名を削除することもできます。</p><p>以下に、貴殿のユーザー名とパスワードをご報告いたします。これを使用することにより、雑誌のウェブサイトであらゆる処理（例えば、査読対象分野の変更など、貴殿のプロフィールの更新）を行うことができます。</p><p>ユーザー名: {$recipientUsername}<br />パスワード: {$password}</p><p>ご協力よろしくお願いいたします。</p>{$signature}"
+
+msgid "emails.issuePublishNotify.subject"
+msgstr "最新号の発行案内：{$contextName}の{$issueIdentification}"
+
+msgid "emails.issuePublishNotify.body"
+msgstr "<p>{$recipientName} 様</p><p>このたび、『{$contextName}』の <a href=\"{$issueUrl}\">{$issueIdentification}</a> が出版されましたのでお知らせいたします。この研究発表をお読みいただき、学術コミュニティと共有していただければ幸いです。</p><p>貴重なご貢献をいただいた著者、査読者、編集者の皆様、そして、引き続き関心をお寄せくださる読者の皆様に深く感謝申し上げます。</p><p>ありがとうございます。</p>{$signature}"
+
+msgid "emails.editorAssign.subject"
+msgstr "『{$contextName}』への投稿の編集者任命のお知らせ"
+
+msgid "emails.editorAssign.body"
+msgstr "<p>{$recipientName} 様、</p><p>下記の投稿は、編集プロセスを確認するために貴方が担当者として指定されました。</p><p><a href=\"{$submissionUrl}\">「{$submissionTitle}」</a><br />{$authors}</p><p><b>要約</b></p>{$submissionAbstract}<p>I投稿が『{$contextName}』に関連している場合は、「査読に送る」を選択して投稿を査読段階に転送し、「査読者の追加」をクリックして査読者を指定してください。</p><p>投稿がこの雑誌に適していない場合は、投稿を不採用してください。</p><p>感謝します。</p><p>よろしくお願いいたします。</p>{$contextSignature}"
+
+msgid "emails.editorAssignReview.body"
+msgstr "<p>{$recipientName} 様、</p><p>下記の投稿は、査読プロセスを確認するために貴方が担当者として指定されました。</p><p><a href=\"{$submissionUrl}\">「{$submissionTitle}」</a><br />{$authors}</p><p><b>概要</b></p>{$submissionAbstract}<p>ログインして <a href=\"{$submissionUrl}\">投稿を表示</a>し、資格のある査読者を割り当ててください。[査読者の追加] をクリックすると、査読者を指定することができます。</p><p>感謝します。</p><p>よろしくお願いいたします。</p>{$signature}"
+
+msgid "emails.editorAssignProduction.body"
+msgstr "<p>{$recipientName} 様、</p><p>下記の投稿は、制作段階まで確認するために貴方が担当者として指定されました。</p><p><a href=\"{$submissionUrl}\">「{$submissionTitle}」</a><br />{$authors}</p><p><b>概要</b></p>{$submissionAbstract}<p>ログインして <a href=\"{$submissionUrl}\">投稿を表示</a>してください。制作準備が整ったファイルが用意できたら、<strong>公開 > ゲラ</strong> セクションでアップロードしてください。次に、<strong>公開のスケジュール</strong> ボタンをクリックして、投稿の公開をスケジュールしてください。</p><p>感謝します。</p><p>よろしくお願いいたします。</p>{$signature}"
+
+msgid "emails.reviewRequest.subject"
+msgstr "論文査読のお願い"
+
+msgid "emails.reviewRequest.body"
+msgstr "<p>{$recipientName}様</p><p>雑誌『{$contextName}』への投稿原稿の査読をお願いいたしたくメールを差し上げました。投稿物のタイトルと要旨を以下に添付しました。貴殿がこの重要な仕事を引き受けてくださることを希望いたしております。</p><p>この投稿を査読できる場合、査読の提出期限は {$reviewDueDate} です。投稿を表示し、査読ファイルをアップロードし、査読を送信するには、雑誌のウェブサイトにログインして、以下のリンクの手順に従います。</p><p><a href=\"{$reviewAssignmentUrl}\">「{$submissionTitle}」</a></p><p><b>要約</b></p>{$submissionAbstract}<p>査読を <a href=\"{$reviewAssignmentUrl}\">承認または拒否</a> してください (<b>{$responseDueDate}</b>)。</p><p>投稿または査読の流れに関する質問がある場合は、私に連絡してください。</p><p>この依頼を検討していただき、ありがとうございます。ご協力いただければ幸いです。</p><p>よろしくお願いいたします。</p>{$signature}"
+
+msgid "emails.reviewResponseOverdueAuto.subject"
+msgstr "リマインダー：論文査読のお願い"
+
+msgid "emails.reviewResponseOverdueAuto.body"
+msgstr "<p>{$recipientName} 様</p><p>このメールは、投稿「{$submissionTitle}」の査読依頼に関する『{$contextName}』からの自動リマインダーです。</p><p>このメールは、投稿の査読を引き受けることができるかどうかの確認をまだ受け取っていないため、お送りしています。</p><p>投稿管理ソフトウェアを使用してこの依頼を承認または拒否し、このレビューを引き受けることができるかどうかをお知らせください。</p><p>投稿を査読できる場合、査読の期限は {$reviewDueDate} です。査読手順に従って、投稿内容の確認、査読ファイルのアップロード、査読コメントの送信を行うことができます。</p><p><a href=\"{$reviewAssignmentUrl}\">「{$submissionTitle}」</a></p><p><b>概要</b></p>{$submissionAbstract}<p>投稿内容や査読の流れに関するご質問は、お気軽にお問い合わせください。</p><p>この依頼をご検討いただきありがとうございます。ご協力いただければ幸いです。</p><p>よろしくお願いいたします。</p>{$contextSignature}"
+
+msgid "emails.reviewRequestSubsequent.subject"
+msgstr "修正された投稿の査読依頼"
+
+msgid "emails.reviewRequestSubsequent.body"
+msgstr "<p>{$recipientName} 様、</p><p><a href=\"{$reviewAssignmentUrl}\">「{$submissionTitle}」</a> を査読していただき、ありがとうございます。著者は査読者のフィードバックを考慮し、改訂版を提出しました。この投稿に対して 2 回目の査読を実施していただけるかどうかお伺いしたく、このメールをお送りします。</p><p>この投稿を査読していただける場合は、査読の期限は {$reviewDueDate} です。 <a href=\"{$reviewAssignmentUrl}\">査読手順</a>に従うと、投稿内容の確認、査読ファイルのアップロード、査読コメントの送信ができます。</p><p><a href=\"{$reviewAssignmentUrl}\">「{$submissionTitle}」</a></p><p><b>概要</b></p>{$submissionAbstract}<p>査読は <b>{$responseDueDate}</b> までに <a href=\"{$reviewAssignmentUrl}\">承認または拒否</a>してください。</p><p>投稿内容や査読 プロセスに関するご質問は、お気軽にお問い合わせください。</p><p>この依頼をご検討いただきありがとうございます。ご協力いただければ幸いです。</p><p>よろしくお願いいたします。</p>{$signature}"
+
+msgid "emails.reviewCancel.subject"
+msgstr "査読依頼取消のお願い"
+
+msgid "emails.reviewCancel.body"
+msgstr "<p>{$recipientName} 様</p><p>先日、『{$contextName}』への投稿を査読していただくようお願いしました。投稿「{$submissionTitle}」の査読依頼はキャンセルすることにしました。</p><p>ご不便をおかけして申し訳ございませんが、今後この雑誌の査読にご協力いただける場合は、ぜひご連絡させてください。</p><p>ご質問がある場合は、ご連絡ください。</p>{$signature}"
+
+msgid "emails.reviewReinstate.subject"
+msgstr "『{$contextName}』のためにまだ査読していただけませんか？"
+
+msgid "emails.reviewReinstate.body"
+msgstr "<p>{$recipientName} 様</p><p>先日、『{$contextName}』の投稿「{$submissionTitle}」の査読依頼をキャンセルしました。この決定は取り消しましたので、引き続き査読を実施していただければ幸いです。</p><p>この投稿の査読にご協力いただける場合は、<a href=\"{$reviewAssignmentUrl}\">雑誌にログイン</a>して投稿を表示し、査読ファイルをアップロードして、査読コメントを送信してください。</p><p>ご質問がある場合は、ご連絡ください。</p><p>よろしくお願いいたします。</p>{$signature}"
+
+msgid "emails.reviewDecline.subject"
+msgstr "査読依頼の謝絶"
+
+msgid "emails.reviewDecline.body"
+msgstr ""
+"編集部 御中:<br />\n"
+"<br />\n"
+"申し訳ありませんが、今回は、雑誌『{$contextName}』への投稿原稿「{$submissionTitle}」の査読をお受けすることはできません。査読者に選んでいただきありがとうございました。また、機会がございましたら、ご連絡ください。<br />\n"
+"<br />\n"
+"{$senderName}"
+
+msgid "emails.reviewRemind.subject"
+msgstr "査読を完了するためのリマインダー"
+
+msgid "emails.reviewRemind.body"
+msgstr "このメールは、セクション編集者から査読者に査読期限日が過ぎたことを督促するものです。"
+
+msgid "emails.reviewRemindAuto.subject"
+msgstr "査読を完了するためのリマインダー"
+
+msgid "emails.reviewRemindAuto.body"
+msgstr "<p>{$recipientName} 様</p><p>『{$contextName}』の投稿「{$submissionTitle}」の査読依頼に関しての自動リマインドです。この査読は {$reviewDueDate} までに完了する予定でしたが、準備が整い次第、喜んで査読を受け取りたいと思います。</p><p><a href=\"{$reviewAssignmentUrl}\">雑誌にログイン</a>し、査読手順に従って投稿内容を確認し、査読ファイルをアップロードして、査読コメントを送信してください。</p><p>締め切りの延長が必要な場合は、ご連絡ください。ご連絡をお待ちしております。</p><p>よろしくお願いいたします。</p>{$contextSignature}"
+
+msgid "emails.editorDecisionAccept.subject"
+msgstr "投稿は『{$contextName}』に採用されました"
+
+msgid "emails.editorDecisionAccept.body"
+msgstr "<p>{$recipientName} 様</p><p>このたびは、ご投稿をこれ以上修正せずに採用することに決定しましたのでお知らせいたします。慎重に検討した結果、ご投稿いただいた「{$submissionTitle}」は、本誌の期待を満たすか、それを上回るものであると判断いたしました。『{$contextName}』に貴方の論文を掲載できることを嬉しく思います。また、貴方の論文を掲載する場として本誌を選んでくださったことに感謝いたします。</p><p>ご投稿いただいた論文は、『{$contextName}』の今後の巻号に掲載される予定です。ぜひ、貴方の業績リストに加えてください。私たちは、すべての投稿が成功するまでに費やされる多大な努力を認識しており、この段階に到達されたことをお祝い申し上げます。</p><p>ご投稿いただいた論文は、今後、出版に向けて原稿整理とフォーマット処理が行われます。</p><p>まもなく、詳細な手順をお送りします。</p><p>ご質問がある場合は、<a href=\"{$authorSubmissionUrl}\">投稿ダッシュボード</a>からご連絡ください。</p><p>よろしくお願いいたします。</p>{$signature}"
+
+msgid "emails.editorDecisionSkipReview.subject"
+msgstr "投稿は原稿整理に送られました"
+
+msgid "emails.editorDecisionSkipReview.body"
+msgstr ""
+"<p>{$recipientName} 様</p>\n"
+"<p>このたび、貴方の投稿を査読なしで採用することに決定しましたのでお知らせいたします。貴方の投稿「{$submissionTitle}」は本誌の期待に沿うものであり、この種の研究には査読は必要ありません。貴方の論文を『{$contextName}』に掲載できることを嬉しく思います。また、貴方の論文の発表の場として本誌を選んでくださったことに感謝いたします。</p>\n"
+"<p>貴方の投稿は、『{$contextName}』の今後の巻号に掲載される予定です。ぜひ業績リストに加えてください。私たちは、すべての成功した投稿に注がれる多大な努力を認識しており、貴方の努力を称賛したいと思います。</p>\n"
+"<p>貴方の投稿は、出版に向けて原稿整理とフォーマット処理が行われます。 </p>\n"
+"<p>まもなく詳細な手順をお送りします。</p>\n"
+"<p>ご質問がある場合は、<a href=\"{$authorSubmissionUrl}\">投稿ダッシュボード</a>からご連絡ください。</p>\n"
+"<p>よろしくお願いいたします。</p>\n"
+"<p>{$signature}</p>\n"
+""
+
+msgid "emails.layoutRequest.subject"
+msgstr "投稿{$submissionId}は{$contextAcronym}での制作準備が整いました"
+
+msgid "emails.layoutRequest.body"
+msgstr "<p>{$recipientName} 様</p><p>新しい投稿のレイアウト編集の準備ができました:</p><p><a href=\"{$submissionUrl}\">{$submissionId} — 「{$submissionTitle}」</a><br />『{$contextName}』</p><ol><li>上記の投稿 URL をクリックしてください。</li><li>制作準備完了ファイルをダウンロードし、それを使用して雑誌の基準に従ってゲラを作成してください。</li><li>投稿の公開セクションにゲラをアップロードしてください。</li><li>制作ディスカッションを使用して、ゲラの準備が整ったことを編集者に通知してください。</li></ol><p>現時点でこの作業を実行できない場合、または質問がある場合は、私に連絡してください。この雑誌へのご寄稿に感謝いたします。</p><p>よろしくお願いいたします。</p>{$signature}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "ゲラ作成の完了"
+
+msgid "emails.layoutComplete.body"
+msgstr "<p>{$recipientName} 様、</p><p>下記の投稿のゲラが準備され、最終確認の準備が整いました。</p><p><a href=\"{$submissionUrl}\">「{$submissionTitle}」</a><br />『{$contextName}』</p><p>ご質問がある場合は、ご連絡ください。</p><p>よろしくお願いいたします。</p><p>{$signature}</p>"
+
+msgid "emails.emailLink.subject"
+msgstr "論文の紹介"
+
+msgid "emails.emailLink.body"
+msgstr "{$contextName}の第{$volume}巻{$number}号（{$year}）で公開された{$authors}による「{$submissionTitle}」を見て興味を持つかもしれないと思いました。この論文のURL: {$submissionUrl}。"
+
+msgid "emails.subscriptionNotify.subject"
+msgstr "購読に関する通知"
+
+msgid "emails.subscriptionNotify.body"
+msgstr ""
+"{$recipientName}様:<br />\n"
+"<br />\n"
+"貴殿は雑誌『{$contextName}』のオンラインジャーナル管理システムに、以下の条件の購読者として登録されました。<br />\n"
+"<br />\n"
+"{$subscriptionType}<br />\n"
+"<br />\n"
+"購読者のみが利用できるコンテンツにアクセスするには、ユーザー名「{$recipientUsername}」でシステムにログインしていただくだけです。<br />\n"
+"<br />\n"
+"ユーザー情報とパスワードをいつでも変更することができます<br />\n"
+"<br />\n"
+"機関購読者の場合は、機関構成員の方はログインする必要はありませんので、ご注意ください。購読コンテンツへのアクセスの際に、システムにより自動的に認証が行われます。<br />\n"
+"<br />\n"
+"何かご不明な点がございましたら、ご連絡ください。<br />\n"
+"<br />\n"
+"{$subscriptionSignature}"
+
+msgid "emails.openAccessNotify.subject"
+msgstr "オープンアクセスのお知らせ: 『{$contextName}』の{$issueIdentification} は無料でお読みいただけます"
+
+msgid "emails.openAccessNotify.body"
+msgstr "<p>{$recipientName} 様、</p><p>『{$contextName}』の <a href=\"{$issueUrl}\">{$issueIdentification}</a> がオープン アクセスでご利用いただけるようになりましたのでお知らせいたします。この巻号を読むのに購読は不要になりました。</p><p>引き続き弊社の取り組みにご関心をお寄せいただき、ありがとうございます。</p>{$contextSignature}"
+
+msgid "emails.subscriptionBeforeExpiry.subject"
+msgstr "購読期間終了のお知らせ"
+
+msgid "emails.subscriptionBeforeExpiry.body"
+msgstr ""
+"{$recipientName}様:<br />\n"
+"<br />\n"
+"いつもご利用ありがとうございます。まもなく、雑誌『{$contextName}』の購読期間が終了します<br />\n"
+"<br />\n"
+"{$subscriptionType}<br />\n"
+"購読期限日: {$expiryDate}<br />\n"
+"<br />\n"
+"本誌へのアクセスを継続するために、雑誌のウェブサイトで再購読の手続きをするようお願いいたします。システムにはユーザー名「{$recipientUsername}」でログインすることができます。<br />\n"
+"<br />\n"
+"何かご不明な点がございましたら、ご連絡ください。よろしくお願いいたします。<br />\n"
+"<br />\n"
+"{$subscriptionSignature}"
+
+msgid "emails.subscriptionAfterExpiry.subject"
+msgstr "購読期間終了"
+
+msgid "emails.subscriptionAfterExpiry.body"
+msgstr ""
+"{$recipientName}様:<br />\n"
+"<br />\n"
+"いつもご利用ありがとうございます。雑誌『{$contextName}』の購読期間が終了しました。<br />\n"
+"<br />\n"
+"{$subscriptionType}<br />\n"
+"購読期限日: {$expiryDate}<br />\n"
+"<br />\n"
+"雑誌のウェブサイトで更新の手続きをするようお願いいたします。システムにはユーザー名「{$recipientUsername}」でログインすることができます。<br />\n"
+"<br />\n"
+"何かご不明な点がございましたら、ご連絡ください。よろしくお願いいたします。<br />\n"
+"<br />\n"
+"{$subscriptionSignature}"
+
+msgid "emails.subscriptionAfterExpiryLast.subject"
+msgstr "購読期間終了（最終案内）"
+
+msgid "emails.subscriptionAfterExpiryLast.body"
+msgstr ""
+"{$recipientName}様:<br />\n"
+"<br />\n"
+"いつもご利用ありがとうございます。雑誌『{$contextName}』の購読期間が終了しました。<br />\n"
+"本メールは、最終のご案内であることにご注意ください。<br />\n"
+"<br />\n"
+"{$subscriptionType}<br />\n"
+"購読期限日: {$expiryDate}<br />\n"
+"<br />\n"
+"雑誌のウェブサイトで更新の手続きをするようお願いいたします。システムにはユーザー名「{$recipientUsername}」でログインすることができます。<br />\n"
+"<br />\n"
+"何かご不明な点がございましたら、ご連絡ください。よろしくお願いいたします。<br />\n"
+"<br />\n"
+"{$subscriptionSignature}"
+
+msgid "emails.subscriptionPurchaseIndl.subject"
+msgstr "購読申込: 個人"
+
+msgid "emails.subscriptionPurchaseIndl.body"
+msgstr ""
+"オンラインで『{$contextName}』に対する個人購読が申し込まれました。詳細は下記の通りです。<br />\n"
+"<br />\n"
+"購読種別:<br />\n"
+"{$subscriptionType}<br />\n"
+"<br />\n"
+"ユーザー:<br />\n"
+"{$subscriberDetails}<br />\n"
+"<br />\n"
+"会員情報 (ある場合):<br />\n"
+"{$membership}<br />\n"
+"<br />\n"
+"この購読を閲覧あるいは編集するには，下記のURLにアクセスしてください。<br />\n"
+"<br />\n"
+"購読URL: <a href=\"{$subscriptionUrl}\">{$subscriptionUrl}</a><br />\n"
+""
+
+msgid "emails.subscriptionPurchaseInstl.subject"
+msgstr "購読申込: 機関"
+
+msgid "emails.subscriptionPurchaseInstl.body"
+msgstr ""
+"オンラインで {$contextName} に対する機関購読申し込みがされました。詳細は下記の通りです。この購読を有効にするためには，下記の購読リンクから購読状態を「有効」に設定してください。<br />\n"
+"<br />\n"
+"購読種別:<br />\n"
+"{$subscriptionType}<br />\n"
+"<br />\n"
+"機関名:<br />\n"
+"{$institutionName}<br />\n"
+"{$institutionMailingAddress}<br />\n"
+"<br />\n"
+"ドメイン名 (ある場合):<br />\n"
+"{$domain}<br />\n"
+"<br />\n"
+"IPアドレス範囲 (ある場合):<br />\n"
+"{$ipRanges}<br />\n"
+"<br />\n"
+"連絡担当者:<br />\n"
+"{$subscriberDetails}<br />\n"
+"<br />\n"
+"会員情報 (ある場合):<br />\n"
+"{$membership}<br />\n"
+"<br />\n"
+"この購読を閲覧および編集するためには，下記のURLにアクセスしてください。<br />\n"
+"<br />\n"
+"購読URL: <a href=\"{$subscriptionUrl}\">{$subscriptionUrl}</a><br />\n"
+""
+
+msgid "emails.subscriptionRenewIndl.subject"
+msgstr "購読更新: 個人"
+
+msgid "emails.subscriptionRenewIndl.body"
+msgstr ""
+"オンラインで {$contextName} に対する個人購読の更新申込がされました。詳細は下記の通りです。<br />\n"
+"<br />\n"
+"購読種別::<br />\n"
+"{$subscriptionType}<br />\n"
+"<br />\n"
+"ユーザー:<br />\n"
+"{$subscriberDetails}<br />\n"
+"<br />\n"
+"会員情報 (ある場合):<br />\n"
+"{$membership}<br />\n"
+"<br />\n"
+"この購読を閲覧および編集するためには，下記のURLにアクセスしてください。<br />\n"
+"<br />\n"
+"購読URL: <a href=\"{$subscriptionUrl}\">{$subscriptionUrl}</a><br />\n"
+""
+
+msgid "emails.subscriptionRenewInstl.subject"
+msgstr "購読更新: 機関"
+
+msgid "emails.subscriptionRenewInstl.body"
+msgstr ""
+"オンラインで {$contextName} に対する機関購読の更新申込がおこなわれました。詳細は下記の通りです。<br />\n"
+"<br />\n"
+"購読種別:<br />\n"
+"{$subscriptionType}<br />\n"
+"<br />\n"
+"機関名:<br />\n"
+"{$institutionName}<br />\n"
+"{$institutionMailingAddress}<br />\n"
+"<br />\n"
+"ドメイン名 (ある場合):<br />\n"
+"{$domain}<br />\n"
+"<br />\n"
+"IPアドレス範囲 (ある場合):<br />\n"
+"{$ipRanges}<br />\n"
+"<br />\n"
+"連絡担当者:<br />\n"
+"{$subscriberDetails}<br />\n"
+"<br />\n"
+"会員情報 (ある場合):<br />\n"
+"{$membership}<br />\n"
+"<br />\n"
+"この購読を閲覧および編集するためには，下記のURLにアクセスしてください。<br />\n"
+"<br />\n"
+"購読URL: <a href=\"{$subscriptionUrl}\">{$subscriptionUrl}</a><br />\n"
+""
+
+msgid "emails.revisedVersionNotify.subject"
+msgstr "改訂版アップロード"
+
+msgid "emails.revisedVersionNotify.body"
+msgstr "<p>{$recipientName} 様、</p><p>著者が投稿 <b>{$authorsShort} — 「{$submissionTitle}」</b> の改訂版をアップロードしました。</p><p>担当編集者として、ログインして <a href=\"{$submissionUrl}\">改訂版を表示</a>し、投稿を承認、拒否、またはさらに査読に送信することを決定してください。</p><br><br>—<br>これは <a href=\"{$contextUrl}\">『{$contextName}』</a> からの自動メッセージです。"
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "{$month}月{$year}年の編集活動"
+
+msgid "emails.statisticsReportNotification.body"
+msgstr ""
+"\n"
+"{$recipientName}様 <br />\n"
+"<br />\n"
+"あなたの雑誌の{$month}月{$year}年のヘルスレポートが公開されました。今月の主な統計情報は以下の通りです。<br />\n"
+"<ul>\n"
+"\t<li>今月の新規投稿: {$newSubmissions}</li>\n"
+"\t<li>今月の拒否投稿: {$declinedSubmissions}</li>\n"
+"\t<li>今月の受理投稿: {$acceptedSubmissions}</li>\n"
+"\t<li>システム内の総投稿数: {$totalSubmissions}</li>\n"
+"</ul>\n"
+"雑誌ににログインすると、<a href=\"{$editorialStatsLink}\">編集トレンド</a>と<a href=\"{$publicationStatsLink}\">掲載論文の統計</a>の詳細を見ることができます。今月の編集トレンドの全文が添付されています。<br />\n"
+"<br />\n"
+"よろしくお願いします。<br />\n"
+"{$contextSignature}"
+
+msgid "emails.announcement.subject"
+msgstr ""
+
+msgid "emails.announcement.body"
+msgstr ""
+"<b>{$announcementTitle}</b><br />\n"
+"<br />\n"
+"{$announcementSummary}<br />\n"
+"<br />\n"
+"詳しいお知らせを読むためにウェブサイト<a href=\"{$announcementUrl}\">をご覧ください。</a>."
+
+msgid "emails.paymentRequestNotification.subject"
+msgstr "支払要求通知"
+
+msgid "emails.paymentRequestNotification.body"
+msgstr "<p>{$recipientName} 様</p><p>『{$contextName}』への投稿「{$submissionTitle}」が採用されましたことをお祝い申し上げます。投稿が採用されましたので、出版料のお支払いをお願いしたいと思います。</p><p>この料金は、投稿を出版するまでの制作費に充てられます。お支払いは、<a href=\"{$queuedPaymentUrl}\">{$queuedPaymentUrl}</a> にアクセスしてください。</p><p>ご不明な点がございましたら、<a href=\"{$submissionGuidelinesUrl}\">投稿ガイドライン</a>をご覧ください。</p>"
+
+msgid "emails.paymentRequestNotification.footer"
+msgstr "<br><br>—<br>これは <a href=\"{$contextUrl}\">『{$contextName}』</a> からの自動メッセージです。"

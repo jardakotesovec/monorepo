@@ -1,0 +1,130 @@
+msgid ""
+msgstr ""
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.description"
+msgstr ""
+"Aquest mòdul permet a l'OJS fer l'assignació d'URN (Uniform Resource Names) "
+"a números, articles i galerades."
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Trieu els objectes als quals s'ha d'assignar URN."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Trieu el objectes de publicació als quals s'ha d'assignar URN (Uniform "
+"Resource Names):"
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Números"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Articles"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Galerades"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "Prefix URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"El prefix URN és la part invariable de l'URN (p. ex., \"urn:nbn:de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "Sufix URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Feu servir el patró introduït a continuació per generar sufixos URN. Utilitzeu %j per a les inicials de la revista, %v per al volum, %i per al número, %Y per a l'any, %a per a l'ID de l'article, %g per a l'ID de la galerada, %p per als números de pàgina i %x per a un \"identificador personalitzat\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "per a números"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "per a articles"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "per a galerades"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Introduïu el patró de sufix URN per a números."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Introduïu el patró de sufix URN per a articles."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Introduïu el patró de sufix URN per a galerades."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Utilitzar els patrons predeterminats."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr ""
+"%j.v%vi%i per a números<br />%j.v%vi%i.%a per a articles<br />%j.v%vi%i.%a.g"
+"%g per a galerades."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Introduïu un sufix URN individual per a cada element publicat. Trobareu un "
+"camp d'entrada URN addicional en la pàgina de metadades de cada element."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Número de comprovació"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"El número de comprovació es calcularà automàticament i s'afegirà al final "
+"com a últim dígit de l'URN."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "URL de resolució"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(p. ex.: https://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Reassignar els URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Si canvieu la configuració de l'URN, els URN que ja s'havien assignat no es "
+"veuran afectats. Quan la configuració de l'URN s'hagi guardat podeu fer "
+"servir aquest botó per netejar tots els URN existents, d'aquesta manera la "
+"configuració nova s'aplicarà en els objectes ja existents."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Segur que voleu eliminar tots els URN existents?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "L'URN no es pot assignar perquè manca el sufix personalitzat."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Afegir número de comprovació"
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr ""
+"No podeu generar un URN fins que aquesta publicació s'assigni a un número."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr ""
+"No podeu generar un URN perquè manquen una o més parts del patró de l'URN. "
+"Hauríeu d'assignar la publicació a un número, establir un identificador "
+"editorial o introduir els números de pàgina."
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "L'URN ha de començar amb {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Netejar els URN dels objectes del número"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Segur que voleu eliminar els URN dels objectes del número existents?"
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "El patró del prefix URN ha de seguir el format \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;."

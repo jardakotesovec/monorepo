@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: zh_Hant\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.subscriptions.displayName"
+msgstr "訂閱報告"
+
+msgid "plugins.reports.subscriptions.description"
+msgstr "此插件輸出載有訂閱列表及相關資訊的CSV報告。"
+
+msgid "plugins.reports.subscriptions.institutionMailingAddress"
+msgstr "院校郵寄地址"
+
+msgid "plugins.reports.subscriptions.ipRanges"
+msgstr "IP範圍"

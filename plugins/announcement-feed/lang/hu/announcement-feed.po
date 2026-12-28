@@ -1,0 +1,22 @@
+msgid ""
+msgstr ""
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Announcement Feed Plugin"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Feed hivatkozások megjelenítése a folyóirat minden oldalán."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr ""
+"Feed hivatkozások megjelenítése csak a főoldalon és a bejelentések oldalán."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Feed hivatkozások megjelenítése csak a bejelentések oldalán."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Ez a plugin RSS/Atom hírszolgáltatási feed-eket biztosít folyóirat bejelentésekhez."

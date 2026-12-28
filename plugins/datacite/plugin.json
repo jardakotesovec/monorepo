@@ -1,0 +1,9 @@
+{
+    "name": "datacite",
+    "title": "plugins.generic.datacite.registrationAgency.name",
+    "description": "plugins.generic.datacite.description",
+    "version": "3.0.0",
+    "namespace": "Datacite\\",
+    "provider": "DatacitePlugin",
+    "settingsName": "dataciteplugin"
+}

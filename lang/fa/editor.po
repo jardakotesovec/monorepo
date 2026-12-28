@@ -1,0 +1,986 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa_IR\n"
+"Language-Team: Persian <http://translate.pkp.sfu.ca/projects/pkp-lib/editor/fa_IR/>\n"
+"Last-Translator: Hamid Sadeghieh <sadeghieh@gmail.com>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2020-09-25 17:49+0000\n"
+"POT-Creation-Date: 2019-11-19T10:49:46+00:00\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: Weblate 3.9.1\n"
+
+msgid "editor.submissionArchive.confirmDelete"
+msgstr "آیا می‌خواهید برای همیشه این مقاله ارسالی را حذف کنید؟"
+
+msgid "editor.activityLog"
+msgstr "سوابق اقدامات"
+
+msgid "editor.submissionLibrary"
+msgstr "مجموعه مقالات ارسالی"
+
+msgid "editor.submission.workflowDecision.submission"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.submission.declined"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.submission.accepted"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.submission.published"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.submission.reviewRound"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.submission.production"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.submission.underReview"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.changeDecision"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.disallowedDecision"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.invalidEditor"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.invalidRecipients"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.invalidReviewRound"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.invalidReviewRoundStage"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.invalidReviewRoundSubmission"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.invalidStage"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.noUnassignedDecisions"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.requiredReviewRound"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.requiredDecidingEditor"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.submissionInvalid"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.typeInvalid"
+msgstr ""
+
+msgid "editor.review.notInitiated"
+msgstr "پروسه داوری هنوز آغاز نشده است."
+
+msgid "editor.submission.copyediting.personalMessageToUser"
+msgstr "پیام به کاربر"
+
+msgid "editor.submission.externalReviewDescription"
+msgstr "یکی از فایل‌های زیر را جهت ارسال برای داوری انتخاب کنید"
+
+msgid "editor.submission.fileAuditor.form.fileRequired"
+msgstr "حداقل یک فایل باید انتخاب شود تا بتوان برای آن، کاربری انتساب کرد"
+
+msgid "editor.submission.fileAuditor.form.messageRequired"
+msgstr "باید یک پیام شخصی وارد کنید"
+
+msgid "editor.submission.fileAuditor.skipEmail"
+msgstr "عدم ارسال ایمیل به حسابرس "
+
+msgid "editor.submission.fileAuditor.form.userRequired"
+msgstr "باید یک کاربر برای انتساب، انتخاب شود"
+
+msgid "editor.submission.uploadSelectFiles"
+msgstr "آپلود/انتخاب فایل"
+
+msgid "editor.submission.selectFiles"
+msgstr "انتخاب فایل"
+
+msgid "editor.submission.revisions"
+msgstr "اصلاحات"
+
+msgid "editor.submission.review.reviewersDescription"
+msgstr "از گزینه <em>افزودن داور</em> برای دعوت از خوانندگان برای داوری مقالات ارسالی استفاده کنید. آیکون دفترچه بیانگر آن است که یک داور ثبت شده است و چنانچه داور، انجام داوری را بپذیرد، آیکون تیک خواهد خورد. زمانی که مهلت داوری به اتمام رسد آیکون قرمز رنگی برای ارسال یادآوری به داور نمایان می‌شود."
+
+msgid "editor.submission.addReviewer"
+msgstr "افزودن داور"
+
+msgid "editor.submission.findAndSelectReviewer"
+msgstr "انتخاب داور"
+
+msgid "editor.submission.findAndSelectUser"
+msgstr "انتخاب کاربر"
+
+msgid "editor.submission.fileList.includeAllStages"
+msgstr "نمایش همه‌ی فایل‌های قابل دسترسی روند کار این مقاله"
+
+msgid "editor.submission.review.currentFiles"
+msgstr "داوری کنونی این فایل‌ها  در دور {$round}"
+
+msgid "editor.submission.backToSearch"
+msgstr "بازگشت به جستجو"
+
+msgid "editor.review.createReviewer"
+msgstr "ایجاد داور جدید"
+
+msgid "editor.review.enrollReviewer.short"
+msgstr "عضویت کاربر موجود"
+
+msgid "editor.review.unassignReviewer"
+msgstr "لغو انتساب داور"
+
+msgid "editor.review.cancelReviewer"
+msgstr ""
+
+msgid "editor.review.reinstateReviewer"
+msgstr ""
+
+msgid "editor.review.resendRequestReviewer"
+msgstr ""
+
+msgid "editor.submissionReview.reviewType"
+msgstr "نوع داوری"
+
+msgid "editor.submissionReview.sendEmail"
+msgstr "ارسال ایمیل اطلاع‌رسانی به نویسنده(گان): {$authorName}"
+
+msgid "editor.submissionReview.sendEmail.editors"
+msgstr "ارسال ایمیل اطلاع‌رسانی به دبیر(ان): {$editorNames}"
+
+msgid "editor.submissionReview.skipEmail"
+msgstr "عدم ارسال ایمیل به نویسندگان"
+
+msgid "editor.submissionReview.open"
+msgstr "باز کردن"
+
+#, fuzzy
+msgid "editor.submissionReview.anonymous"
+msgstr "محرمانگی"
+
+#, fuzzy
+msgid "editor.submissionReview.doubleAnonymous"
+msgstr "محرمانگی شدید"
+
+msgid "editor.submissionReview.restrictFiles"
+msgstr "فایل‌هایی که باید داوری شود"
+
+msgid "editor.submissionReview.restrictFiles.hide"
+msgstr "بستن انتخاب‌گر فایل"
+
+msgid "editor.submissionReview.editReview"
+msgstr "ویرایش داوری"
+
+msgid "editor.review.anonymousReviewer"
+msgstr ""
+
+msgid "editor.review.personalMessageToReviewer"
+msgstr "ایمیلی که باید برای داور ارسال شود"
+
+msgid "editor.review.importantDates"
+msgstr "تاریخ‌های مهم"
+
+msgid "editor.review.uploadRevision"
+msgstr "آپلود نسخه بازنگری شده"
+
+msgid "editor.review.newReviewRound"
+msgstr "درخواست دور جدید داوری"
+
+msgid "editor.review.NotifyAuthorRevisions"
+msgstr "درخواست انجام اصلاحات از نویسنده"
+
+msgid "editor.review.NotifyAuthorResubmit"
+msgstr "درخواست انجام اصلاح از نویسنده که مورد بررسی بیشتر قرار خواهد گرفت."
+
+msgid "editor.review.NotifyAuthorRevisions.recommendation"
+msgstr ""
+
+msgid "editor.review.NotifyAuthorResubmit.recommendation"
+msgstr ""
+
+msgid "editor.review.dateAccepted"
+msgstr "تاریخ پذیرش داوری"
+
+msgid "editor.review.reviewsAdded"
+msgstr "داوری به محتوای پیام اضافه شد"
+
+msgid "editor.review.noReviews"
+msgstr "بدون بررسی همکار برای درون‌ریزی"
+
+msgid "editor.review.reminder"
+msgstr "یادآوری داوری"
+
+msgid "editor.review.thankReviewer"
+msgstr "تشکر از داور"
+
+msgid "editor.review.reminderError"
+msgstr "خطا در ارسال یادآوری به داوری"
+
+msgid "editor.review.thankReviewerError"
+msgstr "خطا در ارسال تشکر به داور"
+
+msgid "editor.review.skipEmail"
+msgstr "عدم ارسال ایمیل به داور"
+
+msgid "editor.review.sendReminder"
+msgstr "ارسال یادآوری"
+
+msgid "editor.review.readReview"
+msgstr "مشاهده داوری"
+
+msgid "editor.review.readNewReview"
+msgstr "خواندن داوری جدید"
+
+msgid "editor.review.responseDue"
+msgstr "مهلت پاسخ: {$date}"
+
+msgid "editor.review.requestSent"
+msgstr "درخواست ارسال شد."
+
+msgid "editor.review.requestAccepted"
+msgstr "درخواست پذیرفته شد."
+
+msgid "editor.review.requestDeclined"
+msgstr ""
+
+msgid "editor.review.requestCancelled"
+msgstr ""
+
+msgid "editor.review.requestDeclined.tooltip"
+msgstr ""
+
+msgid "editor.review.requestCancelled.tooltip"
+msgstr ""
+
+msgid "editor.review.revertDecision"
+msgstr "تقاضای تجدیدنظر"
+
+msgid "editor.review.reviewDue"
+msgstr "مهلت انجام داوری: {$date}"
+
+msgid "editor.review.reviewDueDate"
+msgstr "مهلت زمان داوری"
+
+msgid "editor.review.reviewCompleted"
+msgstr "داوری تکمیل شد."
+
+msgid "editor.review.reviewConfirmed"
+msgstr "داوری تأیید شد."
+
+msgid "editor.review.reviewSubmitted"
+msgstr "داوری ارسال شد."
+
+msgid "editor.review.reviewerThanked"
+msgstr ""
+
+msgid "editor.review.ReviewerResendRequest"
+msgstr ""
+
+msgid "editor.review.reviewerComments"
+msgstr "نظرات داور"
+
+msgid "editor.review.rateReviewer"
+msgstr ""
+
+msgid "editor.review.rateReviewer.description"
+msgstr ""
+
+msgid "editor.review.reviewerRating.none"
+msgstr ""
+
+msgid "editor.review.mustSelect"
+msgstr "باید یک داور انتخاب کنید."
+
+msgid "editor.review.errorAddingReviewer"
+msgstr "در افزودن داور خطایی رخ داد. لطفاً دوباره تلاش کنید."
+
+msgid "editor.review.errorDeletingReviewer"
+msgstr "در حذف داور خطایی رخ داد. لطفاً دوباره تلاش کنید."
+
+msgid "editor.review.errorReinstatingReviewer"
+msgstr ""
+
+msgid "editor.review.errorResendingReviewerRequest"
+msgstr ""
+
+msgid "editor.review.userGroupSelect"
+msgstr "کاربری را به عضویت گروه کاربری داور در آورید"
+
+msgid "editor.review.unconsiderReviewText"
+msgstr "مایلید این داوری را به عنوان داوری بی‌اعتبار علامت‌گذاری کنید؟ تاریخچه داوری حفظ خواهد شد."
+
+msgid "editor.review.unconsiderReview"
+msgstr "نادیده گرفتن این داوری"
+
+#, fuzzy
+msgid "editor.review.readConfirmation"
+msgstr "هنگامی که این داوری خواندن شد، «تأیید» را فشار دهید تا نشان دهید که روند داوری انجام یافته است. اگر داور، داوری خود را در جای دیگر ارسال کرده باشد، می‌توانید فایل را در قسمت زیر آپلود کرده و سپس  «تأیید» را انجام دهید."
+
+msgid "editor.discussion.errorAnonymousParticipants"
+msgstr ""
+
+msgid "editor.discussion.errorNotStageParticipant"
+msgstr ""
+
+msgid "editor.submission.schedulePublication"
+msgstr "برنامه چاپ"
+
+msgid "editor.submission.selectCopyedingFiles"
+msgstr "ویراستاری فایل"
+
+msgid "editor.submission.selectReviewer"
+msgstr "انتخاب داور"
+
+msgid "editor.submission.taskDueDate"
+msgstr "مهلت زمان انجام وظیفه"
+
+msgid "editor.submission.taskSchedule"
+msgstr "زمان‌بندی داوری"
+
+msgid "editor.review.enrollReviewer"
+msgstr "افزودن یکی از کاربران را به عضویت گروه داوری"
+
+msgid "editor.submission.noAuditRequested"
+msgstr "هیچ حسابرسی برای این فایل درخواست نشده است"
+
+msgid "editor.submission.personalMessageToUser"
+msgstr "ایمیلی که به کاربر ارسال می‌شود."
+
+msgid "editor.submission.proof.reminder"
+msgstr "یادآوری تأیید نسخه بازبینی نهایی"
+
+msgid "editor.submission.editorial.approveCopyeditDescription"
+msgstr "فایل ویراستاری شده قبل از ارسال به مرحله انتشار باید تأیید شود. آیا مایل به تأیید این فایل هستید؟"
+
+msgid "editor.submission.editorial.disapproveCopyeditDescription"
+msgstr "عدم تأیید این فایل ویراستاری شده، باعث عدم انتقال به مرحله انتشار خواهد شد. آیا مطمئن به عدم تأیید این فایل هستید؟"
+
+msgid "editor.submission.addAuditor"
+msgstr "انتساب حسابرس"
+
+msgid "editor.submission.copyedit.manageCopyeditFilesDescription"
+msgstr "هر فایلی که تاکنون در هر مرحله از ارسال مقاله آپلود شده است می‌تواند به مرحله ویراستاری اضافه شود. با انجام جستجو و انتخاب از لیست حاصل می‌توان این کار را انجام داد. می‌توان همچنان از گزینه آپلود برای آپلود فایل در این مرحله استفاده کرد."
+
+msgid "editor.review"
+msgstr "مرور"
+
+msgid "editor.review.reviewDetails"
+msgstr "جزییات"
+
+msgid "editor.review.noReviewFilesUploaded"
+msgstr "فایلی آپلود نشده است."
+
+msgid "editor.review.noReviewFilesUploaded.details"
+msgstr "شما هیچ فایل داوری آپلود نکرده‌اید."
+
+msgid "editor.review.emailReviewer"
+msgstr "ایمیل  به داور"
+
+msgid "editor.submission.production.productionReadyFiles"
+msgstr "فایل‌های آماده‌ی چاپ"
+
+msgid "editor.submission.newRound"
+msgstr "دور جدید داوری"
+
+msgid "editor.submissionReview.recordDecision"
+msgstr "ثبت نظر تیم سردبیری"
+
+msgid "editor.submissionReview.recordRecommendation"
+msgstr "ثبت توصیه "
+
+msgid "editor.submissionReview.recordRecommendation.notifyEditors"
+msgstr "اطلاع‌رسانی به دبیر"
+
+msgid "editor.submissionReview.recordRecommendation.skipEmail"
+msgstr "عدم ارسال ایمیل به دبیر"
+
+msgid "editor.submissionReview.recordRecommendation.createDiscussion"
+msgstr "اتخاذ تصمیم داوری درباره این توصیه"
+
+msgid "editor.submissionReview.recordRecommendation.skipDiscussion"
+msgstr "عدم اتخاذ تصمیم داوری"
+
+msgid "editor.submission.newRoundDescription"
+msgstr "شما در حال ایجاد یک دور داوری جدید برای این مقاله هستید. فایل‌هایی که در دور داوری قبل مورد استفاده قرار نگرفته‌اند در زیر لیست شده‌اند."
+
+msgid "editor.submission.createNewRound"
+msgstr "ایجاد دور جدید داوری"
+
+msgid "editor.article.reviewForms"
+msgstr "فرم‌های داوری"
+
+msgid "editor.article.selectReviewForm"
+msgstr "انتخاب فرم داوری"
+
+msgid "editor.article.confirmChangeReviewForm"
+msgstr "اخطار: تغییر در فرم داوری باعث تأثیر در تمام فرم‌های داوری که پیشتر بر اساس این فرم ایجاد شده‌اند خواهد شد. آیا مطمئنید که می‌خواهید ادامه دهید؟"
+
+msgid "editor.submission.noReviewerFilesSelected"
+msgstr "هیچ فایلی انتخاب نشده است."
+
+msgid "editor.submission.noReviewerFilesSelected.details"
+msgstr "هیچ فایلی برای داور مشخص نشده است."
+
+msgid "submission.queries.subjectRequired"
+msgstr "وارد کردن موضوع گفتگو الزامی است"
+
+msgid "submission.queries.messageRequired"
+msgstr "وارد کردن پیام گفتگو الزامی است"
+
+msgid "submission.queries.attachedFiles"
+msgstr "ضمیمه کردن فایل"
+
+msgid "grid.action.editQuery"
+msgstr "ویرایش گفتگو"
+
+msgid "editor.submission.query.manageQueryNoteFilesDescription"
+msgstr "فایل‌ها را می‌توان برای بررسی این مقاله اضافه کرد"
+
+msgid "editor.submission.selectedReviewer"
+msgstr "داور انتخاب شده"
+
+msgid "editor.submission.proofreading.approveProof"
+msgstr "تأیید نسخه بازبینی نهایی"
+
+msgid "editor.submission.proofreading.revokeProofApproval"
+msgstr "لغو تأیید بازبینی نهایی"
+
+msgid "editor.submission.proofreading.confirmCompletion"
+msgstr "تأیید نسخه بازبینی نهایی، برای بیان آنکه این نسخه کامل بوده و آماده  چاپ است."
+
+msgid "editor.submission.proofreading.confirmRemoveCompletion"
+msgstr "عدم تأیید نسخه بازبینی نهایی، برای بیان آنکه این نسخه کامل نبوده و هنوز آماده به چاپ نیست."
+
+msgid "editor.submission.revertDeclineDescription"
+msgstr ""
+
+msgid "editor.publicIdentificationNumericNotAllowed"
+msgstr "شناسه عمومی «{$publicIdentifier}» نباید یک عدد باشد."
+
+msgid "editor.publicIdentificationPatternNotAllowed"
+msgstr "استفاده از الگوی {$pattern} به عنوان یک شناسه عمومی مجاز نیست."
+
+msgid "reviewer.list.filterRating"
+msgstr ""
+
+msgid "reviewer.list.activeReviews"
+msgstr ""
+
+msgid "reviewer.list.activeReviewsDescription"
+msgstr ""
+
+msgid "reviewer.list.assignedToLastRound"
+msgstr ""
+
+msgid "reviewer.list.completedReviews"
+msgstr ""
+
+msgid "reviewer.list.declinedReviews"
+msgstr ""
+
+msgid "reviewer.list.cancelledReviews"
+msgstr ""
+
+msgid "reviewer.list.reviewerRating"
+msgstr ""
+
+msgid "reviewer.list.daysSinceLastAssignment"
+msgstr ""
+
+msgid "reviewer.list.daySinceLastAssignment"
+msgstr ""
+
+msgid "reviewer.list.daysSinceLastAssignmentDescription"
+msgstr ""
+
+msgid "reviewer.list.averageCompletion"
+msgstr ""
+
+msgid "reviewer.list.neverAssigned"
+msgstr ""
+
+msgid "reviewer.list.reassign"
+msgstr ""
+
+msgid "reviewer.list.reassign.withName"
+msgstr ""
+
+msgid "reviewer.list.currentlyAssigned"
+msgstr ""
+
+msgid "reviewer.list.warnOnAssign"
+msgstr ""
+
+msgid "reviewer.list.warnOnAssignUnlock"
+msgstr ""
+
+msgid "reviewer.list.reviewInterests"
+msgstr ""
+
+msgid "reviewer.list.biography"
+msgstr ""
+
+msgid "reviewer.list.empty"
+msgstr ""
+
+msgid "reviewer.list.showOnlyReviewersFromPreviousRound"
+msgstr ""
+
+msgid "editor.decision.cancelDecision"
+msgstr ""
+
+msgid "editor.decision.cancelDecision.confirmation"
+msgstr ""
+
+msgid "editor.decision.completeSteps"
+msgstr ""
+
+msgid "editor.decision.dontSkipEmail"
+msgstr ""
+
+msgid "editor.decision.emailSkipped"
+msgstr ""
+
+msgid "editor.decision.recordDecision"
+msgstr ""
+
+msgid "editor.decision.skipEmail"
+msgstr ""
+
+msgid "editor.decision.stepError"
+msgstr ""
+
+msgid "editor.home"
+msgstr "صفحه سردبیر"
+
+msgid "editor.submissionsAndPublishing"
+msgstr "مقالات ارسالی و چاپ شده"
+
+msgid "editor.submissionQueue"
+msgstr "صف مقالات ارسالی"
+
+msgid "editor.submissionArchive"
+msgstr "بایگانی مقالات ارسالی"
+
+msgid "editor.publishing"
+msgstr "چاپ"
+
+msgid "editor.publishedIssues"
+msgstr "شماره‌های چاپ شده"
+
+msgid "editor.allSections"
+msgstr "تمام انواع مقاله"
+
+msgid "editor.allEditors"
+msgstr "همه دبیران"
+
+msgid "editor.me"
+msgstr "مرا"
+
+msgid "editor.publicIdentificationExists"
+msgstr "شناسه  «{$publicIdentifier}» برای عنوان دیگری (شماره مجله، مقاله، کلیشه چاپی و یا فایل) اختصاص یافته است. لطفاً شناسه دیگری انتخاب کنید."
+
+msgid "editor.submissionArchive.noSubmissions"
+msgstr "هیچ مقاله ارسالی در بایگانی نیست."
+
+msgid "editor.submissionArchive.saveChanges"
+msgstr "آیا تغییرات در بایگانی مقالات ارسالی ذخیره شود؟ مقالاتی که جهت حذف انتخاب شده‌اند برای همیشه از سیستم حذف خواهند شد."
+
+msgid "editor.submissionReview.confirmDecision"
+msgstr "آیا از تصمیم گرفته شده مطمئن هستید؟"
+
+msgid "editor.submissionReview.emailWillArchive"
+msgstr "با توجه به اینکه بر روی لینک «بایگانی کردن» کلیک کرده‌اید چنانچه در صفحه بعد (ارسال ایمیل) دکمه ارسال یا انجام بدون ارسال را بزنید در هر حال مقاله بایگانی خواهد شد' مگر اینکه دکمه انصراف را کلیک کنید."
+
+msgid "editor.submissionReview.cannotSendToCopyediting"
+msgstr "قبل از ارسال مقاله برای ویراستاری، با استفاده از لینک با خبرسازی نویسنده، تصمیم خود را به اطلاع وی برسانید و سپس نسخه ارسالی به ویراستار را انتخاب کنید."
+
+msgid "editor.notifyUsers"
+msgstr "اطلاع‌رسانی به کاربران"
+
+msgid "editor.notifyUsers.allReaders"
+msgstr "تمام خوانندگان: {$count} کاربر"
+
+msgid "editor.notifyUsers.allAuthors"
+msgstr "تمام نویسندگان دارای مقاله چاپ شده: {$count} کاربر"
+
+msgid "editor.notifyUsers.allIndividualSubscribers"
+msgstr "تمام مشترکین: {$count} کاربر"
+
+msgid "editor.notifyUsers.allInstitutionalSubscribers"
+msgstr "تمام مؤسسات مشترک: {$count} کاربر"
+
+msgid "editor.notifyUsers.inProgress"
+msgstr "اطلاع‌رسانی به کاربران ..."
+
+msgid "editor.usersNotified"
+msgstr "کاربران اطلاع‌رسانی شدند"
+
+msgid "editor.notifyUsers.allUsers"
+msgstr "این پیغام را به تمام کاربران این مجله بفرست  ({$count} کاربر)"
+
+msgid "editor.notifyUsers.interestedUsers"
+msgstr "ارسال این پیغام به تمام کاربران این مجله که برای دریافت تازه‌های چاپ اظهار تمایل کرده‌اند. ({$count}  کاربر)"
+
+msgid "editor.notifyUsers.includeToc"
+msgstr "همچنین فهرست مقالات این شماره را نیز ضمیمه کن:"
+
+msgid "editor.editorAdministration"
+msgstr "اقدامات دبیری"
+
+msgid "editor.issues.createIssue"
+msgstr "ایجاد شماره جدید"
+
+msgid "editor.issues.editIssue"
+msgstr "مدیریت شماره: {$issueIdentification}"
+
+msgid "editor.issues.currentIssue"
+msgstr "شماره جاری"
+
+msgid "editor.issues.numArticles"
+msgstr "موارد"
+
+msgid "editor.issues.noArticles"
+msgstr "هیچ موردی در حال حاضر برای این شماره در نظر گرفته نشده است."
+
+msgid "editor.issues.confirmDelete"
+msgstr "آیا می‌خواهید این شماره مجله را برای همیشه حذف کنید؟"
+
+msgid "editor.issues.published"
+msgstr "چاپ شده"
+
+msgid "editor.issues.unpublished"
+msgstr "چاپ نشده"
+
+msgid "editor.issues.datePublished"
+msgstr "تاریخ انتشار"
+
+msgid "editor.issues.volumeRequired"
+msgstr "شماره دوره مجله برای این شماره بصورت یک عدد مثبت لازم است."
+
+msgid "editor.issues.numberRequired"
+msgstr "شماره بصورت یک عدد مثبت لازم است."
+
+msgid "editor.issues.yearRequired"
+msgstr "سال بصورت یک عدد مثبت لازم است."
+
+msgid "editor.issues.titleRequired"
+msgstr "تعیین عنوان برای شماره مجله الزامی است."
+
+msgid "editor.issues.issueIdentificationRequired"
+msgstr "مشخصات شناسه‌ شماره مجله الزامی است. لطفاً حداقل یکی از گزینه‌های مربوط به اطلاعات شناسه‌ای شماره مجله را انتخاب کنید."
+
+msgid "editor.issues.issueIdentification"
+msgstr "شناسایی هر شماره مجله"
+
+msgid "editor.issues.publicIssueIdentifier"
+msgstr "شناسه عمومی شماره مجله"
+
+msgid "editor.issues.description"
+msgstr "توصیف"
+
+msgid "editor.issues.accessStatus"
+msgstr "وضعیت دستیابی"
+
+msgid "editor.issues.accessDate"
+msgstr "تاریخ دسترسی آزاد"
+
+msgid "editor.issues.enableOpenAccessDate"
+msgstr "فعال‌سازی دسترسی آزاد (با تأخیر)"
+
+msgid "editor.issues.coverPage"
+msgstr "تصویر جلد"
+
+msgid "editor.issues.coverPageInstructions"
+msgstr "فرمت‌های مجاز: .gif, jpg, یا .png"
+
+msgid "editor.issues.uploaded"
+msgstr "آپلود شد"
+
+msgid "editor.issues.remove"
+msgstr "حذف کن"
+
+msgid "editor.issues.proofed"
+msgstr "بازبینی نهایی شد"
+
+msgid "editor.issues.removeCoverPage"
+msgstr "حذف تصویر جلد؟"
+
+msgid "editor.issues.removeCoverImageOnDifferentContextNowAllowed"
+msgstr "تصویر جلدی که درخواست حذف کردید با شماره مجله دیگری مطابقت دارد. لطفاً مطمئن شوید که با مجله صحیح کار می کنید، از شناسه شماره صحیح استفاده می کنید و دوباره امتحان کنید."
+
+msgid "editor.issues.removeCoverImageFileNameMismatch"
+msgstr "تصویری که می‌خواهید حذف کنید، تصویر این شماره از مجله نیست، لطفاً صفحه رو از اول بارگذاری کرده و دوباره تلاش کنید."
+
+msgid "editor.issues.removeCoverImageFileNotFound"
+msgstr "تصویری که می‌خواهید حذف کنید در حافظه یافت نشد. احتمالاً این تصویر پیشتر پاک شده است. لطفاً صفحه را از اول بارگذاری کرده و دوباره بررسی کنید."
+
+msgid "editor.issues.invalidCoverImageFormat"
+msgstr "تصویر ورودی غیر معتبر است. فرمت‌های مورد پشتیبانی شامل gif، jpg و png است."
+
+msgid "editor.issues.styleFile"
+msgstr "استایل شیت"
+
+msgid "editor.issues.invalidStyleFormat"
+msgstr "فرمت استایل شیت انتخاب شده غلط است. فایل مورد نظر می‌بایست یک فایل CSS معتبر باشد. توجه کنید که فایل استایل شیت که دارای توضیحاتی در شروع فایل است ممکن است باعث نامعتبر شدن فایل استایل شیت شود"
+
+msgid "editor.issues.removeStyleFile"
+msgstr "آیا استایل شیت حذف شود؟"
+
+msgid "editor.issues.coverPageCaption"
+msgstr "عنوان جلد"
+
+msgid "editor.issues.showCoverPage"
+msgstr "ایجاد صفحه جلد دلخواه برای این شماره با عناصر زیر."
+
+msgid "editor.issues.coverPageDisplay"
+msgstr "نمایش"
+
+msgid "editor.issues.openAccess"
+msgstr "دستیابی آزاد"
+
+msgid "editor.issues.subscription"
+msgstr "اشتراک"
+
+msgid "editor.issues.identification"
+msgstr "شناسایی"
+
+msgid "editor.issues.access"
+msgstr "دستیابی"
+
+msgid "editor.issues.cover"
+msgstr "پشت جلد"
+
+msgid "editor.issues.confirmIssueDelete"
+msgstr "تمام مقالات این شماره به نوبت ویراستاری بازخواهند گشت و تمام فایل‌های همراه آن‌ها به‌طور دائمی از بین خواهد رفت. آیا می‌خواهید این شماره مجله را حذف کنید؟"
+
+msgid "editor.issues.resetIssueOrder"
+msgstr "در این مجله ترتیب بخش‌ها در هر شماره مجله قابل تغییر می‌باشد.  <a href=\"{$url}\" class=\"action\">برگرداندن به حالت اولیه</a>"
+
+msgid "editor.issues.resetSectionOrder"
+msgstr "در این شماره ترتیب انواع مقالات به صورت اختصاصی است. <a href=\"{$url}\" class=\"action\">برگشت به حالت پیش‌فرض</a>"
+
+msgid "editor.issues.issueData"
+msgstr "داده‌های شماره"
+
+msgid "editor.issues.saveChanges"
+msgstr "ذخیره تغییرات فهرست مطالب؟"
+
+msgid "editor.issues.default"
+msgstr "پیش‌فرض"
+
+msgid "editor.issues.order"
+msgstr "ترتیب"
+
+msgid "editor.issues.publicId"
+msgstr "شناسه عمومی"
+
+msgid "editor.issues.publishIssue"
+msgstr "انتشار این شماره"
+
+msgid "editor.issues.unpublishIssue"
+msgstr "لغو چاپ شماره"
+
+msgid "editor.issues.previewIssue"
+msgstr "مشاهده این شماره"
+
+msgid "editor.issues.preview"
+msgstr "مشاهده"
+
+msgid "editor.issues.confirmPublish"
+msgstr "آیا می‌خواهید این شماره جدید را منتشر کنید؟"
+
+msgid "editor.issues.confirmUnpublish"
+msgstr "آیا مطمئن هستید که می‌خواهید چاپ این شماره را لغو کنید؟"
+
+msgid "editor.issues.confirmSetCurrentIssue"
+msgstr "آیا مطمئنید که می‌خواهید این شماره را به عنوان شماره جاری ثبت کنید"
+
+msgid "editor.issues.publicArticleIdExists"
+msgstr "شناسه  عمومی مقاله قابل ذخیره نیست"
+
+msgid "editor.issues.noLiveIssues"
+msgstr "هیچ شماره مجله‌ای وجود ندارد"
+
+msgid "editor.issues.open"
+msgstr "باز کردن"
+
+msgid "editor.issues.pages"
+msgstr "صفحات"
+
+msgid "editor.issues.galleys"
+msgstr "کلیشه‌های چاپی شماره‌ها"
+
+msgid "editor.issues.galley"
+msgstr "کلیشه چاپی شماره"
+
+msgid "editor.issues.viewingGalley"
+msgstr "مشاهده کلیشه چاپی شماره"
+
+msgid "editor.issues.issueGalleysDescription"
+msgstr "کلیشه چاپی را با تمامی محتویات شماره آن منتشر کن."
+
+msgid "editor.issues.noneIssueGalleys"
+msgstr "هیچ کلیشه چاپی شماره مجله‌ای منتشر نشده است."
+
+msgid "editor.issues.galleyLabelRequired"
+msgstr "وارد کردن برچسب کلیشه چاپی شماره الزامی است."
+
+msgid "editor.issues.galleyLocaleRequired"
+msgstr "وارد کردن زبان کلیشه چاپی شماره الزامی است."
+
+msgid "editor.issues.galleyPublicIdentificationExists"
+msgstr "این شناسه کلیشه چاپی شماره موجود است."
+
+msgid "editor.issues.backToIssueGalleys"
+msgstr "برگشت به کلیشه چاپی شماره"
+
+msgid "editor.issues.confirmDeleteGalley"
+msgstr "آیا مطمئنید که می‌خواهید این کلیشه چاپی شماره را حذف کنید؟"
+
+msgid "editor.issues.identifiers"
+msgstr "شناسه‌ها"
+
+msgid "editor.navigation.futureIssues"
+msgstr "شماره‌های آتی مجله"
+
+msgid "grid.action.addGalley"
+msgstr "افزودن کلیشه چاپی"
+
+msgid "grid.action.publish"
+msgstr "انتشار شماره"
+
+msgid "grid.action.addIssue"
+msgstr "ایجاد شماره‌ی جدید"
+
+msgid "grid.action.viewIssue"
+msgstr "مشاهده"
+
+msgid "grid.action.previewIssue"
+msgstr "بازنگری"
+
+msgid "grid.action.addIssueGalley"
+msgstr "ایجاد کلیشه چاپی  شماره"
+
+msgid "grid.action.setCurrentIssue"
+msgstr "تنظیم شماره جاری"
+
+msgid "editor.navigation.issueArchive"
+msgstr "شماره‌های گذشته مجله"
+
+msgid "editor.article.designateReviewVersion"
+msgstr "تعیین فایل اصلی به عنوان نسخه داوری"
+
+msgid "editor.article.decision"
+msgstr "تصمیم"
+
+msgid "editor.submissions.showBy"
+msgstr "نشان دادن برحسب"
+
+msgid "editor.submissions.submitMMDD"
+msgstr "ارسال مقاله MM-DD"
+
+msgid "editor.submissions.activeAssignments"
+msgstr "انتسابات فعال"
+
+msgid "editor.submissions.invite"
+msgstr "دعوت کردن"
+
+msgid "editor.submissions.accept"
+msgstr "پذیرفتن"
+
+msgid "editor.submissions.noSubmissions"
+msgstr "هیچ مقاله ارسالی وجود ندارد"
+
+msgid "editor.submissions.lastAssigned"
+msgstr "آخرین"
+
+msgid "editor.submissions.averageTime"
+msgstr "هفته"
+
+msgid "editor.submissions.lastCompleted"
+msgstr "آخرین داوری کامل شده"
+
+msgid "editor.submissions.assignedTo"
+msgstr "محول شده به"
+
+msgid "issues.submissions.issueIds"
+msgstr "اختصاص داده شده به شماره"
+
+msgid "editor.submissions.inSection"
+msgstr "برای مقالات از نوع"
+
+msgid "editor.article.showPublicationVersion"
+msgstr "نمایش انتشار برنامه ریزی شده"
+
+msgid "editor.article.publishVersion"
+msgstr "نسخه منتشر شده"
+
+msgid "editor.article.viewMetadata"
+msgstr "مشاهده فراداده نسخه"
+
+msgid "editor.article.editMetadata"
+msgstr "ویرایش فراداده نسخه"
+
+msgid "editor.article.scheduleForPublication"
+msgstr "کاندید پذیرش"
+
+msgid "editor.article.scheduleForPublication.toBeAssigned"
+msgstr "قرار است انتساب یابد"
+
+msgid "editor.article.payment.publicationFeeNotPaid"
+msgstr "هزینه چاپ پرداخت نشده است. برای قرار دادن در نوبت چاپ به نویسنده اطلاع دهید تا هزینه را پرداخت کند."
+
+msgid "editor.article.payment.requestPayment"
+msgstr "درخواست پرداخت"
+
+msgid "editor.article.removeCoverImageFileNotFound"
+msgstr "تصویری که می‌خواهید حذف کنید در حافظه یافت نشد. احتمالاً این تصویر پیشتر پاک شده است. لطفاً صفحه را از اول بارگذاری کرده و دوباره بررسی کنید."
+
+msgid "grid.action.removeArticle"
+msgstr "حذف مقاله از شماره"
+
+msgid "editor.article.remove"
+msgstr "حذف"
+
+msgid "editor.article.remove.confirm"
+msgstr "آیا مطمئنید که می‌خواهید این مقاله را از شماره حذف کنید؟ البته همچنان مقاله برای انتشار در شمارات آینده در سیستم باقی می‌ماند."
+
+msgid "editor.issues.invalidAccessDate"
+msgstr "تاریخ دستیابی ذکر شده معتبر نیست."
+
+msgid "editor.issues.editIssueGalley"
+msgstr "ویرایش کلیشه چاپی"
+
+msgid "editor.submission.production.productionReadyFilesDescription"
+msgstr "صفحه‌آرا فایل‌ها را برای هر کلیشه چاپی آماده می‌سازد و برای <span class=\"pkp_help_title\"> بازبینی نهایی</span> در سیستم آپلود می‌کند."
+
+msgid "editor.submission.selectGalleyFiles"
+msgstr "انتخاب فایل‌های کلیشه‌های چاپی"
+
+msgid "editor.submission.editorial.finalDraftDescription"
+msgstr "آخرین نسخه از فایل توسط ویراستیار به عنوان نسخه <span class=\"pkp_help_title\">ویراستیاری شده</span> در سیستم آپلود شده است."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "هر فایلی که در مراحل ارسال مقاله در سامانه آپلود شده است را می‌توان با انتخاب گزینه زیر به لیست بازبینی نهایی اضافه کرد."
+
+msgid "editor.publicIdentificationExistsForTheSameType"
+msgstr "شناسه عمومی «{$publicIdentifier}» برای موجودیت دیگری از همین نوع تعریف شده است. لطفاً برای تمامی موجودیت‌های داخل مجله یک شناسه عمومی منحصربه‌فرد انتخاب کنید."
+
+msgid "editor.article.coverImage"
+msgstr "تصویر جلد"
+
+msgid "editor.issues.issuePublished"
+msgstr "یک شماره مجله منتشر شده است"

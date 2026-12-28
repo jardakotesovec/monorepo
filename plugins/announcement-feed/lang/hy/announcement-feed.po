@@ -1,0 +1,22 @@
+msgid ""
+msgstr ""
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Հայտարարությունների ժապավենի պլագին"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Ցուցադրել թարմացվող ժապավենի հղումները ամսագրի բոլոր էջերում:"
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr ""
+"Ցուցադրել ժապավենի հղումները միայն գլխավոր էջում և հայտարարությունների էջում:"
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Ցուցադրել ժապավենի հղումները միայն հայտարարությունների էջում:"
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Այս փլագինը արտադրում է RSS/Atom վեբ սինդիկացիոն հոսքեր ամսագրի հայտարարությունների համար:"

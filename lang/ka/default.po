@@ -1,0 +1,288 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ka_GE\n"
+"Language-Team: Georgian <http://translate.pkp.sfu.ca/projects/pkp-lib/default/ka_GE/>\n"
+"Last-Translator: Dimitri Gogelia <dimitri.gogelia@iliauni.edu.ge>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2021-04-14 10:58+0000\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 3.9.1\n"
+
+msgid "default.groups.name.siteAdmin"
+msgstr "ადმინისტრირება"
+
+msgid "default.groups.plural.siteAdmin"
+msgstr "საიტის ადმინისტრატორები"
+
+msgid "default.groups.name.productionEditor"
+msgstr "წარმოების რედაქტორი"
+
+msgid "default.groups.plural.productionEditor"
+msgstr "წარმოების რედაქტორები"
+
+msgid "default.groups.abbrev.productionEditor"
+msgstr "წარმრედ"
+
+msgid "default.groups.name.copyeditor"
+msgstr "ლიტერატურული რედაქტორი"
+
+msgid "default.groups.plural.copyeditor"
+msgstr "ლიტერატურული რედაქტორები"
+
+msgid "default.groups.abbrev.copyeditor"
+msgstr "ლიტრედ"
+
+msgid "default.groups.name.proofreader"
+msgstr "კორექტორი"
+
+msgid "default.groups.plural.proofreader"
+msgstr "კორექტორები"
+
+msgid "default.groups.abbrev.proofreader"
+msgstr "კორ"
+
+msgid "default.groups.name.designer"
+msgstr "დიზაინერი"
+
+msgid "default.groups.plural.designer"
+msgstr "დიზაინერები"
+
+msgid "default.groups.abbrev.designer"
+msgstr "დიზაიანი"
+
+msgid "default.groups.name.internalReviewer"
+msgstr "შიდა რეფერენტი"
+
+msgid "default.groups.plural.internalReviewer"
+msgstr "შიდა რეცენზენტები"
+
+msgid "default.groups.abbrev.internalReviewer"
+msgstr "შიდრეც"
+
+msgid "default.groups.name.marketing"
+msgstr "მარკეტინგისა და გაყიდვების კოორდინატორი"
+
+msgid "default.groups.plural.marketing"
+msgstr "მარკეტინგისა და გაყიდვების კოორდინატორები"
+
+msgid "default.groups.abbrev.marketing"
+msgstr "მარგაყ"
+
+msgid "default.groups.name.funding"
+msgstr "დაფინანსების კოორდინატორი"
+
+msgid "default.groups.plural.funding"
+msgstr "დაფინანსების კოორდინატორები"
+
+msgid "default.groups.abbrev.funding"
+msgstr "დაფკო"
+
+msgid "default.groups.name.indexer"
+msgstr "ინდექსერი"
+
+msgid "default.groups.plural.indexer"
+msgstr "ინდექსერები"
+
+msgid "default.groups.abbrev.indexer"
+msgstr "ინდ"
+
+msgid "default.groups.name.layoutEditor"
+msgstr "განლაგების რედაქტორი"
+
+msgid "default.groups.plural.layoutEditor"
+msgstr "განლაგების რედაქტორები"
+
+msgid "default.groups.abbrev.layoutEditor"
+msgstr "განრედ"
+
+msgid "default.groups.name.author"
+msgstr "ავტორი"
+
+msgid "default.groups.plural.author"
+msgstr "ავტორები"
+
+msgid "default.groups.abbrev.author"
+msgstr "ავტ"
+
+msgid "default.groups.name.translator"
+msgstr "მთარგმნელი"
+
+msgid "default.groups.plural.translator"
+msgstr "მთარგმნელები"
+
+msgid "default.groups.abbrev.translator"
+msgstr "მთარგ"
+
+msgid "default.groups.name.reader"
+msgstr "მკითხველი"
+
+msgid "default.groups.plural.reader"
+msgstr "მკითხველები"
+
+msgid "default.groups.abbrev.reader"
+msgstr "წაკითხული"
+
+msgid "default.genres.other"
+msgstr "სხვა"
+
+msgid "default.genres.multimedia"
+msgstr "მულტიმედია"
+
+msgid "default.genres.image"
+msgstr "სურათი"
+
+msgid "default.genres.styleSheet"
+msgstr "HTML სტილის ფურცელი"
+
+#, fuzzy
+msgid "default.contextSettings.emailSignature"
+msgstr "<br/><hr /><br/><p><a href=\"{$contextUrl}\">{$contextName}</a></p><p>{$mailingAddress}</p><p>{$contactName}, <a href=\"mailto:{$contactEmail}\">{$contactEmail}</a></p>"
+
+msgid "default.submission.step.beforeYouBegin"
+msgstr ""
+
+msgid "default.submission.step.uploadFiles"
+msgstr ""
+
+msgid "default.submission.step.contributors"
+msgstr ""
+
+msgid "default.submission.step.details"
+msgstr ""
+
+msgid "default.submission.step.forTheEditors"
+msgstr ""
+
+msgid "default.submission.step.review"
+msgstr ""
+
+msgid "section.default.title"
+msgstr "სტატიები"
+
+msgid "section.default.abbrev"
+msgstr "სტ"
+
+msgid "section.default.policy"
+msgstr "განყოფილების ნაგულისხმევი პოლიტიკა"
+
+msgid "default.genres.article"
+msgstr "სტატიის ტექსტი"
+
+msgid "default.contextSettings.authorGuidelines"
+msgstr ""
+
+msgid "default.contextSettings.checklist"
+msgstr ""
+
+msgid "default.contextSettings.privacyStatement"
+msgstr "<p>ელექტრონული ფოსტის სახელები და მისამართები, რომლებსაც შეიტანთ ამ საიტზე, გამოყენებული იქნება მხოლოდ ამ ჟურნალის საჭიროებისათვის და არ იქნება გამოყენებული სხვა მიზნებისათვის, ან არ გადაეცემა სხვა პირებისა და ორგანიზაციებს.</p>"
+
+msgid "default.contextSettings.openAccessPolicy"
+msgstr "ეს ჟურნალი უზრუნველყოფს უშუალო ღია წვდომას შიგთავსზე, გამომდინარე შემდეგი პრინციპიდან: თავისუფალი, ღია წვდომა კვლევების შედეგებზე უზრუნველყოფს ცოდნის გლობალურ გაცვლას."
+
+msgid "default.contextSettings.forReaders"
+msgstr "ჩვენ ვურჩევთ მკითხველებს გამოიწერონ შეტყობინებები ამ ჟურნალის ახალი ნომრების გამოსვლის შესახებ. გამოიყენეთ ბმული <a href=\"{$indexUrl}/{$contextPath}/user/register\">რეგისტრაცია</a> ჟურნალის მთავარი გვერდის ზედა ნაწილში. რეგისტრაცია საშუალებას მოგცემთ ელფოსტაზე მიიღოთ ყოველი ახალი ნომრის შიგთავსი. ეს სია ასევე ჟურნალს საშუალებას აძლევს განიხილოს მხარდაჭერის დონე და მკითხველთა რაოდენობა. აგრეთვე იხილეთ <a href=\"{$indexUrl}/{$contextPath}/about/privacy\">კონფიდენციალურობის განაცხადი</a>, რომელიც მკითხველებს დაარწმუნებს იმაში, რომ მათი ელფოსტა არ იქნება გამოყენებული სხვა მიზნებისათვის."
+
+msgid "default.contextSettings.forAuthors"
+msgstr "გსურთ ამ ჟურნალში სტატიის გამოგზავნა? ჩვენ გირჩევთ ნახოთ ეს განყოფილება <a href=\"{$indexUrl}/{$contextPath}/about\">ამ ჟურნალის შესახებ</a>, სადაც შეძლებთ გაეცნოთ ჟურნალის წესებს, აგრეთვე გთხოვთ ნახოთ <a href=\"{$indexUrl}/{$contextPath}/about/submissions#authorGuidelines\">წესები ავტორებისათვის</a>. ავტორებმა უნდა გაიარონ <a href=\"{$indexUrl}/{$contextPath}/user/register\">რეგისტრაცია</a> მასალების გამოგზავნამდე, თუ უკვე გაიარეთ რეგისტრაცია, შეგიძლიათ განახორციელოთ სისტემაში <a href=\"{$indexUrl}/index/login\">შემოსვლა</a> და დაიწყოთ გამოგზავნის პროცესი, რომელიც ხუთი ბიჯისაგან შედგება."
+
+msgid "default.contextSettings.forLibrarians"
+msgstr "ჩვენ იმედს ვიტოვებთ, რომ ბიბლიოთეკების თანამშრომლები შეიტანენ ამ ჟურნალს ბიბლიოთეკის ელექტრონული ჟურნალების სიაში. უნდა აღინიშნოს, რომ ამ ჟურნალის ღია საგამომცემლო სისტემა ასევე მოსახერხებელია ბიბლიოთეკებისათვის საკუთარი ელექტრონული ჟურნალების განსათავსებლად, რომელთა რედაქტირებაში მონაწილეობენ მასწავლებლები და სამეცნიერო მუშაკები (დეტალურად იხილეთ  <a href=\"http://pkp.sfu.ca/ojs\">Open Journal Systems</a>)."
+
+msgid "default.contextSettings.lockssLicense"
+msgstr "ეს ჟურნალი იყენებს LOCKSS განაწილებული საარქივო სისტემის შექმნისათვის სისტემაში მონაწილე ბიბლიოთეკებისათვის და ამ ბიბლიოთეკებს საშუალებას აძლევს შექმნან ჟურნალის მუდმივი არქივები შენახვისა და აღდგენისათვის. <a href=\"http://www.lockss.org/\">დამატებით...</a>"
+
+msgid "default.contextSettings.clockssLicense"
+msgstr "ეს ჟურნალი იყენებს CLOCKSS განაწილებული საარქივო სისტემის შექმნისათვის სისტემაში მონაწილე ბიბლიოთეკებისათვის და ამ ბიბლიოთეკებს საშუალებას აძლევს შექმნან ჟურნალის მუდმივი არქივები შენახვისა და აღდგენისათვის. <a href=\"http://clockss.org/\">დამატებით...</a>"
+
+msgid "default.groups.name.manager"
+msgstr "ჟურნალის მმართველი"
+
+msgid "default.groups.plural.manager"
+msgstr "ჟურნალის მმართველები"
+
+msgid "default.groups.abbrev.manager"
+msgstr "ჟმ"
+
+msgid "default.groups.name.editor"
+msgstr "ჟურნალის რედაქტორი"
+
+msgid "default.groups.plural.editor"
+msgstr "ჟურნალის რედაქტორები"
+
+msgid "default.groups.abbrev.editor"
+msgstr "ჟრ"
+
+msgid "default.groups.name.guestEditor"
+msgstr "მოწვეული რედაქტორი"
+
+msgid "default.groups.plural.guestEditor"
+msgstr "მოწვეული რედაქტორები"
+
+msgid "default.groups.abbrev.guestEditor"
+msgstr "მრ"
+
+msgid "default.groups.name.sectionEditor"
+msgstr "განყოფილების რედაქტორი"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "განყოფილებების რედაქტორები"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "გრ"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "ხელმოწერის მმართველი"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "ხელმოწერის მმართველები"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "ხმ"
+
+msgid "default.genres.researchInstrument"
+msgstr "კვლევის ხელსაწყო"
+
+msgid "default.genres.researchMaterials"
+msgstr "კვლევის მასალები"
+
+msgid "default.genres.researchResults"
+msgstr "კვლევის შედეგები"
+
+msgid "default.genres.transcripts"
+msgstr "ტრანსკრიპტები"
+
+msgid "default.genres.dataAnalysis"
+msgstr "მონაცემთა ანალიზი"
+
+msgid "default.genres.dataSet"
+msgstr "მონაცემთა ნაკრები"
+
+msgid "default.genres.sourceTexts"
+msgstr "საწყისი ტექსტები"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "რეცენზენტი"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "რეცენზენტები"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "რეც"
+
+#~ msgid "default.contextSettings.checklist.addressesLinked"
+#~ msgstr "სადაც ეს შესაძლებელია, მოწოდებულია სრული ინტერნეტ მისამართების (URL) ბმულები."
+
+#~ msgid "default.contextSettings.checklist.fileFormat"
+#~ msgstr "მასალის ფაილი მოწოდებულია OpenOffice, Microsoft Word ან RTF დოკუმენტის ფორმატში."
+
+#~ msgid "default.contextSettings.checklist.notPreviouslyPublished"
+#~ msgstr "ეს მასალა ადრე არ იყო გამოქვეყნებული, ასევე არ იყო წარმოდგენილი განსახილვევლად და გამოქვეყნებისათვის სხვა ჟურნალში (ან მოწოდებულია ახსნა რედაქტორისათვის კომენტარებში)."
+
+#~ msgid "default.contextSettings.checklist.bibliographicRequirements"
+#~ msgstr "ტექსტი შეესაბამება სტილისტურ და ბიბლიოგრაფიულ მოთხოვნებს, რომლებიც აღწერილია წესებში."
+
+#~ msgid "default.contextSettings.checklist.submissionAppearance"
+#~ msgstr "ტექსტი აკრეფილია ერთმაგი სტრიქონთშორისი დაშორებით; გამოყენებულია შრიფტის კეგლი 12 პუნქტი; მონიშვნისათვის გამოიყენება დახრილი სტილი და არა ხაზგასმა (URL-მისამართების გარდა); ყველა ილისუსტრაცია, გრაფიკები და ცხრილები განთავსებულია ტექსტის შესაბამის ადგილებში და არა დოკუმენტის ბოლოში."

@@ -1,0 +1,111 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.pfl.displayName"
+msgstr "Plugin pro Štítek publikačních údajů"
+
+msgid "plugins.generic.pfl.percentage"
+msgstr "{$num} %"
+
+msgid "plugins.generic.pfl.academicSociety.fieldLabel"
+msgstr "Název společnosti nebo jeho zkratka"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart"
+msgstr "Datum zahájení"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart.description"
+msgstr "Pokud váš časopis před určitým datem nevyužíval redakční workflow OJS, uveďte to zde, aby byly předchozí příspěvky vyloučeny ze sběru statistik. Štítek publikačních údajů nebude u příspěvků před tímto datem zobrazen."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj"
+msgstr "Adresář Open Access časopisů"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline"
+msgstr "MEDLINE"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex"
+msgstr "Latindex"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.scholar"
+msgstr "Google Scholar"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj.validationFailed"
+msgstr "Indexování časopisu v DOAJ nebylo možné ověřit. Ujistěte se, že je váš časopis indexován a že je v nastavení časopisu zadáno správné ISSN."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline.validationFailed"
+msgstr "Indexování časopisu v MEDLINE nebylo možné ověřit. Ujistěte se, že je váš časopis indexován a že je v nastavení časopisu zadáno správné ISSN."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex.validationFailed"
+msgstr "Indexování časopisu v Latindexu nebylo možné ověřit. Ujistěte se, že je váš časopis indexován a že je v nastavení časopisu zadáno správné ISSN."
+
+msgid "plugins.generic.pfl.scopus.description"
+msgstr "Přejděte na stránku <a href=\"https://www.scopus.com/sources.uri?zone=TopNavBar&origin=\" target=\"_new\">Sources</a> služby Scopus a z rozevíracího menu vyberte možnost „Title“. Zadejte název časopisu a pokud je indexován, zobrazí se jako „Result“. Pokud časopis není indexován, zde najdete <a target=\"_new\" href=\"https://www.elsevier.com/solutions/scopus/how-scopus-works/content/content-policy-and-selection\">postup</a> pro jeho zařazení. Klikněte na název a vložte sem URL adresu najdené stránky:"
+
+msgid "plugins.generic.pfl.wos.description"
+msgstr "Přejděte na stránku <a href=\"https://mjl.clarivate.com/search-results\" target=\"_new\">Web of Science</a> a do vyhledávacího pole zadejte název časopisu. Pokud je indexován ve Web of Science, zobrazí se jako „Result“. Pokud časopis není indexován, zde najdete <a target=\"_new\" href=\"https://clarivate.com/products/scientific-and-academic-research/research-discovery-and-workflow-solutions/webofscience-platform/web-of-science-core-collection/editorial-selection-process/\">postup</a> pro zařazení. Zkopírujte URL adresu pomocí funkce „Share this journal“ a vložte ji sem:"
+
+msgid "plugins.generic.pfl.label.metric"
+msgstr "Metrika"
+
+msgid "plugins.generic.pfl.label.thisArticle"
+msgstr "Tento článek"
+
+msgid "plugins.generic.pfl.label.peerReviewers"
+msgstr "Recenzenti"
+
+msgid "plugins.generic.pfl.label.authorStatements"
+msgstr "Prohlášení autora"
+
+msgid "plugins.generic.pfl.label.dataAvailability"
+msgstr "Dostupnost dat"
+
+msgid "plugins.generic.pfl.label.externalFunding"
+msgstr "Externí financování"
+
+msgid "plugins.generic.pfl.label.forThisJournal"
+msgstr "Tento časopis"
+
+msgid "plugins.generic.pfl.label.articlesAccepted"
+msgstr "Přijaté články"
+
+msgid "plugins.generic.pfl.label.daysToPublication"
+msgstr "Dny do zveřejnění"
+
+msgid "plugins.generic.pfl.label.indexedIn"
+msgstr "Indexováno v"
+
+msgid "plugins.generic.pfl.label.academicSociety"
+msgstr "Společnost"
+
+msgid "plugins.generic.pfl.label.informationIcon"
+msgstr "Informační stránka o publikačních údajích."
+
+msgid "plugins.generic.pfl.label.notAvailable"
+msgstr "Není k dispozici"
+
+msgid "plugins.generic.pfl.label.yes"
+msgstr "Ano"
+
+msgid "plugins.generic.pfl.label.no"
+msgstr "Ne"
+
+msgid "plugins.generic.pfl.label.publicationFacts"
+msgstr "Publication Facts"
+
+msgid "plugins.generic.pfl.label.otherArticles"
+msgstr "Další články"
+
+msgid "plugins.generic.pfl.label.competingInterests"
+msgstr "Konkurenční zájmy"
+
+msgid "plugins.generic.pfl.label.otherJournals"
+msgstr "Další časopisy"
+
+msgid "plugins.generic.pfl.label.editorAndBoard"
+msgstr "<a href=\"{$url}\">Seznam</a> redakčního týmu"
+
+msgid "plugins.generic.pfl.label.publisher"
+msgstr "Vydavatel"

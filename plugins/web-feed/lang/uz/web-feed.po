@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.webfeed.displayName"
+msgstr "Veb aloqa Plagini"
+
+msgid "plugins.generic.webfeed.blockTitle"
+msgstr "So'nggi nashrlar"
+
+msgid "plugins.generic.webfeed.settings.all"
+msgstr "Barcha ilova sahifalarida veb-tasma havolalarini ko'rsatish."
+
+msgid "plugins.generic.webfeed.settings.homepageAndIssues"
+msgstr ""
+"Veb-tasma havolalarini faqat bosh sahifa va nashr sahifalarida ko'rsatish."
+
+msgid "plugins.generic.webfeed.settings.issue"
+msgstr "Veb-aloqa havolalarini faqat muammo sahifalarida ko'rsatish."
+
+msgid "plugins.generic.webfeed.settings.currentIssue"
+msgstr "Joriy nashr etilgan sondagi elementlarni ko'rsatish."
+
+msgid "plugins.generic.webfeed.settings.recent"
+msgstr "Eng so'nggi nashrlarning belgilangan sonini ko'rsatish."
+
+msgid "plugins.generic.webfeed.settings.recentArticles"
+msgstr "Ko'rsatiladigan nashrlar soni"
+
+msgid "plugins.generic.webfeed.settings.includeIdentifiers"
+msgstr ""
+"Tasma xulosasiga identifikatorlarni (ISBN, kalit so'zlar, toifalar va "
+"boshqalar) kiritish kerakmi?"

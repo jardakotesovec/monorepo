@@ -1,0 +1,19 @@
+msgid ""
+msgstr ""
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.subscriptions.displayName"
+msgstr "Жазылуу боюнча отчет"
+
+msgid "plugins.reports.subscriptions.description"
+msgstr ""
+"Бул плагин жазылуулар жана алардын маалыматы камтылган CSV отчетун түзөт."
+
+msgid "plugins.reports.subscriptions.institutionMailingAddress"
+msgstr "Уюмдун почта дареги"
+
+msgid "plugins.reports.subscriptions.ipRanges"
+msgstr "IP диапазондору"

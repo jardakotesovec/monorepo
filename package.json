@@ -1,0 +1,61 @@
+{
+  "name": "ojs",
+  "description": "Open Journal Systems: journal management and publishing.",
+  "version": "4.0.0-dev",
+  "author": "Public Knowledge Project",
+  "license": "GPL-3.0-or-later",
+  "private": true,
+  "workspaces": [
+    "lib/ui-library"
+  ],
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite build --watch --mode development --config vite.config.editorial.js",
+    "dev:site": "vite build --watch --mode development --config vite.config.site.js",
+    "build": "npm run build:editorial && npm run build:site",
+    "build:editorial": "vite build --config vite.config.editorial.js",
+    "build:site": "vite build --config vite.config.site.js",
+    "build:plugin": "node --no-warnings resources/js/build/buildPlugin.mjs",
+    "test": "vitest run && npm test --workspace ui-library -- run",
+    "lint": "eslint --max-warnings 0 resources/js \"plugins/*/resources/js/**/*.{js,mjs,vue}\" lib/ui-library/src --ext .js,.mjs,.vue",
+    "format": "prettier --write resources/js \"plugins/*/resources/js\"",
+    "prepare": "husky install",
+    "storybook-messages": "node --no-warnings lib/ui-library/tools/storybookMessages.mjs",
+    "sync-lock": "node lib/ui-library/tools/syncAppLock.cjs && npm install --package-lock-only --ignore-scripts"
+  },
+  "prettier": {
+    "$schema": "https://json.schemastore.org/prettierrc",
+    "bracketSpacing": false,
+    "singleQuote": true,
+    "useTabs": true,
+    "htmlWhitespaceSensitivity": "ignore",
+    "proseWrap": "never",
+    "plugins": [
+      "prettier-plugin-tailwindcss"
+    ]
+  },
+  "postcss": {
+    "plugins": {
+      "autoprefixer": {},
+      "tailwindcss": {
+        "config": "./lib/ui-library/tailwind.config.js"
+      }
+    }
+  },
+  "lint-staged": {
+    "{app,bootstrap,config,database,plugins,routes,tests}/**/*.php": [
+      "vendor/bin/pint"
+    ],
+    "{resources/js,plugins/*/resources/js}/**/*.{js,mjs,vue}": [
+      "prettier --write"
+    ]
+  },
+  "overrides": {
+    "prosemirror-view": "1.42.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.4"
+  }
+}

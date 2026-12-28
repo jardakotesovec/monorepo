@@ -1,0 +1,69 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-09-30T06:56:45-07:00\n"
+"PO-Revision-Date: 2019-09-30T06:56:45-07:00\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.users.displayName"
+msgstr "Users XML"
+
+msgid "plugins.importexport.users.description"
+msgstr "Takes the users of a journal out as a file with their roles, and brings such files in."
+
+msgid "plugins.importexport.users.import.importUsers"
+msgstr "Import Users"
+
+msgid "plugins.importexport.users.export.exportUsers"
+msgstr "Export Users"
+
+msgid "plugins.importexport.users.import.description"
+msgstr "Reads a file with users that was exported from OJS 3.3 or later. If somebody has an account with the same username and email address already, it stays as it is and only gets the roles. Whoever is new and has no password in the file gets an email with a link to choose one."
+
+msgid "plugins.importexport.users.import.existing"
+msgstr "Users who had an account"
+
+msgid "plugins.importexport.users.line"
+msgstr "{$user}, line {$line}"
+
+msgid "plugins.importexport.users.import.error.empty"
+msgstr "There are no users in the file."
+
+msgid "plugins.importexport.users.import.error.notImported"
+msgstr "The user could not be imported because of an unexpected problem."
+
+msgid "plugins.importexport.users.import.error.incomplete"
+msgstr "The user has not been imported because the username, the email address or the given name is missing."
+
+msgid "plugins.importexport.users.import.error.invalid"
+msgstr "The user has not been imported because \"{$value}\" is not valid."
+
+msgid "plugins.importexport.users.import.error.notAllowed"
+msgstr "The role \"{$userGroup}\" was not given to {$username}, who is a site administrator. Only site administrators can do that."
+
+msgid "plugins.importexport.users.import.warning.invalidValue"
+msgstr "\"{$value}\" was left out because it is not valid."
+
+msgid "plugins.importexport.users.import.warning.unknownRole"
+msgstr "The role \"{$role}\" was not given to anybody because the journal has no role with this name."
+
+msgid "plugins.importexport.users.import.warning.passwordLink"
+msgstr "New users without a password in the file that can be used: {$count}. They got an email with a link to choose one."
+
+msgid "plugins.importexport.users.import.warning.noPassword"
+msgstr "New users without a password in the file that can be used: {$count}. They can choose one with the link \"Forgot your password?\" on the sign-in page."
+
+msgid "plugins.importexport.users.export.description"
+msgstr "Writes a file with the names, addresses and roles of the users. It holds personal data, so keep it in a safe place and delete it when it is not needed any more."
+
+msgid "plugins.importexport.users.export.confidential"
+msgstr "With passwords and editorial notes"
+
+msgid "plugins.importexport.users.export.confidential.description"
+msgstr "Only for moving to another installation. The passwords are encrypted, but whoever has the file can try to guess them."

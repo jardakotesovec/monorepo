@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.webfeed.displayName"
+msgstr "Ոստայնի ժապավենի փլագին"
+
+msgid "plugins.generic.webfeed.blockTitle"
+msgstr "Վերջին հրապարակումները"
+
+msgid "plugins.generic.webfeed.settings.all"
+msgstr "Ցուցադրել վեբ հոսքերի հղումները բոլոր հավելվածների էջերում:"
+
+msgid "plugins.generic.webfeed.settings.homepageAndIssues"
+msgstr ""
+"Ցուցադրել վեբ հոսքերի հղումները միայն գլխավոր էջում և թողարկման էջերում:"
+
+msgid "plugins.generic.webfeed.settings.issue"
+msgstr "Ցուցադրել վեբ հոսքերի հղումները միայն թողարկման էջերում:"
+
+msgid "plugins.generic.webfeed.settings.currentIssue"
+msgstr "Ցուցադրել տարրերը ընթացիկ հրապարակված համարում:"
+
+msgid "plugins.generic.webfeed.settings.recent"
+msgstr "Ցուցադրել ամենավերջին հրապարակումների ֆիքսված թիվը:"
+
+msgid "plugins.generic.webfeed.settings.recentArticles"
+msgstr "Ցուցադրվող հրապարակումների քանակը"
+
+msgid "plugins.generic.webfeed.settings.includeIdentifiers"
+msgstr ""
+"Ընդգրկե՞լ նույնացուցիչները (ISBN, հիմնաբառեր, դասեր և այլն) հոսքի "
+"ամփոփագրում:"

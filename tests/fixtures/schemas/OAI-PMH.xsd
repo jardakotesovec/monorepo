@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  The answers of OAI-PMH 2.0, https://www.openarchives.org/OAI/openarchivesprotocol.html
+  Written for the tests from the text of the specification, because the published file was not at hand. It is not the
+  published schema: put that here in its place as soon as you have it. The tests need no change then.
+-->
+<schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:oai="http://www.openarchives.org/OAI/2.0/"
+        targetNamespace="http://www.openarchives.org/OAI/2.0/" elementFormDefault="qualified" attributeFormDefault="unqualified">
+
+  <element name="OAI-PMH">
+    <complexType>
+      <sequence>
+        <element name="responseDate" type="oai:utcSeconds"/>
+        <element name="request" type="oai:requestType"/>
+        <choice>
+          <element name="error" type="oai:errorType" maxOccurs="unbounded"/>
+          <element name="Identify" type="oai:identifyType"/>
+          <element name="ListMetadataFormats" type="oai:listMetadataFormatsType"/>
+          <element name="ListSets" type="oai:listSetsType"/>
+          <element name="GetRecord" type="oai:getRecordType"/>
+          <element name="ListIdentifiers" type="oai:listIdentifiersType"/>
+          <element name="ListRecords" type="oai:listRecordsType"/>
+        </choice>
+      </sequence>
+    </complexType>
+  </element>
+
+  <complexType name="requestType">
+    <simpleContent>
+      <extension base="anyURI">
+        <attribute name="verb" type="oai:verbType"/>
+        <attribute name="identifier" type="oai:identifierType"/>
+        <attribute name="metadataPrefix" type="oai:metadataPrefixType"/>
+        <attribute name="from" type="oai:utcDate"/>
+        <attribute name="until" type="oai:utcDate"/>
+        <attribute name="set" type="oai:setSpecType"/>
+        <attribute name="resumptionToken" type="string"/>
+      </extension>
+    </simpleContent>
+  </complexType>
+
+  <simpleType name="verbType">
+    <restriction base="string">
+      <enumeration value="Identify"/>
+      <enumeration value="ListMetadataFormats"/>
+      <enumeration value="ListSets"/>
+      <enumeration value="GetRecord"/>
+      <enumeration value="ListIdentifiers"/>
+      <enumeration value="ListRecords"/>
+    </restriction>
+  </simpleType>
+
+  <complexType name="errorType">
+    <simpleContent>
+      <extension base="string">
+        <attribute name="code" use="required">
+          <simpleType>
+            <restriction base="string">
+              <enumeration value="cannotDisseminateFormat"/>
+              <enumeration value="idDoesNotExist"/>
+              <enumeration value="badArgument"/>
+              <enumeration value="badVerb"/>
+              <enumeration value="noMetadataFormats"/>
+              <enumeration value="noRecordsMatch"/>
+              <enumeration value="badResumptionToken"/>
+              <enumeration value="noSetHierarchy"/>
+            </restriction>
+          </simpleType>
+        </attribute>
+      </extension>
+    </simpleContent>
+  </complexType>
+
+  <complexType name="identifyType">
+    <sequence>
+      <element name="repositoryName" type="string"/>
+      <element name="baseURL" type="anyURI"/>
+      <element name="protocolVersion">
+        <simpleType><restriction base="string"><enumeration value="2.0"/></restriction></simpleType>
+      </element>
+      <element name="adminEmail" maxOccurs="unbounded">
+        <simpleType><restriction base="string"><pattern value="\S+@(\S+\.)+\S+"/></restriction></simpleType>
+      </element>
+      <element name="earliestDatestamp" type="oai:utcDate"/>
+      <element name="deletedRecord">
+        <simpleType>
+          <restriction base="string">
+            <enumeration value="no"/>
+            <enumeration value="persistent"/>
+            <enumeration value="transient"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="granularity">
+        <simpleType>
+          <restriction base="string">
+            <enumeration value="YYYY-MM-DD"/>
+            <enumeration value="YYYY-MM-DDThh:mm:ssZ"/>
+          </restriction>
+        </simpleType>
+      </element>
+      <element name="compression" type="string" minOccurs="0" maxOccurs="unbounded"/>
+      <element name="description" type="oai:otherSchemaType" minOccurs="0" maxOccurs="unbounded"/>
+    </sequence>
+  </complexType>
+
+  <complexType name="listMetadataFormatsType">
+    <sequence>
+      <element name="metadataFormat" maxOccurs="unbounded">
+        <complexType>
+          <sequence>
+            <element name="metadataPrefix" type="oai:metadataPrefixType"/>
+            <element name="schema" type="anyURI"/>
+            <element name="metadataNamespace" type="anyURI"/>
+          </sequence>
+        </complexType>
+      </element>
+    </sequence>
+  </complexType>
+
+  <complexType name="listSetsType">
+    <sequence>
+      <element name="set" maxOccurs="unbounded">
+        <complexType>
+          <sequence>
+            <element name="setSpec" type="oai:setSpecType"/>
+            <element name="setName" type="string"/>
+            <element name="setDescription" type="oai:otherSchemaType" minOccurs="0" maxOccurs="unbounded"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="resumptionToken" type="oai:resumptionTokenType" minOccurs="0"/>
+    </sequence>
+  </complexType>
+
+  <complexType name="getRecordType">
+    <sequence>
+      <element name="record" type="oai:recordType"/>
+    </sequence>
+  </complexType>
+
+  <complexType name="listRecordsType">
+    <sequence>
+      <element name="record" type="oai:recordType" maxOccurs="unbounded"/>
+      <element name="resumptionToken" type="oai:resumptionTokenType" minOccurs="0"/>
+    </sequence>
+  </complexType>
+
+  <complexType name="listIdentifiersType">
+    <sequence>
+      <element name="header" type="oai:headerType" maxOccurs="unbounded"/>
+      <element name="resumptionToken" type="oai:resumptionTokenType" minOccurs="0"/>
+    </sequence>
+  </complexType>
+
+  <complexType name="recordType">
+    <sequence>
+      <element name="header" type="oai:headerType"/>
+      <element name="metadata" type="oai:otherSchemaType" minOccurs="0"/>
+      <element name="about" type="oai:otherSchemaType" minOccurs="0" maxOccurs="unbounded"/>
+    </sequence>
+  </complexType>
+
+  <complexType name="headerType">
+    <sequence>
+      <element name="identifier" type="oai:identifierType"/>
+      <element name="datestamp" type="oai:utcDate"/>
+      <element name="setSpec" type="oai:setSpecType" minOccurs="0" maxOccurs="unbounded"/>
+    </sequence>
+    <attribute name="status">
+      <simpleType><restriction base="string"><enumeration value="deleted"/></restriction></simpleType>
+    </attribute>
+  </complexType>
+
+  <complexType name="otherSchemaType">
+    <sequence>
+      <any namespace="##other" processContents="strict"/>
+    </sequence>
+  </complexType>
+
+  <complexType name="resumptionTokenType">
+    <simpleContent>
+      <extension base="string">
+        <attribute name="expirationDate" type="oai:utcSeconds"/>
+        <attribute name="completeListSize" type="positiveInteger"/>
+        <attribute name="cursor" type="nonNegativeInteger"/>
+      </extension>
+    </simpleContent>
+  </complexType>
+
+  <simpleType name="identifierType"><restriction base="anyURI"/></simpleType>
+
+  <simpleType name="metadataPrefixType">
+    <restriction base="string"><pattern value="[A-Za-z0-9\-_\.!~\*'\(\)]+"/></restriction>
+  </simpleType>
+
+  <simpleType name="setSpecType">
+    <restriction base="string"><pattern value="([A-Za-z0-9\-_\.!~\*'\(\)])+(:[A-Za-z0-9\-_\.!~\*'\(\)]+)*"/></restriction>
+  </simpleType>
+
+  <simpleType name="utcSeconds">
+    <restriction base="dateTime"><pattern value=".*Z"/></restriction>
+  </simpleType>
+
+  <simpleType name="utcDate"><union memberTypes="date oai:utcSeconds"/></simpleType>
+</schema>

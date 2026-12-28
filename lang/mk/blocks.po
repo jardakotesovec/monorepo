@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Language: mk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.browse"
+msgstr "Листај"
+
+msgid "plugins.block.browse.displayName"
+msgstr "Листај блок"
+
+msgid "plugins.block.browse.category"
+msgstr "Категории"
+
+msgid "plugins.block.developedBy.displayName"
+msgstr "Блок \"Развиено од\""
+
+msgid "plugins.block.developedBy.blockTitle"
+msgstr "Развиено од"
+
+msgid "plugins.block.information.displayName"
+msgstr "Блок со информации"
+
+msgid "plugins.block.information.link"
+msgstr "Информации"
+
+msgid "plugins.block.languageToggle.displayName"
+msgstr "Блок за промена на јазик"
+
+msgid "plugins.block.makeSubmission.displayName"
+msgstr "\"Направи поднесок\" блок"
+
+msgid "plugins.block.makeSubmission.linkLabel"
+msgstr "Направи поднесок"
+
+msgid "plugins.block.subscription.displayName"
+msgstr "Блок за претплата"
+
+msgid "plugins.block.subscription.blockTitle"
+msgstr "Претплата"
+
+msgid "plugins.block.subscription.providedBy"
+msgstr "Пристапот е овозможен од: {$institutionName}"
+
+msgid "plugins.block.subscription.comingFromIP"
+msgstr "Пристапено од: {$ip}"
+
+msgid "plugins.block.subscription.loginToVerifySubscription"
+msgstr "Најавете се за да пристапите до ресурсите само за претплатници."
+
+msgid "plugins.block.subscription.subscriptionRequired"
+msgstr "Мора да бидете претплатени за да пристапите до некои од ресурсите."
+
+msgid "plugins.block.subscription.subscriptionRequired.learnMore"
+msgstr "Дознајте повеќе"
+
+msgid "plugins.generic.customBlockManager.customBlocks"
+msgstr "Прилагодливи блокови"
+
+msgid "plugins.generic.customBlockManager.blockName"
+msgstr "Име на блок"
+
+msgid "plugins.generic.customBlockManager.addBlock"
+msgstr "Додади блок"
+
+msgid "plugins.generic.customBlockManager.noneCreated"
+msgstr "Не се создадени прилагодливи блокови."
+
+msgid "plugins.generic.customBlock.content"
+msgstr "Содржина"
+
+msgid "plugins.generic.customBlock.nameSuffix"
+msgstr "(Прилагодлив блок)"
+
+msgid "plugins.generic.customBlock.showName"
+msgstr "Прикажи име"
+
+msgid "plugins.generic.customBlock.showName.description"
+msgstr "Прикажи име на овој блок над содржината на блокот."

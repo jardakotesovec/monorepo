@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.pubmed.displayName"
+msgstr "Plugin för export av PubMed XML"
+
+msgid "plugins.importexport.pubmed.description"
+msgstr "Exporterar artikelmetadata i PubMed XML-format för indexing i MEDLINE."
+
+msgid "plugins.importexport.pubmed.export.issues"
+msgstr "Exportera nummer"
+
+msgid "plugins.importexport.pubmed.export.articles"
+msgstr "Exportera artiklar"
+
+msgid "plugins.importexport.pubmed.settings.form.nlmTitle"
+msgstr "NLM-titelförkortning"
+
+msgid "plugins.importexport.pubmed.settings.form.nlmTitle.description"
+msgstr ""
+"Tidskriftens titelförkortning enligt NLM. Om du inte känner till "
+"förkortningen kan du söka efter den i  <a href=\"https://www.ncbi.nlm.nih."
+"gov/nlmcatalog/\">NLM:s katalog</a>."

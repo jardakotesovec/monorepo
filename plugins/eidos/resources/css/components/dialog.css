@@ -1,0 +1,58 @@
+.dialog {
+  width: calc(100% - 1rem);
+  max-width: 32rem;
+  margin: auto;
+  padding: 0.75rem;
+  background: var(--color-overlay-background);
+  color: var(--color-overlay-text);
+  box-shadow: var(--overlay-shadow);
+  border-radius: var(--overlay-radius);
+
+  &::backdrop {
+    background: rgba(0, 0, 0, 0.85);
+  }
+}
+
+.dialog-title {
+  margin-inline-end: 3rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.dialog-body {
+  margin-top: 0.75rem;
+}
+
+.dialog-close {
+  @apply tab-focus-inside;
+  position: absolute;
+  top: 0;
+  inset-inline-end: 0;
+  width: 3rem;
+  height: 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+
+  & svg {
+    fill: currentColor;
+    border: var(--border-width) solid transparent;
+    border-radius: var(--radius);
+  }
+
+  &:hover svg {
+    border-color: currentColor;
+  }
+}
+
+@media (min-width: 640px) {
+
+  .dialog {
+    padding: 1.5rem;
+  }
+
+  .dialog-title {
+    font-size: 1.25rem;
+  }
+}

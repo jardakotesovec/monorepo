@@ -1,0 +1,901 @@
+# HKBU Library <libms@hkbu.edu.hk>, 2023.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_Hant\n"
+"Language-Team: Chinese (Traditional) <http://translate.pkp.sfu.ca/projects/pkp-lib/admin/zh_Hant/>\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2023-02-17 03:48+0000\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 4.13.1\n"
+
+msgid "admin.systemInfo.settingName"
+msgstr "設定名稱"
+
+msgid "admin.systemInfo.settingValue"
+msgstr ""
+
+msgid "admin.adminFunctions"
+msgstr ""
+
+msgid "admin.deleteCache"
+msgstr ""
+
+msgid "admin.deleteCache.description"
+msgstr ""
+
+msgid "admin.clearDataCache"
+msgstr ""
+
+msgid "admin.clearTemplateCache"
+msgstr ""
+
+msgid "admin.configFileUpdatedInstructions"
+msgstr ""
+
+msgid "admin.confirmClearTemplateCache"
+msgstr ""
+
+msgid "admin.confirmExpireSessions"
+msgstr ""
+
+msgid "admin.contentsOfConfigFile"
+msgstr ""
+
+msgid "admin.contexts.confirmDelete"
+msgstr ""
+
+msgid "admin.currentVersion"
+msgstr ""
+
+msgid "admin.dateInstalled"
+msgstr ""
+
+msgid "admin.displayConfigFileInstructions"
+msgstr ""
+
+msgid "admin.displayNewSystemConfig"
+msgstr ""
+
+msgid "admin.expireSessions"
+msgstr ""
+
+msgid "admin.expireSessions.description"
+msgstr ""
+
+msgid "admin.languages.cantDisable"
+msgstr ""
+
+msgid "admin.languages.confirmSitePrimaryLocaleChange"
+msgstr ""
+
+msgid "admin.languages.confirmReload"
+msgstr ""
+
+msgid "admin.languages.installedLocales"
+msgstr ""
+
+msgid "admin.languages.installLanguages"
+msgstr ""
+
+msgid "admin.languages.availableLocales"
+msgstr ""
+
+msgid "admin.languages.installLocale"
+msgstr ""
+
+msgid "admin.languages.installLocales"
+msgstr ""
+
+msgid "admin.languages.installNewLocales"
+msgstr ""
+
+msgid "admin.languages.languageSettings"
+msgstr ""
+
+msgid "admin.languages.noLocalesAvailable"
+msgstr ""
+
+msgid "admin.languages.reload"
+msgstr ""
+
+msgid "admin.languages.uninstall"
+msgstr ""
+
+msgid "admin.phpInfo"
+msgstr ""
+
+msgid "admin.scheduledTask"
+msgstr ""
+
+msgid "admin.scheduledTask.startTime"
+msgstr ""
+
+msgid "admin.scheduledTask.stopTime"
+msgstr ""
+
+msgid "admin.scheduledTask.noLog"
+msgstr ""
+
+msgid "admin.scheduledTask.depositDois"
+msgstr ""
+
+msgid "admin.scheduledTask.downloadLog"
+msgstr ""
+
+msgid "admin.scheduledTask.editorialReminder"
+msgstr ""
+
+msgid "admin.scheduledTask.editorialReminder.logStart"
+msgstr ""
+
+msgid "admin.scheduledTask.editorialReminder.logEnd"
+msgstr ""
+
+msgid "admin.scheduledTask.confirmClearLogs"
+msgstr ""
+
+msgid "admin.scheduledTask.clearLogs"
+msgstr ""
+
+msgid "admin.scheduledTask.clearLogs.description"
+msgstr ""
+
+msgid "admin.scheduledTask.clearLogs.delete"
+msgstr ""
+
+msgid "admin.scheduledTask.publishSubmissions"
+msgstr ""
+
+msgid "admin.scheduledTask.statisticsReport"
+msgstr ""
+
+msgid "admin.scheduledTask.removeUnvalidatedExpiredUsers"
+msgstr ""
+
+msgid "admin.scheduledTask.removeFailedJobs"
+msgstr ""
+
+msgid "admin.scheduledTask.processQueueJobs"
+msgstr ""
+
+msgid "admin.scheduledTask.updateGeoDB"
+msgstr ""
+
+msgid "admin.scheduledTask.updateGeoDB.fileRename.error"
+msgstr ""
+
+msgid "admin.scheduledTask.usageStatsLoader"
+msgstr ""
+
+msgid "admin.scheduledTask.usageStatsLoader.processingPathNotEmpty"
+msgstr ""
+
+msgid "admin.job.processLogFile.openFileFailed"
+msgstr ""
+
+msgid "admin.scheduledTask.usageStatsLoader.veryOldLogFile"
+msgstr ""
+
+msgid "admin.scheduledTask.usageStatsLoader.monthExists"
+msgstr ""
+
+msgid "admin.job.processLogFile.wrongLoglineFormat"
+msgstr ""
+
+msgid "admin.job.processLogFile.invalidLogEntry"
+msgstr ""
+
+msgid "admin.job.processLogFile.invalidLogEntry.time"
+msgstr ""
+
+msgid "admin.job.processLogFile.invalidLogEntry.contextId"
+msgstr ""
+
+msgid "admin.job.processLogFile.invalidLogEntry.submissionId"
+msgstr ""
+
+msgid "admin.job.processLogFile.invalidLogEntry.representationId"
+msgstr ""
+
+msgid "admin.job.processLogFile.invalidLogEntry.assocType"
+msgstr ""
+
+msgid "admin.job.processLogFile.invalidLogEntry.fileType"
+msgstr ""
+
+msgid "admin.job.processLogFile.invalidLogEntry.country"
+msgstr ""
+
+msgid "admin.job.processLogFile.invalidLogEntry.region"
+msgstr ""
+
+msgid "admin.job.processLogFile.invalidLogEntry.institutionIds"
+msgstr ""
+
+msgid "admin.job.processLogFile.insertError"
+msgstr ""
+
+msgid "admin.scheduledTask.usageStatsLoader.jobDispatched"
+msgstr ""
+
+msgid "admin.server.apacheVersion"
+msgstr ""
+
+msgid "admin.server.dbDriver"
+msgstr ""
+
+msgid "admin.server.dbVersion"
+msgstr ""
+
+msgid "admin.serverInformation"
+msgstr ""
+
+msgid "admin.server.phpVersion"
+msgstr ""
+
+msgid "admin.server.platform"
+msgstr ""
+
+msgid "admin.settings"
+msgstr ""
+
+msgid "admin.settings.about"
+msgstr ""
+
+msgid "admin.settings.enableBulkEmails.label"
+msgstr ""
+
+msgid "admin.settings.contactEmail"
+msgstr ""
+
+msgid "admin.settings.contactName"
+msgstr ""
+
+msgid "admin.settings.introduction"
+msgstr ""
+
+msgid "admin.settings.minPasswordLength"
+msgstr ""
+
+msgid "admin.settings.restrictBulkEmails"
+msgstr ""
+
+msgid "admin.settings.disableBulkEmailRoles.label"
+msgstr ""
+
+msgid "admin.settings.disableBulkEmailRoles.adminOnly"
+msgstr ""
+
+msgid "admin.settings.siteLanguage"
+msgstr ""
+
+msgid "admin.settings.siteStyleSheetInvalid"
+msgstr ""
+
+msgid "admin.settings.siteStyleSheet"
+msgstr ""
+
+msgid "admin.settings.siteLogo"
+msgstr ""
+
+msgid "admin.settings.siteTitle"
+msgstr ""
+
+msgid "admin.settings.siteTheme"
+msgstr ""
+
+msgid "admin.siteAdmin"
+msgstr ""
+
+msgid "admin.siteManagement"
+msgstr ""
+
+msgid "admin.siteSettings"
+msgstr ""
+
+msgid "admin.siteSetup"
+msgstr ""
+
+msgid "admin.systemConfigFileReadError"
+msgstr ""
+
+msgid "admin.systemInformation"
+msgstr ""
+
+msgid "admin.systemInformation.description"
+msgstr ""
+
+msgid "admin.systemInformation.view"
+msgstr ""
+
+msgid "admin.versionBuild"
+msgstr ""
+
+msgid "admin.version.checkForUpdates"
+msgstr ""
+
+msgid "admin.version.downloadPackage"
+msgstr ""
+
+msgid "admin.version.downloadPatch"
+msgstr ""
+
+msgid "admin.versionHistory"
+msgstr ""
+
+msgid "admin.version.latest"
+msgstr ""
+
+msgid "admin.versionMajor"
+msgstr ""
+
+msgid "admin.versionMinor"
+msgstr ""
+
+msgid "admin.version.moreInfo"
+msgstr ""
+
+msgid "admin.versionRevision"
+msgstr ""
+
+msgid "admin.version.updateAvailable"
+msgstr ""
+
+msgid "admin.version.upToDate"
+msgstr ""
+
+msgid "admin.version"
+msgstr ""
+
+msgid "admin.fileLoader.wrongBasePathLocation"
+msgstr ""
+
+msgid "admin.fileLoader.pathNotAccessible"
+msgstr ""
+
+msgid "admin.fileLoader.moveFileFailed"
+msgstr ""
+
+msgid "admin.fileLoader.fileProcessed"
+msgstr ""
+
+msgid "admin.fileLoader.emailSubject"
+msgstr ""
+
+msgid "admin.error.gzDecompressFile.gzopen"
+msgstr ""
+
+msgid "admin.error.gzDecompressFile.fopen"
+msgstr ""
+
+msgid "admin.error.gzDecompressFile.gzread"
+msgstr ""
+
+msgid "admin.error.gzDecompressFile.fwrite"
+msgstr ""
+
+msgid "admin.error.gzDecompressFile.fclose"
+msgstr ""
+
+msgid "admin.error.gzDecompressFile.gzclose"
+msgstr ""
+
+msgid "admin.error.gzDecompressFile.unlink"
+msgstr ""
+
+msgid "admin.error.gzCompressFile.gzopen"
+msgstr ""
+
+msgid "admin.error.gzCompressFile.fopen"
+msgstr ""
+
+msgid "admin.error.gzCompressFile.fread"
+msgstr ""
+
+msgid "admin.error.gzCompressFile.gzwrite"
+msgstr ""
+
+msgid "admin.error.gzCompressFile.fclose"
+msgstr ""
+
+msgid "admin.error.gzCompressFile.gzclose"
+msgstr ""
+
+msgid "admin.error.gzCompressFile.unlink"
+msgstr ""
+
+msgid "admin.languages.noLocalesToDownload"
+msgstr ""
+
+msgid "admin.cli.tool.usage.title"
+msgstr ""
+
+msgid "admin.cli.tool.usage.parameters"
+msgstr ""
+
+msgid "admin.cli.tool.available.commands"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.maintenance.message"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.available.options.list.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.available.options.purge.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.available.options.test.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.available.options.work.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.available.options.failed.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.available.options.run.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.available.options.run.completed.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.available.options.run.empty.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.available.options.total.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.available.options.help.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.available.options.usage.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.empty.option"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.queued.jobs.failed.title"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.queued.jobs.title"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.queued.jobs.fields.id"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.queued.jobs.fields.queue"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.queued.jobs.fields.connection"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.queued.jobs.fields.job.display.name"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.queued.jobs.fields.attempts"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.queued.jobs.fields.reserved.at"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.queued.jobs.fields.available.at"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.queued.jobs.fields.created.at"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.queued.jobs.fields.failed.at"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.queued.jobs.fields.exception"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.pagination"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.pagination.current"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.pagination.previous"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.pagination.next"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.purge.without.id"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.test.job.failed.dispatch.message"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.test.job.success.dispatch.message"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.test.invalid.option"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.purge.invalid.id"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.purge.successful"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.purge.impossible.to.purge.empty"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.purge.impossible.to.purge.all"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.purge.successful.all"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.failed.clear.successful"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.failed.redispatch.successful"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.total.failed.jobs"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.total.jobs"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.option.doesnt.exists"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.mean.those"
+msgstr ""
+
+msgid "admin.jobs.totalCount"
+msgstr ""
+
+msgid "admin.jobs.failed.totalCount"
+msgstr ""
+
+msgid "admin.jobs.viewQueuedJobs"
+msgstr ""
+
+msgid "navigation.tools.jobs"
+msgstr ""
+
+msgid "navigation.tools.jobs.failed"
+msgstr ""
+
+msgid "navigation.tools.jobs.failed.details"
+msgstr ""
+
+msgid "navigation.tools.jobs.description"
+msgstr ""
+
+msgid "navigation.tools.jobs.view"
+msgstr ""
+
+msgid "navigation.tools.jobs.failed.view"
+msgstr ""
+
+msgid "navigation.tools.job.failed.details.view"
+msgstr ""
+
+msgid "admin.job.failed.list.attribute"
+msgstr ""
+
+msgid "admin.job.failed.list.attribute.value"
+msgstr ""
+
+msgid "admin.jobs.list.id"
+msgstr ""
+
+msgid "admin.jobs.list.displayName"
+msgstr ""
+
+msgid "admin.jobs.list.queue"
+msgstr ""
+
+msgid "admin.jobs.list.connection"
+msgstr ""
+
+msgid "admin.jobs.list.attempts"
+msgstr ""
+
+msgid "admin.jobs.list.createdAt"
+msgstr ""
+
+msgid "admin.jobs.list.failedAt"
+msgstr ""
+
+msgid "admin.jobs.list.payload"
+msgstr ""
+
+msgid "admin.jobs.list.exception"
+msgstr ""
+
+msgid "admin.jobs.list.actions"
+msgstr ""
+
+msgid "admin.jobs.failedAt"
+msgstr ""
+
+msgid "admin.jobs.createdAt"
+msgstr ""
+
+msgid "admin.jobs.failed.action.redispatch"
+msgstr ""
+
+msgid "admin.jobs.failed.action.redispatch.all"
+msgstr ""
+
+msgid "admin.job.compileMetrics.returnToStaging.error"
+msgstr ""
+
+msgid "admin.job.compileMetrics.error"
+msgstr ""
+
+msgid "admin.settings.statistics.collection"
+msgstr ""
+
+msgid "admin.settings.statistics.collection.description"
+msgstr ""
+
+msgid "admin.settings.statistics.storage"
+msgstr ""
+
+msgid "admin.settings.statistics.storage.description"
+msgstr ""
+
+msgid "admin.settings.statistics.sushi"
+msgstr ""
+
+msgid "admin.settings.statistics.sushi.description"
+msgstr ""
+
+msgid "admin.settings.statistics.keepDaily"
+msgstr ""
+
+msgid "admin.settings.statistics.keepDaily.description"
+msgstr ""
+
+msgid "admin.settings.statistics.keepDaily.keep"
+msgstr ""
+
+msgid "admin.settings.statistics.keepDaily.discard"
+msgstr ""
+
+msgid "admin.settings.statistics.compressStatsLogs.label"
+msgstr ""
+
+msgid "admin.settings.statistics.compressStatsLogs.description"
+msgstr ""
+
+msgid "admin.settings.statistics.compressStatsLogs.default"
+msgstr ""
+
+msgid "admin.settings.statistics.compressStatsLogs.compress"
+msgstr ""
+
+msgid "admin.settings.statistics.publicSushiApi.private"
+msgstr ""
+
+msgid "admin.settings.statistics.sushiPlatform"
+msgstr ""
+
+msgid "admin.settings.statistics.sushiPlatform.description"
+msgstr ""
+
+msgid "admin.settings.statistics.sushiPlatform.sushiPlatformID"
+msgstr ""
+
+msgid "admin.settings.statistics.sushiPlatform.sushiPlatformID.description"
+msgstr ""
+
+msgid "admin.settings.statistics.sushiPlatform.sushiPlatformID.required"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.work.options.title"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.work.options.usage"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.work.options.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.work.option.connection.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.work.option.queue.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.work.option.name.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.work.option.backoff.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.work.option.memory.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.work.option.timeout.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.work.option.sleep.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.work.option.tries.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.work.option.force.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.work.option.stopWhenEmpty.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.work.option.maxJobs.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.work.option.maxTime.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.work.option.rest.description"
+msgstr ""
+
+msgid "admin.cli.tool.jobs.work.option.test.description"
+msgstr ""
+
+msgid "admin.hostedContexts"
+msgstr "寄存期刊"
+
+msgid "admin.settings.redirect"
+msgstr "期刊重新導向"
+
+msgid "admin.settings.redirectInstructions"
+msgstr "前往主頁的要求將重新導向至此期刊。此功能在，例如網站只寄存一本期刊時有用。"
+
+msgid "admin.languages.confirmDisable"
+msgstr "是否確認取消此區性？此會影響所有現正使用此區性的期刊。"
+
+msgid "admin.languages.primaryLocaleInstructions"
+msgstr "這將會是網站和任何寄存期刊的默認語言。"
+
+msgid "admin.languages.supportedLocalesInstructions"
+msgstr ""
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "標誌的區性可能尚未完成。"
+
+msgid "admin.languages.confirmUninstall"
+msgstr "是否確認解除此區性的安裝？此會影響所有現正使用此區性的期刊。"
+
+msgid "admin.languages.installNewLocalesInstructions"
+msgstr "選取任何額外區性以安裝相關支援至本系統。必須先安裝區性，才可在所支援的期刊使用。請查閱OJS documentation以了解添加新語言的詳情。"
+
+msgid "admin.systemVersion"
+msgstr "OJS版本"
+
+msgid "admin.systemConfiguration"
+msgstr "OJS配置"
+
+msgid "admin.systemConfigurationDescription"
+msgstr "<tt>config.inc.php</tt>的OJS配置設定。"
+
+msgid "admin.journals.createInstructions"
+msgstr "您將會被加入為此期刊的管理員。創建新期刊後，將引導您到設定精靈，完成最初的期刊設置。"
+
+msgid "admin.journals.journalSettings"
+msgstr "期刊設定"
+
+msgid "admin.journals.noneCreated"
+msgstr "無期刊被創建。"
+
+msgid "admin.contexts.create"
+msgstr "創建期刊"
+
+msgid "admin.journals.urlWillBe"
+msgstr "此應為識別期刊的簡稱或縮寫。期刊的網址將會是{$sampleUrl}。"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "必須提供標題。"
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "必須提供路徑。"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "路徑只能包括字母、數字及符號_和-。起首和結尾必須為字母或數字。"
+
+msgid "admin.contexts.form.pathExists"
+msgstr "你提供的路徑已被另一本期刊採用。"
+
+msgid "admin.contexts.form.primaryLocaleNotSupported"
+msgstr "基本區性必須為其中一個期刊支援的區性。"
+
+msgid "admin.journals.enableJournalInstructions"
+msgstr "允許公眾在網站看到此期刊"
+
+msgid "admin.contexts.contextDescription"
+msgstr "期刊描述"
+
+msgid "admin.journal.pathImportInstructions"
+msgstr "現有期刊路徑或用作創建的路徑（例如：「ojs」）。"
+
+msgid "admin.journals.importSubscriptions"
+msgstr "導入訂閱"
+
+msgid "admin.journals.transcode"
+msgstr "從ISO8859-1為文章元資料為進行轉碼"
+
+msgid "admin.journals.redirect"
+msgstr "產生代碼把OJS 1的URL變址至OJS 2的URL"
+
+msgid "admin.journals.form.importPathRequired"
+msgstr "必須提供導入路徑。"
+
+msgid "admin.journals.importErrors"
+msgstr "未能完成導入"
+
+msgid "admin.mergeUsers"
+msgstr "合併用戶"
+
+msgid "admin.mergeUsers.mergeUser"
+msgstr "合併用戶"
+
+msgid "admin.mergeUsers.into.description"
+msgstr "請選擇一個用戶，以轉移上一個用戶的作者身份、編輯分配等等。"
+
+msgid "admin.mergeUsers.from.description"
+msgstr "請選擇一個（或多個）用戶，以合併至另一用戶（例如：當同一人擁有多個用戶）。先選擇的用戶將被刪除，相關的投稿、配置等等將會轉移至第二個用戶。"
+
+msgid "admin.mergeUsers.allUsers"
+msgstr "所有登記用戶"
+
+msgid "admin.mergeUsers.confirm"
+msgstr "你是否希望合併所選取的 {$oldAccountCount}個用戶至另一用戶\"{$newUsername}\"？屆時你所選取的 {$oldAccountCount}個用戶將會被刪除。這個動作不可逆轉。"
+
+msgid "admin.mergeUsers.noneEnrolled"
+msgstr "沒有登記用戶。"
+
+msgid "admin.scheduledTask.subscriptionExpiryReminder"
+msgstr "訂閱過期提示"
+
+msgid "admin.scheduledTask.openAccessNotification"
+msgstr "開放取用通知"
+
+msgid "admin.scheduledTask.reviewReminder"
+msgstr "評審提示"
+
+msgid "admin.job.processLogFile.invalidLogEntry.issueId"
+msgstr "此期ID不是整數。"
+
+msgid "admin.job.processLogFile.invalidLogEntry.issueGalleyId"
+msgstr "此期校對樣本ID不是整數。"
+
+msgid "admin.scheduledTask.usageStatsLoader.invalidLogEntry.issueAssocTypeNoMatch"
+msgstr "期數ID與assoc ID不相符。"
+
+msgid "admin.settings.enableBulkEmails.description"
+msgstr ""
+
+msgid "admin.settings.disableBulkEmailRoles.description"
+msgstr ""
+
+msgid "admin.settings.disableBulkEmailRoles.contextDisabled"
+msgstr "此期刊的批量發送電郵已被解除。請到<a href=\"{$siteSettingsUrl}\">管理員 > 網站設定</a>啟動此功能。"
+
+msgid "admin.siteManagement.description"
+msgstr "從此網站增添、編輯或移除期刊及管理全網站設定。"
+
+msgid "admin.settings.statistics.geo.description"
+msgstr ""
+
+msgid "admin.settings.statistics.institutions.description"
+msgstr ""
+
+msgid "admin.settings.statistics.sushi.public.description"
+msgstr ""
+
+msgid "admin.settings.statistics.sushiPlatform.isSiteSushiPlatform"
+msgstr ""

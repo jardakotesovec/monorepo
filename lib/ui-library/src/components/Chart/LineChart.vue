@@ -1,0 +1,109 @@
+<template>
+	<div class="chartjs-render-monitor" aria-hidden="true">
+		<Line :data="chartData" :options="options" />
+	</div>
+</template>
+
+<script setup>
+import {computed} from 'vue';
+import {
+	CategoryScale,
+	Chart,
+	LinearScale,
+	LineElement,
+	PointElement,
+	Tooltip,
+} from 'chart.js';
+import {Line} from 'vue-chartjs';
+
+Chart.register(Tooltip, LineElement, CategoryScale, LinearScale, PointElement);
+
+const props = defineProps({
+	/** `{labels, datasets}`, see [Chart.js](https://www.chartjs.org/docs/latest/charts/line.html) */
+	chartData: {type: Object, required: true},
+	/** More [options](https://www.chartjs.org/docs/latest/configuration/) of Chart.js, which win over those from here */
+	chartOptions: {type: Object, default: () => ({})},
+});
+
+const options = computed(() => ({
+	responsive: true,
+	maintainAspectRatio: false,
+	layout: {
+		padding: {
+			top: 32,
+			bottom: 8,
+			left: 32,
+			right: 64,
+		},
+	},
+	plugins: {
+		legend: {
+			display: false,
+		},
+	},
+	elements: {
+		point: {
+			borderWidth: 0,
+			backgroundColor: '#D00A6C',
+		},
+		line: {
+			tension: 0.2,
+			borderWidth: 2,
+			borderColor: '#D00A6C',
+			backgroundColor: 'transparent',
+		},
+	},
+	scales: {
+		x: {
+			gridLines: {
+				color: 'transparent',
+				zeroLineColor: 'transparent',
+			},
+			ticks: {
+				color: 'rgba(255,255,255,0.85)',
+				font: {
+					family:
+						'"Noto Sans", "Noto Kufi Arabic", -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen-Sans", "Ubuntu", "Cantarell", "Helvetica Neue", sans-serif',
+					weight: 700,
+				},
+				padding: 8,
+				maxTicksLimit: 5,
+				autoSkipPadding: 32,
+				maxRotation: 0,
+				minRotation: 0,
+			},
+		},
+		y: {
+			beginAtZero: true,
+			grid: {
+				color: '#006798',
+				drawTicks: false,
+				tickBorderDash: [1, 10],
+			},
+			border: {
+				dash: (line) => {
+					if (line.tick.value === 0) {
+						return null;
+					}
+					return [1, 10];
+				},
+			},
+			ticks: {
+				color: 'rgba(255,255,255,0.85)',
+				padding: 7,
+				precision: 0,
+			},
+		},
+	},
+	...props.chartOptions,
+}));
+</script>
+
+<style lang="less" scoped>
+@import '../../styles/_import';
+
+.chartjs-render-monitor {
+	background: @bg-anchor;
+	height: 400px;
+}
+</style>

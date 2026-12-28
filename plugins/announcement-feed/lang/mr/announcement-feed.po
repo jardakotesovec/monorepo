@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: mr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "फीड प्लगइनची घोषणा"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "नियतकालिकाच्या सगळ्या पानांवर RSS feed फीड दुवे (लिंक्स) प्रदर्शित करा."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr "नियतकालिकाच्या सगळ्या पृष्ठांवर फीड लिंक्स प्रदर्शित करा."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "फक्त मुख्यपृष्ठावर आणि घोषणा पृष्ठावर फीड लिंक्स प्रदर्शित करा."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "हे प्लगइन नियतकालिकाच्या घोषणांसाठी RSS/Atom वेब सिंडिकेशन फीड तयार करते."

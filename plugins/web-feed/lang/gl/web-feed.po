@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.webfeed.displayName"
+msgstr "Complemento de canles de información"
+
+msgid "plugins.generic.webfeed.settings.issue"
+msgstr "Mostrar os enlaces ás canles de información só nas páxinas do número."
+
+msgid "plugins.generic.webfeed.settings.currentIssue"
+msgstr "Mostrar os elementos do número actual."

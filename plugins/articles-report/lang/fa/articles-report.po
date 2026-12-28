@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.articles.displayName"
+msgstr "گزارش مقالات"
+
+msgid "plugins.reports.articles.description"
+msgstr "این افزونه گزارشی از مقالات و اطلاعات آن‌ها با فرمت CSV تهیه میکند."

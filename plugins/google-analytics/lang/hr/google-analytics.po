@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: hr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.googleAnalytics.displayName"
+msgstr "Google Analytics dodatak"
+
+msgid "plugins.generic.googleAnalytics.manager.settings"
+msgstr "Postavke"
+
+msgid "plugins.generic.googleAnalytics.question.no"
+msgstr "Ne"

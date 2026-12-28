@@ -1,0 +1,20 @@
+# What a release does not need, see "Making a release" in docs/refactor/operation.md.
+/.editorconfig export-ignore
+/.eslintrc.cjs export-ignore
+/.gitattributes export-ignore
+/.github export-ignore
+/.gitignore export-ignore
+/.gitmodules export-ignore
+/.husky export-ignore
+/.prettierignore export-ignore
+/lib export-ignore
+/package.json export-ignore
+/package-lock.json export-ignore
+/phpstan.neon export-ignore
+/phpunit.xml export-ignore
+/pint.json export-ignore
+/plugins/*/resources/js export-ignore
+/resources/js export-ignore
+/tests export-ignore
+/vite.config.*.js export-ignore
+/vitest.config.js export-ignore

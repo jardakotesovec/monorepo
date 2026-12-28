@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  How the identifiers of a repository are made, http://www.openarchives.org/OAI/2.0/guidelines-oai-identifier.htm
+  Written for the tests from the text of the specification, because the published file was not at hand. It is not the
+  published schema: put that here in its place as soon as you have it. The tests need no change then.
+-->
+<schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:oai="http://www.openarchives.org/OAI/2.0/oai-identifier"
+        targetNamespace="http://www.openarchives.org/OAI/2.0/oai-identifier" elementFormDefault="qualified" attributeFormDefault="unqualified">
+  <element name="oai-identifier">
+    <complexType>
+      <sequence>
+        <element name="scheme" type="string" fixed="oai"/>
+        <element name="repositoryIdentifier">
+          <simpleType><restriction base="string"><pattern value="[a-zA-Z][a-zA-Z0-9\-]*(\.[a-zA-Z][a-zA-Z0-9\-]*)+"/></restriction></simpleType>
+        </element>
+        <element name="delimiter" type="string" fixed=":"/>
+        <element name="sampleIdentifier">
+          <simpleType><restriction base="string"><pattern value="oai:[a-zA-Z][a-zA-Z0-9\-]*(\.[a-zA-Z][a-zA-Z0-9\-]*)+:[a-zA-Z0-9\-_\.!~\*'\(\);/\?:@&amp;=\+$,%]+"/></restriction></simpleType>
+        </element>
+      </sequence>
+    </complexType>
+  </element>
+</schema>

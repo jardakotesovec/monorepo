@@ -1,0 +1,302 @@
+# Hovhannes Harutyunyan <hharutyunyan@gmail.com>, 2022.
+# Tigran Zargaryan <tigran@flib.sci.am>, 2022, 2023, 2025.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hy\n"
+"Language-Team: Armenian <http://translate.pkp.sfu.ca/projects/pkp-lib/default/hy/>\n"
+"Last-Translator: Tigran Zargaryan <tigran@flib.sci.am>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2025-09-12 18:29+0000\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "default.groups.name.siteAdmin"
+msgstr "Կայքի ադմին"
+
+msgid "default.groups.plural.siteAdmin"
+msgstr "Կայքի ադմիններ"
+
+msgid "default.groups.name.productionEditor"
+msgstr "Թողարկման խմբագիր"
+
+msgid "default.groups.plural.productionEditor"
+msgstr "Թողարկման խմբագիրներ"
+
+msgid "default.groups.abbrev.productionEditor"
+msgstr "Թողարկ. խմբ"
+
+msgid "default.groups.name.copyeditor"
+msgstr "Խմբագիր"
+
+msgid "default.groups.plural.copyeditor"
+msgstr "Խմբագիրներ"
+
+msgid "default.groups.abbrev.copyeditor"
+msgstr "Խմբագիր"
+
+msgid "default.groups.name.proofreader"
+msgstr "Սրբագրիչ"
+
+msgid "default.groups.plural.proofreader"
+msgstr "Սրբագրիչներ"
+
+msgid "default.groups.abbrev.proofreader"
+msgstr "Սրբագ."
+
+msgid "default.groups.name.designer"
+msgstr "Դիզայներ"
+
+msgid "default.groups.plural.designer"
+msgstr "Դիզայներներ"
+
+msgid "default.groups.abbrev.designer"
+msgstr "Դիզայն"
+
+msgid "default.groups.name.internalReviewer"
+msgstr "Ներքին գրախոսող"
+
+msgid "default.groups.plural.internalReviewer"
+msgstr "Ներքին գրախոսողներ"
+
+msgid "default.groups.abbrev.internalReviewer"
+msgstr "Ն.Գ."
+
+msgid "default.groups.name.marketing"
+msgstr "Մարքեթինգի և վաճառքների համակարգող"
+
+msgid "default.groups.plural.marketing"
+msgstr "Մարքեթինգի և վաճառքների համակարգողներ"
+
+msgid "default.groups.abbrev.marketing"
+msgstr "Մարքեթինգ"
+
+msgid "default.groups.name.funding"
+msgstr "Ֆինանսավորման համակարգող"
+
+msgid "default.groups.plural.funding"
+msgstr "Ֆինանսավորման համակարգողներ"
+
+msgid "default.groups.abbrev.funding"
+msgstr "Ֆին. համակարգող"
+
+msgid "default.groups.name.indexer"
+msgstr "Ինդեքսավորող"
+
+msgid "default.groups.plural.indexer"
+msgstr "Ինդեքսավորողներ"
+
+msgid "default.groups.abbrev.indexer"
+msgstr "Ինդ."
+
+msgid "default.groups.name.layoutEditor"
+msgstr "Դասավորության խմբագիր"
+
+msgid "default.groups.plural.layoutEditor"
+msgstr "Դասավորության խմբագիրներ"
+
+msgid "default.groups.abbrev.layoutEditor"
+msgstr "Դասավ.խմբ."
+
+msgid "default.groups.name.author"
+msgstr "Հեղինակ"
+
+msgid "default.groups.plural.author"
+msgstr "Հեղինակներ"
+
+msgid "default.groups.abbrev.author"
+msgstr "Հեղ."
+
+msgid "default.groups.name.translator"
+msgstr "Թարգմանիչ"
+
+msgid "default.groups.plural.translator"
+msgstr "Թարգմանիչներ"
+
+msgid "default.groups.abbrev.translator"
+msgstr "Թարգ"
+
+msgid "default.groups.name.reader"
+msgstr "Ընթերցող"
+
+msgid "default.groups.plural.reader"
+msgstr "Ընթերցողներ"
+
+msgid "default.groups.abbrev.reader"
+msgstr "Կարդալ"
+
+msgid "default.genres.other"
+msgstr "Այլ"
+
+msgid "default.genres.multimedia"
+msgstr "Մուլտիմեդիա"
+
+msgid "default.genres.image"
+msgstr "Պատկեր"
+
+msgid "default.genres.styleSheet"
+msgstr "HTML Stylesheet,"
+
+msgid "default.contextSettings.emailSignature"
+msgstr "<br><br>—<br><p>Սա ինքնաշխատ հաղորդագրություն է սրանից <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"
+
+msgid "default.submission.step.beforeYouBegin"
+msgstr "<p>Շնորհակալություն {$contextName} -ին ուղարկելու համար: Ձեզանից կպահանջվի վերբեռնել նիշքերը, բացահայտել համահեղինակներին և տրամադրել տեղեկություններ, ինչպիսիք են վերնագիրը և համառոտագիրը:</p><p>Խնդրում ենք կարդալ մեր <a href=\"{$submissionGuidelinesUrl}\" target=\"_blank\">Ներկայացման ուղեցույցները</a> եթե դա դեռ չեք արել: Ձևաթղթերը լրացնելիս հնարավորինս շատ մանրամասներ տրամադրեք, որպեսզի օգնեք մեր խմբագիրներին գնահատելու ձեր աշխատանքը:</p><p>Հենց որ սկսեք, կարող եք պահպանել ձեր ներկայացումը և ավելի ուշ վերադառնալ դրան: Դուք կկարողանաք վերանայել և ուղղել ցանկացած տեղեկություն նախքան ուղարկելը:</p>"
+
+msgid "default.submission.step.uploadFiles"
+msgstr "<p>Տրամադրեք ցանկացած նիշք, որը կարող է անհրաժեշտ լինել մեր խմբագրական թիմին ձեր ներկայացումը գնահատելու համար: Բացի հիմնական աշխատանքից, կարող եք ցանկանալ ներկայացնել տվյալների հավաքածուներ, շահերի բախման հայտարարություններ կամ այլ լրացուցիչ նիշքեր, եթե դրանք օգտակար կլինեն մեր խմբագիրների համար:</p>"
+
+msgid "default.submission.step.contributors"
+msgstr "<p>Ավելացրեք մանրամասներ այս ներկայացման բոլոր մասնակիցների համար: Այստեղ ավելացված մասնակիցներին էլեկտրոնային փոստով կուղարկվի ներկայացման հաստատում, ինչպես նաև այս ներկայացման դեմ գրանցված բոլոր խմբագրական որոշումների պատճենը:</p><p>Եթե հնարավոր չէ կապվել աջակցողի հետ էլեկտրոնային փոստով, քանի որ նրանք պետք է մնան անանուն կամ էլ․ փոստի հաշիվ չունեք, խնդրում ենք կեղծ է․ լփոստի հասցե մի մուտքագրեք: Դուք կարող եք այս մասնակցի մասին տեղեկություններ ավելացնել խմբագրին ուղղված հաղորդագրության մեջ՝ ներկայացնելու գործընթացի հետագա փուլում:</p>"
+
+msgid "default.submission.step.details"
+msgstr "<p>Խնդրում ենք տրամադրել հետևյալ մանրամասները, որոնք կօգնեն մեզ կառավարել ձեր ներկայացումը մեր համակարգում:</p>"
+
+msgid "default.submission.step.forTheEditors"
+msgstr "<p>Խնդրում ենք տրամադրել հետևյալ մանրամասները, որպեսզի օգնեք մեր խմբագրական թիմին կառավարել ձեր ներկայացումը:</p><p>Մետատվյալներ մուտքագրելիս, ինչպիսիք են հիմնաբառերը, տրամադրեք բառեր, որոնք, ձեր կարծիքով, առավել օգտակար կլինեն ձեր ներկայացումը կառավարող անձին: Այս տեղեկատվությունը կարող է փոխվել մինչև հրապարակումը:</p>"
+
+msgid "default.submission.step.review"
+msgstr "<p>Վերանայեք ձեր մուտքագրած տեղեկությունները նախքան ձեր ներկայացումն ավարտելը: Դուք կարող եք փոխել այստեղ ցուցադրվող մանրամասներից որևէ մեկը՝ սեղմելով յուրաքանչյուր բաժնի վերևում գտնվող խմբագրման կոճակը:</p><p>Հենց որ ավարտեք ձեր ներկայացումը, մեր խմբագրական թիմի անդամին կհանձնարարվի վերանայել այն: Խնդրում ենք համոզվել, որ այստեղ մուտքագրած մանրամասները հնարավորինս ճշգրիտ են:</p>"
+
+msgid "default.groups.plural.editorialBoardMember"
+msgstr "Խմբագրական խորհրդի անդամներ"
+
+msgid "default.groups.abbrev.editorialBoardMember"
+msgstr "EBM"
+
+msgid "default.groups.name.editorialBoardMember"
+msgstr "Խմբագրական խորհրդի անդամ"
+
+msgid "default.submission.step.reviewerSuggestions"
+msgstr "<p>Ուղարկելիս դուք հնարավորություն ունեք առաջարկելու մի քանի հավանական գրախոսներ: Սա կարող է օգնել պարզեցնել վերանայման գործընթացը և արժեքավոր տեղեկատվություն տրամադրել խմբագրական թիմի համար: Խնդրում ենք ընտրել գրախոսների, ովքեր փորձագետ են ձեր ոլորտում և չունեն շահերի բախում ձեր աշխատանքի հետ: Այս գործառույթը նպատակ ունի բարելավել վերանայման գործընթացը և աջակցել ավելի արդյունավետ փորձի և՛ հեղինակների, և՛ խմբագրական թիմի համար:</p>"
+
+msgid "section.default.title"
+msgstr "Հոդվածներ"
+
+msgid "section.default.abbrev"
+msgstr "ART"
+
+msgid "section.default.policy"
+msgstr "Բաժնի լռելյայն քաղաքականություն"
+
+msgid "default.genres.article"
+msgstr "Հոդվածի Տեքստ"
+
+msgid "default.contextSettings.authorGuidelines"
+msgstr "<p>Հեղինակները հրավիրվում են ներկայացնելու հոդվածներ այս ամսագրին: Բոլոր ներկայացումները կգնահատվեն խմբագրի կողմից՝ որոշելու, թե արդյոք դրանք համապատասխանում են այս ամսագրի նպատակներին և շրջանակին: Նրանք, ովքեր համարվում են պիտանի, կուղարկվեն գործընկերների գրախոսման՝ նախքան որոշելու՝ դրանք կընդունվեն թե կմերժվեն:</p><p>Նախքան ներկայացումը, հեղինակները պատասխանատու են ներկայացման մեջ ներառված ցանկացած նյութ հրապարակելու թույլտվություն ստանալու համար, ինչպիսիք են լուսանկարները, փաստաթղթերը և տվյալների հավաքածուները: Ներկայացման մեջ նշված բոլոր հեղինակները պետք է համաձայնեն ճանաչվեն որպես հեղինակ: Անհրաժեշտության դեպքում հետազոտությունը պետք է հաստատվի համապատասխան էթիկայի հանձնաժողովի կողմից՝ համաձայն ուսումնասիրության երկրի իրավական պահանջների:</p><p>Խմբագիրը կարող է մերժել ներկայացումը, եթե այն չի համապատասխանում որակի նվազագույն չափանիշներին: Նախքան ներկայացնելը, խնդրում ենք համոզվել, որ ուսումնասիրության նախագծումը և հետազոտության փաստարկը ճիշտ են կառուցված և ձևակերպված: Վերնագիրը պետք է լինի հակիրճ, և համառոտագրությունը պետք է լինի առանձին մաս: Սա կմեծացնի այն հավանականությունը, որ գրախոսները համաձայնեն գրախոսել հոդվածը: Երբ դուք գոհ եք, որ ձեր ներկայացումը համապատասխանում է այս ստանդարտին, խնդրում ենք հետևել ստորև ներկայացված ստուգաթերթին՝ ձեր ներկայացումը պատրաստելու համար:</p>"
+
+msgid "default.contextSettings.checklist"
+msgstr "<p>Բոլոր ներկայացումները պետք է համապատասխանեն հետևյալ պահանջներին:</p><ul><li>Այս ներկայացումը համապատասխանում է <a href=\"{$submissionGuidelinesUrl}\">Հեղինակային ուղեցույցներում</a> նշված պահանջներին:</li ><li>Այս ներկայացումը նախկինում չի հրապարակվել, ոչ էլ դիտարկման համար ուղարկվել է այլ ամսագիր:</li><li>Բոլոր հղումները ստուգվել են ճշտության և ամբողջականության համար:</li><li>Բոլոր աղյուսակներն ու նկարները թվագրված և պիտակավորված են:</li><li>Թույլտվություն է ստացվել հրապարակելու բոլոր լուսանկարները, տվյալների հավաքածուները և այս ներկայացմանը կից տրամադրված այլ նյութերը:</li></ul>"
+
+msgid "default.contextSettings.privacyStatement"
+msgstr "<p>Այս ամսագրի կայքում մուտքագրված անուններն ու էլ. հասցեները կօգտագործվեն բացառապես այս ամսագրի նշված նպատակների համար և հասանելի չեն լինի որևէ այլ նպատակի կամ որևէ այլ կողմի:</p>"
+
+msgid "default.contextSettings.openAccessPolicy"
+msgstr "Այս ամսագիրը անհապաղ բաց հասանելիություն է տրամադրում իր բովանդակությանը այն սկզբունքով, որ հետազոտությունները հանրությանը ազատորեն հասանելի դարձնելն աջակցում է գիտելիքների ավելի համընդգրկուն փոխանակմանը:"
+
+msgid "default.contextSettings.forReaders"
+msgstr "Մենք խրախուսում ենք ընթերցողներին գրանցվել այս ամսագրի հրատարակչական ծանուցումների ծառայության համար: Օգտագործեք ամսագրի գլխավոր էջի վերևի <a href=\"{$indexUrl}/{$contextPath}/user/register\">Գրանցվել</a> հղումը: Այս գրանցումը կհանգեցնի նրան, որ ընթերցողը էլեկտրոնային փոստով կստանա բովանդակության աղյուսակը ամսագրի յուրաքանչյուր նոր թողարկման համար: Այս ցանկը նաև թույլ է տալիս ամսագրին պահանջել որոշակի մակարդակի աջակցություն կամ ընթերցողների քանակ: Տե՛ս ամսագրի <a href=\"{$indexUrl}/{$contextPath}/about/privacy\">Գաղտնիության հայտարարությունը</a>, որը վստահեցնում է ընթերցողներին, որ իրենց անունը և էլ. հասցեները չեն օգտագործվի այլ նպատակների համար:"
+
+msgid "default.contextSettings.forAuthors"
+msgstr "Ցանկանու՞մ եք ներկայացնել այս ամսագրին: Խորհուրդ ենք տալիս դիտել <a href=\"{$indexUrl}/{$contextPath}/about\">Ամսագրի մասին</a> էջը ամսագրի բաժնի կանոնների համար, ինչպես նաև <a href=\"{$indexUrl}/{$contextPath}/about/submissions#authorGuidelines\">Հեղինակի ուղեցույցներ</a>: Հեղինակները պետք է <a href=\"{$indexUrl}/{$contextPath}/user/register\">գրանցվեն</a> ամսագրում նախքան ուղարկելը կամ, եթե արդեն գրանցված են, կարող են պարզապես <a href=\"{$indexUrl}/index/login\">մուտք գործել</a> և սկսեք հինգ քայլից բաղկացած գործընթացը:"
+
+msgid "default.contextSettings.forLibrarians"
+msgstr "Մենք խրախուսում ենք հետազոտող գրադարանավարներին ներառել այս ամսագիրը իրենց գրադարանի էլեկտրոնային ամսագրերի պահուստների շարքում: Նաև, հարկ է նշել, որ այս ամսագրի բաց կոդով հրատարակչական համակարգը հարմար է գրադարանների համար՝ իրենց պրոֆեսորադասախոսական կազմի անդամների համար օգտագործելու այն ամսագրերի հետ, որոնց խմբագրմամբ նրանք զբաղվում են (տես <a href=\"https://pkp.sfu.ca/ojs\">Բաց ամսագրի համակարգեր</a>):"
+
+msgid "default.contextSettings.lockssLicense"
+msgstr "Այս ամսագիրը օգտագործում է LOCKSS համակարգը՝ մասնակից գրադարանների միջև բաշխված արխիվացման համակարգ ստեղծելու նպատակով և թույլ է տալիս այդ գրադարաններին ստեղծել ամսագրի մշտական արխիվներ պահպանման և վերականգնման համար: <a href=\"https://www.lockss.org\">Ավելին...</a>"
+
+msgid "default.contextSettings.clockssLicense"
+msgstr "Այս ամսագիրը օգտագործում է CLOCKSS համակարգը՝ մասնակից գրադարանների միջև բաշխված արխիվացման համակարգ ստեղծելու նպատակով և թույլ է տալիս այդ գրադարաններին ստեղծել ամսագրի մշտական արխիվներ պահպանման և վերականգնման համար: <a href=\"https://clockss.org\">Ավելին...</a>"
+
+msgid "default.groups.name.manager"
+msgstr "Ամսագրի կառավարիչ"
+
+msgid "default.groups.plural.manager"
+msgstr "Ամսագրի կառավարիչներ"
+
+msgid "default.groups.abbrev.manager"
+msgstr "JM"
+
+msgid "default.groups.name.editor"
+msgstr "Ամսագրի խմբագիր"
+
+msgid "default.groups.plural.editor"
+msgstr "Ամսագրի խմբագիրներ"
+
+msgid "default.groups.abbrev.editor"
+msgstr "JE"
+
+msgid "default.groups.name.guestEditor"
+msgstr "Հրավիրված խմբագիր"
+
+msgid "default.groups.plural.guestEditor"
+msgstr "Հրավիրված խմբագիրներ"
+
+msgid "default.groups.abbrev.guestEditor"
+msgstr "GE"
+
+msgid "default.groups.name.sectionEditor"
+msgstr "Բաժնի խմբագիր"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "Բաժնի խմբագիրներ"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "SecE"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Բաժանորդագրության կառավարիչ"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Բաժանորդագրության կառավարիչներ"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "SubM"
+
+msgid "default.genres.researchInstrument"
+msgstr "Հետազոտական գործիք"
+
+msgid "default.genres.researchMaterials"
+msgstr "Հետազոտական նյութեր"
+
+msgid "default.genres.researchResults"
+msgstr "Հետազոտության արդյունքներ"
+
+msgid "default.genres.transcripts"
+msgstr "Սղագրություններ"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Տվյալների վերլուծություն"
+
+msgid "default.genres.dataSet"
+msgstr "Տվյալների բազմություն"
+
+msgid "default.genres.sourceTexts"
+msgstr "Սկզբնական տեքստ"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Գրախոս"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Գրախոսներ"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+#~ msgid "default.contextSettings.checklist.bibliographicRequirements"
+#~ msgstr "Տեքստը համապատասխանում է \"Հեղինակի ուղեցույցներում\" նշված ոճական և մատենագիտական պահանջներին:"
+
+#~ msgid "default.contextSettings.checklist.submissionAppearance"
+#~ msgstr "Տեքստը մեկ բացատով է. օգտագործում է 12 կետանոց տառատեսակ; շեղատառերով, և ոչ թե ընդգծում (բացառությամբ URL հասցեների); և բոլոր նկարազարդումները, նկարները և աղյուսակները տեղադրվում են տեքստի մեջ համապատասխան տեղերում, այլ ոչ թե վերջում:"
+
+#~ msgid "default.contextSettings.checklist.addressesLinked"
+#~ msgstr "Որտեղ հնարավոր է, տրամադրվել են հղումների հասցեները:"
+
+#~ msgid "default.contextSettings.checklist.fileFormat"
+#~ msgstr "Ներկայացման նիշքը OpenOffice, Microsoft Word կամ RTF փաստաթղթի նիշքի ձևաչափով է:"
+
+#~ msgid "default.contextSettings.checklist.notPreviouslyPublished"
+#~ msgstr "Ներկայացումը նախկինում չի հրապարակվել, ոչ էլ այն գտնվում է մեկ այլ ամսագրում՝ քննարկման համար (կամ բացատրությունը տրվել է խմբագրին մեկնաբանություններում):"

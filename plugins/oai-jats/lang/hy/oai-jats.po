@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.oaiMetadataFormats.oaiJats.forceJatsTemplate"
+msgstr "Անտեսեք վերբեռնված JATS XML փաստաթղթերը"
+
+msgid "plugins.oaiMetadata.jats.displayName"
+msgstr "JATS մետատվյալների ձևաչափ"
+
+msgid "plugins.oaiMetadata.jats.description"
+msgstr "Կառուցում է մետատվյալներն այնպես, որ համահունչ են JATS XML ձևաչափին:"

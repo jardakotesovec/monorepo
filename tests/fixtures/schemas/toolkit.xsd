@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The software of an OAI-PMH repository. The original at oai.dlib.vt.edu is not online any more, this has the elements that OJS writes. -->
+<schema xmlns="http://www.w3.org/2001/XMLSchema" targetNamespace="http://oai.dlib.vt.edu/OAI/metadata/toolkit" elementFormDefault="qualified">
+  <element name="toolkit">
+    <complexType>
+      <sequence>
+        <element name="title" type="string"/>
+        <element name="author">
+          <complexType>
+            <sequence>
+              <element name="name" type="string"/>
+              <element name="email" type="string"/>
+            </sequence>
+          </complexType>
+        </element>
+        <element name="version" type="string"/>
+        <element name="URL" type="anyURI"/>
+      </sequence>
+    </complexType>
+  </element>
+</schema>

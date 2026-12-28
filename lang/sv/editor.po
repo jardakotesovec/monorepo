@@ -1,0 +1,1052 @@
+# Magnus Annemark <magnus.annemark@ub.lu.se>, 2021, 2022, 2023, 2024, 2025, 2026.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Language-Team: Swedish <http://translate.pkp.sfu.ca/projects/pkp-lib/editor/sv/>\n"
+"Last-Translator: Magnus Annemark <magnus.annemark@ub.lu.se>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-09-09 14:59+0000\n"
+"POT-Creation-Date: 2019-11-19T10:50:05+00:00\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "editor.submissionArchive.confirmDelete"
+msgstr "Är du säker på att du vill ta bort det här bidraget permanent?"
+
+msgid "editor.activityLog"
+msgstr "Aktivitetslogg"
+
+msgid "editor.submissionLibrary"
+msgstr "Bidragsbibliotek"
+
+msgid "editor.submission.workflowDecision.submission"
+msgstr "Beslutet är registrerat"
+
+msgid "editor.submission.workflowDecision.submission.declined"
+msgstr "Bidrag refuserat."
+
+msgid "editor.submission.workflowDecision.submission.accepted"
+msgstr "Bidrag accepterat."
+
+msgid "editor.submission.workflowDecision.submission.published"
+msgstr "Bidraget är publicerat."
+
+msgid "editor.submission.workflowDecision.submission.reviewRound"
+msgstr "Skickas till en ny granskningsrunda."
+
+msgid "editor.submission.workflowDecision.submission.production"
+msgstr "Skickat till produktion."
+
+msgid "editor.submission.workflowDecision.submission.underReview"
+msgstr "Bidraget är accepterat för granskning."
+
+msgid "editor.submission.workflowDecision.changeDecision"
+msgstr "Ändra beslut"
+
+msgid "editor.submission.workflowDecision.disallowedDecision"
+msgstr "Du har inte behörighet att fatta beslut om detta bidrag."
+
+msgid "editor.submission.workflowDecision.invalidEditor"
+msgstr "Redaktören har inte behörighet att fatta beslut om detta bidrag."
+
+msgid "editor.submission.workflowDecision.invalidRecipients"
+msgstr "Du kan inte skicka e-postmeddelande till följande mottagare: {$names}."
+
+msgid "editor.submission.workflowDecision.invalidReviewRound"
+msgstr "Granskningsomgången hittades inte."
+
+msgid "editor.submission.workflowDecision.invalidReviewRoundStage"
+msgstr "En granskningsomgång pågår, men detta beslut kan inte fattas i granskningssteget."
+
+msgid "editor.submission.workflowDecision.invalidReviewRoundSubmission"
+msgstr "Granskningsomgången är inte en del av bidraget."
+
+msgid "editor.submission.workflowDecision.invalidStage"
+msgstr "Bidraget är inte i rätt steg i arbetsflödet för att beslutet ska kunna fattas."
+
+msgid "editor.submission.workflowDecision.noUnassignedDecisions"
+msgstr "Du måste vara tilldelad behörighet till bidraget för att kunna fatta ett redaktionellt beslut."
+
+msgid "editor.submission.workflowDecision.requiredReviewRound"
+msgstr "Ett granskningsomgångs-ID måste finnas för att beslutet ska kunna fattas."
+
+msgid "editor.submission.workflowDecision.requiredDecidingEditor"
+msgstr "En rekommendation kan inte ges om ingen redaktör med behörighet att fatta ett slutgiltigt beslut är tilldelad."
+
+msgid "editor.submission.workflowDecision.submissionInvalid"
+msgstr "Beslut kan inte fattas för bidraget. Bidragets ID saknas eller matchar inte det begärda bidraget."
+
+msgid "editor.submission.workflowDecision.typeInvalid"
+msgstr "Beslutet kunde inte hittas. Ange ett korrekt typ av beslut."
+
+msgid "editor.review.notInitiated"
+msgstr "Granskningsprocessen har inte påbörjats ännu."
+
+msgid "editor.submission.copyediting.personalMessageToUser"
+msgstr "Meddelande till användare"
+
+msgid "editor.submission.externalReviewDescription"
+msgstr "Välj filer nedan att skicka till granskningssteget."
+
+msgid "editor.submission.fileAuditor.form.fileRequired"
+msgstr "Du måste välja minst en fil att tilldela till användaren."
+
+msgid "editor.submission.fileAuditor.form.messageRequired"
+msgstr "Du måste inkludera ett personligt meddelande."
+
+msgid "editor.submission.fileAuditor.skipEmail"
+msgstr "Skicka inget e-postmeddelande till manusgranskaren"
+
+msgid "editor.submission.fileAuditor.form.userRequired"
+msgstr "Du måste välja en användare att tilldela en fil."
+
+msgid "editor.submission.uploadSelectFiles"
+msgstr "Ladda upp/välj filer"
+
+msgid "editor.submission.selectFiles"
+msgstr "Välj filer"
+
+msgid "editor.submission.revisions"
+msgstr "Bearbetningar"
+
+msgid "editor.submission.review.reviewersDescription"
+msgstr "Använd <em>+Lägg till granskare</em> för att bjuda in läsare att granska bidragsfiler. Ikonen med en anteckningsbok visar att en granskning har skickats in och sen blir <em>Godkänd</em> ikryssad när den har lästs. Om granskningar passerar deadline visas en rött kuvert-ikon för att påminna granskare."
+
+msgid "editor.submission.addReviewer"
+msgstr "Lägg till granskare"
+
+msgid "editor.submission.findAndSelectReviewer"
+msgstr "Sök och välj granskare"
+
+msgid "editor.submission.findAndSelectUser"
+msgstr "Sök och välj användare"
+
+msgid "editor.submission.fileList.includeAllStages"
+msgstr "Visa filer från alla tillgängliga steg i arbetsflödet."
+
+msgid "editor.submission.review.currentFiles"
+msgstr "Aktuella granskningsfiler för omgång {$round}"
+
+msgid "editor.submission.backToSearch"
+msgstr "Tillbaka till sök"
+
+msgid "editor.review.createReviewer"
+msgstr "Skapa ny granskare"
+
+msgid "editor.review.enrollReviewer.short"
+msgstr "Tilldela befintlig användare"
+
+msgid "editor.review.unassignReviewer"
+msgstr "Ta bort granskare från bidrag"
+
+msgid "editor.review.cancelReviewer"
+msgstr "Avboka granskare"
+
+msgid "editor.review.reinstateReviewer"
+msgstr "Återinsätt granskare"
+
+msgid "editor.review.resendRequestReviewer"
+msgstr "Skicka granskningsförfrågan igen"
+
+msgid "editor.submissionReview.reviewType"
+msgstr "Granskningstyp"
+
+msgid "editor.submissionReview.sendEmail"
+msgstr "Skicka en e-postavisering till författaren/-arna: {$authorName}"
+
+msgid "editor.submissionReview.sendEmail.editors"
+msgstr "Skicka en e-postavisering till redaktören/-erna: {$editorNames}"
+
+msgid "editor.submissionReview.skipEmail"
+msgstr "Skicka inte e-postmeddelande till författaren"
+
+msgid "editor.submissionReview.open"
+msgstr "Öppen"
+
+msgid "editor.submissionReview.anonymous"
+msgstr "Anonym granskare/icke-anonym författare"
+
+msgid "editor.submissionReview.doubleAnonymous"
+msgstr "Anonym granskare/anonym författare"
+
+msgid "editor.submissionReview.restrictFiles"
+msgstr "Filer att granska"
+
+msgid "editor.submissionReview.restrictFiles.hide"
+msgstr "Stäng filväljaren"
+
+msgid "editor.submissionReview.editReview"
+msgstr "Redigera granskning"
+
+msgid "editor.review.anonymousReviewer"
+msgstr "Anonym granskare"
+
+msgid "editor.review.personalMessageToReviewer"
+msgstr "E-postmeddelande som kommer att skickas till granskaren"
+
+msgid "editor.review.importantDates"
+msgstr "Viktiga datum"
+
+msgid "editor.review.uploadRevision"
+msgstr "Ladda upp bearbetning"
+
+msgid "editor.review.newReviewRound"
+msgstr "Kräver ny granskningsomgång"
+
+msgid "editor.review.NotifyAuthorRevisions"
+msgstr "Bearbetning kräver inte ny omgång av sakkunniggranskning."
+
+msgid "editor.review.NotifyAuthorResubmit"
+msgstr "Bearbetning kommer att sakkunniggranskas på nytt."
+
+msgid "editor.review.NotifyAuthorRevisions.recommendation"
+msgstr "Ändringar ska inte genomgå en ny granskningsomgång."
+
+msgid "editor.review.NotifyAuthorResubmit.recommendation"
+msgstr "Ändringar ska genomgå en ny granskningsomgång."
+
+msgid "editor.review.dateAccepted"
+msgstr "Datum för godkännande av granskning"
+
+msgid "editor.review.reviewsAdded"
+msgstr "Granskningar tillagda i meddelandetexten."
+
+msgid "editor.review.noReviews"
+msgstr "Inga sakkunniggranskningar att importera"
+
+msgid "editor.review.reminder"
+msgstr "Påminnelse om granskning"
+
+msgid "editor.review.thankReviewer"
+msgstr "Tacka granskare"
+
+msgid "editor.review.reminderError"
+msgstr "Fel vid utskick av påminnelse om granskning"
+
+msgid "editor.review.thankReviewerError"
+msgstr "Fel vid utskick av tack till granskare"
+
+msgid "editor.review.skipEmail"
+msgstr "Skicka inte något e-postmeddelande till granskaren."
+
+msgid "editor.review.sendReminder"
+msgstr "Skicka en påminnelse"
+
+msgid "editor.review.readReview"
+msgstr "Läs granskning"
+
+msgid "editor.review.readNewReview"
+msgstr "Läs ny granskning"
+
+msgid "editor.review.responseDue"
+msgstr "Deadline: {$date}"
+
+msgid "editor.review.requestSent"
+msgstr "Förfrågan skickad"
+
+msgid "editor.review.requestAccepted"
+msgstr "Förfrågan accepterad"
+
+msgid "editor.review.requestDeclined"
+msgstr "Förfrågan avslås"
+
+msgid "editor.review.requestCancelled"
+msgstr "Förfrågan är avbruten"
+
+msgid "editor.review.requestDeclined.tooltip"
+msgstr "Granskaren har tackat nej till granskningsförfrågan."
+
+msgid "editor.review.requestCancelled.tooltip"
+msgstr "Redaktören har avbrutit granskningsförfrågan."
+
+msgid "editor.review.revertDecision"
+msgstr "Återställ beslut"
+
+msgid "editor.review.reviewDue"
+msgstr "Granskning förfallen: {$date}"
+
+msgid "editor.review.reviewDueDate"
+msgstr "Deadline för granskning"
+
+msgid "editor.review.reviewCompleted"
+msgstr "Granskning avslutad"
+
+msgid "editor.review.reviewConfirmed"
+msgstr "Granskning bekräftad"
+
+msgid "editor.review.reviewSubmitted"
+msgstr "Granskning inkommen"
+
+msgid "editor.review.reviewerThanked"
+msgstr "Granskaren har tackats"
+
+msgid "editor.review.ReviewerResendRequest"
+msgstr "Förfrågan skickad igen"
+
+msgid "editor.review.reviewerComments"
+msgstr "Granskares kommentarer"
+
+msgid "editor.review.rateReviewer"
+msgstr "Betygsättning av granskare"
+
+msgid "editor.review.rateReviewer.description"
+msgstr "Betygsätt kvaliteten på den inkomna granskningen. Betyget kommer inte att vara synligt för granskaren."
+
+msgid "editor.review.reviewerRating.none"
+msgstr "Inget betyg"
+
+msgid "editor.review.mustSelect"
+msgstr "Du måste välja en granskare"
+
+msgid "editor.review.errorAddingReviewer"
+msgstr "Ett fel uppstod när granskaren skulle läggas till. Försök igen."
+
+msgid "editor.review.errorDeletingReviewer"
+msgstr "Ett fel uppstod när granskaren skulle tas bort. Försök igen."
+
+msgid "editor.review.errorReinstatingReviewer"
+msgstr "Ett fel uppstod när granskaren skulle läggas till. Försök igen."
+
+msgid "editor.review.errorResendingReviewerRequest"
+msgstr "Ett fel uppstod när granskaren skulle ombes att på nytt överväga granskningsuppdraget. Försök igen."
+
+msgid "editor.review.userGroupSelect"
+msgstr "Lägg till den här användaren i den här gransknings-användargruppen"
+
+msgid "editor.review.unconsiderReviewText"
+msgstr "Vill du markera den här granskningen som bortsedd ifrån? Granskningshistoriken kommer att bevaras."
+
+msgid "editor.review.unconsiderReview"
+msgstr "Bortse från den här granskningen"
+
+#, fuzzy
+msgid "editor.review.readConfirmation"
+msgstr "När granskningen har blivit läst, tryck på \"Bekräfta\" för att visa att granskningsprocessen kan gå vidare. Om granskaren har skickat in granskningen någon annanstans kan du ladda upp filen nedan och sedan trycka på \"Bekräfta\" för att fortsätta."
+
+msgid "editor.discussion.errorAnonymousParticipants"
+msgstr "En diskussion kan inte inledas med de valda deltagarna eftersom det skulle påverka anonymiteten i granskningsprocessen."
+
+msgid "editor.discussion.errorNotStageParticipant"
+msgstr "En deltagare har inte tilldelats detta steg."
+
+msgid "editor.submission.schedulePublication"
+msgstr "Planera för publicering"
+
+msgid "editor.submission.selectCopyedingFiles"
+msgstr "Filer för manusredigering"
+
+msgid "editor.submission.selectReviewer"
+msgstr "Välj granskare"
+
+msgid "editor.submission.taskDueDate"
+msgstr "Deadline för uppgiften"
+
+msgid "editor.submission.taskSchedule"
+msgstr "Schema för uppgifter"
+
+msgid "editor.review.enrollReviewer"
+msgstr "Lägg till en befintlig användare som granskare"
+
+msgid "editor.submission.noAuditRequested"
+msgstr "Ingen manusgranskning begärd för den här filen"
+
+msgid "editor.submission.personalMessageToUser"
+msgstr "E-postmeddelande som kommer att skickas till användaren"
+
+msgid "editor.submission.proof.reminder"
+msgstr "Påminnelse om korrektur"
+
+msgid "editor.submission.editorial.approveCopyeditDescription"
+msgstr "Den manusredigerade filen behöver godkännas innan den kan skickas vidare till Produktionssteget. Vill du godkänna den här filen?"
+
+msgid "editor.submission.editorial.disapproveCopyeditDescription"
+msgstr "Om den här manusredigerade filen avslås kommer den inte gå att skicka vidare till Produktionssteget. Vill du avslå den här filen?"
+
+msgid "editor.submission.addAuditor"
+msgstr "Utse manusgranskare"
+
+msgid "editor.submission.copyedit.manageCopyeditFilesDescription"
+msgstr "Alla filer som redan laddats upp i något steg för bidraget kan läggas till i listan över Filer för manusredigering genom att kryssa i Inkludera-rutan nedan och trycka på Sök: alla tillgängliga filer kommer att listas och kan väljas. Ytterligare filer, som inte redan laddats upp till ett steg kan läggas till i listan genom att klicka på Ladda upp fil-länken."
+
+msgid "editor.review"
+msgstr "Granskning"
+
+msgid "editor.review.reviewDetails"
+msgstr "Granskningsdetaljer"
+
+msgid "editor.review.noReviewFilesUploaded"
+msgstr "Inga filer uppladdade"
+
+msgid "editor.review.noReviewFilesUploaded.details"
+msgstr "Du har inte laddat upp några granskningsfiler."
+
+msgid "editor.review.emailReviewer"
+msgstr "Skicka e-postmeddelande till granskaren"
+
+msgid "editor.submission.production.productionReadyFiles"
+msgstr "Filer redo för produktion"
+
+msgid "editor.submission.newRound"
+msgstr "Ny granskningsomgång"
+
+msgid "editor.submissionReview.recordDecision"
+msgstr "Registrera redaktörsbeslut"
+
+msgid "editor.submissionReview.recordRecommendation"
+msgstr "Registrera redaktörsrekommendation"
+
+msgid "editor.submissionReview.recordRecommendation.notifyEditors"
+msgstr "Meddela redaktörer"
+
+msgid "editor.submissionReview.recordRecommendation.skipEmail"
+msgstr "Skicka inget e-postmeddelande till redaktörer."
+
+msgid "editor.submissionReview.recordRecommendation.createDiscussion"
+msgstr "Starta en granskningsdiskussion gällande den här rekommendationen."
+
+msgid "editor.submissionReview.recordRecommendation.skipDiscussion"
+msgstr "Starta ingen granskningsdiskussion."
+
+msgid "editor.submission.newRoundDescription"
+msgstr "Du håller på att skapa en ny granskningsomgång för det här bidraget. Filer som inte har använts i andra granskningsomgångar listas nedan."
+
+msgid "editor.submission.createNewRound"
+msgstr "Skapa ny granskningsomgång"
+
+msgid "editor.article.reviewForms"
+msgstr "Granskningsformulär"
+
+msgid "editor.article.selectReviewForm"
+msgstr "Välj granskningsformulär"
+
+msgid "editor.article.confirmChangeReviewForm"
+msgstr "Varning: Genom att ändra granskningsformuläret påverkas alla svar granskare redan matat in med hjälp av det här formuläret. Vill du verkligen fortsätta?"
+
+msgid "editor.submission.noReviewerFilesSelected"
+msgstr "Inga filer valda"
+
+msgid "editor.submission.noReviewerFilesSelected.details"
+msgstr "Du har inte valt några filer som granskaren ska granska."
+
+msgid "submission.queries.subjectRequired"
+msgstr "Det krävs ett ämne för diskussionen."
+
+msgid "submission.queries.messageRequired"
+msgstr "Det krävs ett meddelande i diskussionen."
+
+msgid "submission.queries.attachedFiles"
+msgstr "Bifogade filer"
+
+msgid "grid.action.editQuery"
+msgstr "Redigera diskussion"
+
+msgid "editor.submission.query.manageQueryNoteFilesDescription"
+msgstr "Filer kan bifogas från listan nedan för att inkludera dem i diskussionen."
+
+msgid "editor.submission.selectedReviewer"
+msgstr "Välj granskare"
+
+msgid "editor.submission.proofreading.approveProof"
+msgstr "Godkänn korrektur"
+
+msgid "editor.submission.proofreading.revokeProofApproval"
+msgstr "Ta tillbaka godkännande av korrektur"
+
+msgid "editor.submission.proofreading.confirmCompletion"
+msgstr "Godkänn det här korrekturet för att markera att korrekturläsningen är färdig och filen klar att publiceras."
+
+msgid "editor.submission.proofreading.confirmRemoveCompletion"
+msgstr "Ta tillbaka godkännandet av det här korrekturet för att markera att korrekturläsningen inte är komplett ännu och att filen inte är klar att publiceras."
+
+msgid "editor.submission.revertDeclineDescription"
+msgstr "Är du säker på att du vill återkalla beslutet att avslå bidraget?"
+
+msgid "editor.publicIdentificationNumericNotAllowed"
+msgstr "Den publika identifikatorn '{$publicIdentifier}' får inte vara en siffra."
+
+msgid "editor.publicIdentificationPatternNotAllowed"
+msgstr "Mönstret {$pattern} tillåts inte för den publika identifikatorn."
+
+msgid "reviewer.list.filterRating"
+msgstr "Med lägsta betyg"
+
+msgid "reviewer.list.activeReviews"
+msgstr "{$count} aktiva"
+
+msgid "reviewer.list.activeReviewsDescription"
+msgstr "Aktiva, pågående granskningsuppdrag"
+
+msgid "reviewer.list.assignedToLastRound"
+msgstr "Granskaren har färdigställt en granskning i den senaste omgången."
+
+msgid "reviewer.list.completedReviews"
+msgstr "Färdiga granskningar"
+
+msgid "reviewer.list.declinedReviews"
+msgstr "Granskningsförfrågan har avslagits"
+
+msgid "reviewer.list.cancelledReviews"
+msgstr "Granskningsförfrågan är avbruten"
+
+msgid "reviewer.list.reviewerRating"
+msgstr "Betyg på granskare: {$rating}"
+
+msgid "reviewer.list.daysSinceLastAssignment"
+msgstr "{$days} dagar sedan"
+
+msgid "reviewer.list.daySinceLastAssignment"
+msgstr "Igår"
+
+msgid "reviewer.list.daysSinceLastAssignmentDescription"
+msgstr "Dagar sedan tilldelning av senaste granskning"
+
+msgid "reviewer.list.averageCompletion"
+msgstr "Genomsnittligt antal dagar för färdigställande av granskning"
+
+msgid "reviewer.list.neverAssigned"
+msgstr "Aldrig tilldelad något granskningsuppdrag"
+
+msgid "reviewer.list.reassign"
+msgstr "Tilldela om"
+
+msgid "reviewer.list.reassign.withName"
+msgstr "Återinför {$name}"
+
+msgid "reviewer.list.currentlyAssigned"
+msgstr "Den här granskaren har redan tilldelats denna granskningsomgång."
+
+msgid "reviewer.list.warnOnAssign"
+msgstr "Den här granskaren är låst eftersom hen har blivit tilldelad en roll som kan se författarens identitet. Anonym granskning kan inte garanteras. Vill du trots detta låsa upp den här granskaren?"
+
+msgid "reviewer.list.warnOnAssignUnlock"
+msgstr "Lås upp"
+
+msgid "reviewer.list.reviewInterests"
+msgstr "Granskningsintressen"
+
+msgid "reviewer.list.biography"
+msgstr "Biografi"
+
+msgid "reviewer.list.empty"
+msgstr "Inga granskare hittades"
+
+msgid "reviewer.list.showOnlyReviewersFromPreviousRound"
+msgstr "Tilldelad en tidigare omgång"
+
+msgid "editor.decision.cancelDecision"
+msgstr "Återkalla beslut"
+
+msgid "editor.decision.cancelDecision.confirmation"
+msgstr "Är du säker på att du vill återkalla detta beslut?"
+
+msgid "editor.decision.completeSteps"
+msgstr "Färdigställ följande steg för att fatta beslutet"
+
+msgid "editor.decision.dontSkipEmail"
+msgstr "Hoppa inte över detta e-postmeddelande"
+
+msgid "editor.decision.emailSkipped"
+msgstr "Detta steg har hoppats över, inget e-postmeddelande kommer skickas."
+
+msgid "editor.decision.recordDecision"
+msgstr "Fatta beslut"
+
+msgid "editor.decision.skipEmail"
+msgstr "Hoppa över detta e-postmeddelande"
+
+msgid "editor.decision.stepError"
+msgstr "Det fanns ett problem med steg nummer {$stepName}."
+
+msgid "reviewer.list.reviewerSameInstitution"
+msgstr "Samma institution som författaren"
+
+msgid "editor.submission.findAndSelectReviewerFromSuggestions"
+msgstr "Välj en granskare från listan med föreslagna granskare"
+
+msgid "editor.submission.search"
+msgstr "Sök efter bidrag, ID, författare, nyckelord, etc."
+
+msgid "editor.submission.days"
+msgstr "Dagar"
+
+msgid "editor.submission.daysInStage"
+msgstr "Dagar i steg"
+
+msgid "editor.submission.viewSummary"
+msgstr "Sammanfattning"
+
+msgid "editor.review.importantDates.notice"
+msgstr "Deadline för granskning måste vara senare än eller lika med deadline för svar."
+
+msgid "editor.review.reviewViewed"
+msgstr "Granskning visad"
+
+msgid "editor.review.logResponse.form.subDetail"
+msgstr "Om granskaren kontaktar dig via e-post eller på något annat sätt kan du registrera deras svar åt dem"
+
+msgid "editor.review.logResponse.form.responseRequired"
+msgstr "Ett svar måste väljas"
+
+msgid "editor.review.logResponse.form.option.declined"
+msgstr "Granskaren har avböjt att genomföra granskningen"
+
+msgid "editor.review.logResponse.form.option.accepted"
+msgstr "Granskaren har accepterat att genomföra granskningen"
+
+msgid "editor.review.logResponse.form.detail"
+msgstr "Registrera svaret å granskarens vägnar"
+
+msgid "editor.review.logResponse"
+msgstr "Registrera svar"
+
+msgid "editor.review.logResponse.for"
+msgstr "Registrera svar för"
+
+msgid "editor.review.download"
+msgstr "Ladda ned granskningsformuläret"
+
+msgid "editor.review.errorAddingReviewer.dateValidationFailed"
+msgstr "Granskaren kunde inte läggas till eftersom granskningsdeadline måste vara samma som eller senare än svarsdeadline."
+
+msgid "editor.review.authorOnly"
+msgstr "Sektioner avsedda enbart för författare visas"
+
+msgid "editor.review.allSections"
+msgstr "Alla granskningssektioner visas i redaktörsformuläret"
+
+msgid "editor.home"
+msgstr "Startsida för redaktör"
+
+msgid "editor.submissionsAndPublishing"
+msgstr "Bidrag och publicering"
+
+msgid "editor.submissionQueue"
+msgstr "Aktuella bidrag"
+
+msgid "editor.submissionArchive"
+msgstr "Bidragsarkiv"
+
+msgid "editor.publishing"
+msgstr "Publicering"
+
+msgid "editor.publishedIssues"
+msgstr "Publicerade nummer"
+
+msgid "editor.allSections"
+msgstr "Alla sektioner"
+
+msgid "editor.allEditors"
+msgstr "Alla redaktörer"
+
+msgid "editor.me"
+msgstr "Mig själv"
+
+msgid "editor.publicIdentificationExists"
+msgstr "Den publika identifikatorn '{$publicIdentifier}' existerar redan för ett annat objekt (ett nummer, en artikel, en publiceringsversion eller en file). Vänligen välj unika identifikatorer inom tidskriften."
+
+msgid "editor.submissionArchive.noSubmissions"
+msgstr "Det finns inga bidrag i arkivet."
+
+msgid "editor.submissionArchive.saveChanges"
+msgstr "Spara ändringar av arkiverade bidrag? Bidrag som markeras för borttagning kommer att raderas permanent ur systemet."
+
+msgid "editor.submissionReview.confirmDecision"
+msgstr "Är du säker på att du vill registrera det här beslutet?"
+
+msgid "editor.submissionReview.emailWillArchive"
+msgstr "Det här bidraget kommer att arkiveras när Meddela författare-meddelandet har skickats (eller när du klickar på Hoppa över e-postmeddelande-knappen)."
+
+msgid "editor.submissionReview.cannotSendToCopyediting"
+msgstr "Innan du skickar bidraget till Manusredigering, använd Meddela författare-länken för att upplysa författaren om beslutet och välj den version som ska skickas vidare."
+
+msgid "editor.notifyUsers"
+msgstr "Meddela användare"
+
+msgid "editor.notifyUsers.allReaders"
+msgstr "Alla läsare ({$count} användare)"
+
+msgid "editor.notifyUsers.allAuthors"
+msgstr "Alla publicerade författare ({$count} användare)"
+
+msgid "editor.notifyUsers.allIndividualSubscribers"
+msgstr "Alla enskilda prenumeranter ({$count} användare)"
+
+msgid "editor.notifyUsers.allInstitutionalSubscribers"
+msgstr "Alla institutionsprenumeranter ({$count} användare)"
+
+msgid "editor.notifyUsers.inProgress"
+msgstr "Meddelar användare..."
+
+msgid "editor.usersNotified"
+msgstr "Användare har meddelats"
+
+msgid "editor.notifyUsers.allUsers"
+msgstr "Skicka det här meddelandet till alla användare knutna till den här tidskriften ({$count} användare)"
+
+msgid "editor.notifyUsers.interestedUsers"
+msgstr "Skicka det här meddelandet till alla avändare knutna till den här tidskriften och som har anmält intresse för besked om uppdateringar. ({$count} users)"
+
+msgid "editor.notifyUsers.includeToc"
+msgstr "Inkludera det här numrets innehållsförteckning:"
+
+msgid "editor.editorAdministration"
+msgstr "Administration för redaktör"
+
+msgid "editor.issues.createIssue"
+msgstr "Skapa nummer"
+
+msgid "editor.issues.editIssue"
+msgstr "Hantera nummer: {$issueIdentification}"
+
+msgid "editor.issues.currentIssue"
+msgstr "Senaste numret"
+
+msgid "editor.issues.numArticles"
+msgstr "Antal bidrag"
+
+msgid "editor.issues.noArticles"
+msgstr "Ännu är inga bidrag planerade för publicering i det här numret."
+
+msgid "editor.issues.confirmDelete"
+msgstr "Är du säker på att du vill ta bort det här numret permanent?"
+
+msgid "editor.issues.published"
+msgstr "Publicerade"
+
+msgid "editor.issues.unpublished"
+msgstr "Opublicerade"
+
+msgid "editor.issues.datePublished"
+msgstr "Publiceringsdatum"
+
+msgid "editor.issues.volumeRequired"
+msgstr "Volym måste anges och det måste vara ett positivt numeriskt värde."
+
+msgid "editor.issues.numberRequired"
+msgstr "Nummer måste anges och det måste vara ett positivt numeriskt värde."
+
+msgid "editor.issues.yearRequired"
+msgstr "År måste anges och det måste vara ett positivt numeriskt värde."
+
+msgid "editor.issues.titleRequired"
+msgstr "Titel för numret måste anges."
+
+msgid "editor.issues.issueIdentificationRequired"
+msgstr "Identifiering av numret krävs. Vänligen välj minst en av numrets olika alternativ för identifiering."
+
+msgid "editor.issues.issueIdentification"
+msgstr "Identifikator för nummer"
+
+msgid "editor.issues.publicIssueIdentifier"
+msgstr "Publik nummeridentifikator"
+
+msgid "editor.issues.description"
+msgstr "Beskrivning"
+
+msgid "editor.issues.accessStatus"
+msgstr "Tillgänglighetsstatus"
+
+msgid "editor.issues.accessDate"
+msgstr "Datum för open access"
+
+msgid "editor.issues.enableOpenAccessDate"
+msgstr "Aktivera fördröjd open access"
+
+msgid "editor.issues.coverPage"
+msgstr "Framsida"
+
+msgid "editor.issues.coverPageInstructions"
+msgstr "(Tillåtna format: .gif, .jpg, eller .png)"
+
+msgid "editor.issues.uploaded"
+msgstr "Uppladdad"
+
+msgid "editor.issues.remove"
+msgstr "Ta bort"
+
+msgid "editor.issues.proofed"
+msgstr "Korrekturläst"
+
+msgid "editor.issues.removeCoverPage"
+msgstr "Ta bort omslaget?"
+
+msgid "editor.issues.removeCoverImageOnDifferentContextNowAllowed"
+msgstr "Framsidan som du önskar ta bort matchar en framsida för ett tidskriftsnummer hos en annan tidskrift. Var vänlig kontrollera så att du är på rätt tidskrift och att du använder rätt ID för tidskriftsnumret och försök sedan igen."
+
+msgid "editor.issues.removeCoverImageFileNameMismatch"
+msgstr "Omslagsbilden du försökte ta bort matchade inte omslagsbilden för det här numret. Ladda om sidan och försök igen."
+
+msgid "editor.issues.removeCoverImageFileNotFound"
+msgstr "Omslagsbilden du försökte ta bort kunde inte hittas. Möjligen har den redan blivit borttagen. Prova att ladda om sidan."
+
+msgid "editor.issues.invalidCoverImageFormat"
+msgstr "Ogiltigt format för omslaget. Giltiga format är: .gif, .jpg, eller .png."
+
+msgid "editor.issues.styleFile"
+msgstr "Stilmall"
+
+msgid "editor.issues.invalidStyleFormat"
+msgstr "Ogiltigt format på stilmall. Kontrollera att filen är giltig CSS. (Observera att stilmallar med inledande kommentarer kan betraktas som ogiltiga.)"
+
+msgid "editor.issues.removeStyleFile"
+msgstr "Ta bort stilmall?"
+
+msgid "editor.issues.coverPageCaption"
+msgstr "Omslagstext"
+
+msgid "editor.issues.showCoverPage"
+msgstr "Skapa ett omslag för det här numret med följande element."
+
+msgid "editor.issues.coverPageDisplay"
+msgstr "Visa"
+
+msgid "editor.issues.openAccess"
+msgstr "Öppen tillgång"
+
+msgid "editor.issues.subscription"
+msgstr "Prenumeration"
+
+msgid "editor.issues.identification"
+msgstr "Identifikation"
+
+msgid "editor.issues.access"
+msgstr "Tillgänglighet"
+
+msgid "editor.issues.cover"
+msgstr "Omslag"
+
+msgid "editor.issues.confirmIssueDelete"
+msgstr "Alla artiklar kommer att skickas tillbaka till redaktionskön och alla uppladdade filer kommer att raderas. Är du säker på att du vill ta bort det här numret?"
+
+msgid "editor.issues.resetIssueOrder"
+msgstr "Den här tidskriften använder anpassad sortering av nummer. <a href=\"{$url}\" class=\"action\">Återställ till defaultsortering</a>"
+
+msgid "editor.issues.resetSectionOrder"
+msgstr "Det här numret använder anpassad sortering av sektioner. <a href=\"{$url}\" class=\"action\">Återställ till defaultsortering</a>"
+
+msgid "editor.issues.issueData"
+msgstr "Nummerdata"
+
+msgid "editor.issues.saveChanges"
+msgstr "Vill du spara ändringarna i innehållsförteckningen?"
+
+msgid "editor.issues.default"
+msgstr "Default"
+
+msgid "editor.issues.order"
+msgstr "Ordna"
+
+msgid "editor.issues.publicId"
+msgstr "Publikt ID"
+
+msgid "editor.issues.publishIssue"
+msgstr "Publicera nummer"
+
+msgid "editor.issues.unpublishIssue"
+msgstr "Avpublicera nummer"
+
+msgid "editor.issues.previewIssue"
+msgstr "Förhandsgranska nummer"
+
+msgid "editor.issues.preview"
+msgstr "Förhandsgranskning"
+
+msgid "editor.issues.confirmPublish"
+msgstr "Är du säker på att du vill publicera det nya numret?"
+
+msgid "editor.issues.confirmUnpublish"
+msgstr "Är du säker på att du vill avpublicera det här publicerade numret?"
+
+msgid "editor.issues.confirmSetCurrentIssue"
+msgstr "Är du säker på att du vill sätta det här numret som senaste?"
+
+msgid "editor.issues.publicArticleIdExists"
+msgstr "Kan inte spara publikt ID för artikeln:"
+
+msgid "editor.issues.noLiveIssues"
+msgstr "Inga aktiva nummer"
+
+msgid "editor.issues.open"
+msgstr "Öppen"
+
+msgid "editor.issues.pages"
+msgstr "Sidor"
+
+msgid "editor.issues.galleys"
+msgstr "Numrets publiceringsversioner"
+
+msgid "editor.issues.galley"
+msgstr "Numrets publiceringsversion"
+
+msgid "editor.issues.viewingGalley"
+msgstr "Visar numrets publiceringsversion"
+
+msgid "editor.issues.issueGalleysDescription"
+msgstr "Publicera publiceringsversioner med hela numrets innehåll."
+
+msgid "editor.issues.noneIssueGalleys"
+msgstr "Inga publiceringsversioner för nummer har publicerats."
+
+msgid "editor.issues.galleyLabelRequired"
+msgstr "Namn på numrets publiceringsversion krävs."
+
+msgid "editor.issues.galleyLocaleRequired"
+msgstr "Angivelse om språk/region för numrets publiceringsversion krävs."
+
+msgid "editor.issues.galleyPublicIdentificationExists"
+msgstr "Identifikator för numrets publiceringsversion finns redan."
+
+msgid "editor.issues.backToIssueGalleys"
+msgstr "Tillbaka till numrets publiceringsversioner"
+
+msgid "editor.issues.confirmDeleteGalley"
+msgstr "Är du säker på att du vill ta bort den här publiceringsversionen för nummer?"
+
+msgid "editor.issues.identifiers"
+msgstr "Identifikatorer"
+
+msgid "editor.navigation.futureIssues"
+msgstr "Kommande nummer"
+
+msgid "grid.action.addGalley"
+msgstr "Lägg till publiceringsversion"
+
+msgid "grid.action.publish"
+msgstr "Publicera nummer"
+
+msgid "grid.action.addIssue"
+msgstr "Skapa nummer"
+
+msgid "grid.action.viewIssue"
+msgstr "Visa"
+
+msgid "grid.action.previewIssue"
+msgstr "Förhandsgranska"
+
+msgid "grid.action.addIssueGalley"
+msgstr "Skapa publiceringsversion för nummer"
+
+msgid "grid.action.setCurrentIssue"
+msgstr "Sätt som senaste nummer"
+
+msgid "editor.navigation.issueArchive"
+msgstr "Publicerade nummer"
+
+msgid "editor.article.designateReviewVersion"
+msgstr "Registrera originalfilen som Granskningsversion"
+
+msgid "editor.article.decision"
+msgstr "Beslut"
+
+msgid "editor.submissions.showBy"
+msgstr "Sortera efter"
+
+msgid "editor.submissions.submitMMDD"
+msgstr "Skicka in MM-DD"
+
+msgid "editor.submissions.activeAssignments"
+msgstr "Aktiva uppdrag"
+
+msgid "editor.submissions.invite"
+msgstr "Bjud in"
+
+msgid "editor.submissions.accept"
+msgstr "Acceptera"
+
+msgid "editor.submissions.noSubmissions"
+msgstr "Inga bidrag"
+
+msgid "editor.submissions.lastAssigned"
+msgstr "Senaste"
+
+msgid "editor.submissions.averageTime"
+msgstr "Veckor"
+
+msgid "editor.submissions.lastCompleted"
+msgstr "Senast utfört"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Tilldelad till redaktör"
+
+msgid "issues.submissions.issueIds"
+msgstr "Tilldelad till nummer"
+
+msgid "editor.submissions.inSection"
+msgstr "I sektion"
+
+msgid "editor.article.showPublicationVersion"
+msgstr "Visa publikationen som är planerad för publicering"
+
+msgid "editor.article.publishVersion"
+msgstr "Publiceringsversion"
+
+msgid "editor.article.viewMetadata"
+msgstr "Visa versionens metadata"
+
+msgid "editor.article.editMetadata"
+msgstr "Redigera versionens metadata"
+
+msgid "editor.article.scheduleForPublication"
+msgstr "Ska publiceras i"
+
+msgid "editor.article.scheduleForPublication.toBeAssigned"
+msgstr "Återstår att planera"
+
+msgid "editor.article.payment.publicationFeeNotPaid"
+msgstr "Publiceringsavgiften ej betald. För att planlägga för publicering, meddela författaren att betala eller avsäga sig avgiften."
+
+msgid "editor.article.payment.requestPayment"
+msgstr "Begär betalning"
+
+msgid "editor.article.removeCoverImageFileNotFound"
+msgstr "Omslagsbilden du försökte ta bort kunde inte hittas. Möjligen har den redan blivit borttagen. Ladda om sidan och försök igen."
+
+msgid "grid.action.removeArticle"
+msgstr "Ta bort artikel från nummer"
+
+msgid "editor.article.remove"
+msgstr "Ta bort"
+
+msgid "editor.article.remove.confirm"
+msgstr "Är du säker på att du vill ta bort den här artikeln från numret? Artikeln kommer bli tillgänglig för planläggning i annat nummer."
+
+msgid "editor.issues.invalidAccessDate"
+msgstr "Tillgänglighetsdatum är ogiltigt."
+
+msgid "editor.issues.editIssueGalley"
+msgstr "Redigera numrets publiceringsversion"
+
+msgid "editor.submission.production.productionReadyFilesDescription"
+msgstr "Layoutredaktören förbereder dessa filer för respektive publiceringsversion och laddar sedan upp lämpliga <span class=\"pkp_help_title\">Korrektur</span> för korrekturläsning."
+
+msgid "editor.submission.selectGalleyFiles"
+msgstr "Välj filer för publiceringsversion"
+
+msgid "editor.submission.editorial.finalDraftDescription"
+msgstr "Slutgiltiga utkastfiler i den här listan görs om till manusredigerade versioner av en manusredaktör och laddas upp nedan under <span class=\"pkp_help_title\">Manusredigering</span>."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Alla filer som redan laddats upp i något av processens steg kan läggas till i listan för Korrekturläsning genom att kryssa i rutan \"Inkludera\" nedan och klicka på Sök: alla tillgängliga filer listas och kan väljas för inkludering."
+
+msgid "editor.publicIdentificationExistsForTheSameType"
+msgstr "Den publika identifikatorn '{$publicIdentifier}' existerar redan för ett annat objekt av samma typ. already exists for another object of the same type. Vänligen välj unika identifikatorer inom tidskriften."
+
+msgid "editor.article.coverImage"
+msgstr "Omslagsbild"
+
+msgid "editor.issues.datePublished.notPublished.description"
+msgstr "Om fältet lämnas tomt kommer datumet att tilldelas automatiskt när numret publiceras."
+
+msgid "editor.issues.datePublished.invalid"
+msgstr "Felaktigt datumformat. Formatet måste vara ÅÅÅÅ-MM-DD."
+
+msgid "editor.issues.datePublished.requiredWhenPublished"
+msgstr "Publiceringsdatum måste vara ifyllt i samband med att datumet publiceras."
+
+msgid "editor.issues.issuePublished"
+msgstr "Ett nummer har publicerats."

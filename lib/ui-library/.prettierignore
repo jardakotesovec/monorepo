@@ -1,0 +1,3 @@
+package.json
+src/components/BodyTextEditor/csl/locales
+src/components/BodyTextEditor/mocks/*.json

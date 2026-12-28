@@ -1,0 +1,199 @@
+import {Meta} from '@storybook/addon-docs/blocks';
+
+<Meta title="Guide/Plugins" />
+
+# Introduction
+
+Plugins change the editorial interface with Vue components and functions of their own. How a plugin is made, built and switched on is in `docs/refactor/plugins.md` of the application, with all that `pkp.registry` and `pkp.modules` offer. This page is about the part in the browser.
+
+The script of a plugin is `resources/js/editorial.js` in its directory. It runs before the interface starts.
+
+## Creating a component
+
+When creating new Vue.js components, it's best to follow the latest Vue.js practices, using [Single File Components](https://vuejs.org/guide/introduction.html#single-file-components) with [Composition API](https://vuejs.org/guide/introduction.html#composition-api). That makes it easier to follow our latest examples.
+
+It's recommended to prefix your components to avoid any naming conflicts.
+
+## Using ui-library component and composables
+
+The components of the library are known in templates with the prefix `Pkp`, and the composables are in `pkp.modules`.
+
+```html
+<template>
+	<div>
+		<PkpButton @click="openExampleDialog">
+			{{ t("plugins.generic.backendUiExample.openDialog") }}
+		</PkpButton>
+	</div>
+</template>
+```
+
+```js
+const {useLocalize} = pkp.modules.useLocalize;
+```
+
+## Registering component
+
+```js
+import FundingCell from './FundingCell.vue';
+
+pkp.registry.registerComponent('FundingCell', FundingCell);
+```
+
+## Adding component to the editorial interface
+
+More details about available hooks for individual pages/managers are covered in individual documentation ([Dashboard](../?path=/docs/pages-dashboard--docs), [Workflow](../?path=/docs/pages-workflow--docs), [FileManager](../?path=/story/managers-filemanager--default), [ReviewerManager](../?path=/docs/managers-reviewermanager--docs), [ParticipantManager](../?path=/story/managers-participantmanager--default), [GalleyManager](../?path=/story/managers-galleymanager--default)).
+
+Pinia stores are used as an underlying tool for extensibility. JS Hooks can be leveraged using `store.extender`.
+
+Example
+
+```js
+pkp.registry.storeExtend('fileManager_SUBMISSION_FILES', (piniaContext) => {
+	const fileStore = piniaContext.store;
+
+	// Function to extend
+	fileStore.extender.extendFn('getColumns', (columns, args) => {
+		// adding new column last to the end
+		console.log('extending getColumn');
+		const newColumns = [...columns];
+
+		const {useLocalize} = pkp.modules.useLocalize;
+		const {t} = useLocalize();
+
+		// to get prop passed to FileManager
+		console.log('submission:');
+		console.log(fileStore.props.submission);
+
+		// to get anything thats not available in args/props, but its available on store.
+		console.log('files:');
+		console.log(fileStore.files);
+
+		newColumns.splice(newColumns.length - 1, 0, {
+			// header label of new column
+			header: t('plugins.generic.backendUiExample.ithenticate'),
+			// component responsible for rendering that table cell
+			component: 'BuiFileManagerCellIthenticate',
+			props: {},
+		});
+
+		return newColumns;
+	});
+});
+```
+
+When the given store is present on the screen, it's also possible to get a list of available functions in the browser dev console with:
+
+```js
+pkp.registry.getPiniaStore('dashboard').extender.listExtendableFns();
+```
+
+## Interacting with Pinia stores
+
+### Getting data / triggering actions
+
+A good approach to explore the options is to use [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=en&pli=1) extension, which also indicates which Pinia stores are on the page and some details about what data they provide.
+
+When interacting with the Pinia store, you can retrieve it by name and get the data or trigger actions if needed.
+
+```js
+const dashboardStore = pkp.registry.getPiniaStore('dashboard');
+console.log(dashboardStore.items);
+```
+
+### Extending the store
+
+In addition to extending configuration functions, it's also possible to add new logic to the existing store. It's executed when the store is created.
+
+```js
+pkp.registry.storeExtend('fileManager_SUBMISSION_FILES', (piniaContext) => {
+	const store = piniaContext.store;
+	// Add custom logic here
+});
+```
+
+`pkp.registry.storeExtend` is shorthand for the [Pinia plugin API](https://pinia.vuejs.org/core-concepts/plugins.html):
+
+```js
+pkp.registry.getPiniaInstance().use((context) => {
+	if (context.store.$id === 'fileManager_SUBMISSION_FILES') {
+		// Add custom logic here
+	}
+});
+```
+
+For example, if some additional data are needed, it's possible to fetch them and attach them to the store, so they're available within the given manager/page. The same [Composition API](../?path=/docs/guide-vue-composition-api--docs) syntax is used.
+
+```js
+// File manager extensions
+pkp.registry.storeExtend('fileManager_SUBMISSION_FILES', (piniaContext) => {
+	const {useUrl} = pkp.modules.useUrl;
+	const {useFetch} = pkp.modules.useFetch;
+
+	const fileStore = piniaContext.store;
+
+	// build query params reactively based on current files
+	const ithenticateQueryParams = computed(() => {
+		const fileIds = fileStore?.files?.map((file) => file.id) || [];
+
+		return {fileIds};
+	});
+
+	const {apiUrl} = useUrl(`submissions/ithenticate`);
+
+	const {fetch: fetchIthenticateStatus, data: ithenticateStatus} = useFetch(
+		apiUrl,
+		{
+			query: ithenticateQueryParams,
+		},
+	);
+
+	// fetch the ithenticate status when the fileIds changes
+	watch(ithenticateQueryParams, (newQueryParams) => {
+		if (newQueryParams?.fileIds?.length) {
+			fetchIthenticateStatus();
+		}
+	});
+
+	// attach the state to the store, so its possible to retrieve it for example in the components that are injected via JS Hooks
+	fileStore.ithenticateStatus = ithenticateStatus;
+});
+```
+
+### Advanced use cases
+
+Pinia stores have their own [plugins API](https://pinia.vuejs.org/core-concepts/plugins.html). Therefore, as a plugin developer, you can leverage that. It should be used with caution, as any attempts to override store internals will likely lead to a fragile solution. But it provides some additional options for use cases which we have not considered.
+
+To be able to leverage the Pinia plugin API, it's possible to access Pinia instance with
+
+```js
+pkp.registry.getPiniaInstance();
+```
+
+## Translations
+
+`t('plugins.funding.report')` finds the messages of the plugin, and those of the application that its scripts use.
+
+## Styling
+
+The library uses [Tailwind](../?path=/docs/guide-style-introduction--docs). To avoid any conflicts or complicated setups, we advise plugins to use simple scoped styling. To tap into our color palette and typography - these are available via [CSS variables](../?path=/docs/guide-style-css-variables--docs).
+
+Example:
+
+```html
+<style scoped>
+	h3 {
+		margin-top: var(--spacing-8);
+	}
+	.custom-styling {
+		margin-top: var(--spacing-8);
+		height: var(--spacing-12);
+		background-color: var(--color-stage-in-review);
+	}
+
+	.custom-text-styling-heading {
+		font: var(--font-3xl-bold);
+		color: var(--text-color-heading);
+	}
+</style>
+```

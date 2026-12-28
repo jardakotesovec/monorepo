@@ -1,0 +1,1029 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sr_RS@cyrillic\n"
+"Language-Team: \n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2019-11-19T10:50:03+00:00\n"
+"POT-Creation-Date: 2019-11-19T10:50:03+00:00\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+
+msgid "editor.submissionArchive.confirmDelete"
+msgstr "Да ли желите да трајно обришете предаје?"
+
+msgid "editor.activityLog"
+msgstr ""
+
+msgid "editor.submissionLibrary"
+msgstr "Библиотека предаја"
+
+msgid "editor.submission.workflowDecision.submission"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.submission.declined"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.submission.accepted"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.submission.published"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.submission.reviewRound"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.submission.production"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.submission.underReview"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.changeDecision"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.disallowedDecision"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.invalidEditor"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.invalidRecipients"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.invalidReviewRound"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.invalidReviewRoundStage"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.invalidReviewRoundSubmission"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.invalidStage"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.noUnassignedDecisions"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.requiredReviewRound"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.requiredDecidingEditor"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.submissionInvalid"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.typeInvalid"
+msgstr ""
+
+msgid "editor.review.notInitiated"
+msgstr "Процес рецензирања још није започет."
+
+msgid "editor.submission.copyediting.personalMessageToUser"
+msgstr "Порука за корисника"
+
+msgid "editor.submission.externalReviewDescription"
+msgstr "Изаберите фајлове како би их послали у фазу рецензирања."
+
+msgid "editor.submission.fileAuditor.form.fileRequired"
+msgstr "Морате изабрати најмање један фајл да бисте му доделили корисника."
+
+msgid "editor.submission.fileAuditor.form.messageRequired"
+msgstr "Морате укључити приватну поруку."
+
+msgid "editor.submission.fileAuditor.skipEmail"
+msgstr "Не шаљите имејл ревизору"
+
+msgid "editor.submission.fileAuditor.form.userRequired"
+msgstr "Морате одабрати корисник за доделу."
+
+msgid "editor.submission.uploadSelectFiles"
+msgstr "Додај/одабери фајлове"
+
+msgid "editor.submission.selectFiles"
+msgstr "Одабери фајлове"
+
+msgid "editor.submission.revisions"
+msgstr "Ревизије"
+
+msgid "editor.submission.review.reviewersDescription"
+msgstr "Користите <em>+Додај рецензентa</em> да би позвали читаоце да рецензирају предате фајлове. Икона напомене указује да је рецензија предата и која је након тога означена као <em>Примљено</em> након што је консултована. Када рецензија касни, иконица црвене коверте се појављује како би подсетила рецензенте ."
+
+msgid "editor.submission.addReviewer"
+msgstr "Додај рецензента"
+
+msgid "editor.submission.findAndSelectReviewer"
+msgstr "Пронађи рецензента"
+
+msgid "editor.submission.findAndSelectUser"
+msgstr "Пронађи корисника"
+
+msgid "editor.submission.fileList.includeAllStages"
+msgstr "Покажи фајлове из свих доступних фаза тока рада."
+
+msgid "editor.submission.review.currentFiles"
+msgstr "Тренутни фајлови рецензије за круг {$round}"
+
+msgid "editor.submission.backToSearch"
+msgstr "Повратак на претрагу"
+
+msgid "editor.review.createReviewer"
+msgstr "Направи новог рецензента"
+
+msgid "editor.review.enrollReviewer.short"
+msgstr "Укључи постојећег корисника"
+
+msgid "editor.review.unassignReviewer"
+msgstr "Откажи рецензента"
+
+msgid "editor.review.cancelReviewer"
+msgstr ""
+
+msgid "editor.review.reinstateReviewer"
+msgstr ""
+
+msgid "editor.review.resendRequestReviewer"
+msgstr ""
+
+msgid "editor.submissionReview.reviewType"
+msgstr "Тип рецензије"
+
+msgid "editor.submissionReview.sendEmail"
+msgstr ""
+
+msgid "editor.submissionReview.sendEmail.editors"
+msgstr ""
+
+msgid "editor.submissionReview.skipEmail"
+msgstr "Не шаљи имејл аутору"
+
+msgid "editor.submissionReview.open"
+msgstr "Отворена"
+
+#, fuzzy
+msgid "editor.submissionReview.anonymous"
+msgstr "Слепа"
+
+#, fuzzy
+msgid "editor.submissionReview.doubleAnonymous"
+msgstr "Двострука слепа"
+
+msgid "editor.submissionReview.restrictFiles"
+msgstr "Фајлови за рецензирање"
+
+msgid "editor.submissionReview.restrictFiles.hide"
+msgstr "Затвори селекцију фајлова"
+
+msgid "editor.submissionReview.editReview"
+msgstr "Уреди рецензију"
+
+msgid "editor.review.anonymousReviewer"
+msgstr ""
+
+msgid "editor.review.personalMessageToReviewer"
+msgstr "Порука која ће бити послата рецензенту"
+
+msgid "editor.review.importantDates"
+msgstr "Важни датуми"
+
+msgid "editor.review.uploadRevision"
+msgstr "Додај ревизију"
+
+msgid "editor.review.newReviewRound"
+msgstr ""
+
+msgid "editor.review.NotifyAuthorRevisions"
+msgstr "Захтевај ревизију од аутора."
+
+msgid "editor.review.NotifyAuthorResubmit"
+msgstr "Захтевај ревизију од аутора која ће бити тема наредних рецензирања."
+
+msgid "editor.review.NotifyAuthorRevisions.recommendation"
+msgstr ""
+
+msgid "editor.review.NotifyAuthorResubmit.recommendation"
+msgstr ""
+
+msgid "editor.review.dateAccepted"
+msgstr "Размотри датуме прихватања"
+
+msgid "editor.review.reviewsAdded"
+msgstr ""
+
+msgid "editor.review.noReviews"
+msgstr "Нема стручних рецензија за увоз"
+
+msgid "editor.review.reminder"
+msgstr "Подсетник за рецензенте"
+
+msgid "editor.review.thankReviewer"
+msgstr "Захвали рецензентима"
+
+msgid "editor.review.reminderError"
+msgstr "Грешка у слању подсетника за рецензенте"
+
+msgid "editor.review.thankReviewerError"
+msgstr "Грешка у слању захвалнице рецензентима"
+
+msgid "editor.review.skipEmail"
+msgstr "Не шаљи имејл рецензенту."
+
+msgid "editor.review.sendReminder"
+msgstr "Пошаљи подсетник"
+
+msgid "editor.review.readReview"
+msgstr "Прочитај рецензију"
+
+msgid "editor.review.readNewReview"
+msgstr "Прочитај нове рецензије"
+
+msgid "editor.review.responseDue"
+msgstr "Одговорити до датума: {$date}"
+
+msgid "editor.review.requestSent"
+msgstr "Захтев послат"
+
+msgid "editor.review.requestAccepted"
+msgstr "Захтев прихваћен"
+
+msgid "editor.review.requestDeclined"
+msgstr ""
+
+msgid "editor.review.requestCancelled"
+msgstr ""
+
+msgid "editor.review.requestDeclined.tooltip"
+msgstr ""
+
+msgid "editor.review.requestCancelled.tooltip"
+msgstr ""
+
+msgid "editor.review.revertDecision"
+msgstr "Обрни одлуку"
+
+msgid "editor.review.reviewDue"
+msgstr "Рок за предају рецензије: {$date}"
+
+msgid "editor.review.reviewDueDate"
+msgstr "Рок за предају рецензије"
+
+msgid "editor.review.reviewCompleted"
+msgstr "Рецензија завршена"
+
+msgid "editor.review.reviewConfirmed"
+msgstr "Рецензија потврђена"
+
+msgid "editor.review.reviewSubmitted"
+msgstr "Рецензија предата"
+
+msgid "editor.review.reviewerThanked"
+msgstr ""
+
+msgid "editor.review.ReviewerResendRequest"
+msgstr ""
+
+msgid "editor.review.reviewerComments"
+msgstr "Коментари рецензената"
+
+msgid "editor.review.rateReviewer"
+msgstr "Рангирање рецензента"
+
+msgid "editor.review.rateReviewer.description"
+msgstr ""
+
+msgid "editor.review.reviewerRating.none"
+msgstr ""
+
+msgid "editor.review.mustSelect"
+msgstr "Морате одабрати рецензента"
+
+msgid "editor.review.errorAddingReviewer"
+msgstr "Дошло је до грешке приликом додавања рецензента, покушајте поново."
+
+msgid "editor.review.errorDeletingReviewer"
+msgstr "Дошло је до грешке приликом брисања рецензента, покушајте поново."
+
+msgid "editor.review.errorReinstatingReviewer"
+msgstr ""
+
+msgid "editor.review.errorResendingReviewerRequest"
+msgstr ""
+
+msgid "editor.review.userGroupSelect"
+msgstr "Укључи корисника у ову групу рецензената"
+
+msgid "editor.review.unconsiderReviewText"
+msgstr "Да ли желите да означите ову рецензију као неуважену? Историја рецензирања ће бити сачувана."
+
+msgid "editor.review.unconsiderReview"
+msgstr "Означи рецензију као неуважену"
+
+#, fuzzy
+msgid "editor.review.readConfirmation"
+msgstr "Када сте прочитали ову рецензију притисните \"Потврди\" како би назначили да процес рецензирања може да настави. Уколико је рецензент послао рецензију негде другде можете је доставити овде и након тога притиснути \"Потврди\" за наставак."
+
+msgid "editor.discussion.errorAnonymousParticipants"
+msgstr ""
+
+msgid "editor.discussion.errorNotStageParticipant"
+msgstr ""
+
+msgid "editor.submission.schedulePublication"
+msgstr "Додели за објављивање"
+
+msgid "editor.submission.selectCopyedingFiles"
+msgstr "Коректорски фајлови"
+
+msgid "editor.submission.selectReviewer"
+msgstr "Одабери рецензента"
+
+msgid "editor.submission.taskDueDate"
+msgstr "Задатак до датума"
+
+msgid "editor.submission.taskSchedule"
+msgstr "Предвиђени задаци"
+
+msgid "editor.review.enrollReviewer"
+msgstr "Укључи постојећег корисника као рецензента"
+
+msgid "editor.submission.noAuditRequested"
+msgstr "Нема захтева за ревизију овог фајла"
+
+msgid "editor.submission.personalMessageToUser"
+msgstr "Имејл који ће бити послат кориснику"
+
+msgid "editor.submission.proof.reminder"
+msgstr "Подсетник за пруф"
+
+msgid "editor.submission.editorial.approveCopyeditDescription"
+msgstr "Фајл коректуре мора бити одобрен пре но што може бити послат у фазу продукције. Да ли желите да одобрите овај фајл?"
+
+msgid "editor.submission.editorial.disapproveCopyeditDescription"
+msgstr "Не одобравање овог коректорског фајла учиниће га недоступним за слање у фазу продукције. Да ли желите да га не одобрите?"
+
+msgid "editor.submission.addAuditor"
+msgstr "Додели ревизора"
+
+msgid "editor.submission.copyedit.manageCopyeditFilesDescription"
+msgstr "Сви фајлови који су већ додатиу било коју фазу предаје могу да се додају у листу фајлова за коректуру означавањем \"Укључи\" ознаке испод и \"Претрагом:\" сви расположиви фајлови ће бити излистани и доступни за избор. Додатни фајлови који још нису достављени могу се додату опцијом \"Достави фајл\"."
+
+msgid "editor.review"
+msgstr "Рецензирај"
+
+msgid "editor.review.reviewDetails"
+msgstr "Детаљи рецензирања"
+
+msgid "editor.review.noReviewFilesUploaded"
+msgstr "Нема достављених фајлова"
+
+msgid "editor.review.noReviewFilesUploaded.details"
+msgstr "Још нисте доставили ни један фајл рецензије."
+
+msgid "editor.review.emailReviewer"
+msgstr "Пошаљи имејл рецензенту"
+
+msgid "editor.submission.production.productionReadyFiles"
+msgstr "Фајлови спремни за продукцију"
+
+msgid "editor.submission.newRound"
+msgstr "Нова рунда рецензирања"
+
+msgid "editor.submissionReview.recordDecision"
+msgstr "Забележи одлуку уредника"
+
+msgid "editor.submissionReview.recordRecommendation"
+msgstr ""
+
+msgid "editor.submissionReview.recordRecommendation.notifyEditors"
+msgstr ""
+
+msgid "editor.submissionReview.recordRecommendation.skipEmail"
+msgstr ""
+
+msgid "editor.submissionReview.recordRecommendation.createDiscussion"
+msgstr ""
+
+msgid "editor.submissionReview.recordRecommendation.skipDiscussion"
+msgstr ""
+
+msgid "editor.submission.newRoundDescription"
+msgstr "На путу сте да направите нови круг рецензирања за ову предају. Фајлови који нису коришћени у претходним круговима су излистани ниже."
+
+msgid "editor.submission.createNewRound"
+msgstr "Направи нови круг рецензирања"
+
+msgid "editor.article.reviewForms"
+msgstr "Обрасци рецензије"
+
+msgid "editor.article.selectReviewForm"
+msgstr "Одабери образац рецензије"
+
+msgid "editor.submission.noReviewerFilesSelected"
+msgstr "Нема одабраних фајлова"
+
+msgid "editor.submission.noReviewerFilesSelected.details"
+msgstr "Нисте одабрали ни један фајл који би рецензент погледао."
+
+msgid "submission.queries.subjectRequired"
+msgstr "Тема дискусије је неопходан."
+
+msgid "submission.queries.messageRequired"
+msgstr "Порука дискусије је неопходна."
+
+msgid "submission.queries.attachedFiles"
+msgstr "Додати фајлови"
+
+msgid "grid.action.editQuery"
+msgstr "Измени дискусију"
+
+msgid "editor.submission.query.manageQueryNoteFilesDescription"
+msgstr "Фајлови могу бити додати уз дискусију из листе ниже."
+
+msgid "editor.submission.selectedReviewer"
+msgstr "Одабрани рецензент"
+
+msgid "editor.submission.proofreading.approveProof"
+msgstr "Одобри пруф"
+
+msgid "editor.submission.proofreading.revokeProofApproval"
+msgstr "Укини одобрење пруфа"
+
+msgid "editor.submission.proofreading.confirmCompletion"
+msgstr "Одобрите овај пруф како бу назначили да је коректура комплетна и да је фајл спреман за објављивање."
+
+msgid "editor.submission.proofreading.confirmRemoveCompletion"
+msgstr "Укините одобрење за овај пруф како би назначили да коректура није више комплетна и да фајл није спреман за објављивање."
+
+msgid "editor.submission.revertDeclineDescription"
+msgstr ""
+
+msgid "editor.publicIdentificationNumericNotAllowed"
+msgstr "Јавни идентификатор '{$publicIdentifier}' не сме бити број."
+
+msgid "editor.publicIdentificationPatternNotAllowed"
+msgstr "Шема {$pattern} није дозвољена за јавни идентификатор."
+
+msgid "reviewer.list.filterRating"
+msgstr ""
+
+msgid "reviewer.list.activeReviews"
+msgstr ""
+
+msgid "reviewer.list.activeReviewsDescription"
+msgstr ""
+
+msgid "reviewer.list.assignedToLastRound"
+msgstr ""
+
+msgid "reviewer.list.completedReviews"
+msgstr ""
+
+msgid "reviewer.list.declinedReviews"
+msgstr ""
+
+msgid "reviewer.list.cancelledReviews"
+msgstr ""
+
+msgid "reviewer.list.reviewerRating"
+msgstr ""
+
+msgid "reviewer.list.daysSinceLastAssignment"
+msgstr ""
+
+msgid "reviewer.list.daySinceLastAssignment"
+msgstr ""
+
+msgid "reviewer.list.daysSinceLastAssignmentDescription"
+msgstr ""
+
+msgid "reviewer.list.averageCompletion"
+msgstr ""
+
+msgid "reviewer.list.neverAssigned"
+msgstr ""
+
+msgid "reviewer.list.reassign"
+msgstr ""
+
+msgid "reviewer.list.reassign.withName"
+msgstr ""
+
+msgid "reviewer.list.currentlyAssigned"
+msgstr ""
+
+msgid "reviewer.list.warnOnAssign"
+msgstr ""
+
+msgid "reviewer.list.warnOnAssignUnlock"
+msgstr ""
+
+msgid "reviewer.list.reviewInterests"
+msgstr ""
+
+msgid "reviewer.list.biography"
+msgstr ""
+
+msgid "reviewer.list.empty"
+msgstr ""
+
+msgid "reviewer.list.showOnlyReviewersFromPreviousRound"
+msgstr ""
+
+msgid "editor.decision.cancelDecision"
+msgstr ""
+
+msgid "editor.decision.cancelDecision.confirmation"
+msgstr ""
+
+msgid "editor.decision.completeSteps"
+msgstr ""
+
+msgid "editor.decision.dontSkipEmail"
+msgstr ""
+
+msgid "editor.decision.emailSkipped"
+msgstr ""
+
+msgid "editor.decision.recordDecision"
+msgstr ""
+
+msgid "editor.decision.skipEmail"
+msgstr ""
+
+msgid "editor.decision.stepError"
+msgstr ""
+
+msgid "editor.article.confirmChangeReviewForm"
+msgstr "Упозорење: Мењање обрасца рецензије утицаће на све одговоре које су дали рецензенти користећи овај образац. Да ли желите да наставите?"
+
+msgid "editor.issues.issuePublished"
+msgstr "Издање је објављено."
+
+#~ msgid "editor.review.NotifyAuthorAccept"
+#~ msgstr "Обавести аутора да је његов рад прихваћени."
+
+#~ msgid "editor.review.NotifyAuthorDecline"
+#~ msgstr "Обавести аутора да његов рад није прихваћени."
+
+#~ msgid "editor.review.NotifyAuthorExternal"
+#~ msgstr "Обавести аутора о одлуци да се покрене рецензирање спољашњих рецензената."
+
+#~ msgid "editor.review.personalMessageToAuthor"
+#~ msgstr "Имејл порука која ће бити послата аутору"
+
+#~ msgid "editor.publicIdentificationExistsForTheSameType"
+#~ msgstr "Јавни идентификатор '{$publicIdentifier}' већ постоји и додељен је другом објекту истог типа. Одаберите јединствене идентификаторе за објекте истог типа у часопису."
+
+msgid "editor.home"
+msgstr "Уредничка"
+
+msgid "editor.submissionsAndPublishing"
+msgstr "Предаје и објављивања"
+
+msgid "editor.submissionQueue"
+msgstr "Листа предаја"
+
+msgid "editor.submissionArchive"
+msgstr "Архива предаја"
+
+msgid "editor.publishing"
+msgstr "Објављивање"
+
+msgid "editor.publishedIssues"
+msgstr "Објављени бројеви"
+
+msgid "editor.allSections"
+msgstr "Све рубрике"
+
+msgid "editor.allEditors"
+msgstr "Сви уредници"
+
+msgid "editor.me"
+msgstr "Ја"
+
+msgid "editor.publicIdentificationExists"
+msgstr "Овај јавни идентификатор  '{$publicIdentifier}' већ постоји за други објект (издање, чланак, коректурна копија или допунска датотека). Одаберите јединствене идентификаторе вашег часописа."
+
+msgid "editor.submissionArchive.noSubmissions"
+msgstr "Нема предаја у архиви."
+
+msgid "editor.submissionArchive.saveChanges"
+msgstr "Сачувај измене у архивираним предајама? Предаје које су означене за брисање ће бити трајно обрисане."
+
+msgid "editor.submissionReview.confirmDecision"
+msgstr "Да ли желите да забележите ову одлуку?"
+
+msgid "editor.submissionReview.emailWillArchive"
+msgstr "Предаја ће бити архивирана након што се пошаље имејл аутору или се кликне дугме \"прескочи имејл\"."
+
+msgid "editor.submissionReview.cannotSendToCopyediting"
+msgstr "Пре слања пријаве на лектуру искористите линк \"Обавести аутора\" да бисте га обавестили о одлуци и дефинисали коју верзију рада послати."
+
+msgid "editor.notifyUsers"
+msgstr "Обавести аутора"
+
+msgid "editor.notifyUsers.allReaders"
+msgstr "Сви читаоци ({$count} корисника)"
+
+msgid "editor.notifyUsers.allAuthors"
+msgstr "Сви објављени аутори ({$count} корисника)"
+
+msgid "editor.notifyUsers.allIndividualSubscribers"
+msgstr "Сви индивидуални претплатници ({$count} корисника)"
+
+msgid "editor.notifyUsers.allInstitutionalSubscribers"
+msgstr "Сви институционални претплатници ({$count} корисника)"
+
+msgid "editor.notifyUsers.inProgress"
+msgstr "Обавештавам кориснике..."
+
+msgid "editor.usersNotified"
+msgstr "Корисници су обавештени"
+
+msgid "editor.notifyUsers.allUsers"
+msgstr "Пошаљи ову поруку свим корисницима који имају везе са овим часописом ({$count} корисника)"
+
+msgid "editor.notifyUsers.interestedUsers"
+msgstr "Пошаљи ову поруку свим корисницима који су навели да желе да примају обавештења о променама ({$count} корисника)"
+
+msgid "editor.notifyUsers.includeToc"
+msgstr "Укључи и садржај из овог броја:"
+
+msgid "editor.editorAdministration"
+msgstr "Уредничка администрација"
+
+msgid "editor.issues.createIssue"
+msgstr "Направи број часописа"
+
+msgid "editor.issues.editIssue"
+msgstr "Уређивање броја: {$issueIdentification}"
+
+msgid "editor.issues.currentIssue"
+msgstr "Најновији број"
+
+msgid "editor.issues.numArticles"
+msgstr "Ставке"
+
+msgid "editor.issues.noArticles"
+msgstr "Нема ставки које су предвиђене за овај број."
+
+msgid "editor.issues.confirmDelete"
+msgstr "Да ли сте сигурни да трајно желите да обришете овај број?"
+
+msgid "editor.issues.published"
+msgstr "Објављено"
+
+msgid "editor.issues.unpublished"
+msgstr "Необјављено"
+
+msgid "editor.issues.datePublished"
+msgstr "Датум објављивања"
+
+msgid "editor.issues.volumeRequired"
+msgstr "Свеска је обавезна и мора бити бозитиван број."
+
+msgid "editor.issues.numberRequired"
+msgstr "Број је обавезан и мора бити позитиван број."
+
+msgid "editor.issues.yearRequired"
+msgstr "Година је обавезна и мора бити позитиван број."
+
+msgid "editor.issues.titleRequired"
+msgstr "Наслов је обавезан."
+
+msgid "editor.issues.issueIdentificationRequired"
+msgstr "Идентификација броја је обавезна. Изаберите барем један идентификатор."
+
+msgid "editor.issues.issueIdentification"
+msgstr "Идентификатори броја"
+
+msgid "editor.issues.publicIssueIdentifier"
+msgstr "Јавни идентификатор"
+
+msgid "editor.issues.description"
+msgstr "Опис"
+
+msgid "editor.issues.accessStatus"
+msgstr "Статус приступа"
+
+msgid "editor.issues.accessDate"
+msgstr "Датум отвореног приступа"
+
+msgid "editor.issues.enableOpenAccessDate"
+msgstr "Омогући одложени отворени приступ"
+
+msgid "editor.issues.coverPage"
+msgstr "Слика насловнице"
+
+msgid "editor.issues.coverPageInstructions"
+msgstr "(Подржани формати: .gif, .jpg, или .png )"
+
+msgid "editor.issues.uploaded"
+msgstr "Додато"
+
+msgid "editor.issues.remove"
+msgstr "Уклони"
+
+msgid "editor.issues.proofed"
+msgstr "Одобрено"
+
+msgid "editor.issues.removeCoverPage"
+msgstr "Уклони насловницу?"
+
+msgid "editor.issues.removeCoverImageOnDifferentContextNowAllowed"
+msgstr ""
+
+msgid "editor.issues.removeCoverImageFileNameMismatch"
+msgstr "Слика насловне стране коју сте хтели да обришете се не слаже са насловном страном овог броја. Поново учитајте страну и покушајте поново."
+
+msgid "editor.issues.removeCoverImageFileNotFound"
+msgstr "Слика нсловне стране коју сте хтели да обришете се не може пронаћи. Можда је већ обрисана. Покушајте да поново учитате страну."
+
+msgid "editor.issues.invalidCoverImageFormat"
+msgstr "Неисправна врста фајла слике. Дозвољени формати су .gif, .jpg и .png."
+
+msgid "editor.issues.styleFile"
+msgstr "Stраница стила"
+
+msgid "editor.issues.invalidStyleFormat"
+msgstr "Неисправан stylesheet формат. Фајл мора бити исправан CSS. (Имајте на уму да фајлови са коментарим на почетку могу бити одбијени.)"
+
+msgid "editor.issues.removeStyleFile"
+msgstr "Уклони stраницу стила?"
+
+msgid "editor.issues.coverPageCaption"
+msgstr "Наслов насловнице"
+
+msgid "editor.issues.showCoverPage"
+msgstr "Направите насловницу за овај број са следећим елементима."
+
+msgid "editor.issues.coverPageDisplay"
+msgstr "Прикажи"
+
+msgid "editor.issues.openAccess"
+msgstr "Отворен приступ"
+
+msgid "editor.issues.subscription"
+msgstr "Претплате"
+
+msgid "editor.issues.identification"
+msgstr "Идентификација"
+
+msgid "editor.issues.access"
+msgstr "Приступ"
+
+msgid "editor.issues.cover"
+msgstr "Насловница"
+
+msgid "editor.issues.confirmIssueDelete"
+msgstr "Сви чланци ће бити враћени у ред редакцију и сви додатни фајлови ће бити обрисани. Да ли сте сигурни да желите обрисати овај број?"
+
+msgid "editor.issues.resetIssueOrder"
+msgstr "Овај часопис има посебан начин бројања бројева.<a href=\"{$url}\" class=\"action\">Врати на почетно</a>"
+
+msgid "editor.issues.resetSectionOrder"
+msgstr "Овај број има посебан начин поретка секција/рубрика.<a href=\"{$url}\" class=\"action\">Врати на почетно</a>"
+
+msgid "editor.issues.issueData"
+msgstr "Подаци о броју"
+
+msgid "editor.issues.saveChanges"
+msgstr "Сачувајте измене у садржају"
+
+msgid "editor.issues.default"
+msgstr "Примарно"
+
+msgid "editor.issues.order"
+msgstr "Поредак"
+
+msgid "editor.issues.publicId"
+msgstr "Јавни ID"
+
+msgid "editor.issues.publishIssue"
+msgstr "Објави број"
+
+msgid "editor.issues.unpublishIssue"
+msgstr "Врати у необјављено"
+
+msgid "editor.issues.previewIssue"
+msgstr "Прикажи број"
+
+msgid "editor.issues.preview"
+msgstr "Прикажи"
+
+msgid "editor.issues.confirmPublish"
+msgstr "Да ли сте сигурни да желите да објавите нови број?"
+
+msgid "editor.issues.confirmUnpublish"
+msgstr "Да ли сте сигурни да желите да вратите у необјављено?"
+
+msgid "editor.issues.confirmSetCurrentIssue"
+msgstr ""
+
+msgid "editor.issues.publicArticleIdExists"
+msgstr "Не могу да сачувам јавни id фа чланак:"
+
+msgid "editor.issues.noLiveIssues"
+msgstr "Нема живих бројева"
+
+msgid "editor.issues.open"
+msgstr "Отвори"
+
+msgid "editor.issues.pages"
+msgstr "Стране"
+
+msgid "editor.issues.galleys"
+msgstr "Коначне верзије издања"
+
+msgid "editor.issues.galley"
+msgstr "Коначна верзија издање"
+
+msgid "editor.issues.viewingGalley"
+msgstr "Погледај коначну верзију издања"
+
+msgid "editor.issues.issueGalleysDescription"
+msgstr "Објави коначну верзију издања са целим садржајем"
+
+msgid "editor.issues.noneIssueGalleys"
+msgstr "Није објављена ниједна коначна верзија издања."
+
+msgid "editor.issues.galleyLabelRequired"
+msgstr "Потребна је етикета за коначну верзију издања."
+
+msgid "editor.issues.galleyLocaleRequired"
+msgstr "Потребно је одредити језик коначне верзије издања."
+
+msgid "editor.issues.galleyPublicIdentificationExists"
+msgstr "Јавна идентификација за коначну верзију издања већ постоји."
+
+msgid "editor.issues.backToIssueGalleys"
+msgstr "Повратак на коначну верзију издања"
+
+msgid "editor.issues.confirmDeleteGalley"
+msgstr "Да ли сте сигурни да желите избрисати ову коначну верзију издања?"
+
+msgid "editor.issues.identifiers"
+msgstr "Идентификатори"
+
+msgid "editor.navigation.futureIssues"
+msgstr "Будући бројеви"
+
+msgid "grid.action.addGalley"
+msgstr "Додај фајл приказа"
+
+msgid "grid.action.publish"
+msgstr "Објави број"
+
+msgid "grid.action.addIssue"
+msgstr "Направи број"
+
+msgid "grid.action.viewIssue"
+msgstr "Погледај"
+
+msgid "grid.action.previewIssue"
+msgstr "Прикажи"
+
+msgid "grid.action.addIssueGalley"
+msgstr "Направи фајл приказа броја"
+
+msgid "grid.action.setCurrentIssue"
+msgstr ""
+
+msgid "editor.navigation.issueArchive"
+msgstr "Претходни бројеви"
+
+msgid "editor.article.designateReviewVersion"
+msgstr "Одредите изворни фајл као рецензентску верзију"
+
+msgid "editor.article.decision"
+msgstr "Одлука"
+
+msgid "editor.submissions.showBy"
+msgstr "Покажи до"
+
+msgid "editor.submissions.submitMMDD"
+msgstr "Пријави чланак ММ-ДД"
+
+msgid "editor.submissions.activeAssignments"
+msgstr "Активне пријаве"
+
+msgid "editor.submissions.invite"
+msgstr "Позови"
+
+msgid "editor.submissions.accept"
+msgstr "Прихвати"
+
+msgid "editor.submissions.noSubmissions"
+msgstr "Нема пријављених чланака"
+
+msgid "editor.submissions.lastAssigned"
+msgstr "Најкасније"
+
+msgid "editor.submissions.averageTime"
+msgstr "Недеља"
+
+msgid "editor.submissions.lastCompleted"
+msgstr "Последње комплетирано"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Додељено за"
+
+msgid "issues.submissions.issueIds"
+msgstr ""
+
+msgid "editor.submissions.inSection"
+msgstr "У секцији/рубрици"
+
+msgid "editor.article.showPublicationVersion"
+msgstr ""
+
+msgid "editor.article.publishVersion"
+msgstr ""
+
+msgid "editor.article.viewMetadata"
+msgstr ""
+
+msgid "editor.article.editMetadata"
+msgstr ""
+
+msgid "editor.article.scheduleForPublication"
+msgstr "Додели за објављивање у"
+
+msgid "editor.article.scheduleForPublication.toBeAssigned"
+msgstr "Биће додељен"
+
+msgid "editor.article.payment.publicationFeeNotPaid"
+msgstr "Накнада за објављивање није плаћена. Да би се рад објавио обавестите аутора да плати накнаду или да тражи изузеће од плаћања."
+
+msgid "editor.article.payment.requestPayment"
+msgstr ""
+
+msgid "editor.article.removeCoverImageFileNotFound"
+msgstr "Слиак насловне стране коју сте хтели да обришете није нађена. Можда је већ обрисана. покушајте да поново учитате страну."
+
+msgid "grid.action.removeArticle"
+msgstr "Уклони чланак из броја"
+
+msgid "editor.article.remove"
+msgstr "Уклони"
+
+msgid "editor.article.remove.confirm"
+msgstr "Да ли сте сигурни да желите да уклоните чланак из овог броја? Чланак ће бити доступан за доделу следећем броју."
+
+msgid "editor.issues.invalidAccessDate"
+msgstr "Датум приступа није исправан"
+
+msgid "editor.issues.editIssueGalley"
+msgstr "Уреди завршну копију броја"
+
+msgid "editor.submission.production.productionReadyFilesDescription"
+msgstr "Графички уредник ће припремити ове фајлове за сваку завршну копију и поставити их на сервер у одговарајуће <span class=\"pkp_help_title\">Одобрене копије</span> за коначну проверу."
+
+msgid "editor.submission.selectGalleyFiles"
+msgstr "Одабери завршне копије"
+
+msgid "editor.submission.editorial.finalDraftDescription"
+msgstr "Финални пробни фајлови на овој листи су претворени од стране коректора у кориговане верзије и постављене на сервер у <span class=\"pkp_help_title\">Коректура</span>."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Било који фајл који је већ био постављен на сервер у било којој фази пријаве чланка може бити додат на лситу за Коректуру означавањем Укључи кутије испод и кликом на Претрага: сви доступни фајлови ће бити излистани и одабрани за укључење."
+
+msgid "editor.article.coverImage"
+msgstr "Слика насловне стране"
+
+#~ msgid "editor.article.confirmChangeReviewForm"
+#~ msgstr "Важно: Мењање рецензентског обрасца утицаће на све одговоре које су рецензенти дали коришћењем обрасца.  Да ли сте сигурни да желите да наставите?"
+
+#~ msgid "editor.submissionReview.sendToCopyediting"
+#~ msgstr "Пошаљи на лектуру"
+
+#~ msgid "editor.issues.backIssues"
+#~ msgstr "Претходни бројеви"
+
+#~ msgid "editor.issues.futureIssues"
+#~ msgstr "Будући бројеви"
+
+#~ msgid "editor.issues.invalidCoverPageFormat"
+#~ msgstr "Неисправан формат насловнице. Подржани формати су .gif, .jpg, или .png."
+
+#~ msgid "editor.issues.hideCoverPageArchives"
+#~ msgstr "Не приказуј сличице насловница приликом излиставања часописа."
+
+#~ msgid "editor.issues.hideCoverPageCover"
+#~ msgstr "Не приказуј насловницу пре садржаја."
+
+#~ msgid "editor.article.decision.accept"
+#~ msgstr "Прихвати пријављен чланак"
+
+#~ msgid "editor.article.decision.pendingRevisions"
+#~ msgstr "Потребна ревизија"
+
+#~ msgid "editor.article.decision.resubmit"
+#~ msgstr "Поново пријави за рецензију"
+
+#~ msgid "editor.article.decision.decline"
+#~ msgstr "Не прихватити пријављен чланак"

@@ -1,0 +1,141 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.pfl.displayName"
+msgstr "Publication Facts Label"
+
+msgid "plugins.generic.pfl.percentage"
+msgstr "{$num}%"
+
+msgid "plugins.generic.pfl.academicSociety.fieldLabel"
+msgstr "Society name or acronym"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart"
+msgstr "Start Date"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart.description"
+msgstr "If your journal did not make use of OJS's editorial workflow prior to a certain date, specify it here in order to exclude prior submissions from the collection of statistics. The Publication Facts Label will not be presented on submissions prior to this date."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.description"
+msgstr "The label can name the indexes in which the journal is listed. DOAJ, MEDLINE and Latindex are asked whether they know the online ISSN of the journal, and only those that do are named. For Scopus and Web of Science enter the address below."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj"
+msgstr "Directory of Open Access Journals"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline"
+msgstr "MEDLINE"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex"
+msgstr "Latindex"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.scholar"
+msgstr "Google Scholar"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj.validationFailed"
+msgstr "The journal's indexing in DOAJ could not be verified. Ensure that your journal is indexed and the appropriate ISSN is configured in Journal Settings."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline.validationFailed"
+msgstr "The journal's indexing in MEDLINE could not be verified. Ensure that your journal is indexed and the appropriate ISSN is configured in Journal Settings."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex.validationFailed"
+msgstr "The journal's indexing in Latindex could not be verified. Ensure that your journal is indexed and the appropriate ISSN is configured in Journal Settings."
+
+msgid "plugins.generic.pfl.scopus.description"
+msgstr "Go to Scopus' <a href=\"https://www.scopus.com/sources.uri?zone=TopNavBar&origin=\" target=\"_new\">Sources</a> page and select \"Title\" from the pulldown menu. Enter the journal title and if indexed, it will appear as a \"Result.\" If the journal is not indexed, here is the <a target=\"_new\" href=\"https://www.elsevier.com/solutions/scopus/how-scopus-works/content/content-policy-and-selection\">process</a> for inclusion. Click on the title and paste the resulting page's URL here:"
+
+msgid "plugins.generic.pfl.wos.description"
+msgstr "Go to the <a href=\"https://mjl.clarivate.com/search-results\" target=\"_new\">Web of Science</a> and enter the name of the journal in the search box. If indexed in the Web of Science, it will appear as a \"Result.\" If the journal is not indexed, here is the <a target=\"_new\" href=\"https://clarivate.com/products/scientific-and-academic-research/research-discovery-and-workflow-solutions/webofscience-platform/web-of-science-core-collection/editorial-selection-process/\">process</a> for inclusion. Copy the URL by \"Share This Journal\" and paste it here:"
+
+msgid "plugins.generic.pfl.label.publicationFacts"
+msgstr "Publication Facts"
+
+msgid "plugins.generic.pfl.label.metric"
+msgstr "Metric"
+
+msgid "plugins.generic.pfl.label.thisArticle"
+msgstr "This article"
+
+msgid "plugins.generic.pfl.label.otherArticles"
+msgstr "Other articles"
+
+msgid "plugins.generic.pfl.label.peerReviewers"
+msgstr "Peer reviewers"
+
+msgid "plugins.generic.pfl.label.authorStatements"
+msgstr "Author statements"
+
+msgid "plugins.generic.pfl.label.dataAvailability"
+msgstr "Data availability"
+
+msgid "plugins.generic.pfl.label.externalFunding"
+msgstr "External funding"
+
+msgid "plugins.generic.pfl.label.competingInterests"
+msgstr "Competing interests"
+
+msgid "plugins.generic.pfl.label.forThisJournal"
+msgstr "This journal"
+
+msgid "plugins.generic.pfl.label.otherJournals"
+msgstr "Other journals"
+
+msgid "plugins.generic.pfl.label.articlesAccepted"
+msgstr "Articles accepted"
+
+msgid "plugins.generic.pfl.label.daysToPublication"
+msgstr "Days to publication"
+
+msgid "plugins.generic.pfl.label.indexedIn"
+msgstr "Indexed in"
+
+msgid "plugins.generic.pfl.label.editorAndBoard"
+msgstr "Editorial team <a href=\"{$url}\">list</a>"
+
+msgid "plugins.generic.pfl.label.academicSociety"
+msgstr "Society"
+
+msgid "plugins.generic.pfl.label.publisher"
+msgstr "Publisher"
+
+msgid "plugins.generic.pfl.label.informationIcon"
+msgstr "Publication facts information page."
+
+msgid "plugins.generic.pfl.label.notAvailable"
+msgstr "N/A"
+
+msgid "plugins.generic.pfl.label.yes"
+msgstr "Yes"
+
+msgid "plugins.generic.pfl.label.no"
+msgstr "No"
+
+msgid "plugins.generic.pfl.about"
+msgstr "Shows readers of an article how its peer review, the statements of its authors and the journal compare to others. For the comparison PKP gets the address, the ISSN and these numbers of the journal once a day. The indexes chosen in the settings are asked whether they know the journal."
+
+msgid "plugins.generic.pfl.academicSociety.url"
+msgstr "Address of the website of the society"
+
+msgid "plugins.generic.pfl.scopus"
+msgstr "Address of the journal in Scopus"
+
+msgid "plugins.generic.pfl.wos"
+msgstr "Address of the journal in Web of Science"
+
+msgid "plugins.generic.pfl.lastCheck"
+msgstr "Last check"
+
+msgid "plugins.generic.pfl.lastCheck.description"
+msgstr "The indexes and the numbers of other journals are checked soon after you save, and every day."
+
+msgid "plugins.generic.pfl.lastCheck.good"
+msgstr "Everything was found."
+
+msgid "plugins.generic.pfl.lastCheck.noAnswer"
+msgstr "{$index} did not answer. The label stays as it is, and we ask again tomorrow."
+
+msgid "plugins.generic.pfl.lastCheck.noComparison"
+msgstr "The numbers of other journals could not be fetched from PKP. We try again tomorrow."

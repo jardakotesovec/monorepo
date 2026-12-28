@@ -1,0 +1,38 @@
+.claude
+.DS_Store
+node_modules
+
+# Application
+/.env
+/.env.*
+!/.env.example
+/vendor
+/files
+/public/build
+/public/build-site
+/public/hot
+/public/storage
+/storage/*.key
+/storage/logs/*.log
+/bootstrap/cache/*.php
+/.phpunit.cache
+/_ide_helper*.php
+
+# Pictures and style sheets that journals upload
+/public/journals
+/public/site
+
+# What OJS 3 keeps in the same directory: its configuration, which `ojs:config`
+# reads, and its builds, for those who switch between the branches
+/config.inc.php
+/.htaccess
+/cache
+/js/build*
+/styles/build*
+/registry/uiLocaleKeysBackend.json
+/plugins/paymethod/paypal/vendor/
+/plugins/themes/default/js/lib/swiper/
+/cypress
+/cypress.env.json
+/.phpunit.result.cache
+/.php-cs-fixer.cache

@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.doaj.displayName"
+msgstr "DOAJ-Export-Plugin"
+
+msgid "plugins.importexport.doaj.description"
+msgstr "Artikel-Metadaten ins DOAJ exportieren."
+
+msgid "plugins.importexport.doaj.registrationIntro"
+msgstr ""
+"Wenn Sie Artikel direkt aus OJS heraus registrieren möchten, geben Sie bitte "
+"Ihren DOAJ-API-Key ein. Ohne einen API-Key können Sie die Metadaten ins DOAJ-"
+"XML-Format exportieren, müssen Sie aber selbst beim DOAJ hochladen."
+
+msgid "plugins.importexport.doaj.settings.form.apiKey"
+msgstr "DOAJ-API-Key"
+
+msgid "plugins.importexport.doaj.register.error.mdsError"
+msgstr "Ablieferung war nicht erfolgreich! Die DOAJ-API hat einen Fehler zurückgemeldet: '{$param}'."
+
+msgid "plugins.importexport.doaj.export.contact"
+msgstr "Kontaktieren Sie DOAJ zur Aufnahme"
+
+msgid "plugins.importexport.doaj.export.articles"
+msgstr "Artikel exportieren"

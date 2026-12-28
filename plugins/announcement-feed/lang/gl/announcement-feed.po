@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Complemento de anuncios"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Mostrar enlaces en todas as páxinas da revista."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr "Mostrar enlaces só na páxina inicial e na páxina de noticias."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Mostrar enlaces só na páxina de anuncios."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Este complemento xera canles de información RSS/Atom para os anuncios da revista."

@@ -1,0 +1,111 @@
+msgid ""
+msgstr ""
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.pfl.displayName"
+msgstr "Плагін міток для фактів про публікацію"
+
+msgid "plugins.generic.pfl.percentage"
+msgstr "{$num}%"
+
+msgid "plugins.generic.pfl.academicSociety.fieldLabel"
+msgstr "Назва або абревіатура товариства"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart"
+msgstr "Дата початку"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart.description"
+msgstr "Якщо ваш журнал не використовував редакційний робочий процес OJS до певної дати, укажіть це тут, щоб виключити попередні матеріали зі збору статистики. Мітка про факти про публікацію не відображатиметься на матеріалах, поданих до цієї дати."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj"
+msgstr "Directory of Open Access Journals"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline"
+msgstr "MEDLINE"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex"
+msgstr "Latindex"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.scholar"
+msgstr "Google Академія"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj.validationFailed"
+msgstr "Не вдалося перевірити індексацію журналу в DOAJ. Переконайтеся, що ваш журнал проіндексовано, а в налаштуваннях журналу налаштовано відповідний ISSN."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline.validationFailed"
+msgstr "Не вдалося перевірити індексацію журналу в MEDLINE. Переконайтеся, що ваш журнал проіндексовано, а відповідний ISSN налаштовано в налаштуваннях журналу."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex.validationFailed"
+msgstr "Не вдалося перевірити індексацію журналу в Latindex. Переконайтеся, що ваш журнал проіндексовано, а в налаштуваннях журналу налаштовано відповідний ISSN."
+
+msgid "plugins.generic.pfl.scopus.description"
+msgstr "Перейдіть на сторінку <a href=\"https://www.scopus.com/sources.uri?zone=TopNavBar&origin=\" target=\"_new\">Джерела</a> бази даних Scopus і виберіть «Назва» у випадаючому меню. Введіть назву журналу, і якщо його проіндексовано, вона відобразиться як «Результат». Якщо журнал не проіндексовано, ось <a target=\"_new\" href=\"https://www.elsevier.com/solutions/scopus/how-scopus-works/content/content-policy-and-selection\">процес</a> включення. Натисніть на заголовок і вставте сюди URL-адресу отриманої сторінки:"
+
+msgid "plugins.generic.pfl.wos.description"
+msgstr "Перейдіть на сторінку <a href=\"https://mjl.clarivate.com/search-results\" target=\"_new\">Web of Science</a> і введіть назву журналу в поле пошуку. Якщо його проіндексовано у Web of Science, він відображатиметься як «Результат». Якщо журнал не індексовано, ось <a target=\"_new\" href=\"https://clarivate.com/products/scientific-and-academic-research/research-discovery-and-workflow-solutions/webofscience-platform/web-of-science-core-collection/editorial-selection-process/\">процес</a> включення. Скопіюйте URL-адресу за допомогою \"Поділитися цим журналом\" та вставте її сюди:"
+
+msgid "plugins.generic.pfl.label.publicationFacts"
+msgstr "Publication Facts"
+
+msgid "plugins.generic.pfl.label.metric"
+msgstr "Метрика"
+
+msgid "plugins.generic.pfl.label.thisArticle"
+msgstr "Ця стаття"
+
+msgid "plugins.generic.pfl.label.otherArticles"
+msgstr "Інші статті"
+
+msgid "plugins.generic.pfl.label.peerReviewers"
+msgstr "Рецензенти"
+
+msgid "plugins.generic.pfl.label.authorStatements"
+msgstr "Заяви автора"
+
+msgid "plugins.generic.pfl.label.dataAvailability"
+msgstr "Доступність даних"
+
+msgid "plugins.generic.pfl.label.externalFunding"
+msgstr "Зовнішнє фінансування"
+
+msgid "plugins.generic.pfl.label.competingInterests"
+msgstr "Конфлікт інтересів"
+
+msgid "plugins.generic.pfl.label.forThisJournal"
+msgstr "Цей журнал"
+
+msgid "plugins.generic.pfl.label.daysToPublication"
+msgstr "Днів до опублікування"
+
+msgid "plugins.generic.pfl.label.indexedIn"
+msgstr "Індексовано в"
+
+msgid "plugins.generic.pfl.label.publisher"
+msgstr "Видавець"
+
+msgid "plugins.generic.pfl.label.informationIcon"
+msgstr "Сторінка з інформацією про факти про публікацію."
+
+msgid "plugins.generic.pfl.label.notAvailable"
+msgstr "Н/д"
+
+msgid "plugins.generic.pfl.label.yes"
+msgstr "Так"
+
+msgid "plugins.generic.pfl.label.no"
+msgstr "Ні"
+
+msgid "plugins.generic.pfl.label.otherJournals"
+msgstr "Інші журнали"
+
+msgid "plugins.generic.pfl.label.articlesAccepted"
+msgstr "Прийняті статті"
+
+msgid "plugins.generic.pfl.label.academicSociety"
+msgstr "Товариство"
+
+msgid "plugins.generic.pfl.label.editorAndBoard"
+msgstr "Список <a href=\"{$url}\">членів редакції</a>"

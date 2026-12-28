@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.subscriptions.displayName"
+msgstr "Abonnementen rapport"
+
+msgid "plugins.reports.subscriptions.description"
+msgstr ""
+"Deze plugin levert een CSV rapport met een lijst abonnementen en "
+"bijbehorende informatie."
+
+msgid "plugins.reports.subscriptions.institutionMailingAddress"
+msgstr "Postadres instituut"
+
+msgid "plugins.reports.subscriptions.ipRanges"
+msgstr "IP reeksen"

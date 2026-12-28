@@ -1,0 +1,22 @@
+msgid ""
+msgstr ""
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Pranešimų kanalo papildinys"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Rodyti kanalo nuorodas visose žurnalo puslapiuose."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr ""
+"Rodyti kanalo nuorodas tik pagrindiniame puslapyje ir pranešimų puslapyje."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Rodyti kanalo nuorodas tik pranešimų puslapyje."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Šis papildinys generuoja RSS/Atom žiniatinklio srautus žurnalo pranešimams."

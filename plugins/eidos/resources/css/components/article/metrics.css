@@ -1,0 +1,111 @@
+/** Bars of the downloads by month. The custom properties come from tab-metrics.blade.php. */
+.usage-chart {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.75rem;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.usage-chart-scale {
+  height: 14rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+
+  /* The numbers stand at the lines, not between them. */
+  & span {
+    line-height: 0;
+  }
+}
+
+.usage-chart-bars {
+  display: grid;
+  grid-template-columns: repeat(var(--bars), minmax(0, 1fr));
+  height: 14rem;
+  border-bottom: 1px solid var(--color-page-text);
+  background:
+    linear-gradient(var(--color-page-line), var(--color-page-line)) 0 0 / 100% 1px no-repeat,
+    linear-gradient(var(--color-page-line), var(--color-page-line)) 0 50% / 100% 1px no-repeat;
+}
+
+.usage-chart-column {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding-inline: 1px;
+}
+
+.usage-chart-bar {
+  width: 100%;
+  max-width: 2.5rem;
+  height: calc(100% * var(--height));
+  background: var(--color-page-links);
+  border-radius: 4px 4px 0 0;
+
+  .usage-chart-column:hover & {
+    background: var(--color-page-text);
+  }
+
+  @media (forced-colors: active) {
+    background: CanvasText;
+    forced-color-adjust: none;
+  }
+}
+
+.usage-chart-period {
+  grid-column: 2;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.usage-chart-tooltip {
+  display: none;
+  position: absolute;
+  bottom: calc(100% * var(--height) + 0.5rem);
+  z-index: 1;
+  padding: 0.5rem 0.75rem;
+  background: var(--color-overlay-background);
+  color: var(--color-overlay-text);
+  box-shadow: var(--overlay-shadow);
+  border-radius: var(--radius);
+  white-space: nowrap;
+  pointer-events: none;
+
+  .usage-chart-column:hover & {
+    display: block;
+  }
+
+  .usage-chart-column:first-child & {
+    inset-inline-start: 0;
+  }
+
+  .usage-chart-column:last-child:not(:first-child) & {
+    inset-inline-end: 0;
+  }
+}
+
+.usage-chart-table {
+  margin-top: 1.5rem;
+
+  & summary {
+    cursor: pointer;
+  }
+
+  & table {
+    margin-top: 1rem;
+  }
+
+  & th,
+  & td {
+    padding-block: 0.5rem;
+    padding-inline-end: 2rem;
+    border-bottom: 1px solid var(--color-page-line);
+    text-align: start;
+    font-variant-numeric: tabular-nums;
+  }
+}

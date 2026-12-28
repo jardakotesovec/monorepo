@@ -1,0 +1,5257 @@
+# Yukari Chiba <Charles@nia.ac.cn>, 2021.
+# HKBU Library <libms@hkbu.edu.hk>, 2023.
+# Martin Brändle <martin.braendle@uzh.ch>, 2023.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+"Language-Team: Chinese (Simplified) <http://translate.pkp.sfu.ca/projects/pkp-lib/manager/zh_CN/>\n"
+"Last-Translator: Martin Brändle <martin.braendle@uzh.ch>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2023-04-21 03:49+0000\n"
+"POT-Creation-Date: 2019-11-04T08:55:35-08:00\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: Weblate 4.13.1\n"
+
+msgid "manager.website.information"
+msgstr "信息"
+
+msgid "manager.website.appearance"
+msgstr "外观"
+
+msgid "manager.website.imageFileRequired"
+msgstr "需要图像文件。 请确保您已选择并上传了文件。"
+
+msgid "manager.announcements"
+msgstr "公告"
+
+msgid "manager.announcements.confirmDelete"
+msgstr "您确定要永久删除公告 {$title}?"
+
+msgid "manager.announcements.create"
+msgstr "创建新的公告"
+
+msgid "manager.announcements.createTitle"
+msgstr "创建"
+
+msgid "manager.announcements.dateExpire"
+msgstr "到期"
+
+msgid "manager.announcements.datePublish"
+msgstr "出版日期"
+
+msgid "manager.announcements.deleteAnnouncement"
+msgstr "删除公告"
+
+msgid "manager.announcements.edit"
+msgstr "编辑公告"
+
+msgid "manager.announcements.editTitle"
+msgstr "编辑"
+
+msgid "manager.announcements.form.dateExpireDayIncompleteDate"
+msgstr "根据到期日期请选择一个年和（或）月份."
+
+msgid "manager.announcements.form.dateExpire"
+msgstr "到期日期"
+
+msgid "manager.announcements.form.dateExpireInstructions"
+msgstr "在这个日期之前公告将正常显示给读者，若是留空的公告的显示没有限期.."
+
+msgid "manager.announcements.form.dateExpireMonthIncompleteDate"
+msgstr "根据到期月份请选择一个年和（或）日."
+
+msgid "manager.announcements.form.dateExpireValid"
+msgstr "请选择一个有效的公告期满之日."
+
+msgid "manager.announcements.form.dateExpireYearIncompleteDate"
+msgstr "根据到期日年选择一个月份和（或）日."
+
+msgid "manager.announcements.form.description"
+msgstr "公告"
+
+msgid "manager.announcements.form.descriptionInstructions"
+msgstr "公告的全文."
+
+msgid "manager.announcements.form.descriptionRequired"
+msgstr "公告的描述是必须的."
+
+msgid "manager.announcements.form.descriptionShortInstructions"
+msgstr "简要的说明出现在公告的标题下."
+
+msgid "manager.announcements.form.descriptionShortRequired"
+msgstr "一个简短的公告说明是必须的."
+
+msgid "manager.announcements.form.descriptionShort"
+msgstr "简短的描述"
+
+msgid "manager.announcements.form.saveAndCreateAnother"
+msgstr "保存并创建其他的"
+
+msgid "manager.announcements.form.titleRequired"
+msgstr "公告标题是必须的."
+
+msgid "manager.announcements.form.title"
+msgstr "标题"
+
+msgid "manager.announcements.form.typeId"
+msgstr "类别"
+
+msgid "manager.announcements.form.typeIdValid"
+msgstr "请选择一个有效的公告类别."
+
+msgid "manager.announcements.noneCreated"
+msgstr "没有公告已创建."
+
+msgid "manager.announcements.title"
+msgstr "标题"
+
+msgid "manager.announcements.type"
+msgstr "类别"
+
+msgid "manager.announcementTypes"
+msgstr "公告类别"
+
+msgid "manager.announcementTypes.confirmDelete"
+msgstr "警告! 所有相关公告类别的公告都将被删除.您确认删除这个公告类别并继续吗?"
+
+msgid "manager.announcementTypes.create"
+msgstr "创建公告类别"
+
+msgid "manager.announcementTypes.createTitle"
+msgstr "创建"
+
+msgid "manager.announcementTypes.edit"
+msgstr "编辑公告类别"
+
+msgid "manager.announcementTypes.editTitle"
+msgstr "编辑"
+
+msgid "manager.announcementTypes.form.saveAndCreateAnother"
+msgstr "保存并创建其他"
+
+msgid "manager.announcementTypes.form.typeNameExists"
+msgstr "具有此名称的公告类别已经存在."
+
+msgid "manager.announcementTypes.form.typeName"
+msgstr "名称"
+
+msgid "manager.announcementTypes.form.typeNameRequired"
+msgstr "一个公告类别是必须的."
+
+msgid "manager.announcementTypes.noneCreated"
+msgstr "没有公告类别已经创建."
+
+msgid "manager.announcementTypes.typeName"
+msgstr "公告类别"
+
+msgid "manager.dois.actions.deposit.all"
+msgstr ""
+
+msgid "manager.dois.actions.deposit.label"
+msgstr ""
+
+msgid "manager.dois.actions.deposit.prompt"
+msgstr ""
+
+msgid "manager.dois.actions.markRegistered.label"
+msgstr ""
+
+msgid "manager.dois.actions.markRegistered.prompt"
+msgstr ""
+
+msgid "manager.dois.actions.markUnregistered.label"
+msgstr ""
+
+msgid "manager.dois.actions.markUnregistered.prompt"
+msgstr ""
+
+msgid "manager.dois.actions.markStale.label"
+msgstr ""
+
+msgid "manager.dois.actions.markStale.prompt"
+msgstr ""
+
+msgid "manager.dois.actions.export.label"
+msgstr ""
+
+msgid "manager.dois.actions.export.prompt"
+msgstr ""
+
+msgid "manager.dois.actions.assign.label"
+msgstr ""
+
+msgid "manager.dois.actions.assign.prompt"
+msgstr ""
+
+msgid "manager.dois.actions.depositAll.label"
+msgstr ""
+
+msgid "manager.dois.actions.depositAll.prompt"
+msgstr ""
+
+msgid "manager.dois.actions.description"
+msgstr ""
+
+msgid "manager.dois.actions.bulkActions"
+msgstr ""
+
+msgid "manager.dois.depositStatus"
+msgstr ""
+
+msgid "manager.dois.publicationStatus"
+msgstr ""
+
+msgid "manager.dois.registration.submittedDescription"
+msgstr ""
+
+msgid "manager.dois.registration.manuallyMarkedRegistered"
+msgstr ""
+
+msgid "manager.dois.registration.notSubmittedDescription"
+msgstr ""
+
+msgid "manager.dois.registration.notPublishedDescription"
+msgstr ""
+
+msgid "manager.dois.registration.viewError"
+msgstr ""
+
+msgid "manager.dois.registration.viewError.title"
+msgstr ""
+
+msgid "manager.dois.registration.viewRecord"
+msgstr ""
+
+msgid "manager.dois.registration.viewRecord.title"
+msgstr ""
+
+msgid "manager.dois.update.success"
+msgstr ""
+
+msgid "manager.dois.registration.depositDois"
+msgstr ""
+
+msgid "manager.dois.status.needsDoi"
+msgstr ""
+
+msgid "manager.dois.status.unregistered"
+msgstr ""
+
+msgid "manager.dois.status.submitted"
+msgstr ""
+
+msgid "manager.dois.status.registered"
+msgstr ""
+
+msgid "manager.dois.status.error"
+msgstr ""
+
+msgid "manager.dois.status.error.filterTitle"
+msgstr ""
+
+msgid "manager.dois.status.stale"
+msgstr ""
+
+msgid "manager.dois.filters.doiAssigned"
+msgstr ""
+
+msgid "manager.dois.status.needsDoi.description"
+msgstr ""
+
+msgid "manager.dois.filters.doiAssigned.description"
+msgstr ""
+
+msgid "manager.dois.status.unregistered.description"
+msgstr ""
+
+msgid "manager.dois.status.submitted.description"
+msgstr ""
+
+msgid "manager.dois.status.registered.description"
+msgstr ""
+
+msgid "manager.dois.status.error.description"
+msgstr ""
+
+msgid "manager.dois.status.stale.description"
+msgstr ""
+
+msgid "manager.dois.update.failedCreation"
+msgstr ""
+
+msgid "manager.dois.update.partialFailure"
+msgstr ""
+
+msgid "manager.dois.notification.exportSuccess"
+msgstr ""
+
+msgid "manager.dois.notification.markRegisteredSuccess"
+msgstr ""
+
+msgid "manager.dois.notification.markUnregisteredSuccess"
+msgstr ""
+
+msgid "manager.dois.notification.markStaleSuccess"
+msgstr ""
+
+msgid "manager.dois.notification.assignDoisSuccess"
+msgstr ""
+
+msgid "manager.dois.notification.depositQueuedSuccess"
+msgstr ""
+
+msgid "manager.dois.help.statuses.title"
+msgstr ""
+
+msgid "manager.dois.settings.relocated"
+msgstr ""
+
+msgid "manager.dois.settings.prefixRequired"
+msgstr ""
+
+msgid "doi.exceptions.missingPrefix"
+msgstr ""
+
+msgid "manager.genres.alertDelete"
+msgstr ""
+
+msgid "manager.institutions.edit"
+msgstr ""
+
+msgid "manager.institutions.form.ror"
+msgstr ""
+
+msgid "manager.institutions.form.ror.description"
+msgstr ""
+
+msgid "manager.institutions.form.ipRanges"
+msgstr ""
+
+msgid "manager.institutions.form.ipRangesInstructions"
+msgstr ""
+
+msgid "manager.institutions.deleteInstitution"
+msgstr ""
+
+msgid "manager.institutions.confirmDelete"
+msgstr ""
+
+msgid "manager.institutions.invalidIPRange"
+msgstr ""
+
+msgid "manager.publication.submissionStage"
+msgstr "投稿"
+
+msgid "manager.publication.reviewStage"
+msgstr "评审"
+
+msgid "manager.publication.editorialStage"
+msgstr "编辑"
+
+msgid "manager.publication.productionStage"
+msgstr "生产"
+
+msgid "manager.publication.emails"
+msgstr "电子邮件"
+
+msgid "manager.publication.reviewerGuidance"
+msgstr "评审人指导"
+
+msgid "manager.publication.reviewReminders.success"
+msgstr "评审提醒详细信息已更新。"
+
+msgid "manager.dois.title"
+msgstr ""
+
+msgid "manager.dois.registrationAgency.errorMessagePreamble"
+msgstr ""
+
+msgid "manager.emails.addEmail"
+msgstr "添加模板"
+
+msgid "manager.emails.createEmail"
+msgstr "创建邮件"
+
+msgid "manager.emails.data"
+msgstr "模板信息数据"
+
+msgid "manager.emails.details"
+msgstr "模板详细"
+
+msgid "manager.emails.disable"
+msgstr "禁用"
+
+msgid "manager.emails.disable.message"
+msgstr "你是要禁用此电子邮件模板。如果有使用此模板的系统进程，他们不会用它了。你要确认此操作？"
+
+msgid "manager.emails.editTestExample"
+msgstr "编辑电子邮件测试例子"
+
+msgid "manager.emails.emailTemplate"
+msgstr "电子邮件模板"
+
+msgid "manager.emails.emailTemplates"
+msgstr "电子邮件模板"
+
+msgid "manager.emails.otherTemplates"
+msgstr "其它模板"
+
+msgid "manager.emails.emailTemplate.contextRequired"
+msgstr "添加电子邮件模板时，必须提供上下文ID。"
+
+msgid "manager.emails.enabled"
+msgstr "启用此电子邮件模板"
+
+msgid "manager.emails.enable"
+msgstr "启用"
+
+msgid "manager.emails.enable.message"
+msgstr "你是即将启用此电子邮件。你要确认此操作？"
+
+msgid "manager.emails.form.emailKeyRequired"
+msgstr "一个唯一的电子邮件键是必须的."
+
+msgid "manager.emails.form.bodyRequired"
+msgstr "这个电子邮件的内容是必须的."
+
+msgid "manager.emails.form.subjectRequired"
+msgstr "这个电子邮件的主题是必须的."
+
+msgid "manager.emails"
+msgstr "编写电子邮件"
+
+msgid "manager.emails.resetAll"
+msgstr "重置所有"
+
+msgid "manager.emails.resetAll.message"
+msgstr "如果您重置所有模板，所有的电子邮件模板的修改都将丢失。你要确认此操作？"
+
+msgid "manager.emails.reset.message"
+msgstr "如果重置这个模板，所有的消息数据将被重置为其默认值，失去了所有的修改。你要确认此操作？"
+
+msgid "manager.emails.resetToDefault"
+msgstr "重置到默认"
+
+msgid "manager.emails.sentFrom"
+msgstr "来自"
+
+msgid "manager.emails.sentTo"
+msgstr "发给"
+
+msgid "manager.export.usersToCsv.label"
+msgstr "导出到 Excel/CSV"
+
+msgid "manager.export.usersToCsv.description"
+msgstr "选择要导出到 Excel/CSV 文件的用户。"
+
+msgid "manager.filesBrowser"
+msgstr "文件浏览"
+
+msgid "manager.files.confirmDelete"
+msgstr "删除这个文件或者目录？请注意要删除的目录是否为空."
+
+msgid "manager.files.createDir"
+msgstr "创建目录"
+
+msgid "manager.files.emptyDir"
+msgstr "这个目录下没有找到文件."
+
+msgid "manager.files.indexOfDir"
+msgstr "目录{$dir} 索引"
+
+msgid "manager.files.parentDir"
+msgstr "父目录"
+
+msgid "manager.files.uploadedFiles"
+msgstr "已经上传的文件"
+
+msgid "manager.files.uploadFile"
+msgstr "上传文件"
+
+msgid "manager.groups.confirmDelete"
+msgstr "您确认要删除这个群组?"
+
+msgid "manager.groups.createTitle"
+msgstr "创建标题"
+
+msgid "manager.groups.editTitle"
+msgstr "编辑标题"
+
+msgid "manager.groups.form.groupTitleRequired"
+msgstr "群组标题是必须的."
+
+msgid "manager.groups.membership.addMember"
+msgstr "添加成员"
+
+msgid "manager.groups.membership.confirmDelete"
+msgstr "你确定要删除此组成员?"
+
+msgid "manager.groups.membership"
+msgstr "会籍"
+
+msgid "manager.groups.membership.noneCreated"
+msgstr "这个群组没有会员."
+
+msgid "manager.groups.membership.noUsers"
+msgstr "没有用户被发现."
+
+msgid "manager.groups.title"
+msgstr "标题"
+
+msgid "manager.importExport"
+msgstr "导入／导出 数据"
+
+msgid "manager.language.reloadLocalizedDefaultSettings"
+msgstr "重新加载默认值"
+
+msgid "manager.languages.alternateLocaleInstructions"
+msgstr "这个系统可以选择性地允许某些重要信息，以额外的两个语言进行输入。要使用这个功能，请选择一个或两个额外的语系，并从下面列出的选项进行选择。"
+
+msgid "manager.languages.supportedLocalesInstructions"
+msgstr "选择支持本站的所有语系，可透过一个出现在每个页面上的语言选单来加以选择。只有在选择了两个语系以上的时候，这个选单才会显示出来。"
+
+msgid "manager.payment.timestamp"
+msgstr "时间戳"
+
+msgid "manager.people.existingUserRequired"
+msgstr "必须输入一个现有用户。"
+
+msgid "manager.people.confirmUnenroll"
+msgstr "取消注册这个用户?"
+
+msgid "manager.people.createUser"
+msgstr "创建新的用户"
+
+msgid "manager.people.createUserGeneratePassword"
+msgstr "生成一个随机密码."
+
+msgid "manager.people.createUserSendNotify"
+msgstr "发送给用户一个包含用户名和密码的欢迎电子邮件."
+
+msgid "manager.people.disable"
+msgstr "禁止"
+
+msgid "manager.people.doNotEnroll"
+msgstr "没有角色"
+
+msgid "manager.people.editProfile"
+msgstr "编辑帐户信息"
+
+msgid "manager.people.editUser"
+msgstr "编辑用户"
+
+msgid "manager.people.emailUsers.emailSelectedUsers"
+msgstr "发送电子邮件给选择的用户"
+
+msgid "manager.people.emailUsers.emailUsersEnrolledAs"
+msgstr "发送电子邮件以注册为"
+
+msgid "manager.people.emailUsers"
+msgstr "发送电子邮件给用户"
+
+msgid "manager.people.emailUsers.selectLocale"
+msgstr "选择一个语言环境"
+
+msgid "manager.people.emailUsers.selectUsers"
+msgstr "通过点选他们名字边上的框，来确定您要发送的电子邮件的用户."
+
+msgid "manager.people.enable"
+msgstr "激活"
+
+msgid "manager.people.enroll"
+msgstr "注册用户"
+
+msgid "manager.people.enrollment"
+msgstr "注册"
+
+msgid "manager.people.enrollSelected"
+msgstr "注册选择的用户"
+
+msgid "manager.people.enrollSyncRole"
+msgstr "同步角色"
+
+msgid "manager.people.enrollSync"
+msgstr "同步注册"
+
+msgid "manager.people.enrollUserAsDescription"
+msgstr "用户可以被指派，或者从角色中删除."
+
+msgid "manager.people.enrollUserAs"
+msgstr "注册用户为"
+
+msgid "manager.people.invalidUser"
+msgstr "抱歉，请求的用户不存在."
+
+msgid "manager.people.mergeUser"
+msgstr "合并用户"
+
+msgid "manager.people.mergeUsers.confirm"
+msgstr "您确认合并帐户名为 \"{$oldUsername}\" 到帐户名为 \"{$newUsername}\"? 帐户名为 \"{$oldUsername}\" 将不再存在，这个操作不可恢复."
+
+msgid "manager.people.mergeUsers"
+msgstr "合并用户"
+
+msgid "manager.people.mustChooseRole"
+msgstr "请在点击“注册用户”之前选择一个在页面顶部的角色."
+
+msgid "manager.people.mustProvideName"
+msgstr "请首先提供一个姓氏给用户."
+
+msgid "manager.people.noMatchingUsers"
+msgstr "没有符合的用户."
+
+msgid "manager.people.noneEnrolled"
+msgstr "没有注册的用户."
+
+msgid "manager.people"
+msgstr "成员"
+
+msgid "manager.people.remove"
+msgstr "删除"
+
+msgid "manager.people.saveAndCreateAnotherUser"
+msgstr "保存并创建其他"
+
+msgid "manager.people.signedInAs"
+msgstr "您目前以 {$username} 的身份登录"
+
+msgid "manager.people.signInAs"
+msgstr "登录为"
+
+msgid "manager.people.signInAsUser"
+msgstr "登录为用户"
+
+msgid "manager.people.syncUsers"
+msgstr "同步用户注册"
+
+msgid "manager.people.unenroll"
+msgstr "取消注册"
+
+msgid "manager.people.userCreatedSuccessfully"
+msgstr "用户成功创建."
+
+msgid "manager.people.userMustChangePassword"
+msgstr "要求用户在下一次登入的时候更改密码."
+
+msgid "manager.plugins.action"
+msgstr "活动:"
+
+msgid "manager.plugins.disable"
+msgstr "禁止"
+
+msgid "manager.plugins.enable"
+msgstr "激活"
+
+msgid "manager.plugins.pluginManagement"
+msgstr "插件管理"
+
+msgid "manager.plugins.sitePlugin"
+msgstr "这是整个网站的插件。只有网站管理员可以管理此插件."
+
+msgid "manager.plugins"
+msgstr "系统插件"
+
+msgid "manager.readingTools"
+msgstr "阅读工具"
+
+msgid "manager.userSearch.searchByName"
+msgstr "按名称搜索用户"
+
+msgid "manager.representative.inUse"
+msgstr ""
+
+msgid "manager.reviewerSearch.change"
+msgstr "修改"
+
+msgid "manager.reviewerSearch.searchByName"
+msgstr "使用名字检索审稿人"
+
+msgid "manager.reviewerSearch.searchByName.short"
+msgstr "根据名字检索"
+
+msgid "manager.reviewerSearch.interests"
+msgstr "审阅兴趣"
+
+msgid "manager.reviewerSearch.form.instructions"
+msgstr "使用下表来设定您希望用来查询术语的最大值。此表已预先填充了这些领域的计算平均值。"
+
+msgid "manager.roles"
+msgstr "角色"
+
+msgid "manager.setup.statistics"
+msgstr ""
+
+msgid "manager.settings.statistics.geoUsageStats"
+msgstr ""
+
+msgid "manager.settings.statistics.geoUsageStats.description"
+msgstr ""
+
+msgid "manager.settings.statistics.geoUsageStats.disabled"
+msgstr ""
+
+msgid "manager.settings.statistics.geoUsageStats.countryLevel"
+msgstr ""
+
+msgid "manager.settings.statistics.geoUsageStats.regionLevel"
+msgstr ""
+
+msgid "manager.settings.statistics.geoUsageStats.cityLevel"
+msgstr ""
+
+msgid "manager.settings.statistics.institutionUsageStats"
+msgstr ""
+
+msgid "manager.settings.statistics.institutionUsageStats.description"
+msgstr ""
+
+msgid "manager.settings.statistics.institutionUsageStats.enable"
+msgstr ""
+
+msgid "manager.settings.statistics.publicSushiApi"
+msgstr ""
+
+msgid "manager.settings.statistics.publicSushiApi.description"
+msgstr ""
+
+msgid "manager.settings.statistics.publicSushiApi.public"
+msgstr ""
+
+#, fuzzy
+msgid "manager.statistics.reports"
+msgstr "报告生成器"
+
+msgid "manager.statistics.reports.description"
+msgstr "系统生成报告，跟踪给定时间段内与网站使用情况和提交相关的详细信息。 报告以CSV格式生成，需要电子表格应用程序以查看。"
+
+msgid "manager.statistics.reports.month.label"
+msgstr "使用 YYYYMM 格式。"
+
+msgid "manager.statistics.reports.day.label"
+msgstr "使用 YYYYMMDD 格式。"
+
+msgid "manager.affiliationAndSupport"
+msgstr "赞助者"
+
+msgid "manager.setup.dois"
+msgstr ""
+
+msgid "manager.setup.dois.setup"
+msgstr ""
+
+msgid "manager.setup.dois.registration"
+msgstr ""
+
+msgid "doi.manager.setup.automaticDeposit"
+msgstr ""
+
+msgid "doi.manager.setup.automaticDeposit.enable"
+msgstr ""
+
+msgid "doi.manager.setup.automaticDeposit.description"
+msgstr ""
+
+msgid "doi.manager.settings.doiPrefix.description"
+msgstr ""
+
+msgid "doi.manager.settings.doiCreationTime.label"
+msgstr ""
+
+msgid "doi.manager.settings.doiCreationTime.description"
+msgstr ""
+
+msgid "doi.manager.settings.doiCreationTime.publication"
+msgstr ""
+
+msgid "doi.manager.settings.doiCreationTime.never"
+msgstr ""
+
+msgid "manager.setup.doiPrefix"
+msgstr ""
+
+msgid "doi.manager.settings.doiObjects"
+msgstr ""
+
+msgid "doi.manager.settings.doiPrefix.required"
+msgstr ""
+
+msgid "doi.manager.settings.doiSuffix"
+msgstr ""
+
+msgid "doi.manager.settings.doiSuffix.pattern"
+msgstr ""
+
+msgid "doi.manager.settings.doiSuffix.custom"
+msgstr ""
+
+msgid "doi.manager.settings.enabledDoiTypes.error"
+msgstr ""
+
+msgid "doi.manager.settings.doiSuffix.description"
+msgstr ""
+
+msgid "doi.manager.settings.doiSuffixDefault"
+msgstr ""
+
+msgid "doi.manager.settings.doiSuffixManual"
+msgstr ""
+
+msgid "doi.manager.settings.doiSuffixUserDefined"
+msgstr ""
+
+msgid "doi.manager.settings.registrationAgency.noPluginsEnabled.label"
+msgstr ""
+
+msgid "doi.manager.settings.registrationAgency.noPluginsEnabled.description"
+msgstr ""
+
+msgid "doi.manager.settings.doiVersioning"
+msgstr ""
+
+msgid "doi.authorization.enabledRequired"
+msgstr ""
+
+msgid "doi.manager.versions.countStatement"
+msgstr ""
+
+msgid "doi.manager.versions.view"
+msgstr ""
+
+msgid "doi.manager.versions.modalTitle"
+msgstr ""
+
+msgid "doi.editor.doiSuffixInvalidCharacters"
+msgstr ""
+
+msgid "manager.setup.publishing"
+msgstr "出版细节"
+
+msgid "manager.setup.publishingDescription"
+msgstr "出版这份期刊的组织单位名称会出现在这份期刊的「期刊介绍」中。"
+
+msgid "manager.setup.additionalContent"
+msgstr "附加内容"
+
+msgid "manager.setup.additionalContent.description"
+msgstr "在此处输入的所有内容都会显示在您的主页上。"
+
+msgid "manager.setup.advanced"
+msgstr "高级"
+
+msgid "manager.setup.copyrightNotice"
+msgstr "版权声明"
+
+msgid "manager.setup.copyrightNotice.description"
+msgstr "在提交过程中，作者需要同意以下的版权声明。"
+
+msgid "manager.setup.authorGuidelines"
+msgstr "作者指南"
+
+msgid "manager.setup.authorGuidelines.description"
+msgstr "建议的指南包括引用文献和格式标准，以及在提交中使用的常见引文格式示例。"
+
+msgid "manager.setup.disableSubmissions"
+msgstr "禁用提交"
+
+msgid "manager.setup.checklist"
+msgstr "检查清单"
+
+msgid "manager.setup.competingInterests"
+msgstr "利益冲突"
+
+msgid "manager.setup.errorDeletingItem"
+msgstr "在删除这个项目过程中发生了一个错误"
+
+msgid "manager.setup.favicon"
+msgstr "网站图标"
+
+msgid "manager.setup.homepageImage"
+msgstr "主页图片"
+
+msgid "manager.setup.homepageImage.description"
+msgstr "上传一个在首页上突出显示的图片。"
+
+msgid "manager.setup.homepageImageInvalid"
+msgstr "无效的首页图片格式或者上传失败，有效的格式有 .gif, .jpg, or .png."
+
+msgid "manager.setup.homeTitleImageInvalid"
+msgstr "无效的首页头部标题图片格式或者上传失败，有效的格式有 .gif, .jpg, or .png."
+
+msgid "manager.setup.information.descriptionTitle"
+msgstr "描述"
+
+msgid "manager.setup.layout.sidebar"
+msgstr "侧边栏"
+
+msgid "manager.setup.layout.sidebar.invalidBlock"
+msgstr "找不到 {$name} 块。 请确保已安装并启用该插件。"
+
+msgid "manager.setup.loggingAndAuditing"
+msgstr "日志记录与审计"
+
+msgid "manager.setup.logo"
+msgstr "Logo"
+
+msgid "manager.setup.noTemporaryFile"
+msgstr "找不到您上传的文件。 请尝试再次上传。"
+
+msgid "manager.setup.notifications"
+msgstr "作者提交的通知"
+
+msgid "manager.setup.notifications.copySpecifiedAddress"
+msgstr "发送副本到该电子邮件地址"
+
+msgid "manager.setup.notifyAllAuthors"
+msgstr ""
+
+msgid "manager.setup.notifyAllAuthors.description"
+msgstr ""
+
+msgid "manager.setup.notifyAllAuthors.allAuthors"
+msgstr ""
+
+msgid "manager.setup.notifyAllAuthors.assignedAuthors"
+msgstr ""
+
+msgid "manager.setup.submissionsNotifications"
+msgstr "通知"
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact"
+msgstr "通知主要联系人"
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.enabled"
+msgstr "是的，将副本发送至 {$email}"
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.disabled"
+msgstr "否"
+
+msgid "manager.setup.notifications.copySubmissionAckAddress"
+msgstr "通知任何人"
+
+msgid "manager.setup.notifications.copySubmissionAckAddress.description"
+msgstr "确认提交的电子邮件将被发送到此处输入的电子邮件地址。 用逗号分隔多个电子邮件地址。 示例：one@example.com,two@example.com"
+
+msgid "manager.setup.notifications.copySubmissionAckAddress.invalid"
+msgstr "一个或多个电子邮件地址无效。"
+
+msgid "manager.setup.notifications.description"
+msgstr "系统会自动向作者发送一封确认提交的电子邮件。 您可能将此电子邮件的副本发送到以下地址："
+
+msgid "manager.setup.notifyUsers"
+msgstr "通知"
+
+msgid "manager.setup.notifyUsers.description"
+msgstr "选择需要接收您的电子邮件通知的用户。"
+
+msgid "manager.setup.notifyUsers.copyDetails"
+msgstr "通过 {$email} 将这封电子邮件的副本发送给我。"
+
+msgid "manager.setup.notifyUsers.send"
+msgstr "发送电子邮件"
+
+msgid "manager.setup.notifyUsers.confirm"
+msgstr "您即将向 {$total} 个用户发送电子邮件。 您确定要发送此电子邮件吗？"
+
+msgid "manager.setup.notifyUsers.sending"
+msgstr "电子邮件发送中。 在发送完成之前，请不要退出。"
+
+msgid "manager.setup.notifyUsers.sent"
+msgstr "电子邮件已成功发送给所有收件人。"
+
+msgid "manager.setup.notifyUsers.sendAnother"
+msgstr "发送另一封电子邮件"
+
+msgid "manager.setup.openAccessPolicy"
+msgstr "开放存取政策"
+
+msgid "manager.setup.openAccessPolicy.description"
+msgstr "如果提供对所有已发布内容的即时免费访问，则可以输入“开放存取策略”的描述。"
+
+msgid "manager.setup.pageHeaderLogoImageInvalid"
+msgstr "无效的页面头部Logo图片格式或者上传失败，有效的格式有 .gif, .jpg, or .png."
+
+msgid "manager.setup.pageFooter"
+msgstr "页脚"
+
+msgid "manager.setup.pageFooter.description"
+msgstr "输入您想要显示在网站底部的任何图像，文本或HTML代码。"
+
+msgid "manager.setup.peerReview.description"
+msgstr "概述针对读者和作者的同行评审政策和流程。 该描述通常包括通常用于审阅提交内容的审阅者数量，要求审阅者判断提交内容的标准，进行审阅所需的预期时间以及用于选择审阅者的原则。"
+
+msgid "manager.setup.principalContact"
+msgstr "主要联系人"
+
+msgid "manager.setup.principalContactDescription"
+msgstr "输入联系人详细信息，通常是主要编辑，管理编辑或行政人员职位的联系方式，这些信息可以显示在您的公共访问网站上。"
+
+msgid "manager.setup.privacyStatement"
+msgstr "隐私声明"
+
+msgid "manager.setup.dateTime"
+msgstr "日期与时间"
+
+msgid "manager.setup.dateTime.descriptionTitle"
+msgstr "日期和时间格式"
+
+msgid "manager.setup.dateTime.description"
+msgstr "选择日期和时间的首选格式。 可以使用特殊的<a href='http://php.net/manual/zh/datetime.format.php#refsect1-datetime.format-parameters'>格式化字符</a>输入自定义格式。"
+
+msgid "manager.setup.dateTime.longDate"
+msgstr "日期"
+
+msgid "manager.setup.dateTime.shortDate"
+msgstr "日期（短）"
+
+msgid "manager.setup.dateTime.time"
+msgstr "时间"
+
+msgid "manager.setup.dateTime.longDateTime"
+msgstr "日期与时间"
+
+msgid "manager.setup.dateTime.shortDateTime"
+msgstr "日期与时间（短）"
+
+msgid "manager.setup.dateTime.custom"
+msgstr "自定义"
+
+msgid "manager.setup.privacyStatement.description"
+msgstr "该声明将在用户注册，作者提交以及公开可用的“隐私”页面上显示。 在某些地区，法律要求您在此隐私政策中披露如何处理用户数据。"
+
+msgid "manager.setup.reviewOptions.defaultReviewResponseTime"
+msgstr "默认回复期限"
+
+msgid "manager.setup.reviewOptions.defaultReviewCompletionTime"
+msgstr "默认完成期限"
+
+msgid "manager.setup.reviewOptions.numWeeksPerResponse"
+msgstr "接受或拒绝审核请求的周数。"
+
+msgid "manager.setup.reviewOptions.neverSendReminder"
+msgstr "永不提醒"
+
+msgid "manager.setup.reviewOptions.noteOnModification"
+msgstr "在编辑过程中，可以为每个评论修改默认值。"
+
+msgid "manager.setup.reviewOptions.reminders.response"
+msgstr "回复提醒"
+
+msgid "manager.setup.reviewOptions.reminders.response.description"
+msgstr "如果审阅者在回复到期日之后的许多天未回复审阅请求，则发送电子邮件提醒。"
+
+msgid "manager.setup.reviewOptions.reminders.submit"
+msgstr "审阅提醒"
+
+msgid "manager.setup.reviewOptions.reminders.submit.description"
+msgstr "如果审阅者在审阅截止日期之后的指定天数内仍未提交推荐，将发送电子邮件提醒。"
+
+msgid "manager.setup.reviewOptions.reviewMode"
+msgstr "默认审阅模式"
+
+#, fuzzy
+msgid "manager.setup.reviewOptions.showAnonymousReviewLink"
+msgstr "在上传过程中提供指向<button type =\"button\">确保盲审</button>的链接"
+
+msgid "manager.setup.sponsors.note"
+msgstr "赞助关系和政策说明"
+
+msgid "manager.setup.sponsors.description"
+msgstr "例如：学术协会，大学部门，合作者等。赞助者将会公开展示。"
+
+msgid "manager.setup.styleSheetDescription"
+msgstr "经验丰富的Web开发人员可以上传CSS文件，以进一步自定义网站的外观。"
+
+msgid "manager.setup.technicalSupportContact"
+msgstr "技术支持联系方式"
+
+msgid "manager.setup.technicalSupportContactDescription"
+msgstr "一个可以帮助编辑，作者和审稿人解决提交，编辑，审阅或出版材料方面的问题的联系人。"
+
+msgid "manager.setup.theme"
+msgstr "主题"
+
+msgid "manager.setup.institutions"
+msgstr ""
+
+msgid "manager.setup.theme.description"
+msgstr "新主题可以从此页面顶部的“插件”选项卡安装。"
+
+msgid "manager.setup.theme.notFound"
+msgstr "您选择的主题未安装或启用。"
+
+msgid "manager.setup.workflow.beginSubmissionHelp.description"
+msgstr ""
+
+msgid "manager.setup.workflow.uploadFilesHelp.description"
+msgstr ""
+
+msgid "manager.setup.workflow.contributorsHelp.description"
+msgstr ""
+
+msgid "manager.setup.workflow.detailsHelp.description"
+msgstr ""
+
+msgid "manager.setup.workflow.forTheEditorsHelp.description"
+msgstr ""
+
+msgid "manager.setup.workflow.reviewHelp.description"
+msgstr ""
+
+msgid "manager.setup.workflow.guidance"
+msgstr ""
+
+msgid "manager.setup.submissionPreparationChecklist"
+msgstr "投稿准备清单"
+
+#, fuzzy
+msgid "manager.setup.submissionPreparationChecklistDescription"
+msgstr "在提交一份投稿文章给这个期刊时，作者首先会被要求检查是否完成「投稿准备清单」中的每个项目，才能继续下一步。这份清单也会出现在「期刊介绍」内的「作者须知」栏位中。这份清单能够在下面进行编辑，而所有的项目将会需要作者进行检查后，才能继续他们的投稿流程。"
+
+#, fuzzy
+msgid "manager.sections.form.deactivateSection"
+msgstr "停用此栏目，不允许对其进行新的提交。"
+
+msgid "manager.sections.confirmDeactivateSection"
+msgstr "您确定要停用此栏目吗？"
+
+msgid "manager.sections.confirmActivateSection"
+msgstr "您确定要激活此栏目吗？"
+
+msgid "manager.sections.form.assignEditors"
+msgstr ""
+
+msgid "manager.sections.form.assignEditors.description"
+msgstr ""
+
+msgid "manager.sections.form.assignEditorAs"
+msgstr ""
+
+msgid "manager.categories.form.assignEditors.description"
+msgstr ""
+
+msgid "manager.siteAccessOptions.siteAccessOptions"
+msgstr "网站访问选项"
+
+msgid "manager.statistics.statistics.count.value"
+msgstr "{$count} ({$percentage}%)"
+
+msgid "manager.statistics.statistics.totalNewValue"
+msgstr "{$numTotal} ({$numNew} new)"
+
+msgid "manager.users"
+msgstr "用户"
+
+msgid "plugins.categories.metadata"
+msgstr "元数据插件"
+
+msgid "plugins.categories.metadata.description"
+msgstr "元数据插件采用附加的元数据标准。"
+
+msgid "plugins.categories.auth"
+msgstr "验证插件"
+
+msgid "plugins.categories.blocks"
+msgstr "单元插件"
+
+msgid "plugins.categories.blocks.description"
+msgstr "单元插件是可插入的UI组件，例如各种边栏工具."
+
+msgid "plugins.categories.gateways.description"
+msgstr "网关插件提供实时数据到外部系统."
+
+msgid "plugins.categories.gateways"
+msgstr "网关插件"
+
+msgid "plugins.categories.generic"
+msgstr "通用插件"
+
+msgid "plugins.categories.importexport.description"
+msgstr "导入/导出插件可以用来与其他系统传输内容."
+
+msgid "plugins.categories.importexport"
+msgstr "导入／导出 插件"
+
+msgid "plugins.categories.paymethod.description"
+msgstr "支付插件落实处理各种在线支付流程."
+
+msgid "plugins.categories.paymethod"
+msgstr "支付插件"
+
+msgid "plugins.categories.reports.description"
+msgstr "报告插件是用来实现各种形式的报告和数据提取."
+
+msgid "plugins.categories.reports"
+msgstr "报告插件"
+
+msgid "plugins.categories.themes.description"
+msgstr "主题插件用户更改系统显示样式."
+
+msgid "plugins.categories.themes"
+msgstr "主题插件"
+
+msgid "plugins.categories.oaiMetadataFormats"
+msgstr "OAI源数据插件"
+
+msgid "plugins.categories.oaiMetadataFormats.description"
+msgstr "这些格式插件表达OAI通信的元数据."
+
+msgid "plugins.categories.pubIds"
+msgstr "公共标识符插件"
+
+msgid "plugins.categories.pubIds.description"
+msgstr "这些插件实现了对公共标识符的支持。"
+
+msgid "manager.plugins.copyError"
+msgstr "插件未成功复制。 这可能是权限问题。 请确保Web服务器能够写入插件目录（包括子目录），但不要忘记稍后再次对其进行保护。"
+
+msgid "manager.plugins.delete"
+msgstr "删除插件"
+
+msgid "manager.plugins.installConfirm"
+msgstr "您确定要安装此插件吗？"
+
+msgid "manager.plugins.upgradeConfirm"
+msgstr "您确定要升级此插件吗？"
+
+msgid "grid.action.installPlugin"
+msgstr "安装或升级此插件"
+
+msgid "manager.plugins.deleteConfirm"
+msgstr "您确定要从系统中删除此插件吗？"
+
+msgid "manager.plugins.deleteDescription"
+msgstr "通过点击删除，您将从服务器的文件系统中删除此插件。"
+
+msgid "manager.plugins.deleteError"
+msgstr "无法从文件系统中删除插件\" {$pluginName}\"。 这可能是权限问题。 请确保Web服务器能够写入插件目录（包括子目录），但不要忘记稍后再次对其进行保护。"
+
+msgid "manager.plugins.deleteSuccess"
+msgstr "插件 \"{$pluginName}\" 已成功删除"
+
+msgid "manager.plugins.description"
+msgstr "该页面允许Manager查看和配置当前安装的插件。 插件根据其功能分为几类。 下面列出了类别，并且在每个类别中列出了其当前的插件集。"
+
+msgid "manager.plugins.doesNotExist"
+msgstr "插件 \"{$pluginName}\" 不存在"
+
+msgid "manager.plugins.fileSelectError"
+msgstr "请先选择一个文件"
+
+msgid "manager.plugins.upload"
+msgstr "上传新插件"
+
+msgid "manager.plugins.uploadDescription"
+msgstr "此表单可让您上载并安装新的插件。 请确保将插件压缩为 .tar.gz 文件。"
+
+msgid "manager.plugins.uploadFailed"
+msgstr "请确保选择了要上传的文件。"
+
+msgid "manager.plugins.installed"
+msgstr "已安装的插件"
+
+msgid "manager.plugins.pluginGallery"
+msgstr "插件库"
+
+msgid "manager.plugins.pluginGallery.overview"
+msgstr "总览"
+
+msgid "manager.plugins.pluginGallery.installation"
+msgstr "安装"
+
+msgid "manager.plugins.pluginGallery.latestCompatible"
+msgstr "最新兼容版本"
+
+msgid "manager.plugins.pluginGallery.certifications.official"
+msgstr "官方"
+
+msgid "manager.plugins.pluginGallery.certifications.official.description"
+msgstr "该插件由 Public Knowledge Project 团队开发和维护。"
+
+msgid "manager.plugins.pluginGallery.certifications.reviewed"
+msgstr "已审核"
+
+msgid "manager.plugins.pluginGallery.certifications.reviewed.description"
+msgstr "该插件已通过 Public Knowledge Project 团队的审查和批准。"
+
+msgid "manager.plugins.pluginGallery.certifications.partner"
+msgstr "合作伙伴"
+
+msgid "manager.plugins.pluginGallery.certifications.partner.description"
+msgstr "该插件由我们的开发合作伙伴之一提供。"
+
+msgid "manager.plugins.pluginGallery.maintainer"
+msgstr "维护者"
+
+msgid "manager.plugins.pluginGallery.version"
+msgstr "v{$version} 于 {$date} 发布"
+
+msgid "manager.plugins.pluginGallery.homepage"
+msgstr "主页"
+
+msgid "manager.plugins.pluginGallery.summary"
+msgstr "摘要"
+
+msgid "manager.plugins.pluginGallery.status"
+msgstr "状态"
+
+msgid "manager.plugins.noInstalledVersion"
+msgstr "该插件尚未安装。"
+
+msgid "manager.plugins.noCompatibleVersion"
+msgstr "当前没有与此插件兼容的版本。"
+
+msgid "manager.plugins.installedVersionNewer"
+msgstr "插件已安装，并且比库中可用的版本新。"
+
+msgid "manager.plugins.installedVersionOlder"
+msgstr "插件已安装，但可以更新为较新版本。"
+
+msgid "manager.plugins.installedVersionNewest"
+msgstr "插件已安装并且是最新的。"
+
+msgid "manager.plugins.installedVersionNewer.short"
+msgstr "比可用的版本新"
+
+msgid "manager.plugins.installedVersionOlder.short"
+msgstr "可以升级"
+
+msgid "manager.plugins.installedVersionNewest.short"
+msgstr "最新"
+
+msgid "manager.plugins.noCompatibleVersion.short"
+msgstr "不可用"
+
+msgid "manager.plugins.installFailed"
+msgstr "安装失败。  {$errorString}"
+
+msgid "manager.plugins.installSuccessful"
+msgstr "成功安装版本 {$versionNumber}"
+
+msgid "manager.plugins.invalidPluginArchive"
+msgstr "上传的插件归档文件不包含与插件名称相对应的文件夹。"
+
+msgid "manager.plugins.wrongCategory"
+msgstr "上传的插件不对应升级后的插件类别。"
+
+msgid "manager.plugins.wrongName"
+msgstr "上传的插件中的 version.xml 包含与升级后的插件名称不匹配的插件名称。"
+
+msgid "manager.plugins.pleaseInstall"
+msgstr "插件不存在。 请安装"
+
+msgid "manager.plugins.pleaseUpgrade"
+msgstr "插件已经存在，但比已安装的版本新。 请升级"
+
+msgid "manager.plugins.settings"
+msgstr "设置"
+
+msgid "manager.plugins.upgrade"
+msgstr "升级插件"
+
+msgid "manager.plugins.upgradeDescription"
+msgstr "该表格允许您升级插件。 请确保将插件压缩为.tar.gz文件。"
+
+msgid "manager.plugins.upgradeFailed"
+msgstr "升级失败。  {$errorString}"
+
+msgid "manager.plugins.upgradeSuccessful"
+msgstr "成功升级到版本 {$versionString}"
+
+msgid "manager.plugins.uploadError"
+msgstr "上传文件时出错"
+
+msgid "manager.plugins.uploadPluginDir"
+msgstr "选择插件文件"
+
+msgid "manager.plugins.versionFileInvalid"
+msgstr "插件目录中的 version.xml 包含无效数据。"
+
+msgid "manager.plugins.versionFileNotFound"
+msgstr "在插件目录中找不到 version.xml"
+
+msgid "notification.localeEnabled"
+msgstr "语言环境已启用。"
+
+msgid "notification.localeDisabled"
+msgstr "语言环境已禁用。"
+
+msgid "notification.primaryLocaleDefined"
+msgstr "{$locale} 被设定为首选语言环境。"
+
+msgid "notification.localeInstalled"
+msgstr "所有选定的语言环境均已安装并激活。"
+
+msgid "notification.localeUninstalled"
+msgstr "语言环境 {$locale} 已被卸载。"
+
+msgid "notification.localeReloaded"
+msgstr "已为 {$contextName} 重新加载 {$locale} 语言环境。"
+
+msgid "notification.localeSettingsSaved"
+msgstr "语言环境设置已保存。"
+
+msgid "notification.localeSettingsCannotBeSaved"
+msgstr "无法保存语言设置。 每个选项必须至少启用一种语言"
+
+msgid "notification.editedUser"
+msgstr "用户已编辑。"
+
+msgid "manager.distribution.license"
+msgstr "许可证"
+
+msgid "manager.distribution.license.other"
+msgstr "其他许可证URL"
+
+msgid "manager.distribution.licenseTerms"
+msgstr "许可条款"
+
+msgid "manager.distribution.licenseTerms.description"
+msgstr "输入要与已发布的作品一起显示的公共许可条款。"
+
+msgid "manager.distribution.customHeaders"
+msgstr "自定义标签"
+
+msgid "manager.distribution.customHeaders.description"
+msgstr "添加您希望插入每个页面顶部的自定义HTML标签，也称为元标签。 在此处添加标签之前，请咨询技术顾问。"
+
+msgid "manager.paymentMethod"
+msgstr "付款"
+
+msgid "manager.paymentMethod.title"
+msgstr "支付方式"
+
+msgid "manager.paymentMethod.none"
+msgstr "未选择付款方式"
+
+msgid "manager.paymentMethod.method"
+msgstr "付款方式"
+
+msgid "manager.paymentMethod.currency"
+msgstr "货币"
+
+msgid "settings.roles.roleOptions"
+msgstr "角色选项"
+
+msgid "settings.roles.permitSelfRegistration"
+msgstr "允许用户自行注册"
+
+msgid "settings.roles.recommendOnly"
+msgstr "仅允许该角色推荐审阅决定，并且将要求授权编辑记录最终决定。"
+
+msgid "settings.roles.roleName"
+msgstr "角色名称"
+
+msgid "settings.roles.roleAbbrev"
+msgstr "缩写"
+
+msgid "settings.roles.assignedStages"
+msgstr "分配的阶段"
+
+msgid "settings.roles.stages"
+msgstr "阶段"
+
+msgid "settings.roles.roleDetails"
+msgstr "角色详细信息"
+
+msgid "settings.roles.from"
+msgstr "权限等级"
+
+msgid "settings.roles.removeText"
+msgstr "您将要从此上下文中删除此角色。 此操作还将删除相关设置以及该角色的所有用户分配。 你想继续吗？"
+
+msgid "settings.roles.nameRequired"
+msgstr "您需要定义一个角色名称。"
+
+msgid "settings.roles.abbrevRequired"
+msgstr "您需要定义一个角色缩写。"
+
+msgid "settings.roles.uniqueName"
+msgstr "您需要定义一个唯一的角色名称。"
+
+msgid "settings.roles.uniqueAbbrev"
+msgstr "您需要定义一个唯一的角色缩写。"
+
+msgid "settings.roles.roleIdRequired"
+msgstr "您需要定义一个角色权限等级。"
+
+msgid "settings.roles.stageIdRequired"
+msgstr "您需要定义一个分配的阶段。"
+
+msgid "settings.roles.permitMetadataEdit"
+msgstr "允许提交元数据编辑。"
+
+msgid "settings.libraryFiles.fileRequired"
+msgstr "需要一个库文件。 请确保您已选择并上传了文件。"
+
+msgid "settings.libraryFiles.nameRequired"
+msgstr "该库文件的名称是必需的。"
+
+msgid "settings.libraryFiles.typeRequired"
+msgstr "该库文件需要一个文件类型。"
+
+msgid "settings.libraryFiles.category.contracts"
+msgstr "合约"
+
+msgid "settings.libraryFiles.category.marketing"
+msgstr "营销"
+
+msgid "settings.libraryFiles.category.permissions"
+msgstr "权限"
+
+msgid "settings.libraryFiles.category.reports"
+msgstr "报告"
+
+msgid "settings.libraryFiles.category.other"
+msgstr "其他"
+
+msgid "settings.libraryFiles.public.viewInstructions"
+msgstr "<p>如果启用了“公共访问”，则可以下载该库文件，网址为：<blockquote> {$downloadUrl} </blockquote> </p>"
+
+msgid "settings.libraryFiles.public.selectLibraryFiles"
+msgstr "选择要附加的库文件"
+
+msgid "grid.action.addGenre"
+msgstr "添加组件"
+
+msgid "grid.action.editGenre"
+msgstr "编辑此组件"
+
+msgid "grid.action.deleteGenre"
+msgstr "删除该组件"
+
+msgid "grid.action.restoreGenres"
+msgstr "将组件还原为默认设置"
+
+msgid "manager.setup.genres.label"
+msgstr "文件类型"
+
+msgid "manager.setup.genres.dependent"
+msgstr "这些依赖文件（例如由 HTML 文件显示的图像）不会与已发布的内容一起显示。"
+
+msgid "manager.setup.genres.supplementary"
+msgstr "这些补充文件（例如数据集和研究材料）将与主要出版物文件分开显示。"
+
+msgid "manager.setup.genres.key"
+msgstr "键"
+
+msgid "manager.setup.genres.key.description"
+msgstr "此类型的可选短符号标识符。"
+
+msgid "manager.setup.genres.key.exists"
+msgstr "键已经存在。"
+
+msgid "manager.setup.genres.key.alphaNumeric"
+msgstr "该键只能包含字母数字字符，下划线和连字符，并且必须以字母数字字符开头和结尾。"
+
+msgid "manager.setup.genres.metatadata"
+msgstr "文件元数据"
+
+msgid "manager.setup.genres.metatadata.description"
+msgstr ""
+
+msgid "manager.setup.genres.submitRequired.label"
+msgstr ""
+
+msgid "manager.setup.genres.submitRequired.description"
+msgstr ""
+
+msgid "manager.setup.genres.submitRequired.yes"
+msgstr ""
+
+msgid "manager.setup.genres.submitRequired.no"
+msgstr ""
+
+msgid "manager.settings.wizard"
+msgstr "设置向导"
+
+msgid "manager.users.roleRequired"
+msgstr "您需要选择至少一个与该用户关联的角色。"
+
+msgid "manager.website"
+msgstr "网站"
+
+msgid "manager.website.title"
+msgstr "网站设定"
+
+msgid "manager.workflow"
+msgstr "工作流程"
+
+msgid "manager.workflow.title"
+msgstr "工作流程设定"
+
+msgid "manager.distribution"
+msgstr "发行"
+
+msgid "manager.distribution.title"
+msgstr "发行设置"
+
+msgid "manager.reviewForms"
+msgstr "审稿表单管理"
+
+msgid "manager.reviewForms.confirmActivate"
+msgstr "您确定要激活此审阅表吗？ 将其分配给审阅后，您将无法再将其停用。"
+
+msgid "manager.reviewForms.confirmDeactivate"
+msgstr "您确定要停用此审阅表吗？ 它将不再可用于新的审阅任务。"
+
+msgid "manager.reviewForms.confirmCopy"
+msgstr "您确定要创建此审阅表的副本吗？"
+
+msgid "manager.reviewForms.completed"
+msgstr "完成"
+
+msgid "manager.reviewForms.confirmDelete"
+msgstr "您确定要删除此审阅表吗？"
+
+msgid "manager.reviewForms.create"
+msgstr "创建审阅表单"
+
+msgid "manager.reviewForms.description"
+msgstr "描述"
+
+msgid "manager.reviewForms.edit"
+msgstr "审稿表单"
+
+msgid "manager.reviewForms.form.titleRequired"
+msgstr "审稿表单的标题是必须的。"
+
+msgid "manager.reviewForms.inReview"
+msgstr "审阅中"
+
+msgid "manager.reviewForms.list.description"
+msgstr "在这里创建的审稿表单是专门为审稿人准备的。在这里可以创建专门为期刊的某个栏目而设计的审稿表单，编辑可以在指派审稿的时候选择不同的表单。所有的表单都提供了一个选择功能，让编辑可以根据需要把审稿表单的内容与作者分享。"
+
+msgid "manager.reviewForms.noneChosen"
+msgstr "None / Free Form Review"
+
+msgid "manager.reviewForms.noneCreated"
+msgstr "无已创建表单"
+
+msgid "manager.reviewForms.noneUsed"
+msgstr "没有使用任何审阅表格。"
+
+msgid "manager.reviewForms.preview"
+msgstr "预览表单"
+
+msgid "manager.reviewForms.reviewFormData"
+msgstr "审阅表格数据"
+
+msgid "manager.reviewForms.title"
+msgstr "名称"
+
+msgid "manager.reviewFormElement.changeType"
+msgstr "警告：将审稿表单元素类型从一个多选修改为开放式类型，会导致多选选项被删除。"
+
+msgid "manager.reviewFormElements"
+msgstr "表单项目"
+
+msgid "manager.reviewFormElements.addResponseItem"
+msgstr "添加选择"
+
+msgid "manager.reviewFormElements.checkboxes"
+msgstr "多选框(你可以选择一个或者多个)"
+
+msgid "manager.reviewFormElements.chooseType"
+msgstr "选择项目类型"
+
+msgid "manager.reviewFormElements.confirmDelete"
+msgstr "您确认删除正在使用中的审稿表单元素?"
+
+msgid "manager.reviewFormElements.copyTo"
+msgstr "复制到:"
+
+msgid "manager.reviewFormElements.create"
+msgstr "创建新项目"
+
+msgid "manager.reviewFormElements.dropdownbox"
+msgstr "下拉框"
+
+msgid "manager.reviewFormElements.edit"
+msgstr "编辑表单项目"
+
+msgid "manager.reviewFormElements.elementType"
+msgstr "项目类型"
+
+msgid "manager.reviewFormElements.form.elementTypeRequired"
+msgstr "要求一个项目类型"
+
+msgid "manager.reviewFormElements.form.questionRequired"
+msgstr "要求一个问题"
+
+msgid "manager.reviewFormElements.noneCreated"
+msgstr "没有表单项目被创建"
+
+msgid "manager.reviewFormElements.possibleResponse"
+msgstr "选择"
+
+msgid "manager.reviewFormElements.question"
+msgstr "项目"
+
+msgid "manager.reviewFormElements.description"
+msgstr "描述"
+
+msgid "manager.reviewFormElements.radiobuttons"
+msgstr "单选框 (你只能选择一个)"
+
+msgid "manager.reviewFormElements.required"
+msgstr "R要求审稿人完成项目"
+
+msgid "manager.reviewFormElements.included"
+msgstr "包含在发给作者的消息中"
+
+msgid "manager.reviewFormElements.smalltextfield"
+msgstr "单字文本框"
+
+msgid "manager.reviewFormElements.textarea"
+msgstr "扩展文本框"
+
+msgid "manager.reviewFormElements.textfield"
+msgstr "单行文本框"
+
+msgid "manager.reviewFormElements.viewable"
+msgstr "可见的（对于作者）"
+
+msgid "grid.action.createReviewForm"
+msgstr "创建一个新的审阅表"
+
+msgid "manager.setup.competingInterests.required"
+msgstr "在同行评审中要求提供利益冲突声明。"
+
+msgid "manager.setup.licenseURLDescription"
+msgstr "描述许可证的网页的URL（如果有）。"
+
+msgid "manager.setup.metadata.submission"
+msgstr "提交表单"
+
+msgid "manager.setup.metadata.coverage.enable"
+msgstr "启用覆盖范围元数据"
+
+msgid "manager.setup.metadata.coverage.noRequest"
+msgstr "在提交过程中，请勿向作者请求覆盖范围元数据。"
+
+msgid "manager.setup.metadata.coverage.request"
+msgstr "要求作者在提交过程中建议覆盖范围元数据。"
+
+msgid "manager.setup.metadata.coverage.require"
+msgstr "要求作者在接受他们的投稿之前，建议覆盖范围元数据。"
+
+msgid "manager.setup.metadata.keywords.description"
+msgstr "关键字通常是一到三个词的短语，用于指示提交的主要主题。"
+
+msgid "manager.setup.metadata.keywords.enable"
+msgstr "启用关键字元数据"
+
+msgid "manager.setup.metadata.keywords.noRequest"
+msgstr ""
+
+msgid "manager.setup.metadata.keywords.request"
+msgstr ""
+
+msgid "manager.setup.metadata.keywords.require"
+msgstr ""
+
+msgid "manager.setup.metadata.rights.description"
+msgstr "提交内容所拥有的任何权利，包括知识产权（IPR），版权和各种产权。"
+
+msgid "manager.setup.metadata.rights.enable"
+msgstr "启用权利元数据"
+
+msgid "manager.setup.metadata.rights.noRequest"
+msgstr "在提交过程中，不要求作者披露权利。"
+
+msgid "manager.setup.metadata.rights.request"
+msgstr ""
+
+msgid "manager.setup.metadata.rights.require"
+msgstr ""
+
+msgid "manager.setup.metadata.source.description"
+msgstr ""
+
+msgid "manager.setup.metadata.source.enable"
+msgstr "启用源元数据"
+
+msgid "manager.setup.metadata.source.noRequest"
+msgstr "在提交过程中，不向作者请求源URL。"
+
+msgid "manager.setup.metadata.source.request"
+msgstr "要求作者在提交过程中提供源URL。"
+
+msgid "manager.setup.metadata.source.require"
+msgstr "要求作者接受他们提交之前提供源URL。"
+
+msgid "manager.setup.metadata.subjects.description"
+msgstr "主题将是描述提交主题的关键字，关键短语或分类代码。"
+
+msgid "manager.setup.metadata.subjects.enable"
+msgstr ""
+
+msgid "manager.setup.metadata.subjects.noRequest"
+msgstr ""
+
+msgid "manager.setup.metadata.subjects.request"
+msgstr ""
+
+msgid "manager.setup.metadata.subjects.require"
+msgstr ""
+
+msgid "manager.setup.metadata.type.description"
+msgstr "提交主要内容的性质或类型。 该类型通常为“文本”，但也可以为“数据集”，“图像”或任何<a target=\"_blank\" href=\"https://www.dublincore.org/specifications/dublin-core/dcmi-terms/\">都柏林核心类型</a>。"
+
+msgid "manager.setup.metadata.type.enable"
+msgstr ""
+
+msgid "manager.setup.metadata.type.noRequest"
+msgstr ""
+
+msgid "manager.setup.metadata.type.request"
+msgstr ""
+
+msgid "manager.setup.metadata.type.require"
+msgstr ""
+
+msgid "manager.setup.metadata.disciplines.description"
+msgstr ""
+
+msgid "manager.setup.metadata.disciplines.enable"
+msgstr ""
+
+msgid "manager.setup.metadata.disciplines.noRequest"
+msgstr ""
+
+msgid "manager.setup.metadata.disciplines.request"
+msgstr ""
+
+msgid "manager.setup.metadata.disciplines.require"
+msgstr ""
+
+msgid "manager.setup.metadata.agencies.description"
+msgstr ""
+
+msgid "manager.setup.metadata.agencies.enable"
+msgstr ""
+
+msgid "manager.setup.metadata.agencies.noRequest"
+msgstr ""
+
+msgid "manager.setup.metadata.agencies.request"
+msgstr ""
+
+msgid "manager.setup.metadata.agencies.require"
+msgstr ""
+
+msgid "manager.setup.metadata.citations.description"
+msgstr ""
+
+msgid "manager.setup.metadata.citations.enable"
+msgstr ""
+
+msgid "manager.setup.metadata.citations.noRequest"
+msgstr ""
+
+msgid "manager.setup.metadata.citations.request"
+msgstr ""
+
+msgid "manager.setup.metadata.citations.require"
+msgstr ""
+
+msgid "manager.setup.metadata.dataAvailability.description"
+msgstr ""
+
+msgid "manager.setup.metadata.dataAvailability.enable"
+msgstr ""
+
+msgid "manager.setup.metadata.dataAvailability.noRequest"
+msgstr ""
+
+msgid "manager.setup.metadata.dataAvailability.request"
+msgstr ""
+
+msgid "manager.setup.metadata.dataAvailability.require"
+msgstr ""
+
+msgid "plugins.importexport.common.validationErrors"
+msgstr ""
+
+msgid "plugins.importexport.common.warningsEncountered"
+msgstr ""
+
+msgid "plugins.importexport.common.errorsOccured"
+msgstr ""
+
+msgid "plugins.importexport.common.id"
+msgstr ""
+
+msgid "plugins.importexport.common.error.unknownElement"
+msgstr ""
+
+msgid "plugins.importexport.common.error.unknownGenre"
+msgstr ""
+
+msgid "plugins.importexport.common.error.unknownEncoding"
+msgstr ""
+
+msgid "plugins.importexport.common.error.encodingError"
+msgstr ""
+
+msgid "plugins.importexport.common.error.unknownUserGroup"
+msgstr ""
+
+msgid "plugins.importexport.common.error.userGroupMissing"
+msgstr ""
+
+msgid "plugins.importexport.common.error.missingGivenName"
+msgstr ""
+
+msgid "plugins.importexport.common.error.unknownUploader"
+msgstr ""
+
+msgid "plugins.importexport.common.error.temporaryFileFailed"
+msgstr ""
+
+msgid "plugins.importexport.common.error.filesizeMismatch"
+msgstr ""
+
+msgid "plugins.importexport.common.error.duplicateRevisionForSubmission"
+msgstr ""
+
+msgid "plugins.importexport.native.error.submissionFileImportFailed"
+msgstr ""
+
+msgid "plugins.importexport.native.error.submissionFileSkipped"
+msgstr ""
+
+msgid "plugins.importexport.user.importExportErrors"
+msgstr ""
+
+msgid "plugins.importexport.user.error.userHasNoPassword"
+msgstr ""
+
+msgid "plugins.importexport.user.error.passwordHasBeenChanged"
+msgstr ""
+
+msgid "plugins.importexport.user.error.plainPasswordNotValid"
+msgstr ""
+
+msgid "plugins.importexport.user.error.usernameEmailMismatch"
+msgstr ""
+
+msgid "plugins.importexport.common.settings.form.testMode.label"
+msgstr ""
+
+msgid "manager.navigationMenus.form.title"
+msgstr "标题"
+
+msgid "manager.navigationMenus.form.path"
+msgstr "路径"
+
+msgid "manager.navigationMenus"
+msgstr "导航"
+
+msgid "manager.navigationMenus.form.viewInstructions"
+msgstr "<p>可以在以下页面访问此页面：<blockquote> {$pagesPath} </blockquote> ...其中％PATH％是在上面输入的路径。 <strong>注意：</strong>不能有两个页面具有相同的路径。 使用系统内置的路径可能会导致您无法使用重要功能。</p>"
+
+msgid "manager.navigationMenus.form.content"
+msgstr "内容"
+
+msgid "manager.navigationMenus.form.pathRegEx"
+msgstr "路径字段只能包含字母数字字符以及“.”，“ /”，“-”和“ _”。"
+
+msgid "manager.navigationMenus.form.duplicatePath"
+msgstr "此路径已经存在于另一个导航菜单中。"
+
+msgid "manager.navigationMenus.form.duplicateTitles"
+msgstr "该标题已经存在于另一个导航菜单中。"
+
+msgid "manager.navigationMenus.form.titleRequired"
+msgstr "标题为必填项"
+
+msgid "manager.navigationMenuItems"
+msgstr "导航菜单项"
+
+msgid "manager.navigationMenus.assignedMenuItems"
+msgstr "分配的菜单项"
+
+msgid "manager.navigationMenus.unassignedMenuItems"
+msgstr "未分配的菜单项"
+
+msgid "manager.navigationMenus.form.navigationMenuArea"
+msgstr "已激活主题的导航区域"
+
+msgid "manager.navigationMenus.form.navigationMenuAreaMessage"
+msgstr "选择一个导航区域"
+
+msgid "manager.navigationMenus.form.menuAssigned"
+msgstr "一个导航菜单已经分配给了该区域。"
+
+msgid "manager.navigationMenus.form.url"
+msgstr "URL"
+
+msgid "manager.navigationMenus.form.customUrlError"
+msgstr "必须提供一个URL"
+
+msgid "manager.navigationMenus.form.conditionalDisplay"
+msgstr "了解有关何时显示或隐藏此菜单项的更多信息。"
+
+msgid "manager.navigationMenus.form.submenuWarning"
+msgstr "当一个菜单项打开子菜单时，并非所有设备都会遵循其链接。 例如，如果您有一个“关于”项目，该项目通过“联系人”和“编辑团队”打开一个子菜单，则可能无法在所有设备上访问“关于”链接。 在默认菜单中，这是通过创建第二个菜单项“关于期刊”来处理的，该菜单项出现在子菜单中。"
+
+msgid "manager.navigationMenus.form.navigationMenuItemType"
+msgstr "导航菜单类型"
+
+msgid "manager.navigationMenus.form.navigationMenuItemTypeMessage"
+msgstr "选择导航菜单类型或自定义以制作自己的导航菜单"
+
+msgid "manager.navigationMenus.customPage"
+msgstr "自定义页面"
+
+msgid "manager.navigationMenus.customPage.description"
+msgstr "在您的站点上创建一个自定义页面，并从导航菜单链接到该页面。"
+
+msgid "manager.navigationMenus.remoteUrl"
+msgstr "外部URL"
+
+msgid "manager.navigationMenus.remoteUrl.description"
+msgstr "链接到另一个站点上的任何URL，例如https://pkp.sfu.ca。"
+
+msgid "manager.navigationMenus.about.description"
+msgstr "链接到在“设置”>“期刊”中显示“关于期刊”内容的页面"
+
+msgid "manager.navigationMenus.about.conditionalWarning"
+msgstr ""
+
+msgid "manager.navigationMenus.submissions.description"
+msgstr ""
+
+msgid "manager.navigationMenus.current.description"
+msgstr ""
+
+msgid "manager.navigationMenus.archives.description"
+msgstr ""
+
+msgid "manager.navigationMenus.announcements.description"
+msgstr ""
+
+msgid "manager.navigationMenus.announcements.conditionalWarning"
+msgstr ""
+
+msgid "manager.navigationMenus.login.description"
+msgstr ""
+
+msgid "manager.navigationMenus.register.description"
+msgstr ""
+
+msgid "manager.navigationMenus.dashboard.description"
+msgstr ""
+
+msgid "manager.navigationMenus.profile.description"
+msgstr ""
+
+msgid "manager.navigationMenus.administration.description"
+msgstr ""
+
+msgid "manager.navigationMenus.administration.conditionalWarning"
+msgstr ""
+
+msgid "manager.navigationMenus.logOut.description"
+msgstr ""
+
+msgid "manager.navigationMenus.loggedOut.conditionalWarning"
+msgstr ""
+
+msgid "manager.navigationMenus.loggedIn.conditionalWarning"
+msgstr ""
+
+msgid "manager.navigationMenus.contact.description"
+msgstr ""
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr ""
+
+msgid "manager.navigationMenus.form.typeMissing"
+msgstr ""
+
+msgid "manager.navigationMenus.subscriptions.conditionalWarning"
+msgstr ""
+
+msgid "manager.navigationMenus.search.description"
+msgstr ""
+
+msgid "manager.navigationMenus.privacyStatement.description"
+msgstr ""
+
+msgid "manager.navigationMenus.privacyStatement.conditionalWarning"
+msgstr ""
+
+msgid "grid.category.add"
+msgstr ""
+
+msgid "grid.category.edit"
+msgstr ""
+
+msgid "grid.category.name"
+msgstr ""
+
+msgid "grid.category.urlWillBe"
+msgstr ""
+
+msgid "grid.category.pathAlphaNumeric"
+msgstr ""
+
+msgid "grid.category.pathExists"
+msgstr ""
+
+msgid "grid.category.description"
+msgstr ""
+
+msgid "grid.category.parentCategory"
+msgstr ""
+
+msgid "grid.category.removeText"
+msgstr ""
+
+msgid "grid.category.nameRequired"
+msgstr ""
+
+msgid "grid.category.categoryDetails"
+msgstr ""
+
+msgid "stats.allUsers"
+msgstr ""
+
+msgid "stats.city"
+msgstr "城市"
+
+msgid "stats.views"
+msgstr ""
+
+msgid "stats.downloads"
+msgstr ""
+
+msgid "stats.views.timelineInterval"
+msgstr ""
+
+msgid "stats.downloads.timelineInterval"
+msgstr ""
+
+msgid "stats.countWithYearlyAverage"
+msgstr ""
+
+msgid "stats.daily"
+msgstr ""
+
+msgid "stats.dateRange"
+msgstr ""
+
+msgid "stats.dateRange.allDates"
+msgstr ""
+
+msgid "stats.dateRange.apply"
+msgstr ""
+
+msgid "stats.dateRange.change"
+msgstr ""
+
+msgid "stats.dateRange.customRange"
+msgstr ""
+
+msgid "stats.dateRange.dateDoesNotExist"
+msgstr ""
+
+msgid "stats.dateRange.from"
+msgstr ""
+
+msgid "stats.dateRange.instructions"
+msgstr ""
+
+msgid "stats.dateRange.invalidDate"
+msgstr ""
+
+msgid "stats.dateRange.invalidDateRange"
+msgstr ""
+
+msgid "stats.dateRange.invalidEndDateMax"
+msgstr ""
+
+msgid "stats.dateRange.invalidStartDateMin"
+msgstr ""
+
+msgid "stats.dateRange.last12Months"
+msgstr ""
+
+msgid "stats.dateRange.last30Days"
+msgstr ""
+
+msgid "stats.dateRange.last90Days"
+msgstr ""
+
+msgid "stats.dateRange.lastTwoYears"
+msgstr ""
+
+msgid "stats.dateRange.lastYear"
+msgstr ""
+
+msgid "stats.dateRange.sinceDate"
+msgstr ""
+
+msgid "stats.dateRange.thisYear"
+msgstr ""
+
+msgid "stats.dateRange.to"
+msgstr ""
+
+msgid "stats.dateRange.untilDate"
+msgstr ""
+
+msgid "stats.description.acceptRejectRate"
+msgstr ""
+
+msgid "stats.description.daysToDecision"
+msgstr ""
+
+msgid "stats.description.submissionsSkipped"
+msgstr ""
+
+msgid "stats.descriptionForStat"
+msgstr ""
+
+msgid "stats.editorialActivity"
+msgstr ""
+
+msgid "stats.file.type.primaryFile"
+msgstr ""
+
+msgid "stats.file.type.suppFile"
+msgstr ""
+
+msgid "stats.fileViews"
+msgstr ""
+
+msgid "stats.html"
+msgstr ""
+
+msgid "stats.monthly"
+msgstr ""
+
+msgid "stats.pdf"
+msgstr ""
+
+msgid "stats.geographic.ccAttribution"
+msgstr ""
+
+msgid "stats.geographic.tooltip.label"
+msgstr ""
+
+msgid "stats.downloadReport.betweenDates"
+msgstr ""
+
+msgid "stats.downloadReport.allFilters"
+msgstr ""
+
+msgid "stats.publications.downloadReport.downloadFiles"
+msgstr ""
+
+msgid "stats.publications.downloadReport.downloadFiles.description"
+msgstr ""
+
+msgid "stats.publications.downloadReport.downloadGeographic"
+msgstr ""
+
+msgid "stats.publications.downloadReport.downloadGeographic.description"
+msgstr ""
+
+msgid "stats.region"
+msgstr "地区"
+
+msgid "stats.searchSubmissionDescription"
+msgstr ""
+
+msgid "stats.submissionsActive"
+msgstr ""
+
+msgid "stats.timeline"
+msgstr ""
+
+msgid "stats.timeline.downloadReport.description"
+msgstr ""
+
+msgid "stats.timeline.downloadReport.downloadTimeline"
+msgstr ""
+
+msgid "stats.timelineInterval"
+msgstr ""
+
+msgid "stats.timelineType"
+msgstr ""
+
+msgid "stats.total"
+msgstr ""
+
+msgid "stats.unique"
+msgstr ""
+
+msgid "stats.totalWithinDateRange"
+msgstr ""
+
+msgid "stats.trends"
+msgstr ""
+
+msgid "stats.unknown"
+msgstr ""
+
+msgid "stats.userStatistics"
+msgstr ""
+
+msgid "stats.name.submissionsReceived"
+msgstr ""
+
+msgid "stats.name.submissionsSkipped"
+msgstr ""
+
+msgid "stats.name.submissionsInProgress"
+msgstr ""
+
+msgid "stats.name.submissionsImported"
+msgstr ""
+
+msgid "stats.name.submissionsAccepted"
+msgstr ""
+
+msgid "stats.name.submissionsDeclined"
+msgstr ""
+
+msgid "stats.name.submissionsDeclinedDeskReject"
+msgstr ""
+
+msgid "stats.name.submissionsDeclinedPostReview"
+msgstr ""
+
+msgid "stats.name.submissionsPublished"
+msgstr ""
+
+msgid "stats.name.daysToDecision"
+msgstr ""
+
+msgid "stats.name.daysToAccept"
+msgstr ""
+
+msgid "stats.name.daysToReject"
+msgstr ""
+
+msgid "stats.name.acceptanceRate"
+msgstr ""
+
+msgid "stats.name.declineRate"
+msgstr ""
+
+msgid "stats.name.declinedDeskRate"
+msgstr ""
+
+msgid "stats.name.declinedReviewRate"
+msgstr ""
+
+msgid "plugins.importexport.native.processFailed"
+msgstr ""
+
+msgid "plugins.importexport.native.export.submissions.results"
+msgstr ""
+
+msgid "plugins.importexport.native.export.download.results"
+msgstr ""
+
+msgid "plugins.importexport.native.export.completed"
+msgstr ""
+
+msgid "plugins.importexport.native.export.completed.downloadFile"
+msgstr ""
+
+msgid "plugins.importexport.native.common.any"
+msgstr ""
+
+msgid "plugins.importexport.native.common.error.filter.configuration.count"
+msgstr ""
+
+msgid "plugins.importexport.common.cliError"
+msgstr "错误："
+
+msgid "plugins.importexport.common.error.unknownContext"
+msgstr "指定的期刊路径 \"{$contextPath}\"不存在。"
+
+msgid "plugins.importexport.submission.cli.display"
+msgstr ""
+
+msgid "plugins.importexport.author.exportFailed"
+msgstr ""
+
+msgid "plugins.importexport.publication.exportFailed"
+msgstr ""
+
+msgid "emailTemplate.variable.allReviewersComments"
+msgstr ""
+
+msgid "emailTemplate.variable.authorsWithAffiliation"
+msgstr ""
+
+msgid "emailTemplate.variable.context.passwordLostUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.context.submissionsUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.context.userProfileUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.decision.name"
+msgstr ""
+
+msgid "emailTemplate.variable.decision.description"
+msgstr ""
+
+msgid "emailTemplate.variable.decision.stage"
+msgstr ""
+
+msgid "emailTemplate.variable.decision.round"
+msgstr ""
+
+msgid "emailTemplate.variable.discussion.subject"
+msgstr ""
+
+msgid "emailTemplate.variable.discussion.content"
+msgstr ""
+
+msgid "emailTemplate.variable.editorialReminder.outstandingTasks"
+msgstr ""
+
+msgid "emailTemplate.variable.editorialReminder.numberOfSubmissions"
+msgstr ""
+
+msgid "emailTemplate.variable.recipient.userFullName"
+msgstr ""
+
+msgid "emailTemplate.variable.recipient.username"
+msgstr ""
+
+msgid "emailTemplate.variable.recipient.reviewDueDate"
+msgstr ""
+
+msgid "emailTemplate.variable.recipient.responseDueDate"
+msgstr ""
+
+msgid "emailTemplate.variable.recipient.reviewAssignmentUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.recommendation"
+msgstr ""
+
+msgid "emailTemplate.variable.review.assignedDate"
+msgstr ""
+
+msgid "emailTemplate.variable.review.method"
+msgstr ""
+
+msgid "emailTemplate.variable.review.recommendation"
+msgstr ""
+
+msgid "emailTemplate.variable.review.round"
+msgstr ""
+
+msgid "emailTemplate.variable.review.files"
+msgstr ""
+
+msgid "emailTemplate.variable.review.name"
+msgstr ""
+
+msgid "emailTemplate.variable.reviewType"
+msgstr ""
+
+msgid "emailTemplate.variable.reviewType.doubleAnonymous"
+msgstr ""
+
+msgid "emailTemplate.variable.reviewType.anonymous"
+msgstr ""
+
+msgid "emailTemplate.variable.reviewType.open"
+msgstr ""
+
+msgid "emailTemplate.variable.sender.senderName"
+msgstr ""
+
+msgid "emailTemplate.variable.sender.senderEmail"
+msgstr ""
+
+msgid "emailTemplate.variable.sender.signature"
+msgstr ""
+
+msgid "emailTemplate.variable.site.siteContactName"
+msgstr ""
+
+msgid "emailTemplate.variable.site.siteContactEmail"
+msgstr ""
+
+msgid "emailTemplate.variable.site.siteSignature"
+msgstr ""
+
+msgid "emailTemplate.variable.stageAssignment.editors"
+msgstr ""
+
+msgid "emailTemplate.variable.submission.submissionTitle"
+msgstr ""
+
+msgid "emailTemplate.variable.submission.submissionId"
+msgstr ""
+
+msgid "emailTemplate.variable.submission.submissionAbstract"
+msgstr ""
+
+msgid "emailTemplate.variable.submission.authorsShort"
+msgstr ""
+
+msgid "emailTemplate.variable.submission.authors"
+msgstr ""
+
+msgid "emailTemplate.variable.submission.authorSubmissionUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.submission.submissionUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.submission.submissionPublishedUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.submission.submissionWizardUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.submission.submittingAuthorName"
+msgstr ""
+
+msgid "emailTemplate.variable.passwordResetUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.password"
+msgstr ""
+
+msgid "mailable.reviewerReinstate.name"
+msgstr ""
+
+msgid "mailable.reviewerResendRequest.name"
+msgstr ""
+
+msgid "emailTemplate.variable.submitterName"
+msgstr ""
+
+msgid "emailTemplate.variable.announcementTitle"
+msgstr ""
+
+msgid "emailTemplate.variable.announcementSummary"
+msgstr ""
+
+msgid "emailTemplate.variable.announcementUrl"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.newSubmissions"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.declinedSubmissions"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.acceptedSubmissions"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.otherSubmissions"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.totalSubmissions"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.month"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.year"
+msgstr ""
+
+msgid "emailTemplate.variable.issue.issueIdentification"
+msgstr ""
+
+msgid "emailTemplate.variable.issue.issuePublishedUrl"
+msgstr ""
+
+msgid "mailTemplate.variable.statisticsReportNotify.year"
+msgstr ""
+
+msgid "emailTemplate.variable.statisticsReportNotify.editorialStatsLink"
+msgstr ""
+
+msgid "mailable.reviewerReinstate.description"
+msgstr ""
+
+msgid "mailable.reviewerResendRequest.description"
+msgstr ""
+
+msgid "mailable.reviewerUnassign.name"
+msgstr ""
+
+msgid "mailable.reviewerUnassign.description"
+msgstr ""
+
+msgid "mailable.validateEmailSite.name"
+msgstr ""
+
+msgid "mailable.validateEmailSite.description"
+msgstr ""
+
+msgid "mailable.decision.notifyOtherAuthors.name"
+msgstr ""
+
+msgid "mailable.decision.notifyOtherAuthors.description"
+msgstr ""
+
+msgid "mailable.decision.notifyOtherAuthors.variable.message.description"
+msgstr ""
+
+msgid "mailable.decision.notifyReviewer.name"
+msgstr ""
+
+msgid "mailable.decision.notifyReviewer.description"
+msgstr ""
+
+msgid "mailable.decision.notifyReviewer.variable.decisionDescription"
+msgstr ""
+
+msgid "mailable.decision.notifyReviewer.variable.decisionDescription.accept"
+msgstr ""
+
+msgid "mailable.decision.notifyReviewer.variable.decisionDescription.decline"
+msgstr ""
+
+msgid "mailable.decision.notifyReviewer.variable.decisionDescription.pendingRevisions"
+msgstr ""
+
+msgid "mailable.decision.notifyReviewer.variable.decisionDescription.resubmit"
+msgstr ""
+
+msgid "mailable.decision.notifyReviewer.variable.decisionDescription.unassigned"
+msgstr ""
+
+msgid "mailable.decision.accept.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.accept.notifyAuthor.description"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.decision.backToCopyediting.notifyAuthor.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.decision.backToCopyediting.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.backFromCopyediting.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.backFromCopyediting.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.cancelReviewRound.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.cancelReviewRound.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.decline.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.decline.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.newReviewRound.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.newReviewRound.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.requestRevisions.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.requestRevisions.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.resubmit.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.resubmit.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.revertDecline.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.revertDecline.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.revertInitialDecline.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.revertInitialDecline.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.sendExternalReview.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.sendExternalReview.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.sendToProduction.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.sendToProduction.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.skipReview.notifyAuthor.name"
+msgstr ""
+
+msgid "mailable.decision.skipReview.notifyAuthor.description"
+msgstr ""
+
+msgid "mailable.decision.recommendation.notifyEditors.name"
+msgstr ""
+
+msgid "mailable.decision.recommendation.notifyEditors.description"
+msgstr ""
+
+msgid "mailable.reviewConfirm.name"
+msgstr ""
+
+msgid "mailable.reviewConfirm.description"
+msgstr "这封电子邮件是由一位审查人寄给区段编辑，回复一份审查邀请，并通知区段编辑说已经接受审查邀请而且会在特定的日期之前完成工作。"
+
+msgid "mailable.reviewDecline.name"
+msgstr ""
+
+msgid "mailable.reviewDecline.description"
+msgstr "这封电子邮件是由一位审查人寄给区段编辑以回复一份审查邀请，并通知区段编辑要婉谢审查邀请。"
+
+msgid "mailable.reviewRemind.name"
+msgstr ""
+
+msgid "mailable.reviewRemind.description"
+msgstr ""
+
+msgid "mailable.reviewRemindAuto.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.reviewRemindAuto.description"
+msgstr "这封电子邮件在一位审查人的工作期限日已经超过的时候，会自动发出给他（见「期刊设定」之步骤2，「审查选项」），而审查访问一点即入的功能已经停用。必须启用并且设定排程任务（见网站设定）。"
+
+msgid "mailable.reviewAcknowledgement.name"
+msgstr ""
+
+msgid "mailable.reviewAcknowledgement.description"
+msgstr ""
+
+msgid "mailable.reviewResponseOverdueAuto.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.reviewResponseOverdueAuto.description"
+msgstr "这封电子邮件是由区段编辑寄发给审查人一份邀请函，询问审查人接受或婉谢一份稿件的审查工作。邮件中含有关于稿件标题和摘要的信息，一个审查工作到期日，以及如何访问稿件的说明信息。在「期刊设定」之步骤2中选择「标准审查流程」选项时，才会用到这份消息。"
+
+msgid "mailable.reviewRequest.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.reviewRequest.description"
+msgstr "这封电子邮件是由区段编辑寄发给审查人一份邀请函，询问审查人接受或婉谢一份稿件的审查工作。邮件中含有关于稿件标题和摘要的信息，一个审查工作到期日，以及如何访问稿件的说明信息。在「期刊设定」之步骤2中选择「标准审查流程」选项时，才会用到这份消息。"
+
+msgid "mailable.reviewRequestSubsequent.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.reviewRequestSubsequent.description"
+msgstr "This email from the Section Editor to a Reviewer requests that the reviewer accept or decline the task of reviewing a submission for a second or greater round of review. It provides information about the submission such as the title and abstract, a review due date, and how to access the submission itself. This message is used when the Standard Review Process is selected in Journal Setup, Step 2."
+
+msgid "plugins.importexport.common.error.currentPublicationNullOrMissing"
+msgstr ""
+
+msgid "plugins.importexport.common.error.submissionChildFailed"
+msgstr ""
+
+msgid "mailable.editorialReminder.name"
+msgstr ""
+
+msgid "mailable.editorialReminder.description"
+msgstr ""
+
+msgid "mailable.passwordResetRequested.name"
+msgstr ""
+
+msgid "mailable.passwordResetRequested.description"
+msgstr "当注册用户忘记他们的密码或者无法登入的时候，这封电子邮件会寄给他们。信中会提供一个网址让它们能够登入并重置他们的密码。"
+
+msgid "mailable.userRegister.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.userRegister.description"
+msgstr "这封电子邮件会被寄给新注册的用户，欢迎他们加入这个系统，并且提供他们一个用户名称和密码的记录。"
+
+msgid "mailable.reviewerRegister.name"
+msgstr ""
+
+msgid "mailable.reviewerRegister.description"
+msgstr "这封电子邮件发送给新注册的审稿人，欢迎他们的加入并提供关于他们的用户名和密码的记录。"
+
+msgid "mailable.submissionSavedForLater.name"
+msgstr ""
+
+msgid "mailable.submissionSavedForLater.description"
+msgstr ""
+
+msgid "mailable.submissionAck.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.submissionAck.description"
+msgstr "这封电子邮件，一旦启用，就会在作者完成投稿一份稿件到期刊的流程之后，会自动地寄发给作者。邮件中提供了有关追踪稿件编辑进度的信息，以及感谢作者的投稿。"
+
+msgid "mailable.submissionAckNotAuthor.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.submissionAckNotAuthor.description"
+msgstr "启用此电子邮件后，它将自动发送给不是提交过程中指定的OJS中用户的其他作者。"
+
+msgid "mailable.discussionSubmission.name"
+msgstr ""
+
+msgid "mailable.discussionSubmission.description"
+msgstr ""
+
+msgid "mailable.discussionReview.name"
+msgstr ""
+
+msgid "mailable.discussionReview.description"
+msgstr ""
+
+msgid "mailable.discussionCopyediting.name"
+msgstr ""
+
+msgid "mailable.discussionCopyediting.description"
+msgstr ""
+
+msgid "mailable.discussionProduction.name"
+msgstr ""
+
+msgid "mailable.discussionProduction.description"
+msgstr ""
+
+msgid "mailable.revisedVersionNotify.name"
+msgstr ""
+
+msgid "mailable.revisedVersionNotify.description"
+msgstr "当作者上传的修订版的一篇文章后，此邮件将被自动发送到指定的编辑"
+
+msgid "mailable.announcementNotify.name"
+msgstr ""
+
+msgid "mailable.announcementNotify.description"
+msgstr "此邮件当公告发布时将会自动发送。"
+
+msgid "mailable.statisticsReportNotify.name"
+msgstr ""
+
+msgid "mailable.editReviewNotify.name"
+msgstr ""
+
+msgid "mailable.editReviewNotify.description"
+msgstr ""
+
+msgid "mailable.reviewCompleteNotifyEditors.name"
+msgstr ""
+
+msgid "mailable.reviewCompleteNotifyEditors.description"
+msgstr ""
+
+msgid "manager.people.authSource"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.decision.backToReview.notifyAuthor.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.decision.backToReview.notifyAuthor.description"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.decision.backToSubmission.notifyAuthor.name"
+msgstr ""
+
+#, fuzzy
+msgid "mailable.decision.backToSubmission.notifyAuthor.description"
+msgstr ""
+
+msgid "manager.manageEmails"
+msgstr ""
+
+msgid "manager.manageEmailTemplates.description"
+msgstr ""
+
+msgid "manager.mailables.addTemplates"
+msgstr ""
+
+msgid "manager.mailables.templates"
+msgstr ""
+
+msgid "manager.mailables.editTemplate"
+msgstr ""
+
+msgid "manager.mailables.removeTemplate"
+msgstr ""
+
+msgid "manager.mailables.removeTemplate.confirm"
+msgstr ""
+
+msgid "manager.mailables.resetTemplate"
+msgstr ""
+
+msgid "manager.mailables.resetTemplate.confirm"
+msgstr ""
+
+msgid "manager.mailables.search"
+msgstr ""
+
+msgid "manager.emailTemplate.name.description"
+msgstr ""
+
+msgid "manager.newSubmission"
+msgstr ""
+
+msgid "manager.newSubmission.description"
+msgstr ""
+
+msgid "manager.submissionAck.description"
+msgstr ""
+
+msgid "manager.submissionAck.off"
+msgstr ""
+
+msgid "manager.submissionAck.submittingAuthor"
+msgstr ""
+
+msgid "manager.submissionAck.allAuthors"
+msgstr ""
+
+msgid "manager.editorialDecisions"
+msgstr ""
+
+msgid "manager.editorialDecisions.description"
+msgstr ""
+
+msgid "manager.forEditors"
+msgstr ""
+
+msgid "manager.forEditors.description"
+msgstr ""
+
+msgid "manager.editorialStatistics"
+msgstr ""
+
+msgid "manager.editorialStatistics.description"
+msgstr ""
+
+msgid "manager.editorialStatistics.on"
+msgstr ""
+
+msgid "manager.editorialStatistics.off"
+msgstr ""
+
+msgid "manager.submitWithCategories.description"
+msgstr ""
+
+msgid "manager.submitWithCategories.yes"
+msgstr ""
+
+msgid "manager.submitWithCategories.no"
+msgstr ""
+
+msgid "mailable.copyeditRequest.name"
+msgstr ""
+
+msgid "mailable.editorAssign.name"
+msgstr ""
+
+msgid "mailable.layoutRequest.name"
+msgstr ""
+
+msgid "mailable.system"
+msgstr ""
+
+msgid "mailable.versionCreated.name"
+msgstr ""
+
+msgid "mailable.reviewComplete.name"
+msgstr ""
+
+msgid "mailable.reviewEdit.name"
+msgstr ""
+
+msgid "mailable.submissionAckOtherAuthors.name"
+msgstr ""
+
+msgid "mailable.editorAssigned.name"
+msgstr ""
+
+msgid "mailable.editorAssigned.description"
+msgstr ""
+
+msgid "mailable.editorAssignedManual.name"
+msgstr ""
+
+msgid "mailable.submissionNeedsEditor.name"
+msgstr ""
+
+msgid "manager.statistics.statistics.registeredUsers"
+msgstr "已注册用户"
+
+msgid "manager.setup.metadata.coverage"
+msgstr "覆盖范围"
+
+msgid "manager.setup.metadata.coverage.description"
+msgstr "覆盖范围通常将指示作品的空间位置（地名或地理坐标），时间段（时间段标签，日期或日期范围）或辖区（例如指定的管理实体）。"
+
+msgid "mailable.manualPaymentNotify.name"
+msgstr "手动付款通知"
+
+msgid "emailTemplate.variable.manualPayment.senderUsername"
+msgstr "付款用户的用户名"
+
+msgid "manager.payment.item"
+msgstr "项目"
+
+msgid "manager.importExport.status.done"
+msgstr "已经完成"
+
+msgid "manager.importExport.status.failed"
+msgstr "失败"
+
+msgid "manager.statistics.reports.counter.institution"
+msgstr "读者"
+
+msgid "manager.statistics.reports.users"
+msgstr "用户"
+
+msgid "manager.setup.permissions"
+msgstr "权限"
+
+#~ msgid "manager.setup.selectOne"
+#~ msgstr "选择"
+
+#~ msgid "manager.emails.editEmail.success"
+#~ msgstr "电子邮件模板已修改。"
+
+#~ msgid "manager.emails.addEmail.success"
+#~ msgstr "电子邮件模板已添加。"
+
+#~ msgid "manager.publication.reviewSetup.success"
+#~ msgstr "评审设置已更新。"
+
+#~ msgid "manager.publication.reviewerGuidance.success"
+#~ msgstr "评审人指导已更新。"
+
+#~ msgid "manager.publication.emailSetup.success"
+#~ msgstr "电子邮件设置已更新。"
+
+#~ msgid "manager.setup.theme.success"
+#~ msgstr "主题已更新。  <a href=\"{$url}\" target=\"_blank\">立即查看</a>"
+
+#~ msgid "manager.setup.groupType"
+#~ msgstr "文件类型分组"
+
+#~ msgid "manager.setup.authorGuidelines.success"
+#~ msgstr "作者指南已成功更新。"
+
+#~ msgid "manager.setup.contact.success"
+#~ msgstr "该出版社的联系方式已更新。"
+
+#~ msgid "manager.setup.appearance.success"
+#~ msgstr "外观设置已更新。"
+
+#~ msgid "manager.distribution.license.success"
+#~ msgstr "许可详细信息已更新。 "
+
+#~ msgid "manager.setup.metadata.success"
+#~ msgstr "提交元数据已成功更新。"
+
+#, fuzzy
+#~ msgid "emails.reviewRemind.body"
+#~ msgstr "这封电子邮件是由区段编辑发出，提醒一位审查人他们的审查工作已经到期。"
+
+msgid "manager.setup.competingInterests.requireAuthors"
+msgstr "要求投稿作者提供一个利益冲突（CI）的文字声明。"
+
+msgid "manager.setup.masthead"
+msgstr "刊头"
+
+msgid "plugins.importexport.common.validation"
+msgstr "在导出和注册之前验证 XML。"
+
+msgid "manager.distribution.access"
+msgstr "存取"
+
+msgid "manager.distribution.copyrightYearBasis.description"
+msgstr "如何为文章选择默认版权日期。此默认值可覆盖。 如果您是“随时发布”，请不要使用此期次的发布日期。"
+
+msgid "manager.distribution.copyrightYearBasis.issue"
+msgstr "使用期次的出版日期"
+
+msgid "manager.distribution.copyrightYearBasis.submission"
+msgstr "使用文章的发布日期"
+
+msgid "manager.distribution.publication"
+msgstr "出版"
+
+msgid "manager.distribution.publishingMode"
+msgstr "出版模式"
+
+msgid "manager.distribution.publishingMode.none"
+msgstr "OJS 将不会在线发布该期刊内容。"
+
+msgid "manager.distribution.publishingMode.openAccess"
+msgstr "期刊内容将开放获取。"
+
+msgid "manager.distribution.publishingMode.subscription"
+msgstr "这份期刊需要订阅之后才能获取某些或所有的内容。"
+
+msgid "manager.setup.enableDois.description"
+msgstr "允许为在本期刊中发布的作品分配数字对象标识符（DOI）。"
+
+msgid "doi.manager.settings.doiObjectsRequired"
+msgstr "选择哪些项目将被分配 DOI。大多数期刊将 DOI 分配给文章，但您也可以选择将 DOI 分配给所有已发布的项目。"
+
+msgid "doi.manager.settings.doiSuffixLegacy"
+msgstr "使用默认模式。<br />%j.v%vi%i 用于期次<br />%j.v%vi%i.%a 用于文章<br />%j.v%vi%i.%a.g%g 用于排版稿。"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "进入排版编辑阶段时"
+
+msgid "manager.website.archiving"
+msgstr "存档中"
+
+msgid "manager.files.note"
+msgstr "注意：文件浏览器是一项高级功能，它允许对一个期刊内的文件和目录直接浏览和操作。"
+
+msgid "manager.journalManagement"
+msgstr "期刊管理"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.language.submissions"
+msgstr "稿件"
+
+msgid "manager.language.forms"
+msgstr "表单"
+
+msgid "manager.language.confirmDefaultSettingsOverwrite"
+msgstr "这将替换期刊的本地化设置"
+
+msgid "manager.languages.languageInstructions"
+msgstr "OJS 可以提供用户使用任何本系统支持的语言介面。同时，OJS 可以当做一个多语言的系统，使用户在每个页面都可以切换语言，并允许某些资料以附加的语言进行输入。<br /><br />如果一个 OJS 支持的语言没有列出，请联系您的网站管理员从网站管理介面安装该语系。新增系统支持语系的说明，参见 OJS 文档。"
+
+msgid "manager.languages.noneAvailable"
+msgstr "抱歉，没有附加语言可供使用。如果您希望在这份期刊中使用附加语系，请联系您的网站管理员。"
+
+msgid "manager.languages.primaryLocaleInstructions"
+msgstr "这将会是本期刊网站的默认语言。"
+
+msgid "manager.managementPages"
+msgstr "网页管理"
+
+msgid "manager.payment.action"
+msgstr "操作"
+
+msgid "manager.payment.addPayment"
+msgstr "新支付"
+
+msgid "manager.payment.amount"
+msgstr "数额"
+
+msgid "manager.payment.authorFees"
+msgstr "作者费"
+
+msgid "manager.payment.authorFeesDescription"
+msgstr "在下方输入金额以启用作者处理费用。"
+
+msgid "manager.payment.currencymessage"
+msgstr "OJS 不执行任何货币转换。 如果接受付款订阅，您必须确定订阅货币与这里指定的相匹配。"
+
+msgid "manager.payment.description"
+msgstr "描述"
+
+msgid "manager.payment.details"
+msgstr "详细信息"
+
+msgid "manager.payment.editSubscription"
+msgstr "编辑订阅"
+
+msgid "manager.payment.enable"
+msgstr "激活"
+
+msgid "manager.payment.feePaymentOptions"
+msgstr "支付选项"
+
+msgid "manager.payment.form.numeric"
+msgstr "所有费用必须是正的数字 (允许小数)"
+
+msgid "manager.payment.generalFees"
+msgstr "一般费用"
+
+msgid "manager.payment.generalFeesDescription"
+msgstr "会员资格将出现在“政策”下的“关于期刊”中。"
+
+msgid "manager.payment.generalOptions"
+msgstr "支付一般设置"
+
+msgid "manager.payment.noPayments"
+msgstr "无支付记录"
+
+msgid "manager.payment.notFound"
+msgstr "未找到"
+
+msgid "manager.payment.options"
+msgstr "支付选项管理"
+
+msgid "manager.payment.options.acceptSubscriptionPayments"
+msgstr "这将激活订阅支付——期刊（订阅）管理员管理类型、成本、期限和订阅等。"
+
+msgid "subscriptionManager.subscription.confirmRemove"
+msgstr "您确定要删除此订阅吗？"
+
+msgid "manager.payment.options.enablePayments"
+msgstr "此期刊启用支付。注意：用户必须登录才能付款。"
+
+msgid "manager.payment.options.fee"
+msgstr "费用"
+
+msgid "manager.payment.options.feeDescription"
+msgstr "费用描述"
+
+msgid "manager.payment.options.feeName"
+msgstr "费用名称"
+
+msgid "manager.payment.options.membershipFee"
+msgstr "会员费用"
+
+msgid "manager.payment.options.onlypdf"
+msgstr "仅为PDF格式"
+
+msgid "manager.payment.options.publicationFee"
+msgstr "文章出版费"
+
+msgid "manager.payment.options.purchaseArticleFee"
+msgstr "购买文章费用"
+
+msgid "manager.payment.options.purchaseIssueFee"
+msgstr "购买期次费用"
+
+msgid "manager.payment.options.text"
+msgstr "支付方法简介"
+
+msgid "manager.payment.paymentId"
+msgstr "支付 ID"
+
+msgid "manager.payment.paymentMethod"
+msgstr "支付方法"
+
+msgid "manager.payment.paymentMethod.description"
+msgstr "您可以配置下面的任意支付插件用于支付。"
+
+msgid "manager.payment.paymentMethods"
+msgstr "支付方法管理"
+
+msgid "manager.payment.paymentType"
+msgstr "支付类型"
+
+msgid "manager.payment.readerFees"
+msgstr "读者费用"
+
+msgid "manager.payment.readerFeesDescription"
+msgstr "选定的选项以及它们的简介和费用（可在下面进行编辑），将显示在“政策”下的“关于期刊”中以及需要付款的地方。"
+
+msgid "manager.payment.records"
+msgstr "支付记录"
+
+msgid "manager.paymentTypes"
+msgstr "付款方式"
+
+msgid "manager.payment.userName"
+msgstr "支付 ID"
+
+msgid "manager.people.allEnrolledUsers"
+msgstr "全部注册用户"
+
+msgid "manager.people.allJournals"
+msgstr "所有期刊"
+
+msgid "manager.people.allSiteUsers"
+msgstr "全部网站用户"
+
+msgid "manager.people.showNoRole"
+msgstr "显示没有角色的用户"
+
+msgid "manager.people.allUsers"
+msgstr "所有用户"
+
+msgid "manager.people.confirmRemove"
+msgstr "您要把这个用户移出这份期刊？这个操作将取消这个用户在这份期刊中所拥有的所有角色。"
+
+msgid "manager.people.emailUsers.selectTemplate"
+msgstr "选择模板"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "分配角色给用户"
+
+msgid "manager.people.enrollSyncJournal"
+msgstr "与期刊"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "选择一个用户（或几个）并到其他的用户帐号（例如，当某个人有两个帐号时）。开始所选的帐号会被删除，而此帐号名下的的稿件、任务等会被并入第二个帐号。"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "选择一个用户将之前所选用户的权限、编辑任务等并入给他。"
+
+msgid "manager.people.roleEnrollment"
+msgstr "{$role}注册"
+
+msgid "manager.people.syncUserDescription"
+msgstr "注册同步会将在某个期刊中已经有特定角色的用户在这个期刊中注册同样的角色。这个功能允许一组常见的用户（例如，审稿人）在期刊之间进行同步化。"
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "不要求文章摘要"
+
+msgid "manager.sections.assigned"
+msgstr "此栏目编辑"
+
+msgid "manager.sections.confirmDelete"
+msgstr "您确定要永久删除该栏目吗？"
+
+msgid "manager.sections.alertDelete"
+msgstr "在该栏目被删除之前，您必须将栏目中已经出版过的文章移动到另一个栏目中。"
+
+msgid "manager.sections.create"
+msgstr "新增栏目"
+
+msgid "manager.section.sectionEditorInstructions"
+msgstr "给栏目添加一个可以自动分配稿件的栏目编辑。（另外，栏目编辑也可以在有稿件后手动分配。）如果添加栏目编辑后，栏目编辑可以自动分配监督稿件的审稿和（或）其他编辑操作（文本编辑、排版和校对）。栏目编辑可以通过点击“期刊管理”的“角色”来创建。"
+
+msgid "manager.sections.editorRestriction"
+msgstr "只有编辑和栏目编辑可以提交项目。"
+
+msgid "manager.sections.editors"
+msgstr "栏目编辑"
+
+msgid "manager.sections.confirmDeactivateSection.error"
+msgstr "至少有一个栏目必须处于活跃状态。访问工作流程设置以禁用向该期刊的所有稿件。"
+
+msgid "manager.sections.form.abbrevRequired"
+msgstr "此栏目需要一个缩写的标题"
+
+msgid "manager.sections.form.mustAllowPermission"
+msgstr "请确认至少有一个选项已经选取以便栏目编辑分配任务。"
+
+msgid "manager.sections.form.reviewFormId"
+msgstr "请确认您已经选择一个有效的审稿表单。"
+
+msgid "manager.sections.form.titleRequired"
+msgstr "此栏目需要一个标题。"
+
+msgid "manager.sections.hideTocAuthor"
+msgstr "在目录里忽略作者姓名。"
+
+msgid "manager.sections.hideTocTitle"
+msgstr "从这些期数的目录删掉本栏目的标题。"
+
+msgid "manager.sections.identifyType"
+msgstr "为了元数据的缘故，请指订此文稿类型中的每个项目为一个"
+
+msgid "manager.sections.identifyTypeExamples"
+msgstr "(例如，「已经审阅的论文」、「未经审阅的论文」、「邀请稿」等等。)"
+
+msgid "manager.sections.indexed"
+msgstr "已索引"
+
+msgid "manager.sections.noneCreated"
+msgstr "没有创建任何栏目。"
+
+msgid "manager.sections.open"
+msgstr "开放投稿"
+
+msgid "manager.sections.policy"
+msgstr "栏目要求"
+
+msgid "manager.sections.readingTools"
+msgstr "阅读工具"
+
+msgid "manager.sections.reviewed"
+msgstr "需经审稿"
+
+msgid "manager.sections.submissionIndexing"
+msgstr "将不会被包含在本期刊的索引中"
+
+msgid "manager.sections.submissionReview"
+msgstr "将不会进行审稿"
+
+msgid "manager.section.submissionsToThisSection"
+msgstr "期刊的这个栏目有人投稿"
+
+msgid "manager.sections.unassigned"
+msgstr "可供选择的栏目编辑"
+
+msgid "manager.sections.wordCount"
+msgstr "字数"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "限制本栏目的字符数(0为不限制)"
+
+msgid "manager.setup"
+msgstr "配置"
+
+msgid "manager.setup.homepageContent"
+msgstr "期刊首页内容"
+
+msgid "manager.setup.homepageContentDescription"
+msgstr "期刊首页默认包含导航链接。 可以使用以下一个或所有选项来附加其他首页内容，这些选项将按所示顺序显示。"
+
+msgid "manager.setup.useStyleSheet"
+msgstr "期刊样式表"
+
+msgid "manager.setup.contextName"
+msgstr "期刊名称"
+
+msgid "manager.setup.pageHeader"
+msgstr "期刊页面头部"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "内容"
+
+msgid "manager.setup.addAboutItem"
+msgstr "增加说明项目"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "增加清单项目"
+
+msgid "manager.setup.addItem"
+msgstr "增加项目"
+
+msgid "manager.setup.addItemtoAboutJournal"
+msgstr "增加会在「期刊介绍」里显示的项目"
+
+msgid "manager.setup.addNavItem"
+msgstr "新增项目"
+
+msgid "manager.setup.addReviewerDatabaseLink"
+msgstr "添加新的数据库链接"
+
+msgid "manager.setup.addSponsor"
+msgstr "增加赞助单位"
+
+msgid "manager.setup.alternateHeader"
+msgstr "其它标题"
+
+msgid "manager.setup.alternateHeaderDescription"
+msgstr "否则，代替标题和图标，可以在上面的文字输入框之中插入一个HTML版本的标题。如果不需要的话就保持空白。"
+
+msgid "manager.setup.announcements"
+msgstr "公告"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "简介"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "输入希望在公告页面上要让读者看到的任何信息。"
+
+msgid "manager.setup.appearInAboutJournal"
+msgstr "（将在「期刊介绍」中出现） "
+
+msgid "manager.setup.competingInterests.requireReviewers"
+msgstr "要求审稿人在每次提交同行评议的审稿的时候，提交一个利益冲突（CI）声明。"
+
+msgid "manager.setup.history"
+msgstr "期刊历史"
+
+msgid "manager.setup.historyDescription"
+msgstr "这段文字将显示在期刊网站的关于我们栏目，并且可以用来描述标题变化，编辑委员会，以及其他有关期刊的出版历史的变化."
+
+msgid "manager.setup.currentIssue"
+msgstr "当期期刊"
+
+msgid "manager.setup.customizingTheLook"
+msgstr "步骤 5：定制外观"
+
+msgid "manager.setup.details"
+msgstr "详细内容"
+
+msgid "manager.setup.details.description"
+msgstr "期刊名称、ISSN、联系人、支持机构和搜索引擎。"
+
+msgid "manager.setup.disableUserRegistration"
+msgstr "期刊管理员 可以注册所有类型的用户，只有编辑或栏目编辑可以注册审稿人。"
+
+msgid "manager.setup.discipline"
+msgstr "学科领域与次属领域"
+
+msgid "manager.setup.disciplineDescription"
+msgstr "当期刊包含跨领域学科而且/或者作者投稿多元学科领域的项目时，这会很有用。"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(例如，历史、教育、社会、心理学、文化研究、法律)"
+
+msgid "manager.setup.disciplineProvideExamples"
+msgstr "提供这份期刊相关的学科领域作为范例"
+
+msgid "manager.setup.displayCurrentIssue"
+msgstr "为当期期刊新增一份目录（如果有必要）。"
+
+msgid "manager.setup.editorDecision"
+msgstr "编辑决策"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "退信邮箱"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "如有任何退回的电子邮件，都会发送一封错误信息到这个地址。"
+
+msgid "manager.setup.emailBounceAddress.disabled"
+msgstr "为了将无法送达的电子邮件发送到退回地址，网站管理员必须启用OJS配置文件中的 <code>allow_envelope_sender</code>选项。可能会需要额外的服务器配置才能支持使用这个功能（可能不是所有服务器上都能用），请见上述的OJS文件。"
+
+msgid "manager.setup.emails"
+msgstr "电子邮件认证"
+
+msgid "manager.setup.emailSignature"
+msgstr "签名"
+
+msgid "manager.setup.emailSignature.description"
+msgstr "代表期刊自动发送的电子邮件将添加以下签名。"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "启用公告"
+
+msgid "manager.setup.enableAnnouncements.description"
+msgstr "可以发布公告以通知期刊的读者关于期刊的新闻稿以及活动。已发布的公告会出现在「公告」页面。"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "在首页上显示"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "主页将显示的公告数目。 将此留空以不显示任何内容。"
+
+msgid "manager.setup.enableUserRegistration"
+msgstr "允设用户在本期刊网站注册。"
+
+msgid "manager.setup.focusAndScope"
+msgstr "焦点和范围"
+
+msgid "manager.setup.focusAndScope.description"
+msgstr "向作者，读者和图书馆员描述期刊将发表的文章和其他类目的范围。"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "为作者作品建立索引"
+
+msgid "manager.setup.forAuthorsToIndexTheirWorkDescription"
+msgstr "OJS 支持 <a href=\"http://www.openarchives.org/\" target=\"_blank\">Open Archives Initiative(OAI )开放存档计划</a> 协定来编写元数据，其显示标准提供了完善的索引，以存取全球规模的电子研究资源。作者会使用一个类似的模版来提供其投稿稿件的元数据。「期刊管理员」应该选择索引的领域，并请以相干的范例请作者索引他们的作品，用分号来分隔多个项目（例如，项目1; 项目2）。这些项目的前面应该要加上「例如，」或者「比方说：」来介绍。"
+
+msgid "manager.setup.form.issnInvalid"
+msgstr "指定的 ISSN 无效。"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "需要主要联系人的电子信箱。"
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "需要主要联系人的姓名。"
+
+msgid "manager.setup.form.journalInitialsRequired"
+msgstr "需要期刊首字母名称。"
+
+msgid "manager.setup.form.journalTitleRequired"
+msgstr "期刊名称是必填项。"
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "每篇稿件所需审稿人数目。"
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "需要赞助者的电子信箱。"
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "需要赞助者的姓名。"
+
+msgid "manager.setup.generalInformation"
+msgstr "一般信息"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "步骤 1：输入细节"
+
+msgid "manager.setup.guidelines"
+msgstr "须知"
+
+msgid "manager.setup.guidingSubmissions"
+msgstr "步骤 3：投稿导引"
+
+msgid "manager.setup.identity"
+msgstr "期刊标识"
+
+msgid "manager.setup.includeCreativeCommons"
+msgstr "对于提供立即或延迟开放访问的期刊，请在适当的时间随附所有已发表作品的 知识共享(Creative Commons) 许可。"
+
+msgid "manager.setup.information"
+msgstr "信息"
+
+msgid "manager.setup.information.description"
+msgstr "给图书馆馆员、未来的作者和读者的简要说明，在侧边栏的「信息」区段中显示。"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "给作者"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "给图书馆员"
+
+msgid "manager.setup.information.forReaders"
+msgstr "给读者"
+
+msgid "manager.setup.initialIssue"
+msgstr "创刊号"
+
+msgid "manager.setup.initialIssueDescription"
+msgstr "依照所选的格式，指认被OJS所出刊的第一期的期数、卷数、和/或年份："
+
+msgid "manager.setup.institution"
+msgstr "机构"
+
+msgid "manager.setup.itemsDescription"
+msgstr "可以新增「导航」列项目到当前显示自首页上方的项目中（如首页、期刊介绍、用户首页……等等）。"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "每页几项"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "在另一个页面中显示后续项目之前，请限制要在列表中显示的项目（例如投稿，用户或编辑分配）的数量。"
+
+msgid "manager.setup.journalAbbreviation"
+msgstr "期刊名称缩写"
+
+msgid "manager.setup.journalArchiving"
+msgstr "期刊存档"
+
+msgid "manager.setup.contextSummary"
+msgstr "期刊摘要"
+
+msgid "manager.setup.contextAbout"
+msgstr "关于期刊"
+
+msgid "manager.setup.contextAbout.description"
+msgstr "包括读者，作者或审阅者可能感兴趣的有关期刊的任何信息。 这可能包括您的开放访问政策，期刊的重点和范围，版权声明，赞助商披露，期刊的历史记录，隐私声明以及在任何 LOCKSS 或 CLOCKSS 档案系统中包括的内容。"
+
+msgid "manager.setup.journalHomepageContent"
+msgstr "期刊首页内容"
+
+msgid "manager.setup.journalHomepageContentDescription"
+msgstr "根据预设，首页由导航链接所组成。您可以使用下面一个或所有的选项来增添额外的首页内容，会以所见的顺序来显示。注意，当期期刊永远都可以通过导航栏中的「当期期刊」链接来阅读。"
+
+msgid "manager.setup.journalHomepageHeader"
+msgstr "期刊首页标题"
+
+msgid "manager.setup.journalHomepageHeader.altText"
+msgstr "期刊首页头部"
+
+msgid "manager.setup.journalHomepageHeaderDescription"
+msgstr "可以上传一个图片版本的期刊标题和标志图形（logo）到首页上（以.gif、.jpg、.png的文件格式），以替换文字版本的显示方式。"
+
+msgid "manager.setup.contextInitials"
+msgstr "期刊首字母"
+
+msgid "manager.setup.selectCountry"
+msgstr "选择该期刊所在的国家/地区，或该期刊或出版商的邮寄地址所在的国家/地区。"
+
+msgid "manager.setup.journalLayout"
+msgstr "期刊排版"
+
+msgid "manager.setup.journalLayoutDescription"
+msgstr "在这里选择一个期刊主题并选择期刊布局组件。一个期刊样式也可以在这里添加，它将替换系统默认的样式与主题样式（被选择的）。"
+
+msgid "manager.setup.journalLogo"
+msgstr "期刊标志"
+
+msgid "manager.setup.journalLogo.altText"
+msgstr "期刊标志"
+
+msgid "manager.setup.journalPageFooter"
+msgstr "期刊网页页尾"
+
+msgid "manager.setup.journalPageFooterDescription"
+msgstr "这是您的期刊的页尾。要变更或更新页尾，在下面的文字框中贴上 HTML 代码。比方说，可以是另一个导航栏、一个计数器等等。这个页尾会显示在所有的页面中。"
+
+msgid "manager.setup.journalPolicies"
+msgstr "步骤 2：期刊政策"
+
+msgid "manager.setup.journalSetup"
+msgstr "期刊配置"
+
+msgid "manager.setup.journalSetupUpdated"
+msgstr "您的期刊配置已经更新。"
+
+msgid "manager.setup.journalStyleSheetInvalid"
+msgstr "无效的期刊样式表格式。可接受的格式为 .css 的文件格式。"
+
+msgid "manager.setup.journalTheme"
+msgstr "期刊主题"
+
+msgid "manager.setup.journalThumbnail"
+msgstr "期刊缩略图"
+
+msgid "manager.setup.journalThumbnail.description"
+msgstr "可以在期刊列表中使用的代表期刊的图示或小徽标。"
+
+msgid "manager.setup.contextTitle"
+msgstr "期刊名称"
+
+msgid "manager.setup.labelName"
+msgstr "标签名"
+
+msgid "manager.setup.lists"
+msgstr "列表"
+
+msgid "manager.setup.plnPluginEnable"
+msgstr "启用 PKP PN 插件"
+
+msgid "manager.setup.plnDescription"
+msgstr "PKP 存储网络（PN）为满足一些基本条件的任何 OJS 期刊提供免费的存储服务。"
+
+msgid "manager.setup.plnSettingsDescription"
+msgstr "查看<button>插件设置</button>以接受 PKP PN 的使用条款。"
+
+msgid "manager.setup.plnPluginArchiving"
+msgstr "PKP 存储网络（PN）"
+
+msgid "manager.setup.plnPluginNotInstalled"
+msgstr "PKP 存储网络（PN）为符合一些基本标准的任何OJS期刊提供免费的存储服务。 OJS 3 的 PKP PN 插件目前正在开发中，即将在插件库中可用。"
+
+msgid "manager.setup.otherLockss"
+msgstr "LOCKSS 和 CLOCKSS"
+
+msgid "manager.setup.lockssEnable"
+msgstr "启用 LOCKSS，在加入 LOCKSS 的图书馆通过<a href=\"{$lockssUrl}\" target=\"_blank\">发布者清单</a>页面保存与传播期刊的内容。"
+
+msgid "manager.setup.lockssLicenseLabel"
+msgstr "LOCKSS 许可证说明"
+
+msgid "manager.setup.lockssRegister"
+msgstr "列出 6-10 个会注册并且快取这份期刊的图书馆。例如，指派编辑或者编委成员工作的机构，以及或者已经加入 LOCKSS 的机构。见<a href=\"http://www.lockss.org/community/\" target=\"_blank\"> LOCKSS 社区</a>。"
+
+msgid "manager.setup.lockssTitle"
+msgstr "LOCKSS"
+
+msgid "manager.setup.clockssEnable"
+msgstr "启用 CLOCKSS ，通过 CLOCKSS 的<a href=\"{$clockssUrl}\" target=\"_blank\">出版者清单</a> 存储和发布期刊内容到特定的文档库中。"
+
+msgid "manager.setup.clockssLicenseLabel"
+msgstr "CLOCKSS 协议描述"
+
+msgid "manager.setup.clockssRegister"
+msgstr "通过访问 <a href=\"http://clockss.org/\" target=\"_blank\"> CLOCKSS 网站</a> 注册 CLOCKSS 服务。"
+
+msgid "manager.setup.clockssTitle"
+msgstr "CLOCKSS"
+
+msgid "manager.setup.look"
+msgstr "外观"
+
+msgid "manager.setup.look.description"
+msgstr "首页标题、内容、期刊标题、页尾、导航条和样式。"
+
+msgid "manager.setup.management"
+msgstr "管理"
+
+msgid "manager.setup.management.description"
+msgstr "时程、线上使用、公告、和文字编辑、版面编辑、校对者的使用。"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "基本编辑步骤管理"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "管理和出版配置"
+
+msgid "manager.setup.managingTheJournal"
+msgstr "步骤 4：管理期刊"
+
+msgid "manager.setup.navigationBar"
+msgstr "导航栏"
+
+msgid "manager.setup.navigationBarDescription"
+msgstr "增加或删除额外的导航栏项目。"
+
+msgid "manager.setup.navItemIsAbsolute"
+msgstr "网址是一个绝对路径(如\"http://www.example.com\") 而不是一个相对于本站的相对路径(如\"/manager/setup\")"
+
+msgid "manager.setup.navItemIsLiteral"
+msgstr "请输入一个文字字串（例如，「期刊配置」）而非位置信息码（如，\"manager.setup\"）做为标签值"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "没有上传的图片文件。"
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "没有上传 CSS 样式表。"
+
+msgid "manager.setup.note"
+msgstr "备注"
+
+msgid "manager.setup.notifications.submissionAckDisabled"
+msgstr "<strong>注意：</strong>收稿通知的电子邮件现在是关闭的。若要开启，请备用电子邮件启用「收稿通知」电子邮件。"
+
+msgid "manager.setup.numPageLinks"
+msgstr "网页链接"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "限定后续页面链接显示数目。"
+
+msgid "manager.setup.onlineIssn"
+msgstr "在线 ISSN"
+
+msgid "manager.setup.pageNumberIdentifier"
+msgstr "页码选项"
+
+msgid "manager.setup.policies"
+msgstr "策略"
+
+msgid "manager.setup.policies.description"
+msgstr "焦点、审稿、栏目、隐私、安全性和其它说明。"
+
+msgid "manager.setup.printIssn"
+msgstr "在版 ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "校对说明"
+
+msgid "manager.setup.proofingInstructionsDescription"
+msgstr "「校对说明」会在「投稿编辑」页面显示给校对者、作者、版面编辑与栏目编辑看。下面是一组预设的 HTML 格式说明，期刊管理员可以随时编辑或替换（以纯文字或 HTML 形式皆可）。"
+
+msgid "manager.setup.publicationSchedule"
+msgstr "出版流程"
+
+msgid "manager.setup.publicationScheduleDescription"
+msgstr "期刊的各个项目能够一起出版，作为一期目录的一部份内容。否则，个别的项目能够在一准备好的时候，透过将它们加入到当期(或当卷)的「目录」中，迳行出版。请在「期刊介绍」中提供读者一个关于这份期刊会使用的系统以及其出刊频率的说明。"
+
+msgid "manager.setup.publicationScheduling"
+msgstr "出版时程配置"
+
+msgid "manager.setup.publicIdentifier"
+msgstr "期刊内容识别码"
+
+msgid "manager.setup.publisher"
+msgstr "出版者"
+
+msgid "manager.setup.referenceLinking"
+msgstr "参考文献链接"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "用户必须登录才可以浏览已经出版论文的全文。"
+
+msgid "manager.setup.restrictSiteAccess"
+msgstr "用户必须登录才能浏览这个网站。"
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "审稿须知"
+
+msgid "manager.setup.reviewOptions"
+msgstr "审稿选项"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "自动电子邮件备忘录 (可从 OJS 的预设电子邮件取得) 可以在两个时间点送给审稿人 (而编辑也随时可以直接电邮审稿人)"
+
+msgid "manager.setup.reviewOptions.automatedRemindersDisabled"
+msgstr "要使用邮件自动提醒功能，管理员必须启用 OJS 配置文件中的<tt>scheduled_tasks</tt> 选项。另外，OJS 文档中对于服务器的配置会对此选项有所关联。"
+
+msgid "manager.setup.reviewOptions.numWeeksPerReview"
+msgstr "一般审稿时间"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr "对每一篇审稿结果，编辑将会由 1 到 5 评比审稿人。"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "限定文件存取"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "审稿人只有在答应审稿之后才能浏稿件文件。"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "审稿人阅读选项"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "「一点审稿」模式"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.description"
+msgstr "审稿人可以在电子邮件邀请中收到一个安全链接，点击该链接时将自动登录。"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "在发给审稿人的邮件中嵌入安全链接。"
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "审稿人评比"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "审稿人备忘录"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "审稿方针"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "搜寻引擎索引"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "协助搜索引擎（如Google）来发现和展示您的站点。鼓励您提交您的 <a href=\"{$sitemapUrl}\" target=\"_blank\">站点地图</a>。"
+
+msgid "manager.setup.searchDescription.description"
+msgstr "提供一份用来协助搜索引擎在其检索结果中展示您的期刊的简介（25至150字）。"
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "栏目和栏目编辑"
+
+msgid "manager.setup.sectionsDefaultSectionDescription"
+msgstr "（如果没有加入任何栏目，那么投稿项目预设将是「论文」栏目。）"
+
+msgid "manager.setup.sectionsDescription"
+msgstr "进入「栏目管理」以建立或修改本期刊的文章栏目（例如论文、书评等等）。<br /><br />在投稿给本期刊之后，作者将会指派其文章为..."
+
+msgid "manager.setup.selectEditorDescription"
+msgstr "期刊编辑将会全程监控期刊编辑过程。"
+
+msgid "manager.setup.selectSectionDescription"
+msgstr "将会考虑纳入此项目的期刊栏目。"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "总是显示相关文档链接以及明示的受限存取。"
+
+msgid "manager.setup.siteAccess.view"
+msgstr "站点访问"
+
+msgid "manager.setup.siteAccess.viewContent"
+msgstr "查看文章内容"
+
+msgid "manager.setup.stepsToJournalSite"
+msgstr "创建一个期刊网站的 5 个步骤"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(例如，光和作用、黑洞、四色地图问题、贝斯定理)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "关键字"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "提供用来指导作者提取关键字或主题的示例"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "投稿须知"
+
+msgid "manager.setup.submissions"
+msgstr "投稿"
+
+msgid "manager.setup.submissions.description"
+msgstr "作者指引、版权和索引(包括注册)。"
+
+msgid "manager.setup.disableSubmissions.description"
+msgstr "防止用户向期刊提交新文章。  可以在<a href=\"{$url}\">期刊栏目</a>设置页面上为个别期刊栏目禁用提交。"
+
+msgid "manager.setup.disableSubmissions.notAccepting"
+msgstr "本刊目前不接受投稿。访问工作流程设置以允许提交。"
+
+msgid "manager.setup.enableOai"
+msgstr "启用 OAI"
+
+msgid "manager.setup.enableOai.description"
+msgstr "通过 <a href=\"https://www.openarchives.org/\">Open Archives Initiative</a> 为第三方索引服务提供元数据。"
+
+msgid "manager.setup.typeExamples"
+msgstr "(例如，历史研究、类实验、文学分析、调查/访谈等等)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "类型（方法/研究取向）"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "在本栏中提供相关的研究类型、方法和研究取向作为范例"
+
+msgid "manager.setup.uniqueIdentifier"
+msgstr "独一的识别码"
+
+msgid "manager.setup.uniqueIdentifierDescription"
+msgstr "文章和期数可以被附加上一个识别数字或字串，使用一个像是数位物件识别系统（Digital Object Identifier System; DOI）的注册系统。"
+
+msgid "manager.setup.useEditorialReviewBoard"
+msgstr "本期刊设有一个编辑/审稿委员会。"
+
+msgid "manager.setup.useThumbnail"
+msgstr "缩略图"
+
+msgid "manager.setup.useImageTitle"
+msgstr "标题图像"
+
+msgid "manager.setup.userRegistration"
+msgstr "用户注册"
+
+msgid "manager.setup.useTextTitle"
+msgstr "标题文字"
+
+msgid "manager.statistics.statistics"
+msgstr "期刊统计"
+
+msgid "manager.statistics.statistics.articleViews"
+msgstr "文章阅读统计（for Authors only）"
+
+msgid "manager.statistics.statistics.count.accept"
+msgstr "同意发表"
+
+msgid "manager.statistics.statistics.count.decline"
+msgstr "拒绝发表"
+
+msgid "manager.statistics.statistics.count.revise"
+msgstr "重新投稿"
+
+msgid "manager.statistics.statistics.daysPerReview"
+msgstr "审稿天数"
+
+msgid "manager.statistics.statistics.daysToPublication"
+msgstr "出版天数"
+
+msgid "manager.statistics.statistics.description"
+msgstr "OJS 为每一份期刊计算下列的统计数据。「审稿天数」计算从投稿日（或指派审稿版本的日期）开始，到做出最初的编辑决策之间的天数；而「出版日数」则计算从收到上传初稿到出版之间的天数。"
+
+msgid "manager.statistics.statistics.itemsPublished"
+msgstr "已出版项目"
+
+msgid "manager.statistics.statistics.makePublic"
+msgstr "点选读者在「关于本期刊」之中可以使用的项目。"
+
+msgid "manager.statistics.statistics.note"
+msgstr "注意已审阅的稿件不可能加到百分日，因为重新投稿的页目不是接受、退稿就是还在处理中。"
+
+msgid "manager.statistics.statistics.numIssues"
+msgstr "已出版期数"
+
+msgid "manager.statistics.statistics.numSubmissions"
+msgstr "投稿稿件数"
+
+msgid "manager.statistics.statistics.peerReviewed"
+msgstr "经审稿"
+
+msgid "manager.statistics.statistics.registeredReaders"
+msgstr "已注册的读者"
+
+msgid "manager.statistics.statistics.reviewerCount"
+msgstr "指定的号码"
+
+msgid "manager.statistics.statistics.reviewers"
+msgstr "审稿人"
+
+msgid "manager.statistics.statistics.reviewerScore"
+msgstr "编辑分数"
+
+msgid "manager.statistics.statistics.reviewsPerReviewer"
+msgstr "审稿的号码"
+
+msgid "manager.statistics.statistics.selectSections"
+msgstr "选择这个栏目以查看本期刊的审稿统计。"
+
+msgid "manager.statistics.statistics.subscriptions"
+msgstr "订阅"
+
+msgid "manager.statistics.reports.defaultReport.articleDownloads"
+msgstr "文章文件下载"
+
+msgid "manager.statistics.reports.defaultReport.articleAbstract"
+msgstr "文章摘要页面浏览量"
+
+msgid "manager.statistics.reports.defaultReport.articleAbstractAndDownloads"
+msgstr "文章摘要和下载"
+
+msgid "manager.statistics.reports.defaultReport.journalIndexPageViews"
+msgstr "期刊主要页面访问量"
+
+msgid "manager.statistics.reports.defaultReport.issuePageViews"
+msgstr "期刊目录页访问量"
+
+msgid "manager.subscriptionPolicies"
+msgstr "订阅规定"
+
+msgid "manager.subscriptionPolicies.delayedOpenAccess"
+msgstr "稍后开放阅读"
+
+msgid "manager.subscriptionPolicies.enableSubscriptionExpiryReminderBeforeMonthsValid"
+msgstr "请使用提供的多选框。"
+
+msgid "manager.subscriptionPolicies.expiry"
+msgstr "订阅过期"
+
+msgid "manager.subscriptionPolicies.expiryDescription"
+msgstr "订阅期满后，读者可能会被拒绝进入所有订阅内容或可继续保留访问前发表的订阅内容到订阅的终止日期。"
+
+msgid "manager.subscriptionPolicies.expiryFull"
+msgstr "全部到期"
+
+msgid "manager.subscriptionPolicies.expiryFullDescription"
+msgstr "读者无法获得所有收费期满后订阅内容。"
+
+msgid "manager.subscriptionPolicies.expiryPartial"
+msgstr "部分到期"
+
+msgid "manager.subscriptionPolicies.expiryPartialDescription"
+msgstr "读者无法获得最近出版的订阅内容，但保留访问那些在订阅终止时间先前所发表的订阅内容。"
+
+msgid "manager.subscriptionPolicies.xMonths"
+msgstr "{$x} 个月"
+
+msgid "manager.subscriptionPolicies.xWeeks"
+msgstr "{$x} 周"
+
+msgid "manager.subscriptionPolicies.expiryReminderAfterMonths"
+msgstr "订阅过期后通过邮件提醒订阅者"
+
+msgid "manager.subscriptionPolicies.expiryReminderAfterWeeks"
+msgstr "订阅过期后通过邮件提醒订阅者。"
+
+msgid "manager.subscriptionPolicies.expiryReminderBeforeMonths"
+msgstr "订阅过期前通过邮件提醒订阅者。"
+
+msgid "manager.subscriptionPolicies.expiryReminderBeforeWeeks"
+msgstr "订阅过期前通过邮件提醒订阅者。"
+
+msgid "manager.subscriptionPolicies.expiryReminders"
+msgstr "订阅期满提醒函"
+
+msgid "manager.subscriptionPolicies.expiryRemindersDescription"
+msgstr "可以在订阅期满之前和之后自动发送电子邮件提醒函（期刊管理员可在 OJS 的预备电子邮件中编辑）。"
+
+msgid "manager.subscriptionPolicies.expiryRemindersDisabled"
+msgstr "<strong>注意：</strong>要启用这些选项，这个网站的管理员必须启用 OJS 配置文件中的<tt>scheduled_tasks</tt> 选项。有些服务器会要求使用此项功能（可能无法在所有的服务器上面执行）配合上面提到的 OJS 文档。"
+
+msgid "manager.subscriptionPolicies.expirySelectOne"
+msgstr "选择下列之一："
+
+msgid "manager.subscriptionPolicies.htmlInstructions"
+msgstr "HTML 能够被使用在文字区域中（配置字形大小和字体色彩等等）， 按下\"Enter\"会被视为插入<tt>&lt;br&gt;</tt>标签；HTML 编辑器能在 Firefox 浏览器中执行。"
+
+msgid "manager.subscriptionPolicies.numMonthsAfterSubscriptionExpiryReminderValid"
+msgstr "请选择一个订阅期满之后有多少月数的有效值。"
+
+msgid "manager.subscriptionPolicies.numMonthsBeforeSubscriptionExpiryReminderValid"
+msgstr "请选择一个订阅期满之前有多少月数的有效值。"
+
+msgid "manager.subscriptionPolicies.numWeeksAfterSubscriptionExpiryReminderValid"
+msgstr "请选择一个订阅期满之后有多少周数的有效值。"
+
+msgid "manager.subscriptionPolicies.numWeeksBeforeSubscriptionExpiryReminderValid"
+msgstr "请为订阅期限选择一个有效值（周数）。"
+
+msgid "manager.subscriptionPolicies.openAccessNotificationDescription"
+msgstr "已注册之读者将可以选择在一期期刊开放阅读之时，透过电子邮件收到目录通知。"
+
+msgid "manager.subscriptionPolicies.openAccessNotificationDisabled"
+msgstr "<strong>注意：</strong>要启用这些选项，这个网站的管理员必须启用 OJS 配置文件中的<tt>scheduled_tasks</tt> 选项。（可能无法在所有的服务器上面执行），就在上面指出的 OJS 文件当中。"
+
+msgid "manager.subscriptionPolicies.onlinePaymentNotifications"
+msgstr "在线支付通知"
+
+msgid "manager.subscriptionPolicies.onlinePaymentNotificationsDescription"
+msgstr "订阅在线支付完成后，可以将自动电子邮件通知（由 OJS 的电子邮件中的日记管理器进行编辑）发送给订阅管理器。"
+
+msgid "manager.subscriptionPolicies.enableSubscriptionOnlinePaymentNotificationPurchaseIndividual"
+msgstr "在线购买个人订阅后，通过电子邮件通知订阅管理器。"
+
+msgid "manager.subscriptionPolicies.enableSubscriptionOnlinePaymentNotificationPurchaseInstitutional"
+msgstr "在线购买机构订阅后，通过电子邮件通知订阅管理器（推荐）。"
+
+msgid "manager.subscriptionPolicies.enableSubscriptionOnlinePaymentNotificationRenewIndividual"
+msgstr "在线续订个人订阅时，通过电子邮件通知订阅管理器。"
+
+msgid "manager.subscriptionPolicies.enableSubscriptionOnlinePaymentNotificationRenewInstitutional"
+msgstr "在线续订机构订阅时，通过电子邮件通知订阅管理器。"
+
+msgid "manager.subscriptionPolicies.onlinePaymentPurchaseInstitutionalDescription"
+msgstr "<strong>注意</strong>：在线购买的机构订阅需要获得提供的域和IP范围的批准，并且需要订阅管理器激活订阅。"
+
+msgid "manager.subscriptionPolicies.onlinePaymentDisabled"
+msgstr "<strong>注意</strong>：要启用这些选项，期刊管理器必须启用在线支付模块，包括“读者费用”下的订阅在线支付。"
+
+msgid "manager.subscriptionPolicies.openAccessOptions"
+msgstr "开放阅读选项来订阅期刊"
+
+msgid "manager.subscriptionPolicies.openAccessOptionsDescription"
+msgstr "需订阅之期刊可以提供「稍后开放阅读」以及＼或者「作者自行存档」（增加读者和内容的引用数）两种方式。被选择的方案会出现在「期刊介绍」之中。"
+
+msgid "manager.subscriptionPolicies.subscriptionAdditionalInformation"
+msgstr "订阅信息"
+
+msgid "manager.subscriptionPolicies.subscriptionAdditionalInformationDescription"
+msgstr "订阅类型和费用结构会自动地被放在「期刊介绍」页面的「订阅」下面，含有订阅管理员的姓名和联系信息。有关订阅的额外信息，像是付费方法或者援助开发中国家的订阅者，可以在这里加入。"
+
+msgid "manager.subscriptionPolicies.subscriptionContact"
+msgstr "订阅管理员"
+
+msgid "manager.subscriptionPolicies.subscriptionContactDescription"
+msgstr "这份联系信息会列在「期刊介绍」的「订阅」下面。"
+
+msgid "manager.subscriptionPolicies.subscriptionContactEmailValid"
+msgstr "请输入一个有效的电子邮件地址。"
+
+msgid "manager.subscriptions"
+msgstr "订阅"
+
+msgid "manager.individualSubscriptions"
+msgstr "个人订阅"
+
+msgid "manager.institutionalSubscriptions"
+msgstr "机构订阅"
+
+msgid "manager.subscriptions.confirmRenew"
+msgstr "您确定要续订此订阅吗？"
+
+msgid "manager.subscriptions.confirmDelete"
+msgstr "您确定您要删除掉这个订户？"
+
+msgid "manager.subscriptions.summary"
+msgstr "订阅摘要"
+
+msgid "manager.subscriptions.create"
+msgstr "建立新的订户"
+
+msgid "manager.subscriptions.createTitle"
+msgstr "建立"
+
+msgid "manager.subscriptions.renew"
+msgstr "续借"
+
+msgid "manager.subscriptions.dateEnd"
+msgstr "结束"
+
+msgid "manager.subscriptions.dateEndSearch"
+msgstr "结束日期"
+
+msgid "manager.subscriptions.dateStart"
+msgstr "开始"
+
+msgid "manager.subscriptions.dateStartSearch"
+msgstr "开始日期"
+
+msgid "manager.subscriptions.domain"
+msgstr "域名"
+
+msgid "manager.subscriptions.edit"
+msgstr "编辑订户"
+
+msgid "manager.subscriptions.editTitle"
+msgstr "编辑"
+
+msgid "manager.subscriptions.withStatus"
+msgstr "有状态"
+
+msgid "manager.subscriptions.allStatus"
+msgstr "所有"
+
+msgid "manager.subscriptions.form.status"
+msgstr "状态"
+
+msgid "manager.subscriptions.form.statusRequired"
+msgstr "一个订阅状态是必须的。"
+
+msgid "manager.subscriptions.form.statusValid"
+msgstr "请选择一个有效的订阅状态。"
+
+msgid "manager.subscriptions.form.typeId"
+msgstr "订阅类别"
+
+msgid "manager.subscriptions.form.typeIdRequired"
+msgstr "一个订阅类别是必须的。"
+
+msgid "manager.subscriptions.form.typeIdValid"
+msgstr "请选择一个有效的订阅类型。"
+
+msgid "manager.subscriptions.form.institution"
+msgstr "机构"
+
+msgid "manager.subscriptions.form.institutionIdValid"
+msgstr "请选择一个有效的机构。"
+
+msgid "manager.subscriptions.form.dateStart"
+msgstr "开始日期"
+
+msgid "manager.subscriptions.form.dateStartRequired"
+msgstr "订阅开始日期是必须的。"
+
+msgid "manager.subscriptions.form.dateStartValid"
+msgstr "请选择一个有效的订阅开始日期。"
+
+msgid "manager.subscriptions.form.dateEnd"
+msgstr "结束日期"
+
+msgid "manager.subscriptions.form.dateEndRequired"
+msgstr "订阅结束日期是必须的。"
+
+msgid "manager.subscriptions.form.dateStartEmpty"
+msgstr "这是永久订阅类型； 请不要指定开始日期。"
+
+msgid "manager.subscriptions.form.dateEndEmpty"
+msgstr "这是永久订阅类型； 请不要指定结束日期。"
+
+msgid "manager.subscriptions.form.dateEndValid"
+msgstr "请选择一个有效的订阅结束日期。"
+
+msgid "manager.subscriptions.form.userProfileInstructions"
+msgstr "注：以下所有更改是只对用户的全系统的配置."
+
+msgid "manager.subscriptions.form.userId"
+msgstr "用户"
+
+msgid "manager.subscriptions.form.userContact"
+msgstr "联系方式"
+
+msgid "manager.subscriptions.form.userIdRequired"
+msgstr "用户是必须的."
+
+msgid "manager.subscriptions.form.userIdValid"
+msgstr "请选择一个有效的用户。"
+
+msgid "manager.subscriptions.form.userCountryValid"
+msgstr "请选择一个有效的国家。"
+
+msgid "manager.subscriptions.form.notifyEmail"
+msgstr "给用户发送一封包含用户名和订阅详情的邮件。"
+
+msgid "manager.subscriptions.form.notifyEmailValid"
+msgstr "请使用复选框。"
+
+msgid "manager.subscriptions.form.membership"
+msgstr "会员"
+
+msgid "manager.subscriptions.form.referenceNumber"
+msgstr "参考号码"
+
+msgid "manager.subscriptions.form.membershipInstructions"
+msgstr "如果订阅类型要求订阅者属于某个协会或组织，请输入成员资格信息。"
+
+msgid "manager.subscriptions.form.membershipRequired"
+msgstr "选定的订阅类型需要会员信息."
+
+msgid "manager.subscriptions.form.notes"
+msgstr "注释"
+
+msgid "manager.subscriptions.form.domain"
+msgstr "域名"
+
+msgid "manager.subscriptions.form.institutionName"
+msgstr "机构名称"
+
+msgid "manager.subscriptions.form.institutionNameRequired"
+msgstr "机构名称是必须的。"
+
+msgid "manager.subscriptions.form.institutionMailingAddress"
+msgstr "邮寄地址"
+
+msgid "manager.subscriptions.form.domainInstructions"
+msgstr "如果一个域名在这里输入，IP范围是可选的。<br />有效值为域名 (例如 lib.sfu.ca)。"
+
+msgid "manager.subscriptions.form.domainIPRangeRequired"
+msgstr "选定的订阅类型要求一个域名和（或）IP范围，用于订阅验证。"
+
+msgid "manager.subscriptions.form.domainValid"
+msgstr "请出入一个有效的域名。"
+
+msgid "manager.subscriptions.form.ipRange"
+msgstr "IP 范围"
+
+msgid "manager.subscriptions.form.ipRangeItem"
+msgstr "&#8226;"
+
+msgid "manager.subscriptions.form.ipRangeInstructions"
+msgstr "如果在这里输入了 IP 范围, 域名是可选的。<br />有效值包含一个 IP 地址（例如 142.58.103.1）， IP 范围（例如 142.58.103.1 - 142.58.103.4），带有通配符 '*' 的 IP 范围（例如 142.58.*.*），和带有 CIDR 的 IP 范围（例如142.58.100.0/24）。"
+
+msgid "manager.subscriptions.form.ipRangeValid"
+msgstr "请输入一个有效的 IP 范围。"
+
+msgid "manager.subscriptions.form.deleteIpRange"
+msgstr "删除"
+
+msgid "manager.subscriptions.form.addIpRange"
+msgstr "添加"
+
+msgid "manager.subscriptions.form.saveAndCreateAnother"
+msgstr "保存并创建另一个"
+
+msgid "manager.subscriptions.form.subscriptionContactRequired"
+msgstr "为了发送给用户一个通知电子邮件，订阅联系人的姓名和电子邮箱地址必须在期刊设置过程中被指定。"
+
+msgid "manager.subscriptions.form.subscriptionExists"
+msgstr "这个用户在这本期刊里已经有一个订阅。"
+
+msgid "manager.subscriptions.form.typeRequired"
+msgstr "订阅类型必须在新订阅之前被创建。"
+
+msgid "manager.subscriptions.form.institutionRequired"
+msgstr "必须先创建一个机构，才能进行新的订阅。"
+
+msgid "manager.subscriptions.ipRange"
+msgstr "IP 范围"
+
+msgid "manager.subscriptions.membership"
+msgstr "会员"
+
+msgid "manager.subscriptions.referenceNumber"
+msgstr "参考文献数"
+
+msgid "manager.subscriptions.notes"
+msgstr "注意"
+
+msgid "manager.subscriptions.noneCreated"
+msgstr "没有建立任何的订户"
+
+msgid "manager.subscriptions.selectContact"
+msgstr "选择订阅联系方式"
+
+msgid "manager.subscriptions.selectUser"
+msgstr "选择用户"
+
+msgid "manager.subscriptions.selectSubscriber.desc"
+msgstr "这份期刊的期刊管理员、编辑、栏目编辑、版面编辑、文字编辑和校对者会自动拥有订户阅读权限。"
+
+msgid "manager.subscriptions.select"
+msgstr "指派角色给订户"
+
+msgid "manager.subscriptions.subscriptionCreatedSuccessfully"
+msgstr "成功创建订阅。"
+
+msgid "manager.subscriptions.subscriptionType"
+msgstr "订阅类型"
+
+msgid "manager.subscriptions.user"
+msgstr "用户"
+
+msgid "manager.subscriptions.contact"
+msgstr "联系人姓名"
+
+msgid "manager.subscriptions.institutionName"
+msgstr "机构名称"
+
+msgid "manager.subscriptionTypes"
+msgstr "订阅类别"
+
+msgid "manager.subscriptionTypes.confirmDelete"
+msgstr "警告！这个订阅类型底下所有的订阅记录也会被删除。您确定您要继续并且删除这个订阅类型？"
+
+msgid "manager.subscriptionTypes.cost"
+msgstr "价格"
+
+msgid "manager.subscriptionTypes.subscriptions"
+msgstr "订阅"
+
+msgid "manager.subscriptionTypes.individual"
+msgstr "个人"
+
+msgid "manager.subscriptionTypes.institutional"
+msgstr "机构"
+
+msgid "manager.subscriptionTypes.create"
+msgstr "建立新的订阅类型"
+
+msgid "manager.subscriptionTypes.createTitle"
+msgstr "建立"
+
+msgid "manager.subscriptionTypes.duration"
+msgstr "期限"
+
+msgid "manager.subscriptionTypes.edit"
+msgstr "编辑订阅类型"
+
+msgid "manager.subscriptionTypes.editTitle"
+msgstr "编辑"
+
+msgid "manager.subscriptionTypes.form.cost"
+msgstr "价格"
+
+msgid "manager.subscriptionTypes.form.costInstructions"
+msgstr "输入一个数值（例如，40 或 40.00）不要含有任何像“$”的其他文字。"
+
+msgid "manager.subscriptionTypes.form.costNumeric"
+msgstr "价格必须是一个正整数。"
+
+msgid "manager.subscriptionTypes.form.costRequired"
+msgstr "需要一个价格。"
+
+msgid "manager.subscriptionTypes.form.currency"
+msgstr "货币"
+
+msgid "manager.subscriptionTypes.form.currencyRequired"
+msgstr "需要一种货币。"
+
+msgid "manager.subscriptionTypes.form.currencyValid"
+msgstr "请选择一种有效的货币。"
+
+msgid "manager.subscriptionTypes.form.description"
+msgstr "说明"
+
+msgid "manager.subscriptionTypes.form.nonExpiring.expiresAfter"
+msgstr "过期后"
+
+msgid "manager.subscriptionTypes.form.nonExpiring.months"
+msgstr "月（例如：12）"
+
+msgid "manager.subscriptionTypes.form.nonExpiring.neverExpires"
+msgstr "永不过期"
+
+msgid "manager.subscriptionTypes.form.nonExpiringValid"
+msgstr "请使用提供的选项。"
+
+msgid "manager.subscriptionTypes.form.duration"
+msgstr "期限"
+
+msgid "manager.subscriptionTypes.form.durationInstructions"
+msgstr "订阅的长度，以月数计（如，12）。"
+
+msgid "manager.subscriptionTypes.form.durationNumeric"
+msgstr "期限必须是一个正整数。"
+
+msgid "manager.subscriptionTypes.form.durationRequired"
+msgstr "需要一段订阅期限。"
+
+msgid "manager.subscriptionTypes.form.format"
+msgstr "格式"
+
+msgid "manager.subscriptionTypes.form.formatRequired"
+msgstr "需要一个订阅类型的格式。"
+
+msgid "manager.subscriptionTypes.form.formatValid"
+msgstr "请选择一个有效的订阅类型的格式。"
+
+msgid "manager.subscriptionTypes.form.subscriptions"
+msgstr "订阅"
+
+msgid "manager.subscriptionTypes.form.individual"
+msgstr "个人(用户通过登录验证)"
+
+msgid "manager.subscriptionTypes.form.institutional"
+msgstr "机构（订阅者应该通过域名或者IP地址进行授权认证）"
+
+msgid "manager.subscriptionTypes.form.institutionalValid"
+msgstr "请使用所提供之检查框。"
+
+msgid "manager.subscriptionTypes.form.membership"
+msgstr "订阅者需要成员信息（例如协会、组织、集团等）"
+
+msgid "manager.subscriptionTypes.form.membershipValid"
+msgstr "请使用所提供之检查框。"
+
+msgid "manager.subscriptionTypes.form.options"
+msgstr "选项"
+
+msgid "manager.subscriptionTypes.form.public"
+msgstr "这个订阅类型不会出现在「期刊介绍」之中的「订阅」里。"
+
+msgid "manager.subscriptionTypes.form.publicValid"
+msgstr "请使用所提供之检查框。"
+
+msgid "manager.subscriptionTypes.form.saveAndCreateAnotherType"
+msgstr "存档并建立另一个"
+
+msgid "manager.subscriptionTypes.form.typeName"
+msgstr "名称"
+
+msgid "manager.subscriptionTypes.form.typeNameExists"
+msgstr "订阅类型的名称已经存在了。"
+
+msgid "manager.subscriptionTypes.form.typeNameRequired"
+msgstr "需要一个订阅类型的名称。"
+
+msgid "manager.subscriptionTypes.name"
+msgstr "订阅类型"
+
+msgid "manager.subscriptionTypes.noneCreated"
+msgstr "没有建立任何的订阅类型。"
+
+msgid "manager.subscriptionTypes.subscriptionTypeCreatedSuccessfully"
+msgstr "成功建立订阅类型。"
+
+msgid "manager.navigationMenus.subscriptions.description"
+msgstr "链接到描述您提供的订阅的页面。"
+
+msgid "manager.navigationMenus.mySubscriptions.description"
+msgstr "链接到描述访问者当前和过去订阅的页面。"
+
+msgid "manager.navigationMenus.mySubscriptions.conditionalWarning"
+msgstr "仅当访客登录时，才会显示此链接。"
+
+msgid "manager.setup.categories"
+msgstr "分类范畴"
+
+msgid "manager.setup.categories.description"
+msgstr "从上面的设置列表中选择最合适的类别。读者将能够从完整的期刊设置中依靠分类进行浏览。"
+
+msgid "grid.category.path"
+msgstr "路径"
+
+msgid "grid.action.addSection"
+msgstr "添加栏目"
+
+msgid "manager.setup.section.description"
+msgstr "期刊中文章通常按主题或内容类型（例如，评论文章，研究等）利用“栏目”进行组织。"
+
+msgid "settings.roles.gridDescription"
+msgstr "角色是期刊管理中被赋予不同的权限和工作职责的用户组。这里分为五个层级：期刊主管拥有至高权限（各种内容管理和所有设置）；栏目编辑拥有被分配内容的所有权限；期刊助理拥有被编辑分配的稿件特定权限；审核专家可以处理被分配给他们的稿件的审核；作者可以在他们的稿件处理过程（五个阶段：投稿、内部评审、专家评审、编辑统稿和出版）中会有一定的互动权限。"
+
+msgid "manager.publication.library"
+msgstr "出版者图书馆"
+
+msgid "manager.setup.copyrightYearBasis"
+msgstr "根据新期刊的版权"
+
+msgid "manager.setup.copyrightYearBasis.article"
+msgstr "文章：默认年份将从文章的发布日期中生成。"
+
+msgid "manager.setup.copyrightYearBasis.issue"
+msgstr "期次：默认年份将从当期的发布日期中生成。"
+
+msgid "manager.setup.resetPermissions"
+msgstr "重设文章权限"
+
+msgid "manager.setup.resetPermissions.confirm"
+msgstr "您确定要重置所有文章的权限数据吗？此操作无法撤消。"
+
+msgid "manager.setup.resetPermissions.description"
+msgstr "从所有文章中删除版权声明和协议信息，将其还原为期刊默认设置。这将会永久删除所有原来文章中的版权声明和协议信息。一般来说，法律上是不可能允许您重新使用其他许可发布的已发布作品。所以使用此工具时请务必小心，如果不确定您对期刊中的文章拥有什么权利，请咨询法律专业人士。"
+
+msgid "manager.setup.resetPermissions.success"
+msgstr "文章权限已成功重置。"
+
+msgid "grid.genres.title.short"
+msgstr "组成"
+
+msgid "grid.genres.title"
+msgstr "文章组成部分"
+
+msgid "grid.genres.description"
+msgstr "这些组件用于文件命名，并在上传文件的下拉菜单中显示。类型指定为##允许用户将文件与整个稿件为99Z号或指定编号（例如02）的特定组件相关联。"
+
+msgid "plugins.importexport.common.settings"
+msgstr "设置"
+
+msgid "plugins.importexport.common.settings.DOIPluginSettings"
+msgstr "DOI 插件设定"
+
+msgid "plugins.importexport.common.export.articles"
+msgstr "文章"
+
+msgid "plugins.importexport.common.export.issues"
+msgstr "期次"
+
+msgid "plugins.importexport.common.export.representations"
+msgstr "校样"
+
+msgid "plugins.importexport.common.missingRequirements"
+msgstr "不符合插件要求"
+
+msgid "plugins.importexport.common.error.DOIsNotAvailable"
+msgstr "为使用该款插件，请在“公共标识符”插件分类中，启用和配置 DOI 插件并且指定一个有效的DOI前置。"
+
+msgid "plugins.importexport.common.error.pluginNotConfigured"
+msgstr "插件未完全安装。"
+
+msgid "plugins.importexport.common.error.noDOIContentObjects"
+msgstr "在 DOI 公共标识符插件中没有为发布对象选择 DOI 设定，因此该插件没有没有存取或输出。"
+
+msgid "plugins.importexport.common.settings.form.password"
+msgstr "密码"
+
+msgid "plugins.importexport.common.filter.issue"
+msgstr "任意期次"
+
+msgid "plugins.importexport.common.status.any"
+msgstr "任意一个统计"
+
+msgid "plugins.importexport.common.status.notDeposited"
+msgstr "未存取"
+
+msgid "plugins.importexport.common.status.markedRegistered"
+msgstr "标记为已注册"
+
+msgid "plugins.importexport.common.status.registered"
+msgstr "已注册"
+
+msgid "plugins.importexport.common.action"
+msgstr "操作"
+
+msgid "plugins.importexport.common.action.export"
+msgstr "导出"
+
+msgid "plugins.importexport.common.action.markRegistered"
+msgstr "标记为注册"
+
+msgid "plugins.importexport.common.action.register"
+msgstr "注册"
+
+msgid "plugins.importexport.common.error.noObjectsSelected"
+msgstr "未选择。"
+
+msgid "plugins.importexport.common.error.validation"
+msgstr "不能转化选择的对象。"
+
+msgid "plugins.importexport.common.invalidXML"
+msgstr "无效的 XML："
+
+msgid "plugins.importexport.common.export.error.outputFileNotWritable"
+msgstr "导出文件 {$param} 不可写。"
+
+msgid "plugins.importexport.common.export.error.inputFileNotReadable"
+msgstr "导入文件 {$param} 不可读。"
+
+msgid "plugins.importexport.common.register.error.mdsError"
+msgstr "注册失败！DOI注册服务器返回一个错误：'{$param}'。"
+
+msgid "plugins.importexport.common.register.success"
+msgstr "注册成功！"
+
+msgid "plugins.importexport.common.validation.success"
+msgstr "验证成功！"
+
+msgid "plugins.importexport.common.validation.fail"
+msgstr "验证失败。"
+
+msgid "plugins.importexport.common.senderTask.warning.noDOIprefix"
+msgstr "路径为 {$path} 的期刊缺少 DOI 前缀。"
+
+msgid "plugins.importexport.common.error.unknownObjects"
+msgstr "指定的对象未发现。"
+
+msgid "manager.setup.notifications.copyPrimaryContact"
+msgstr "将副本发送到“期刊设置”中标识的主要联系人。"
+
+msgid "stats.contextStats"
+msgstr "期刊统计数据"
+
+msgid "stats.context.tooltip.text"
+msgstr "浏览期刊首页的访客数量。"
+
+msgid "stats.context.tooltip.label"
+msgstr "关于期刊统计信息"
+
+msgid "stats.context.downloadReport.description"
+msgstr "下载符合以下参数的本期刊使用统计数据的 CSV/Excel 表格。"
+
+msgid "stats.context.downloadReport.downloadContext.description"
+msgstr "期刊首页的浏览次数。"
+
+msgid "stats.context.downloadReport.downloadContext"
+msgstr "下载期刊"
+
+msgid "stats.issueStats"
+msgstr "期刊期次统计"
+
+msgid "stats.issues.details"
+msgstr "浏览量与下载量"
+
+msgid "stats.issues.searchIssueDescription"
+msgstr "搜索期刊标题、卷号和期号"
+
+msgid "stats.issues.none"
+msgstr "未找到符合这些参数的期刊使用统计数据。"
+
+msgid "stats.issues.downloadReport.description"
+msgstr "下载符合以下参数的期刊期次使用统计数据的 CSV/Excel 表格。"
+
+msgid "stats.issues.downloadReport.downloadIssues.description"
+msgstr "每期目录（TOC）浏览次数及期刊版式文件下载量。"
+
+msgid "stats.issues.downloadReport.downloadIssues"
+msgstr "下载期刊期次数据"
+
+msgid "stats.issues.countOfTotal"
+msgstr "已显示 {$count} 条，共 {$total} 条期刊期次记录"
+
+msgid "stats.issues.tooltip.label"
+msgstr "关于期刊期次统计信息"
+
+msgid "stats.issues.tooltip.text"
+msgstr "<strong>浏览量</strong>：查看该期目录的访客数量。<br><strong>下载量</strong>：该期版式文件的下载次数（如存在）。"
+
+msgid "stats.publicationStats"
+msgstr "文章统计"
+
+msgid "stats.publications.details"
+msgstr "文章细节"
+
+msgid "stats.publications.none"
+msgstr "找不到与使用情况统计参数匹配的文章。"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "按日期排列的文摘访问视图"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "按日期排列的文件查看视图"
+
+msgid "stats.publications.countOfTotal"
+msgstr "{$total} 中的 {$count} 篇文章"
+
+msgid "stats.publications.abstracts"
+msgstr "摘要"
+
+msgid "stats.publications.galleys"
+msgstr "文件"
+
+msgid "stats.publications.downloadReport.description"
+msgstr "下载符合以下参数的文章使用统计数据的 CSV/Excel 表格。"
+
+msgid "stats.publications.downloadReport.downloadSubmissions"
+msgstr "下载文章数据"
+
+msgid "stats.publications.downloadReport.downloadSubmissions.description"
+msgstr "每篇文章的摘要浏览次数和文件下载量。"
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.description"
+msgstr "将提交确认电子邮件的副本发送给该期刊的主要联系人。"
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.disabled.description"
+msgstr "没有为此期刊定义主要联系人。您可以在<a href=\"{$url}\">期刊设置</a>中输入主要联系人。"
+
+msgid "plugins.importexport.native.export.issues.results"
+msgstr "导出该期结果"
+
+msgid "plugins.importexport.issue.cli.display"
+msgstr "\"{$issueId}\" —— \"{$issueIdentification}\""
+
+msgid "plugins.importexport.issueGalleys.exportFailed"
+msgstr "解析期刊校样相册失败"
+
+msgid "emailTemplate.variable.context.contextName"
+msgstr "期刊名"
+
+msgid "emailTemplate.variable.context.contextUrl"
+msgstr "期刊主页 URL"
+
+msgid "emailTemplate.variable.context.contactName"
+msgstr "期刊主要联系地址"
+
+msgid "emailTemplate.variable.context.contextAcronym"
+msgstr "期刊简称"
+
+msgid "emailTemplate.variable.context.contextSignature"
+msgstr "用于自动发送电子邮件的期刊电子邮件签名"
+
+msgid "emailTemplate.variable.context.contactEmail"
+msgstr "期刊主要联系人的电子邮件地址"
+
+msgid "emailTemplate.variable.context.mailingAddress"
+msgstr "期刊邮寄地址"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "付款类型名称"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "付款数额"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "支付金额的币种，如USD"
+
+msgid "emailTemplate.variable.site.siteTitle"
+msgstr "托管多种期刊的网站名称"
+
+msgid "emailTemplate.variable.subscription.subscriberDetails"
+msgstr "订阅者的姓名、单位、电话号码和电子邮件地址"
+
+msgid "emailTemplate.variable.subscription.subscriptionSignature"
+msgstr "订阅管理人员的联系方式"
+
+msgid "emailTemplate.variable.subscription.subscriptionUrl"
+msgstr "订阅页面的链接网址"
+
+msgid "emailTemplate.variable.subscription.expiryDate"
+msgstr "订阅结束日期"
+
+msgid "emailTemplate.variable.subscription.subscriptionType"
+msgstr "订阅类型、名称、期限及费用的概要说明"
+
+msgid "emailTemplate.variable.subscription.membership"
+msgstr "订阅者会员身份信息"
+
+msgid "emailTemplate.variable.subscription.institutionName"
+msgstr "订阅机构名称"
+
+msgid "emailTemplate.variable.subscription.institutionMailingAddress"
+msgstr "订阅机构的邮寄地址"
+
+msgid "emailTemplate.variable.subscription.domain"
+msgstr "本订阅有效 IP 地址对应的域名"
+
+msgid "emailTemplate.variable.subscription.ipRanges"
+msgstr "本订阅的有效 IP 地址范围"
+
+msgid "emailTemplate.variable.queuedPaymentUrl"
+msgstr "作者支付页面的网址链接"
+
+msgid "emailTemplate.variable.submissionGuidelinesUrl"
+msgstr "投稿指南的网址链接"
+
+msgid "emailTemplate.variable.statisticsReportNotify.publicationStatsLink"
+msgstr "已发表文章统计页面的链接"
+
+msgid "emailTemplate.variable.issueId"
+msgstr "期次编号"
+
+msgid "mailable.statisticsReportNotify.description"
+msgstr "该邮件由系统自动每月发送给编辑和期刊管理员，提供系统运行状态概览。"
+
+msgid "mailable.validateEmailContext.name"
+msgstr "验证电子邮件（期刊注册）"
+
+msgid "mailable.validateEmailContext.description"
+msgstr "当系统设置要求验证电子邮件地址时，该邮件会在新用户注册期刊时自动发送。"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.description"
+msgstr "该插件支持在 OJS 中为期次、文章和版式分配数字对象唯一标识符（DOI）。"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "doi.manager.displayName"
+msgstr "数字对象唯一标识符（DOI）"
+
+msgid "doi.manager.settings.description"
+msgstr "请配置 DOI 插件，以便在 OJS 中管理和使用 DOI："
+
+msgid "doi.manager.settings.explainDois"
+msgstr "请选择将被分配数字对象唯一标识符（DOI）的出版对象："
+
+msgid "doi.manager.settings.enableRepresentationDoi"
+msgstr "文章版式文件"
+
+msgid "doi.manager.settings.galleysWithDescription"
+msgstr "文章版式文件，例如已发布的 PDF 文件"
+
+msgid "doi.manager.settings.doiPrefix"
+msgstr "DOI 前缀"
+
+msgid "doi.manager.settings.doiPrefixPattern"
+msgstr "DOI 前缀为必填项，格式必须为 10.xxxx。"
+
+msgid "doi.manager.settings.doiSuffixPattern"
+msgstr ""
+"为每种出版类型输入自定义后缀模式。自定义后缀模式可使用以下符号生成后缀：<br><br>\n"
+"<code>%j</code> 期刊简称<br><code>%v</code> 期次卷号<br><code>%i</code> 期次编号<br><code>%Y</code> 期次年份<br><code>%a</code> 文章编号<br><code>%g</code> 版式编号\n"
+"<br><code>%p</code> 页码<br><code>%x</code> 自定义标识符\n"
+"<br><br>请注意，自定义后缀模式常常会导致 DOI 生成和注册出现问题。使用自定义后缀模式时，请务必仔细测试编辑是否能够正确生成 DOI 并成功向像 Crossref 这样的注册机构提交。 "
+
+msgid "doi.manager.settings.doiSuffixPattern.example"
+msgstr "例如，使用 vol%viss%ipp%p 作为后缀模式，可能生成 DOI 如 10.1234/vol3iss2pp230"
+
+msgid "doi.manager.settings.doiSuffixPattern.issues"
+msgstr "针对期次"
+
+msgid "doi.manager.settings.doiSuffixPattern.submissions"
+msgstr "针对文章"
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "针对版式文件"
+
+msgid "doi.manager.settings.doiIssueSuffixPatternRequired"
+msgstr "请输入期次的 DOI 后缀模式。"
+
+msgid "doi.manager.settings.doiSubmissionSuffixPatternRequired"
+msgstr "请输入文章的 DOI 后缀模式。"
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "请输入版式文件的 DOI 后缀模式。"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "重新分配 DOI"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "如果您更改了 DOI 配置，已分配的 DOI 将不会受到影响。保存 DOI 配置后，请使用此按钮清除所有现有 DOI，以便新设置能够应用于已有的对象。"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "您确定要删除所有现有的 DOI 吗？"
+
+msgid "doi.manager.settings.doiAssignJournalWide"
+msgstr "分配 DOI"
+
+msgid "doi.manager.settings.doiAssignJournalWide.description"
+msgstr "为所有尚未分配 DOI 的已发布期刊对象分配 DOI。此操作无法与单独的后缀配置同时使用。如果您已修改上述 DOI 配置，请先保存更改后再执行此操作。根据期刊已发布对象的数量，分配 DOI 可能需要较长时间。"
+
+msgid "doi.manager.settings.doiAssignJournalWide.confirm"
+msgstr "您确定要为所有尚未分配 DOI 的已发布对象分配 DOI 吗？"
+
+msgid "doi.manager.settings.registrationAgency"
+msgstr "注册机构"
+
+msgid "doi.manager.settings.registrationAgency.description"
+msgstr "请选择您在提交 DOI 时要使用的注册机构。"
+
+msgid "doi.manager.settings.registrationAgency.none"
+msgstr "无"
+
+msgid "doi.editor.doi"
+msgstr "数字对象唯一标识符（DOI）"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI 必须以 {$prefix} 开头。"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "分配"
+
+msgid "doi.editor.doiObjectTypeIssue"
+msgstr "期刊"
+
+msgid "doi.editor.doiObjectTypeSubmission"
+msgstr "文章"
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "版式文件"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "无法分配 DOI，原因是缺少自定义后缀。"
+
+msgid "doi.editor.missingIssue"
+msgstr "在该出版物未被分配到期次之前，无法生成 DOI。"
+
+msgid "doi.editor.missingParts"
+msgstr "无法生成 DOI，因为 DOI 模式中的一个或多个部分缺少数据。您可能需要将出版物分配到期次，设置出版商 ID 或输入页码。"
+
+msgid "doi.editor.patternNotResolved"
+msgstr "无法分配 DOI，因为其中包含未解析的模式。"
+
+msgid "doi.editor.canBeAssigned"
+msgstr "您看到的是 DOI 的预览。请选择复选框并保存表单以分配 DOI。"
+
+msgid "doi.editor.assigned"
+msgstr "DOI 已分配给此 {$pubObjectType}。"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "所输入的 DOI 后缀已被另一个已发布项目使用。请为每个项目输入唯一的 DOI 后缀。"
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "清除"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "您确定要删除现有的 DOI 吗？"
+
+msgid "doi.editor.clearIssueObjectsDoi"
+msgstr "清除期次对象的 DOI"
+
+msgid "doi.editor.clearIssueObjectsDoi.confirm"
+msgstr "您确定要删除现有期次对象的 DOI 吗？"
+
+msgid "doi.editor.clearIssueObjectsDoi.description"
+msgstr "使用以下选项清除当前安排在此期次的所有对象（文章和版式文件）的 DOI。"
+
+msgid "doi.editor.assignDoi"
+msgstr "将 DOI {$pubId} 分配给此 {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "无法分配 DOI，原因是缺少自定义后缀。"
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "无法分配 DOI {$pubId}，因为其中包含未解析的模式。"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI {$pubId} 已分配。要编辑该 DOI，请访问 <a href=\"{$doiManagementLink}\">DOI 管理页面</a>。"
+
+msgid "doi.editor.assignDoi.toBeAssigned"
+msgstr "DOI {$pubId} 将在发布时分配。"
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI 必须以 {$doiPrefix} 开头。"
+
+msgid "doi.editor.preview.publication"
+msgstr "该出版物的 DOI 将为 {$doi}。"
+
+msgid "doi.editor.preview.publication.none"
+msgstr "该出版物尚未分配 DOI。"
+
+msgid "doi.editor.preview.galleys"
+msgstr "版式文件：{$galleyLabel}"
+
+msgid "doi.editor.preview.objects"
+msgstr "项目"
+
+msgid "api.galley.403.publicationDidNotMatch"
+msgstr "您请求的版式文件不属于此出版物。"
+
+msgid "api.galley.403.canEditPublishedDoi"
+msgstr "出版物/版式文件发布后，仅可编辑 DOI"
+
+msgid "api.issue.400.invalidDoi"
+msgstr "提交的 DOI 无效"
+
+msgid "api.issue.403.canEditPublishedDoi"
+msgstr "出版物发布后，仅可编辑 DOI"
+
+msgid "api.issue.404.issuesNotFound"
+msgstr "未找到您请求的期次"
+
+msgid "doi.manager.submissionDois"
+msgstr "文章 DOI"
+
+msgid "doi.manager.issueDois"
+msgstr "期刊 DOI"
+
+msgid "mailable.decision.initialDecline.notifyAuthor.description"
+msgstr "此邮件通知作者其投稿在评审阶段前被拒稿，原因是该投稿不符合期刊的发表要求。"
+
+msgid "manager.institutions.noContext"
+msgstr "未找到该机构的期刊。"
+
+msgid "mailable.subscriptionNotify.name"
+msgstr "订阅通知"
+
+msgid "mailable.subscriptionNotify.description"
+msgstr "这封电子邮件通知一位已注册的读者说，管理员已经替他们完成了订阅手续。邮件中含有期刊的网址以及访问网站内容的指引。"
+
+msgid "mailable.subscriptionExpiresSoon.name"
+msgstr "订阅即将到期"
+
+msgid "mailable.subscriptionExpiresSoon.description"
+msgstr "这封电子邮件通知一位订户说他们的订阅期限将要到期了。邮件中含有期刊的网址以及进入网站的指南。"
+
+msgid "mailable.subscriptionExpired.name"
+msgstr "订阅已过期"
+
+msgid "mailable.subscriptionExpired.description"
+msgstr "这封电子邮件通知一位订户说他们的订阅时间已经到期了。邮件中含有期刊的网址以及进入网站的指南。"
+
+msgid "mailable.subscriptionExpiredLast.name"
+msgstr "上次订阅已过期"
+
+msgid "mailable.subscriptionExpiredLast.description"
+msgstr "这封电子邮件通知订阅者，订阅已到期。邮件中含有期刊的网址以及进入网站的指南。"
+
+msgid "mailable.subscriptionPurchaseIndividual.name"
+msgstr "购买个人订阅"
+
+msgid "mailable.subscriptionPurchaseIndividual.description"
+msgstr "这个邮件通知订阅管理员有一个个人订阅已经在线购买.这里提供关于订阅的摘要信息和快速存取链接到订阅."
+
+msgid "mailable.subscriptionPurchaseInstitutional.name"
+msgstr "购买机构订阅"
+
+msgid "mailable.subscriptionPurchaseInstitutional.description"
+msgstr "这个邮件通知订阅管理员，一个团体订阅已经在线购买。邮件还将提供关于订阅的摘要信息和到订阅的快速存取链接."
+
+msgid "mailable.subscriptionRenewIndividual.name"
+msgstr "续订个人订阅"
+
+msgid "mailable.subscriptionRenewIndividual.description"
+msgstr "这个邮件通知订阅管理员一个个人订阅已经在线续订了。邮件还将提供关于续订的摘要信息和到续订的快速存取链接."
+
+msgid "mailable.subscriptionRenewInstitutional.name"
+msgstr "续订机构订阅"
+
+msgid "mailable.subscriptionRenewInstitutional.description"
+msgstr "这个邮件通知订阅管理员一个团体订阅已经在线续订了。邮件还将提供关于续订的摘要信息和到续订的快速存取链接."
+
+msgid "mailable.openAccessNotify.name"
+msgstr "开放获取通知"
+
+msgid "mailable.openAccessNotify.description"
+msgstr "这封电子邮件是寄发给要求在一期期刊变成公开格式时收到一份通知电子邮件的已注册读者。"
+
+msgid "mailable.issuePublishNotify.name"
+msgstr "期次发布通知"
+
+msgid "mailable.issuePublishNotify.description"
+msgstr "当新期次发布时，该邮件会自动发送给已注册用户。"
+
+msgid "manager.manageEmails.description"
+msgstr "编辑本期刊发送的邮件内容。"
+
+msgid "mailable.layoutComplete.name"
+msgstr "版式文件已完成"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "已创建新版本"
+
+msgid "mailable.publicationVersionNotify.description"
+msgstr "当稿件创建新版本时，该邮件会自动通知指定编辑。"
+
+msgid "mailable.submissionNeedsEditor.description"
+msgstr "当有新稿件提交且未分配编辑时，该邮件会发送给期刊管理员。"
+
+msgid "mailable.paymentRequest.name"
+msgstr "付款请求"
+
+msgid "mailable.paymentRequest.description"
+msgstr "当稿件被接受时，该自动邮件会发送给作者，提醒支付出版费用。"
+
+#~ msgid "manager.setup.metadata.coverage"
+#~ msgstr "涵盖范围"
+
+#~ msgid "manager.setup.metadata.coverage.description"
+#~ msgstr "指涉地理空间上的位置、年代或者历史范围，以及＼或者研究样本的特征。"
+
+#~ msgid "manager.setup.customTags"
+#~ msgstr "自订标签"
+
+#~ msgid "manager.setup.customTagsDescription"
+#~ msgstr "将自订 HTML 的头标搜入每个纲页 (例如 META 标签)。"
+
+#~ msgid "manager.setup.enablePublicIssueId"
+#~ msgstr "自订的识别码将会被用来识别期数。"
+
+#~ msgid "manager.setup.publishingMode"
+#~ msgstr "线上阅读管理"
+
+#~ msgid "manager.statistics.statistics.registeredUsers"
+#~ msgstr "已注册的用户"
+
+#~ msgid "manager.subscriptionPolicies.expiryReminderAfterWeeks1"
+#~ msgstr "以电子邮件通知订阅者"
+
+#~ msgid "manager.subscriptionPolicies.expiryReminderAfterWeeks2"
+#~ msgstr "订阅期满后几周"
+
+#~ msgid "manager.subscriptionPolicies.expiryReminderBeforeWeeks1"
+#~ msgstr "以电子邮件通知订阅者"
+
+#~ msgid "manager.subscriptionPolicies.expiryReminderBeforeWeeks2"
+#~ msgstr "订阅期满前几周"
+
+#~ msgid "manager.setup.userAccess.success"
+#~ msgstr "用户访问此期刊日志已更新。"
+
+#~ msgid "manager.setup.searchEngineIndexing.success"
+#~ msgstr "搜索引擎索引设置已更新。"
+
+#~ msgid "manager.setup.privacyStatement.success"
+#~ msgstr "隐私声明已更新。"
+
+#~ msgid "manager.setup.masthead.success"
+#~ msgstr "此期刊的刊头信息已经更新。"
+
+#~ msgid "manager.setup.archiving.success"
+#~ msgstr "此期刊归档细节已更新。"
+
+msgid "manager.setup.contextSummary.description"
+msgstr "简要描述您的期刊，以提供其内容和宗旨的概览。"
+
+msgid "plugins.importexport.common.error.import.issueGalleyFileMissing"
+msgstr "无法导入期刊版式文件，相关文件丢失。"
+
+msgid "plugins.importexport.common.error.issueGalleyFileMissing"
+msgstr "期刊版式 {$id} 无法导出，未能在路径 \"{$path}\" 找到对应文件。"
+
+msgid "plugins.importexport.common.error.issueCoverImageMissing"
+msgstr "期刊封面图 {$id} 未能导出，未在路径 \"{$path}\" 发现对应文件。"
+
+msgid "emailTemplate.variable.issue.issueTableOfContents"
+msgstr "期次目录，例如所有关联稿件的列表。"

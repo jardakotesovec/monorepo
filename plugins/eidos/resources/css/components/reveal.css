@@ -1,0 +1,41 @@
+/**
+ * The beginning of a long text with a button for the rest.
+ *
+ * @see js/reveal.js, which cuts it
+ */
+.reveal {
+  position: relative;
+
+  &:has(> .reveal-link:not([hidden])) {
+    overflow: hidden;
+  }
+
+  &:focus {
+    outline: none;
+  }
+}
+
+.reveal-link {
+  @apply tab-focus;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: var(--color-page-background);
+  box-shadow: 0 -2rem 2rem 2rem var(--color-page-background);
+  display: flex;
+  align-items: center;
+  gap: 0.25em;
+  font-family: var(--font-actions);
+  font-weight: 700;
+  color: var(--color-page-links);
+  cursor: pointer;
+
+  &[hidden] {
+    display: none;
+  }
+
+  &:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 0.15em;
+  }
+}

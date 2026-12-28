@@ -1,0 +1,14 @@
+msgid ""
+msgstr ""
+"Language: uz_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.articles.displayName"
+msgstr "Maqolalar bo'yicha hisobot"
+
+msgid "plugins.reports.articles.description"
+msgstr ""
+"Ushbu plagin maqolalar ro'yxati va ularning ma'lumotlarini o'z ichiga olgan "
+"CSV hisobotini amalga oshiradi."

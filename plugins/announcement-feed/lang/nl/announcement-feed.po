@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Mededelingenfeed Plugin"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Toon feed links op alle pagina's van het tijdschrift."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr "Toon feed links alleen op de startpagina en de mededelingenpagina."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Toon feed links alleen op de mededelingenpagina."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Deze plugin produceert RSS/Atom feeds voor mededelingen van het tijdschrift."

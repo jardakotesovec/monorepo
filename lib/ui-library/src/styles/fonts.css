@@ -1,0 +1,64 @@
+/* Noto Sans, the font of the editorial interface: Latin, Greek, Cyrillic, Devanagari and Vietnamese. */
+@font-face {
+	font-family: 'Noto Sans';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('./fonts/noto-sans-regular.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'Noto Sans';
+	font-style: italic;
+	font-weight: 400;
+	font-display: swap;
+	src: url('./fonts/noto-sans-italic.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'Noto Sans';
+	font-style: normal;
+	font-weight: 500;
+	font-display: swap;
+	src: url('./fonts/noto-sans-500.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'Noto Sans';
+	font-style: italic;
+	font-weight: 500;
+	font-display: swap;
+	src: url('./fonts/noto-sans-500italic.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'Noto Sans';
+	font-style: normal;
+	font-weight: 600;
+	font-display: swap;
+	src: url('./fonts/noto-sans-600.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'Noto Sans';
+	font-style: italic;
+	font-weight: 600;
+	font-display: swap;
+	src: url('./fonts/noto-sans-600italic.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'Noto Sans';
+	font-style: normal;
+	font-weight: 700;
+	font-display: swap;
+	src: url('./fonts/noto-sans-700.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'Noto Sans';
+	font-style: italic;
+	font-weight: 700;
+	font-display: swap;
+	src: url('./fonts/noto-sans-700italic.woff2') format('woff2');
+}

@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Plugin Umpan Pengumuman"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Tampilkan tautan umpan di seluruh halaman jurnal."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr "Tampilkan tautan umpan di beranda dan halaman pengumuman saja."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Tampilkan tautan umpan di halaman pengumuman saja."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Plugin ini menghasilkan umpan sindikasi web RSS/Atom untuk pengumuman jurnal."

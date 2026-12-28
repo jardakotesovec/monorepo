@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: \n"
+"Language-Team: \n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2021-12-01T09:54:38-07:00\n"
+"POT-Creation-Date: 2021-12-01T09:54:38-07:00\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+
+msgid "sushi.status.description"
+msgstr "COUNTER Usage Reports for {$contextName}."
+
+msgid "sushi.exception.1"
+msgstr "Requested date ({$beginDate} or {$endDate}) is in the middle of the month; however, only whole months are considered."
+
+msgid "sushi.exception.2"
+msgstr "Requested item ID ({$itemId}) is not a number. This parameter expects a submission ID."
+
+msgid "sushi.exception.3"
+msgstr "Parameter item_id contains more than one value, however only one is accepted. The following values are not considered: item_id={$itemIdValues}"
+
+msgid "sushi.exception.1030.missing"
+msgstr "Missing {$params}."
+
+msgid "sushi.exception.1030.invalid"
+msgstr "Invalid {$params}."
+
+msgid "sushi.exception.3020.dateFormat"
+msgstr "Invalid format for begin_date or end_date."
+
+msgid "sushi.exception.3020.dateRange"
+msgstr "Invalid date range."
+
+msgid "sushi.exception.3030"
+msgstr "No usage available for requested dates. Request was for {$beginDate} to {$endDate}."
+
+msgid "sushi.exception.3031"
+msgstr "Request was for {$beginDate} to {$endDate}; however, usage is only available to {$lastDate}."
+
+msgid "sushi.exception.3032"
+msgstr "Request was for {$beginDate} to {$endDate}; however, usage is only available from {$earliestDate}."
+
+msgid "sushi.exception.3050"
+msgstr "The request contained parameters ({$params}) that are not recognized in the context of the report being serviced."
+
+msgid "sushi.exception.3060"
+msgstr "The following filter values are not supported: {$filterValues}"
+
+msgid "sushi.exception.3062"
+msgstr "The following attribute values are not supported: {$attributeValues}"
+
+msgid "sushi.reports.pr.description"
+msgstr "Activities summarized across the journal."
+
+msgid "sushi.reports.pr_p1.description"
+msgstr "Journal-level usage summarized by Metric_Type."
+
+msgid "sushi.reports.tr.description"
+msgstr "Activities at the journal level."
+
+msgid "sushi.reports.tr_j3.description"
+msgstr "Report on usage of journal content for all Metric_Types broken down by Access_Type."
+
+msgid "sushi.reports.ir.description"
+msgstr "Activities at the article level."
+
+msgid "sushi.reports.ir_a1.description"
+msgstr "Reports on journal article requests at the article level."

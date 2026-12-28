@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Плъгин за емисия за съобщения"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Показване на връзки към емисиите на всички страници на списанието."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr ""
+"Показване на връзките към емисии само на началната страница и страницата със "
+"съобщения."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Показване на връзките към емисията само на страницата със съобщения."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Този плъгин създава RSS/Atom уеб синдикални емисии за съобщения в списанията хотвани на този сайт."

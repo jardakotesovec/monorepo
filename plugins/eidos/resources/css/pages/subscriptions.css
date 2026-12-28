@@ -1,0 +1,77 @@
+/**
+ * What a journal offers to subscribers, and the
+ * subscriptions of a reader.
+ */
+.page-subscriptions .page-content {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.page-subscriptions-kind {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.page-subscriptions-title {
+  font-family: var(--font-titles);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.subscription-list {
+  gap: 0;
+  border-top: var(--border-width) solid var(--color-page-line);
+}
+
+.subscription-item {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-block: 1.5rem;
+  border-bottom: var(--border-width) solid var(--color-page-line);
+}
+
+.subscription-item-text,
+.subscription-item-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.subscription-item-title {
+  font-family: var(--font-titles);
+  font-weight: 600;
+}
+
+.subscription-item-detail {
+  font-size: 0.875rem;
+}
+
+.subscription-item-price {
+  font-weight: 700;
+}
+
+.subscription-item-actions .button {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .subscription-item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 14rem;
+    gap: 3rem;
+  }
+
+  .subscription-item-price {
+    text-align: end;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-subscriptions-title {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,9 @@
+{
+    "name": "recommend-by-author",
+    "title": "plugins.generic.recommendByAuthor.displayName",
+    "description": "plugins.generic.recommendByAuthor.description",
+    "version": "2.0.0",
+    "namespace": "RecommendByAuthor\\",
+    "provider": "RecommendByAuthorPlugin",
+    "settingsName": "recommendbyauthorplugin"
+}

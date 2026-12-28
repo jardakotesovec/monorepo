@@ -1,0 +1,17 @@
+import {Meta} from '@storybook/addon-docs/blocks';
+
+<Meta title="Composables/useSubmission" />
+
+# useSubmission
+
+Answers to questions about a submission as the API gives it: in which stage it is, what to call that, which stages it has behind it and which version is the latest one.
+
+What the user may do is not among them. That is in the `can` of the submission, of its `stages`, of a version, a review round or a file.
+
+```js
+import {isStageBefore, useSubmission} from '@/composables/useSubmission';
+
+const {getExtendedStageLabel, hasSubmissionPassedStage} = useSubmission();
+```
+
+Stages and statuses are words: `submission.stage === 'review'`. Compare stages with `isStageBefore()`.

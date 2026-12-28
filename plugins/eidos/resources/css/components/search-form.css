@@ -1,0 +1,192 @@
+.search-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.search-input-wrapper {
+  position: relative;
+
+  & svg {
+    position: absolute;
+    top: 50%;
+    inset-inline-start: 0.5rem;
+    transform: translateY(-50%);
+  }
+}
+
+.search-input {
+  @apply input;
+  max-width: none;
+  padding: 0.5em;
+  padding-inline-start: 2.5rem;
+}
+
+.search-form-filters-fieldset {
+  @apply input-fieldset;
+}
+
+.search-form-filters-legend {
+  @apply input-legend;
+}
+
+.search-form-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.search-form-button {
+  @apply button;
+  @apply button-highlight;
+  width: 100%;
+}
+
+.search-form-has-query {
+
+  .search-form-footer {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  & .search-form-button {
+    width: auto;
+  }
+}
+
+.search-form-field {
+  @apply input-wrapper;
+
+  & label {
+    @apply input-label;
+  }
+
+  & input,
+  & select {
+    @apply input;
+    max-width: none;
+  }
+}
+
+/* What an address asked for that has no field in the form. */
+.search-form-conditions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.search-form-condition {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-inline-start: 0.75rem;
+  border: var(--border-width) solid var(--color-page-line);
+  border-radius: var(--radius);
+}
+
+.search-form-condition-remove {
+  @apply tab-focus;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+
+  & svg {
+    width: 1rem;
+    height: auto;
+  }
+}
+
+.search-form-choices {
+
+  & summary {
+    @apply input-label;
+    @apply tab-focus;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+  }
+
+  &[open] summary svg {
+    transform: rotate(180deg);
+  }
+
+  & fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-height: 20rem;
+    margin-top: 0.75rem;
+    overflow: auto;
+  }
+}
+
+.search-form-choice {
+  display: flex;
+  gap: 0.75rem;
+  line-height: 1.35;
+}
+
+.date-select {
+
+  & legend {
+    @apply input-label;
+    margin-bottom: 0.25rem;
+  }
+}
+
+.date-select-fields {
+  display: flex;
+  align-items: center;
+  gap: 0.25em;
+}
+
+.date-select-field {
+  width: 100%;
+
+  & label {
+    font-size: 0.875rem;
+  }
+
+  & select {
+    @apply input;
+    max-width: none;
+  }
+}
+
+.date-select-field-year {
+  flex-shrink: 0;
+  width: 6rem;
+}
+
+.date-select-field-month {
+  flex-grow: 1;
+  max-width: none;
+}
+
+.date-select-field-day {
+  flex-shrink: 0;
+  width: 4rem;
+}
+
+@media (min-width: 640px) {
+
+  .search-input-wrapper {
+
+    & svg {
+      inset-inline-start: 0.75rem;
+    }
+  }
+
+  .search-input {
+    padding: 0.75em;
+    padding-inline-start: 3rem;
+  }
+
+}

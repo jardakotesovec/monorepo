@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<issues xmlns="http://pkp.sfu.ca" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+  <issue published="1" current="0" access_status="1">
+    <id type="internal" advice="ignore">41</id>
+    <issue_identification>
+      <volume>12</volume>
+      <number>1</number>
+      <year>2019</year>
+    </issue_identification>
+    <date_published>2019-04-01</date_published>
+    <last_modified>2019-04-02</last_modified>
+    <sections>
+      <section ref="ART" seq="1" editor_restricted="0" meta_indexed="1" meta_reviewed="1" abstracts_not_required="0" hide_title="0" hide_author="0" abstract_word_count="0">
+        <id type="internal" advice="ignore">1</id>
+        <abbrev locale="en_US">ART</abbrev>
+        <title locale="en_US">Articles</title>
+      </section>
+    </sections>
+    <issue_galleys/>
+    <articles>
+      <article locale="en_US" date_submitted="2019-01-10" status="3" submission_progress="0" current_publication_id="8" stage="production">
+        <id type="internal" advice="ignore">7</id>
+        <submission_file id="21" file_id="31" stage="proof" viewable="true" genre="Article Text" source_submission_file_id="20" uploader="somebody">
+          <name locale="en_US">moss.txt</name>
+          <file id="31" filesize="5" extension="txt">
+            <embed encoding="base64">aGVsbG8=</embed>
+          </file>
+        </submission_file>
+        <publication locale="en_US" version="1" status="3" primary_contact_id="11" url_path="" seq="1" access_status="0" date_published="2019-04-01" section_ref="ART">
+          <id type="internal" advice="ignore">7</id>
+          <title locale="en_US">Moss</title>
+          <authors>
+            <author primary_contact="true" include_in_browse="true" user_group_ref="Author" seq="0" id="11">
+              <givenname locale="en_US">Ada</givenname>
+              <email>ada@example.org</email>
+            </author>
+          </authors>
+        </publication>
+        <publication locale="en_US" version="2" status="3" primary_contact_id="12" url_path="moss" seq="1" access_status="0" date_published="2019-04-02" section_ref="ART">
+          <id type="internal" advice="ignore">8</id>
+          <title locale="en_US">Moss in winter</title>
+          <abstract locale="en_US">&lt;p&gt;Cold.&lt;/p&gt;</abstract>
+          <keywords locale="en_US">
+            <keyword>moss</keyword>
+            <keyword>fern</keyword>
+          </keywords>
+          <languages locale="en_US">
+            <language>English</language>
+          </languages>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Translator" seq="0" id="12">
+              <givenname locale="en_US">Ada</givenname>
+              <familyname locale="en_US">Fern</familyname>
+              <affiliation locale="en_US">University of Moss</affiliation>
+              <affiliation locale="fr_CA">Université de la mousse</affiliation>
+              <country>CA</country>
+              <email>ada@example.org</email>
+              <orcid>http://orcid.org/0000-0002-1825-0097</orcid>
+            </author>
+          </authors>
+          <article_galley locale="en_US" url_path="" approved="false">
+            <id type="internal" advice="ignore">5</id>
+            <name locale="en_US">Text</name>
+            <seq>0</seq>
+            <submission_file_ref id="21"/>
+          </article_galley>
+          <citations>
+            <citation>Fern, A. (2001). Moss.</citation>
+          </citations>
+          <pages>3-5</pages>
+        </publication>
+      </article>
+    </articles>
+  </issue>
+</issues>

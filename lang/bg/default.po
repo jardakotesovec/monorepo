@@ -1,0 +1,301 @@
+# Cyril Kamburov <cc@intermedia.bg>, 2021, 2022, 2023, 2025.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: bg\n"
+"Language-Team: Bulgarian <http://translate.pkp.sfu.ca/projects/pkp-lib/default/bg/>\n"
+"Last-Translator: Cyril Kamburov <cc@intermedia.bg>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2025-03-08 03:51+0000\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "default.groups.name.siteAdmin"
+msgstr "Администратор на сайта"
+
+msgid "default.groups.plural.siteAdmin"
+msgstr "Администратори на сайта"
+
+msgid "default.groups.name.productionEditor"
+msgstr "Редактор на продукцията"
+
+msgid "default.groups.plural.productionEditor"
+msgstr "Редактори на продукцията"
+
+msgid "default.groups.abbrev.productionEditor"
+msgstr "ПродРед"
+
+msgid "default.groups.name.copyeditor"
+msgstr "Редактор на оформление"
+
+msgid "default.groups.plural.copyeditor"
+msgstr "Редактори на оформление"
+
+msgid "default.groups.abbrev.copyeditor"
+msgstr "РедОформ"
+
+msgid "default.groups.name.proofreader"
+msgstr "Коректор"
+
+msgid "default.groups.plural.proofreader"
+msgstr "Коректори"
+
+msgid "default.groups.abbrev.proofreader"
+msgstr "Кор"
+
+msgid "default.groups.name.designer"
+msgstr "Дизайнер"
+
+msgid "default.groups.plural.designer"
+msgstr "Дизайнери"
+
+msgid "default.groups.abbrev.designer"
+msgstr "Дизайн"
+
+msgid "default.groups.name.internalReviewer"
+msgstr "Вътрешен рецензент"
+
+msgid "default.groups.plural.internalReviewer"
+msgstr "Вътрешни рецензенти"
+
+msgid "default.groups.abbrev.internalReviewer"
+msgstr "Вътр.Рец."
+
+msgid "default.groups.name.marketing"
+msgstr "Координатор по маркетинг и продажби"
+
+msgid "default.groups.plural.marketing"
+msgstr "Координатори по маркетинг и продажби"
+
+msgid "default.groups.abbrev.marketing"
+msgstr "МП"
+
+msgid "default.groups.name.funding"
+msgstr "Координатор за финансиране"
+
+msgid "default.groups.plural.funding"
+msgstr "Координатори за финансиране"
+
+msgid "default.groups.abbrev.funding"
+msgstr "КФ"
+
+msgid "default.groups.name.indexer"
+msgstr "Индексиращ"
+
+msgid "default.groups.plural.indexer"
+msgstr "Индексиращи"
+
+msgid "default.groups.abbrev.indexer"
+msgstr "Инд."
+
+msgid "default.groups.name.layoutEditor"
+msgstr "Редактор на оформлението"
+
+msgid "default.groups.plural.layoutEditor"
+msgstr "Редактори на оформлението"
+
+msgid "default.groups.abbrev.layoutEditor"
+msgstr "РО"
+
+msgid "default.groups.name.author"
+msgstr "Автор"
+
+msgid "default.groups.plural.author"
+msgstr "Автори"
+
+msgid "default.groups.abbrev.author"
+msgstr "Авт."
+
+msgid "default.groups.name.translator"
+msgstr "Преводач"
+
+msgid "default.groups.plural.translator"
+msgstr "Преводачи"
+
+msgid "default.groups.abbrev.translator"
+msgstr "Прев"
+
+msgid "default.groups.name.reader"
+msgstr "Читател"
+
+msgid "default.groups.plural.reader"
+msgstr "Читатели"
+
+msgid "default.groups.abbrev.reader"
+msgstr "Чит"
+
+msgid "default.genres.other"
+msgstr "Друго"
+
+msgid "default.genres.multimedia"
+msgstr "Мултимедия"
+
+msgid "default.genres.image"
+msgstr "Изображение"
+
+msgid "default.genres.styleSheet"
+msgstr "Таблица с HTML стилове"
+
+msgid "default.contextSettings.emailSignature"
+msgstr "<br><br>—<br><p>Това е автоматично съобщение от <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"
+
+msgid "default.submission.step.beforeYouBegin"
+msgstr "<p>Благодарим ви, че изпратихте {$contextName}. Ще бъдете помолени да качите файлове, да идентифицирате съавтори и да предоставите информация като заглавие и резюме.</p><p>Моля, прочетете нашите <a href=\"{$submissionGuidelinesUrl}\" target=\"_blank\">Указания за изпращане </a>, ако още не сте го направили. Когато попълвате формулярите, предоставете възможно най-много подробности, за да помогнете на нашите редактори да оценят работата ви.</p><p>След като започнете, можете да запазите подаването си и да се върнете към него по-късно. Ще можете да прегледате и коригирате всяка информация, преди да изпратите материала.</p>"
+
+msgid "default.submission.step.uploadFiles"
+msgstr "<p>Предоставете всички файлове, от които нашият редакционен екип може да се нуждае, за да оцени метериала за статия. В допълнение към основната работа може да поискате да изпратите набори от данни, декларации за конфликт на интереси или други допълнителни файлове, ако те ще бъдат полезни за нашите редактори.</p>"
+
+msgid "default.submission.step.contributors"
+msgstr "<p>Добавете подробности за всички сътрудници на този материал за статия. На добавените тук сътрудници ще бъде изпратен имейл с потвърждение за изпращането, както и копие от всички редакционни решения, записани срещу това изпращане.</p><p>Ако не можем да се свържем със сътрудник по имейл, тъй като той трябва да остане анонимен или нямате имейл акаунт, моля, не въвеждайте фалшив имейл адрес. Можете да добавите информация за този сътрудник в съобщение до редактора на по-късна стъпка от процеса на изпращане.</p>"
+
+msgid "default.submission.step.details"
+msgstr "<p>Моля, предоставете следните подробности, за да ни помогнете да придвижим редакционния процес в нашата система.</p>"
+
+msgid "default.submission.step.forTheEditors"
+msgstr "<p>Моля, предоставете следните подробности, за да помогнете на нашия редакционен екип.</p><p>Когато въвеждате метаданни, предоставете записи, които смятате, че биха били най-полезни за лицето, отговарящо за публикацията. Тази информация може да бъде променена преди публикуване.</p>"
+
+msgid "default.submission.step.review"
+msgstr "<p>Прегледайте информацията, която сте въвели, преди да завършите подаването си. Можете да промените която и да е от подробностите, показани тук, като щракнете върху бутона за редактиране в горната част на всеки раздел.</p><p>След като завършите подаването си, член на нашия редакционен екип ще бъде назначен да го прегледа. Моля, уверете се, че данните, които сте въвели тук, са възможно най-точни.</p>"
+
+msgid "default.groups.plural.editorialBoardMember"
+msgstr "Членове на редакционната колегия"
+
+msgid "default.groups.abbrev.editorialBoardMember"
+msgstr "ЧРК"
+
+msgid "default.submission.step.reviewerSuggestions"
+msgstr "<p>Когато изпращате, имате възможност да предложите няколко потенциални рецензенти. Това може да помогне за рационализиране на процеса на рецензиране и да предостави ценна информация за редакционния екип. Моля, изберете рецензенти, които са експерти във вашата област и нямат конфликт на интереси с работата ви. Тази функция има за цел да подобри процеса на преглед и да подпомогне по-ефективното му изпълнение както за авторите, така и за редакционния екип.</p>"
+
+msgid "default.groups.name.editorialBoardMember"
+msgstr "Член на редакционната колегия"
+
+msgid "section.default.title"
+msgstr "Статии"
+
+msgid "section.default.abbrev"
+msgstr "АБРЕВ"
+
+msgid "section.default.policy"
+msgstr "Политика за раздела по подразбиране"
+
+msgid "default.genres.article"
+msgstr "Текст на статията"
+
+msgid "default.contextSettings.authorGuidelines"
+msgstr "<p>Авторите са поканени да подадат материали в това списание. Всички предложения ще бъдат оценени от редактор, за да се определи дали отговарят на целите и обхвата на списанието. Онези, които се считат за подходящи, ще бъдат изпратени за рецензия, преди да се определи дали ще бъдат приети или отхвърлени.</p><p>Преди да направят изпращането, авторите носят отговорност за получаване на разрешение за публикуване на всеки материал, включен в подаването, като снимки, документи и масиви от данни. Всички автори, посочени в подаването, трябва да дадат съгласието си да бъдат идентифицирани като автори. Когато е уместно, изследването трябва да бъде одобрено от съответна комисия по етика в съответствие със законовите изисквания на държавата на изследването.</p><p>Редакторът може да отхвърли подаването, ако то не отговаря на минималните стандарти за качество. Преди да изпратите, моля, уверете се, че дизайнът на изследването и изследователският аргумент са структурирани и формулирани правилно. Заглавието трябва да е кратко и резюмето трябва да може да стои самостоятелно. Това ще увеличи вероятността рецензентите да се съгласят да прегледат документа. Когато сте доволни, че подаването ви отговаря на този стандарт, моля, следвайте контролния списък по-долу, за да подготвите подаването си.</p>"
+
+msgid "default.contextSettings.checklist"
+msgstr "<p>Всички изпратени материали трябва да отговарят на следните изисквания.</p><ul><li>Тези изпратени материали отговарят на изискванията, посочени в <a href=\"{$submissionGuidelinesUrl}\">Указанията за авторите</a>.</li ><li>Това представяне не е публикувано преди това, нито е представяно в друго списание за разглеждане.</li><li>Всички препратки са проверени за точност и пълнота.</li><li>Всички таблици и фигури са номерирани и етикетирани.</li><li>Получено е разрешение за публикуване на всички снимки, набори от данни и други материали, предоставени с това изпращане.</li></ul>"
+
+msgid "default.contextSettings.privacyStatement"
+msgstr "<p>Имената и имейл адресите вписани в това списание ще се използват изключително за посочените цели на това списание и няма да бъдат на разположение за други цели.</p>"
+
+msgid "default.contextSettings.openAccessPolicy"
+msgstr "Това списание осигурява незабавен отворен достъп до съдържанието му на принципа, че прави изследванията свободно достъпни за обществеността, като подкрепя глобалния обмен на знания."
+
+msgid "default.contextSettings.forReaders"
+msgstr "Ние насърчаваме читателите да се регистрират за услугата за уведомяване от страна на издателството на това списание. Използвайте връзката <a href=\"{$indexUrl}/{$contextPath}/user/register\">Регистрация</a> в горната част на началната страница за списанието. Тази регистрация ще позволи на читателя да получава резюме със съдържанието (заглавията на статиите) по електронна поща, при публикуване на всеки нов брой на списанието. Този списък също така позволява на списанието, за да претендира за определено ниво на подкрепа или читатели. Прегледайте сайответната <a href=\"{$indexUrl}/{$contextPath}/about/privacy\">Декларация за поверителност</a>, която потвърждава ангажиментът че данните за читателите (тяхното име и имейл адрес) няма да бъдат използвана за други цели."
+
+msgid "default.contextSettings.forAuthors"
+msgstr "Заинтересовани сте да направите ваша публикация в това списание? Препоръчваме ви да разгледате раздел <a href=\"{$indexUrl}/{$contextPath}/about\">За списанието</a>относно обхватът и политиките на издателството на това списание, както и e <a href=\"{$indexUrl}/{$contextPath}/about/submissions#authorGuidelines\">Насоки за Автора</a>. Авторите трябва да <a href=\"{$indexUrl}/{$contextPath}/user/register\">се регистрират</a> преди да изпратят предложение за публикуване. Ако вече сте регистрирани, може просто да <a href=\"{$indexUrl}/index/login\">влезете в системата</a> и да започне процеса на публикуване в пет стъпки."
+
+msgid "default.contextSettings.forLibrarians"
+msgstr "Ние насърчаваме библиотекарите да включат това списание в каталозите с електронни списания в библиотеките. Това списание е подходящо за библиотеки, които осигуряват за техните членове достъп до информационни ресурси, като ние насърчававаме и библиотекарите да се включват като редактори в тази инициатива (виж повече на <a href=\"https://pkp.sfu.ca/ojs\">Open Journal Systems</a>)."
+
+msgid "default.contextSettings.lockssLicense"
+msgstr "Това списание използва системата LOCKSS за създаване на разпределени системи за архивиране и позволява на библиотеките да създадат постоянни архиви на списанието с цел опазване и възстановяване. <a href=\"https://www.lockss.org/\">Виж повече...</a>"
+
+msgid "default.contextSettings.clockssLicense"
+msgstr "Това списание използва системата CLOCKSS за създаване на разпределени системи за архивиране и позволява на библиотеките да създадат постоянни архиви на списанието с цел опазване и възстановяване. <a href=\"https://clockss.org\"> Виж повече...</a>"
+
+msgid "default.groups.name.manager"
+msgstr "Списание - мениджър/директор"
+
+msgid "default.groups.plural.manager"
+msgstr "Списание - мениджъри/директори"
+
+msgid "default.groups.abbrev.manager"
+msgstr "Упр."
+
+msgid "default.groups.name.editor"
+msgstr "Редактор на списанието"
+
+msgid "default.groups.plural.editor"
+msgstr "Редактори на списанието"
+
+msgid "default.groups.abbrev.editor"
+msgstr "ред."
+
+msgid "default.groups.name.guestEditor"
+msgstr "Гост-редактор"
+
+msgid "default.groups.plural.guestEditor"
+msgstr "Гост-редактори"
+
+msgid "default.groups.abbrev.guestEditor"
+msgstr "гост ред."
+
+msgid "default.groups.name.sectionEditor"
+msgstr "Редактор за раздела"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "Редактори за раздела"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "ред. за раздела"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Отговорник за абонаменти"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Отговорници за абонаменти"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "отг. абон."
+
+msgid "default.genres.researchInstrument"
+msgstr "Инструмент за научни изследвания"
+
+msgid "default.genres.researchMaterials"
+msgstr "Изследователски материали"
+
+msgid "default.genres.researchResults"
+msgstr "Изследователски резултати"
+
+msgid "default.genres.transcripts"
+msgstr "Преписи"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Анализ на данни"
+
+msgid "default.genres.dataSet"
+msgstr "Набор от данни"
+
+msgid "default.genres.sourceTexts"
+msgstr "Източници"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Рецензент"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Рецензенти"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "Рец."
+
+#~ msgid "default.contextSettings.checklist.bibliographicRequirements"
+#~ msgstr "Текстът се придържа към стилистичните и библиографски изисквания, посочени в Насоките за автори."
+
+#~ msgid "default.contextSettings.checklist.submissionAppearance"
+#~ msgstr "Текстът е единично междуредие; използва 12-точков шрифт (12 пункта); използва се курсив, а не подчертаване (освен за URL адреси); и всички илюстрации, фигури и таблици са поставени в текста на съответните им места, а не в края."
+
+#~ msgid "default.contextSettings.checklist.addressesLinked"
+#~ msgstr "Където е възможно са предвидени и поставени URL адреси за препратките."
+
+#~ msgid "default.contextSettings.checklist.fileFormat"
+#~ msgstr "Файловете с материали са във формат OpenOffice, Microsoft Word или RTF документ."
+
+#~ msgid "default.contextSettings.checklist.notPreviouslyPublished"
+#~ msgstr "Предоставеният материал не е била публикуван по-рано, нито е прдоставен на друго списание за разглеждане (или обяснение е предоставено в Коментари до редактора)."

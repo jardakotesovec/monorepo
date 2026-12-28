@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Feed per gli avvisi"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Mostra i link ai feed su tutte le pagine della rivista."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr "Mostra i link ai feed solo nella homepage e nella pagina degli avvisi."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Mostra i link ai feed solo nella pagina degli avvisi."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Questo plugin produce feed RSS/Atom per gli avvisi della rivista."

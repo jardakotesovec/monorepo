@@ -1,0 +1,14 @@
+msgid ""
+msgstr ""
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.articles.displayName"
+msgstr "Rapport d'articles"
+
+msgid "plugins.reports.articles.description"
+msgstr ""
+"Ce plugiciel met en place un rapport CSV contenant une liste d'articles et "
+"les informations y étant reliées."

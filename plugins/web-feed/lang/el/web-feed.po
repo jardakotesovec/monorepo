@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.webfeed.displayName"
+msgstr "Πρόσθετο Ροών Παγκοσμίου Ιστού"
+
+msgid "plugins.generic.webfeed.settings.issue"
+msgstr "Εμφάνιση συνδέσμων τροφοδοσίας Ιστού μόνο σε σελίδες τεύχους."
+
+msgid "plugins.generic.webfeed.settings.currentIssue"
+msgstr "Εμφάνιση στοιχείων στο τρέχον δημοσιευμένο τεύχος."

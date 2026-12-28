@@ -1,0 +1,286 @@
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ky\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/pkp-lib/default/ky/>\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-01-27 07:06+0000\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "default.contextSettings.emailSignature"
+msgstr "<br><br>—<br><p>Бул автоматтык билдирүү <a href=\"{$contextUrl}\">{$contextName}</a> системасынан.</p>"
+
+msgid "default.groups.name.siteAdmin"
+msgstr "Сайт администратору"
+
+msgid "default.groups.plural.siteAdmin"
+msgstr "Сайт администраторлору"
+
+msgid "default.groups.name.productionEditor"
+msgstr "Продакшн редактору"
+
+msgid "default.groups.plural.productionEditor"
+msgstr "Продакшн редакторлору"
+
+msgid "default.groups.abbrev.productionEditor"
+msgstr "ProdE"
+
+msgid "default.groups.name.copyeditor"
+msgstr "Копи-редактор"
+
+msgid "default.groups.plural.copyeditor"
+msgstr "Копи-редакторлор"
+
+msgid "default.groups.abbrev.copyeditor"
+msgstr "CE"
+
+msgid "default.groups.name.proofreader"
+msgstr "Корректор"
+
+msgid "default.groups.plural.proofreader"
+msgstr "Корректорлор"
+
+msgid "default.groups.abbrev.proofreader"
+msgstr "PR"
+
+msgid "default.groups.name.designer"
+msgstr "Дизайнер"
+
+msgid "default.groups.plural.designer"
+msgstr "Дизайнерлер"
+
+msgid "default.groups.abbrev.designer"
+msgstr "Design"
+
+msgid "default.groups.name.internalReviewer"
+msgstr "Ички рецензент"
+
+msgid "default.groups.plural.internalReviewer"
+msgstr "Ички рецензенттер"
+
+msgid "default.groups.abbrev.internalReviewer"
+msgstr "IR"
+
+msgid "default.groups.name.marketing"
+msgstr "Маркетинг жана сатуу координатору"
+
+msgid "default.groups.plural.marketing"
+msgstr "Маркетинг жана сатуу координаторлору"
+
+msgid "default.groups.abbrev.marketing"
+msgstr "MS"
+
+msgid "default.groups.name.funding"
+msgstr "Каржылоо координатору"
+
+msgid "default.groups.plural.funding"
+msgstr "Каржылоо координаторлору"
+
+msgid "default.groups.abbrev.funding"
+msgstr "FC"
+
+msgid "default.groups.name.indexer"
+msgstr "Индекс түзүүчү"
+
+msgid "default.groups.plural.indexer"
+msgstr "Индекс түзүүчүлөр"
+
+msgid "default.groups.abbrev.indexer"
+msgstr "IND"
+
+msgid "default.groups.name.layoutEditor"
+msgstr "Макет редактору"
+
+msgid "default.groups.plural.layoutEditor"
+msgstr "Макет редакторлору"
+
+msgid "default.groups.abbrev.layoutEditor"
+msgstr "LE"
+
+msgid "default.groups.name.author"
+msgstr "Автор"
+
+msgid "default.groups.plural.author"
+msgstr "Авторлор"
+
+msgid "default.groups.abbrev.author"
+msgstr "AU"
+
+msgid "default.groups.name.translator"
+msgstr "Котормочу"
+
+msgid "default.groups.plural.translator"
+msgstr "Котормочулар"
+
+msgid "default.groups.abbrev.translator"
+msgstr "Trans"
+
+msgid "default.groups.name.reader"
+msgstr "Окурман"
+
+msgid "default.groups.plural.reader"
+msgstr "Окурмандар"
+
+msgid "default.groups.abbrev.reader"
+msgstr "Окуу"
+
+msgid "default.groups.name.editorialBoardMember"
+msgstr "Редакциялык кеңештин мүчөсү"
+
+msgid "default.groups.plural.editorialBoardMember"
+msgstr "Редакциялык кеңештин мүчөлөрү"
+
+msgid "default.groups.abbrev.editorialBoardMember"
+msgstr "EBM"
+
+msgid "default.genres.other"
+msgstr "Башка"
+
+msgid "default.genres.multimedia"
+msgstr "Мультимедиа"
+
+msgid "default.genres.image"
+msgstr "Сүрөт"
+
+msgid "default.genres.styleSheet"
+msgstr "HTML стилдик баракча"
+
+msgid "default.submission.step.beforeYouBegin"
+msgstr "<p>{$contextName} системасына материал тапшырганыңыз үчүн рахмат. Сизден файлдарды жүктөө, кошумча авторлорду көрсөтүү жана аталыш менен анотация сыяктуу маалыматтарды берүү суралат.</p><p>Эгерде сиз али окуй элек болсоңуз, биздин <a href=\"{$submissionGuidelinesUrl}\" target=\"_blank\">Материал тапшыруу көрсөтмөлөрүн</a> окуп чыгыңыз. Формаларды толтурганда мүмкүн болушунча көп деталдарды бериңиз, бул редакторлорго ишиңизди баалоого жардам берет.</p><p>Баштагандан кийин материалды сактап, кийин кайра кайтып келсеңиз болот. Тапшырганга чейин бардык маалыматты карап чыгып, оңдой аласыз.</p>"
+
+msgid "default.submission.step.uploadFiles"
+msgstr "<p>Редакциялык топ материалды баалоо үчүн керектүү бардык файлдарды бериңиз. Негизги иштен тышкары, маалымат топтомдорун, кызыкчылыктардын кагылышы боюнча билдирүүлөрдү же кошумча файлдарды да тапшыра аласыз.</p>"
+
+msgid "default.submission.step.contributors"
+msgstr "<p>Бул материалга катышкан бардык авторлор тууралуу маалымат кошуңуз. Бул жерге кошулган катышуучуларга материал тапшырылганы тууралуу электрондук кат жөнөтүлөт жана редакциялык чечимдердин көчүрмөсү берилет.</p><p>Эгер катышуучуну электрондук почта аркылуу байланышууга мүмкүн болбосо (мисалы, анонимдүү болушу керек же электрондук почтасы жок болсо), жалган электрондук дарек киргизбеңиз. Бул катышуучу тууралуу маалыматты редакторго материал тапшыруу процессинин кийинки кадамында билдире аласыз.</p>"
+
+msgid "default.submission.step.details"
+msgstr "<p>Системада материалды башкарууга жардам берүү үчүн төмөнкү деталдарды бериңиз.</p>"
+
+msgid "default.submission.step.forTheEditors"
+msgstr "<p>Редакциялык топ материалды башкарууга жардам берүү үчүн төмөнкү деталдарды бериңиз.</p><p>Метамаалымат киргизгенде, материалды башкарган адамга эң пайдалуу болот деп ойлогон маалыматты бериңиз. Бул маалымат жарыялануудан мурун өзгөртүлүшү мүмкүн.</p>"
+
+msgid "default.submission.step.review"
+msgstr "<p>Материалды тапшыруудан мурун киргизген маалыматты карап чыгыңыз. Ар бир бөлүмдүн үстүндөгү түзөтүү баскычын басып, деталдарды өзгөртө аласыз.</p><p>Материалды тапшыргандан кийин редакциялык топтун мүчөсү аны рецензиялоого дайындалат. Киргизген маалыматтарыңыз мүмкүн болушунча так экенине ынаныңыз.</p>"
+
+msgid "default.submission.step.reviewerSuggestions"
+msgstr "<p>Материал тапшырганда, мүмкүн болгон рецензенттерди сунуштоо мүмкүнчүлүгүңүз бар. Бул рецензия процессин жеңилдетип, редакциялык топко баалуу жардам берет. Өз тармагыңызда адис болгон жана ишиңиз менен кызыкчылыктардын кагылышы жок рецензенттерди тандаңыз. Бул функция рецензия процессин жакшыртууга жана авторлор менен редакциялык топ үчүн натыйжалуу тажрыйба түзүүгө багытталган.</p>"
+
+msgid "section.default.title"
+msgstr "Макалалар"
+
+msgid "section.default.policy"
+msgstr "Бөлүмдүн демейки саясаты"
+
+msgid "default.contextSettings.checklist"
+msgstr "<p>Бардык тапшырмалар төмөнкү талаптарга жооп бериши керек.</p><ul><li>Бул тапшырма <a href=\"{$submissionGuidelinesUrl}\">Автор көрсөтмөлөрүндө</a> белгиленген талаптарга жооп берет.</li><li>Бул тапшырма мурда жарыяланган эмес жана башка журналда каралууда эмес.</li><li>Бардык шилтемелер тактык жана толуктук үчүн текшерилген.</li><li>Бардык таблицалар жана сүрөттөр номерленген жана белгиленген.</li><li>Бул тапшырма менен берилген бардык сүрөттөрдү, маалымат топтомдорун жана башка материалдарды жарыялоо үчүн уруксат алынган.</li></ul>"
+
+msgid "default.contextSettings.openAccessPolicy"
+msgstr "Бул журнал мазмунуна дароо ачык жеткиликтүүлүк берет, анткени изилдөөлөрдү коомчулукка эркин жеткиликтүү кылуу глобалдык билим алмашууну колдойт."
+
+msgid "section.default.abbrev"
+msgstr "МАК"
+
+msgid "default.contextSettings.forLibrarians"
+msgstr "Изилдөө китепканачыларын бул журналды китепкананын электрондук журнал тизмесине кошууга чакырабыз. Ошондой эле бул журналдын ачык булактуу жарыялоо системасы китепканаларга окутуучулар үчүн журналдарды жайгаштырып колдонууга ылайыктуу экенин белгилей кетүү керек (караңыз <a href=\"https://pkp.sfu.ca/ojs\">Open Journal Systems</a>)."
+
+msgid "default.contextSettings.clockssLicense"
+msgstr "Бул журнал катышкан китепканалар арасында бөлүштүрүлгөн архив системасын түзүү үчүн CLOCKSS системасын колдонуп, аларга журналдын туруктуу архивдерин түзүүгө уруксат берет. <a href=\"https://clockss.org\">Толук маалымат...</a>"
+
+msgid "default.groups.name.guestEditor"
+msgstr "Конок редактор"
+
+msgid "default.groups.plural.guestEditor"
+msgstr "Конок редакторлор"
+
+msgid "default.groups.name.sectionEditor"
+msgstr "Бөлүм редактору"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "Бөлүм редакторлору"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "БР"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Жазылуу менеджери"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Жазылуу менеджерлери"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "ЖМе"
+
+msgid "default.genres.researchInstrument"
+msgstr "Изилдөө аспабы"
+
+msgid "default.genres.researchResults"
+msgstr "Изилдөө натыйжалары"
+
+msgid "default.genres.transcripts"
+msgstr "Транскрипттер"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Маалыматтарды талдоо"
+
+msgid "default.genres.dataSet"
+msgstr "Маалымат топтому"
+
+msgid "default.genres.sourceTexts"
+msgstr "Баштапкы тексттер"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Рецензент"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Рецензенттер"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "Р"
+
+msgid "default.groups.name.manager"
+msgstr "Журнал менеджери"
+
+msgid "default.groups.plural.manager"
+msgstr "Журнал менеджерлери"
+
+msgid "default.groups.name.editor"
+msgstr "Журнал редактору"
+
+msgid "default.groups.plural.editor"
+msgstr "Журнал редакторлору"
+
+msgid "default.groups.abbrev.editor"
+msgstr "ЖР"
+
+msgid "default.genres.researchMaterials"
+msgstr "Изилдөө материалдары"
+
+msgid "default.genres.article"
+msgstr "Макала тексти"
+
+msgid "default.contextSettings.forReaders"
+msgstr "Окурмандарды бул журнал үчүн жарыялоо билдирүү кызматына катталууга чакырабыз. Журналдын башкы бетинин үстүндөгү <a href=\"{$indexUrl}/{$contextPath}/user/register\">Катталуу</a> шилтемесин колдонуңуз. Бул катталуу ар бир жаңы чыгарылыш үчүн мазмун тизмесин электрондук почта аркылуу алууга мүмкүндүк берет. Бул тизме журналга окурмандардын деңгээлин көрсөтүүгө да жардам берет. Журналдын <a href=\"{$indexUrl}/{$contextPath}/about/privacy\">Купуялык билдирүүсүн</a> караңыз, анда окурмандардын аты жана электрондук почта дареги башка максаттар үчүн колдонулбай турганы кепилденет."
+
+msgid "default.contextSettings.lockssLicense"
+msgstr "Бул журнал катышкан китепканалар арасында бөлүштүрүлгөн архив системасын түзүү үчүн LOCKSS системасын колдонуп, аларга журналдын туруктуу архивдерин түзүүгө уруксат берет. <a href=\"https://www.lockss.org\">Толук маалымат...</a>"
+
+msgid "default.contextSettings.authorGuidelines"
+msgstr "<p>Авторлор бул журналга тапшырма берүүгө чакырылат. Бардык тапшырмалар редактор тарабынан журналдын максаттарына жана көлөмүнө туура келерин аныктоо үчүн бааланат. Жакшы ылайык деп эсептелгендер рецензенттерге жөнөтүлөт жана андан кийин кабыл алынары же четке кагылары чечилет.</p><p>Тапшыруу алдында авторлор тапшырмага кошулган бардык материалдарды (сүрөттөр, документтер, маалымат топтомдору) жарыялоо үчүн уруксат алууга жооптуу. Тапшырууда көрсөтүлгөн бардык авторлор автор катары көрсөтүлүүгө макул болушу керек. Зарыл болсо, изилдөө тиешелүү өлкөнүн мыйзам талаптарына ылайык этика комитети тарабынан бекитилиши керек.</p><p>Эгер тапшырма минималдуу сапат стандарттарына жооп бербесе, редактор аны дароо четке кагышы мүмкүн. Тапшыруудан мурун изилдөө дизайны жана аргументи туура түзүлүп, так баяндалганына ишениңиз. Аталыш кыскача болушу керек жана аннотация өз алдынча түшүнүктүү болушу зарыл. Бул рецензенттердин макаланы кароого макул болуу мүмкүнчүлүгүн жогорулатат. Тапшырууңуз бул стандартка жооп берет деп ишенсеңиз, төмөнкү текшерүү тизмесин аткарып даярдаңыз.</p>"
+
+msgid "default.contextSettings.forAuthors"
+msgstr "Бул журналга тапшырма берүүгө кызыгасызбы? Журналдын бөлүм саясатын көрүү үчүн <a href=\"{$indexUrl}/{$contextPath}/about\">Журнал жөнүндө</a> бетин жана <a href=\"{$indexUrl}/{$contextPath}/about/submissions#authorGuidelines\">Автор көрсөтмөлөрүн</a> карап чыгууну сунуштайбыз. Авторлор тапшырма берүүдөн мурун журналга <a href=\"{$indexUrl}/{$contextPath}/user/register\">катталышы</a> керек, же мурунтан катталган болсо, жөн гана <a href=\"{$indexUrl}/index/login\">кирүү</a> баскычын колдонуп беш кадамдык процессти баштаса болот."
+
+msgid "default.contextSettings.privacyStatement"
+msgstr "<p>Бул журнал сайтында киргизилген ысымдар жана электрондук почта даректери журналдын көрсөтүлгөн максаттары үчүн гана колдонулат жана башка максаттарга же тараптарга берилбейт.</p>"
+
+msgid "default.groups.abbrev.manager"
+msgstr "ЖМ"
+
+msgid "default.groups.abbrev.guestEditor"
+msgstr "КР"

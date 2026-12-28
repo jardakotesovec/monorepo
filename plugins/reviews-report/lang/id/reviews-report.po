@@ -1,0 +1,56 @@
+msgid ""
+msgstr ""
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.reviews.displayName"
+msgstr "Laporan Review"
+
+msgid "plugins.reports.reviews.description"
+msgstr ""
+"Plugin ini mengimplementasikan laporan CSV yang berisi daftar tugas review "
+"untuk sebuah jurnal."
+
+msgid "plugins.reports.reviews.round"
+msgstr "Putaran"
+
+msgid "plugins.reports.reviews.reviewer"
+msgstr "Mitra Bestari"
+
+msgid "plugins.reports.reviews.dateAssigned"
+msgstr "Tanggal Ditugaskan"
+
+msgid "plugins.reports.reviews.dateNotified"
+msgstr "Tanggal Diberitahu"
+
+msgid "plugins.reports.reviews.dateConfirmed"
+msgstr "Tanggal Dikonfirmasi"
+
+msgid "plugins.reports.reviews.dateCompleted"
+msgstr "Tanggal Diselesaikan"
+
+msgid "plugins.reports.reviews.dateReminded"
+msgstr "Tanggal Diperingatkan"
+
+msgid "plugins.reports.reviews.comments"
+msgstr "Komentar Pada Naskah"
+
+msgid "plugins.reports.reviews.recommendation"
+msgstr "Rekomendasi"
+
+msgid "plugins.reports.reviews.responseOverdue"
+msgstr "Batas Waktu Memberi Jawaban"
+
+msgid "plugins.reports.reviews.reviewOverdue"
+msgstr "Batas Waktu Mereview"
+
+msgid "plugins.reports.reviews.dateAcknowledged"
+msgstr "Tangggal Diterima"
+
+msgid "plugins.reports.reviews.submissionId"
+msgstr "ID Naskah"
+
+msgid "plugins.reports.reviews.submissionTitle"
+msgstr "Judul Naskah"

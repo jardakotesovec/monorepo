@@ -1,0 +1,10 @@
+{
+    "name": "web-feed",
+    "title": "plugins.generic.webfeed.displayName",
+    "description": "plugins.generic.webfeed.description",
+    "version": "3.0.0",
+    "namespace": "WebFeed\\",
+    "provider": "WebFeedPlugin",
+    "settingsName": "webfeedplugin",
+    "enabledByDefault": true
+}

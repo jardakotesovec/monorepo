@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.pdfJsViewer.displayName"
+msgstr "PDF viewer"
+
+msgid "plugins.generic.pdfJsViewer.description"
+msgstr "Shows PDFs in the page with PDF.js, also in browsers that cannot do it themselves."

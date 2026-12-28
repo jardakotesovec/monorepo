@@ -1,0 +1,88 @@
+/**
+ * A row of slides that scrolls sideways. The buttons are added by a script.
+ */
+.carousel {
+  position: relative;
+}
+
+.carousel-slides {
+  @apply tab-focus-inside;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+}
+
+.carousel-list {
+  display: flex;
+}
+
+.carousel-slide {
+  flex-shrink: 0;
+  scroll-snap-align: start;
+}
+
+.carousel-button {
+  @apply tab-focus;
+  position: absolute;
+  top: calc(50% - 1.5rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 3rem;
+  background: var(--color-button-background);
+  color: var(--color-button-text);
+  border-radius: var(--radius);
+  cursor: pointer;
+
+  &[hidden] {
+    display: none;
+  }
+
+  &:disabled {
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+.carousel-dots {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 0.5rem;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.carousel-dot {
+  @apply tab-focus;
+  padding: 0.5rem;
+  cursor: pointer;
+
+  &::before {
+    content: "";
+    display: block;
+    width: 0.625rem;
+    height: 0.625rem;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+  }
+
+  &[aria-current]::before {
+    background: currentColor;
+  }
+}
+
+.carousel-button-prev {
+  inset-inline-start: 0.5rem;
+}
+
+.carousel-button-next {
+  inset-inline-end: 0.5rem;
+}
+
+[dir="rtl"] .carousel-button svg {
+  transform: rotate(180deg);
+}

@@ -1,0 +1,22 @@
+msgid ""
+msgstr ""
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Plugin pre poskytovanie oznámení o novinkách"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Zobraziť odkazy na oznámenia na všetkých stránkach časopisu."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr ""
+"Zobraziť odkazy na oznámenie iba na úvodnej stránke a stránke noviniek."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Zobraziť odkazy na oznámenie iba na stránke noviniek."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Tento plugin vytvára RSS/Atom web syndikáciu noviniek na stránkach časopisu."

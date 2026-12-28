@@ -1,0 +1,22 @@
+msgid ""
+msgstr ""
+"Language: uz_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "E'lonlar uchun plagin"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Barcha jurnal sahifalarida tasma havolalarini ko'rsatish."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr ""
+"Tasma havolalarini faqat bosh sahifada va e'lonlar sahifasida ko'rsatish."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Tasma havolalarini faqat e'lonlar sahifasida ko'rsatish."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Ushbu plagin jurnal e'lonlari uchun RSS/Atom veb -sindikatsiyalari kanallarini ishlab chiqaradi."

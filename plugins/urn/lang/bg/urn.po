@@ -1,0 +1,133 @@
+msgid ""
+msgstr ""
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "Модул URN"
+
+msgid "plugins.pubIds.urn.description"
+msgstr ""
+"Този плъгин дава възможност за присвояване на унифицирани имена на ресурси "
+"(URN, Uniform Resource Names) към изданията, статиите и типографиите в OJS."
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Моля, изберете обектите, към които трябва да бъдат присвоени URN."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Моля, изберете обектите за публикуване, на които ще бъдат присвоени единни "
+"имена на ресурси (URN):"
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Броеве"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Статии"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Типографии"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "URN префикс"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"Префиксът на URN е корекцията, която никога не променя част от URN (например "
+"\"urn: nbn: de: 0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "URN суфикс"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Използвайте шаблона, въведен по -долу, за да генерирате URN суфикси. Използвайте %j за инициали на списанието, %v за номера на тома, %i за номера на броя, %Y за годината, %a за идентификатора на статията в OJS, %g за идентификатора на OJS типографията, %p за номера на страницата и %x за \"Персонализиран идентификатор\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "за броеве"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "за статии"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "за типографии"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Моля, въведете модела на суфикса на URN за броеве."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Моля, въведете модела на суфикса на URN за статии."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Моля, въведете модела на суфикса на URN за типографии."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Модела на суфикса на URN по подразбиране."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr ""
+"%j.v%vi%i за броеве<br />%j.v%vi%i.%a за статии<br />%j.v%vi%i.%a.g%g за "
+"типографии."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Въведете отделен URN суфикс за всеки публикуван елемент. Ще намерите "
+"допълнително поле за въвеждане на URN на страницата с метаданни на всеки "
+"елемент."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Контролно число"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Контролното число а ще бъде автоматично изчислено и добавено в края като "
+"последна цифра на URN."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "URL преобразувател"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(напр. https://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Повторно присвояване на URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Ако промените вашата URN конфигурация, URN, които вече са назначени, няма да "
+"бъдат засегнати. След като конфигурацията на URN бъде запазена, използвайте "
+"този бутон, за да изчистите всички съществуващи URN, така че новите "
+"настройки да влязат в сила със съществуващите обекти."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Наистина ли искате да изтриете всички съществуващи URN?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "URN не може да бъде присвоен, защото персонализираният суфикс липсва."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Добавяне на контролно число"
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr ""
+"Не можете да генерирате URN, докато тази публикация не бъде присвоена към "
+"конкретен брой на списанието."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr ""
+"Не можете да генерирате URN, защото в една или повече части от URN модела "
+"липсват данни. Може да се наложи да присвоите публикацията на брой, да "
+"зададете идентификатор на издател или да въведете номера на страници."
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "URN трябва да започва с {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Изчистване на URN на обектите в броя"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Сигурни ли сте, че искате да изтриете URN на съществуващите обекти в броя?"
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "Моделът на префикс URN трябва да бъде във формата \"&lt;NID&gt;\":\"&lt;NSS&gt;."

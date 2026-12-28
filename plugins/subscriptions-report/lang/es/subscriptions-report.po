@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.subscriptions.displayName"
+msgstr "Informe de suscripciones"
+
+msgid "plugins.reports.subscriptions.description"
+msgstr "Este módulo implementa un informe CSV que contiene una lista de suscripciones y su información."
+
+msgid "plugins.reports.subscriptions.institutionMailingAddress"
+msgstr "Dirección postal de la institución"
+
+msgid "plugins.reports.subscriptions.ipRanges"
+msgstr "Rangos de IP"

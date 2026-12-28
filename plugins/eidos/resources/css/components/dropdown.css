@@ -1,0 +1,32 @@
+.dropdown {
+  position: relative;
+}
+
+.dropdown-trigger {
+  list-style: none;
+  cursor: pointer;
+
+  &::-webkit-details-marker {
+    display: none;
+  }
+}
+
+.dropdown-content {
+  --inner-padding: 1.5rem;
+  padding: var(--inner-padding);
+  background: var(--color-overlay-background);
+  color: var(--color-overlay-text);
+  border: none;
+  border-radius: var(--radius);
+  box-shadow: var(--overlay-shadow);
+}
+
+.dropdown > .dropdown-content {
+  position: absolute;
+  top: calc(100% + 0.25rem);
+  inset-inline-end: 0;
+  z-index: 10;
+  min-width: 100%;
+  width: max-content;
+  max-width: 20rem;
+}

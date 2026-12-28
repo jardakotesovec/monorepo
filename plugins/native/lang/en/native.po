@@ -1,0 +1,117 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-09-30T06:56:45-07:00\n"
+"PO-Revision-Date: 2019-09-30T06:56:45-07:00\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.native.displayName"
+msgstr "Native XML"
+
+msgid "plugins.importexport.native.description"
+msgstr "Takes articles and issues out as a file with everything about them, and brings such files in."
+
+msgid "plugins.importexport.native.import"
+msgstr "Import"
+
+msgid "plugins.importexport.native.exportSubmissions"
+msgstr "Export Articles"
+
+msgid "plugins.importexport.native.exportIssues"
+msgstr "Export Issues"
+
+msgid "plugins.importexport.native.error.missingSection"
+msgstr ""
+"Nothing was imported because the article \"{$articleTitle}\" does not have a "
+"section."
+
+msgid "plugins.importexport.native.import.error.sectionNotFound"
+msgstr ""
+"Nothing was imported because the section \"{$sectionAbbrev}\" of the article "
+"\"{$articleTitle}\" does not exist."
+
+msgid "plugins.importexport.native.import.error.sectionTitleOrAbbrevMissing"
+msgstr ""
+"Nothing was imported because the section \"{$sectionName}\" in the issue "
+"\"{$issueTitle}\" does not have both a title and an abbreviation."
+
+msgid "plugins.importexport.common.error.invalidFileExtension"
+msgstr "A cover image with an invalid file extension was specified."
+
+msgid "plugins.importexport.native.import.error.issueIdentificationDuplicate"
+msgstr ""
+"Existing issue with id {$issueId} matches the given issue identification "
+"\"{$issueIdentification}\".  This issue will not be modified, but articles "
+"will be added."
+
+msgid "plugins.importexport.native.import.description"
+msgstr "Reads a file with articles or issues that was exported from OJS 3.3 or later. They are added to what the journal has. If there is an error in the file, nothing of it is imported."
+
+msgid "plugins.importexport.native.article"
+msgstr "Article \"{$title}\""
+
+msgid "plugins.importexport.native.issue"
+msgstr "Issue \"{$title}\""
+
+msgid "plugins.importexport.native.line"
+msgstr "Line {$line}"
+
+msgid "plugins.importexport.native.import.error.empty"
+msgstr "There are no articles or issues in the file."
+
+msgid "plugins.importexport.native.import.error.severalIssues"
+msgstr "The journal has more than one issue that can be \"{$issue}\". Change their volume, number, year or title so that they differ."
+
+msgid "plugins.importexport.native.import.error.contentsUnreadable"
+msgstr "The contents of \"{$name}\" are missing or damaged."
+
+msgid "plugins.importexport.native.import.error.addressNotAllowed"
+msgstr "The file refers to \"{$address}\" instead of having the contents in it. That is only possible with the command on the server."
+
+msgid "plugins.importexport.native.import.error.addressUnreadable"
+msgstr "\"{$address}\" could not be read. It has to be an address on the web or a file in the same directory as the file that is imported."
+
+msgid "plugins.importexport.native.import.error.galleyFileMissing"
+msgstr "The file of the galley \"{$galley}\" is missing."
+
+msgid "plugins.importexport.native.import.error.nameMissing"
+msgstr "The contributor in line {$line} has no name."
+
+msgid "plugins.importexport.native.import.error.unknownLanguage"
+msgstr "\"{$locale}\" is not the code of a language."
+
+msgid "plugins.importexport.native.import.warning.invalidValue"
+msgstr "\"{$value}\" was left out because it is not valid."
+
+msgid "plugins.importexport.native.import.warning.identifierInUse"
+msgstr "{$name}: {$identifier} was left out because it belongs to something else in this journal already."
+
+msgid "plugins.importexport.native.import.warning.doiInUse"
+msgstr "The DOI {$doi} was left out because it belongs to something else already."
+
+msgid "plugins.importexport.native.import.warning.issueCreated"
+msgstr "The journal has no issue \"{$issue}\". It was created and is not published."
+
+msgid "plugins.importexport.native.import.warning.fileNotUsed"
+msgstr "The file \"{$name}\" was left out because nothing refers to it, or because it belongs to a review or a discussion."
+
+msgid "plugins.importexport.native.import.warning.unknownGenre"
+msgstr "The journal has no file type \"{$name}\". \"{$instead}\" was taken instead."
+
+msgid "plugins.importexport.native.import.warning.unknownContributorRole"
+msgstr "The role of {$name} is not known in this journal. They are listed as an author."
+
+msgid "plugins.importexport.native.import.warning.dateMissing"
+msgstr "The date of publication is missing. {$date} was taken instead."
+
+msgid "plugins.importexport.native.import.warning.pathInUse"
+msgstr "The address \"{$path}\" was left out because it is in use already."
+
+msgid "plugins.importexport.native.export.warning.reviewedAnonymously"
+msgstr "The article was left out because you review it without knowing the authors. Another manager can export it."

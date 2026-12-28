@@ -1,0 +1,1207 @@
+# Gabriele Raimondi <gabriele.raimondi5@unibo.it>, 2024, 2025.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: it\n"
+"Language-Team: Italian <http://translate.pkp.sfu.ca/projects/pkp-lib/editor/it/>\n"
+"Last-Translator: Gabriele Raimondi <gabriele.raimondi5@unibo.it>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2025-09-10 10:54+0000\n"
+"POT-Creation-Date: 2019-11-19T10:49:53+00:00\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "editor.submissionArchive.confirmDelete"
+msgstr "Sei sicuro di cancellare definitivamente questa proposta?"
+
+msgid "editor.activityLog"
+msgstr "Registro attività"
+
+msgid "editor.submissionLibrary"
+msgstr "Archivio delle proposte"
+
+msgid "editor.submission.workflowDecision.submission"
+msgstr "Decisione registrata"
+
+msgid "editor.submission.workflowDecision.submission.declined"
+msgstr "Manoscritto rifiutato."
+
+msgid "editor.submission.workflowDecision.submission.accepted"
+msgstr "Manoscritto accettato."
+
+msgid "editor.submission.workflowDecision.submission.published"
+msgstr "Manoscritto pubblicato."
+
+msgid "editor.submission.workflowDecision.submission.reviewRound"
+msgstr "Inviato a un nuovo ciclo di revisione."
+
+msgid "editor.submission.workflowDecision.submission.production"
+msgstr "Inviato in produzione."
+
+msgid "editor.submission.workflowDecision.submission.underReview"
+msgstr "Manoscritto accettato per la revisione."
+
+msgid "editor.submission.workflowDecision.changeDecision"
+msgstr "Modifica la decisione"
+
+msgid "editor.submission.workflowDecision.disallowedDecision"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.invalidEditor"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.invalidRecipients"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.invalidReviewRound"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.invalidReviewRoundStage"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.invalidReviewRoundSubmission"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.invalidStage"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.noUnassignedDecisions"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.requiredReviewRound"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.requiredDecidingEditor"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.submissionInvalid"
+msgstr ""
+
+msgid "editor.submission.workflowDecision.typeInvalid"
+msgstr ""
+
+msgid "editor.review.notInitiated"
+msgstr "Il processo di revisione non è ancora iniziato."
+
+msgid "editor.submission.copyediting.personalMessageToUser"
+msgstr "Messaggio all'utente"
+
+msgid "editor.submission.externalReviewDescription"
+msgstr "Selezione i file qui soto per passarli alla fase di revisione."
+
+msgid "editor.submission.fileAuditor.form.fileRequired"
+msgstr "Devi selezionare almeno un file da assegnare all'utente."
+
+msgid "editor.submission.fileAuditor.form.messageRequired"
+msgstr "Devi inserire un messaggio per l'utente."
+
+msgid "editor.submission.fileAuditor.skipEmail"
+msgstr "Non mandare email al valutatore"
+
+msgid "editor.submission.fileAuditor.form.userRequired"
+msgstr "Devi selezionare un utente a cui assegnare ciò."
+
+msgid "editor.submission.uploadSelectFiles"
+msgstr "Carica/seleziona file"
+
+msgid "editor.submission.selectFiles"
+msgstr "Seleziona i file"
+
+msgid "editor.submission.revisions"
+msgstr "Revisioni"
+
+msgid "editor.submission.review.reviewersDescription"
+msgstr "Usa <em>+Aggiungi revisore</em> per invitare i lettori a revisionare i file proposti. L'icona del portatile indica che la revisione è stata inviata, essa quando è segnata <em>Vista</em> dopo che è stata consultata. Quando una revisione è in ritardo, appare una lettera rossa come icona, per ricordare il tutto ai revisori."
+
+msgid "editor.submission.addReviewer"
+msgstr "Aggiungi un revisore"
+
+msgid "editor.submission.findAndSelectReviewer"
+msgstr "Trova e seleziona un revisore"
+
+msgid "editor.submission.findAndSelectUser"
+msgstr "Trova e seleziona utente"
+
+msgid "editor.submission.fileList.includeAllStages"
+msgstr "Mostra i file accessibili di tutte le fasi di lavorazione."
+
+msgid "editor.submission.review.currentFiles"
+msgstr "Attuali file in revisione per il round {$round}"
+
+msgid "editor.submission.backToSearch"
+msgstr "Torna alla ricerca"
+
+msgid "editor.review.createReviewer"
+msgstr "Crea un nuovo revisore"
+
+msgid "editor.review.enrollReviewer.short"
+msgstr "Aggiungi un utente già esistente"
+
+msgid "editor.review.unassignReviewer"
+msgstr "Togli revisore"
+
+msgid "editor.review.cancelReviewer"
+msgstr "Elimina revisore"
+
+msgid "editor.review.reinstateReviewer"
+msgstr "Ripristina revisore"
+
+msgid "editor.review.resendRequestReviewer"
+msgstr ""
+
+msgid "editor.submissionReview.reviewType"
+msgstr "Tipo revisione"
+
+msgid "editor.submissionReview.sendEmail"
+msgstr "Manda una email di notifica agli autori: {$authorName}"
+
+msgid "editor.submissionReview.sendEmail.editors"
+msgstr "Manda una mail di notifica agli editors: {$editorNames}"
+
+msgid "editor.submissionReview.skipEmail"
+msgstr "Non inviare una email all'autore"
+
+msgid "editor.submissionReview.open"
+msgstr "Libera"
+
+#, fuzzy
+msgid "editor.submissionReview.anonymous"
+msgstr "Cieco"
+
+#, fuzzy
+msgid "editor.submissionReview.doubleAnonymous"
+msgstr "Doppio cieco"
+
+msgid "editor.submissionReview.restrictFiles"
+msgstr "File in revisione"
+
+msgid "editor.submissionReview.restrictFiles.hide"
+msgstr "Chiudi la selezione dei file"
+
+msgid "editor.submissionReview.editReview"
+msgstr "Modifica la revisione"
+
+msgid "editor.review.anonymousReviewer"
+msgstr "Revisore anonimo"
+
+msgid "editor.review.personalMessageToReviewer"
+msgstr "Email da mandare al revisore"
+
+msgid "editor.review.importantDates"
+msgstr "Date importanti"
+
+msgid "editor.review.uploadRevision"
+msgstr "Carica revisione"
+
+msgid "editor.review.newReviewRound"
+msgstr "Chiedi un nuovo round di revisione"
+
+msgid "editor.review.NotifyAuthorRevisions"
+msgstr "Le revisioni non sono saranno inviate nuovamente ai revisori."
+
+msgid "editor.review.NotifyAuthorResubmit"
+msgstr "Le revisioni saranno inviate nuovamente ai revisori."
+
+msgid "editor.review.NotifyAuthorRevisions.recommendation"
+msgstr ""
+
+msgid "editor.review.NotifyAuthorResubmit.recommendation"
+msgstr ""
+
+msgid "editor.review.dateAccepted"
+msgstr "Data per l'accettazione della revisione"
+
+msgid "editor.review.reviewsAdded"
+msgstr "Commenti dei revisori aggiunti al messaggio email."
+
+msgid "editor.review.noReviews"
+msgstr "Nessuna peer review da importare"
+
+msgid "editor.review.reminder"
+msgstr "Avviso per il revisore"
+
+msgid "editor.review.thankReviewer"
+msgstr "Ringraziamenti per il revisore"
+
+msgid "editor.review.reminderError"
+msgstr "Errore nel mandare l'avviso al revisore"
+
+msgid "editor.review.thankReviewerError"
+msgstr "Errore nel mandare i ringraziamenti al revisore"
+
+msgid "editor.review.skipEmail"
+msgstr "Non inviare email al revisore."
+
+msgid "editor.review.sendReminder"
+msgstr "Manda avviso"
+
+msgid "editor.review.readReview"
+msgstr "Leggi la revisione"
+
+msgid "editor.review.readNewReview"
+msgstr "Leggi nuova revisione"
+
+msgid "editor.review.responseDue"
+msgstr "Revisione entro il: {$date}"
+
+msgid "editor.review.requestSent"
+msgstr "Richiesta mandata"
+
+msgid "editor.review.requestAccepted"
+msgstr "Richiesta accettata"
+
+msgid "editor.review.requestDeclined"
+msgstr "Richiesta non accettata"
+
+msgid "editor.review.requestCancelled"
+msgstr "Richiesta cancellata"
+
+msgid "editor.review.requestDeclined.tooltip"
+msgstr "Il revisore non ha accettato questa richiesta di revisione."
+
+msgid "editor.review.requestCancelled.tooltip"
+msgstr "L'editor ha rimosso questo invito alla revisione."
+
+msgid "editor.review.revertDecision"
+msgstr "Ritorna sulla decisione"
+
+msgid "editor.review.reviewDue"
+msgstr "Scadenza revisione: {$date}"
+
+msgid "editor.review.reviewDueDate"
+msgstr "Scadenza per inviare la revisione"
+
+msgid "editor.review.reviewCompleted"
+msgstr "Revisione completata"
+
+msgid "editor.review.reviewConfirmed"
+msgstr "Revisione confermata"
+
+msgid "editor.review.reviewSubmitted"
+msgstr "Revisione ricevuta"
+
+msgid "editor.review.reviewerThanked"
+msgstr "Revisore ringraziato"
+
+msgid "editor.review.ReviewerResendRequest"
+msgstr ""
+
+msgid "editor.review.reviewerComments"
+msgstr "Commenti revisore"
+
+msgid "editor.review.rateReviewer"
+msgstr "Valutazione revisore"
+
+msgid "editor.review.rateReviewer.description"
+msgstr "Valuta la qualità della revisione effettuata. Questa valutazione non sarà condivisa con il revisore."
+
+msgid "editor.review.reviewerRating.none"
+msgstr "Nessuna valutazione"
+
+msgid "editor.review.mustSelect"
+msgstr "Devi selezionare un revisore"
+
+msgid "editor.review.errorAddingReviewer"
+msgstr "C'è stato un errore nell'aggiungere il revisore. Per favore prova di nuovo."
+
+msgid "editor.review.errorDeletingReviewer"
+msgstr "C'è stato un errore nel cancellare il revisore. Per favore prova di nuovo."
+
+msgid "editor.review.errorReinstatingReviewer"
+msgstr "Si è verificato un errore nel ripristino del revisore. Si prega di riprovare."
+
+msgid "editor.review.errorResendingReviewerRequest"
+msgstr ""
+
+msgid "editor.review.userGroupSelect"
+msgstr "Inserisci l'utente in questo gruppo di revisori"
+
+msgid "editor.review.unconsiderReviewText"
+msgstr "Vuoi segnare questa revisione come 'non considerata'? Lo storico della revisione sarà preservato."
+
+msgid "editor.review.unconsiderReview"
+msgstr "Non considerare questa revisione"
+
+#, fuzzy
+msgid "editor.review.readConfirmation"
+msgstr "Una volta letto il parere, cliccare \"Conferma\" per indicare che il processo di revisione può continuare. Se il revisore ha inviato il proprio parere in altro modo, puoi caricare il file qui sotto e cliccare \"Conferma\" per procedere."
+
+msgid "editor.discussion.errorAnonymousParticipants"
+msgstr ""
+
+msgid "editor.discussion.errorNotStageParticipant"
+msgstr ""
+
+msgid "editor.submission.schedulePublication"
+msgstr "Pianifica per la pubblicazione"
+
+msgid "editor.submission.selectCopyedingFiles"
+msgstr "File di copyediting"
+
+msgid "editor.submission.selectReviewer"
+msgstr "Seleziona revisore"
+
+msgid "editor.submission.taskDueDate"
+msgstr "Data programmata di fine del lavoro"
+
+msgid "editor.submission.taskSchedule"
+msgstr "Programmazione del lavoro"
+
+msgid "editor.review.enrollReviewer"
+msgstr "Attiva un utente esistente come revisore"
+
+msgid "editor.submission.noAuditRequested"
+msgstr "Nessun controllo richiesto per questo file"
+
+msgid "editor.submission.personalMessageToUser"
+msgstr "Email da mandare all'utente"
+
+msgid "editor.submission.proof.reminder"
+msgstr "Avviso per la bozza"
+
+msgid "editor.submission.editorial.approveCopyeditDescription"
+msgstr "Il file che ha subito copyediting deve essere approvato prima di passare alla fase di produzione. Vuoi approvare questo file?"
+
+msgid "editor.submission.editorial.disapproveCopyeditDescription"
+msgstr "Disapprovando questo file su cui è stato effettuato il copyediting, non sarà possibile farlo passare alla fase di produzione. Vuoi disapprovare questo file?"
+
+msgid "editor.submission.addAuditor"
+msgstr "Assegna valutatore"
+
+msgid "editor.submission.copyedit.manageCopyeditFilesDescription"
+msgstr "Ogni file che sia stato caricato in ogni fase di lavorazione può essere aggiunti ai file che devono subire copyediting selezionado il check 'Includi' qui sotto e cliccando 'Cerca': tutti i file disponibili saranno elencati e potranno essere scelyi per l'inclusione. Files addizionali non ancora caricati in una fase di lavorazione posso essere aggiunti cliccando il link 'Carica file'."
+
+msgid "editor.review"
+msgstr "Revisione"
+
+msgid "editor.review.reviewDetails"
+msgstr "Dettagli"
+
+msgid "editor.review.noReviewFilesUploaded"
+msgstr "Nessun file caricato"
+
+msgid "editor.review.noReviewFilesUploaded.details"
+msgstr "Non è stato caricato alcun file pertinente alla revisione."
+
+msgid "editor.review.emailReviewer"
+msgstr "Scrivi una email al revisore"
+
+msgid "editor.submission.production.productionReadyFiles"
+msgstr "File pronti per la produzione"
+
+msgid "editor.submission.newRound"
+msgstr "Nuovo round di revisione"
+
+msgid "editor.submissionReview.recordDecision"
+msgstr "Registra la decisione"
+
+msgid "editor.submissionReview.recordRecommendation"
+msgstr "Registra le raccomandazioni editoriali"
+
+msgid "editor.submissionReview.recordRecommendation.notifyEditors"
+msgstr "Notifica gli editors"
+
+msgid "editor.submissionReview.recordRecommendation.skipEmail"
+msgstr "Non inviare email agli editors."
+
+msgid "editor.submissionReview.recordRecommendation.createDiscussion"
+msgstr "Crea una discussione in merito a questa raccomandazione."
+
+msgid "editor.submissionReview.recordRecommendation.skipDiscussion"
+msgstr "Non creare uan discussione al riguardo."
+
+msgid "editor.submission.newRoundDescription"
+msgstr "Stai per creare un nuovo round di revisione per questa proposta. I file che non sono stati usati in altri round di revisione sono elencati qui sotto."
+
+msgid "editor.submission.createNewRound"
+msgstr "Crea un nuovo round di revisione"
+
+msgid "editor.article.reviewForms"
+msgstr "Forms per la revisione"
+
+msgid "editor.article.selectReviewForm"
+msgstr "Seleziona form per la revisione"
+
+msgid "editor.article.confirmChangeReviewForm"
+msgstr "Attenzione: cambiando il form di revisione, questo impatterà su tutte le risposte di revisione che lo hanno usato. Sei sicuro di continuare?"
+
+msgid "editor.submission.noReviewerFilesSelected"
+msgstr "Nessun file selezionato"
+
+msgid "editor.submission.noReviewerFilesSelected.details"
+msgstr "Non è stato selezionato alcun file per il revisore."
+
+msgid "submission.queries.subjectRequired"
+msgstr "Un soggetto per la discussione è richiesto."
+
+msgid "submission.queries.messageRequired"
+msgstr "Un messaggio è richiesto per la discussione."
+
+msgid "submission.queries.attachedFiles"
+msgstr "File collegati"
+
+msgid "grid.action.editQuery"
+msgstr "Modifica discussione"
+
+msgid "editor.submission.query.manageQueryNoteFilesDescription"
+msgstr "I file che possono essere collegati alla discussione sono elencati qui sotto."
+
+msgid "editor.submission.selectedReviewer"
+msgstr "Revisore selezionato"
+
+msgid "editor.submission.proofreading.approveProof"
+msgstr "Approva bozza"
+
+msgid "editor.submission.proofreading.revokeProofApproval"
+msgstr "Revoca approvazione bozza"
+
+msgid "editor.submission.proofreading.confirmCompletion"
+msgstr "Approvare questa bozza significa che la correzione bozze è finita e il file è pronto per essere pubblicato."
+
+msgid "editor.submission.proofreading.confirmRemoveCompletion"
+msgstr "Revocare l'approvazione per questa bozza per indicare che la correzione di bozze non è stata completata e il file non è pronto per essere pubblicato."
+
+msgid "editor.submission.revertDeclineDescription"
+msgstr ""
+
+msgid "editor.publicIdentificationNumericNotAllowed"
+msgstr "L'identificativo pubblico '{$publicIdentifier}' non può essere un numero."
+
+msgid "editor.publicIdentificationPatternNotAllowed"
+msgstr "Il formato {$pattern} non è previsto per l'identificativo pubblico."
+
+msgid "reviewer.list.filterRating"
+msgstr "Valutati al minimo"
+
+msgid "reviewer.list.activeReviews"
+msgstr "{$count} attivi"
+
+msgid "reviewer.list.activeReviewsDescription"
+msgstr "Revisioni attive attualmente assegnate"
+
+msgid "reviewer.list.assignedToLastRound"
+msgstr ""
+
+msgid "reviewer.list.completedReviews"
+msgstr "Revisioni completate"
+
+msgid "reviewer.list.declinedReviews"
+msgstr "Revisioni non accettate"
+
+msgid "reviewer.list.cancelledReviews"
+msgstr "Inviti alla revisione eliminati"
+
+msgid "reviewer.list.reviewerRating"
+msgstr "Valutazione revisore: {$rating}"
+
+msgid "reviewer.list.daysSinceLastAssignment"
+msgstr "{$days} giorni fa"
+
+msgid "reviewer.list.daySinceLastAssignment"
+msgstr "Ieri"
+
+msgid "reviewer.list.daysSinceLastAssignmentDescription"
+msgstr "Giorni dall'ultima revisione assegnata"
+
+msgid "reviewer.list.averageCompletion"
+msgstr "Media dei giorni per completare una revisione"
+
+msgid "reviewer.list.neverAssigned"
+msgstr "Mai assegnate"
+
+msgid "reviewer.list.reassign"
+msgstr "Riassegna"
+
+msgid "reviewer.list.reassign.withName"
+msgstr ""
+
+msgid "reviewer.list.currentlyAssigned"
+msgstr "Questo revisore è già stato assegnato a rivedere questa proposta."
+
+msgid "reviewer.list.warnOnAssign"
+msgstr "Questo revisore è bloccato perche gli è già stato assegnato un ruolo che gli permette di vedere l'identità dell'autore. Una revisione cieca non può essere garantita. Vuoi lo stesso sbloccare questo revisore?"
+
+msgid "reviewer.list.warnOnAssignUnlock"
+msgstr "Sblocca"
+
+msgid "reviewer.list.reviewInterests"
+msgstr "Interessi per le revisioni"
+
+msgid "reviewer.list.biography"
+msgstr "Biografia"
+
+msgid "reviewer.list.empty"
+msgstr "Non sono stati identificati revisori"
+
+msgid "reviewer.list.showOnlyReviewersFromPreviousRound"
+msgstr ""
+
+msgid "editor.decision.cancelDecision"
+msgstr ""
+
+msgid "editor.decision.cancelDecision.confirmation"
+msgstr ""
+
+msgid "editor.decision.completeSteps"
+msgstr ""
+
+msgid "editor.decision.dontSkipEmail"
+msgstr ""
+
+msgid "editor.decision.emailSkipped"
+msgstr ""
+
+msgid "editor.decision.recordDecision"
+msgstr "Conferma scelta"
+
+msgid "editor.decision.skipEmail"
+msgstr ""
+
+msgid "editor.decision.stepError"
+msgstr ""
+
+msgid "editor.home"
+msgstr "Cruscotto dell'editor"
+
+msgid "editor.submissionsAndPublishing"
+msgstr "Proposte e pubblicazioni"
+
+msgid "editor.submissionQueue"
+msgstr "Coda delle proposte"
+
+msgid "editor.submissionArchive"
+msgstr "Archivio delle proposte"
+
+msgid "editor.publishing"
+msgstr "Pubblicazioni"
+
+msgid "editor.publishedIssues"
+msgstr "Numeri pubblicati"
+
+msgid "editor.allSections"
+msgstr "Tutte le sezioni"
+
+msgid "editor.allEditors"
+msgstr "Tutti gli editor"
+
+msgid "editor.me"
+msgstr "me"
+
+msgid "editor.publicIdentificationExists"
+msgstr "L'identificatore pubblico '{$publicIdentifier}' esiste già per un altro oggetto (fascicoli, articolo, gabbia o file). Si prega di scegliere identificatori unici."
+
+msgid "editor.submissionArchive.noSubmissions"
+msgstr "Nessuna proposta nell'archivio."
+
+msgid "editor.submissionArchive.saveChanges"
+msgstr "Salva le modifiche effettuate nell'archivio delle proposte? I contributi che hai selezionato saranno cancellati definitivamente dal sistema."
+
+msgid "editor.submissionReview.confirmDecision"
+msgstr "Sei sicuro di registrare questa decisione?"
+
+msgid "editor.submissionReview.emailWillArchive"
+msgstr "Questa proposta sarà archiviata dopo che la email di notifica all'autore sarà sia inviata o sia che il tasto 'Salta email' sarà cliccato."
+
+msgid "editor.submissionReview.cannotSendToCopyediting"
+msgstr "Prima di inviare questo contributo per il copyediting, assicurati che una revisione sia disponibile e che l'autore sia stato informato della decisione utilizzando il link Notifica l'autore sopra."
+
+msgid "editor.notifyUsers"
+msgstr "Notifica utenti"
+
+msgid "editor.notifyUsers.allReaders"
+msgstr "Tutti i lettori ({$count} utenti)"
+
+msgid "editor.notifyUsers.allAuthors"
+msgstr "Tutti gli autori ({$count} utenti)"
+
+msgid "editor.notifyUsers.allIndividualSubscribers"
+msgstr "Tutti gli abbonati persona ({$count} utenti)"
+
+msgid "editor.notifyUsers.allInstitutionalSubscribers"
+msgstr "Tutti gli abbonati enti ({$count} utenti)"
+
+msgid "editor.notifyUsers.inProgress"
+msgstr "Notificare gli utenti..."
+
+msgid "editor.usersNotified"
+msgstr "Utenti notificati"
+
+msgid "editor.notifyUsers.allUsers"
+msgstr "Invia questo messaggio a tutti gli utenti di questa rivista ({$count} utenti)"
+
+msgid "editor.notifyUsers.interestedUsers"
+msgstr "Inviata questo messaggio a tutti gli utenti della rivista che hanno esplicitamente richiesto di ricevere aggiornamenti ({$count} utenti)"
+
+msgid "editor.notifyUsers.includeToc"
+msgstr "Includi il sommario del fascicolo:"
+
+msgid "editor.editorAdministration"
+msgstr "Amministrazione"
+
+msgid "editor.issues.createIssue"
+msgstr "Crea un fascicolo"
+
+msgid "editor.issues.editIssue"
+msgstr "Gestione fascicolo: : {$issueIdentification}"
+
+msgid "editor.issues.currentIssue"
+msgstr "Fascicolo corrente"
+
+msgid "editor.issues.numArticles"
+msgstr "N° articoli"
+
+msgid "editor.issues.noArticles"
+msgstr "Nessun articolo è attualmente programmato per questo fascicolo."
+
+msgid "editor.issues.confirmDelete"
+msgstr "Sei sicuro di cancellare definitivamente questo fascicolo?"
+
+msgid "editor.issues.published"
+msgstr "Data di pubblicazione"
+
+msgid "editor.issues.unpublished"
+msgstr "Non pubblicati"
+
+msgid "editor.issues.datePublished"
+msgstr "Data pubblicazione"
+
+msgid "editor.issues.volumeRequired"
+msgstr "È necessario il volume e deve essere un valore numerico, positivo."
+
+msgid "editor.issues.numberRequired"
+msgstr "Inserire il numero (deve essere un valore numerico, positivo)."
+
+msgid "editor.issues.yearRequired"
+msgstr "Inserire l'anno (deve essere un valore numerico, positivo)."
+
+msgid "editor.issues.titleRequired"
+msgstr "È necessario un titolo per il fascicolo."
+
+msgid "editor.issues.issueIdentificationRequired"
+msgstr "È necessario poter numerare il fascicolo. Selezionare almeno una delle opzioni di numerazione."
+
+msgid "editor.issues.issueIdentification"
+msgstr "Numerazione del fascicolo"
+
+msgid "editor.issues.publicIssueIdentifier"
+msgstr "Identificativo pubblico del fascicolo"
+
+msgid "editor.issues.description"
+msgstr "Descrizione"
+
+msgid "editor.issues.accessStatus"
+msgstr "Tipo di accesso"
+
+msgid "editor.issues.accessDate"
+msgstr "Data di fine embargo"
+
+msgid "editor.issues.enableOpenAccessDate"
+msgstr "Accesso aperto con embargo"
+
+msgid "editor.issues.coverPage"
+msgstr "Immagine di copertina"
+
+msgid "editor.issues.coverPageInstructions"
+msgstr "(formati validi: .gif, .jpg, o .png )"
+
+msgid "editor.issues.uploaded"
+msgstr "File caricato"
+
+msgid "editor.issues.remove"
+msgstr "Elimina"
+
+msgid "editor.issues.proofed"
+msgstr "Controllato"
+
+msgid "editor.issues.removeCoverPage"
+msgstr "Eliminare l'immagine della copertina?"
+
+msgid "editor.issues.removeCoverImageOnDifferentContextNowAllowed"
+msgstr "L'immagine di copertina che desideri eliminare è utilizzata in un'altra rivista. Controlla di essere in fase di modifica per la rivista corretta, con l'ID corretto, e riprova."
+
+msgid "editor.issues.removeCoverImageFileNameMismatch"
+msgstr "L'immagine di copertina che hai chiesto di cancellare non corrisponde all'immagine di copertina di questo fascicolo. Per favore ricarica la pagina e prova di nuovo."
+
+msgid "editor.issues.removeCoverImageFileNotFound"
+msgstr "L'immagine di copertina che hai chiesto di cancellare non esiste. Potrebbe essere stata cancellata. Prova a ricaricare la pagina."
+
+msgid "editor.issues.invalidCoverImageFormat"
+msgstr "Formato non valido per l'immagine di copertina. I formati accettati sono .gif, .jpg, e .png."
+
+msgid "editor.issues.styleFile"
+msgstr "Foglio di stile"
+
+msgid "editor.issues.invalidStyleFormat"
+msgstr "Formato non valido per il foglio di stile. Assicurarsi che il file caricato sia un CSS valido. (da notare che i fogli di stile con commenti all'inizio potrebbero essere respinti.)"
+
+msgid "editor.issues.removeStyleFile"
+msgstr "Eliminare il foglio di stile?"
+
+msgid "editor.issues.coverPageCaption"
+msgstr "Didascalia della copertina"
+
+msgid "editor.issues.showCoverPage"
+msgstr "Crea una copertina per l'uscita con i seguenti elementi."
+
+msgid "editor.issues.coverPageDisplay"
+msgstr "Visualizzazione"
+
+msgid "editor.issues.openAccess"
+msgstr "Accesso aperto"
+
+msgid "editor.issues.subscription"
+msgstr "Abbonamento"
+
+msgid "editor.issues.identification"
+msgstr "Numerazione"
+
+msgid "editor.issues.access"
+msgstr "Accesso"
+
+msgid "editor.issues.cover"
+msgstr "Copertina"
+
+msgid "editor.issues.confirmIssueDelete"
+msgstr "Tutti gli articoli saranno rimessi nella coda di editing e tutti i file associati saranno rimossi in maniera permanente. Sei sicuro di voler rimuovere questo fascicolo?"
+
+msgid "editor.issues.resetIssueOrder"
+msgstr "Questa rivista utilizza un ordinamento personalizzato dei fascicoli. <a href=\"{$url}\" class=\"action\">Ripristina l'ordinamento di default</a>"
+
+msgid "editor.issues.resetSectionOrder"
+msgstr "Questo fascicolo utilizza un ordinamento personalizzato degli articoli. <a href=\"{$url}\" class=\"action\">Ripristina l'ordinamento di default</a>"
+
+msgid "editor.issues.issueData"
+msgstr "Dati del fascicolo"
+
+msgid "editor.issues.saveChanges"
+msgstr "Salva le modifiche del sommario?"
+
+msgid "editor.issues.default"
+msgstr "Default"
+
+msgid "editor.issues.order"
+msgstr "Ordine"
+
+msgid "editor.issues.publicId"
+msgstr "Id pubblico"
+
+msgid "editor.issues.publishIssue"
+msgstr "Pubblica il fascicolo"
+
+msgid "editor.issues.unpublishIssue"
+msgstr "Nascondi il fascicolo pubblicato"
+
+msgid "editor.issues.previewIssue"
+msgstr "Anteprima del fascicolo"
+
+msgid "editor.issues.preview"
+msgstr "(anteprima)"
+
+msgid "editor.issues.confirmPublish"
+msgstr "Sei sicuro di voler pubblicare il nuovo numero?"
+
+msgid "editor.issues.confirmUnpublish"
+msgstr "Sei sicuro di voler nascondere il fascicolo pubblicato?"
+
+msgid "editor.issues.confirmSetCurrentIssue"
+msgstr "Sei sicuro di voler definire questo fascicolo come quello corrente?"
+
+msgid "editor.issues.publicArticleIdExists"
+msgstr "Impossibile salvare l'id pubblico per l'articolo:"
+
+msgid "editor.issues.noLiveIssues"
+msgstr "Nessun numero attivo"
+
+msgid "editor.issues.open"
+msgstr "Aperto"
+
+msgid "editor.issues.pages"
+msgstr "Paginazione"
+
+msgid "editor.issues.galleys"
+msgstr "Gabbie del fascicolo"
+
+msgid "editor.issues.galley"
+msgstr "Gabbia del fascicolo"
+
+msgid "editor.issues.viewingGalley"
+msgstr "Vedi la bozza del fascicolo"
+
+msgid "editor.issues.issueGalleysDescription"
+msgstr "Pubblica un file con tutti gli articoli dell'uscita."
+
+msgid "editor.issues.noneIssueGalleys"
+msgstr "Non sono state pubblicate gabbie per questo fascicolo."
+
+msgid "editor.issues.galleyLabelRequired"
+msgstr "Inserire un'etichetta per il file dell'uscita."
+
+msgid "editor.issues.galleyLocaleRequired"
+msgstr "Inserire la lingua del file dell'uscita."
+
+msgid "editor.issues.galleyPublicIdentificationExists"
+msgstr "Esiste già un identificatore dei file dell'uscita."
+
+msgid "editor.issues.backToIssueGalleys"
+msgstr "Torna alle gabbie del fascicolo"
+
+msgid "editor.issues.confirmDeleteGalley"
+msgstr "Sei sicuro di cancellare questa gabbia del fascicolo?"
+
+msgid "editor.issues.identifiers"
+msgstr "Identificativi"
+
+msgid "editor.navigation.futureIssues"
+msgstr "Fascicoli futuri"
+
+msgid "grid.action.addGalley"
+msgstr "Aggiungi una gabbia"
+
+msgid "grid.action.publish"
+msgstr "Pubblica fascicolo"
+
+msgid "grid.action.addIssue"
+msgstr "Crea un fascicolo"
+
+msgid "grid.action.viewIssue"
+msgstr "Vedi"
+
+msgid "grid.action.previewIssue"
+msgstr "Anteprima"
+
+msgid "grid.action.addIssueGalley"
+msgstr "Crea una gabbia per tutto il fascicolo"
+
+msgid "grid.action.setCurrentIssue"
+msgstr "Definisce il fascicolo corrente"
+
+msgid "editor.navigation.issueArchive"
+msgstr "Fascicoli pubblicati"
+
+msgid "editor.article.designateReviewVersion"
+msgstr "Imposta il file originale come versione di revisione"
+
+msgid "editor.article.decision"
+msgstr "Decisione"
+
+msgid "editor.submissions.showBy"
+msgstr "Mostra per il"
+
+msgid "editor.submissions.submitMMDD"
+msgstr "Inviata MM-GG"
+
+msgid "editor.submissions.activeAssignments"
+msgstr "Incarichi attivi"
+
+msgid "editor.submissions.invite"
+msgstr "Invita"
+
+msgid "editor.submissions.accept"
+msgstr "Accetta"
+
+msgid "editor.submissions.noSubmissions"
+msgstr "Nessuna proposta"
+
+msgid "editor.submissions.lastAssigned"
+msgstr "Più recente"
+
+msgid "editor.submissions.averageTime"
+msgstr "Settimane"
+
+msgid "editor.submissions.lastCompleted"
+msgstr "Ultimo completato"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Assegnato all'Editor"
+
+msgid "issues.submissions.issueIds"
+msgstr "Assegnato all'uscita"
+
+msgid "editor.submissions.inSection"
+msgstr "nella sezione"
+
+msgid "editor.article.showPublicationVersion"
+msgstr "Mostra pubblicazione programmata"
+
+msgid "editor.article.publishVersion"
+msgstr "Pubblica questa versione"
+
+msgid "editor.article.viewMetadata"
+msgstr "Mostra i metadati di questa versione"
+
+msgid "editor.article.editMetadata"
+msgstr "Modifica i dati di questa versione"
+
+msgid "editor.article.scheduleForPublication"
+msgstr "Metti in coda per la pubblicazione in"
+
+msgid "editor.article.scheduleForPublication.toBeAssigned"
+msgstr "Da assegnare"
+
+msgid "editor.article.payment.publicationFeeNotPaid"
+msgstr "Costi di pubblicazione non pagati. Avvertire l'autore per poter pianificare la pubblicazione dell'articolo."
+
+msgid "editor.article.payment.requestPayment"
+msgstr "Richiesta di pagamento"
+
+msgid "editor.article.removeCoverImageFileNotFound"
+msgstr "L'immagine che hai chiesto di cancellare non esiste. Potrebbe essere stata già cancellata. Prova a ricaricare la pagina."
+
+msgid "grid.action.removeArticle"
+msgstr "Rimuovi articolo dal fascicolo"
+
+msgid "editor.article.remove"
+msgstr "Rimuovi"
+
+msgid "editor.article.remove.confirm"
+msgstr "Sei sicuro di voler rimuovere l'articolo da questo fascicolo? L'articolo sarà disponibile per uscire in un altro fascicolo."
+
+msgid "editor.issues.invalidAccessDate"
+msgstr "Data di accesso non valida."
+
+msgid "editor.issues.editIssueGalley"
+msgstr "Modifica la gabbia per il fascicolo"
+
+msgid "editor.submission.production.productionReadyFilesDescription"
+msgstr "Il layout editor prepare questi file per ogni gabbia e li carica agli appropriati <span class=\"pkp_help_title\">Correttori</span> per la correzione delle bozze."
+
+msgid "editor.submission.selectGalleyFiles"
+msgstr "Seleziona le gabbie (file)"
+
+msgid "editor.submission.editorial.finalDraftDescription"
+msgstr "Le versioni finali sono state trasformate dal Copyeditor in versioni definitive e caricate sotto <span class=\"pkp_help_title\">Copyediting</span>."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Ogni file in qualsiasi punto del precorso di revisione può essere aggiunto alla \"Correzioni di bozze\" selezionando il ceheckbox qui sotto e cliccando 'Cerca': vengono elencati tutti i files disponibili e il file desiderato può essere scelto per l'inclusione."
+
+msgid "editor.publicIdentificationExistsForTheSameType"
+msgstr "L'identificativo pubblico '{$publicIdentifier}' è già in uso per un altro oggetto dello stesso genere. Si prega di scegliere un identificativo univoco per lo stesso tipo di oggetti all'interno della rivista."
+
+msgid "editor.article.coverImage"
+msgstr "Immagine di copertina"
+
+msgid "editor.issues.issuePublished"
+msgstr "È stato pubblicato un nuovo fascicolo."
+
+#~ msgid "editor.article.uploadReviewVersion"
+#~ msgstr "Carica un file modificato da mandare in revisione"
+
+#~ msgid "editor.article.showSuppFile"
+#~ msgstr "Invia il file ai revisori"
+
+#~ msgid "editor.article.layoutAndProof"
+#~ msgstr "Layout & bozze"
+
+#~ msgid "editor.article.clear"
+#~ msgstr "Rimuovi"
+
+#~ msgid "editor.article.clearReviewer"
+#~ msgstr "Rimuovi revisore"
+
+#~ msgid "editor.article.changeSection"
+#~ msgstr "Cambia sezione"
+
+#~ msgid "editor.article.setDueDate"
+#~ msgstr "Impostare la data di scadenza"
+
+#~ msgid "editor.article.addReviewer"
+#~ msgstr "Aggiungi revisore"
+
+#~ msgid "editor.article.toReviewer"
+#~ msgstr "Al revisore"
+
+#~ msgid "editor.article.notifyReviewer"
+#~ msgstr "Informa il revisore"
+
+#~ msgid "editor.article.initiateReview"
+#~ msgstr "Avvia la revisione"
+
+#~ msgid "editor.article.cancelReview"
+#~ msgstr "Cancella la richiesta"
+
+#~ msgid "editor.article.clearReview"
+#~ msgstr "Rimuovi il revisore"
+
+#~ msgid "editor.article.enterRecommendation"
+#~ msgstr "Inserisci il parere"
+
+#~ msgid "editor.article.enterReviewerRecommendation"
+#~ msgstr "Inserisci il parere del revisore"
+
+#~ msgid "editor.article.recommendation"
+#~ msgstr "Parere"
+
+#~ msgid "editor.article.selectReviewer"
+#~ msgstr "Seleziona un revisore"
+
+#~ msgid "editor.article.replaceReviewer"
+#~ msgstr "Sostituisci il revisore"
+
+#~ msgid "editor.article.editorToEnter"
+#~ msgstr "Editor per le segnalazioni e i commenti ai revisori"
+
+#~ msgid "editor.article.uploadReviewForReviewer"
+#~ msgstr "Caricamento versione revisionata"
+
+#~ msgid "editor.article.peerReviewOptions"
+#~ msgstr "Opzioni di peer review"
+
+#~ msgid "editor.article.noEditorSelected"
+#~ msgstr "Nessun editor selezionato."
+
+#~ msgid "editor.article.recordDecision"
+#~ msgstr "Registra la decisione"
+
+#~ msgid "editor.article.cannotRecord"
+#~ msgstr "Il section editor non è stato registrato."
+
+#~ msgid "editor.article.reviewersSeeAuthorsVersion"
+#~ msgstr "I revisori possono vedere la versione dell'autore"
+
+#~ msgid "editor.article.designateDueDate"
+#~ msgstr "Cambia la data di scadenza"
+
+#~ msgid "editor.article.designateDueDateDescription"
+#~ msgstr "Inserisci la data o il numero di settimane per la nuova scadenza."
+
+#~ msgid "editor.article.todaysDate"
+#~ msgstr "Data odierna"
+
+#~ msgid "editor.article.requestedByDate"
+#~ msgstr "Nuova scadenza"
+
+#~ msgid "editor.article.dueDateFormat"
+#~ msgstr "Formato: AAAA-MM-GG"
+
+#~ msgid "editor.article.numberOfWeeks"
+#~ msgstr "Numero di settimane"
+
+#~ msgid "editor.article.selectCopyeditor"
+#~ msgstr "Assegna copyeditor"
+
+#~ msgid "editor.article.replaceCopyeditor"
+#~ msgstr "Sostituisci copyeditor"
+
+#~ msgid "editor.article.editorsCopyedit"
+#~ msgstr "Copyedit effettuato dall'editor"
+
+#~ msgid "editor.article.showAuthor"
+#~ msgstr "Permetti agli autori di vedere i file"
+
+#~ msgid "editor.article.showCopyeditor"
+#~ msgstr "Mostra la versione al copyeditor"
+
+#~ msgid "editor.article.rateReviewer"
+#~ msgstr "Valutazione del revisore"
+
+#~ msgid "editor.article.reviewerRating.veryGood"
+#~ msgstr "5 Alto"
+
+#~ msgid "editor.article.reviewerRating.good"
+#~ msgstr "4"
+
+#~ msgid "editor.article.reviewerRating.average"
+#~ msgstr "3 Medio"
+
+#~ msgid "editor.article.reviewerRating.poor"
+#~ msgstr "2"
+
+#~ msgid "editor.article.reviewerRating.veryPoor"
+#~ msgstr "1 Basso"
+
+#~ msgid "editor.article.comments"
+#~ msgstr "Commenti"
+
+#~ msgid "editor.article.commentsRequired"
+#~ msgstr "Il campo per i commenti è necessario."
+
+#~ msgid "editor.article.saveRating"
+#~ msgstr "Salva la valutazione"
+
+#~ msgid "editor.article.noneSelected"
+#~ msgstr "Nessuna selezione effettuata"
+
+#~ msgid "editor.article.authorProofing"
+#~ msgstr "Correzione delle bozze dell'autore"
+
+#~ msgid "editor.article.archiveSubmission"
+#~ msgstr "Archivia la proposta"
+
+#~ msgid "editor.article.restoreToQueue"
+#~ msgstr "Ripristina nella lista attiva"
+
+#~ msgid "editor.article.assignSectionEditor"
+#~ msgstr "Assegna a un section editor"
+
+#~ msgid "editor.article.assignEditor"
+#~ msgstr "Assegna a un editor"
+
+#~ msgid "editor.article.selectEditor"
+#~ msgstr "Aggiungi il {$roleName}"
+
+#~ msgid "editor.article.selectDecision"
+#~ msgstr "Seleziona la decisione"
+
+#~ msgid "editor.article.selectLayoutEditor"
+#~ msgstr "Seleziona l'editor del layout"
+
+#~ msgid "editor.article.replaceLayoutEditor"
+#~ msgstr "Sostituisci l'editor del layout"
+
+#~ msgid "editor.article.reviewSubmission"
+#~ msgstr "Revisione della proposta"
+
+#~ msgid "editor.article.resubmitForReview"
+#~ msgstr "Invia di nuovo il file in revisione"
+
+#~ msgid "editor.article.resubmitFileForPeerReview"
+#~ msgstr "Invia di nuovo in revisione il file selezionato"
+
+#~ msgid "editor.article.sendToCopyedit"
+#~ msgstr "Invia i file al copyediting"
+
+#~ msgid "editor.article.selectProofreader"
+#~ msgstr "Assegna il correttore di bozze"
+
+#~ msgid "editor.article.replaceProofreader"
+#~ msgstr "Sostituisci il correttore di bozze"
+
+#~ msgid "editor.article.authorComments"
+#~ msgstr "Commenti dell'autore"
+
+#~ msgid "editor.article.proofreaderComments"
+#~ msgstr "Commenti del correttore di bozze"
+
+#~ msgid "editor.article.layoutEditorFinal"
+#~ msgstr "Layout Editor Definitivo"
+
+#~ msgid "editor.article.noDate"
+#~ msgstr "(data)"
+
+#~ msgid "editor.article.display"
+#~ msgstr "Visualizza"
+
+#~ msgid "editor.article.hideTocAuthorDescription"
+#~ msgstr "Non visualizzare i nomi degli autori nel sommario del fascicolo"
+
+#~ msgid "editor.article.hideTocAuthorDefault"
+#~ msgstr "Default"
+
+#~ msgid "editor.article.hideTocAuthorHide"
+#~ msgstr "Ometti"
+
+#~ msgid "editor.article.hideTocAuthorShow"
+#~ msgstr "Mostra"
+
+#~ msgid "editor.article.cover"
+#~ msgstr "Copertina"
+
+#~ msgid "editor.article.uploaded"
+#~ msgstr "Caricato"
+
+#~ msgid "editor.article.removeCoverPage"
+#~ msgstr "Rimuovi l'immagine di copertina?"

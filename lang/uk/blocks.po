@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.browse"
+msgstr "Перегляд"
+
+msgid "plugins.block.browse.displayName"
+msgstr "Блок перегляду"
+
+msgid "plugins.block.browse.category"
+msgstr "Категорії"
+
+msgid "plugins.block.developedBy.displayName"
+msgstr "Блок \"Розроблено\""
+
+msgid "plugins.block.developedBy.blockTitle"
+msgstr "Розроблено"
+
+msgid "plugins.block.information.displayName"
+msgstr "Інформаційний блок"
+
+msgid "plugins.block.information.link"
+msgstr "Інформація"
+
+msgid "plugins.block.languageToggle.displayName"
+msgstr "Блок перемикання мови"
+
+msgid "plugins.block.makeSubmission.displayName"
+msgstr "Блок «Зробити подання»"
+
+msgid "plugins.block.makeSubmission.linkLabel"
+msgstr "Зробити подання"
+
+msgid "plugins.block.subscription.displayName"
+msgstr "Блок передплати"
+
+msgid "plugins.block.subscription.blockTitle"
+msgstr "Передплата"
+
+msgid "plugins.block.subscription.providedBy"
+msgstr "Доступ забезпечує: {$institutionName}"
+
+msgid "plugins.block.subscription.comingFromIP"
+msgstr "Вхід з: {$ip}"
+
+msgid "plugins.block.subscription.loginToVerifySubscription"
+msgstr "Увійдіть, щоб отримати доступ до передплачених ресурсів."
+
+msgid "plugins.block.subscription.subscriptionRequired"
+msgstr "Для доступу до деяких ресурсів необхідна передплата."
+
+msgid "plugins.block.subscription.subscriptionRequired.learnMore"
+msgstr "Дізнатися більше"
+
+msgid "plugins.generic.customBlockManager.customBlocks"
+msgstr "Користувацькі блоки"
+
+msgid "plugins.generic.customBlockManager.blockName"
+msgstr "Назва блоку"
+
+msgid "plugins.generic.customBlockManager.addBlock"
+msgstr "Додати блок"
+
+msgid "plugins.generic.customBlockManager.noneCreated"
+msgstr "Жодного користувацького блоку не було створено."
+
+msgid "plugins.generic.customBlock.content"
+msgstr "Контент"
+
+msgid "plugins.generic.customBlock.nameSuffix"
+msgstr "(Користувацький блок)"
+
+msgid "plugins.generic.customBlock.showName"
+msgstr "Показати назву"
+
+msgid "plugins.generic.customBlock.showName.description"
+msgstr "Показати назву цього блоку над контентом блоку."

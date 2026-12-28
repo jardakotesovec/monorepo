@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.googleAnalytics.displayName"
+msgstr "Google Analitk Eklentisi"
+
+msgid "plugins.generic.googleAnalytics.manager.settings"
+msgstr "Ayarlar"
+
+msgid "plugins.generic.googleAnalytics.question.no"
+msgstr "Hayır"

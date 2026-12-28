@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:45+00:00\n"
+"PO-Revision-Date: 2026-05-26 12:43+0000\n"
+"Last-Translator: Informatikaria <informatikaria@ueu.eus>\n"
+"Language-Team: Basque <http://translate.pkp.sfu.ca/projects/pkp-lib/common/"
+"eu/>\n"
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "account.accept"
+msgstr "Onartu"
+
+msgid "account.delivery.email"
+msgstr "Mezu elektronikoa"
+
+msgid "account.delivery.none"
+msgstr "Off"
+
+msgid "account.delivery.app"
+msgstr "Jakinarazpena"
+
+msgid "account.token.create"
+msgstr "Sortu API Key berria"

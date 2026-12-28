@@ -1,0 +1,29 @@
+msgid ""
+msgstr ""
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.doaj.displayName"
+msgstr "Plugin Ekspor DOAJ"
+
+msgid "plugins.importexport.doaj.settings.form.apiKey"
+msgstr "Kunci API DOAJ"
+
+msgid "plugins.importexport.doaj.settings.form.automaticRegistration.description"
+msgstr ""
+"OJS akan mendepositokan artikel secara otomatis ke DOAJ. Mohon dicatat bahwa "
+"hal ini mungkin membutuhkan sedikit waktu proses (misal, bergantung pada "
+"konfigurasi cronjob Anda). Anda dapat melakukan pemeriksaan untuk semua "
+"artikel yang belum didaftarkan."
+
+msgid "plugins.importexport.doaj.register.error.mdsError"
+msgstr ""
+"Registrasi tidak berhasil! API DOAJ memberikan pesan kesalahan: '{$param}'."
+
+msgid "plugins.importexport.doaj.export.contact"
+msgstr "Kontak DOAJ untuk pencantuman"
+
+msgid "plugins.importexport.doaj.export.articles"
+msgstr "Ekspor artikel"

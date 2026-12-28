@@ -1,0 +1,13 @@
+msgid ""
+msgstr ""
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.articles.displayName"
+msgstr "Laporan Artikel"
+
+msgid "plugins.reports.articles.description"
+msgstr ""
+"Plugin ini menerapkan laporan CSV yang berisi daftar artikel dan info mereka."

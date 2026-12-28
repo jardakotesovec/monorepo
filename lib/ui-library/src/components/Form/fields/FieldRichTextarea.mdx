@@ -1,0 +1,35 @@
+import {
+	Primary,
+	Controls,
+	Stories,
+	Meta,
+	ArgTypes,
+} from '@storybook/addon-docs/blocks';
+
+import * as FieldRichTextAreaStories from './FieldRichTextarea.stories.js';
+
+<Meta of={FieldRichTextAreaStories} />
+
+# FieldRichTextArea
+
+## Usage
+
+Use this component to provide the user with a rich text editor that supports bold, italics, links and other HTML code. This component uses the TinyMCE editor. You can pass `toolbar`, `plugins` and `init` props to customize the editor. See the [TinyMCE documentation](https://www.tiny.cloud/docs/configure/integration-and-setup/).
+
+The `size` of the input area will signal to the user how much information they should enter into the field. The default `size` is best for one to two large paragraphs. If you expect a user to enter more than that, consider using the large size when it fits appropriately within the the form where it appears.
+
+## Images
+
+To put images into the text, add the plugin and the button of the toolbar.
+
+```js
+{
+	toolbar: 'bold italic | link | image',
+	plugins: ['link', 'image'],
+}
+```
+
+The images are public: everybody who has the address can see them, also when the text is not published. They are not uploaded in this example.
+
+<Primary />
+<Controls />

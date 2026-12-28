@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.oaiMetadataFormats.oaiJats.forceJatsTemplate"
+msgstr "Yüklenen JATS XML belgelerini yoksay"
+
+msgid "plugins.oaiMetadata.jats.displayName"
+msgstr "JATS Üstveri Formatı"
+
+msgid "plugins.oaiMetadata.jats.description"
+msgstr "Üstverileri JATS XML biçimiyle tutarlı bir şekilde yapılandırır."

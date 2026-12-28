@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Plugin de Feed de Notícias"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Exibir links em todas as páginas."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr "Exibir links somente nas páginas inicial e de notícias."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Exibir links somente na página de notícias."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Este plugin produz um canal de divulgação RSS/Atom para as notícias da revista."

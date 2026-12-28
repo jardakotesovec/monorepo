@@ -1,0 +1,22 @@
+msgid ""
+msgstr ""
+"Language: ckb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "گرێدانی ئاگاداریی ڕاگەیەندراو"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "پیشاندانی لینکی ئاگادارییەکان لە هەمو پەڕەکانی گۆڤارەکە."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr ""
+"پیشاندانی لینکی ئاگادارییەکان تەنیا لە پەڕەی سەرەکی و پەرەی ڕاگەیاندنەکان."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "پیشاندانی لینکی ئاگادارییەکان تەنیا لە پەڕەی ڕاگەیاندن."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "ئەم گرێدانە  RSS/Atom بەرهەم دەهێنێت بۆ ئاگادارییەکانی گۆڤار."

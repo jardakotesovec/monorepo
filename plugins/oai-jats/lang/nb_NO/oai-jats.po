@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.oaiMetadataFormats.oaiJats.forceJatsTemplate"
+msgstr "Ignorer opplastede JATS XML-dokumenter"
+
+msgid "plugins.oaiMetadata.jats.displayName"
+msgstr "JATS metadataformat"
+
+msgid "plugins.oaiMetadata.jats.description"
+msgstr "Strukturerer metadata på en måte som er i overensstemmelse med JATS XML-formatet."

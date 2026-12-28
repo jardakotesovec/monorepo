@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.subscriptions.displayName"
+msgstr "รายงานการสมัครสมาชิก"
+
+msgid "plugins.reports.subscriptions.description"
+msgstr ""
+"ส่วนเสริมนี้จัดทำรายงานในรูปแบบ CSV "
+"ซึ่งประกอบด้วยรายการสมาชิกและข้อมูลที่เกี่ยวข้อง"
+
+msgid "plugins.reports.subscriptions.institutionMailingAddress"
+msgstr "ที่อยู่ไปรษณีย์ของสถาบัน"
+
+msgid "plugins.reports.subscriptions.ipRanges"
+msgstr "ช่วง IP"

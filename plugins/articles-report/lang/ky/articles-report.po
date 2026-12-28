@@ -1,0 +1,14 @@
+msgid ""
+msgstr ""
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.articles.displayName"
+msgstr "Макалалар боюнча отчет"
+
+msgid "plugins.reports.articles.description"
+msgstr ""
+"Бул плагин макалалардын тизмесин жана алардын маалыматын камтыган CSV "
+"отчетун түзөт."

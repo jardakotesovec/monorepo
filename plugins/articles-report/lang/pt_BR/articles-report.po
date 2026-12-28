@@ -1,0 +1,14 @@
+msgid ""
+msgstr ""
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.articles.displayName"
+msgstr "Relatório de artigos"
+
+msgid "plugins.reports.articles.description"
+msgstr ""
+"Este plugin implementa um relatório no formato CSV (planilha eletrônica) "
+"contendo a lista de artigos e seus dados."

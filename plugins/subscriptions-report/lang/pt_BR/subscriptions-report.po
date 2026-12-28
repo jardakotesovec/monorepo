@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.subscriptions.displayName"
+msgstr "Relatório de assinaturas"
+
+msgid "plugins.reports.subscriptions.description"
+msgstr ""
+"Este plugin implementa um relatório em formato CSV contendo a lista de "
+"assinaturas e suas informações."
+
+msgid "plugins.reports.subscriptions.institutionMailingAddress"
+msgstr "Endereço postal da instituição"
+
+msgid "plugins.reports.subscriptions.ipRanges"
+msgstr "Faixas de IP"

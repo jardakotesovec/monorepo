@@ -1,0 +1,12 @@
+{
+    "name": "citation-styles",
+    "title": "plugins.generic.citationStyleLanguage.displayName",
+    "description": "plugins.generic.citationStyleLanguage.description",
+    "version": "2.0.0",
+    "namespace": "CitationStyles\\",
+    "provider": "CitationStylesPlugin",
+    "settingsName": "citationstylelanguageplugin",
+    "enabledByDefault": true,
+    "siteScripts": ["dist/site.js"],
+    "siteStyles": ["dist/site.css"]
+}

@@ -1,0 +1,45 @@
+import {
+	Primary,
+	Controls,
+	Stories,
+	Meta,
+	ArgTypes,
+} from '@storybook/addon-docs/blocks';
+
+import * as FormStories from './Form.stories.js';
+
+<Meta of={FormStories} />
+
+# Form
+
+## Usage
+
+Forms are made with [useForm](../?path=/docs/composables-useform--docs), or with `useFormModal` if they open in a window. Then this component gets everything from there:
+
+```html
+<PkpForm v-bind="form" @set="set" @success="onSaved" />
+```
+
+`success` has the answer of the server, mostly the object that was added or changed. The form says itself that it was saved, and shows what is wrong.
+
+A form can have several pages. For work in several steps use [Steps](../?path=/docs/components-steps--docs) instead.
+
+## Form Submission and Error Handling
+
+`action` is a URL of the API, to which the values are sent with `method`. The form handles these answers:
+
+- `200` and `201`: it is saved. The answer has the object that was added or changed.
+- `422`: the messages in `errors` are shown at the fields with these names.
+- Anything else, for example `403`: the message of the server is shown.
+
+## Groups and Group Descriptions
+
+Fields can be organized into groups and given a group title and description. This should be done when fields benefit from the breakdown and when sufficient horizontal space is available.
+
+If a form does not occupy the full workspace (~992px) because it is embedded in a tab or modal, avoid group titles and descriptions to ensure adequate space remains for the form fields.
+
+## Conditional Display
+
+Fields can be shown or hidden based on the value of another field. The `showWhen` prop is used to control conditional display. It is documented with the props of all fields in [Fields](../?path=/docs/forms-fields--docs).
+
+<ArgTypes />

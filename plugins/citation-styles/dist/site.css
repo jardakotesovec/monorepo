@@ -1,0 +1,50 @@
+.citation {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.citation-text {
+  overflow-wrap: anywhere;
+
+  & a {
+    text-decoration: underline;
+  }
+}
+
+.citation-copy {
+  position: relative;
+}
+
+.citation-heading {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.citation-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.citation-choice {
+  display: block;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid;
+  border-radius: var(--radius, 0.25rem);
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    text-decoration: underline;
+  }
+
+  &[aria-current='true'] {
+    background: var(--color-overlay-text, #222);
+    color: var(--color-overlay-background, #fff);
+  }
+}

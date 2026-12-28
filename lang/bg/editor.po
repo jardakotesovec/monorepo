@@ -1,0 +1,1049 @@
+# Cyril Kamburov <cc@intermedia.bg>, 2022, 2023, 2025.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: bg\n"
+"Language-Team: Bulgarian <http://translate.pkp.sfu.ca/projects/pkp-lib/editor/bg/>\n"
+"Last-Translator: Cyril Kamburov <cc@intermedia.bg>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2025-04-15 09:54+0000\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "editor.submissionArchive.confirmDelete"
+msgstr "Наистина ли искате да изтриете за постоянно това изпращане на материали?"
+
+msgid "editor.activityLog"
+msgstr "Дневник на дейностите (log)"
+
+msgid "editor.submissionLibrary"
+msgstr "Библиотека"
+
+msgid "editor.submission.workflowDecision.submission"
+msgstr "Решението е записано"
+
+msgid "editor.submission.workflowDecision.submission.declined"
+msgstr "Изпратените материали не са приети (отказани)."
+
+msgid "editor.submission.workflowDecision.submission.accepted"
+msgstr "Изпратените материали са приети."
+
+msgid "editor.submission.workflowDecision.submission.published"
+msgstr "Изпратените материали са публикувани."
+
+msgid "editor.submission.workflowDecision.submission.reviewRound"
+msgstr "Изпратено за нов кръг от рецензиране."
+
+msgid "editor.submission.workflowDecision.submission.production"
+msgstr "Изпратено за продукция (публикуване)."
+
+msgid "editor.submission.workflowDecision.submission.underReview"
+msgstr "Изпратените материали са приети за рецензиране."
+
+msgid "editor.submission.workflowDecision.changeDecision"
+msgstr "Промяна на решението"
+
+msgid "editor.submission.workflowDecision.disallowedDecision"
+msgstr "Нямате права да запишете това решение в това подаване на материали."
+
+msgid "editor.submission.workflowDecision.invalidEditor"
+msgstr "Редакторът не е разпознат и може да няма права да запише решение относно това подаване на материали."
+
+msgid "editor.submission.workflowDecision.invalidRecipients"
+msgstr "Не можете да изпратите имейл до следните получатели: {$names}."
+
+msgid "editor.submission.workflowDecision.invalidReviewRound"
+msgstr "Този кръг от рецензирането не можа да бъде намерен."
+
+msgid "editor.submission.workflowDecision.invalidReviewRoundStage"
+msgstr "Предоставен е кръг за рецензиране, но това решение не се взема по време на етап на рецензиране."
+
+msgid "editor.submission.workflowDecision.invalidReviewRoundSubmission"
+msgstr "Този кръг на рецензиране не е част от това подаване на материали."
+
+msgid "editor.submission.workflowDecision.invalidStage"
+msgstr "Подаването на материали не е на подходящия етап от работния процес за вземане на това решение."
+
+msgid "editor.submission.workflowDecision.noUnassignedDecisions"
+msgstr "Трябва да бъдете асоциирани за това подаване на материали, за да запишете редакционно решение."
+
+msgid "editor.submission.workflowDecision.requiredReviewRound"
+msgstr "Трябва да се предостави идентификатор на кръга за рецензия, за да се вземе това решение."
+
+msgid "editor.submission.workflowDecision.requiredDecidingEditor"
+msgstr "Не може да се направи препоръка, освен ако на този етап не е назначен редактор, който може да вземе окончателно решение."
+
+msgid "editor.submission.workflowDecision.submissionInvalid"
+msgstr "Не можа да се вземе решение по това подаване на материали. Идентификационният номер на подаването на материали липсва или не съвпада с исканото подаване на материали."
+
+msgid "editor.submission.workflowDecision.typeInvalid"
+msgstr "Това решение не може да бъде намерено. Моля, посочете познат тип решение."
+
+msgid "editor.review.notInitiated"
+msgstr "Процесът по рецензиране все още не е започнал."
+
+msgid "editor.submission.copyediting.personalMessageToUser"
+msgstr "Съобщение до потребителя"
+
+msgid "editor.submission.externalReviewDescription"
+msgstr "Изберете файлове по-долу, за да ги изпратите на етап за рецензиране."
+
+msgid "editor.submission.fileAuditor.form.fileRequired"
+msgstr "Трябва да изберете поне един файл, към който да присвоите потребителя."
+
+msgid "editor.submission.fileAuditor.form.messageRequired"
+msgstr "Трябва да добавите лично съобщение."
+
+msgid "editor.submission.fileAuditor.skipEmail"
+msgstr "Не изпращайте имейл до одитора"
+
+msgid "editor.submission.fileAuditor.form.userRequired"
+msgstr "Трябва да изберете потребител за присвояване/асоцииране."
+
+msgid "editor.submission.uploadSelectFiles"
+msgstr "Качване/Избиране на файлове"
+
+msgid "editor.submission.selectFiles"
+msgstr "Избиране на файлове"
+
+msgid "editor.submission.revisions"
+msgstr "Версии (ревизии)"
+
+msgid "editor.submission.review.reviewersDescription"
+msgstr "Използвайте <em>+Добавяне на рецензент</em>, за да поканите читателите да рецензират изпратените файлове. Иконата на бележника показва, че е изпратена рецензия, към която след това се поставя отметка <em>Потвърдено</em>, след като е прегледана. Когато рецензиите са просрочени, се появява червена икона на плик, за да напомня на рецензентите."
+
+msgid "editor.submission.addReviewer"
+msgstr "Добавяне на рецензент"
+
+msgid "editor.submission.findAndSelectReviewer"
+msgstr "Намиране на рецензент"
+
+msgid "editor.submission.findAndSelectUser"
+msgstr "Намиране на потребител"
+
+msgid "editor.submission.fileList.includeAllStages"
+msgstr "Показване на файлове от всички достъпни етапи на работния процес."
+
+msgid "editor.submission.review.currentFiles"
+msgstr "Текущи файлове за преглед за кръг {$round}"
+
+msgid "editor.submission.backToSearch"
+msgstr "Обратно към търсенето"
+
+msgid "editor.review.createReviewer"
+msgstr "Създаване на нов рецензент"
+
+msgid "editor.review.enrollReviewer.short"
+msgstr "Записване на съществуващ потребител за тази роля"
+
+msgid "editor.review.unassignReviewer"
+msgstr "Отписване на асоциирания рецензент"
+
+msgid "editor.review.cancelReviewer"
+msgstr "Отмяна на молбата за рецензия към рецензент"
+
+msgid "editor.review.reinstateReviewer"
+msgstr "Възстановяване на асоциирането към рецензент"
+
+msgid "editor.review.resendRequestReviewer"
+msgstr "Повторно изпращане на молба за рецензия"
+
+msgid "editor.submissionReview.reviewType"
+msgstr "Тип на рецензията"
+
+msgid "editor.submissionReview.sendEmail"
+msgstr "Изпращане на известие по имейл до автора/авторите: {$authorName}"
+
+msgid "editor.submissionReview.sendEmail.editors"
+msgstr "Изпращане на известие по имейл до редактора/редакторите: {$editorNames}"
+
+msgid "editor.submissionReview.skipEmail"
+msgstr "Да не се изпраща известие по имейл"
+
+msgid "editor.submissionReview.open"
+msgstr "Отваряне"
+
+msgid "editor.submissionReview.anonymous"
+msgstr "Анонимен рецензент/Разкрит автор"
+
+msgid "editor.submissionReview.doubleAnonymous"
+msgstr "Анонимен рецензент/Анонимен автор"
+
+msgid "editor.submissionReview.restrictFiles"
+msgstr "Файлове за преглед/рецензия"
+
+msgid "editor.submissionReview.restrictFiles.hide"
+msgstr "Затваряне на селекцията на файл/ове"
+
+msgid "editor.submissionReview.editReview"
+msgstr "Редактиране на рецензия"
+
+msgid "editor.review.anonymousReviewer"
+msgstr "Анонимен рецензент"
+
+msgid "editor.review.personalMessageToReviewer"
+msgstr "Имейл за изпращане на рецензента"
+
+msgid "editor.review.importantDates"
+msgstr "Важни дати"
+
+msgid "editor.review.uploadRevision"
+msgstr "Качване на ревизия (версия)"
+
+msgid "editor.review.newReviewRound"
+msgstr "Изискване на нов кръг за рецензиране"
+
+msgid "editor.review.NotifyAuthorRevisions"
+msgstr "Ревизиите (версиите) няма да подлежат на нов кръг от рецензиране."
+
+msgid "editor.review.NotifyAuthorResubmit"
+msgstr "Ревизиите (версиите) ще подлежат на нов кръг от рецензиране."
+
+msgid "editor.review.NotifyAuthorRevisions.recommendation"
+msgstr "Ревизиите (версиите) следва да не подлежат на нов кръг от рецензиране."
+
+msgid "editor.review.NotifyAuthorResubmit.recommendation"
+msgstr "Ревизиите (версиите) следва да подлежат на нов кръг от рецензиране."
+
+msgid "editor.review.dateAccepted"
+msgstr "Дата на приемане за рецензиране"
+
+msgid "editor.review.reviewsAdded"
+msgstr "Рецензиите са добавени към текста на съобщението."
+
+msgid "editor.review.noReviews"
+msgstr "Няма рецензии за импортиране"
+
+msgid "editor.review.reminder"
+msgstr "Напомняне за рецензия"
+
+msgid "editor.review.thankReviewer"
+msgstr "Благодарност към рецензента"
+
+msgid "editor.review.reminderError"
+msgstr "Грешка при изпращане на напомняне за резензия"
+
+msgid "editor.review.thankReviewerError"
+msgstr "Грешка при изпращане на благодарности до рецензента"
+
+msgid "editor.review.skipEmail"
+msgstr "Да не се изпраща имейл до рецензента."
+
+msgid "editor.review.sendReminder"
+msgstr "Изпращане на напомнящ имейл"
+
+msgid "editor.review.readReview"
+msgstr "Преглед на резензията"
+
+msgid "editor.review.readNewReview"
+msgstr "Преглед на нова рецензия"
+
+msgid "editor.review.responseDue"
+msgstr "Отговор до: {$date}"
+
+msgid "editor.review.requestSent"
+msgstr "Молбата (заявката) е изпратена"
+
+msgid "editor.review.requestAccepted"
+msgstr "Молбата (заявката) е приета"
+
+msgid "editor.review.requestDeclined"
+msgstr "Молбата (заявката) е отказана"
+
+msgid "editor.review.requestCancelled"
+msgstr "Молбата (заявката) е отменена"
+
+msgid "editor.review.requestDeclined.tooltip"
+msgstr "Рецензентът отказа тази молба (заявка) за рецензия."
+
+msgid "editor.review.requestCancelled.tooltip"
+msgstr "Редакторът отмени тази молба (заявка) за рецензия."
+
+msgid "editor.review.revertDecision"
+msgstr "Отмяна на решението"
+
+msgid "editor.review.reviewDue"
+msgstr "Рецензия до: {$date}"
+
+msgid "editor.review.reviewDueDate"
+msgstr "Краен срок (дата) за изготвянето на рецензия"
+
+msgid "editor.review.reviewCompleted"
+msgstr "Рецензията е завършена"
+
+msgid "editor.review.reviewConfirmed"
+msgstr "Рецензията е потвърдена"
+
+msgid "editor.review.reviewSubmitted"
+msgstr "Рецензията е изпратена"
+
+msgid "editor.review.reviewerThanked"
+msgstr "Изпратени са благодарности на рецензента"
+
+msgid "editor.review.ReviewerResendRequest"
+msgstr "Заявка за повторно изпращане"
+
+msgid "editor.review.reviewerComments"
+msgstr "Коментари на рецензента"
+
+msgid "editor.review.rateReviewer"
+msgstr "Рейтинг на резензента"
+
+msgid "editor.review.rateReviewer.description"
+msgstr "Оцяване на качеството на предоставената рецензия. Тази оценка не се споделя с рецензента."
+
+msgid "editor.review.reviewerRating.none"
+msgstr "Няма рейтинг"
+
+msgid "editor.review.mustSelect"
+msgstr "Трябва да изберете рецензент"
+
+msgid "editor.review.errorAddingReviewer"
+msgstr "При добавянето на рецензента възникна грешка. Моля, опитайте отново."
+
+msgid "editor.review.errorDeletingReviewer"
+msgstr "Възникна грешка при изтриването на рецензента. Моля, опитайте отново."
+
+msgid "editor.review.errorReinstatingReviewer"
+msgstr "Възникна грешка при възстановяването на рецензента. Моля, опитайте отново."
+
+msgid "editor.review.errorResendingReviewerRequest"
+msgstr "Възникна грешка при молба към рецензента да преразгледа поканата за рецензия. Моля, опитайте отново."
+
+msgid "editor.review.userGroupSelect"
+msgstr "Запишете потребителя в тази потребителска група за рецензенти"
+
+msgid "editor.review.unconsiderReviewText"
+msgstr "Искате ли да отбележите тази рецензия като не взета под внимание? Историята на рецензията ще бъде запазена."
+
+msgid "editor.review.unconsiderReview"
+msgstr "Тази рецензия няма да бъде взета под внимание"
+
+#, fuzzy
+msgid "editor.review.readConfirmation"
+msgstr "След като тази рецензия бъде прочетена, натиснете \"Потвърди\", за да посочите, че процесът на преглед може да продължи. Ако рецензентът е изпратил своята рецензия на друго място, можете да качите файла по-долу и след това да натиснете „Потвърди“, за да продължите."
+
+msgid "editor.discussion.errorAnonymousParticipants"
+msgstr "Не може да се създаде дискусия с избраните участници, тъй като това би повлияло на анонимността на процеса на рецензиране."
+
+msgid "editor.discussion.errorNotStageParticipant"
+msgstr "Избраният участник не е асоцииран към този етап."
+
+msgid "editor.submission.schedulePublication"
+msgstr "Планиране за публикация"
+
+msgid "editor.submission.selectCopyedingFiles"
+msgstr "Файлове от стилово редактиране"
+
+msgid "editor.submission.selectReviewer"
+msgstr "Избиране на рецензент"
+
+msgid "editor.submission.taskDueDate"
+msgstr "Краен срок (дата) на задачата"
+
+msgid "editor.submission.taskSchedule"
+msgstr "График на задачата"
+
+msgid "editor.review.enrollReviewer"
+msgstr "Регистриране на съществуващ потребител като рецензент"
+
+msgid "editor.submission.noAuditRequested"
+msgstr "Няма искане за одит за този файл"
+
+msgid "editor.submission.personalMessageToUser"
+msgstr "Имейл за изпращане на потребителя"
+
+msgid "editor.submission.proof.reminder"
+msgstr "Напомняне за коректура"
+
+msgid "editor.submission.editorial.approveCopyeditDescription"
+msgstr "Стилово коригираният файл трябва да бъде одобрен, преди да може да бъде изпратен към етапа на производство. Искате ли да одобрите този файл?"
+
+msgid "editor.submission.editorial.disapproveCopyeditDescription"
+msgstr "Неодобрението на този стилово коригиран файл ще го направи недостъпен за изпращане към производствения етап. Искате ли да не одобрите този файл?"
+
+msgid "editor.submission.addAuditor"
+msgstr "Асоцииране на одитор"
+
+msgid "editor.submission.copyedit.manageCopyeditFilesDescription"
+msgstr "Всички файлове, които вече са били качени на всеки етап на подаването на материали, могат да бъдат добавени към списъка за стилова корекция на файлове, като поставите отметка в квадратчето \"Включване\" по-долу и щракнете върху \"Търсене\": всички налични файлове ще бъдат изброени и могат да бъдат избрани за включване. Допълнителни файлове, които все още не са качени на етап, могат да бъдат добавени към списъка, като щракнете върху връзката \"Качване на файл\"."
+
+msgid "editor.review"
+msgstr "Рецензия"
+
+msgid "editor.review.reviewDetails"
+msgstr "Детайли за рецензията"
+
+msgid "editor.review.noReviewFilesUploaded"
+msgstr "Няма качени файлове"
+
+msgid "editor.review.noReviewFilesUploaded.details"
+msgstr "Не сте качили никакви файлове за рецензиране."
+
+msgid "editor.review.emailReviewer"
+msgstr "Имейл до рецензента"
+
+msgid "editor.submission.production.productionReadyFiles"
+msgstr "Файлове готови за продукция (публикуване)"
+
+msgid "editor.submission.newRound"
+msgstr "Нов кръг на рецензиране"
+
+msgid "editor.submissionReview.recordDecision"
+msgstr "Запис да редакторското решение"
+
+msgid "editor.submissionReview.recordRecommendation"
+msgstr "Запис на редакторската препоръка"
+
+msgid "editor.submissionReview.recordRecommendation.notifyEditors"
+msgstr "Известяване на редакторите"
+
+msgid "editor.submissionReview.recordRecommendation.skipEmail"
+msgstr "Да не се изпраща имейл на редакторите."
+
+msgid "editor.submissionReview.recordRecommendation.createDiscussion"
+msgstr "Създайте дискусия за рецензирането относно тази препоръка."
+
+msgid "editor.submissionReview.recordRecommendation.skipDiscussion"
+msgstr "Не създавайте дискусия за рецензирането."
+
+msgid "editor.submission.newRoundDescription"
+msgstr "На път сте да създадете нов кръг за рецензиране за това подаване на материали. Файловете, които не са били използвани в други кръгове на рецензиране, са изброени по-долу."
+
+msgid "editor.submission.createNewRound"
+msgstr "Създаване на нов кръг за рецензиране"
+
+msgid "editor.article.reviewForms"
+msgstr "Формуляри за рецензиране"
+
+msgid "editor.article.selectReviewForm"
+msgstr "Изберете формуляр за рецензиране"
+
+msgid "editor.article.confirmChangeReviewForm"
+msgstr "Предупреждение: Промяната на формуляра за рецензиране ще засегне всички отговори, които рецензентите са дали чрез този формуляр. Сигурни ли сте, че искате да продължите?"
+
+msgid "editor.submission.noReviewerFilesSelected"
+msgstr "Няма избрани файлове"
+
+msgid "editor.submission.noReviewerFilesSelected.details"
+msgstr "Не сте избрали никакви файлове за преглед от рецензента."
+
+msgid "submission.queries.subjectRequired"
+msgstr "Изисква се тема за дискусия."
+
+msgid "submission.queries.messageRequired"
+msgstr "Изисква се съобщение за дискусия."
+
+msgid "submission.queries.attachedFiles"
+msgstr "Прикрепени файлове"
+
+msgid "grid.action.editQuery"
+msgstr "Редакция на дискусия"
+
+msgid "editor.submission.query.manageQueryNoteFilesDescription"
+msgstr "Файлове могат да бъдат прикачени за включване в тази дискусия от списъка по-долу."
+
+msgid "editor.submission.selectedReviewer"
+msgstr "Избран (асоцииран) рецензент"
+
+msgid "editor.submission.proofreading.approveProof"
+msgstr "Одобряване на коректура"
+
+msgid "editor.submission.proofreading.revokeProofApproval"
+msgstr "Отказване на одобрението на коректура"
+
+msgid "editor.submission.proofreading.confirmCompletion"
+msgstr "Одобрете тази коректура за да посочите, че корекцията е завършена и файлът е готов за публикуване."
+
+msgid "editor.submission.proofreading.confirmRemoveCompletion"
+msgstr "Отменете одобрението за тази коректура, за да посочите, че корекцията вече не е завършена и файлът не е готов за публикуване."
+
+msgid "editor.submission.revertDeclineDescription"
+msgstr "Наистина ли искате да отмените решението за отхвърляне на това изпращане на материали?"
+
+msgid "editor.publicIdentificationNumericNotAllowed"
+msgstr "Публичният идентификатор '{$publicIdentifier}' не трябва да е число."
+
+msgid "editor.publicIdentificationPatternNotAllowed"
+msgstr "Моделът {$pattern} не е разрешен за публичния идентификатор."
+
+msgid "reviewer.list.filterRating"
+msgstr "Най-малко оценен като"
+
+msgid "reviewer.list.activeReviews"
+msgstr "{$count} активни рецензии"
+
+msgid "reviewer.list.activeReviewsDescription"
+msgstr "В момента са възложени активни рецензии"
+
+msgid "reviewer.list.assignedToLastRound"
+msgstr "Този рецензент завърши рецензията в последния кръг."
+
+msgid "reviewer.list.completedReviews"
+msgstr "Завършени рецензии"
+
+msgid "reviewer.list.declinedReviews"
+msgstr "Отхвърлени заявки за рецензиране"
+
+msgid "reviewer.list.cancelledReviews"
+msgstr "Отменени заявки за рецензиране"
+
+msgid "reviewer.list.reviewerRating"
+msgstr "Рейтинг на рецензента: {$rating}"
+
+msgid "reviewer.list.daysSinceLastAssignment"
+msgstr "Преди {$days} дни"
+
+msgid "reviewer.list.daySinceLastAssignment"
+msgstr "Вчера"
+
+msgid "reviewer.list.daysSinceLastAssignmentDescription"
+msgstr "Дни от последната възложена рецензия"
+
+msgid "reviewer.list.averageCompletion"
+msgstr "Среден брой дни за завършване на рецензия"
+
+msgid "reviewer.list.neverAssigned"
+msgstr "Никога не е асоцииран като рецензент"
+
+msgid "reviewer.list.reassign"
+msgstr "Повторно асоцииране"
+
+msgid "reviewer.list.reassign.withName"
+msgstr "Повторно асоцииране {$name}"
+
+msgid "reviewer.list.currentlyAssigned"
+msgstr "Този рецензент вече е асоцииран да рецензира в този кръг."
+
+msgid "reviewer.list.warnOnAssign"
+msgstr "Този рецензент е заключен, защото му е назначена роля, която му позволява да виждат самоличността на автора. Анонимното рецензиране не може да бъде гарантирано. Искате ли все пак да отключите този рецензент?"
+
+msgid "reviewer.list.warnOnAssignUnlock"
+msgstr "Отключване"
+
+msgid "reviewer.list.reviewInterests"
+msgstr "Интереси към рецензиране"
+
+msgid "reviewer.list.biography"
+msgstr "Биография"
+
+msgid "reviewer.list.empty"
+msgstr "Не са намерени рецензенти"
+
+msgid "reviewer.list.showOnlyReviewersFromPreviousRound"
+msgstr "Асоцииран в предишен кръг"
+
+msgid "editor.decision.cancelDecision"
+msgstr "Отмяна на решението"
+
+msgid "editor.decision.cancelDecision.confirmation"
+msgstr "Наистина ли искате да отмените това решение?"
+
+msgid "editor.decision.completeSteps"
+msgstr "Изпълнете следните стъпки, за да вземете това решение"
+
+msgid "editor.decision.dontSkipEmail"
+msgstr "Не пропускайте този имейл"
+
+msgid "editor.decision.emailSkipped"
+msgstr "Тази стъпка е пропусната и няма да бъде изпратен имейл."
+
+msgid "editor.decision.recordDecision"
+msgstr "Записване на решението"
+
+msgid "editor.decision.skipEmail"
+msgstr "Пропускане на този имейл"
+
+msgid "editor.decision.stepError"
+msgstr "Имаше проблем със стъпка {$stepName}."
+
+msgid "reviewer.list.reviewerSameInstitution"
+msgstr "Същата институция като автора"
+
+msgid "editor.submission.findAndSelectReviewerFromSuggestions"
+msgstr "Изберете Рецензент от Предложения за рецензенти"
+
+msgid "editor.review.reviewViewed"
+msgstr "Прегледани рецензии"
+
+msgid "editor.submission.search"
+msgstr "Търсене на изпратени материали, ID, автори, ключови думи и др."
+
+msgid "editor.submission.days"
+msgstr "Дни"
+
+msgid "editor.submission.daysInStage"
+msgstr "Дни в етап"
+
+msgid "editor.submission.viewSummary"
+msgstr "Обобщение"
+
+msgid "editor.review.logResponse.for"
+msgstr "Регистрирани отговори за"
+
+msgid "editor.review.logResponse"
+msgstr "Регистриране на отговори"
+
+msgid "editor.review.logResponse.form.responseRequired"
+msgstr "Трябва да се избере отговор"
+
+msgid "editor.review.logResponse.form.option.accepted"
+msgstr "Рецензентът прие поканата за рецензиране"
+
+msgid "editor.review.logResponse.form.option.declined"
+msgstr "Рецензентът отказа поканата за рецензиране"
+
+msgid "editor.review.logResponse.form.detail"
+msgstr "Запишете отговора от името на рецензента"
+
+msgid "editor.review.logResponse.form.subDetail"
+msgstr "Ако рецензентът се свърже с вас чрез имейл или по друг начин, можете да запишете неговия отговор вместо него"
+
+msgid "editor.review.download"
+msgstr "Изтеглете формуляр за рецензия"
+
+msgid "editor.review.authorOnly"
+msgstr "Показани са секции само за автори"
+
+msgid "editor.review.allSections"
+msgstr "Формулярът на редактора показва всички секции за рецензии"
+
+msgid "editor.review.importantDates.notice"
+msgstr "Крайният срок за проверка трябва да е по-голям или равен на крайния срок за отговор."
+
+msgid "editor.review.errorAddingReviewer.dateValidationFailed"
+msgstr "Възникна грешка при добавянето на рецензента, тъй като крайният срок за преглед трябва да е равен или по-дълъг от крайния срок за отговор."
+
+msgid "editor.home"
+msgstr "Редактор - Начало"
+
+msgid "editor.submissionsAndPublishing"
+msgstr "Получени материали и публикуване"
+
+msgid "editor.submissionQueue"
+msgstr "Подадени материали - списък и опашка"
+
+msgid "editor.submissionArchive"
+msgstr "Архив на подадените материали"
+
+msgid "editor.publishing"
+msgstr "Публикуване"
+
+msgid "editor.publishedIssues"
+msgstr "Публикувани броеве"
+
+msgid "editor.allSections"
+msgstr "Всички раздели"
+
+msgid "editor.allEditors"
+msgstr "Всички редактори"
+
+msgid "editor.me"
+msgstr "Аз"
+
+msgid "editor.publicIdentificationExists"
+msgstr "Публичният идентификатор '{$publicIdentifier}' вече съществува в системата за друг обект (брой, статия или файл). Моля изберете друг и уникален идентификатор в рамките на списанието."
+
+msgid "editor.submissionArchive.noSubmissions"
+msgstr "Няма материали в архива."
+
+msgid "editor.submissionArchive.saveChanges"
+msgstr "Да се запазят ли промените в архивираните материали? Материалите, маркирани за изтриване, ще бъдат премахнати от системата."
+
+msgid "editor.submissionReview.confirmDecision"
+msgstr "Сигурни ли сте, че искате да запишете това решение?"
+
+msgid "editor.submissionReview.emailWillArchive"
+msgstr "Този материал ще бъде архивиран, след като имейла за уведомяване на автора бъде изпратено съобщение. Можете да пропуснете уведомяването чрез бутона Skip Email."
+
+msgid "editor.submissionReview.cannotSendToCopyediting"
+msgstr "Преди изпращане на материал за преглед преди публикация, използвайте връзката за уведомяване на автора за да го информирате за решението си и изберете версията, която да бъде изпратена."
+
+msgid "editor.notifyUsers"
+msgstr "Известяване на потребителите"
+
+msgid "editor.notifyUsers.allReaders"
+msgstr "Всички читатели ({$count} потребители)"
+
+msgid "editor.notifyUsers.allAuthors"
+msgstr "Всички автори с публикации ({$count} потребители)"
+
+msgid "editor.notifyUsers.allIndividualSubscribers"
+msgstr "Всички индивидуални абонати ({$count} потребители)"
+
+msgid "editor.notifyUsers.allInstitutionalSubscribers"
+msgstr "Всички институционални абонати ({$count} потребители)"
+
+msgid "editor.notifyUsers.inProgress"
+msgstr "Известяване на потребителите..."
+
+msgid "editor.usersNotified"
+msgstr "Потребителите са известени"
+
+msgid "editor.notifyUsers.allUsers"
+msgstr "Изпрати съобщение до всички потребители, свързани с това списание ({$count} потребители)"
+
+msgid "editor.notifyUsers.interestedUsers"
+msgstr "Изпрати съобщение единствено до потребителите, свързани с това списание, които са посочили, че желаят да получават известия ({$count} потребители)"
+
+msgid "editor.notifyUsers.includeToc"
+msgstr "Включване на таблица със съдържанието (заглавията на статиите) от този брой на списанието:"
+
+msgid "editor.editorAdministration"
+msgstr "Редактор - Администрация"
+
+msgid "editor.issues.createIssue"
+msgstr "Създаване на нов брой на списанието"
+
+msgid "editor.issues.editIssue"
+msgstr "Управление на броевете: {$issueIdentification}"
+
+msgid "editor.issues.currentIssue"
+msgstr "Текущ (последен) брой на списанието"
+
+msgid "editor.issues.numArticles"
+msgstr "Статии"
+
+msgid "editor.issues.noArticles"
+msgstr "Няма статии, предвидени за публикация в този брой на списанието."
+
+msgid "editor.issues.confirmDelete"
+msgstr "Сигурни ли сте, че желаете да изтриете този брой на списанието?"
+
+msgid "editor.issues.published"
+msgstr "Публикувани броеве"
+
+msgid "editor.issues.unpublished"
+msgstr "Непубликувани броеве"
+
+msgid "editor.issues.datePublished"
+msgstr "Дата на публикуване"
+
+msgid "editor.issues.volumeRequired"
+msgstr "Полето том на изданието е задължително. Следва да е цяло число (Цифри, без букви и интервали)."
+
+msgid "editor.issues.numberRequired"
+msgstr "Полето брой е задължително. Следва да бъде цяло число (Цифра, без интервали и букви)."
+
+msgid "editor.issues.yearRequired"
+msgstr "Полето година е задължително. Следва да бъде цяло число (Цифра, без интервали и букви)."
+
+msgid "editor.issues.titleRequired"
+msgstr "Полето заглавие е задължително."
+
+msgid "editor.issues.issueIdentificationRequired"
+msgstr "Полето за идентификация на този брой от списанието е задължително. Моля, изберете една от възможностите."
+
+msgid "editor.issues.issueIdentification"
+msgstr "Идентификация на броя на това списание"
+
+msgid "editor.issues.publicIssueIdentifier"
+msgstr "Публична идентификация на броя на списанието"
+
+msgid "editor.issues.description"
+msgstr "Описание"
+
+msgid "editor.issues.accessStatus"
+msgstr "Достъп"
+
+msgid "editor.issues.accessDate"
+msgstr "Отворен достъп - дата"
+
+msgid "editor.issues.enableOpenAccessDate"
+msgstr "Позволява Отворен достъп със закъснение"
+
+msgid "editor.issues.coverPage"
+msgstr "Изображение на корицата на броя"
+
+msgid "editor.issues.coverPageInstructions"
+msgstr "(Позволени графични формати файлове: .gif, .jpg, или .png)"
+
+msgid "editor.issues.uploaded"
+msgstr "Качено"
+
+msgid "editor.issues.remove"
+msgstr "Премахни (изтрий)"
+
+msgid "editor.issues.proofed"
+msgstr "Проверено"
+
+msgid "editor.issues.removeCoverPage"
+msgstr "Да бъде ли премахнато изображението на корицата?"
+
+msgid "editor.issues.removeCoverImageOnDifferentContextNowAllowed"
+msgstr "Изображението на корицата на корицата, което поискахте да изтриете, съответства на издание за различно списание. Моля, уверете се, че работите с правилното списание и използвате правилния идентификационен номер на броя и опитайте отново."
+
+msgid "editor.issues.removeCoverImageFileNameMismatch"
+msgstr "Изображението на корицата, което поискахте да изтриете, не съвпада с изображението на корицата за този брой на списанието. Моля, презаредете страницата и опитайте отново."
+
+msgid "editor.issues.removeCoverImageFileNotFound"
+msgstr "Изображението на корицата, което поискахте да изтриете, не може да бъде открито или вече е изтрито. Моля, презаредете страницата и опитайте отново."
+
+msgid "editor.issues.invalidCoverImageFormat"
+msgstr "Неразпознат формат на графичния файл за корицата. Възможните формати файлове за качване са .gif, .jpg, или .png."
+
+msgid "editor.issues.styleFile"
+msgstr "Стилове"
+
+msgid "editor.issues.invalidStyleFormat"
+msgstr "Стилове (CSS). Невалиден формат на файлът със стилове. Уверете се, че изпратеният файл е валиден CSS. (Имайте предвид, CSS файлове с коментари в началото може да бъдат отхвърлени.)"
+
+msgid "editor.issues.removeStyleFile"
+msgstr "Да бъде ли премахнат CSS файла?"
+
+msgid "editor.issues.coverPageCaption"
+msgstr "Надпис на корицата"
+
+msgid "editor.issues.showCoverPage"
+msgstr "Създаване на корица за броя на списанието със следните елементи."
+
+msgid "editor.issues.coverPageDisplay"
+msgstr "Покажи"
+
+msgid "editor.issues.openAccess"
+msgstr "Отворен достъп"
+
+msgid "editor.issues.subscription"
+msgstr "Абонамент"
+
+msgid "editor.issues.identification"
+msgstr "Идентификация"
+
+msgid "editor.issues.access"
+msgstr "Достъп"
+
+msgid "editor.issues.cover"
+msgstr "Корица"
+
+msgid "editor.issues.confirmIssueDelete"
+msgstr "Всички статии ще бъдат върнати в опашката за редактиране и всички свързани файлове ще бъдат премахнати. Наистина ли искате да премахнете този брой на списанието?"
+
+msgid "editor.issues.resetIssueOrder"
+msgstr "Това списание използва специфична настройка на показване на поредността на броевете. <a href=\"{$url}\" class=\"action\">Върни към стандартна подредба</a>"
+
+msgid "editor.issues.resetSectionOrder"
+msgstr "Този брой използва специфична настройка на показване на разделите. <a href=\"{$url}\" class=\"action\">Върни към стандартна подредба</a>"
+
+msgid "editor.issues.issueData"
+msgstr "Данни за броя"
+
+msgid "editor.issues.saveChanges"
+msgstr "Да се запишат ли промените в таблицата на съдържанието?"
+
+msgid "editor.issues.default"
+msgstr "По подразбиране"
+
+msgid "editor.issues.order"
+msgstr "Подредба"
+
+msgid "editor.issues.publicId"
+msgstr "Публичен идентификатор"
+
+msgid "editor.issues.publishIssue"
+msgstr "Публикуване на броя на списанието"
+
+msgid "editor.issues.unpublishIssue"
+msgstr "Скриване (сваляне от публичната част на сайта) на броя"
+
+msgid "editor.issues.previewIssue"
+msgstr "Предварителен преглед на броя"
+
+msgid "editor.issues.preview"
+msgstr "Предварителен преглед"
+
+msgid "editor.issues.confirmPublish"
+msgstr "Сигурни ли сте, че искате да публикувате новия брой?"
+
+msgid "editor.issues.confirmUnpublish"
+msgstr "Наистина ли искате да отмените публикуването (скриете от публичната част на сайта) този публикуван брой?"
+
+msgid "editor.issues.confirmSetCurrentIssue"
+msgstr "Наистина ли искате да зададете този брой като последен (текущ)?"
+
+msgid "editor.issues.publicArticleIdExists"
+msgstr "Не може да се запази публичния идентификатор за статия:"
+
+msgid "editor.issues.noLiveIssues"
+msgstr "Няма публикувани броеве"
+
+msgid "editor.issues.open"
+msgstr "Отвори"
+
+msgid "editor.issues.pages"
+msgstr "Страници"
+
+msgid "editor.issues.galleys"
+msgstr "Типографии на броевете"
+
+msgid "editor.issues.galley"
+msgstr "Типография на броя"
+
+msgid "editor.issues.viewingGalley"
+msgstr "Преглеждане на типографията на броя"
+
+msgid "editor.issues.issueGalleysDescription"
+msgstr "Публикуване на типографията с цялото съдържание на броя."
+
+msgid "editor.issues.noneIssueGalleys"
+msgstr "Няма публикувани типографии за броя."
+
+msgid "editor.issues.galleyLabelRequired"
+msgstr "Полето Заглавие на типографията на броя е задължително."
+
+msgid "editor.issues.galleyLocaleRequired"
+msgstr "Полето Локализация на типографията на броя е задължително."
+
+msgid "editor.issues.galleyPublicIdentificationExists"
+msgstr "Полето за идентификация на типографията на броя вече съществува."
+
+msgid "editor.issues.backToIssueGalleys"
+msgstr "Обратно към типографиите на броя"
+
+msgid "editor.issues.confirmDeleteGalley"
+msgstr "Сигурни ли сте, че искате да изтриете тази типографията на брой?"
+
+msgid "editor.issues.identifiers"
+msgstr "Идентификатори"
+
+msgid "editor.navigation.futureIssues"
+msgstr "Следващи издания"
+
+msgid "grid.action.addGalley"
+msgstr "Добави типография"
+
+msgid "grid.action.publish"
+msgstr "Публикуване на броя"
+
+msgid "grid.action.addIssue"
+msgstr "Създаване на нов брой"
+
+msgid "grid.action.viewIssue"
+msgstr "Преглед на броя"
+
+msgid "grid.action.previewIssue"
+msgstr "Предварителен преглед"
+
+msgid "grid.action.addIssueGalley"
+msgstr "Създаване на типография на броя"
+
+msgid "grid.action.setCurrentIssue"
+msgstr "Отбележи актуален (текущ) брой"
+
+msgid "editor.navigation.issueArchive"
+msgstr "Предишни броеве"
+
+msgid "editor.article.designateReviewVersion"
+msgstr "Определете оригиналния файл като версия за преглед"
+
+msgid "editor.article.decision"
+msgstr "Решение"
+
+msgid "editor.submissions.showBy"
+msgstr "Покажи по"
+
+msgid "editor.submissions.submitMMDD"
+msgstr "Изпрати ММ-ДД"
+
+msgid "editor.submissions.activeAssignments"
+msgstr "Активни задачи"
+
+msgid "editor.submissions.invite"
+msgstr "Покани"
+
+msgid "editor.submissions.accept"
+msgstr "Приеми"
+
+msgid "editor.submissions.noSubmissions"
+msgstr "Няма изпратени материали"
+
+msgid "editor.submissions.lastAssigned"
+msgstr "Последно (най-ново)"
+
+msgid "editor.submissions.averageTime"
+msgstr "Седмици"
+
+msgid "editor.submissions.lastCompleted"
+msgstr "Последно завършени"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Асоциирано към Редактор"
+
+msgid "issues.submissions.issueIds"
+msgstr "Асоцииирано към Брой"
+
+msgid "editor.submissions.inSection"
+msgstr "В раздел"
+
+msgid "editor.article.showPublicationVersion"
+msgstr "Покажи насрочените публикации"
+
+msgid "editor.article.publishVersion"
+msgstr "Версия на публикацията"
+
+msgid "editor.article.viewMetadata"
+msgstr "Преглед на метаданните за версията"
+
+msgid "editor.article.editMetadata"
+msgstr "Редакция на метаданните за версията"
+
+msgid "editor.article.scheduleForPublication"
+msgstr "Насрочи публикация на"
+
+msgid "editor.article.scheduleForPublication.toBeAssigned"
+msgstr "Да бъде асоциирано"
+
+msgid "editor.article.payment.publicationFeeNotPaid"
+msgstr "Таксата за публикуване не е платена. За да насрочите статията за публикуване, уведомете автора да заплати такса или откажете налагането на такса за тази статия."
+
+msgid "editor.article.payment.requestPayment"
+msgstr "Искане за плащане"
+
+msgid "editor.article.removeCoverImageFileNotFound"
+msgstr "Изображението на корицата, което поискахте да изтриете, не можа да бъде намерено. Възможно е вече да е изтрито. Опитайте да презаредите страницата."
+
+msgid "grid.action.removeArticle"
+msgstr "Премахване на статия от броя"
+
+msgid "editor.article.remove"
+msgstr "Премахни"
+
+msgid "editor.article.remove.confirm"
+msgstr "Наистина ли искате да премахнете тази статия от броя? Статията ще остане достъпна за публикуване в друг брой."
+
+msgid "editor.issues.invalidAccessDate"
+msgstr "Датата на дотъп е невалидна или в некоректен формат."
+
+msgid "editor.issues.editIssueGalley"
+msgstr "Редакция на типографията на броя"
+
+msgid "editor.submission.production.productionReadyFilesDescription"
+msgstr "Редакторът на оформлението (типографията) подготвя тези файлове за всяка типография и след това ги качва в съответните <span class = \"pkp_help_title\"> Указанията </span> за коректура."
+
+msgid "editor.submission.selectGalleyFiles"
+msgstr "Изберете типографските файлове"
+
+msgid "editor.submission.editorial.finalDraftDescription"
+msgstr "Окончателните чернови (работни) файлове в този списък се трансформират от Коректор (Copyeditor) в копирани версии, качени по-долу под <span class = \"pkp_help_title\"> Коректура</span>."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Всички файлове, които вече са качени на всеки етап на изпращане на материали, могат да бъдат добавени към списъка за корекция, като поставите отметка в квадратчето Включване по -долу и щракнете върху Търсене: всички налични файлове ще бъдат изброени и могат да бъдат избрани за включване."
+
+msgid "editor.publicIdentificationExistsForTheSameType"
+msgstr "Публичният идентификатор '{$publicIdentifier}' вече съществува за друг обект от същия тип. Моля, изберете уникален идентификатор за обектите от същия тип в рабките на вашето списание."
+
+msgid "editor.article.coverImage"
+msgstr "Изображение на корицата"
+
+msgid "editor.issues.datePublished.notPublished.description"
+msgstr "Ако остане празно, датата ще бъде зададена автоматично при публикуването на броя."
+
+msgid "editor.issues.datePublished.invalid"
+msgstr "Датата на публикуване не е валидна. Датата трябва да е във формат ГГГГ-ММ-ДД."
+
+msgid "editor.issues.datePublished.requiredWhenPublished"
+msgstr "Датата на публикуване се изисква, когато изданието е публикувано."
+
+msgid "editor.issues.issuePublished"
+msgstr "Броят беше публикуван."

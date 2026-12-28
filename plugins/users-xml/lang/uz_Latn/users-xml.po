@@ -1,0 +1,25 @@
+# Ruslan Shodmonov <belovedspy1209@gmail.com>, 2021.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2021-09-10 08:46+0000\n"
+"Last-Translator: Ruslan Shodmonov <belovedspy1209@gmail.com>\n"
+"Language-Team: Uzbek <http://translate.pkp.sfu.ca/projects/ojs/importexport-"
+"users/uz_UZ@latin/>\n"
+"Language: uz_UZ@latin\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 3.9.1\n"
+
+msgid "plugins.importexport.users.displayName"
+msgstr "Foydalanuvchilar XML plagini"
+
+msgid "plugins.importexport.users.description"
+msgstr "Foydalanuvchilarni import va eksport qilish"
+
+msgid "plugins.importexport.users.import.importUsers"
+msgstr "Foydalanuvchilarni import qilish"
+
+msgid "plugins.importexport.users.export.exportUsers"
+msgstr "Foydalanuvchilarni eksport qilish"

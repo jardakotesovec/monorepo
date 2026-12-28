@@ -1,0 +1,24 @@
+.DS_Store
+node_modules
+/dist
+/storybook-static
+# Written by Storybook (10.6.11 and later) on a first local run; it records the first version that ran
+.storybook/storybook.lock
+
+# local env files
+.env.local
+.env.*.local
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw*

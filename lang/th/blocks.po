@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.developedBy.displayName"
+msgstr "บล็อก \"พัฒนาโดย\""
+
+msgid "plugins.block.developedBy.blockTitle"
+msgstr "พัฒนาโดย"
+
+msgid "plugins.block.information.displayName"
+msgstr "บล็อกข้อมูล"
+
+msgid "plugins.block.information.link"
+msgstr "ข้อมูล"
+
+msgid "plugins.block.languageToggle.displayName"
+msgstr "บล็อกสลับภาษา"
+
+msgid "plugins.block.subscription.displayName"
+msgstr "บล็อกการสมัครสมาชิก"
+
+msgid "plugins.block.subscription.blockTitle"
+msgstr "การสมัครสมาชิก"
+
+msgid "plugins.block.subscription.providedBy"
+msgstr "การเข้าถึงโดย: {$institutionName}"
+
+msgid "plugins.block.subscription.comingFromIP"
+msgstr "เข้าถึงจาก: {$ip}"
+
+msgid "plugins.block.subscription.loginToVerifySubscription"
+msgstr "เข้าสู่ระบบเพื่อเข้าถึงทรัพยากรที่สงวนไว้สำหรับสมาชิกเท่านั้น"
+
+msgid "plugins.block.subscription.subscriptionRequired"
+msgstr "ต้องมีการสมัครสมาชิกเพื่อเข้าถึงทรัพยากรบางอย่าง"
+
+msgid "plugins.block.subscription.subscriptionRequired.learnMore"
+msgstr "เรียนรู้เพิ่มเติม"

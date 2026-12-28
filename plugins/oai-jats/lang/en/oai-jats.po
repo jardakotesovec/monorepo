@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.oaiMetadataFormats.oaiJats.forceJatsTemplate"
+msgstr "Metadata only, without the text from the XML files of the articles"
+
+msgid "plugins.oaiMetadata.jats.displayName"
+msgstr "JATS in OAI-PMH"
+
+msgid "plugins.oaiMetadata.jats.description"
+msgstr "Other systems can harvest the articles of the journal as JATS XML, with the full text where everybody can read it."

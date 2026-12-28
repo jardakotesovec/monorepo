@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-07-12 16:32+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/pkp-lib/common/"
+"ky/>\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "account.accept"
+msgstr "Кабыл алуу"
+
+msgid "account.delivery.email"
+msgstr "Электрондук почта"
+
+msgid "account.delivery.none"
+msgstr "Өчүк"
+
+msgid "account.delivery.app"
+msgstr "Билдирүү"
+
+msgid "account.token.create"
+msgstr "API ачкыч түзүү"

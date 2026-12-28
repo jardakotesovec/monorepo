@@ -1,0 +1,77 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.crossref.error.publisherNotConfigured"
+msgstr "Издатель журнала не был настроен! Вы должны добавить организацию издателя на странице <a href=\"{$journalSettingsUrl}\" target=\"_blank\">настройки журнала</a>."
+
+msgid "plugins.importexport.crossref.error.issnNotConfigured"
+msgstr "ISSN журнала не был настроен! Вы должны добавить ISSN на странице <a href=\"{$journalSettingsUrl}\" target=\"_blank\">настройки журнала</a>."
+
+msgid "plugins.importexport.crossref.settings.form.depositorName"
+msgstr "Имя ответственного"
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail"
+msgstr "E-mail ответственного"
+
+msgid "plugins.importexport.crossref.settings.form.depositorNameRequired"
+msgstr "Пожалуйста, введите имя ответственного."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmailRequired"
+msgstr "Пожалуйста, введите адрес электронной почты ответственного."
+
+msgid "plugins.importexport.crossref.registrationIntro"
+msgstr ""
+"<p>Если вы хотите использовать этот модуль для регистрации идентификаторов "
+"цифровых объектов (DOI) напрямую в <a href=\"http://www.crossref.org/\""
+">Crossref</a>, вам необходимо добавить ваши <a href=\"https://www.crossref."
+"org/documentation/member-setup/account-credentials/\">данные учётной записи "
+"Crossref</a> в поля «имя пользователя» и «пароль» ниже.</p><p>В зависимости "
+"от вида вашего членства в Crossref есть два способа ввести ваше имя "
+"пользователя и пароль:</p><ul><li>Если вы используете учётную запись "
+"организации, добавьте ваши <a href=\"https://www.crossref.org/documentation/"
+"member-setup/account-credentials/#00376\">общие имя пользователя и "
+"пароль</a></li><li>Если вы используете <a href=\"https://www.crossref.org/"
+"documentation/member-setup/account-credentials/#00368\">личную учётную "
+"запись</a>, введите свой адрес электронной почты и роль в поле «Имя "
+"пользователя». Имя пользователя должно будет выглядеть так: email@example."
+"com/роль</li><li>Если вы не знаете или у вас нет доступа к вашим учётным "
+"данным в Crossref, вы можете связаться с <a href=\"https://support.crossref."
+"org/\">поддержкой Crossref</a> для получения помощи. Без учетных данных вы "
+"по-прежнему сможете экспортировать метаданные в формат Crossref XML, но не "
+"сможете зарегистрировать ваши DOI в Crossref напрямую из OJS.</li></ul>"
+
+msgid "plugins.importexport.crossref.settings.form.username"
+msgstr "Имя пользователя"
+
+msgid "plugins.importexport.crossref.settings.form.testMode.description"
+msgstr ""
+"Использовать тестовый API Crossref (среда тестирования) для депонирования "
+"DOI. Пожалуйста, не забудьте убрать этот параметр для реальной работы."
+
+msgid "plugins.generic.crossref.description"
+msgstr "Выполняет депонирование и экспорт метаданных в Crossref"
+
+msgid "plugins.generic.crossref.registrationAgency.name"
+msgstr "Crossref"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName.description"
+msgstr ""
+"Название организации, регистрирующей DOI. Включается в набор депонируемых "
+"метаданных и используется для идентификации того, кто произвёл депонирование."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail.description"
+msgstr ""
+"Адрес электронной почты лица, ответственного за регистрацию контента в "
+"Crossref. Включается в набор депонируемых метаданных и используется при "
+"отправке письма с подтверждением депонирования."
+
+msgid "plugins.generic.crossref.successMessage"
+msgstr ""
+"Метаданные для этого объекта были депонированы в Crossref. Чтобы просмотреть "
+"детали, посмотрите материал в <a href=\"https://doi.crossref.org/servlet/"
+"submissionAdmin?sf=detail&submissionID={$submissionId}\">панели "
+"администрирования Crossref</a>."

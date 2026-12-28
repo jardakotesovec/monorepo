@@ -1,0 +1,7 @@
+{
+    "name": "unbootable",
+    "title": "Unbootable",
+    "version": "1.0.0",
+    "namespace": "Unbootable\\",
+    "provider": "UnbootablePlugin"
+}

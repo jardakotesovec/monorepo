@@ -1,0 +1,133 @@
+msgid ""
+msgstr ""
+"Language: mk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "УРН"
+
+msgid "plugins.pubIds.urn.description"
+msgstr ""
+"Овој приклучок овозможува доделување на Единствени имиња на ресурси на теми, "
+"статии и отисоци на труд во OJS."
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Ве молиме, изберете ги предметите на кои треба да се доделуваат URN."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Изберете ги објектите за објавување на кои ќе им бидат доделени униформни "
+"имиња на ресурси (URN):"
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Изданија"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Написи"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Отисоци на труд"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "Префикс на URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"Префиксот URN е поправка, никогаш не менувајќи дел од URN (на пр. „Урна: "
+"нбн: де: 0000-“)."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "Додаток на URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Користете ја шемата внесена подолу за да генерирате наставки URN. Користете %j за иницијали во списанието, %v за бројот на јачината на звукот,%i за бројот на изданието, %Y за годината, %a за ID на статијата OJS, %g за ID галеријата OJS, %p за бројот на страницата и %x за \"Прилагоден идентификатор\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "за изданија"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "за написи"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "за отисоци на труд"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Внесете ја шемата за наставки на URN за изданија."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Внесете ја шемата на наставки URN за статии."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Внесете ја шемата на наставки URN за отисоци на труд."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Користете стандардни обрасци."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr ""
+"%j.v%vi%i за прашања <br />%j.v%vi%i.%a за написи <br />%j.v%vi%i.%a.g%g за "
+"отисоци на труд."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Внесете индивидуална наставка на URN за секоја објавена ставка. .Е најдете "
+"дополнително поле за внесување URN на страницата со метаподатоци на секоја "
+"ставка."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Проверете го бројот"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Бројот за проверка автоматски ќе се пресмета и додаде на крајот, како "
+"последна цифра на URN."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "URL на резолутор"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(на пр. http://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Поставете ги УРН"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Ако ја смените конфигурацијата на URN,така што веќе се доделените URN нема "
+"да бидат засегнати. Откако ќе се зачува конфигурацијата на URN, користете го "
+"ова копче за да ги исчистите сите постојни URN, така што новите поставки ќе "
+"стапат на сила со постојните објекти."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Дали сте сигурни дека сакате да ги избришете сите постојни URN?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "URN не може да се додели бидејќи недостасува сопствената наставка."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Додадете број за проверка"
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr ""
+"Не можете да генерирате URN сè додека оваа публикација не биде доделена на "
+"издание."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr ""
+"Не можете да генерирате URN бидејќи на еден или повеќе делови на моделот URN "
+"недостасуваат податоци. Можеби ќе треба да ја доделите публикацијата на "
+"издание, да поставите ID на издавач или да внесете броеви на страницата."
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "URN мора да започне со {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Исчисти ги објектите на изданијата URN"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Дали сте сигурни дека сакате да ги избришете постојните URN објекти на изданијата?"
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "Моделот на префиксот URN мора да биде во форма \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;."

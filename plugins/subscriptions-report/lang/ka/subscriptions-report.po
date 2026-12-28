@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.subscriptions.displayName"
+msgstr "მოდული „ანგარიშგება გამოწერებზე“"
+
+msgid "plugins.reports.subscriptions.description"
+msgstr ""
+"აგენერირებს ანგარიშგებებს CSV ფორმატში, რომელიც შეიცავს გამოწერების სიას და "
+"ინფორმაციას მათ შესახებ."
+
+msgid "plugins.reports.subscriptions.institutionMailingAddress"
+msgstr "ორგანიზაციის საფოსტო მისამართი"
+
+msgid "plugins.reports.subscriptions.ipRanges"
+msgstr "IP-მისამართების დიაპაზონი"

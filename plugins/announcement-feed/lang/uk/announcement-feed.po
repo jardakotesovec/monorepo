@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Плагін каналу оголошень"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Показувати посилання на стрічки на всіх сторінках журналу."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr ""
+"Показувати покликання на стрічки лише на головній сторінці та сторінці "
+"оголошень."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Показувати посилання на стрічки лише на сторінці анонсів."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Цей плагін створює канали вебсиндикації RSS / Atom для оголошень журналів."

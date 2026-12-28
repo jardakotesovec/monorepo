@@ -1,0 +1,41 @@
+import {Meta} from '@storybook/addon-docs/blocks';
+
+<Meta title="Composables/useForm" />
+
+# useForm
+
+Builds a form and works with its values. `form` has the props of [Form](../?path=/docs/forms-form--docs).
+
+```js
+const {form, set, initEmptyForm, addPage, addGroup, addFieldText} = useForm();
+
+initEmptyForm('section', {action: useUrl('sections').apiUrl.value});
+addPage('default', {submitButton: {label: t('common.save')}});
+addGroup('default');
+addFieldText('title', {
+	label: t('common.title'),
+	isRequired: true,
+	isMultilingual: true,
+	value: section?.title ?? {},
+});
+```
+
+```html
+<PkpForm v-bind="form" @set="set" @success="onSaved" />
+```
+
+Most forms do not call it themselves. They are a function `build(form)`, which gets the functions of `useForm()`, for `useFormModal().openForm({id, title, build, onSaved})` or for `<BuiltForm id build />`. Then plugins can change the form by its id, see the guide about plugins.
+
+## Fields
+
+There is a function for each kind of field: `addFieldText`, `addFieldTextArea`, `addFieldRichTextArea`, `addFieldPreparedContent`, `addFieldDate`, `addFieldSelect`, `addFieldMultiSelect`, `addFieldOptions` (`'checkbox'` or `'radio'`), `addFieldCheckbox`, `addFieldControlledVocab`, `addFieldHtml`, `addFieldUpload` and `addFieldUploadImage`. `addField` takes any other `component`. See the entries of the fields for what they can do. Besides, every field has:
+
+- `groupId`: the group it stands in, else `default`
+- `showWhen`: `'other'` shows it only when the field `other` has a value, `['other', 'a']` when it has this value
+- `isInert`: its value is not sent
+
+The last argument places a field, `{positionBefore: 'title'}` or `{positionAfter: 'title'}`, or changes one that is there, `{override: true}`.
+
+## Values
+
+`getValue(name)`, `setValue(name, value)`, `setValues({name: value})` and `clearForm()`. The value of a field with suggestions is set with the chosen ones, `[{value, label}]`.

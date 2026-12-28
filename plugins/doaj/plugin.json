@@ -1,0 +1,13 @@
+{
+    "name": "doaj",
+    "title": "plugins.generic.doaj.displayName",
+    "description": "plugins.generic.doaj.description",
+    "version": "2.0.0",
+    "namespace": "Doaj\\",
+    "provider": "DoajPlugin",
+    "settingsName": "doajplugin",
+    "enabledByDefault": true,
+    "scripts": [
+        "dist/editorial.js"
+    ]
+}

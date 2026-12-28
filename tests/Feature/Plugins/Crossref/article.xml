@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doi_batch xmlns="http://www.crossref.org/schema/5.5.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1" xmlns:ai="http://www.crossref.org/AccessIndicators.xsd" xmlns:fr="http://www.crossref.org/fundref.xsd" xmlns:rel="http://www.crossref.org/relations.xsd" version="5.5.0" xsi:schemaLocation="http://www.crossref.org/schema/5.5.0 https://www.crossref.org/schemas/crossref5.5.0.xsd">
+  <head>
+    <doi_batch_id>#</doi_batch_id>
+    <timestamp>#</timestamp>
+    <depositor>
+      <depositor_name>Press</depositor_name>
+      <email_address>doi@example.org</email_address>
+    </depositor>
+    <registrant>Press &amp; Co</registrant>
+  </head>
+  <body>
+    <journal>
+      <journal_metadata>
+        <full_title>Physics Today</full_title>
+        <abbrev_title>Phys. T.</abbrev_title>
+        <issn media_type="electronic">2049-3630</issn>
+        <issn media_type="print">0378-5955</issn>
+      </journal_metadata>
+      <journal_issue>
+        <publication_date media_type="online">
+          <month>03</month>
+          <day>01</day>
+          <year>2025</year>
+        </publication_date>
+        <journal_volume>
+          <volume>3</volume>
+        </journal_volume>
+        <issue>2</issue>
+        <doi_data>
+          <doi>10.1234/issue</doi>
+          <resource>http://localhost/physics/issue/view/#</resource>
+        </doi_data>
+      </journal_issue>
+      <journal_article publication_type="full_text" language="en">
+        <titles>
+          <title>The Salt &amp; <i>Water</i></title>
+          <subtitle>A Study</subtitle>
+</titles>
+        <titles>
+          <title>Sel et eau</title>
+</titles>
+        <contributors>
+          <person_name sequence="first" language="en">
+            <given_name>Jane</given_name>
+            <surname>Doe</surname>
+            <role type="author" vocab="crossref"/>
+            <role type="software" vocab="credit"/>
+            <affiliations>
+              <institution>
+                <institution_name>Salt University</institution_name>
+              </institution>
+            </affiliations>
+            <ORCID authenticated="true">https://orcid.org/0000-0002-1825-0097</ORCID>
+            <alt-name>
+              <name language="fr">
+                <surname>Biche</surname>
+                <given_name>Jeanne</given_name>
+              </name>
+            </alt-name>
+          </person_name>
+          <person_name sequence="additional">
+            <surname>Plato</surname>
+          </person_name>
+          <organization sequence="additional">Sea Group</organization>
+        </contributors>
+        <jats:abstract xml:lang="en">
+          <jats:p>First.</jats:p>
+          <jats:p>Second <jats:bold>bold</jats:bold>.</jats:p>
+</jats:abstract>
+        <jats:abstract xml:lang="fr-CA">
+          <jats:p>Premier.</jats:p>
+</jats:abstract>
+        <publication_date media_type="online">
+          <month>03</month>
+          <day>04</day>
+          <year>2025</year>
+        </publication_date>
+        <pages>
+          <first_page>12</first_page>
+          <last_page>19</last_page>
+        </pages>
+        <publisher_item>
+          <item_number item_number_type="article_number">e7</item_number>
+        </publisher_item>
+        <fr:program name="fundref">
+          <fr:assertion name="fundgroup">
+            <fr:assertion name="funder_name">Science Fund</fr:assertion>
+            <fr:assertion name="award_number">A-1</fr:assertion>
+            <fr:assertion name="grant_doi">10.5555/grant<fr:assertion name="award_number">A-2</fr:assertion></fr:assertion>
+</fr:assertion>
+        </fr:program>
+        <ai:program name="AccessIndicators">
+          <ai:license_ref>https://creativecommons.org/licenses/by/4.0/</ai:license_ref>
+        </ai:program>
+        <rel:program>
+          <rel:related_item>
+            <rel:description>Salt data</rel:description>
+            <rel:inter_work_relation relationship-type="isSupplementedBy" identifier-type="doi">10.5555/data</rel:inter_work_relation>
+          </rel:related_item>
+        </rel:program>
+        <doi_data>
+          <doi>10.1234/article</doi>
+          <resource>http://localhost/physics/article/view/#</resource>
+          <collection property="crawler-based">
+            <item crawler="iParadigms">
+              <resource>http://localhost/physics/article/download/#/#</resource>
+            </item>
+          </collection>
+          <collection property="text-mining">
+            <item>
+              <resource mime_type="application/pdf">http://localhost/physics/article/download/#/#</resource>
+            </item>
+          </collection>
+        </doi_data>
+        <citation_list>
+          <citation key="#">
+            <issn>1941-5982</issn>
+            <journal_title>Philosophical Magazine</journal_title>
+            <author>Niels Bohr</author>
+            <volume>26</volume>
+            <first_page>1</first_page>
+            <cYear>1913</cYear>
+            <article_title>On atoms</article_title>
+            <unstructured_citation>Bohr, N. (1913). On atoms.</unstructured_citation>
+          </citation>
+          <citation key="#">
+            <doi>10.5555/radium</doi>
+            <unstructured_citation>Curie, M. https://doi.org/10.5555/radium</unstructured_citation>
+          </citation>
+        </citation_list>
+        <component_list>
+          <component parent_relation="isPartOf">
+            <titles>
+              <title>measurements.csv</title>
+            </titles>
+            <doi_data>
+              <doi>10.1234/data</doi>
+              <resource>http://localhost/physics/article/download/#/#</resource>
+            </doi_data>
+          </component>
+        </component_list>
+      </journal_article>
+    </journal>
+  </body>
+</doi_batch>

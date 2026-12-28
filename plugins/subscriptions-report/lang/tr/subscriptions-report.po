@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.subscriptions.displayName"
+msgstr "Abonelik Raporu"
+
+msgid "plugins.reports.subscriptions.description"
+msgstr ""
+"Bu eklenti CSV formatında abonelik ve abone bilgi listesini içeren bir rapor "
+"sağlar."
+
+msgid "plugins.reports.subscriptions.institutionMailingAddress"
+msgstr "Kurum Yazışma Adresi"
+
+msgid "plugins.reports.subscriptions.ipRanges"
+msgstr "IP Aralığı"

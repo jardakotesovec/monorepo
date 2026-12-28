@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Модуль «Лента объявлений»"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Показать ссылки на ленту на всех страницах журнала."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr ""
+"Показать ссылки на ленту только на домашней странице и на странице "
+"объявлений."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Показать ссылки на ленту только на странице объявлений."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Создает ленту в формате RSS/Atom для объявлений журнала."

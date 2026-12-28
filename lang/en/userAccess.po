@@ -1,0 +1,65 @@
+msgid "userAccess.tableHeader.startDate"
+msgstr "Start Date"
+
+msgid "userAccess.tableHeader.name"
+msgstr "Name"
+
+msgid "userAccess.search"
+msgstr "Enter a user's name, role (e.g Journal editor), or affiliation"
+
+msgid "userAccess.account"
+msgstr "Account"
+
+msgid "userAccess.actionsFor"
+msgstr "Actions for {$name}"
+
+msgid "userAccess.choosesPassword"
+msgstr "Send a link with which the user chooses a password."
+
+msgid "userAccess.copyOfEmail"
+msgstr "Copy"
+
+msgid "userAccess.disabled"
+msgstr "{$name} can no longer log in."
+
+msgid "userAccess.emailSent"
+msgstr "The email to {$name} was sent."
+
+msgid "userAccess.isDisabled"
+msgstr "Disabled"
+
+msgid "userAccess.merged"
+msgstr "The account {$oldUsername} was merged into {$newUsername}."
+
+msgid "userAccess.mergeInto"
+msgstr "Merge into {$name}"
+
+msgid "userAccess.orcidSecretIsSet"
+msgstr "A secret is saved. Leave this empty to keep it."
+
+msgid "userAccess.recommendOnly"
+msgstr "Editorial decisions"
+
+msgid "userAccess.roleInStage"
+msgstr "{$role} in the stage {$stage}"
+
+msgid "userAccess.noCurrentRole"
+msgstr "No current role"
+
+msgid "userAccess.roleBeginsLater"
+msgstr "not begun yet"
+
+msgid "userAccess.show"
+msgstr "Show"
+
+msgid "userAccess.show.everybody"
+msgstr "Everybody"
+
+msgid "userAccess.show.withRole"
+msgstr "People with a current role"
+
+msgid "userAccess.suggestUsername"
+msgstr "Suggest a username"
+
+msgid "userAccess.removeRole"
+msgstr "Remove the role {$name}"

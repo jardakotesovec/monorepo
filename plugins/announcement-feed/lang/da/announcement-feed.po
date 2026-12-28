@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Meddelelses-feed-plugin"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Vis feed-links på alle sider i tidsskriftet."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr "Vis kun feed-links på startside og meddelelsessiden."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Vis kun feed-links på meddelelsessiden."
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Dette plugin genererer RSS/Atom web syndication feeds i forbindelse med tidsskriftsmeddelelser."

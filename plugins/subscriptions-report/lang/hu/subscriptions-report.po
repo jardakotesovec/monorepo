@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.subscriptions.displayName"
+msgstr "Előfizetési riport"
+
+msgid "plugins.reports.subscriptions.description"
+msgstr ""
+"Ez a plugin CSV formátumba állít elő riportot, tartalmazva az előfizetéseket "
+"listázva és a vonatkozó információkat."
+
+msgid "plugins.reports.subscriptions.institutionMailingAddress"
+msgstr "Intézményi levelezési cím"
+
+msgid "plugins.reports.subscriptions.ipRanges"
+msgstr "IP tartományok"

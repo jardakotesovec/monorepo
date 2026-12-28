@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: mn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.subscriptions.displayName"
+msgstr "Захиалгын тайлан"
+
+msgid "plugins.reports.subscriptions.institutionMailingAddress"
+msgstr "Байгууллагын шуудангийн хаяг"
+
+msgid "plugins.reports.subscriptions.ipRanges"
+msgstr "Интернэтийн хаягны дугаарлалтууд"
+
+msgid "plugins.reports.subscriptions.description"
+msgstr ""
+"Энэ хэрэгсэл нь захиалгын жагсаалт болон тэдгээрийн мэдээллийг агуулсан CSV "
+"тайланг хэрэгжүүлдэг."

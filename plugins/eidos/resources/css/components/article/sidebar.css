@@ -1,0 +1,70 @@
+.article-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.article-sidebar-top {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.article-sidebar {
+
+  & .article-download-button {
+    @apply button-highlight;
+    width: 100%;
+  }
+
+  & .article-download-button-text {
+    font-size: 1.125rem;
+  }
+
+  & .galley-link {
+    font-weight: 500;
+    font-size: 1.125rem;
+  }
+}
+
+.article-sidebar-cite-button,
+.article-sidebar-share-button {
+  @apply button;
+  width: 100%;
+}
+
+.article-sidebar-share {
+
+  & > .dropdown-content {
+    --inner-padding: 0.75rem;
+  }
+}
+
+@media (min-width: 640px) {
+
+  .article-sidebar-top:has(.article-sidebar-cite-button):has(.article-sidebar-share) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    & .article-download,
+    & .article-download-button {
+      grid-column-start: 1;
+      grid-column-end: 3;
+    }
+
+    & .article-sidebar-share {
+      min-width: 0;
+    }
+
+    & .article-sidebar-cite-button-text,
+    & .article-sidebar-share-button-text {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    & .article-sidebar-share .dropdown-content {
+      min-width: 16rem;
+    }
+  }
+}

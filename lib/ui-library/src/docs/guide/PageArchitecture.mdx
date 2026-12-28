@@ -1,0 +1,33 @@
+import {Meta} from '@storybook/addon-docs/blocks';
+
+<Meta title="Guide/Page Architecture" />
+
+# Page Architecture
+
+Start from the [Example Page](?path=/docs/pages-example--docs). For a page with settings see `managers/CategoryManager`, and for the rules `docs/refactor/conventions.md`.
+
+## Folder structure
+
+All Page related files are located in the `lib/ui-library/src/pages` folder. Check out [ExamplePage](?path=/docs/pages-example--docs#folder-structure) for per-file breakdown.
+
+## State management
+
+For managing Page business logic we are leveraging [Pinia store](../?path=/docs/guide-pinia-store--docs). The main reason why we want to use Pinia stores instead of just managing state directly in the Page component, is that behind the scenes it's very extensible and plugin friendly. General UI components still contain interaction logic directly in the component.
+
+To understand how the Components should interact with the **Component Pinia Store**, which is our simple extension of the Pinia Store, check out the dedicated [page](../?path=/docs/guide-pinia-store--docs#component-pinia-store) for Pinia store.
+
+### Where to place business logic?
+
+- **Page**: Every Page will have its own [Component Pinia Store](?path=/docs/guide-pinia-store--docs#component-pinia-store), where most of the business logic is handled and for simpler Pages that should be good enough.
+- **Complex Modals**: If Pages contain Modal(s) that contain substantial functionality, which is reasonably well separable from the rest of the Page, then it's a good indication that the Modal should have its own Component Store. A good example is `AddReviewerModal.vue`.
+- **Self-Contained Component aka Managers**: Good candidates in general are Components that can be used in multiple places, and their logic can be well separated from the rest of the page. Existing examples: [FileManager](../?path=/story/managers-filemanager--default), [ReviewerManager](../?path=/docs/managers-reviewermanager--docs), [ParticipantManager](../?path=/story/managers-participantmanager--default), [GalleyManager](../?path=/story/managers-galleymanager--default).
+
+## Data of the page
+
+Pages get everything from the API. PHP gives only what is needed before the first request: who is signed in, the journal, its languages and what may be seen in the menu. It is in the `session` store.
+
+Forms are built in the browser with [useForm](../?path=/docs/composables-useform--docs). What somebody can do is in `can` of the API, never decided by a role.
+
+## Styling
+
+For styling use TailwindCSS. For more details check out [styling guide](../?path=/docs/guide-style-introduction--docs).

@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.datacite.settings.form.username"
+msgstr "Nom d'utilisateur (symbole)"
+
+msgid "plugins.importexport.datacite.settings.form.testUsername"
+msgstr "Vérifier le nom d'usager"
+
+msgid "plugins.importexport.datacite.settings.form.testPassword"
+msgstr "Vérifier le mot de passe"
+
+msgid "plugins.importexport.datacite.settings.form.testDOIPrefix"
+msgstr "Vérifier le préfixe DOI"
+
+msgid "plugins.generic.datacite.registrationAgency.name"
+msgstr "DataCite"
