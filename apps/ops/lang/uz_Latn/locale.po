@@ -1,0 +1,819 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uz_Latn\n"
+
+msgid "about.authorGuidelines"
+msgstr "Muallif ko'rsatmalar"
+
+msgid "about.contact"
+msgstr "Aloqa"
+
+msgid "about.copyrightNotice"
+msgstr "Mualliflik huquqi haqida bildirishnoma"
+
+msgid "about.editorialPolicies"
+msgstr "Tahririyat siyosati"
+
+msgid "about.focusAndScope"
+msgstr "Fokus va qamrov"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Kirish"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Yangi ariza bering"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Ro'yxatdan o'tish"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Yuborish uchun {$login} yoki {$register}."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} / {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "<a href=\"{$url}\"> {$name} </a> bo'limiga yangi yuboring."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "kutayotgan topshiriqlarni ko'rish"
+
+msgid "about.openAccessPolicy"
+msgstr "Ochiq kirish siyosati"
+
+msgid "about.privacyStatement"
+msgstr "Maxfiylik bayonoti"
+
+msgid "about.publicationFrequency"
+msgstr "Nashr chastotasi"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Arizalarni tayyorlash uchun nazorat ro'yxati"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Taqdim etish jarayonining bir qismi sifatida mualliflar o'z takliflarining quyidagi barcha bandlarga muvofiqligini tekshirishlari shart, va arizalar ushbu ko'rsatmalarga rioya qilmagan mualliflarga qaytarilishi mumkin."
+
+msgid "about.submissions"
+msgstr "Taqdimotlar"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Yo'lda faqat harflar, raqamlar va _ va - belgilar bo'lishi mumkin. U harf yoki raqam bilan boshlanishi va tugashi kerak."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Yo'l kerak."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Sarlavha kerak."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Ko‘rsatilgan tillar to‘liq amal qilmasligi mumkin."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4> DIQQAT! </h4>\n<p> Tizim konfiguratsiya faylini avtomatik ravishda qayta yozib bo'lmaydi. Konfiguratsiya o'zgarishlarini qo'llash uchun <tt> config.inc.php </tt> ni mos matn tahrirlovchisida ochish va uning tarkibini quyidagi matn maydonining mazmuni bilan almashtirish kerak. </p>"
+
+msgid "archive.archivesPageNumber"
+msgstr "Arxivlar - sahifa {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Abstrak"
+
+msgid "article.authors"
+msgstr "Mualliflar"
+
+msgid "article.details"
+msgstr "Tafsilotlar"
+
+msgid "article.metadata"
+msgstr "Metadata"
+
+msgid "article.subject"
+msgstr "Kalit so‘zlar"
+
+msgid "author.submit"
+msgstr "Yangi yuborish"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} elementlar"
+
+msgid "catalog.category.heading"
+msgstr "Barcha narsalar"
+
+msgid "common.homePageHeader.altText"
+msgstr "Bosh sahifa sarlavhasi"
+
+msgid "common.payment"
+msgstr "To'lov"
+
+msgid "common.payments"
+msgstr "To'lovlar"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Ma'lumotlar tahlili"
+
+msgid "default.genres.dataSet"
+msgstr "Ma'lumotlar to'plami"
+
+msgid "default.genres.researchInstrument"
+msgstr "Tadqiqot vositasi"
+
+msgid "default.genres.researchMaterials"
+msgstr "Tadqiqot materiallari"
+
+msgid "default.genres.researchResults"
+msgstr "Tadqiqot natijalari"
+
+msgid "default.genres.sourceTexts"
+msgstr "Manba matnlari"
+
+msgid "default.genres.transcripts"
+msgstr "Transkriptlar"
+
+msgid "default.groups.abbrev.editor"
+msgstr "JE"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "SubM"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Taqrizchi"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Obuna menejeri"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Taqrizchilar"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Obuna menejerlari"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "DOI {$pubId} ni bu {$pubObjectType} ga tayinlang"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI {$pubId} tayinlandi."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI tayinlanishi mumkin emas, chunki maxsus qo'shimchasi yo'q."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI {$pubId} tayinlanmaydi, chunki unda hal qilinmagan naqsh mavjud."
+
+msgid "doi.editor.assigned"
+msgstr "DOI bu {$pubObjectType} ga tayinlangan."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Siz ko'rib turgan narsa - DOIning oldindan ko'rilishi. DOI tayinlash uchun katakchani belgilang va shaklni saqlang."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Ochiq"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Haqiqatan ham mavjud DOIni o'chirmoqchimisiz?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI tayinlanishi mumkin emas, chunki maxsus qo'shimchasi yo'q."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Belgilang"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI {$prefix} bilan boshlanishi kerak."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "oshxona"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Berilgan DOI qo'shimchasi boshqa nashr qilingan element uchun allaqachon ishlatilgan. Iltimos, har bir element uchun o'ziga xos DOI qo'shimchasini kiriting."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI {$doiPrefix} bilan boshlanishi kerak."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI tayinlanishi mumkin emas, chunki unda hal qilinmagan naqsh mavjud."
+
+msgid "doi.editor.preview.objects"
+msgstr "Element"
+
+msgid "doi.editor.preview.publication"
+msgstr "Bu nashr uchun DOI {$doi} bo'ladi."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "DOI bu nashrga tayinlanmagan."
+
+msgid "doi.manager.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "DOIlarni qayta tayinlash"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Haqiqatan ham barcha mavjud DOIlarni o'chirmoqchimisiz?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Agar siz DOI konfiguratsiyasini o'zgartirsangiz, allaqachon tayinlangan DOIlarga ta'sir qilmaydi. DOI konfiguratsiyasi saqlanganidan so'ng, ushbu tugma yordamida barcha mavjud DOIlarni tozalash kerak, shunda yangi sozlamalar mavjud ob'ektlar bilan kuchga kiradi."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Iltimos, oshxona uchun DOI qo'shimchasini kiriting."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "oshxonalar uchun"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Iltimos, raqamli ob'ekt identifikatorlari (DOI) tayinlanadigan nashriyot ob'ektlarini tanlang:"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Muqova rasmi"
+
+msgid "editor.issues.pages"
+msgstr "Sahifalar"
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Har qanday yuborish bosqichiga allaqachon yuklangan har qanday faylni \"Tekshirish\" ro‘yxatiga quyidagi \"Qo‘shish\" katagiga belgi qo‘yib, \"Qidirish\" tugmachasini bosish orqali qo‘shish mumkin: mavjud bo‘lgan barcha fayllar ro‘yxatga olinadi va ularni qo‘shish uchun tanlash mumkin."
+
+msgid "editor.submissionArchive"
+msgstr "Arxiv"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "To'lov miqdori"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "To'lov summasining valyutasi, masalan, USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "To'lov turining nomi"
+
+msgid "emails.announcement.body"
+msgstr "<b> {$announcementTitle} </b> <br />\n<br/>\n{$announcementSummary} <br />\n<br/>\n<a href=\"{$announcementUrl}\"> to'liq e'lonni </a> o'qish uchun veb -saytimizga tashrif buyuring."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Galleylar tugadi"
+
+msgid "emails.layoutRequest.subject"
+msgstr "{$submissionId} taqdimoti {$contextAcronym} orqali ishlab chiqarishga tayyor"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Bizga {$siteTitle} veb -saytining parolini tiklash talabi yuborildi. <br />\n<br/>\nAgar siz bu talabni qilmagan bo'lsangiz, iltimos, bu elektron pochtani e'tiborsiz qoldiring va parolingiz o'zgarmaydi. Agar siz parolni qayta tiklamoqchi bo'lsangiz, pastdagi URL manzilini bosing. <br />\n<br/>\nParolni tiklash: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a> <br />\n<br/>\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Parolni tiklashni tasdiqlash"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Taqdim etishni tasdiqlash"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName} <br />\n<br/>\nSiz {$contextName} bilan hisob yaratdingiz, lekin uni ishlatishni boshlashdan oldin elektron pochta qayd yozuvingizni tasdiqlashingiz kerak. Buning uchun quyidagi havolaga o'ting: <br />\n<br/>\n<a href=\"{$activateUrl}\">{$activateUrl}</a> <br />\n<br/>\nRahmat, <br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Hisobingizni tasdiqlang"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nSiz {$siteTitle} bilan hisob yaratdingiz, lekin undan foydalanishni boshlashdan oldin elektron pochta qayd yozuvingizni tasdiqlashingiz kerak. Buning uchun quyidagi havolaga o'ting:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nThank you,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Hisobingizni tasdiqlang"
+
+msgid "grid.action.addGalley"
+msgstr "To‘plam qo‘shish"
+
+msgid "grid.action.approveProof"
+msgstr "Ushbu qoralamani oshxonaga kiritish uchun tasdiqlang."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Ushbu qoralama oshxonaga kiritish uchun ma'qullandi."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p> Bu oshxonani chop etishga ruxsat bering. </p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p> Bu oshxonaning roziligini olib tashlang. </p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Galleyni tasdiqlash"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Tasdiqlangan"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Tasdiqlash kutilmoqda"
+
+msgid "grid.genres.title.short"
+msgstr "Komponentlar"
+
+msgid "help.goToEditPage"
+msgstr "{$sectionTitle} -ni tahrirlash"
+
+msgid "help.searchReturnResults"
+msgstr "Qidiruv natijalariga qaytish"
+
+msgid "log.editor.archived"
+msgstr "{$submissionId} yuborilishi arxivlandi."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} {$submissionId} yuborish uchun muharrir etib tayinlandi."
+
+msgid "log.editor.restored"
+msgstr "{$submissionId} yuborilishi navbatga tiklandi."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} {$proofreaderName} -ni {$submissionId} -ni qayta o'qishga topshirdi."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} rejalashtirish uchun {$submissionId} yubordi."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} {$submissionId} yuborish uchun {$round} turini ko'rib chiqdi."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} {$submissionId} yuborish uchun {$round} turini rad etdi."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "{$reviewerName} tomonidan taqdim etilgan {$round} turini {$submissionId} ko'rib chiqish muddati {$reviewDueDate} qilib belgilandi."
+
+msgid "mailable.layoutComplete.name"
+msgstr "Galleylar tugadi"
+
+msgid "manager.language.forms"
+msgstr "Shakllar"
+
+msgid "manager.language.submissions"
+msgstr "Materiallarni yuborish"
+
+msgid "manager.language.ui"
+msgstr "Foydalanuvchi interfeysi"
+
+msgid "manager.people.allUsers"
+msgstr "Barcha ro'yxatdan o'tgan foydalanuvchilar"
+
+msgid "manager.people.confirmDisable"
+msgstr "Bu foydalanuvchi o‘chirib qo‘yilsinmi? Bu foydalanuvchining tizimga kirishiga to'sqinlik qiladi.\n\nSiz ixtiyoriy ravishda foydalanuvchiga o'z hisobini o'chirish sababini ko'rsatishingiz mumkin."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Mavjud foydalanuvchini ro'yxatdan o'tkazish"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Boshqa foydalanuvchi hisobiga qo'shilish uchun foydalanuvchini (yoki bir nechta) tanlang (masalan, kimdir ikkita foydalanuvchi hisobiga ega bo'lsa). Birinchi tanlangan hisob (lar) o'chiriladi va har qanday topshiriqlar, topshiriqlar va boshqalar ikkinchi hisobga tegishli bo'ladi."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Oldingi foydalanuvchilarning mualliflik huquqlari, tahrirlash topshiriqlari va boshqalarni tegishli qiladigan foydalanuvchini tanlang."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Tezislarni talab qilmang"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Haqiqatan ham bu bo'limni butunlay o'chirib tashlamoqchimisiz?"
+
+msgid "manager.sections.create"
+msgstr "Bo'lim yaratish"
+
+msgid "manager.sections.policy"
+msgstr "Bo'lim siyosati"
+
+msgid "manager.sections.wordCount"
+msgstr "So'zlar soni"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "Bu bo'lim uchun mavhum so'zlar sonini cheklash (cheklovsiz 0)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Tarkib"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Element haqida qo'shish"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Tekshirish ro'yxati elementini qo'shing"
+
+msgid "manager.setup.addItem"
+msgstr "Element qo'shish"
+
+msgid "manager.setup.addNavItem"
+msgstr "Element qo'shish"
+
+msgid "manager.setup.addSponsor"
+msgstr "Homiylik tashkilotini qo'shing"
+
+msgid "manager.setup.announcements"
+msgstr "E'lonlar"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Kirish"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "E'lonlar sahifasida paydo bo'lishni istagan ma'lumotlarni kiriting."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Qadam 5. Tashqi ko'rinishni sozlash"
+
+msgid "manager.setup.details"
+msgstr "Tafsilotlar"
+
+msgid "manager.setup.discipline"
+msgstr "Akademik intizom va kichik fanlar"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(Masalan, Tarix; Ta'lim; Sotsiologiya; Psixologiya; Madaniyatshunoslik; Huquq)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Tahririyat qarori"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Chiqish manzili"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Yetkazib berilmaydigan har qanday elektron pochta xabarlari, bu manzilga xato xabari keladi."
+
+msgid "manager.setup.emailSignature"
+msgstr "Imzo"
+
+msgid "manager.setup.emails"
+msgstr "Elektron pochta identifikatori"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "E'lonlarni yoqish"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Fokus va ko'lam"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Mualliflar o'z ishlarini indekslashlari uchun"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Asosiy elektron pochta manzili talab qilinadi."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Kontaktning asosiy nomi talab qilinadi."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Har bir topshiriq uchun ko'rib chiquvchilar soni talab qilinadi."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Qo'llab -quvvatlash elektron pochtasi talab qilinadi."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Qo'llab -quvvatlash nomi kerak."
+
+msgid "manager.setup.generalInformation"
+msgstr "Umumiy ma'lumot"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Qadam 1. Tafsilotlarni olish"
+
+msgid "manager.setup.guidelines"
+msgstr "Ko'rsatmalar"
+
+msgid "manager.setup.information"
+msgstr "Ma `lumot"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Mualliflar uchun"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Kutubxonachilar uchun"
+
+msgid "manager.setup.information.forReaders"
+msgstr "O'quvchilar uchun"
+
+msgid "manager.setup.institution"
+msgstr "Institut"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Har bir sahifadagi elementlar"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Keyingi elementlarni boshqa sahifada ko'rsatishdan oldin ro'yxatda ko'rsatiladigan elementlar sonini (masalan, topshirishlar, foydalanuvchilar yoki tahrirlash topshiriqlari) cheklang."
+
+msgid "manager.setup.labelName"
+msgstr "Yorliq nomi"
+
+msgid "manager.setup.lists"
+msgstr "Ro'yxatlar"
+
+msgid "manager.setup.look"
+msgstr "Tashqi ko'rinish"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Tahririyatning asosiy bosqichlarini boshqarish"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Boshqaruv va nashriyotni sozlash"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Hech qanday rasm fayli yuklanmagan."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Hech qanday uslublar jadvali yuklanmagan."
+
+msgid "manager.setup.note"
+msgstr "Eslatma"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Bosh sahifada ko'rsatish"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Bosh sahifada qancha e'lonlar ko'rsatiladi. Hech kim ko'rsatilmasligi uchun bo'sh qoldiring."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Sahifalarga havolalar"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Ro'yxatdagi keyingi sahifalarga ko'rsatiladigan havolalar sonini cheklang."
+
+msgid "manager.setup.onlineIssn"
+msgstr "Internetda ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Siyosatlar"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN -ni chop etish"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Tasdiqlash bo'yicha ko'rsatmalar"
+
+msgid "manager.setup.publisher"
+msgstr "Nashriyotchi"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Malumot havolasi"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Foydalanuvchilar ochiq kirish tarkibini ko'rish uchun ro'yxatdan o'tishlari va tizimga kirishlari kerak."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Ko'rib chiqish ko'rsatmalari"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Avtomatik elektron pochta eslatmalari"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Faylga kirishni cheklash"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Taqrizchilar hujjatni ko'rib chiqishga rozi bo'lmaguncha, ularga ruxsat berilmaydi."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Sharhlovchiga bir marta bosish"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Tekshiruvchilarga yuborilgan elektron pochta taklifiga xavfsiz havolani kiriting."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Qidiruv indekslari"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Google kabi qidiruv tizimlariga saytingizni topishga va ko'rsatishga yordam bering. Sizga <a href=\"{$sitemapUrl}\" target=\"_blank\"> sayt xaritasini </a> yuborish tavsiya etiladi."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Bo'limlar va bo'lim muharrirlari"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Har doim oshxona havolalarini ko'rsating va cheklangan kirishni bildiring."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Saytga kirish"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(Masalan, fotosintez; Qora tuynuklar; To'rt rangli xarita muammosi; Bayes nazariyasi)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Kalit so'zlar"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Mualliflar uchun qo'llanma sifatida kalit so'zlar yoki mavzularga misollar keltiring"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Arizalarni topshirish bo'yicha ko'rsatmalar"
+
+msgid "manager.setup.submissions.description"
+msgstr "Muallif ko'rsatmalari, mualliflik huquqi va indekslash (shu jumladan ro'yxatga olish)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(Masalan, tarixiy tergov; yarim tajriba; adabiy tahlil; so'rov/intervyu)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Turi (usuli/yondashuvi)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Bu sohaga tegishli tadqiqot turlari, usullari va yondashuvlariga misollar keltiring"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Sarlavha tasviri"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Sarlavha matni"
+
+msgid "manager.setup.userRegistration"
+msgstr "Foydalanuvchilarni ro'yxatga olish"
+
+msgid "navigation.infoForAuthors"
+msgstr "Mualliflar uchun"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Mualliflar uchun ma'lumot"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Kutubxonachilar uchun"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Kutubxonachilar uchun ma'lumot"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Tasdiqlash kutilmoqda."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Qatnashuvchilar ro'yxatidagi Belgilash havolasi yordamida foydalanuvchiga "
+"oshxona yaratish uchun tayinlang."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Galleylarni kutish."
+
+msgid "notification.type.editing"
+msgstr "Voqealarni tahrirlash"
+
+msgid "notification.type.public"
+msgstr "Ommaviy e'lonlar"
+
+msgid "notification.type.reviewing"
+msgstr "Voqealarni ko'rib chiqish"
+
+msgid "notification.type.site"
+msgstr "Sayt voqealari"
+
+msgid "notification.type.submissions"
+msgstr "Taqdimot tadbirlari"
+
+msgid "notification.type.userComment"
+msgstr "O'quvchi \"{$title}\" haqida fikr bildirdi"
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (faol emas)"
+
+msgid "publication.publicationDate"
+msgstr "Nashr qilingan sana"
+
+msgid "publication.publishedIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a> da nashr etilgan."
+
+msgid "publication.scheduledIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a>da nashr qilish rejalashtirilgan."
+
+msgid "reviewer.article.recommendation"
+msgstr "Tavsiya"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Ko'rib chiqish bosqichlari"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Jarayonni yakunlash uchun tavsiyanomani tanlang va sharhni yuboring. Tavsiya tanlashdan oldin siz sharh kiritishingiz yoki faylni yuklashingiz kerak."
+
+msgid "search.authorDetails"
+msgstr "Muallif tafsilotlari"
+
+msgid "search.results.orderBy"
+msgstr "Buyurtma natijalari bo'yicha"
+
+msgid "search.results.orderBy.author"
+msgstr "Muallif"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Mashhurlik (hamma vaqt)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Mashhurlik (o'tgan oy)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Aloqadorlik"
+
+msgid "search.results.orderDir.asc"
+msgstr "Ko'tarilish"
+
+msgid "search.results.orderDir.desc"
+msgstr "Kamaymoqda"
+
+msgid "section.abbreviation"
+msgstr "Qisqartma"
+
+msgid "section.any"
+msgstr "Har qanday bo'lim"
+
+msgid "section.section"
+msgstr "Bo'lim"
+
+msgid "section.title"
+msgstr "Bo'lim nomi"
+
+msgid "stats.publications.abstracts"
+msgstr "Tezislar"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Sana bo'yicha jami mavhum qarashlar"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Sana bo'yicha fayllarning umumiy ko'rinishi"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Muallif va muharrir uchun"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Muallif va muharrir uchun"
+
+msgid "submission.complete"
+msgstr "Tasdiqlangan"
+
+msgid "submission.copyediting"
+msgstr "Nusxa tahrirlash"
+
+msgid "submission.forTheEditors"
+msgstr "O'quvchilar uchun"
+
+msgid "submission.incomplete"
+msgstr "Tasdiqlashni kutmoqdaman"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "Masofadan joylashtirilgan kontentning URL manzili"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Bu oshxona alohida veb -saytida bo'ladi."
+
+msgid "submission.pageProofs"
+msgstr "Tekshirish"
+
+msgid "submission.queries.production"
+msgstr "Ishlab chiqarish muhokamalari"
+
+msgid "submission.round"
+msgstr "Round&nbsp;{$round} @"
+
+msgid "submission.sectionOptions"
+msgstr "Bo'lim variantlari"
+
+msgid "submission.status.scheduled"
+msgstr "Rejalashtirilgan"
+
+msgid "submission.submit.contributorRole"
+msgstr "Ishtirokchining roli"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Yangi material yuborishni boshlang"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Yangi material yuborish"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Maxfiylik bayonoti"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Taqdim etish ro'yxati"
+
+msgid "submission.submit.userGroup"
+msgstr "Mening rolimdan foydalanib yuboring ..."
+
+msgid "submissions.queuedReview"
+msgstr "Ko'rib chiqilmoqda"
+
+msgid "user.authorization.representationNotFound"
+msgstr "So‘ralgan oshxona topilmadi."
+
+msgid "user.profile.profileImage"
+msgstr "Profil tasviri"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Siz ushbu saytning maxfiylik bayonotiga rozilik bildirishingiz kerak."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Siz kiritgan parol yetarli emas."
+
+msgid "user.register.otherContextRoles"
+msgstr "Quyidagi rollarni talab qiling."
+
+msgid "user.register.privacyStatement"
+msgstr "Maxfiylik bayonoti"
+
+msgid "user.register.reviewerInterests"
+msgstr "Ko'rib chiqish qiziqishlarini aniqlang (muhim sohalar va tadqiqot usullari):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Ha, {$userGroup} rolini so'rang."
+
+msgid "section.sections"
+msgstr "Bo'limlar"
+
+msgid "archive.archives"
+msgstr "Arxivlar"

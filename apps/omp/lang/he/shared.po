@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "איש קשר"
+
+msgid "article.abstract"
+msgstr "תקציר"
+
+msgid "article.authors"
+msgstr "מחברים"
+
+msgid "article.details"
+msgstr "פרטים"
+
+msgid "article.metadata"
+msgstr "מטא נתונים"
+
+msgid "article.subject"
+msgstr "מילות מפתח"
+
+msgid "common.payment"
+msgstr "תשלום"
+
+msgid "editor.article.coverImage"
+msgstr "תמונת כריכה"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.submissions"
+msgstr "הגשות"
+
+msgid "publication.publicationDate"
+msgstr "תאריך פרסום"
+
+msgid "reviewer.article.recommendation"
+msgstr "המלצה"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "שלבי הסקירה"
+
+msgid "search.authorDetails"
+msgstr "פרטי המחבר"
+
+msgid "search.results.orderBy"
+msgstr "סדר תוצאות לפי"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "למחבר ולעורך"
+
+msgid "submission.copyediting"
+msgstr "עריכה לשונית"
+
+msgid "submission.logType.review"
+msgstr "סקירה"
+
+msgid "submission.preview"
+msgstr "תצוגה מקדימה"
+
+msgid "submissions.published"
+msgstr "פורסם"
+
+msgid "user.profile.profileImage"
+msgstr "תמונת פרופיל"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "עליך להסכים להצהרת הפרטיות של אתר זה."
+
+msgid "editor.issues.pages"
+msgstr "מספר עמודים"

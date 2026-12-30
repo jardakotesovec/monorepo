@@ -44,6 +44,13 @@ $activityLog->record($submission, SubmissionLogEvent::ReviewAccepted, $actor, [
 // AUDIT LOG (ids only, never secrets or values of settings)
 $audit->record(AuditEvent::RoleRemoved, ['targetUserId' => $user->id]);
 
+// STATISTICS OF USAGE
+event(ContentViewed::file($press, $publication, $format, $file)); // the application's own event, RecordUsage writes the log
+app(VisitLog::class)->add(new Visit($context, $type->value, $ids)); // what RecordUsage does, after the answer was sent
+// php artisan {ojs|omp|ops}:usage:process counts the logs. What is counted where, and the columns of COUNTER: UsageTables
+// Reports of COUNTER: CounterReports; other tables to download: contract Report
+// a change here: sh packages/core/tests/compare/run.sh {app} --usage gives the same log to 3.6
+
 // PEER REVIEW
 $round = $openReviewRound->handle($submission, $actor);
 $updateReviewRoundStatus->handle($round);                  // after anything that a round depends on
@@ -132,7 +139,7 @@ event(ContentViewed::galley($journal, $publication, $galley, $file));    // also
 
 // SEARCH
 UpdateSearchIndex::dispatch($submission->id);                            // after a change without an event
-$engine->search(new SearchQuery($journal, text: 'turtles'), $page, 25);  // ids of public articles
+$engine->search(new SearchQuery($context, text: 'turtles'), $page, 25);  // ids of public articles
 $finder->matching($query, $journal, $user, 'silva 12');                  // for staff; keeps authors from reviewers
 $finder->matchingTitle($query, $journal, 'moss');                        // for authors and reviewers
 SearchPhrase::words($phrase); SearchPhrase::containing($word);           // for a LIKE of its own
@@ -160,11 +167,11 @@ OrcidSettings::active($journal);
 ```
 
 **Tests that fail when something is forgotten**
-- `RouteAuthorizationTest`: a route without authorization.
+- `ChecksApplication`: a route without authorization, in every application.
 - `RouteIdsTest`: an id parameter without a pattern.
 - `SchemaCoverageTest`: a model without a factory, a foreign key without an index.
 - The test of `MergeUsers`: a new foreign key to `users` must be in `MOVED`, `MOVED_ONCE` or `DELETED`.
-- The test of `JournalSettingsGroup`: a new field of the journal must be in a group.
+- The test of `SettingsGroups`: a new field of the journal must be in a group.
 
 **Test helpers**
 - `userWithRole()`, `giveRole()`, `assign()`, `ActsAsSiteAdmin`, `ReadsAuditLog` (`collectAuditLog()`, `assertAudited()`),

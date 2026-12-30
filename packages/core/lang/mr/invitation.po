@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: mr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "सेव्ह करा आणि सुरू ठेवा"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "सेव्ह करा आणि सुरू ठेवा"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "सेव्ह करा आणि सुरू ठेवा"
+
+msgid "acceptInvitation.privacyStatement.btn"
+msgstr "गोपनीयता विधान"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "वापरकर्त्याचे तपशील"
+
+msgid "acceptInvitation.modal.button"
+msgstr "सगळ्या सादरीकरणांचे अवलोकन करा (View)"
+
+msgid "invitation.tableHeader.name"
+msgstr "नाव"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "मागे जा"
+
+msgid "acceptInvitation.privacyConsent"
+msgstr "व्यक्तीगत माहितीच्या वापरासाठी संमती (Privacy Consent)"

@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.crossref.settings.form.username"
+msgstr "Používateľské meno"
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmailRequired"
+msgstr "Vložte, prosím, e-mail vkladajúceho."
+
+msgid "plugins.importexport.crossref.settings.form.depositorNameRequired"
+msgstr "Vložte, prosím, meno vkladajúceho."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail"
+msgstr "Email vkladajúceho"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName"
+msgstr "Meno vkladajúceho"

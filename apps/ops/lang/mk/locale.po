@@ -1,0 +1,1675 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: mk\n"
+
+msgid "about.aboutContext"
+msgstr "За серверот"
+
+msgid "about.aboutSoftware"
+msgstr "За системите со отворен отпечаток"
+
+msgid "about.aboutThisPublishingSystem"
+msgstr "Повеќе информации за овој систем, Платформа и проток на работа од OPS / PKP."
+
+msgid "about.aboutThisPublishingSystem.altText"
+msgstr "Процес на скринирање и објавување на OPS"
+
+msgid "about.authorGuidelines"
+msgstr "Упатства за авторот"
+
+msgid "about.contact"
+msgstr "Контакт"
+
+msgid "about.copyrightNotice"
+msgstr "Известување за авторско право"
+
+msgid "about.editorialPolicies"
+msgstr "Уредничка полиса"
+
+msgid "about.focusAndScope"
+msgstr "Главен интерес и обем"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Најава"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Направете нов поднесок"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Регистрација"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} или {$register} да направите поднесок."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} или {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Направете нов поднесок во <a href=\"{$url}\">{$name}</a> секција."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "прегледајте ги вашите поднесоци во очекување"
+
+msgid "about.openAccessPolicy"
+msgstr "Полиса за отворен пристап"
+
+msgid "about.privacyStatement"
+msgstr "Изјава за приватност"
+
+msgid "about.publicationFrequency"
+msgstr "Фреквенција на објавување"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Список за проверка за подготвување на поднесок"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Како дел од процесот на доставување, од авторите се бара да ја проверат усогласеноста на поднесувањето со сите следни ставки, а поднесоците може да им бидат вратени на авторите кои не се придржуваат до овие упатства."
+
+msgid "about.submissions"
+msgstr "Поднесоци"
+
+msgid "admin.contexts.contextDescription"
+msgstr "Опис на серверот"
+
+msgid "admin.contexts.create"
+msgstr "Креирај Сервер"
+
+msgid "admin.contexts.enableContextInstructions"
+msgstr "Овозможете овој препринт сервер да се појавува јавно на страницата"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Патеката може да вклучи само букви, бројки и карактерите _ и -. Таа мора да почне и да заврши со буква или број."
+
+msgid "admin.contexts.form.pathExists"
+msgstr "Патеката што ја дадовте е веќе во употреба од друг сервер."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Потребна е патека."
+
+msgid "admin.contexts.form.primaryLocaleNotSupported"
+msgstr "Главниот локал мора да биде еден од поддржаните локали на серверот."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Потребен е наслов."
+
+msgid "admin.hostedContexts"
+msgstr "Хостирани сервери"
+
+msgid "admin.languages.confirmDisable"
+msgstr "Дали сте сигурни дека сакате да го оневозможите овој локал? Тоа може да влијае на хостираните сервери кои моментално го користат локалот."
+
+msgid "admin.languages.confirmUninstall"
+msgstr "Дали сте сигурни дека сакате да го деинсталирате овој локал? Тоа може да влијае врз хостираните сервери кои моментално го користат локалот."
+
+msgid "admin.languages.installNewLocalesInstructions"
+msgstr "Селектирајте ги било кои додатни локали за да инсталирате поддршка за во овој систем. Локалите мора да се инсталирани пред да бидат искористени за хостирање сервери. Погледнете ја ОПС документацијата за информации во врска со додавање поддршка за нови јазици."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Означените локализации може да не се комплетни."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>ЗАБЕЛЕЖИ!</h4>\n<p>Системот не може автоматски да го надсними фајлот за конфигурација. За да ги примените промените во конфигурацијата морате да го отворите <tt>config.inc.php</tt> во соодветен текс уредувач и да ја замените содржината со содржината во текстуалното поле дадено подолу.</p>"
+
+msgid "admin.settings.disableBulkEmailRoles.contextDisabled"
+msgstr "Опцијагта мноштво имејли has been disabled for this server. Enable this feature in <a href=\"{$siteSettingsUrl}\">Admin > Site Settings</a>."
+
+msgid "admin.settings.disableBulkEmailRoles.description"
+msgstr "Менаџерот на серверот will be unable to send bulk emails to any of the roles selected below. Use this setting to limit abuse of the email notification feature. For example, it may be safer to disable bulk emails to readers, authors, or other large user groups that have not consented to receive such emails.<br><br>The bulk email feature can be disabled completely for this server in <a href=\"{$siteSettingsUrl}\">Admin > Site Settings</a>."
+
+msgid "admin.settings.enableBulkEmails.description"
+msgstr "Избери хостирани сервери that should be allowed to send bulk emails. When this feature is enabled, a server manager will be able to send an email to all users registered with their server.<br><br>Misuse of this feature to send unsolicited email may violate anti-spam laws in some jurisdictions and may result in your server's emails being blocked as spam. Seek technical advice before enabling this feature and consider consulting with server managers to ensure it is used appropriately.<br><br>Further restrictions on this feature can be enabled for each server by visiting its settings wizard in the list of <a href=\"{$hostedContextsUrl}\">Hosted Servers</a>."
+
+msgid "admin.settings.redirect"
+msgstr "Серверско пренасочување"
+
+msgid "admin.settings.redirectInstructions"
+msgstr "Барања до главниот сајт ќе бидат пренасочени до овој сервер. Ова може да е корисно доколку сајтот хостира само еден сервер, на пример."
+
+msgid "admin.settings.statistics.geo.description"
+msgstr "Изберете го типот на статистика за географска употреба кој може да се собере од серверите на оваа страница. Подетална географска статистика може значително да ја зголеми големината на базата на податоци и во некои ретки случаи може да ја нарушат анонимноста на вашите посетители. Секој сервер може да го конфигурира ова подесување различно, но серверот никогаш не може да собере подетална евиденција од она што е конфигурирано тука. На пример, ако страницата подржува само држава или регион, серверот може да избере држава или регион или само држава. Серверот нема да може да следи држава, регион или град."
+
+msgid "admin.settings.statistics.institutions.description"
+msgstr "Овозможете институционална статистика ако сакате серверите на оваа страница да можат да ја собираат статистиката на користење од институцијата. Серверите ќе треба да ја додадат институцијата и нејзините IP домени со цел да ја користат оваа можност. Овозможувањето на институционалната статистика може да ја зголеми значително вашата база на податоци."
+
+msgid "admin.settings.statistics.sushi.public.description"
+msgstr "Дали да се направат или не SUSHI API локациите јавно достапни за сите сервери на оваа страница. Ако ги овозможите јавни API локациите, секој сервер може го да прескокнува ова подесување и да ги направи нивните статистики приватни. Меѓутоа, ако ги оневозможите јавни API локациите, серверите нема да можат да го направат нивниот API јавен."
+
+msgid "admin.settings.statistics.sushiPlatform.isSiteSushiPlatform"
+msgstr "Користете ја страницата како платформа за сите сервери."
+
+msgid "admin.siteManagement.description"
+msgstr "Додадете, уредете или отстранете услуга за предпечатење од оваа страница и управувајте со поставките на страницата."
+
+msgid "admin.systemConfiguration"
+msgstr "ОПС Конфигурација"
+
+msgid "api.emailTemplates.403.notAllowedChangeContext"
+msgstr "Немате дозвола да го преместите овој образец за е-пошта на друг сервер."
+
+msgid "api.emails.403.disabled"
+msgstr "Можноста за имејл нотификација не е овозможена на овој сервер."
+
+msgid "api.publications.403.submissionsDidNotMatch"
+msgstr "Верзијата што ја побаравте не е дел од овој поднесок."
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Оваа секција повеќе не прима поднесоци."
+
+msgid "api.submissions.403.cantChangeContext"
+msgstr "Не можете да го промените серверот на поднесокот."
+
+msgid "archive.archives"
+msgstr "Архиви"
+
+msgid "archive.archivesPageNumber"
+msgstr "Архива - Страница {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Апстракт"
+
+msgid "article.authors"
+msgstr "Автори"
+
+msgid "article.details"
+msgstr "Детали"
+
+msgid "article.metadata"
+msgstr "Метаподатоци"
+
+msgid "article.subject"
+msgstr "Клучни зборови"
+
+msgid "author.submit"
+msgstr "Нов поднесок"
+
+msgid "author.submit.notAccepting"
+msgstr "Овој сервер не прифаќа поднесоци во овој момент."
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} елементи"
+
+msgid "catalog.category.heading"
+msgstr "Сите елементи"
+
+msgid "catalog.sortBy"
+msgstr "Редослед на препринтови"
+
+msgid "catalog.sortBy.categoryDescription"
+msgstr "Одберете го редоследот на препринтови во оваа категорија."
+
+msgid "common.homePageHeader.altText"
+msgstr "Заглавје на главна страна"
+
+msgid "common.payment"
+msgstr "Наплата"
+
+msgid "common.payments"
+msgstr "Наплати"
+
+msgid "common.publication"
+msgstr "Предпечаток"
+
+msgid "common.publications"
+msgstr "Отпечатоци"
+
+msgid "common.software"
+msgstr "Отвори системи за печатење"
+
+msgid "context.context"
+msgstr "Сервер"
+
+msgid "context.contexts"
+msgstr "Сервери"
+
+msgid "context.current"
+msgstr "Тековен сервер:"
+
+msgid "context.select"
+msgstr "Префрлете се на друг сервер:"
+
+msgid "default.contextSettings.authorGuidelines"
+msgstr "<p>Ги покануваме сите научници да поднесат труд за објава на овој сервер. Сите трудови ќе бидат прегледани за да се утврди дали ги задоволуваат целите и опсегот на овој сервер. Соодветните трудови ќе бидат објавени и авторот ќе биде известен.</p><p>Пред да го поднесат трудот, авторите се задолжени да обезбедат дозвола за споделување на сите материјали вклучени во трудот, како слики, документи и збирки на податоци. Сите автори на трудот мора да дадат изјава за согласност да бидат идентификувани како автори на трудот. Доколку е потребно, истражувањето треба да биде одобрено од соодветна етичка комисија во согласност со законските барања на земјата во која е изработено.</p><p> Кога ќе утврдите дека вашиот труд ги задоволува овие стандарди, ве молиме да ја проследите листата подолу за подготовка на вашиот поднесок.</p>"
+
+msgid "default.contextSettings.checklist"
+msgstr "<p>Сите поднесоци мора да ги задоволуваат следните побарувања.</p><ul><li>Овој поднесок ги задоволува побарувањата опишани во <a href=\"{$submissionGuidelinesUrl}\">Насоки за авторите</a>.</li><li>Овој поднесок не е претходно објавен.</li><li>Направена е проверка на сите референци за исправност и потполност.</li><li>Сите табели и слики се нумерирани и означени.</li><li>Набавена е дозвола за објава на сите слики, збирки на податоци и останати обезбедени материјали за овој труд.</li></ul>"
+
+msgid "default.contextSettings.forAuthors"
+msgstr "Заинтересирани сте за доставување до овој сервер? Препорачуваме да ја прегледате страницата <a href=\"{$indexUrl}/{$contextPath}/about\"> За </a> за политиките, како и <a href=\"{$indexUrl}/{$contextPath}/about/submissions#authorGuidelines\"> Упатства за автори </a> Авторите треба да<a href=\"{$indexUrl}/{$contextPath}/user/register\"> Регистрирај се </a> пред да поднесат или, ако веќе се регистрирани, можат едноставно д <a href=\"{$indexUrl}/index/login\"> Најавете се </a> и започнете го процесот."
+
+msgid "default.contextSettings.forLibrarians"
+msgstr "Ние ги охрабруваме библиотекарите за истражување да го наведат овој сервер меѓу поседите на нивната библиотека. Исто така, може да вреди да се напомене дека системот со отворен извор на овој сервер е погоден за библиотеки да бидат домаќини за да ги користат нивните членови на факултет (видете <a href=\"http://pkp.sfu.ca\"> Проект за јавно знаење </a>)."
+
+msgid "default.contextSettings.forReaders"
+msgstr "Ние ги охрабруваме читателите да се регистрираат за услугата за објавување известувања за овој сервер. Користете ја врската <a href=\"{$indexUrl}/{$contextPath}/user/register\"> Регистрирај се </a> на врвот на почетната страница. Оваа листа исто така му овозможува на серверот да бара одредено ниво на поддршка или читаност. Погледнете ја <a href=\"{$indexUrl}/{$contextPath}/about/submissions#privacyStatement\"> Изјавата за приватност </a>, што ги уверува читателите дека нивното име и адреса на е-пошта нема да се користат за други цели."
+
+msgid "default.contextSettings.openAccessPolicy"
+msgstr "Овој сервер обезбедува непосреден отворен пристап до неговата содржина врз принципот дека ставањето на истражување слободно достапно за јавноста поддржува поголема глобална размена на знаење."
+
+msgid "default.contextSettings.privacyStatement"
+msgstr "<p> Имињата и адресите за е-пошта внесени на оваа веб-страница на серверот ќе се користат исклучиво за наведените цели на овој сервер и нема да бидат достапни за која било друга цел или за која било друга страна. </p>"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Анализа на податоци"
+
+msgid "default.genres.dataSet"
+msgstr "Сет на податоци"
+
+msgid "default.genres.preprint"
+msgstr "Текст за печатење"
+
+msgid "default.genres.researchInstrument"
+msgstr "Инструмент за истражување"
+
+msgid "default.genres.researchMaterials"
+msgstr "Материјали за истражување"
+
+msgid "default.genres.researchResults"
+msgstr "Резултати од истражувањето"
+
+msgid "default.genres.sourceTexts"
+msgstr "Изворни текстови"
+
+msgid "default.genres.transcripts"
+msgstr "Записници"
+
+msgid "default.groups.abbrev.editor"
+msgstr "ЈЕ"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "Р"
+
+msgid "default.groups.abbrev.manager"
+msgstr "ПСМ"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "МОД"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "СубМ"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Рецензент"
+
+msgid "default.groups.name.manager"
+msgstr "Менаџер на пред-отпечаток на сервер"
+
+msgid "default.groups.name.sectionEditor"
+msgstr "Модератор"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Менџер за претплата"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Рецензенти"
+
+msgid "default.groups.plural.manager"
+msgstr "Менаџери на пред-отпечаток на сервер"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "Модератори"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Менаџери за претплата"
+
+msgid "default.submission.step.beforeYouBegin"
+msgstr "<p>Ви благодариме што го поднесовте вашиот труд во {$contextName}. Ќе ви биде побарано да прикачите датотеки, означите ко-автори, и да обезбедите различни информации како наслов и апстракт.</p><p>Ве молиме прочитајте го нашето <a href=\"{$submissionGuidelinesUrl}\" target=\"_blank\">Упатство за поднесување</a> доколку не сте го направиле тоа досега. Кога ќе ги пополнувате формуларите, ве молиме обезбедете повеќе детали како читателите би можеле полесно да го најдат вашиот труд.</p><p>Откако ќе започнете, можете да го зачувате вашиот поднесок и да се навратите на истиот подоцна. Ќе можете да ги прегледате и корегирате сите информации пред да го поднесете.</p>"
+
+msgid "default.submission.step.contributors"
+msgstr "<p>Додадете детали за сите соработници на овој поднесок. На сите додадени соработници ќе им биде испратена емаил потврда за поднесокот.</p><p> Доколку не можеме да контактираме некој од соработниците преку емаил бидејќи мора да останат анонимни или немаат емаил профил, ве молиме не ставајте лажен емаил. Можерте да додадете информации за овој соработник во порака до модераторите во еден од понатамошните чекори на процесот на поднесување.</p>"
+
+msgid "default.submission.step.forTheEditors"
+msgstr "<p>Ве молиме доставете ги следните информации за да им помогнете на читателите да го пронајдат вашиот труд.</p><p>Кога ќе ги внесувате метаподатоците како клучните зборчиња, ве молиме поднесте елементи кои сметате дека најмногу ќе им помогнат на читателите да пронајдат истражување како вашето.</p>"
+
+msgid "default.submission.step.review"
+msgstr "<p>Прегледајте ги информациите кои ги поднесовте пред да го завршите вашето поднесување. Можете да ги промените сите елементи прикажани тука со клик на копчето за уредување на врвот на секоја секција.</p>"
+
+msgid "default.submission.step.uploadFiles"
+msgstr "<p>Прикачете го трудот кој сакате да го споделите. Покрај содржината, можете да прикачите и збирки на податоци кои ќе им помогнат на истражувачите да го разберат и евалуираат вашиот труд.</p>"
+
+msgid "doi.displayName"
+msgstr "ДОИ"
+
+msgid "doi.editor.assignDoi"
+msgstr "Доделете го ДОИ {$pubId} на овој {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI {$pubId} е доделен. За да го уредите DOI, посетете ја <a href=\"{$doiManagementLink}\">DOI Страница за Управување</a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI не може да се додели бидејќи недостасува прилагодената наставка."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "ДОИ {$pubId} не може да се додели бидејќи содржи нерешена шема."
+
+msgid "doi.editor.assigned"
+msgstr "ДОИ е доделен на овој {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Она што го гледате е преглед на DOI. Изберете го полето за избор и зачувајте го образецот за да го доделите DOI."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Исчисти"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Дали сте сигурни дека сакате да го избришете постојниот ДОИ?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI не може да се додели бидејќи недостасува прилагодената наставка."
+
+msgid "doi.editor.doi"
+msgstr "ДОИ"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Додели"
+
+msgid "doi.editor.doi.description"
+msgstr "ДОИ мора да започне со {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "отисок на труд"
+
+msgid "doi.editor.doiObjectTypeSubmission"
+msgstr "предпечаток"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Дадената наставка ДОИ веќе се користи за друга објавена ставка. Внесете уникатен додаток ДОИ за секоја ставка."
+
+msgid "doi.editor.missingParts"
+msgstr "Не можете да генерирате DOI бидејќи на еден или повеќе делови од моделот DOI недостасуваат податоци."
+
+msgid "doi.editor.missingPrefix"
+msgstr "ДОИ мора да започне со {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "ДОИ не може да се додели затоа што содржи нерешена шема."
+
+msgid "doi.editor.preview.objects"
+msgstr "Предмет"
+
+msgid "doi.editor.preview.publication"
+msgstr "ДОИ за оваа публикација ќе биде {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "ДОИ не е доделен на оваа публикација."
+
+msgid "doi.manager.displayName"
+msgstr "ДОИ"
+
+msgid "doi.manager.settings.description"
+msgstr "Конфигурирајте го приклучокот DOI за да може да управувате и да користите DOI во OPS:"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "По достигнувањето на фазата на обработка"
+
+msgid "doi.manager.settings.doiObjectsRequired"
+msgstr "Ве молиме, изберете ги предметите на кои треба да се доделат ДОИ. Најмногу препринт сервери доделуваат ДОИ на препринтите, но можеби вие сакате да доделите ДОИ и на пробните отисоци."
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Поставете повторно ДОИ"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Дали сте сигурни дека сакате да ги избришете сите постојни ДОИ?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Ако ја промените конфигурацијата DOI, ДОИ што веќе се доделени нема да бидат засегнати. Откако ќе се зачува конфигурацијата DOI, користете го ова копче за да ги исчистите сите постојни DOI, така што новите поставки ќе стапат на сила со постојните објекти."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Внесете ја шемата за наставки на ДОИ за отисоци на труд."
+
+msgid "doi.manager.settings.doiSuffixPattern"
+msgstr "Внесете приспособена шема на суфикс за секој тип на публикација. Шемата за приспособена наставка може да ги користи следните симболи за да генерира суфикс:<br><br> <code>%j.%a</code> Трудови<br> <code>%j.%a.g%g</code> Печатарски табаци<br><br> Пазете се дека приспособените обрасци на суфикси често доведуваат до проблеми со генерирање и депонирање на DOI. Кога користите приспособена шема на суфикс, внимателно тестирајте дали уредниците можат да генерираат DOI и да ги депонираат во агенција за регистрација како Crossref. "
+
+msgid "doi.manager.settings.doiSuffixPattern.example"
+msgstr "На пример, %j.%a може да создаде ДОИ како што е 10.1234/server_initials.12345"
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "за отисоците на труд"
+
+msgid "doi.manager.settings.doiSuffixPattern.submissions"
+msgstr "за отпечатоци"
+
+msgid "doi.manager.settings.doiVersioning.description"
+msgstr ""
+"Да се додели нова DOI на секоја верзија на публикацијата? Повеќето сервери "
+"за трудови ќе сакаат да ја користат стандардната опција (да) за да се "
+"осигураат дека на верзиите пред издавање се правилно доделени DOI."
+
+msgid "doi.manager.settings.doiVersioning.no"
+msgstr "Не, сите верзии за трудови треба да имаат ист DOI."
+
+msgid "doi.manager.settings.doiVersioning.yes"
+msgstr "Да, доделете единствена DOI на секоја верзија за трудови."
+
+msgid "doi.manager.settings.enableRepresentationDoi"
+msgstr "Отисоци на труд"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Изберете ги објектите за објавување на кои ќе им бидат доделени идентификатори на дигитални објекти (ДОИ):"
+
+msgid "doi.manager.settings.galleysWithDescription"
+msgstr "Отисоци на трудови, како објавен PDF"
+
+msgid "doi.manager.submissionDois"
+msgstr "DOI на трудот"
+
+msgid "doi.readerDisplayName"
+msgstr "ДОИ"
+
+msgid "doi.submission.incorrectContext"
+msgstr "Не може да се создаде DOI за следниов поднесок: {$pubObjectTitle}. Не постои во постоечката содржина на серверот."
+
+msgid "editor.article.coverImage"
+msgstr "Насловна слика"
+
+msgid "editor.issues.pages"
+msgstr "Страни"
+
+msgid "editor.publicIdentificationExistsForTheSameType"
+msgstr "Јавниот идентификатор „{$publicIdentifier}“ веќе постои за друг објект од ист тип. Ве молиме, изберете уникатни идентификатори за објекти од ист тип во вашиот сервер."
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "Поднесокот, {$title}, е одбиен и испратен во архивата. Сите известувања се испратени, освен оние што сте избрале да ги прескокнете."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Кои било датотеки што веќе се прикачени во која било фаза на поднесување може да се додадат во списокот за лекторирање со означување на изборното поле „Вклучи“ подолу и кликнување на „Пребарај“: сите достапни датотеки ќе бидат наведени и може да бидат избрани за вклучување."
+
+msgid "editor.submission.schedulePublication"
+msgstr "Објавете го препечатениот отпис"
+
+msgid "editor.submissionArchive"
+msgstr "Архива за поднесоци"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Доделено на модератор"
+
+msgid "emailTemplate.variable.context.contactEmail"
+msgstr "И-меил адресата на главното лице за контакт на серверот"
+
+msgid "emailTemplate.variable.context.contactName"
+msgstr "Името на гланото лице за контакт на серверот"
+
+msgid "emailTemplate.variable.context.contextName"
+msgstr "Името на серверот"
+
+msgid "emailTemplate.variable.context.contextSignature"
+msgstr "Потпис за емаил на серверот за автоматизирани пораки"
+
+msgid "emailTemplate.variable.context.contextUrl"
+msgstr "УРЛ адреста на главната њеб-страница на серверот"
+
+msgid "emailTemplate.variable.context.mailingAddress"
+msgstr "Поштенската адреса на серверот"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Износ за плаќање"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Вид на уплатен износ, како УСД"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Име на видот плаќање"
+
+msgid "emailTemplate.variable.site.siteTitle"
+msgstr "Името на њеб-страницата кога е хостиран повеќе од еден сервер"
+
+msgid "emailTemplate.variable.statisticsReportNotify.publicationStatsLink"
+msgstr "Линк до страницата за статистика за трудот"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nПосетете ја нашата веб-страница за да го прочитате <a href=\"{$announcementUrl}\">целосното известување</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.editorAssign.body"
+msgstr "<p>Драг{$recipientName},</p><p>Следниов препринт ви е доделен Вам да го проследите низ процесот на проверка во вашата улога како модератор.</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$authors}</p><p><b>Абстракт</b></p>{$submissionAbstract}<p>Ве молиме логирајте се во <a href=\"{$submissionUrl}\">погледнете го препринтот</a>. Користете го Одделот за дискусии за да го контактирате авторот доколку имате било какви прашања.Ве молиме објавете го препринтот кога ќе сметате дека ги исполнува сите барања.</p><p>Ви благодариме однапред.</p><p>Топли поздрави,</p>{$contextSignature}"
+
+msgid "emails.editorAssign.subject"
+msgstr "Доделени сте како модератор на поднесување до {$contextName}"
+
+msgid "emails.editorDecisionRevertInitialDecline.body"
+msgstr "<p>Драг {$recipientName},</p>\n<p>Одлуката да се одбие Вашиот поднесок, {$submissionTitle}, е поништена. \nМодераторот ќе го разгледа вашиот поднесок пред да одлучи дали да го одбие\n или објави поднесокот.</p>\n<p>Понекогаш, одлуката да се одбие поднесокот ќе биде забележана случајно во\n нашиот систем и мора да биде поништена. Се извинуваме за било каква забуна.</p>\n<p>Ќе Ве контактираме ако има потреба од било каква натамошна помош.</p>\n<p>Ако имате било какви прашања, Ве молиме контактирајте ме од Вашиот <a href=\"{$authorSubmissionUrl}\">работна табла за поднесоци</a>.</p>\n<p>Топли поздрави,</p>\n<p>{$signature}</p>\n"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Печатарските табаци се завршени"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Поднесокот {$submissionId} е подготвен за обработка на {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Добивме барање за ресетирање на вашата лозинка за {$siteTitle} веб-страницата.<br />\n<br />\nДоколку вие не го направивте ова барање, ве молиме да го игнорирате овој и-меил и вашата лозинка ќе остане непроменета. Доколку сакате да ја ресетирате вашата лозинка, притиснете на URL-адресата подолу.<br />\n<br />\nРесетирај ја мојата лозинка: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Потврда за ресетирање на лозинката"
+
+msgid "emails.postedAck.body"
+msgstr "{$recipientName}: <br />\n<br />\nВашиот препечаток, &quot;{$submissionTitle}&quot; е објавен на Интернет на {$contextName}. <br />\n<br />\nURL на препечатокот: <a href=\"{$submissionUrl}\">{$submissionUrl}</a><br />\n<br />\nДоколку имате било какви прашања, Ве молам да ме контактирате.<br />\n<br />\n{$contextSignature}"
+
+msgid "emails.postedAck.subject"
+msgstr "Објавено признание од предпечаток"
+
+msgid "emails.postedNewVersionAck.body"
+msgstr "<p>Драг {$recipientName},</p><p>Ви благодариме за објавувањето на нова верзија на Вашиот препринт во {$contextName}.Новата верзија сега е<a href=\"{$submissionPublishedUrl}\">достапна</a>.</p><p>Ако имате било какви прашања, Ве молиме контактирајте не.</p>{$contextSignature}"
+
+msgid "emails.postedNewVersionAck.subject"
+msgstr "Потврда за објавување нова верзија"
+
+msgid "emails.statisticsReportNotification.body"
+msgstr "\n{$recipientName}, <br />\n<br />\nВашиот здравствен извештај за отпечатоци за {$month}, {$year} е достапен сега. Вашите клучни статистички податоци за овој месец се подолу.<br />\n<ul>\n\t<li>Нови поднесоци овој месец: {$newSubmissions}</li>\n\t<li>Одбиени поднесоци овој месец: {$declinedSubmissions}</li>\n\t<li>Прифатени поднесоци овој месец: {$acceptedSubmissions}</li>\n\t<li>Вкупно поднесоци на системот: {$totalSubmissions}</li>\n</ul>\nНајавете се на серверот со отпечатоци за да ги прегледате подеталните <a href=\"{$editorialStatsLink}\">трендови</a> и <a href=\"{$publicationStatsLink}\">објавените статистички податоци за отпечатоците</a>. Прикачена е целосна копија на трендовите за овој месец.<br />\n<br />\nСрдечен поздрав,<br />\n{$contextSignature}"
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "Активност на серверот на отпечатоци за {$month}, {$year}"
+
+msgid "emails.submissionAck.body"
+msgstr "<p>Драг {$recipientName},</p><p>Ви благодариме за Вашиот поднесок во{$contextName}.Го добивме Вашиот препринт,{$submissionTitle}, и модераторот ќе го погледне наскоро. Откако модераторот ќе го прегледа Вашиот поднесок, ќе го објави вашиот препринт или ќе Ве контактира.</p><p>Можете да го видите Вашиот поднесок и да го следите неговиот напредок преку уредувачкиот процес на следнава локација:</p><p>Поднесок URL: <a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a></p><p>Ако сте одлогирани,можете повторно да се логирате со Вашето корисничко име{$recipientUsername}.</p><p>Ако имате било какви прашања, Ве молиме контактирајте не преку Вашиот <a href=\"{$authorSubmissionUrl}\">работна табла за поднесоци</a>.</p><p>Ви благодариме за имајќи ја во предвид {$contextName} како место за Вашата работа.</p>{$contextSignature}"
+
+msgid "emails.submissionAckCanPost.body"
+msgstr "<p>Драг {$recipientName},</p><p>Ви благодариме за Вашиот поднесок во {$contextName}. Ова е автоматска порака со која Ве информираме дека го добивме Вашиот препринт {$submissionTitle}. Како доверлив автор, не се потребни мерки на претпазливост, Ве покануваме да <a href=\"{$authorSubmissionUrl}\">го објавите Вашиот препринт</a>штом ќе бидете подготвени. </p><p>Ако се одлогиравте, можете повторно да се логирате со Вашето корисничко име{$recipientUsername}.</p><p>Ви благодариме имајќи го во предвид {$contextName} како место за Вашата работа.</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.body"
+msgstr "<p>Драг {$recipientName},</p><p>Вие сте назначени како ко-автор на препринтот поднесен во {$contextName}. Поднесувачот,{$submitterName}, ги обезбеди следниве податоци:</p><p>{$submissionTitle}<br>{$authorsWithAffiliation}</p><p>Ако било кој од овие податоци се неточни, или не би сакале да бидат во овој препринт, Ве молиме контактирајте ме.</p><p>Ви благодариме што го имате во предвид овој сервер како место за Вашата работа.</p><p>Топли поздрави,</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Благодарност за поднесување"
+
+msgid "emails.userRegister.body"
+msgstr "{$recipientName} <br />\n<br />\nСега сте регистрирани како корисник со {$contextName}. Ние ги вклучивме вашето корисничко име и лозинка во оваа е-пошта, кои се потребни за целата работа со овој сервер преку неговата веб-страница. Во кој било момент, можете да побарате да бидете отстранети од списокот на корисници на серверот, контактирајќи ме. <br />\n<br />\nКорисничко име: {$recipientUsername} <br />\nЛозинка: {$password} <br />\n<br />\nВи благодариме, <br />\n{$signature}"
+
+msgid "emails.userRegister.subject"
+msgstr "Регистрација на сервер"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nСоздадовте профил на {$contextName}, но пред да можете да започнете со користење, морате да ја потврдите вашата емаил адреса. За да го направите ова, едноставно следете го линкот подолу:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nВи благодарам,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Потвредете го вашиот профил"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nСоздадовте корисничка сметка на {$siteTitle}, но пред да почнете да ја користите, треба да ја потврдите вашата сметка за е-пошта. За да го направите ова, едноставно следете го линкот подолу:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nВи благодариме,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Потврдете ја вашата корисничка сметка"
+
+msgid "grid.action.addGalley"
+msgstr "Додај отисок"
+
+msgid "grid.action.approveProof"
+msgstr "Одобрете ја пробната копија за да биде поставена за приказ."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Ова пробна копија е одобрена за да биде ставена за приказ."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p> Одобрете го овој отисок на труд за објавување. </p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p> Отстранете го одобрувањето на овој отисок на труд. </p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Одобрување на отисок на труд"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Одобрено"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Чека одобрување"
+
+msgid "grid.genres.title"
+msgstr "Компоненти на отпечатоци"
+
+msgid "grid.genres.title.short"
+msgstr "Компоненти"
+
+msgid "help.goToEditPage"
+msgstr "Уредете {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Врати се на резултатите од пребарувањето"
+
+msgid "index.latestPreprints"
+msgstr "Најнови предпечати"
+
+msgid "installer.additionalLocalesInstructions"
+msgstr "Изберете други дополнителни јазици за да бидат подржани во овој систем. Овие јазици ќе бидат достапни за употреба од серверите поставени на овој сајт. Дополнителни јазици исто така можат да бидат инсталирани во било кое време од страна на администрацијата на страната."
+
+msgid "log.editor.archived"
+msgstr "Поднесувањето {$submissionId} е архивирано."
+
+msgid "log.editor.decision"
+msgstr "Одлука на модераторот ({$decision}) за препринт{$submissionId} беше снимена од {$editorName}."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} е доделен како уредник на поднесувањето {$submissionId}."
+
+msgid "log.editor.recommendation"
+msgstr "Препорака на модераторот ({$decision}) за препринт {$submissionId} беше снимена од {$editorName}."
+
+msgid "log.editor.restored"
+msgstr "Поднесувањето {$submissionId} е вратено во редот."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} го додели {$proofreaderName} за лекторирање на поднесувањето {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} достави {$submissionId} за закажување."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} го прифати целосниот преглед на {$round} прегледот за доставување {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} го одби целосниот преглед на {$round} преглед за доставување {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "Датумот на достасување за кружниот преглед на {$round} прегледот на поднесувањето {$submissionId} од {$reviewerName} е поставен на {$reviewDueDate}."
+
+msgid "mailable.decision.accept.notifyAuthor.description"
+msgstr "Овој емаил го известува авторот дека неговиот труд е прифатен за објавување."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.description"
+msgstr "Овој емаил го известува авторот дека неговиот труд е одбиен и нема да биде објавен."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Подесокот е одбиен"
+
+msgid "mailable.editorAssigned.description"
+msgstr "Овој емаил се испраќа до модератор кога автоматски ќе се доделат на поднесок."
+
+msgid "mailable.editorAssigned.name"
+msgstr "Доделен модератор (Автоматски)"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Завршени Печатарски Табаци"
+
+msgid "mailable.postedAck.description"
+msgstr "Кога е овозможена оваа е-пошта автоматски се испраќа до авторот кога отпечатокот е објавен онлајн на серверот."
+
+msgid "mailable.postedAck.name"
+msgstr "Објавено признание"
+
+msgid "mailable.postedNewVersionAck.description"
+msgstr "Овој емаил се испраќа до авторот кога ќе биде објавена нова верзија на неговиот труд."
+
+msgid "mailable.postedNewVersionAck.name"
+msgstr "Објавена нова верзија"
+
+msgid "mailable.publicationVersionNotify.description"
+msgstr "Овој емаил автоматски ги известува доделените модератори кога ќе се креира нова верзија на трудот."
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Креирана е Нова Верзија"
+
+msgid "mailable.statisticsReportNotify.description"
+msgstr "Овој емаил автоматски се испраќа месечно до модераторите и менаџерите на серверите за да им се обезбеди преглед на системот."
+
+msgid "mailable.submissionAck.description"
+msgstr "Овој емаил автоматски се испраќа до авторот кога ќе поднесе поднесок и модераторот мора да го одобри."
+
+msgid "mailable.submissionAck.name"
+msgstr "Потврда за поднесување (Во очекување на модерирање)"
+
+msgid "mailable.submissionAckCanPost.description"
+msgstr "Овој емаил автоматски се испраќа до авторот кога ќе поднесе труд и не е потребна модерација. Авторот може веднаш да го објави својот труд."
+
+msgid "mailable.submissionAckCanPost.name"
+msgstr "Потврда за поднесување (не е потребна модерација)"
+
+msgid "mailable.validateEmailContext.description"
+msgstr "Овој емаил автоматски се испраќа до нов корисник кога ќе се регистрира на серверот кога поставките бараат да се потврди емаил адресата."
+
+msgid "mailable.validateEmailContext.name"
+msgstr "Потврдете емаил (регистрација на серверот)"
+
+msgid "manager.distribution.publishingMode"
+msgstr "Режим на објавување"
+
+msgid "manager.distribution.publishingMode.none"
+msgstr ""
+"OPS нема да се користи за објавување на содржината на серверот на Интернет."
+
+msgid "manager.distribution.publishingMode.openAccess"
+msgstr "Серверот ќе обезбеди отворен пристап до неговата содржина."
+
+msgid "manager.institutions.noContext"
+msgstr "Не можеше да се најде списанието на оваа институција."
+
+msgid "manager.language.confirmDefaultSettingsOverwrite"
+msgstr "Ова ќе ги замени сите поставки за серверот специфични за локацијата што ги имавте за оваа локација"
+
+msgid "manager.language.forms"
+msgstr "Формулари"
+
+msgid "manager.language.submissions"
+msgstr "Поднесоци"
+
+msgid "manager.language.ui"
+msgstr "УИ"
+
+msgid "manager.manageEmails.description"
+msgstr "Уредете ги пораките испратени во емаил од ова списание."
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Овој линк ќе биде прикажан само доколку ги имате пополнето информациите за контак во Поставки > Контакт."
+
+msgid "manager.payment.options.enablePayments"
+msgstr ""
+"Плаќањата ќе бидат овозможени за овој сервер. Имајте предвид дека од "
+"корисниците ќе се бара да се логираат за да вршат плаќања."
+
+msgid "manager.people.allUsers"
+msgstr "Сите запишани корисници"
+
+msgid "manager.people.confirmDisable"
+msgstr "Оневозможи го овој корисник? Ова ќе го спречи корисникот да се најави во системот.\n\nПо избор можете да го известите корисникот за причината за оневозможување на нивната сметка."
+
+msgid "manager.people.confirmRemove"
+msgstr "Да се отстрани овој корисник од овој сервер? Ова дејство ќе го отпише корисникот од сите улоги во овој сервер."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Запишете постоечки корисник"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Изберете корисник (или неколку) за да се споите во друга корисничка сметка (на пример, кога некој има две кориснички сметки). Прво избраните сметки ќе бидат избришани и сите поднесоци, задачи и сл. Ќе се припишат на втората сметка."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Изберете корисник на кого ќе му се припишат авторските права на претходните корисници, задачите за уредување итн."
+
+msgid "manager.people.noAdministrativeRights"
+msgstr "За жал, немате административни права над овој корисник. Ова може да биде затоа што: <ul> <li> Корисникот е администратор на веб-страница </li> <li> Корисникот е активен во серверите со кои не управувате </li> </ul> Оваа задача мора да ја извршува веб-страница администратор."
+
+msgid "manager.publication.library"
+msgstr "Серверска библиотека со отпечатоци"
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Не бара апстракти"
+
+msgid "manager.sections.alertDelete"
+msgstr "Пред да се избрише овој дел, мора да преместите отпечатоци објавени во него во друг дел."
+
+msgid "manager.sections.confirmDelete"
+msgstr "Дали сте сигурни дека сакате трајно да го избришете овој дел?"
+
+msgid "manager.sections.create"
+msgstr "Креирај дел"
+
+msgid "manager.sections.editorRestriction"
+msgstr "Предметите можат да ги достават само менаџерите и модераторите."
+
+msgid "manager.sections.policy"
+msgstr "Политика на дел"
+
+msgid "manager.sections.wordCount"
+msgstr "Број на зборови"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr ""
+"Ограничете го апстрактниот број на зборови за овој дел (0 без ограничување)"
+
+msgid "manager.setup"
+msgstr "Поставки на серверот"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Содржина"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Додај за ставка"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Додадете списокот за проверка на ставки"
+
+msgid "manager.setup.addItem"
+msgstr "Додади ставка"
+
+msgid "manager.setup.addNavItem"
+msgstr "Додади ставка"
+
+msgid "manager.setup.addSponsor"
+msgstr "Додадете организација за спонзорирање"
+
+msgid "manager.setup.announcements"
+msgstr "Најави"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Вовед"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Внесете какви било информации што сакате да се појават на вашата страница за соопштенија."
+
+msgid "manager.setup.contextAbout"
+msgstr "За серверот"
+
+msgid "manager.setup.contextAbout.description"
+msgstr "Вклучете какви било информации за вашиот сервер што може да бидат од интерес за читателите или авторите. Ова може да вклучува ваша политика за отворен пристап, фокус и обем на серверот, политики за умереност и проверка, известување за авторски права, обелоденување на спонзорството, историја на серверот и изјава за приватност."
+
+msgid "manager.setup.contextInitials"
+msgstr "Иницијали на серверот"
+
+msgid "manager.setup.contextSummary"
+msgstr "Резиме на сервер"
+
+msgid "manager.setup.contextSummary.description"
+msgstr "Понуди краток опис на вашиот сервер за да овозможиш увид во содржина и намера."
+
+msgid "manager.setup.contextThumbnail"
+msgstr "Сликичка за сервер"
+
+msgid "manager.setup.contextThumbnail.description"
+msgstr ""
+"Мало лого или претстава на серверот што може да се користи во списоците на "
+"сервери."
+
+msgid "manager.setup.contextTitle"
+msgstr "Наслов на серверот"
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Чекор 5. Прилагодување на изгледот"
+
+msgid "manager.setup.details"
+msgstr "Детали"
+
+msgid "manager.setup.disableSubmissions.description"
+msgstr "Спречете ги корисниците да испраќаат нови отпечатоци до серверот. Пријавите може да бидат оневозможени за одделни делови на серверот на страницата за поставки за<a href=\"{$url}\">server sections</a>."
+
+msgid "manager.setup.disableSubmissions.notAccepting"
+msgstr "Овој сервер не прифаќа поднесоци во овој момент. Посетете ги поставките за работниот тек за да дозволите поднесување."
+
+msgid "manager.setup.disableUserRegistration"
+msgstr "Менаџерот за сервер ќе ги регистрира сите кориснички сметки."
+
+msgid "manager.setup.discipline"
+msgstr "Академска дисциплина и поддисциплини"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(На пр., Историја; Образование; Социологија; Психологија; Културни студии; Право)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Одлука на уредник"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Адреса за отскокнување"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Било кои е-пораки што не може да се достават, ќе резултираат со порака за грешка на оваа адреса."
+
+msgid "manager.setup.emailBounceAddress.disabled"
+msgstr "За да испратите пораки што не може да се достават до адреса за отскокнување, администраторот на страницата мора да ја овозможи опцијата <code>allow_envelope_sender</code> во датотеката за конфигурација на страницата. Може да биде потребна конфигурација на серверот, како што е наведено во документацијата на OPS."
+
+msgid "manager.setup.emailSignature"
+msgstr "Потпис"
+
+msgid "manager.setup.emailSignature.description"
+msgstr "Испратените е-пошти што препринт серверот ги испраќа ќе го додадат следниов потпис на крајот."
+
+msgid "manager.setup.emails"
+msgstr "Идентификација на е-пошта"
+
+msgid "manager.setup.enableAnnouncements.description"
+msgstr "Објавите може да бидат објавени за да ги информираат читателите за новостите и настаните на серверот. Објавените соопштенија ќе се појават на страницата Огласи."
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Овозможете соопштенија"
+
+msgid "manager.setup.enableDois.description"
+msgstr "Дозволете идентификатори на дигитални објекти (DOI) да се доделуваат на дела објавени на овој сервер."
+
+msgid "manager.setup.enableEnrollmentMasthead.description"
+msgstr "Ако сакате, може автоматски да се генерира насловната лента врз основа на пријавувањата на корисниците, вклучувајќи ги датумите на почеток и крај. Види и Поставки > Сервер > Насловна лента."
+
+msgid "manager.setup.enableUserRegistration"
+msgstr "Посетителите можат да регистрираат корисничка сметка со серверот."
+
+msgid "manager.setup.focusAndScope"
+msgstr "Фокус и обем"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "За авторите да го индексираат своето дело"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Потребна е основна е-пошта за контакт."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Потребно е примарно име на контакт."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Потребен е број на прегледувачи по поднесување."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Потребна е е-пошта за поддршка."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Задолжително е името на поддршката."
+
+msgid "manager.setup.generalInformation"
+msgstr "Генерални информации"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Чекор 1. Да се симнат деталите"
+
+msgid "manager.setup.guidelines"
+msgstr "Упатства"
+
+msgid "manager.setup.identity"
+msgstr "Идентитет на сервер за печатење"
+
+msgid "manager.setup.information"
+msgstr "Информации"
+
+msgid "manager.setup.information.description"
+msgstr "Кратки описи на серверот за библиотекари и потенцијални автори и читатели. Овие се достапни во страничната лента на страницата кога е додаден блокот со информации."
+
+msgid "manager.setup.information.forAuthors"
+msgstr "За автори"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "За библиотекари"
+
+msgid "manager.setup.information.forReaders"
+msgstr "За читатели"
+
+msgid "manager.setup.institution"
+msgstr "Институција"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Предмети по страница"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Ограничете го бројот на ставки (на пример, поднесоци, корисници или задачи за уредување) за да ги прикажете во списокот пред да ги прикажете следните ставки на друга страница."
+
+msgid "manager.setup.journalAbbreviation"
+msgstr "Кратенка на серверот"
+
+msgid "manager.setup.labelName"
+msgstr "Име на етикета"
+
+msgid "manager.setup.lists"
+msgstr "Листи"
+
+msgid "manager.setup.look"
+msgstr "Погледот"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Управување со основните уреднички чекори"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Поставување за управување и објавување"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Не е подигната датотека со слика."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Не е поставено лист за стилови."
+
+msgid "manager.setup.note"
+msgstr "Забелешка"
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.description"
+msgstr "Испратете копија на е-поштата за потврда на поднесокот до главното лице за контакт на овој сервер со отисоци."
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.disabled.description"
+msgstr "Нема назначено главно лице за контакт на овој сервер со отисоци. Можете да внесете главно лице за контакт во <a href=\"{$url}\">поставките на серверот со отисоци</a>"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Прикажи на почетната страница"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Колку објави треба да се прикажат на почетната страница. Оставете го ова празно за да не се прикажува ниту една."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Врски со страници"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Ограничете го бројот на врски што треба да се прикажат на следните страници во списокот."
+
+msgid "manager.setup.onlineIssn"
+msgstr "Онлајн ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Политики"
+
+msgid "manager.setup.printIssn"
+msgstr "Печати ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Инструкции за докажување"
+
+msgid "manager.setup.publisher"
+msgstr "Издавач"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Референтна врска"
+
+msgid "manager.setup.resetPermissions"
+msgstr "Ресетирај дозволи за отпечатоци"
+
+msgid "manager.setup.resetPermissions.confirm"
+msgstr "Дали сте сигурни дека сакате да ги ресетирате податоците за дозволите за сите отпечатоци? Оваа одлука не може да се поништи."
+
+msgid "manager.setup.resetPermissions.description"
+msgstr "Отстранете ја изјавата за авторски права и информации за лиценца за секој објавен отпечаток, враќајќи ги на тековните стандардни поставки на серверот. Ова трајно ќе ги отстрани сите претходни информации за авторските права и лиценцирање прикачени на отпечатоците. Во некои случаи, можеби легално нема да ви биде дозволено да ја ре-лиценцирате работата што е објавена под различна лиценца. Ве молиме бидете внимателни кога ја користите оваа алатка и консултирајте се со правни експерти доколку не сте сигурни кои права ги поседувате над отпечатоците објавени на вашиот сервер."
+
+msgid "manager.setup.resetPermissions.success"
+msgstr "Дозволите на отпечатоците беа успешно ресетирани."
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Корисниците мора да бидат регистрирани и да се најават за да ја видат содржината со отворен пристап."
+
+msgid "manager.setup.restrictSiteAccess"
+msgstr "Корисниците мора да бидат регистрирани и да се најават за да ја видат страницата на серверот."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Упатства за преглед"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Потсетници за автоматски е-пошта"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Ограничете го пристапот до датотеката"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Рецензентите нема да добијат пристап до датотеката за поднесување се додека не се согласат да ја разгледаат."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Пристап со прегледник со еден клик"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Вклучете безбедна врска во поканата за е-пошта до рецензентите."
+
+msgid "manager.setup.searchDescription.description"
+msgstr "Обезбедете краток опис (50-300 карактери) на серверот што пребарувачите можат да ги прикажат кога го наведуваат серверот во резултатите од пребарувањето."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Индексирање на пребарувањето"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Помогнете им на пребарувачите како Google да ја откријат и прикажат вашата страница. Ве охрабруваме да го доставите вашиот <a href=\"{$sitemapUrl}\" target=\"_blank\">sitemap</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Секции и уредници на оддели"
+
+msgid "manager.setup.selectCountry"
+msgstr "Изберете ја земјата во која се наоѓа серверот, или земјата на поштенската адреса на серверот или издавачката куќа."
+
+msgid "manager.setup.serverAbbreviation"
+msgstr "Кратенка на серверот"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Секогаш покажувајте врски од отисокот на труд и наведете ограничен пристап."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Пристап до страницата"
+
+msgid "manager.setup.siteAccess.viewContent"
+msgstr "Погледнете ја содржината за печатење"
+
+msgid "manager.setup.sponsoringOrganization"
+msgstr "Спонзорска организација"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(На пр., Фотосинтеза; Црни дупки; Проблем со четири бои на мапи; Баезијанска теорија)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Клучни зборови"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Обезбедете примери на клучни зборови или теми како водич за авторите"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Упатства за поднесување"
+
+msgid "manager.setup.submissions.description"
+msgstr "Упатства за автор, авторски права и индексирање (вклучително и регистрација)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(На пр., Историско истражување; квази-експериментално; литературна анализа; истражување / интервју)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Тип (метод / пристап)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Обезбедете примери за релевантни типови, методи и пристапи на истражување за оваа област"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Насловна слика"
+
+msgid "manager.setup.useStyleSheet"
+msgstr "Лист со стил на сервер"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Наслов текст"
+
+msgid "manager.setup.userRegistration"
+msgstr "Регистрација на корисник"
+
+msgid "manager.setup.workflow.forTheEditorsHelp.description"
+msgstr "Следното им се прикажува на авторите за време на чекорот За читатели, кога од нив се бара да дадат метаподатоци како клучни зборови, информации за лиценцирање и други податоци за да помогнат во контролата и контекстот."
+
+msgid "navigation.infoForAuthors"
+msgstr "За автори"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Информации за автори"
+
+msgid "navigation.infoForLibrarians"
+msgstr "За библиотекари"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Информации за библиотекари"
+
+msgid "navigation.skip.about"
+msgstr "Прескокнете до за серверот"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Чека одобрување."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Чекајќи Отисоци."
+
+msgid "notification.type.editing"
+msgstr "Уредување на настани"
+
+msgid "notification.type.editorAssignmentTask"
+msgstr "Нов препринт е поднесен за кого треба да се назначи модератор."
+
+msgid "notification.type.public"
+msgstr "Јавни соопштенија"
+
+msgid "notification.type.reviewing"
+msgstr "Преглед на настани"
+
+msgid "notification.type.site"
+msgstr "Настани на страницата"
+
+msgid "notification.type.submissionSubmitted"
+msgstr "Нов препринт, \"{$title}\", е поднесен."
+
+msgid "notification.type.submissions"
+msgstr "Поднесување настани"
+
+msgid "notification.type.userComment"
+msgstr "Читател направи коментар на „{$title}“"
+
+msgid "preprint.entry"
+msgstr "Внес на печатење"
+
+msgid "publication.copyrightYearBasis.issueDescription"
+msgstr "Авторската година ќе се постави автоматски кога ова ќе биде објавено."
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr "Годината на авторските права ќе биде поставена автоматски врз основа на датумот на објавување."
+
+msgid "publication.datePublished"
+msgstr "Датум на поднесување"
+
+msgid "publication.editDisabled"
+msgstr "Оваа верзија е објавена и не може да се уредува."
+
+msgid "publication.editorEditWarning"
+msgstr "Предупредување: Оваа верзија е објавена. Неговото уредување може да влијае на објавената содржина."
+
+msgid "publication.event.published"
+msgstr "Поднесокот е објавен."
+
+msgid "publication.event.scheduled"
+msgstr "Поднесокот е закажан за објавување."
+
+msgid "publication.event.unpublished"
+msgstr "Поднесокот е откажан."
+
+msgid "publication.event.versionPublished"
+msgstr "Објавена е нова верзија."
+
+msgid "publication.event.versionScheduled"
+msgstr "Закажана е нова верзија за објавување."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Оваа верзија е откажана и повеќе не е јавно достапна."
+
+msgid "publication.galley.downloads"
+msgstr "Преземања: {$downloads}"
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (неактивно)"
+
+msgid "publication.invalidSubmission"
+msgstr "Поднесокот за овој предпечат не може да се најде."
+
+msgid "publication.publish"
+msgstr "Објава"
+
+msgid "publication.publish.confirmation"
+msgstr "Сите барања се исполнети. Дали сте сигурни дека сакате да го објавите ова?"
+
+msgid "publication.publish.requirements"
+msgstr "Следниве барања мора да бидат исполнети пред ова да биде објавено."
+
+msgid "publication.publishedIn"
+msgstr "Објавено во <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.relation.description"
+msgstr "Ве молиме назначете ако овој препринт е објавен или поднесен за објавување на друго место."
+
+msgid "publication.relation.label"
+msgstr "Состојба на сооднос"
+
+msgid "publication.relation.none"
+msgstr "Отпечатокот не е доставен за објавување."
+
+msgid "publication.relation.published"
+msgstr "Предпечатокот е објавен во списание како предпечаток."
+
+msgid "publication.relation.vorDoi"
+msgstr "ДОИ на објавениот предпечаток"
+
+msgid "publication.required.declined"
+msgstr "Одбиениот поднесок не може да се објави."
+
+msgid "publication.scheduledIn"
+msgstr "Планирано за објавување во <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.status.published"
+msgstr "Објавено"
+
+msgid "publication.status.unscheduled"
+msgstr "Необјавено"
+
+msgid "publication.unpublish"
+msgstr "Откажи"
+
+msgid "publication.unpublish.confirm"
+msgstr "Дали сте сигурни дека не сакате ова да биде објавено?"
+
+msgid "publication.unschedule.confirm"
+msgstr "Дали сте сигурни дека не сакате ова да биде закажано за објавување?"
+
+msgid "publication.version.details"
+msgstr "Детали за верзијата {$version}"
+
+msgid "reviewer.article.recommendation"
+msgstr "Препорака"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Прегледај чекори"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Изберете препорака и поднесете ја рецензијата за да го завршите процесот. Морате да внесете рецензија или да прикачите датотека пред да изберете препорака."
+
+msgid "search.authorDetails"
+msgstr "Детали за авторот"
+
+msgid "search.cli.rebuildIndex.indexing"
+msgstr "Индексирање \"{$serverName}\""
+
+msgid "search.results.orderBy"
+msgstr "Подреди ги резултатите според"
+
+msgid "search.results.orderBy.article"
+msgstr "Наслов на отпечаток"
+
+msgid "search.results.orderBy.author"
+msgstr "Автор"
+
+msgid "search.results.orderBy.date"
+msgstr "Датум на објавување"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Популарност (цело време)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Популарност (изминатиот месец)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Релевантност"
+
+msgid "search.results.orderDir.asc"
+msgstr "Растечки редослед"
+
+msgid "search.results.orderDir.desc"
+msgstr "Опаѓачки редослед"
+
+msgid "search.searchFor"
+msgstr "Пребарувајте претпечатоци за"
+
+msgid "section.abbreviation"
+msgstr "Кратенка"
+
+msgid "section.any"
+msgstr "Било кој оддел"
+
+msgid "section.description"
+msgstr "Архива на дел Опис"
+
+msgid "section.pathDescription"
+msgstr "Патека за URL на дел. Користете цртички (-) наместо празни места."
+
+msgid "section.emptySection"
+msgstr "Сè уште не е објавено ништо во овој дел."
+
+msgid "section.section"
+msgstr "Секција"
+
+msgid "section.title"
+msgstr "Наслов на секција"
+
+msgid "site.noJournals"
+msgstr "Нема достапни сервери."
+
+msgid "site.upgradeAvailable.admin"
+msgstr "Достапна е нова верзија на OPS! Во моментов ја користите OPS {$currentVersion}. Најновата верзија е OPS {$latestVersion}. Ве молиме посете ја <a href=\"https://pkp.sfu.ca/ops/ops_download/\" target=\"_new\">оваа страница</a>за да ја симнете најновата верзија и да ги најдете надградените инструкции."
+
+msgid "site.upgradeAvailable.manager"
+msgstr "Достапна е нова верзија на OPS! Моменално ја користите OPS {$currentVersion}. Најновата верзија е OPS {$latestVersion}. Ве молиме контактирајте го Вашиот администратор на страницата <a href=\"mailto:{$siteAdminEmail}\">{$siteAdminEmail}</a>) за да го нотирате за новата верзија.Повеќе информации можете да најдете <a href=\"https://pkp.sfu.ca/ops/ops_download/\" target=\"_new\">овде</a>."
+
+msgid "stats.context.downloadReport.description"
+msgstr "Преземете табела CSV/Excel со статистика за користење за овој сервер што одговара на следните параметри."
+
+msgid "stats.context.downloadReport.downloadContext"
+msgstr "Преземање Сервер"
+
+msgid "stats.context.downloadReport.downloadContext.description"
+msgstr "Бројот на прегледи на страницата со индекс на серверот."
+
+msgid "stats.context.tooltip.label"
+msgstr "За статистиката на серверот"
+
+msgid "stats.context.tooltip.text"
+msgstr "Број на посетители кои ја гледаат страницата со индекс на серверот."
+
+msgid "stats.contextStats"
+msgstr "Статистика на серверот"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Објавени поднесоци"
+
+msgid "stats.publicationStats"
+msgstr "Статистички податоци за отпечатокот"
+
+msgid "stats.publications.abstracts"
+msgstr "Апстракти"
+
+msgid "stats.publications.countOfTotal"
+msgstr "{$count} од {$total} отпечатоци"
+
+msgid "stats.publications.details"
+msgstr "Детали за отпечатокот"
+
+msgid "stats.publications.downloadReport.description"
+msgstr "Преземете табела CSV/Excel со статистика за користење за трудови што одговара на следните параметри."
+
+msgid "stats.publications.downloadReport.downloadSubmissions"
+msgstr "Преземете трудови"
+
+msgid "stats.publications.downloadReport.downloadSubmissions.description"
+msgstr "Бројот на апстрактни прегледи и преземања на датотеки за секој труд."
+
+msgid "stats.publications.none"
+msgstr "Не беа пронајден отпечатоци со статистички податоци за користење кои одговараат на овие параметри."
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Вкупно апстрактни прегледи по датум"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Вкупно прегледи на датотеки по датум"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "За авторот и за уредникот"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Само за уредникот"
+
+msgid "submission.complete"
+msgstr "Одобрено"
+
+msgid "submission.copyediting"
+msgstr "Техничко уредување"
+
+msgid "submission.copyright.description"
+msgstr "Молам прочитај ги и разбери ги поимите за печатарски права за поднесување на овој препринт сервер."
+
+msgid "submission.copyrightHolder.description"
+msgstr "Авторските права ќе бидат доделени автоматски на {$copyright} кога ова е објавено."
+
+msgid "submission.copyrightOther.description"
+msgstr "Доделете ги авторските права за објавените поднесоци на следната страна."
+
+msgid "submission.dashboard.view.published"
+msgstr "Објавено"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "Закажано за објавување"
+
+msgid "submission.dates"
+msgstr "Поднесено {$submitted} - Објавено {$published}"
+
+msgid "submission.forTheEditors"
+msgstr "За читатели"
+
+msgid "submission.incomplete"
+msgstr "Чека одобрување"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "URL-адреса на одделно-хостирана содржина"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Овој отисок ќе биде пристапен на засебна веб-страница."
+
+msgid "submission.license.description"
+msgstr "Лиценцата автоматски ќе се постави на <a href='{$licenseUrl}' target='_blank'> {$licenseName} </a> кога ова е објавено."
+
+msgid "submission.licenseUrl.missing"
+msgstr "Не е избрана лиценца."
+
+msgid "submission.metadataDescription"
+msgstr "Овие спецификации се засноваат на множеството метаподатоци во Даблин Основа, меѓународен стандард што се користи за опис на содржината."
+
+msgid "submission.numberOfVersions"
+msgstr "Верзии: {$numberOfVersions}"
+
+msgid "submission.pageProofs"
+msgstr "Лектура"
+
+msgid "submission.publication"
+msgstr "Предпечаток"
+
+msgid "submission.publications"
+msgstr "Отпечатоци"
+
+msgid "submission.queries.production"
+msgstr "Дискусија за продукција"
+
+msgid "submission.round"
+msgstr "Рунда&nbsp;{$round}"
+
+msgid "submission.search"
+msgstr "Пребарување на отпечатоци"
+
+msgid "submission.sectionNotFound"
+msgstr "Не е пронајдена секцијата за овој поднесок."
+
+msgid "submission.sectionOptions"
+msgstr "Опции за дел"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Поднесувањето во оваа секција е дозволено само за уредниците."
+
+msgid "submission.stage.published"
+msgstr "Објавено"
+
+msgid "submission.status.published"
+msgstr "Објавено"
+
+msgid "submission.status.scheduled"
+msgstr "Планирано"
+
+msgid "submission.submit.complete.canPost"
+msgstr ""
+"Ви благодариме за поднесување на вашиот поднесок. Сега можете да го<a href=\""
+"{$workflowUrl}\">објавите Вашиот препринт</a>јавно."
+
+msgid "submission.submit.contributorRole"
+msgstr "Улога на соработникот"
+
+msgid "submission.submit.coverNote"
+msgstr "Коментари за модераторот"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Започни нов поднесок во"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Нов поднесок"
+
+msgid "submission.submit.noContext"
+msgstr "Серверот на овој поднесок не може да се најде."
+
+msgid "submission.submit.privacyStatement"
+msgstr "Изјава за приватност"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Листа за поднесување"
+
+msgid "submission.submit.userGroup"
+msgstr "Поденси во моја улога како ..."
+
+msgid "submission.title"
+msgstr "Наслов на отпечаток"
+
+msgid "submission.upload.fileContents"
+msgstr "Компонента за печатење"
+
+msgid "submission.upload.selectComponent"
+msgstr "Изберете компонента за печатење"
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Додадете било каква информација за која мислите дека модераторите треба да ја знаат пред да го објават вашиот препринт."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "Дали сте сигурни дека сакате да го поднесете<strong>{$title}</strong>во<strong>{$context}</strong>? Кога еднаш ќе го поднесете, модераторот ќе го прегледа Вашиот препринт пред јавно да го објави."
+
+msgid "submission.wizard.confirmSubmit.canPublish"
+msgstr ""
+"Дали сте сигурни дека сакате да го "
+"поднесете<strong>{$title}</strong>во<strong>{$context}</strong>? Кога еднаш "
+"ќе го објавите, ќе можете да го прегледате Вашиот поднесок и да го објавите "
+"онлајн."
+
+msgid "submission.wizard.sectionClosed.message"
+msgstr "{$contextName} не прифаќа поднесоци во {$section} оддел. Ако Ви треба помош за да го вратите Вашиот поднесок, Ве молиме контактирајте<a href=\"mailto:{$email}\">{$name}</a>."
+
+msgid "submissions.published"
+msgstr "Објавено"
+
+msgid "submissions.queuedReview"
+msgstr "Во Рецензија"
+
+msgid "user.authorization.noContext"
+msgstr "Нема сервер во контекст!"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Бараниот отисок не беше пронајден."
+
+msgid "user.noRoles.selectUsersWithoutRoles"
+msgstr "Вклучете корисници без улоги во овој сервер."
+
+msgid "user.profile.form.hideOtherContexts"
+msgstr "Скријте ги другите сервери"
+
+msgid "user.profile.form.showOtherContexts"
+msgstr "Регистрирајте се со други сервери"
+
+msgid "user.profile.profileImage"
+msgstr "Слика на профил"
+
+msgid "user.register.contextsPrompt"
+msgstr "Со кои сервери на оваа страница сакате да се регистрирате?"
+
+msgid "user.register.form.missingContextConsent"
+msgstr "Мора да се согласите на изјавата за приватност за кој било сервер со кој се регистрирате."
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Мора да се согласите со изјавата за приватност на оваа веб-страница."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Лозинката која ја внесовте не е доволно долга."
+
+msgid "user.register.form.privacyConsentThisContext"
+msgstr "Да, се согласувам моите податоци да бидат собрани и складирани според <a href=\"{$privacyUrl}\" target=\"_blank\"> изјавата за приватност </a> на овој сервер."
+
+msgid "user.register.noContextReviewerInterests"
+msgstr "Ако баравте да бидете рецензент, внесете ги вашите предметни интереси."
+
+msgid "user.register.otherContextRoles"
+msgstr "Побарајте ги следните улоги."
+
+msgid "user.register.privacyStatement"
+msgstr "Изјава за приватност"
+
+msgid "user.register.registrationDisabled"
+msgstr "Овој сервер во моментов не прифаќа регистрации на корисници."
+
+msgid "user.register.reviewerInterests"
+msgstr "Идентификувајте ги интересите за разгледување (суштински области и методи на истражување):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Да, побарајте ја улогата {$userGroup}."
+
+msgid "user.role.manager"
+msgstr "Менаџер"
+
+msgid "user.role.subEditor"
+msgstr "Модератор"
+
+msgid "user.role.subEditors"
+msgstr "Модератори"
+
+msgid "userInvitation.searchUser.stepDescription"
+msgstr ""
+"Доколку корисникот не постои, можете да го поканите да преземе улоги. "
+"Доколку корисникот веќе постои во системот, можете да ги видите неговите "
+"информации и да го поканите да преземе дополнителни улоги."
+
+msgid "section.default.title"
+msgstr "Отпечатоци"
+
+msgid "section.default.abbrev"
+msgstr "ПРЕ"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Првобитниот поднесок е завршен."
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>Почитуван {$recipientName},</p><p>Следниот поднесок е испратен и нема доделен уредник.</p><p><a href=\"{$submissionUrl}\">\"{$submissionTitle}\"</a><br />{$authors}</p><p><b>Апстракт</b></p>{$submissionAbstract}<p>Ве молиме доделете уредник кој ќе биде одговорен за поднесувањето со кликнување на насловот погоре и доделување уредник во делот Учесници.</p><hr><p>Ова е автоматизирана е-пошта од <a href=\"{$contextUrl}\">{$contextName}</a>. </p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "Треба да се назначи уредник за новиот поднесок: \"{$submissionTitle}\""
+
+#, fuzzy
+msgid "manager.setup.authorScreening"
+msgstr "Приклучоци за скринирање на автори"
+
+msgid "section.sections"
+msgstr "Секции"
+
+msgid "api.dois.400.noRegistrationAgencyConfigured"
+msgstr "Не е конфигурирана агенција за регистрација на DOI на овој сервер."
+
+msgid "site.journalView"
+msgstr "Погледнете го серверот"
+
+msgid "about.aboutOJSJournal"
+msgstr ""
+"Овој сервер користи Отворени системи за печатење {$ojsVersion}, што е "
+"софтвер за управување со сервери за печатење со отворен извор развиен, "
+"поддржан и слободно дистрибуиран од страна на Проектот за јавно знаење "
+"според Општата јавна лиценца на ГНУ. Посетете ја веб-страницата на PKP за да "
+"<a href=\"http://pkp.sfu.ca/\"> дознаете повеќе за софтверот </a>. Ве молиме "
+"<a href=\"{$contactUrl}\"> контактирајте го серверот </a> директно со "
+"прашања во врска со серверот и испраќање на препечатоци."
+
+msgid "about.aboutOJSSite"
+msgstr ""
+"Оваа страница користи Отворени системи за печатење {$ojsVersion}, што е "
+"софтвер за управување со сервери за печатење со отворен извор развиен, "
+"поддржан и слободно дистрибуиран од страна на Проектот за јавно знаење "
+"според Општата јавна лиценца на ГНУ. Посетете ја веб-страницата на PKP за да "
+"<a href=\"http://pkp.sfu.ca/\"> дознаете повеќе за софтверот </a>. Ве "
+"молиме, контактирајте ја страницата директно со прашања во врска со "
+"нејзините сервери и поднесоците на претходните отпечатоци."

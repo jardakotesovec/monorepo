@@ -1,0 +1,50 @@
+msgid ""
+msgstr ""
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.crossref.settings.form.username"
+msgstr "Nome do utilizador"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName"
+msgstr "Nome do depositante"
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail"
+msgstr "E-mail do Depositante"
+
+msgid "plugins.importexport.crossref.settings.form.depositorNameRequired"
+msgstr "Insira o nome do depositante."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmailRequired"
+msgstr "Insira o e-mail do depositante."
+
+msgid "plugins.importexport.crossref.settings.form.testMode.description"
+msgstr ""
+"Use a API de teste da CrossRef (ambiente de teste) para depositar o DOI. Não "
+"se esqueça de remover esta opção em produção."
+
+msgid "plugins.generic.crossref.registrationAgency.name"
+msgstr "Crossref"
+
+msgid "plugins.generic.crossref.description"
+msgstr "Lida com o depósito e exportação de metadados Crossref"
+
+msgid "plugins.generic.crossref.successMessage"
+msgstr ""
+"Os metadados para este item foram depositados na Crossref. Para mais "
+"detalhes, consulte a submissão no <a href=\"https://doi.crossref.org/servlet/"
+"submissionAdmin?sf=detail&submissionID={$submissionId}\">Painel de "
+"administração da Crossref</a>."
+
+msgid "plugins.importexport.crossref.settings.form.depositorName.description"
+msgstr ""
+"Nome da organização que regista os DOIs. É incluído nos metadados enviados e "
+"usado para registar quem efetuou o registo dos metadados."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail.description"
+msgstr ""
+"Endereço de e-mail do responsável pelo registo do conteúdo na Crossref. É "
+"incluído nos metadados enviados e usado para enviar o e-mail de confirmação "
+"de depósito."

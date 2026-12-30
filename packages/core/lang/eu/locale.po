@@ -1,0 +1,145 @@
+# Ricardo Gómez-López <ricardogomezlopez@gmail.com>, 2023, 2025.
+# Informatikaria <informatikaria@ueu.eus>, 2023, 2025, 2026.
+# Oihan Odriozola <oodriozola@euskaltzaindia.eus>, 2025.
+# Aitor Renobales <aitor.renobales@ehu.eus>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:21+00:00\n"
+"PO-Revision-Date: 2026-11-09 11:41+0000\n"
+"Last-Translator: Informatikaria <informatikaria@ueu.eus>\n"
+"Language-Team: Basque <http://translate.pkp.sfu.ca/projects/ojs/locale/eu/>\n"
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Eskuzko tarifa-ordainketa"
+
+msgid "payment.manual.instructions"
+msgstr "Eskuzko ordainketaren ezarpenak"
+
+#~ msgid "manager.setup.reviewProcessEmailDescription"
+#~ msgstr ""
+#~ "Ebaluazioa\n"
+#~ "egiteko eskaerarekin batera, bidalketa eransten die ebaluatzaileei mezu\n"
+#~ "elektronikoan editoreak. Ebaluatzaileek mezu elektronikoz erantzuten "
+#~ "diote\n"
+#~ "editoreari onartzen duten ala ez, eta bide beretik bidaltzen dizkiote "
+#~ "ebaluazioa\n"
+#~ "eta gomendioa ere. Ebaluatzaileen onarpena (edo ezespena), eta ondorengo\n"
+#~ "ebaluazio-txostena eta gomendioa Editoreek sartzen dute bidalketaren\n"
+#~ "Ebaluazio-orrian, ebaluazio-prozesua erregistratuta uzteko."
+
+#~ msgid "manager.setup.subjectClassificationDescription"
+#~ msgstr ""
+#~ "[Interneten erabilgarri dagoen sistema bat erabiliko du aldizkariak gaika "
+#~ "sailkatzeko.<br />\n"
+#~ "Sailkapen-sistemaren titulua"
+
+#~ msgid "manager.setup.registerJournalForIndexingDescription"
+#~ msgstr ""
+#~ "Aldizkari honen edukia datu-baseetan bilaketak egiteko sistema banatu "
+#~ "batean indexatuta edukitzeko, <a href=\"http://pkp.sfu.ca/harvester/add."
+#~ "php\" target=\"_blank\">erregistratu</a> zuen gunearen URLa Public "
+#~ "Knowledge Project-en <a href=\"http://pkp.sfu.ca/harvester/\" target="
+#~ "\"_blank\">harvester</a> metadatu-biltzailean. Tresna horrek aldizkari "
+#~ "honetako elementu indexatu guztien metadatuak bilduko ditu, bilaketa "
+#~ "zehatzak eta kolektiboak egin ahal izateko <a href=\"http://www."
+#~ "openarchives.org/OAI/openarchivesprotocol.htm#Introduction\" target="
+#~ "\"_blank\">Open Archives Initiative Protocol for Metadata Harvesting</a> "
+#~ "protokoloari atxikitako bilaketa-guneen bitartez.\n"
+#~ "<br /><br />\n"
+#~ "Kontuan izan, zuen gune-administratzaileak dagoeneko gunea erregistratu "
+#~ "badu PKP Harverster biltzailean, zuen aldizkaria automatikoki indexatuko "
+#~ "dela eta ez daukazula aldizkaria erregistratu beharrik.\n"
+#~ "<br /><br />\n"
+#~ "<a href=\"http://pkp.sfu.ca/harvester/add.php\" target=\"_blank\">Egin "
+#~ "klik hemen</a> eta sartu <span class=\"highlight\">{$siteUrl}</span> "
+#~ "<strong>Gunearen URLa</strong>n, eta <span class=\"highlight\">{$oaiUrl}</"
+#~ "span> <span class=\"highlight\">OAI base URL</span> eremuan."
+
+#~ msgid "user.register.loginToRegister"
+#~ msgstr ""
+#~ "Aldizkari honetan erregistratzeko, sartu zure oraingo erabiltzaile-izena "
+#~ "eta pasahitza."
+
+#~ msgid "about.onlineSubmissions"
+#~ msgstr "Lineako bidalketak"
+
+#~ msgid "log.review.reviewerAssigned"
+#~ msgstr ""
+#~ "{$reviewerName} izendatu da {$submissionId}\n"
+#~ "artikulua ebaluatzeko {$round}. bueltan."
+
+#~ msgid "category.category"
+#~ msgstr "Kategoriak"
+
+msgid "reader.purchasePrice"
+msgstr "({$price} {$currency})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Harpidetza-kudeatzailea"
+
+msgid "payment.paid"
+msgstr "Ordainduta"
+
+msgid "payment.unpaid"
+msgstr "Ordaindu gabe"
+
+msgid "payment.waived"
+msgstr "Salbuetsia"
+
+msgid "payment.waive"
+msgstr "Salbuetsi"
+
+msgid "payment.type.publication"
+msgstr "Argitalpen-tarifa"
+
+msgid "payment.requestPublicationFee"
+msgstr "Eskatu argitaratze-tarifa ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Nahitaezko eremuak bete behar dira."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Iragarki berria sortu da."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Interes-gatazketarako gidalerroak"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Bidalketaren gertaera"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Onartu bidalketa"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Zuzendu behar da"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Birbidali ebaluatzeko"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Birbidali beste norabait"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Ez onartu bidalketa"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Ikusi oharrak"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"{$submissionId} bidalketaren {$round}. ebaluazio-itzuliko gomendioa "
+"{$editorName} editoreak ezarri du, {$reviewerName} ebaluatzailearen izenean."
+
+msgid "payment.payNow"
+msgstr "Ordaindu orain"
+
+msgid "payment.paymentReceived"
+msgstr "Ordainketa iritsi da"

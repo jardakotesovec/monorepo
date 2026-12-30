@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.browse"
+msgstr "เรียกดู"
+
+msgid "plugins.block.browse.category"
+msgstr "หมวดหมู่"
+
+msgid "plugins.block.developedBy.displayName"
+msgstr "บล็อก \"พัฒนาโดย\""
+
+msgid "plugins.block.developedBy.blockTitle"
+msgstr "พัฒนาโดย"
+
+msgid "plugins.block.information.displayName"
+msgstr "บล็อกข้อมูล"
+
+msgid "plugins.block.information.link"
+msgstr "ข้อมูล"
+
+msgid "plugins.block.languageToggle.displayName"
+msgstr "บล็อกสลับภาษา"
+
+msgid "plugins.block.makeSubmission.linkLabel"
+msgstr "ทำการส่งงาน"
+
+msgid "plugins.generic.customBlock.content"
+msgstr "เนื้อหา"

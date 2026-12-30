@@ -1,0 +1,105 @@
+msgid ""
+msgstr ""
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "Kontaktinformācija"
+
+msgid "article.abstract"
+msgstr "Kopsavilkums"
+
+msgid "article.authors"
+msgstr "Autori"
+
+msgid "article.details"
+msgstr "Sīkāka informācija"
+
+msgid "article.metadata"
+msgstr "Metadati"
+
+msgid "article.subject"
+msgstr "Atslēgvārdi"
+
+msgid "common.payment"
+msgstr "Maksājums"
+
+msgid "editor.article.coverImage"
+msgstr "Vāka attēls"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Formas"
+
+msgid "manager.language.submissions"
+msgstr "Iesniegtie materiāli"
+
+msgid "manager.language.ui"
+msgstr "Lietotāja saskarne"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Lietotājiem jābūt reģistrētiem un jāpieslēdzas, lai skatītu brīvpieejas "
+"saturu."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Neaktīvs)"
+
+msgid "publication.publicationDate"
+msgstr "Publicēšanas datums"
+
+msgid "reviewer.article.recommendation"
+msgstr "Ieteikums"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Recenzēšanas soļi"
+
+msgid "search.authorDetails"
+msgstr "Autora informācija"
+
+msgid "search.results.orderBy"
+msgstr "Sakārtot rezultātus pēc"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Autoram un redaktoram"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Tikai redaktoram"
+
+msgid "submission.copyediting"
+msgstr "Literārā rediģēšana"
+
+msgid "submission.logType.review"
+msgstr "Recenzēšana"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Materiāla iesniegšanas kontrolsaraksts"
+
+msgid "submissions.published"
+msgstr "Publicēts"
+
+msgid "user.profile.profileImage"
+msgstr "Profila attēls"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Jums ir jāpiekrīt šīs vietnes privātuma atrunai."
+
+msgid "editor.issues.pages"
+msgstr "Lappuses"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Šī saite tiks parādīta tikai tad, ja būsiet aizpildījis kontaktinformāciju sadaļā Iestatījumi > Kontaktinformācija."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Šeit izveidotās recenzijas veidlapas tiks piedāvātas recenzentiem "
+"aizpildīšanai noklusējuma veidlapu vietā. Noklusējuma veidlapas sastāv no "
+"diviem teksta laukiem, no kuriem pirmais ir \"Autoram un redaktoram\", bet "
+"otrais - \"Redaktoram\". Recenzijas veidlapas var norādīt konkrētai izdevuma "
+"sadaļai, un redaktoriem būs iespēja izvēlēties, kuru veidlapu izmantot, "
+"piešķirot recenziju. Visos gadījumos redaktoriem būs iespēja iekļaut "
+"recenzijas sarakstē ar autoru."

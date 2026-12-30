@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Acest plugin permite alocarea Uniform Resource Names la numerele, articolele și galerele din OJS."
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Numere"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Articole"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Galerii"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Utilizați modelul introdus mai jos pentru a genera sufixe URN. Utilizați %j pentru inițialele jurnalului, %v pentru numărul de volum, %i pentru număr, %Y pentru an, %a pentru ID-ul articolului OJS, %g pentru codul de galerie OJS, %p pentru numărul paginii și %x pentru „Identificator personalizat”."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "pentru numere"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "pentru articole"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "pentru galerii"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Vă rugăm să introduceți modelul de sufix URN pentru numere."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Vă rugăm să introduceți modelul de sufix URN pentru articole."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Vă rugăm să introduceți modelul de sufix URN pentru galerii."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%j.v%vi%i pentru numere<br />%j.v%vi%i.%a pentru articole<br />%j.v%vi%i.%a.g%g pentru galerii."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr ""
+"Nu puteți genera un URN până când această publicație nu a fost atribuită "
+"unui număr de revistă."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr ""
+"Nu puteți genera un URN deoarece lipsesc date ale unei sau a mai multor "
+"părți ale modelului de URN. Poate fi necesar să atribuiți publicația unui "
+"număr de revistă, să stabiliți un ID de editor sau să introduceți numere de "
+"pagină."

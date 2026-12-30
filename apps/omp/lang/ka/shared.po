@@ -1,0 +1,106 @@
+msgid ""
+msgstr ""
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "კონტაქტი"
+
+msgid "article.abstract"
+msgstr "ანოტაცია"
+
+msgid "article.authors"
+msgstr "ავტორები"
+
+msgid "article.details"
+msgstr "დეტალები"
+
+msgid "article.metadata"
+msgstr "მეტა-მონაცემები"
+
+msgid "article.subject"
+msgstr "საკვანძო სიტყვები"
+
+msgid "common.payment"
+msgstr "გადახდა"
+
+msgid "editor.article.coverImage"
+msgstr "ყდის სურათი"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "ფორმები"
+
+msgid "manager.language.submissions"
+msgstr "გაგზავნილი მასალები"
+
+msgid "manager.language.ui"
+msgstr "ინტერფეისი"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"მომხმარებლები უნდა დარეგისტრირდნენ და შევიდნენ სისტემაში ღია წვდომის "
+"შინაარსის სანახავად."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (გაგზავნა გამორთულია)"
+
+msgid "publication.publicationDate"
+msgstr "გამოქვეყნების თარიღი"
+
+msgid "reviewer.article.recommendation"
+msgstr "რეკომენდაცია"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "რეცენზირების ბიჯები"
+
+msgid "search.authorDetails"
+msgstr "ავტორის დეტალები"
+
+msgid "search.results.orderBy"
+msgstr "შედეგების დახარისხება"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "ავტორისა და რედაქტორისთვის"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "მხოლოდ რედაქტორისთვის"
+
+msgid "submission.copyediting"
+msgstr "ლიტერატურული რედაქტირება"
+
+msgid "submission.logType.review"
+msgstr "გამოხმაურება"
+
+#, fuzzy
+msgid "submission.submit.submissionChecklist"
+msgstr "მასალის გაგზავნის საკონტროლო სია"
+
+msgid "submissions.published"
+msgstr "გამოქვეყნებული"
+
+msgid "user.profile.profileImage"
+msgstr "პროფილის სურათი"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "თქვენ უნდა დაეთანხმოთ ამ საიტის კონფიდენციალურობის დებულებას."
+
+msgid "editor.issues.pages"
+msgstr "გვერდები"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "ეს ბმული გამოჩნდება მხოლოდ იმ შემთხვევაში, თუ თქვენ შეავსეთ საკონტაქტო ინფორმაცია პარამეტრებში > კონტაქტი."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"აქ შექმნილი რეცენზირების ფორმები განსახილველად წარედგინება რეცენზენტებს, "
+"ნაგულისხმევი ფორმის ნაცვლად, რომელიც შედგება ორი ღია ტექსტის ყუთისაგან, "
+"პირველი ”ავტორისა და რედაქტორისთვის” და მეორე ”რედაქტორისთვის”. განხილვის "
+"ფორმები შეიძლება დანიშნულ იქნეს კონკრეტული პრესის განყოფილებისთვის და "
+"რედაქტორებს ექნებათ შესაძლებლობა აირჩიონ რომელი ფორმა გამოიყენონ მიმოხილვის "
+"დანიშვნისას. ყველა შემთხვევაში, რედაქტორებს ექნებათ შესაძლებლობა მიმოხილვები "
+"შეიტანონ ავტორთან შესაბამისობაში."

@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "invitation.role.dateStart"
+msgstr "დაწყების თარიღი"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "დაწყების თარიღი"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "დასრულების თარიღი"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "შენახვა და გაგრძელება"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "შენახვა და გაგრძელება"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "შენახვა და გაგრძელება"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "მომხმარებელი დეტალები"
+
+msgid "acceptInvitation.modal.button"
+msgstr "ყველა წარდგენის ნახვა"
+
+msgid "invitation.tableHeader.name"
+msgstr "სახელი"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "უკან გადასვლა"

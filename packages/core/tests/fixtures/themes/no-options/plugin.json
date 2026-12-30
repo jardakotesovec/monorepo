@@ -1,0 +1,9 @@
+{
+    "name": "no-options",
+    "apps": ["ojs", "omp", "ops"],
+    "title": "No options",
+    "version": "1.0.0",
+    "namespace": "NoOptions\\",
+    "provider": "NoOptionsTheme",
+    "parent": "default"
+}

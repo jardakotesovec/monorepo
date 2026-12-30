@@ -1,0 +1,10 @@
+{
+    "name": "reading-time",
+    "apps": ["ojs", "omp", "ops"],
+    "title": "plugins.readingTime.title",
+    "description": "plugins.readingTime.description",
+    "version": "1.0.0",
+    "namespace": "ReadingTime\\",
+    "provider": "ReadingTimePlugin",
+    "scripts": ["dist/editorial.js"]
+}

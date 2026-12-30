@@ -1,8 +1,0 @@
-{
-    "name": "storm",
-    "title": "Storm",
-    "version": "1.0.0",
-    "namespace": "Storm\\",
-    "provider": "StormTheme",
-    "parent": "seaside"
-}

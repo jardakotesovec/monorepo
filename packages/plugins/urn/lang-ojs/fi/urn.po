@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Tämä lisäosa mahdollistaa URN-tunnusten (Uniform Resource Name) määrittämisen OJS-järjestelmässä oleville numeroille, artikkeleille ja julkaistaville tiedostoille."
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Numerot"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Artikkelit"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Julkaistavat tiedostot"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Käytä alla annettua muotoilua luodaksesi URN-suffikseja. Käytä %j julkaisun alkukirjaimille, %v volyymin numerolle, %i numeron numerolle, %Y vuodelle, %a artikkelin tunnisteelle OJS:ssä, %g julkaistavan tiedoston tunnisteelle OJS:ssä, %p sivunumerolle ja %x \"Mukautetulle tunnisteelle\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "numeroille"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "artikkeleille"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "julkaistaville tiedostoille"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Anna URN-suffiksin rakenne numeroita varten."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Anna URN-suffiksin rakenne artikkeleille."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Anna URN-suffiksin rakenne julkaistavia tiedostoja varten."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%j.v%vi%i numeroille<br />%j.v%vi%i.%a artikkeleille<br />%j.v%vi%i.%a.g%g julkaistaville tiedostoille."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr "Et voi luoda URN-tunnusta ennen kuin artikkeli on liitetty numeroon."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Et voi luoda URN-tunnusta, koska jokin tunnuksen loppuosan vaatimista muuttujista puuttuu. Sinun pitää mahdollisesti liittää artikkeli numeroon, asettaa artikkelille ID-tunnus tai antaa sivunumerot."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Poista numero-objektien URN-tunnukset"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Haluatko varmasti poistaa olemassa olevat numero-objektien URN-tunnukset?"

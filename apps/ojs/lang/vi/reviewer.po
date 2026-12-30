@@ -1,0 +1,19 @@
+# Thuan Huynh <verypro.vn@gmail.com>, 2025.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-05-03 17:35+0000\n"
+"Last-Translator: Thuan Huynh <verypro.vn@gmail.com>\n"
+"Language-Team: Vietnamese <http://translate.pkp.sfu.ca/projects/pkp-lib/"
+"reviewer/vi/>\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Cho tác giả và biên tập viên"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Chỉ dành cho biên tập viên"

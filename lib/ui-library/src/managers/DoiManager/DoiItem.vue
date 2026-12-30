@@ -93,7 +93,7 @@ import DoiVersionsModal from './DoiVersionsModal.vue';
 import {canDeposit, getShownVersion, getStatus} from './doiItems.js';
 import {useDoiEditing} from './useDoiEditing.js';
 
-/** A submission or an issue in the list of DOIs, with the DOIs of its current version */
+/** A submission or something else in the list of DOIs, with the DOIs of its current version */
 const props = defineProps({
 	/** From doiItems.js */
 	item: {type: Object, required: true},

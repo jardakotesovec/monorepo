@@ -1,0 +1,284 @@
+msgid ""
+msgstr ""
+"Language: es_MX\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.privacyStatement"
+msgstr "Declaración de privacidad"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"La ruta sólo puede contener caracteres alfanuméricos, guiones y guiones "
+"bajos, y debe empezar y terminar con un carácter alfanumérico."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Se requiere una ruta."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Se requiere un título."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Las configuraciones regionales marcadas pueden estar incompletas."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr ""
+"<h4>¡NOTA!</h4>\n"
+" <p>El sistema no puede sobrescribir automáticamente el archivo de "
+"configuración. Para aplicar los cambios de configuración es necesario abrir "
+"<tt>config.inc.php</tt> en un editor de texto adecuado y reemplazar los "
+"contenidos por los del campo de texto que se muestran a continuación.</p>"
+
+msgid "article.abstract"
+msgstr "Resumen"
+
+msgid "article.authors"
+msgstr "Autores/as"
+
+msgid "article.details"
+msgstr "Detalles"
+
+msgid "article.metadata"
+msgstr "Metadatos"
+
+msgid "article.subject"
+msgstr "Palabras clave"
+
+msgid "author.submit"
+msgstr "Nuevo envío"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} elementos"
+
+msgid "catalog.category.heading"
+msgstr "Todos los elementos"
+
+msgid "common.homePageHeader.altText"
+msgstr "Encabezado de la página inicial"
+
+msgid "common.payment"
+msgstr "Pago"
+
+msgid "common.payments"
+msgstr "Pagos"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Análisis de datos"
+
+msgid "default.genres.dataSet"
+msgstr "Conjunto de datos"
+
+msgid "default.genres.researchInstrument"
+msgstr "Instrumento de investigación"
+
+msgid "default.genres.researchMaterials"
+msgstr "Materiales de investigación"
+
+msgid "default.genres.researchResults"
+msgstr "Resultados de la investigación"
+
+msgid "default.genres.sourceTexts"
+msgstr "Textos fuente"
+
+msgid "default.genres.transcripts"
+msgstr "Transcripciones"
+
+msgid "default.groups.abbrev.editor"
+msgstr "ER"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "GSus"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Revisor/a"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Gestor/a de suscripción"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Revisores/as"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Gestores/as de suscripción"
+
+msgid "editor.article.coverImage"
+msgstr "Imagen de portada"
+
+msgid "grid.action.approveProof"
+msgstr "Aceptar esta prueba para incluirla en la galerada."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Esta prueba ha sido aceptada para su inclusión en la galerada."
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Esperando aceptación"
+
+msgid "manager.people.allUsers"
+msgstr "Todos los usuarios/as registrados"
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"¿Deshabilitar esta cuenta de usuario/a? Esta acción no permitirá al usuario/"
+"a iniciar sesión en el sistema.\n"
+"De forma opcional, puede indicar el motivo por el cual se ha deshabilitado "
+"la cuenta de usuario/a."
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr ""
+"Seleccione un usuario (o varios) para fusionarlos con otra cuenta de usuario "
+"(p. ej., cuando alguien tiene dos cuentas de usuario distintas). La(s) "
+"cuenta(s) seleccionada(s) en primer lugar se eliminarán y todos los envíos, "
+"asignaciones, etc. se atribuirán a la segunda cuenta."
+
+msgid "manager.sections.policy"
+msgstr "Política de sección"
+
+msgid "manager.setup.editorDecision"
+msgstr "Decisión del editor/a"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Para autores/as"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Para bibliotecarios/as"
+
+msgid "navigation.infoForAuthors"
+msgstr "Para autores/as"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Información para autores/as"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Para bibliotecarios/as"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Información para bibliotecarios/as"
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inactivo)"
+
+msgid "publication.publicationDate"
+msgstr "Fecha de publicación"
+
+msgid "publication.publishedIn"
+msgstr "Publicado en <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr ""
+"Programado para publicarse en <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "search.results.orderBy"
+msgstr "Ordenar resultados por"
+
+msgid "search.results.orderBy.author"
+msgstr "Autor/a"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Popularidad (histórico)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Popularidad (último mes)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relevancia"
+
+msgid "search.results.orderDir.asc"
+msgstr "Ascendente"
+
+msgid "search.results.orderDir.desc"
+msgstr "Descendente"
+
+msgid "section.abbreviation"
+msgstr "Abreviatura"
+
+msgid "section.any"
+msgstr "Cualquier sección"
+
+msgid "section.section"
+msgstr "Sección"
+
+msgid "section.title"
+msgstr "Título de sección"
+
+msgid "submission.complete"
+msgstr "Aceptado"
+
+msgid "submission.copyediting"
+msgstr "Edición"
+
+msgid "submission.dashboard.view.published"
+msgstr "Publicado"
+
+msgid "submission.incomplete"
+msgstr "Esperando aceptación"
+
+msgid "submission.pageProofs"
+msgstr "Corrección de pruebas"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "Discusiones de producción"
+
+msgid "submission.round"
+msgstr "Ronda&nbsp;{$round}"
+
+msgid "submission.sectionNotFound"
+msgstr "No se pudo encontrar la sección para este envío."
+
+msgid "submission.sectionOptions"
+msgstr "Opciones de sección"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Solo el personal editorial puede enviar a esta sección."
+
+msgid "submission.stage.published"
+msgstr "Publicado"
+
+msgid "submission.status.published"
+msgstr "Publicado"
+
+msgid "submission.status.scheduled"
+msgstr "Programado"
+
+msgid "submission.submit.contributorRole"
+msgstr "Rol del colaborador"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Iniciar un nuevo envío en"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Nuevo envío"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Declaración de privacidad"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Lista de verificación del envío"
+
+msgid "submission.submit.userGroup"
+msgstr "Enviar en mi rol como..."
+
+msgid "submissions.queuedReview"
+msgstr "En revisión"
+
+msgid "user.authorization.representationNotFound"
+msgstr "No se ha podido encontrar la galerada solicitada."
+
+msgid "user.profile.profileImage"
+msgstr "Imagen de perfil"
+
+msgid "user.register.otherContextRoles"
+msgstr "Solicitar los siguientes roles."
+
+msgid "user.register.privacyStatement"
+msgstr "Declaración de privacidad"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Sí, solicitar el rol {$userGroup}."
+
+msgid "archive.archives"
+msgstr "Archivos"

@@ -1,0 +1,393 @@
+msgid ""
+msgstr ""
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "请确认您已经选择一个有效的审稿表单。"
+
+msgid "manager.series.open"
+msgstr "开放投稿"
+
+msgid "manager.series.readingTools"
+msgstr "阅读工具"
+
+msgid "manager.series.submissionReview"
+msgstr "将不会进行审稿"
+
+msgid "manager.settings"
+msgstr "设置"
+
+msgid "manager.users.currentRoles"
+msgstr "当前角色"
+
+msgid "manager.people.allUsers"
+msgstr "所有用户"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "分配角色给用户"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "选择一个用户用于将前一个用户的著作权、编辑指派等并入。"
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"停用这个用户帐号？这会让这个用户无法再登入这个系统。\n"
+"\n"
+"您可以选择给这些用户一个理由——说明为什么停用他们的帐号。"
+
+msgid "manager.system.readingTools"
+msgstr "阅读工具"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "内容"
+
+msgid "manager.setup.addAboutItem"
+msgstr "增加说明项目"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "增加清单项目"
+
+msgid "manager.setup.addItem"
+msgstr "增加项目"
+
+msgid "manager.setup.addNavItem"
+msgstr "新增项目"
+
+msgid "manager.setup.addSponsor"
+msgstr "增加赞助单位"
+
+msgid "manager.setup.announcements"
+msgstr "公告"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "文字编辑说明"
+
+msgid "manager.setup.details"
+msgstr "详细内容"
+
+msgid "manager.setup.discipline"
+msgstr "学科领域与次属领域"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(例如，历史、教育、社会、心理学、文化研究、法律)"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "进入排版编辑阶段时"
+
+msgid "manager.setup.editorDecision"
+msgstr "编辑决策"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "退信邮箱"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "如有任何退回的电子邮件，都会发送一封错误信息到这个地址。"
+
+msgid "manager.setup.emails"
+msgstr "电子邮件认证"
+
+msgid "manager.setup.emailSignature"
+msgstr "签名"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "启用公告"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "在首页上显示"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "主页将显示的公告数目。 将此留空以不显示任何内容。"
+
+msgid "manager.setup.focusScope"
+msgstr "重点和范围"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "为作者作品建立索引"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "需要主要联系人的电子信箱。"
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "需要主要联系人的姓名。"
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "每篇稿件所需审稿人数目。"
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "需要赞助者的电子信箱。"
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "需要赞助者的姓名。"
+
+msgid "manager.setup.generalInformation"
+msgstr "一般信息"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "步骤 1：输入细节"
+
+msgid "manager.setup.guidelines"
+msgstr "须知"
+
+msgid "manager.setup.information"
+msgstr "信息"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "给作者"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "给图书馆员"
+
+msgid "manager.setup.information.forReaders"
+msgstr "给读者"
+
+msgid "manager.setup.institution"
+msgstr "机构"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "每页几项"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"在另一个页面中显示后续项目之前，请限制要在列表中显示的项目（例如投稿，用户或"
+"编辑分配）的数量。"
+
+msgid "manager.setup.layoutAndGalleys"
+msgstr "布局编辑"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "排版说明"
+
+msgid "manager.setup.lists"
+msgstr "列表"
+
+msgid "manager.setup.settings"
+msgstr "设置"
+
+msgid "manager.setup.management.description"
+msgstr "时程、线上使用、公告、和文字编辑、版面编辑、校对者的使用。"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "基本编辑步骤管理"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "管理和出版配置"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "没有上传的图片文件。"
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "没有上传 CSS 样式表。"
+
+msgid "manager.setup.note"
+msgstr "备注"
+
+msgid "manager.setup.numPageLinks"
+msgstr "网页链接"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "限定后续页面链接显示数目。"
+
+msgid "manager.setup.onlineIssn"
+msgstr "在线 ISSN"
+
+msgid "manager.setup.policies"
+msgstr "策略"
+
+msgid "manager.setup.policies.description"
+msgstr "焦点、审稿、栏目、隐私、安全性和其它说明。"
+
+msgid "manager.setup.printIssn"
+msgstr "在版 ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "校对说明"
+
+msgid "manager.setup.publisher"
+msgstr "出版者"
+
+msgid "manager.setup.referenceLinking"
+msgstr "参考文献链接"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr "用户必须登录才可以浏览已经出版论文的全文。"
+
+msgid "manager.setup.reviewOptions"
+msgstr "审稿选项"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr ""
+"自动电子邮件备忘录 (可从 OJS 的预设电子邮件取得) 可以在两个时间点送给审稿人 "
+"(而编辑也随时可以直接电邮审稿人)"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr "对每一篇审稿结果，编辑将会由 1 到 5 评比审稿人。"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "限定文件存取"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "审稿人阅读选项"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "「一点审稿」模式"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "在发给审稿人的邮件中嵌入安全链接。"
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "审稿人评比"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "审稿人备忘录"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "审稿方针"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "搜寻引擎索引"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"协助搜索引擎（如Google）来发现和展示您的站点。鼓励您提交您的 <a href="
+"\"{$sitemapUrl}\" target=\"_blank\">站点地图</a>。"
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "栏目和栏目编辑"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "总是显示相关文档链接以及明示的受限存取。"
+
+msgid "manager.setup.siteAccess.view"
+msgstr "站点访问"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(例如，光和作用、黑洞、四色地图问题、贝斯定理)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "关键字"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "提供用来指导作者提取关键字或主题的示例"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "投稿须知"
+
+msgid "manager.setup.submissions.description"
+msgstr "作者指引、版权和索引(包括注册)。"
+
+msgid "manager.setup.typeExamples"
+msgstr "(例如，历史研究、类实验、文学分析、调查/访谈等等)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "类型（方法/研究取向）"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "在本栏中提供相关的研究类型、方法和研究取向作为范例"
+
+msgid "manager.setup.userRegistration"
+msgstr "用户注册"
+
+msgid "manager.setup.useTextTitle"
+msgstr "标题文字"
+
+msgid "manager.setup.publicationFormat.code"
+msgstr "格式"
+
+msgid "manager.setup.currentRoles"
+msgstr "当前角色"
+
+msgid "manager.setup.files"
+msgstr "文件"
+
+msgid "grid.genres.title.short"
+msgstr "组成"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "按日期排列的文件查看视图"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "付款类型名称"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "付款数额"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "支付金额的币种，如USD"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.displayName"
+msgstr "数字对象唯一标识符（DOI）"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "请选择将被分配数字对象唯一标识符（DOI）的出版对象："
+
+msgid "doi.manager.settings.enableSubmissionFileDoi"
+msgstr "文件"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "重新分配 DOI"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "您确定要删除所有现有的 DOI 吗？"
+
+msgid "doi.editor.doi"
+msgstr "数字对象唯一标识符（DOI）"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI 必须以 {$prefix} 开头。"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "分配"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "无法分配 DOI，原因是缺少自定义后缀。"
+
+msgid "doi.editor.patternNotResolved"
+msgstr "无法分配 DOI，因为其中包含未解析的模式。"
+
+msgid "doi.editor.canBeAssigned"
+msgstr "您看到的是 DOI 的预览。请选择复选框并保存表单以分配 DOI。"
+
+msgid "doi.editor.assigned"
+msgstr "DOI 已分配给此 {$pubObjectType}。"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "所输入的 DOI 后缀已被另一个已发布项目使用。请为每个项目输入唯一的 DOI 后缀。"
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "清除"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "您确定要删除现有的 DOI 吗？"
+
+msgid "doi.editor.assignDoi"
+msgstr "将 DOI {$pubId} 分配给此 {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "无法分配 DOI，原因是缺少自定义后缀。"
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "无法分配 DOI {$pubId}，因为其中包含未解析的模式。"
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI 必须以 {$doiPrefix} 开头。"
+
+msgid "doi.editor.preview.publication"
+msgstr "该出版物的 DOI 将为 {$doi}。"
+
+msgid "doi.editor.preview.publication.none"
+msgstr "该出版物尚未分配 DOI。"
+
+msgid "doi.editor.preview.objects"
+msgstr "项目"
+
+msgid "mailable.layoutComplete.name"
+msgstr "版式文件已完成"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "已创建新版本"

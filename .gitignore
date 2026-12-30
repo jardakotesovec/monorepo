@@ -2,30 +2,16 @@
 .DS_Store
 node_modules
 
-# Application
-/.env
-/.env.*
-!/.env.example
-/vendor
-/files
-/public/build
-/public/build-site
-/public/hot
-/public/storage
-/storage/*.key
-/storage/logs/*.log
-/bootstrap/cache/*.php
-/.phpunit.cache
-/_ide_helper*.php
+# Passwords. Also those that lie here since OJS was in the root of the repository
+.env
+.env.*
+!.env.example
 
-# Pictures and style sheets that journals upload
-/public/journals
-/public/site
-
-# What OJS 3 keeps in the same directory: its configuration, which `ojs:config`
-# reads, and its builds, for those who switch between the branches
+# What OJS 3 keeps in this directory: its configuration, which `ojs:config` reads,
+# uploads, and its builds, for those who switch between the branches
 /config.inc.php
 /.htaccess
+/public
 /cache
 /js/build*
 /styles/build*

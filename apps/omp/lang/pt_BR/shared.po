@@ -1,0 +1,108 @@
+msgid ""
+msgstr ""
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Resumo"
+
+msgid "article.authors"
+msgstr "Autores"
+
+msgid "article.details"
+msgstr "Detalhes"
+
+msgid "article.metadata"
+msgstr "Metadados"
+
+msgid "article.subject"
+msgstr "Palavras-chave"
+
+msgid "common.payment"
+msgstr "Pagamento"
+
+msgid "editor.article.coverImage"
+msgstr "Imagem de Capa"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Formulários"
+
+msgid "manager.language.submissions"
+msgstr "Submissões"
+
+msgid "manager.language.ui"
+msgstr "IU"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Usuários devem se cadastrar e acessar o sistema para visualizar conteúdo de "
+"acesso livre."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inactive)"
+
+msgid "publication.journalIdentity"
+msgstr "Identidade da editora"
+
+msgid "publication.publicationSettings"
+msgstr "Catálogo"
+
+msgid "reviewer.article.recommendation"
+msgstr "Recomendação"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Diretrizes para avaliação"
+
+msgid "search.allJournals"
+msgstr "Todas as editoras"
+
+msgid "search.authorDetails"
+msgstr "Perfil do autor"
+
+msgid "search.results.orderBy"
+msgstr "Ordenar resultados por"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Para autor e editor"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Apenas para o editor"
+
+msgid "submission.copyediting"
+msgstr "Edição de Texto"
+
+msgid "submission.logType.review"
+msgstr "Avaliação"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Checklist da Submissão"
+
+msgid "submissions.published"
+msgstr "Publicado"
+
+msgid "user.profile.profileImage"
+msgstr "Imagem de perfil"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Você deve concordar com a declaração de privacidade deste site."
+
+msgid "editor.issues.pages"
+msgstr "Páginas"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Este link apenas será exibido se você tiver preenchido a informação de Contato em Configurações > Contato."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Os formulários de avaliação pelos pares criados aqui serão apresentados aos "
+"avaliadores para seu preenchimento, em vez do formulário padrão que consiste "
+"de dois campos de texto aberto, sendo o primeiro \"para autor editor,\" e o "
+"segundo \"para editor.\" Formulários de avaliação podem ser designados a "
+"seções específicas, e editores poderão escolher qual formulário designar "
+"durante a avaliação. Em todos os casos, os editores poderão optar por "
+"incluir as avaliações ao se comunicarem com o autor."

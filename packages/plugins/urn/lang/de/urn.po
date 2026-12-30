@@ -1,0 +1,76 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Bitte wählen Sie, welchen Objekten URN zugewiesen werden sollen."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Bitte wählen Sie die Publikationsobjekte, denen Uniform Resource Names (URN) "
+"zugewiesen werden:"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "URN-Präfix"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"Der URN-Präfix ist der feste, niemals wechselnde Bestandteil des URN (z.B. "
+"\"urn:nbn:de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "URN-Suffix"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Die Standardmuster benutzen."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Geben Sie einen individuellen URN-Suffix für jedes publizierte Element ein. "
+"Sie finden ein zusätzliches URN-Eingabefeld auf der Metadatenseite jedes "
+"Elements."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Prüfziffer"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Die Prüfziffer wird automatisch berechnet und am Ende, als letzte Ziffer des "
+"URN, angefügt."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "Resolver-URL"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(z.B. http://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "URN löschen"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Wenn Sie Ihre URN-Konfiguration ändern, werden bereits zugewiesene URN nicht "
+"betroffen sein. Sobald die geänderte URN-Konfiguration gespeichert worden "
+"ist, nutzen Sie bitte diesen Knopf, um alle bestehenden URN zu löschen, so "
+"dass die neuen Einstellungen für bestehende Objekte gelten."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Sind Sie sicher, dass Sie alle existierenden URN löschen möchten?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "Es kann kein URN zugewiesen werden, weil der angepasste Suffix fehlt."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Prüfziffer hinzufügen"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "Die URN muss mit {$urnPrefix} beginnen."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "Der URN-Präfix muss in der Form \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt; angegeben werden."

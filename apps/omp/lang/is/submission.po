@@ -1,0 +1,197 @@
+msgid ""
+msgstr ""
+"Language: is\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.copyedit"
+msgstr "Fara yfir (textatæknir)"
+
+msgid "submission.round"
+msgstr "Umferð&nbsp;{$round}"
+
+msgid "submissions.queuedReview"
+msgstr "Í ritrýni"
+
+msgid "submission.metadata"
+msgstr "Lýsigögn"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Hefja nýja innsendingu til"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Ný innsending"
+
+msgid "submission.submit.upload"
+msgstr "Hlaða upp innsendingu"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Persónuvernd"
+
+msgid "submission.submit.contributorRole"
+msgstr "Hlutverk framlagsaðila"
+
+msgid "submission.submit.submissionFile"
+msgstr "Innsendingarskrá"
+
+msgid "submission.submit.metadata"
+msgstr "Lýsigögn"
+
+msgid "submission.submit.confirmation"
+msgstr "Staðfesting"
+
+msgid "submission.submit.nextSteps"
+msgstr "Næstu skref"
+
+msgid "submission.submit.generalInformation"
+msgstr "Almennar upplýsingar"
+
+msgid "submission.submit.userGroup"
+msgstr "Senda inn í hlutverki mínu sem...."
+
+msgid "submission.complete"
+msgstr "Samþykkt"
+
+msgid "submission.incomplete"
+msgstr "Bíður samþykkis"
+
+msgid "submission.catalogEntry.viewSubmission"
+msgstr "Skoða innsendingu"
+
+msgid "submission.dependentFiles"
+msgstr "Tengdar skrár"
+
+msgid "submission.list.saveFeatureOrder"
+msgstr "Vista röð"
+
+msgid "publication.required.issue"
+msgstr "Útgáfan verður að vera tengd tölublaði áður en hægt er að birta hana."
+
+msgid "publication.publishedIn"
+msgstr "Birt í <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Á birtingaráætlun fyrir <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "submission.publication"
+msgstr "Útgefið efni"
+
+msgid "publication.status.published"
+msgstr "Útgefið"
+
+msgid "submission.status.scheduled"
+msgstr "Í áætlun"
+
+msgid "publication.status.unscheduled"
+msgstr "Ekki í áætlun"
+
+msgid "submission.publications"
+msgstr "Útgefið efni"
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr "Ártal höfundaréttar er sett sjálfkrafa og byggist á útgáfudegi."
+
+msgid "publication.datePublished"
+msgstr "Útgáfudagur"
+
+msgid "publication.editDisabled"
+msgstr "Búið er að gefa út þessa útgáfu og ekki hægt að breyta henni."
+
+msgid "publication.event.published"
+msgstr "Innsendingin hefur verið gefin út."
+
+msgid "publication.event.scheduled"
+msgstr "Innsendingin hefur verið sett á birtingaráætlun."
+
+msgid "publication.event.unpublished"
+msgstr "Innsendingin hefur verið tekin úr birtingu."
+
+msgid "publication.event.versionPublished"
+msgstr "Ný útgáfa hefur verið birt."
+
+msgid "publication.event.versionScheduled"
+msgstr "Ný útgáfa hefur verið sett á birtingaráætlun."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Útgáfa var tekin úr birtingu."
+
+msgid "publication.invalidSubmission"
+msgstr "Það fannst ekki innsending fyrir þessa birtingu."
+
+msgid "publication.publish"
+msgstr "Gefa út/Birta"
+
+msgid "publication.publish.requirements"
+msgstr "Eftirfarandi kröfur þarf að uppfylla áður en hægt er að birta þetta."
+
+msgid "publication.required.declined"
+msgstr "Ekki er hægt að gefa út handrit sem hefur verið hafnað."
+
+msgid "submission.license.description"
+msgstr ""
+"Leyfið verður sjálfkrafa <a href='{$licenseUrl}' "
+"target='_blank'>{$licenseName}</a> þegar þetta er gefið út."
+
+msgid "submission.copyrightHolder.description"
+msgstr ""
+"Höfundaréttur er sjálfkrafa settur á {$copyright} þegar þetta er gefið út."
+
+msgid "submission.copyrightOther.description"
+msgstr "Tengja höfundarétt á útgefnu handriti á eftirfarandi aðila."
+
+msgid "publication.unpublish"
+msgstr "Taka úr birtingu"
+
+msgid "publication.unpublish.confirm"
+msgstr "Ert þú viss um að þú viljir taka þetta úr birtingu?"
+
+msgid "publication.unschedule.confirm"
+msgstr "Ertu viss um að þú viljir ekki setja þetta á útgáfuáætlun?"
+
+msgid "publication.version.details"
+msgstr "Nánar um útgáfuna fyrir útgáfu {$version}"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "Framleiðsluumræður"
+
+msgid "chapter.volume"
+msgstr "Bindi"
+
+msgid "editor.submission.decision.backToReview"
+msgstr "Senda aftur í ritrýni"
+
+msgid "editor.submission.decision.backToReview.description"
+msgstr ""
+"Afturkalla ákvörðun um að samþykkja þessa innsendingu og senda hana aftur í "
+"ritrýniferli."
+
+msgid "editor.submission.decision.backToReview.log"
+msgstr ""
+"{$editorName} afturkallaði ákvörðun um að samþykkja þessa innsendingu og "
+"sendi hana aftur í ritrýniferli."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "Sent aftur í ritrýni"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed.description"
+msgstr "Innsendingin, {$title}, var send aftur á ritrýnistig."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.notifyAuthorsDescription"
+msgstr ""
+"Sendu höfundum tölvupóst til að láta þá vita að innsending þeirra sé send "
+"aftur á ritrýnistig. Útskýrðu hvers vegna þessi ákvörðun var tekin og "
+"upplýstu höfunda um hvaða frekari ritrýni fari fram."
+
+msgid "publication.chapter.licenseUrl"
+msgstr "Leyfi - vefslóð"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Upphafsinnsendingu lokið."
+
+msgid "reviewer.submission.abstract"
+msgstr "Lýsing"

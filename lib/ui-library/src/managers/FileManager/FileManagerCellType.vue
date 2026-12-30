@@ -7,9 +7,7 @@
 			>
 				{{ localize(file.genre.name) }}
 			</Badge>
-			<Badge
-				v-if="file.fileStage === 'reviewRevision' && file.summaryOfChanges"
-			>
+			<Badge v-if="isRevision(file.fileStage) && file.summaryOfChanges">
 				{{ t('submission.files.amendmentNotice') }}
 			</Badge>
 		</div>
@@ -19,6 +17,7 @@
 import Badge from '@/components/Badge/Badge.vue';
 import TableCell from '@/components/Table/TableCell.vue';
 import {useLocalize} from '@/composables/useLocalize';
+import {isRevision} from './fileLists.js';
 
 defineProps({
 	file: {type: Object, required: true},

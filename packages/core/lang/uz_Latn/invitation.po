@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: uz_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "invitation.role.dateStart"
+msgstr "Boshlanish vaqti"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "Boshlanish vaqti"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "Tugash sanasi"
+
+msgid "acceptInvitation.privacyStatement.btn"
+msgstr "Maxfiylik bayonoti"
+
+msgid "invitation.tableHeader.name"
+msgstr "Ism"

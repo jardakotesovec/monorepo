@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: cnr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.title"
+msgstr "Naslov članka"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Novo podnošenje članka"
+
+msgid "submission.incomplete"
+msgstr "Čeka se odobrenje"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Izjava o privatnosti"
+
+msgid "publication.journalIdentity"
+msgstr "Identitet časopisa"
+
+msgid "publication.status.published"
+msgstr "Objavljeno"
+
+msgid "publication.datePublished"
+msgstr "Datum objavljivanja"
+
+msgid "submission.submit.form.authorRequired"
+msgstr "Najmanje jedan autor je obavezan."
+
+msgid "submission.submit.form.titleRequired"
+msgstr "Molimo unesite naslov vašeg članka."

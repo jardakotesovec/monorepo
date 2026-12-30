@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: rue\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Менаджер субскрибциі"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Менаджеры субскрибциі"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "МенС"

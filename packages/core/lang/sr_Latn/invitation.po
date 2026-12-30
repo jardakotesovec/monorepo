@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: sr_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "invitation.role.dateStart"
+msgstr "Datum početka"
+
+msgid "userInvitation.roleTable.role"
+msgstr "Uloga"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "Datum početka"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "Datum završetka"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "Sačuvaj i nastavi"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "Sačuvaj i nastavi"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "Sačuvaj i nastavi"
+
+msgid "acceptInvitation.privacyStatement.btn"
+msgstr "Izjava o privatnosti"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "Detalji korisnika"
+
+msgid "acceptInvitation.modal.button"
+msgstr "Vidi sve prijave"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "Povratak"
+
+msgid "acceptInvitation.privacyConsent"
+msgstr "Saglasnost o privatnosti"

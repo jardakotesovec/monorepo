@@ -1,0 +1,76 @@
+msgid ""
+msgstr ""
+"Language: mk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "УРН"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Ве молиме, изберете ги предметите на кои треба да се доделуваат URN."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Изберете ги објектите за објавување на кои ќе им бидат доделени униформни "
+"имиња на ресурси (URN):"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "Префикс на URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"Префиксот URN е поправка, никогаш не менувајќи дел од URN (на пр. „Урна: "
+"нбн: де: 0000-“)."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "Додаток на URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Користете стандардни обрасци."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Внесете индивидуална наставка на URN за секоја објавена ставка. .Е најдете "
+"дополнително поле за внесување URN на страницата со метаподатоци на секоја "
+"ставка."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Проверете го бројот"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Бројот за проверка автоматски ќе се пресмета и додаде на крајот, како "
+"последна цифра на URN."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "URL на резолутор"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(на пр. http://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Поставете ги УРН"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Ако ја смените конфигурацијата на URN,така што веќе се доделените URN нема "
+"да бидат засегнати. Откако ќе се зачува конфигурацијата на URN, користете го "
+"ова копче за да ги исчистите сите постојни URN, така што новите поставки ќе "
+"стапат на сила со постојните објекти."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Дали сте сигурни дека сакате да ги избришете сите постојни URN?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "URN не може да се додели бидејќи недостасува сопствената наставка."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Додадете број за проверка"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "URN мора да започне со {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "Моделот на префиксот URN мора да биде во форма \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;."

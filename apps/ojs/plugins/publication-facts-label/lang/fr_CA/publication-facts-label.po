@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart"
+msgstr "Date de début"
+
+msgid "plugins.generic.pfl.label.daysToPublication"
+msgstr "Jours requis pour publier"
+
+msgid "plugins.generic.pfl.label.publisher"
+msgstr "Éditeur"
+
+msgid "plugins.generic.pfl.label.yes"
+msgstr "Oui"

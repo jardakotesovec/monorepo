@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart"
+msgstr "Data di inizio"
+
+msgid "plugins.generic.pfl.label.metric"
+msgstr "Metrica"
+
+msgid "plugins.generic.pfl.label.otherArticles"
+msgstr "Altri articoli"
+
+msgid "plugins.generic.pfl.label.peerReviewers"
+msgstr "Revisori e revisore"
+
+msgid "plugins.generic.pfl.label.authorStatements"
+msgstr "Dichiarazioni dell'autore"
+
+msgid "plugins.generic.pfl.label.dataAvailability"
+msgstr "Disponibilità dei dati"
+
+msgid "plugins.generic.pfl.label.externalFunding"
+msgstr "Fondi esterni"
+
+msgid "plugins.generic.pfl.label.competingInterests"
+msgstr "Conflitti di interesse"
+
+msgid "plugins.generic.pfl.label.daysToPublication"
+msgstr "Giorni alla pubblicazione"
+
+msgid "plugins.generic.pfl.label.indexedIn"
+msgstr "Indicizzato in"
+
+msgid "plugins.generic.pfl.label.academicSociety"
+msgstr "Società"
+
+msgid "plugins.generic.pfl.label.publisher"
+msgstr "Editore"
+
+msgid "plugins.generic.pfl.label.informationFooter"
+msgstr "Per informazioni su questi dati sulla pubblicazione, clicca qui"
+
+msgid "plugins.generic.pfl.label.informationIcon"
+msgstr "Pagina informativa sui dati sulla pubblicazione."
+
+msgid "plugins.generic.pfl.label.notAvailable"
+msgstr "N/D"
+
+msgid "plugins.generic.pfl.label.yes"
+msgstr "Sì"
+
+msgid "plugins.generic.pfl.label.no"
+msgstr "No"
+
+msgid "plugins.generic.pfl.label.publicationFacts"
+msgstr "Publication Facts"
+
+msgid "plugins.generic.pfl.label.thisArticle"
+msgstr "Questo articolo"
+
+msgid "plugins.generic.pfl.label.forThisJournal"
+msgstr "Questa rivista"
+
+msgid "plugins.generic.pfl.label.otherJournals"
+msgstr "Altre riviste"
+
+msgid "plugins.generic.pfl.label.articlesAccepted"
+msgstr "Articoli accettati"
+
+msgid "plugins.generic.pfl.label.editorAndBoard"
+msgstr "Composizione del <a href=\"{$url}\">Comitato editoriale</a>"

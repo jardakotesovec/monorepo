@@ -97,6 +97,7 @@ import StageBubble from '@/components/StageBubble/StageBubble.vue';
 import {useLocalize} from '@/composables/useLocalize';
 import {useProgressStore} from '@/stores/progressStore';
 import WorkflowItems from './components/WorkflowItems.vue';
+import {hasPublicationTab} from './publication/publicationTabs.js';
 import {useWorkflowStore} from './workflowStore';
 
 const props = defineProps({
@@ -116,10 +117,12 @@ const {t} = useLocalize();
 const store = useWorkflowStore(props);
 const {submission} = storeToRefs(store);
 
-/** For the lists of files: the text of one can be edited here. */
-provide('sendFileToEditor', (file) =>
-	store.runAction('fileSendToEditor', {file}),
-);
+/** For the lists of files: the text of one can be edited here, where versions have a text. */
+if (hasPublicationTab('bodyText')) {
+	provide('sendFileToEditor', (file) =>
+		store.runAction('fileSendToEditor', {file}),
+	);
+}
 
 const progressStore = useProgressStore();
 const isRefreshing = computed(() =>

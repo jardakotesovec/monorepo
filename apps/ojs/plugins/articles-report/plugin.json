@@ -1,0 +1,11 @@
+{
+    "name": "articles-report",
+    "apps": ["ojs"],
+    "title": "plugins.reports.articles.displayName",
+    "description": "plugins.reports.articles.description",
+    "version": "2.0.0",
+    "namespace": "ArticlesReport\\",
+    "provider": "ArticlesReportPlugin",
+    "settingsName": "articlereportplugin",
+    "enabledByDefault": true
+}

@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.onix30.displayName"
+msgstr "Plugin Ekspor Monograf ONIX 3.0"
+
+msgid "plugins.importexport.onix30.description"
+msgstr "Ekspor metadata monograf dalam format ONIX 3.0"
+
+msgid "plugins.importexport.onix30.pressMissingFields"
+msgstr ""
+"Penerbit ini tidak memiliki beberapa informasi yang dibutuhkan. Silakan buka "
+"<a href=\"{$url}\">Pengaturan Penerbit</a> dan isi detail yang kurang."
+
+msgid "plugins.importexport.onix30.exportSubmissions"
+msgstr "Ekspor Submisi"

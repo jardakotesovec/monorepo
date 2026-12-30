@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.csv.displayName"
+msgstr "Plugin pro import CSV souborů"
+
+msgid "plugins.importexport.csv.description"
+msgstr "Importovat příspěvky do nakladatelství z CSV souboru."
+
+msgid "plugins.importexport.csv.noSeries"
+msgstr ""
+"Cesta ediční řady {$seriesPath} neexistuje. Není možné ji připojit k "
+"příspěvku."
+
+msgid "plugins.importexport.csv.invalidAuthor"
+msgstr "Autor \"{$author}\" má nesprávný formát a byl přeskočen."

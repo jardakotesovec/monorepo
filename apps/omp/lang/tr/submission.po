@@ -1,0 +1,637 @@
+# Hüseyin Körpeoğlu <yoruyenturk@hotmail.com>, 2021, 2022.
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-17 16:58+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Turkish <http://translate.pkp.sfu.ca/projects/omp/submission/"
+"tr/>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "submission.upload.selectComponent"
+msgstr "Bileşeni Seçin"
+
+msgid "submission.title"
+msgstr "Kitap Başlığı"
+
+msgid "submission.select"
+msgstr "Gönderi Seçin"
+
+msgid "submission.synopsis"
+msgstr "Özet"
+
+msgid "submission.workflowType"
+msgstr "Gönderi Türü"
+
+msgid "submission.workflowType.description"
+msgstr ""
+"Bir kitap, tamamen bir veya daha fazla yazar tarafından yazılmış bir "
+"eserdir. Düzenlenmiş bir cildin (ayrıntıları bu süreçte daha sonra girilen) "
+"her bölüm için farklı yazarları vardır"
+
+msgid "submission.workflowType.editedVolume.label"
+msgstr "Düzenlenmiş Cilt"
+
+msgid "submission.workflowType.editedVolume"
+msgstr "Düzenlenmiş Cilt: Yazarlar kendi bölümleri ile ilişkilendirilir."
+
+msgid "submission.workflowType.authoredWork"
+msgstr "Kitap: Yazarlar bir bütün olarak kitapla ilişkilendirilir."
+
+msgid "submission.workflowType.change"
+msgstr "Değiştir"
+
+msgid "submission.editorName"
+msgstr "{$editorName} (ed)"
+
+msgid "submission.monograph"
+msgstr "Yazı"
+
+msgid "submission.published"
+msgstr "Üretime Hazır"
+
+msgid "submission.fairCopy"
+msgstr "Temiz Nüsha"
+
+msgid "submission.authorListSeparator"
+msgstr "; "
+
+msgid "submission.artwork.permissions"
+msgstr "İzinler"
+
+msgid "submission.chapter"
+msgstr "Bölüm"
+
+msgid "submission.chapters"
+msgstr "Bölümler"
+
+msgid "submission.chapter.addChapter"
+msgstr "Bölüm Ekle"
+
+msgid "submission.chapter.editChapter"
+msgstr "Bölümü Düzenle"
+
+msgid "submission.chapter.pages"
+msgstr "Sayfa"
+
+msgid "submission.copyedit"
+msgstr "Sayfa Düzeni"
+
+msgid "submission.publicationFormats"
+msgstr "Yayın Biçimleri"
+
+msgid "submission.proofs"
+msgstr "Provalar"
+
+msgid "submission.download"
+msgstr "İndir"
+
+msgid "submission.sharing"
+msgstr "Paylaş"
+
+msgid "manuscript.submission"
+msgstr "Yazı Taslağı Gönderimi"
+
+msgid "submission.round"
+msgstr "{$round}. Tur"
+
+msgid "submissions.queuedReview"
+msgstr "Değerlendirmede"
+
+msgid "manuscript.submissions"
+msgstr "Yazı Taslağı Gönderimleri"
+
+msgid "submission.metadata"
+msgstr "Üst Veri"
+
+msgid "grid.action.addChapter"
+msgstr "Yeni bir bölüm oluştur"
+
+msgid "grid.action.editChapter"
+msgstr "Bu bölümü düzenleyin"
+
+msgid "grid.action.deleteChapter"
+msgstr "Bu bölümü sil"
+
+msgid "submission.submit"
+msgstr "Yeni Kitap Gönderimine Başlayın"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Yeni Bir Gönderim Başlatın"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Yeni Gönderi"
+
+msgid "submission.submit.upload"
+msgstr "Gönderi yükle"
+
+msgid "author.volumeEditor"
+msgstr "Cilt Editörü"
+
+msgid "author.isVolumeEditor"
+msgstr "Bu katılımcıyı bu cildin editörü olarak tanımlayın."
+
+msgid "submission.submit.seriesPosition"
+msgstr "Dizi Konumu"
+
+msgid "submission.submit.seriesPosition.description"
+msgstr "Örnekler: Kitap 2, Cilt 2"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Gizlilik Bildirimi"
+
+msgid "submission.submit.contributorRole"
+msgstr "Katkıda bulunan kişinin görevi"
+
+msgid "submission.submit.submissionFile"
+msgstr "Gönderi Dosyası"
+
+msgid "submission.submit.prepare"
+msgstr "Hazırlayın"
+
+msgid "submission.submit.catalog"
+msgstr "Fihrist"
+
+msgid "submission.submit.metadata"
+msgstr "Üst Veri"
+
+msgid "submission.submit.finishingUp"
+msgstr "Tamamlanıyor"
+
+msgid "submission.submit.confirmation"
+msgstr "Onay"
+
+msgid "submission.submit.nextSteps"
+msgstr "Sonraki Adımlar"
+
+msgid "submission.submit.coverNote"
+msgstr "Editöre Kapak Notu"
+
+msgid "submission.submit.generalInformation"
+msgstr "Genel bilgi"
+
+msgid "submission.submit.whatNext.description"
+msgstr ""
+"Yayınevi gönderiniz konusunda bilgilendirildi ve kayıtlarınız için size bir "
+"onay e-postası gönderildi. Editör gönderiyi inceledikten sonra sizinle "
+"iletişime geçecektir."
+
+msgid "submission.submit.checklistErrors"
+msgstr ""
+"Lütfen gönderim kontrol listesindeki maddeleri okuyun ve işaretleyin. "
+"İşaretlenmemiş {$itemsRemaining} öğe var."
+
+msgid "submission.submit.placement"
+msgstr "Gönderi Yerleştirme"
+
+msgid "submission.submit.userGroup"
+msgstr "Benim görevimde şu olarak gönder..."
+
+msgid "submission.submit.noContext"
+msgstr "Bu gönderinin yayınevi bulunamadı."
+
+msgid "grid.chapters.title"
+msgstr "Bölümler"
+
+msgid "grid.copyediting.deleteCopyeditorResponse"
+msgstr "Sayfa Düzeni Editörünün Yüklemesini Sil"
+
+msgid "submission.complete"
+msgstr "Onaylandı"
+
+msgid "submission.incomplete"
+msgstr "Onay Bekliyor"
+
+msgid "submission.editCatalogEntry"
+msgstr "Kayıt"
+
+msgid "submission.catalogEntry.new"
+msgstr "Kayıt Ekle"
+
+msgid "submission.catalogEntry.add"
+msgstr "Seçilenleri Fihriste Ekle"
+
+msgid "submission.catalogEntry.select"
+msgstr "Fihriste eklenecek kitapları bulun"
+
+msgid "submission.catalogEntry.selectionMissing"
+msgstr "Fihriste eklemek için en az bir kitap seçmelisiniz."
+
+msgid "submission.catalogEntry.confirm"
+msgstr "Bu kitabı genel fihriste ekleyin"
+
+msgid "submission.catalogEntry.confirm.required"
+msgstr "Lütfen gönderinin fihriste yerleştirilmeye hazır olduğunu onaylayın."
+
+msgid "submission.catalogEntry.isAvailable"
+msgstr "Bu kitap, genel fihriste eklenmeye hazır."
+
+msgid "submission.catalogEntry.viewSubmission"
+msgstr "Gönderiyi Görüntüle"
+
+msgid "submission.catalogEntry.chapterPublicationDates"
+msgstr "Yayın Tarihleri"
+
+msgid "submission.catalogEntry.disableChapterPublicationDates"
+msgstr "Tüm bölümlerde kitabın yayın tarihi kullanılacaktır."
+
+msgid "submission.catalogEntry.enableChapterPublicationDates"
+msgstr "Her bölümün kendi yayın tarihi olabilir."
+
+msgid "submission.catalogEntry.monographMetadata"
+msgstr "Kitap"
+
+msgid "submission.catalogEntry.catalogMetadata"
+msgstr "Fihrist"
+
+msgid "submission.catalogEntry.publicationMetadata"
+msgstr "Yayın Biçimi"
+
+msgid "submission.event.metadataPublished"
+msgstr "Yazının üst verileri yayınlanmak üzere onaylanmıştır."
+
+msgid "submission.event.metadataUnpublished"
+msgstr "Yazının üst verileri artık yayınlanmamaktadır."
+
+msgid "submission.event.publicationFormatMadeAvailable"
+msgstr "\"{$publicationFormatName}\" yayın biçimi kullanıma sunulmuştur."
+
+msgid "submission.event.publicationFormatMadeUnavailable"
+msgstr "\"{$publicationFormatName}\" yayın biçimi artık mevcut değil."
+
+msgid "submission.event.publicationFormatPublished"
+msgstr "\"{$publicationFormatName}\" yayın biçimi yayınlanmak üzere onaylandı."
+
+msgid "submission.event.publicationFormatUnpublished"
+msgstr "\"{$publicationFormatName}\" yayın biçimi artık yayınlanmıyor."
+
+msgid "submission.event.catalogMetadataUpdated"
+msgstr "Fihrist üst verileri güncellendi."
+
+msgid "submission.event.publicationMetadataUpdated"
+msgstr "\"{$publicationFormatName}\" için yayın biçimi üst verileri güncellendi."
+
+msgid "submission.event.publicationFormatCreated"
+msgstr "\"{$publicationFormatName}\" yayın biçimi oluşturuldu."
+
+msgid "submission.event.publicationFormatRemoved"
+msgstr "\"{$publicationFormatName}\" yayın biçimi kaldırıldı."
+
+msgid "editor.submission.decision.sendExternalReview"
+msgstr "Dış Değerlendirmeye Gönder"
+
+msgid "workflow.review.externalReview"
+msgstr "Dış Değerlendirme"
+
+msgid "submission.upload.fileContents"
+msgstr "Gönderi Bileşeni"
+
+msgid "submission.dependentFiles"
+msgstr "Bağımlı Dosyalar"
+
+msgid "submission.metadataDescription"
+msgstr ""
+"Bu özellikler, yayın içeriğini tanımlamak için kullanılan uluslararası bir "
+"standart olan Dublin Core üst veri setine dayanmaktadır."
+
+msgid "section.any"
+msgstr "Herhangi bir Dizi"
+
+msgid "submission.list.monographs"
+msgstr "Yazılar"
+
+msgid "submission.list.countMonographs"
+msgstr "{$count} yazı"
+
+msgid "submission.list.itemsOfTotalMonographs"
+msgstr "{$total} yazıdan {$count} adedi"
+
+msgid "submission.list.orderFeatures"
+msgstr "Özellikleri Sırala"
+
+msgid "submission.list.orderingFeatures"
+msgstr ""
+"Ana sayfadaki özelliklerin sırasını değiştirmek için sürükleyip bırakın veya "
+"yukarı ve aşağı düğmelerine dokunun."
+
+msgid "submission.list.orderingFeaturesSection"
+msgstr ""
+"{$title} içindeki özelliklerin sırasını değiştirmek için sürükleyip bırakın "
+"veya yukarı ve aşağı düğmelerine dokunun."
+
+msgid "submission.list.saveFeatureOrder"
+msgstr "Sıralamayı Order"
+
+msgid "submission.list.viewEntry"
+msgstr "Girişi Görüntüle"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} Başlık"
+
+msgid "publication.catalogEntry"
+msgstr "Fihrist Girişi"
+
+msgid "publication.catalogEntry.success"
+msgstr "Fihrist girişi ayrıntıları güncellendi."
+
+msgid "publication.pressIdentity"
+msgstr "Yayınevi Kimliği"
+
+msgid "publication.invalidSeries"
+msgstr "Bu yayına ait dizi bulunamadı."
+
+msgid "publication.inactiveSeries"
+msgstr "{$series} (Inactive)"
+
+msgid "publication.required.issue"
+msgstr "Yayın, yayınlanmadan önce bir sayıya atanmalıdır."
+
+msgid "publication.publishedIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a> içinde yayınlandı."
+
+msgid "publication.publish.confirmation"
+msgstr ""
+"Tüm yayın gereksinimleri karşılanmıştır. Bu fihrist girişini herkese açık "
+"hale getirmek istediğinizden emin misiniz?"
+
+msgid "publication.scheduledIn"
+msgstr ""
+"<a href=\"{$issueUrl}\">{$issueName}</a> içinde yayınlanmak üzere planlandı."
+
+msgid "submission.publication"
+msgstr "Yayın"
+
+msgid "publication.status.published"
+msgstr "Yayınlanan"
+
+msgid "submission.status.scheduled"
+msgstr "Planlanmış"
+
+msgid "publication.status.unscheduled"
+msgstr "Planlanmamış"
+
+msgid "submission.publications"
+msgstr "Yayınlar"
+
+msgid "publication.copyrightYearBasis.issueDescription"
+msgstr ""
+"Bir sayıda yayınlandığında telif hakkı yılı otomatik olarak belirlenecektir."
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr "Telif hakkı yılı, yayın tarihine göre otomatik olarak belirlenecektir."
+
+msgid "publication.datePublished"
+msgstr "Yayın Tarihi"
+
+msgid "publication.editDisabled"
+msgstr "Bu sürüm yayınlandı ve düzenlenemez."
+
+msgid "publication.event.published"
+msgstr "Gönderi yayınlandı."
+
+msgid "publication.event.scheduled"
+msgstr "Gönderinin yayınlanması planlandı."
+
+msgid "publication.event.unpublished"
+msgstr "Gönderi yayınlanmadı."
+
+msgid "publication.event.versionPublished"
+msgstr "Yeni bir sürüm yayınlandı."
+
+msgid "publication.event.versionScheduled"
+msgstr "Yeni bir sürüm yayınlanmak üzere planlandı."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Yayından bir sürüm kaldırıldı."
+
+msgid "publication.invalidSubmission"
+msgstr "Bu yayına ilişkin gönderi bulunamadı."
+
+msgid "publication.publish"
+msgstr "Yayınla"
+
+msgid "publication.publish.requirements"
+msgstr ""
+"Bunun yayınlanabilmesi için aşağıdaki gereksinimlerin karşılanması gerekir."
+
+msgid "publication.required.declined"
+msgstr "Reddedilen bir gönderi yayınlanamaz."
+
+msgid "publication.required.reviewStage"
+msgstr ""
+"Gönderinin yayınlanabilmesi için Sayfa Düzenleme veya Üretim aşamalarında "
+"olması gerekir."
+
+msgid "submission.license.description"
+msgstr ""
+"Bu yayınlandığında, ruhsat otomatik olarak <a href='{$licenseUrl}' "
+"target='_blank'>{$licenseName}</a> şeklinde ayarlanacaktır."
+
+msgid "submission.copyrightHolder.description"
+msgstr ""
+"Telif hakkı, yayınlandığında otomatik olarak {$copyright} adına atanacaktır."
+
+msgid "submission.copyrightOther.description"
+msgstr "Aşağıdaki tarafa yayınlanan gönderimler için telif hakkı atayın."
+
+msgid "publication.unpublish"
+msgstr "Yayından kaldır"
+
+msgid "publication.unpublish.confirm"
+msgstr "Bunun yayınlanmasını istemediğinizden emin misiniz?"
+
+msgid "publication.unschedule.confirm"
+msgstr "Bunun yayınlanmak üzere planlanmasını istemediğinizden emin misiniz?"
+
+msgid "publication.version.details"
+msgstr "{$version} sürümü için yayın ayrıntıları"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "Üretim Tartışmaları"
+
+msgid "publication.chapter.landingPage"
+msgstr "Kısım Sayfası"
+
+msgid "publication.chapter.hasLandingPage"
+msgstr ""
+"Bu bölümü kendi sayfasında göster ve kitabın içindekiler tablosundan bu "
+"sayfaya bağlantı ver."
+
+msgid "publication.publish.success"
+msgstr "Yayın durumu başarıyla değiştirildi."
+
+msgid "chapter.volume"
+msgstr "Cilt"
+
+msgid "submission.withoutChapter"
+msgstr "{$name}: Bu bölüm olmadan"
+
+msgid "submission.chapterCreated"
+msgstr " Bölüm oluşturuldu"
+
+msgid "chapter.pages"
+msgstr "Sayfalar"
+
+msgid "editor.submission.decision.sendInternalReview.description"
+msgstr "Bu gönderi iç değerlendirmeye gönderilmeye hazır."
+
+msgid "editor.submission.decision.sendInternalReview.log"
+msgstr "{$editorName} bu gönderiyi iç değerlendirme aşamasına gönderdi."
+
+msgid "editor.submission.decision.sendInternalReview.completed"
+msgstr "İç Değerlendirmeye Gönderildi"
+
+msgid "editor.submission.decision.sendInternalReview.completed.description"
+msgstr ""
+"{$title} başlıklı gönderi iç değerlendirme aşamasına gönderildi. Bu e-"
+"postayı atlamayı seçmediyseniz yazar bilgilendirildi."
+
+msgid "editor.submission.decision.sendInternalReview.notifyAuthorsDescription"
+msgstr ""
+"Yazarlara bu gönderinin iç değerlendirmeye gönderileceğini bildiren bir e-"
+"posta gönderin. Mümkünse yazarlara iç değerlendirme sürecinin ne kadar "
+"sürebileceği ve editörlerden ne zaman yeniden haber bekleyebilecekleri "
+"hakkında bilgi verin."
+
+msgid "editor.submission.decision.promoteFiles.internalReview"
+msgstr "İç değerlendirme aşamasına gönderilecek dosyaları seçin."
+
+msgid "editor.submission.decision.sendExternalReview.log"
+msgstr "{$editorName} bu gönderiyi dış değerlendirme aşamasına gönderdi."
+
+msgid "editor.submission.decision.sendExternalReview.completed"
+msgstr "Dış Değerlendirmeye Gönderildi"
+
+msgid "editor.submission.decision.sendExternalReview.completed.description"
+msgstr "{$title} başlıklı gönderi dış değerlendirme aşamasına gönderildi."
+
+msgid "editor.submission.decision.backToReview"
+msgstr "Değerlendirmeye Geri Gönder"
+
+msgid "editor.submission.decision.backToReview.description"
+msgstr ""
+"Bu gönderiyi kabul etme kararını geri al ve gönderiyi değerlendirme "
+"aşamasına geri gönder."
+
+msgid "editor.submission.decision.backToReview.log"
+msgstr ""
+"{$editorName} bu gönderiyi kabul etme kararını geri aldı ve gönderiyi "
+"değerlendirme aşamasına geri gönderdi."
+
+msgid "editor.submission.decision.sendExternalReview.notifyAuthorsDescription"
+msgstr ""
+"Yazarlara bu gönderinin hakem değerlendirmesine gönderileceğini bildiren bir "
+"e-posta gönderin. Mümkünse yazarlara hakem değerlendirmesi sürecinin ne "
+"kadar sürebileceği ve editörlerden ne zaman yeniden haber bekleyebilecekleri "
+"hakkında bilgi verin."
+
+msgid "editor.submission.decision.promoteFiles.externalReview"
+msgstr "Değerlendirme aşamasına gönderilecek dosyaları seçin."
+
+msgid "editor.submission.recommend.sendExternalReview"
+msgstr "Dış Değerlendirmeye Gönderilmesini Öner"
+
+msgid "editor.submission.recommend.sendExternalReview.description"
+msgstr "Bu gönderinin dış değerlendirme aşamasına gönderilmesini öner."
+
+msgid "editor.submission.recommend.sendExternalReview.log"
+msgstr ""
+"{$editorName} bu gönderinin dış değerlendirme aşamasına gönderilmesini "
+"önerdi."
+
+msgid "doi.submission.incorrectContext"
+msgstr ""
+"Şu gönderi için DOI oluşturulamadı: {$pubObjectTitle}. Gönderi mevcut "
+"yayınevi bağlamında bulunmuyor."
+
+msgid "publication.chapter.licenseUrl"
+msgstr "Lisans URL'si"
+
+msgid "publication.chapterDefaultLicenseURL"
+msgstr "Varsayılan Bölüm Lisansı URL'si"
+
+msgid "submission.copyright.description"
+msgstr ""
+"Lütfen bu yayınevine yapılan gönderilere ilişkin telif hakkı koşullarını "
+"okuyun ve anlayın."
+
+msgid "submission.wizard.notAllowed.description"
+msgstr ""
+"Yazarların editoryal ekip tarafından kaydedilmesi gerektiğinden bu "
+"yayınevine gönderi yapmanıza izin verilmiyor. Bunun bir hata olduğunu "
+"düşünüyorsanız lütfen <a href='mailto:{$email}'>{$name}</a> ile iletişime "
+"geçin."
+
+msgid "submission.wizard.sectionClosed.message"
+msgstr ""
+"{$contextName}, {$section} serisine gönderi kabul etmiyor. Gönderinizi "
+"kurtarmak için yardıma ihtiyacınız varsa lütfen <a "
+"href='mailto:{$email}'>{$name}</a> ile iletişime geçin."
+
+msgid "submission.sectionNotFound"
+msgstr "Bu gönderinin serisi bulunamadı."
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Bu seriye yalnızca editoryal ekip gönderi yapabilir."
+
+msgid "submission.wizard.submitting.monograph"
+msgstr "Bir <strong>Monografi</strong> gönderiliyor."
+
+msgid "submission.wizard.submitting.monographInLanguage"
+msgstr ""
+"<strong>{$language}</strong> dilinde bir <strong>Monografi</strong> "
+"gönderiliyor."
+
+msgid "submission.wizard.submitting.editedVolume"
+msgstr "Bir <strong>Editörlü Kitap</strong> gönderiliyor."
+
+msgid "submission.wizard.submitting.editedVolumeInLanguage"
+msgstr ""
+"<strong>{$language}</strong> dilinde bir <strong>Editörlü Kitap</strong> "
+"gönderiliyor."
+
+msgid "submission.wizard.chapters.description"
+msgstr ""
+"Lütfen bu gönderinin tüm bölümlerini girin. Editörlü bir kitap "
+"gönderiyorsanız, her bölüm için o bölümün katkıda bulunanlarının "
+"belirtildiğinden emin olun."
+
+msgid "publication.chapter.landingPage.doi.description"
+msgstr ""
+"(Bu bölümün DOI'si olduğu için her zaman kendi sayfasında gösterilecektir.)"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "Değerlendirmeye Geri Gönderildi"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed.description"
+msgstr "{$title} başlıklı gönderi değerlendirme aşamasına geri gönderildi."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.notifyAuthorsDescription"
+msgstr ""
+"Yazarlara gönderilerinin değerlendirme aşamasına geri gönderildiğini "
+"bildiren bir e-posta gönderin. Bu kararın neden verildiğini açıklayın ve "
+"yazarı hangi ek değerlendirmenin yapılacağı konusunda bilgilendirin."
+
+msgid "submission.stage.externalReviewWithRound"
+msgstr "Dış Değerlendirme ({$round}. Tur)"
+
+msgid "submission.dashboard.view.reviewInternal"
+msgstr "İç değerlendirmedekilerin tümü"
+
+msgid "submission.stage.internalReviewWithRound"
+msgstr "İç Değerlendirme ({$round}. Tur)"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "İlk gönderi tamamlandı."
+
+msgid "reviewer.submission.abstract"
+msgstr "Açıklama"

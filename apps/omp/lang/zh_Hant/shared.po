@@ -1,0 +1,84 @@
+msgid ""
+msgstr ""
+"Language: zh_Hant\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "聯絡"
+
+msgid "article.abstract"
+msgstr "摘要"
+
+msgid "article.authors"
+msgstr "作者"
+
+msgid "article.details"
+msgstr "詳細資訊"
+
+msgid "article.metadata"
+msgstr "元資料"
+
+msgid "article.subject"
+msgstr "關鍵字詞"
+
+msgid "common.payment"
+msgstr "付款"
+
+msgid "editor.article.coverImage"
+msgstr "封面圖像"
+
+msgid "manager.language.forms"
+msgstr "表格"
+
+msgid "manager.language.submissions"
+msgstr "投稿"
+
+msgid "manager.language.ui"
+msgstr "用戶介面"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "用戶必須先註冊及登入以閱覽開放取用內容。"
+
+msgid "publication.publicationDate"
+msgstr "出版日期"
+
+msgid "reviewer.article.recommendation"
+msgstr "推薦"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "檢查步驟"
+
+msgid "search.authorDetails"
+msgstr "作者資訊"
+
+msgid "search.results.orderBy"
+msgstr "次序排列按"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "致作者及編輯"
+
+msgid "submission.copyediting"
+msgstr "審稿中"
+
+msgid "submission.logType.review"
+msgstr "評審"
+
+msgid "submission.preview"
+msgstr "預覽"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "投稿核對清單"
+
+msgid "submissions.published"
+msgstr "出版日期"
+
+msgid "user.profile.profileImage"
+msgstr "頭像"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "您必須同意此網站的隱私聲明。"
+
+msgid "editor.issues.pages"
+msgstr "頁"

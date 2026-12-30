@@ -1,0 +1,846 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+
+msgid "about.authorGuidelines"
+msgstr "執筆要項"
+
+msgid "about.contact"
+msgstr "雑誌の連絡先"
+
+msgid "about.copyrightNotice"
+msgstr "著作権表示"
+
+msgid "about.editorialPolicies"
+msgstr "編集ポリシー"
+
+msgid "about.focusAndScope"
+msgstr "対象と範囲"
+
+msgid "about.onlineSubmissions.login"
+msgstr "ログイン画面へ"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "新規投稿"
+
+msgid "about.onlineSubmissions.register"
+msgstr "ユーザー登録画面へ"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "投稿のために{$login}または{$register}してください。"
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission}または{$viewSubmissions}。"
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "<a href=\"{$url}\">{$name}</a> へ新規投稿をする。"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "保留中の投稿の閲覧"
+
+msgid "about.openAccessPolicy"
+msgstr "オープンアクセスポリシー"
+
+msgid "about.privacyStatement"
+msgstr "個人情報の扱いについて"
+
+msgid "about.publicationFrequency"
+msgstr "出版頻度"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "投稿前の確認リスト"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "投稿プロセスの1つとして、著者は投稿物が以下のすべての事項を満たしていることを確認する必要があります。これらのガイドラインに従っていないと投稿物は著者の元に返されます場合があります。"
+
+msgid "about.submissions"
+msgstr "投稿"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "パスに使用できる文字列は半角英数字・ハイフン（-）・アンダーバー（_）のみです。先頭および末尾文字は必ず半角英数字を使用してください。"
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "パスは必須です。"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "タイトルは必須です。"
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "マークの付いた言語は不完全な場合があります。"
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>注意</h4>\n<p>設定ファイルを更新できませんでした。設定の変更を適用するためには、<tt>config.inc.php</tt>をエディタで開いて、以下の内容に置き換える必要があります。</p>"
+
+msgid "archive.archivesPageNumber"
+msgstr "アーカイブ - ページ{$pageNumber}"
+
+msgid "article.abstract"
+msgstr "要旨"
+
+msgid "article.authors"
+msgstr "著者"
+
+msgid "article.details"
+msgstr "詳細"
+
+msgid "article.metadata"
+msgstr "メタデーター"
+
+msgid "article.subject"
+msgstr "キーワード"
+
+msgid "author.submit"
+msgstr "新規投稿"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} 項目"
+
+msgid "catalog.category.heading"
+msgstr "全項目"
+
+msgid "common.homePageHeader.altText"
+msgstr "ページヘッダー"
+
+msgid "common.payment"
+msgstr "支払い"
+
+msgid "common.payments"
+msgstr "支払い"
+
+msgid "default.genres.dataAnalysis"
+msgstr "データ分析"
+
+msgid "default.genres.dataSet"
+msgstr "データセット"
+
+msgid "default.genres.researchInstrument"
+msgstr "研究装置"
+
+msgid "default.genres.researchMaterials"
+msgstr "研究材料"
+
+msgid "default.genres.researchResults"
+msgstr "研究結果"
+
+msgid "default.genres.sourceTexts"
+msgstr "ソーステキスト"
+
+msgid "default.genres.transcripts"
+msgstr "筆記録"
+
+msgid "default.groups.abbrev.editor"
+msgstr "JE"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "SubM"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "査読者"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "購読担当者"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "査読者"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "購読担当者"
+
+msgid "doi.editor.assignDoi"
+msgstr "DOI {$pubId} をこの {$pubObjectType} に割り当て"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI {$pubId} が割り当てられました。DOIを編集するには、<a href=\"{$doiManagementLink}\">DOI管理ページ</a>にアクセスしてください。"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "カスタムサフィックスがないため、DOIを割り当てられません。"
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "未解決のパターンが含まれているため、DOI {$pubId} を割り当てられません。"
+
+msgid "doi.editor.assigned"
+msgstr "DOIはこの {$pubObjectType} に割り当てられています。"
+
+msgid "doi.editor.canBeAssigned"
+msgstr "表示されているDOIはプレビューです。DOIを割り当てるには、チェックボックスを選択してフォームを保存してください。"
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "クリア"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "既存のDOIを削除してもよろしいですか？"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "カスタムサフィックスがないため、DOIを割り当てられません。"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "割り当て"
+
+msgid "doi.editor.doi.description"
+msgstr "DOIは {$prefix} で始まる必要があります。"
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "ゲラ"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "指定されたDOIサフィックスは、別の公開済み項目で既に使用されています。一意のDOIサフィックスを入力してください。"
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOIは {$doiPrefix} で始まる必要があります。"
+
+msgid "doi.editor.patternNotResolved"
+msgstr "未解決のパターンが含まれているため、DOIを割り当てられません。"
+
+msgid "doi.editor.preview.objects"
+msgstr "項目"
+
+msgid "doi.editor.preview.publication"
+msgstr "この出版物のDOIは {$doi} になります。"
+
+msgid "doi.editor.preview.publication.none"
+msgstr "この出版物にはDOIが割り当てられていません。"
+
+msgid "doi.manager.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "DOIを再割当"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "既存のすべてのDOIを削除してもよろしいですか？"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "DOI設定を変更しても、すでに割り当てられたDOIには影響しません。既存DOIを削除すると、新しい設定に基づいて再割当できます。"
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "ゲラ用のDOIサフィックスパターンを入力してください。"
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "ゲラ用"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "デジタルオブジェクト識別子（DOI）を割り当てる出版物を選択してください:"
+
+msgid "editor.article.coverImage"
+msgstr "表紙画像"
+
+msgid "editor.issues.pages"
+msgstr "ページ"
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "投稿「{$title}」は不採用され、アーカイブに送信されました。スキップすることを選択したものを除き、すべての通知が送信されました。"
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "いずれかの投稿ステージにすでにアップロードされているファイルは、以下の「含める」チェックボックスをチェックして「検索」をクリックすることで、校正リストに追加することができます：利用可能なすべてのファイルがリストアップされ、含めるために選択することができます。"
+
+msgid "editor.submissionArchive"
+msgstr "投稿物アーカイブ"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "支払い金額"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "支払い金額の通貨（USDなど）"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "決済の種類の名称"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\n詳しいお知らせを読むためにウェブサイト<a href=\"{$announcementUrl}\">をご覧ください。</a>."
+
+msgid "emails.layoutComplete.subject"
+msgstr "ゲラ作成の完了"
+
+msgid "emails.layoutRequest.subject"
+msgstr "投稿{$submissionId}は{$contextAcronym}での制作準備が整いました"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "{$siteTitle}のウェブサイトにログインするパスワードのリセット依頼を受け取りました。<br />\n<br />\nリセット依頼をした覚えがない場合は、申し訳ありませんが、このメールを無視し、パスワードは変更しないでください。パスワードのリセットを希望される場合は、下記のURLをクリックしてください。<br />\n<br />\nパスワードのリセット: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "パスワードリセットの確認"
+
+msgid "emails.submissionAckNotAuthor.body"
+msgstr "<p>{$recipientName} 様</p><p>貴方は、『{$contextName}』への投稿の共著者として登録されていました。投稿者 {$submitterName} は、下記の詳細を提供しました:</p><p>{$submissionTitle}'',{$authorsWithAffiliation}</p><p>これらの詳細のいずれかが間違っている場合、またはこの投稿に名前を載せたくない場合は、私に連絡してください。</p><p>貴方の研究の場として『{$contextName}』をご検討いただきありがとうございます。</p><p>よろしくお願いいたします。</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "投稿のお礼"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}様<br />\n<br />\n雑誌『{$contextName}』用のアカウントを作成しました。このアカウントを有効にするには、メールアドレスの確認が必要です。以下のリンクをクリックして確認してください。<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nありがとうございました。<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "アカウントの確認"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}様<br />\n<br />\n{$siteTitle}でアカウントを作成しました。このアカウントを有効にするには、メールアドレスの確認が必要です。以下のリンクをクリックして確認してください。<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nありがとうございました。<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "アカウントの確認"
+
+msgid "grid.action.addGalley"
+msgstr "ゲラを追加"
+
+msgid "grid.action.approveProof"
+msgstr "ゲラ刷りのために、この校正を承認する。"
+
+msgid "grid.action.pageProofApproved"
+msgstr "本校正はゲラ刷りのための承認を得ました。"
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>このゲラを出版することを承認する。</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>このゲラの承認を削除する。</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "ゲラ承認"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "承認済み"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "承認待ち"
+
+msgid "grid.genres.title.short"
+msgstr "要素"
+
+msgid "help.goToEditPage"
+msgstr "{$sectionTitle}を編集"
+
+msgid "help.searchReturnResults"
+msgstr "検索結果に戻る"
+
+msgid "log.editor.archived"
+msgstr "投稿物 {$submissionId} がアーカイブされた。"
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName}が投稿物 {$submissionId} の編集者に任命された。"
+
+msgid "log.editor.restored"
+msgstr "投稿物 {$submissionId} がキューに格納された。"
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName}が{$proofreaderName}を投稿物 {$submissionId} の校正者に任命した。"
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName}がスケジューリングのために {$submissionId} を投稿した。"
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} が投稿物 {$submissionId} の{$round}回目の査読を受諾した。"
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} が投稿物 {$submissionId} の{$round}回目の査読を謝絶した。"
+
+msgid "log.review.reviewDueDateSet"
+msgstr "投稿物 {$submissionId} の{$reviewerName}による{$round}回目の査読の期限日が{$reviewDueDate}に設定された。"
+
+msgid "mailable.layoutComplete.name"
+msgstr "ゲラ完了"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "新しいバージョン作成"
+
+msgid "manager.language.forms"
+msgstr "フォーム"
+
+msgid "manager.language.submissions"
+msgstr "投稿物"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "このリンクは、「設定」→「連絡先」で連絡先情報を入力した場合にのみ表示されます。"
+
+msgid "manager.people.allUsers"
+msgstr "すべての登録ユーザー"
+
+msgid "manager.people.confirmDisable"
+msgstr "このユーザーを無効にしますか？この処理によってユーザーはシステムにログインできなくなります。\n\nアカウントを無効にする理由をユーザーに対して連絡したほうがよいかもしれません。"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "既存のユーザーを登録する"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "別のユーザーアカウントに統合するユーザー（複数可）を選択します（例：誰かが2つのユーザーアカウントを持っている場合など）。最初に選択したアカウントは削除され、投稿や査読割り当てなどはすべて2番目のアカウントに帰属します。"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "前のユーザーの著者権限や査読者任命などを帰属させるユーザーを選択します。"
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "アブストラクトは不要"
+
+msgid "manager.sections.confirmDelete"
+msgstr "このセクションを永久に削除してよろしいですか？"
+
+msgid "manager.sections.create"
+msgstr "セクションの作成"
+
+msgid "manager.sections.policy"
+msgstr "セクションポリシー"
+
+msgid "manager.sections.wordCount"
+msgstr "ワード数"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "このセクションのアブストラクトの単語数の制限（制限なしの場合は0）"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "コンテンツ"
+
+msgid "manager.setup.addAboutItem"
+msgstr "アバウトアイテムを追加"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "チェックリストアイテムを追加"
+
+msgid "manager.setup.addItem"
+msgstr "アイテムを追加"
+
+msgid "manager.setup.addNavItem"
+msgstr "アイテムを追加"
+
+msgid "manager.setup.addSponsor"
+msgstr "スポンサー組織の追加"
+
+msgid "manager.setup.announcements"
+msgstr "お知らせ"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "導入"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "アナウンスページに表示したい情報を入力してください。"
+
+msgid "manager.setup.customizingTheLook"
+msgstr "ステップ 5. 見た目のカスタマイズ"
+
+msgid "manager.setup.details"
+msgstr "詳細"
+
+msgid "manager.setup.discipline"
+msgstr "学問分野とサブ分野"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(例えば、歴史、教育、社会学、心理学、カルチュラル・スタディーズ、法学)"
+
+msgid "manager.setup.editorDecision"
+msgstr "編集方針"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "バウンスアドレス"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "不達のメールは、このアドレスにエラーメッセージがだされます。"
+
+msgid "manager.setup.emailSignature"
+msgstr "署名"
+
+msgid "manager.setup.emails"
+msgstr "メールアドレスの識別"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "アナウンスの有効化"
+
+msgid "manager.setup.focusAndScope"
+msgstr "対象と範囲"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "著者が論文の索引を作るために"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "主たる連絡先の電子メールは必須です。"
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "主たる連絡先の氏名は必須です。"
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "投稿ごとの査読者数が必要です。"
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "サポートメールが必要です。"
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "サポート名は必須です。"
+
+msgid "manager.setup.generalInformation"
+msgstr "基本情報"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "ステップ1. ディテールにこだわる"
+
+msgid "manager.setup.guidelines"
+msgstr "ガイドライン"
+
+msgid "manager.setup.information"
+msgstr "情報"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "著者の方へ"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "図書館員の方へ"
+
+msgid "manager.setup.information.forReaders"
+msgstr "読者の皆様へ"
+
+msgid "manager.setup.institution"
+msgstr "発行機関"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "ページあたりの項目"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "別のページで後続のアイテムを表示する前に、リストに表示するアイテム（投稿、ユーザー、割り当ての編集など）の数を制限することができます。"
+
+msgid "manager.setup.labelName"
+msgstr "ラベル名"
+
+msgid "manager.setup.lists"
+msgstr "リスト"
+
+msgid "manager.setup.look"
+msgstr "見た目"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "基本的な編集ステップの管理"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "管理・公開設定"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "画像ファイルがアップロードされていません。"
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "スタイルシートがアップロードされていません。"
+
+msgid "manager.setup.note"
+msgstr "注意"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "ホームページに表示"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "トップページに表示するお知らせの数です。何も表示しない場合は、この項目を空にします。"
+
+msgid "manager.setup.numPageLinks"
+msgstr "ページリンク"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "リスト内の後続ページに表示するリンクの数を制限する。"
+
+msgid "manager.setup.onlineIssn"
+msgstr "オンライン ISSN"
+
+msgid "manager.setup.policies"
+msgstr "ポリシー"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSNの印刷"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "校正手順"
+
+msgid "manager.setup.publisher"
+msgstr "出版社"
+
+msgid "manager.setup.referenceLinking"
+msgstr "参考リンク集"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "オープンアクセスコンテンツの閲覧には、ユーザー登録とログインが必要です。"
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "査読ガイドライン"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "自動メールリマインダー"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "ファイルアクセスの制限"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "査読者には、査読に同意するまで投稿ファイルへのアクセス権が与えられません。"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "1クリック査読者アクセス"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "査読者への招待メールに、安全なリンクを記載する。"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "検索インデックス"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Googleなどの検索エンジンがあなたのサイトを発見・表示するのに役立ちます。<a href=\"{$sitemapUrl}\" target=\"_blank\">サイトマップ</a>を送信することをお勧めします。"
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "セクションとセクション編集者"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "常にゲラ刷りへのリンクを表示し、アクセス制限を示す。"
+
+msgid "manager.setup.siteAccess.view"
+msgstr "サイトアクセス"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(例：光合成、ブラックホール、4色地図問題、ベイズ理論）"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "キーワード"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "キーワードやトピックの例を著者へのガイドとして提供する"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "投稿規定"
+
+msgid "manager.setup.submissions.description"
+msgstr "著者ガイドライン、著作権、索引（登録を含む）などの情報です。"
+
+msgid "manager.setup.typeExamples"
+msgstr "(例：歴史的調査、疑似実験、文学的分析、調査・インタビューなど）"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "タイプ（手法・アプローチ）"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "この分野に関連する研究の種類、方法、およびアプローチの例を示す"
+
+msgid "manager.setup.useImageTitle"
+msgstr "タイトル画像"
+
+msgid "manager.setup.useTextTitle"
+msgstr "タイトル文字"
+
+msgid "manager.setup.userRegistration"
+msgstr "ユーザー登録"
+
+msgid "navigation.infoForAuthors"
+msgstr "論文著者の皆さまへ"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "論文著者の皆さまへ"
+
+msgid "navigation.infoForLibrarians"
+msgstr "図書館員の皆さまへ"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "図書館員の皆さまへ"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "承認待ち。"
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"参加者リストの「任命」リンクを使用して、ゲラを作成するユーザーを割り当てくだ"
+"さい。"
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "ゲラ作成待ち中。"
+
+msgid "notification.type.editing"
+msgstr "編集イベント"
+
+msgid "notification.type.public"
+msgstr "公的なお知らせ"
+
+msgid "notification.type.reviewing"
+msgstr "査読イベント"
+
+msgid "notification.type.site"
+msgstr "サイトイベント"
+
+msgid "notification.type.submissions"
+msgstr "投稿イベント"
+
+msgid "notification.type.userComment"
+msgstr "「{$title}」について読者からコメントがあった"
+
+msgid "publication.publishedIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a>で公開されました。"
+
+msgid "publication.scheduledIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a>で公開予定です。"
+
+msgid "reviewer.article.recommendation"
+msgstr "審査結果"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "査読処理"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "査読結果の審査結果を選択し、[投稿結果を編集者に送付]ボタンをクリックして、査読処理を完了させてください。審査結果を選択する前に、コメントを入力するか、ファイルをアップロードする必要があります。"
+
+msgid "search.authorDetails"
+msgstr "著者情報"
+
+msgid "search.results.orderBy"
+msgstr "結果の並べ替え"
+
+msgid "search.results.orderBy.author"
+msgstr "筆者名"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "人気（全期間）"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "人気（先月）"
+
+msgid "search.results.orderBy.relevance"
+msgstr "関連度"
+
+msgid "search.results.orderDir.asc"
+msgstr "昇順"
+
+msgid "search.results.orderDir.desc"
+msgstr "降順"
+
+msgid "section.abbreviation"
+msgstr "セクション名略称"
+
+msgid "section.any"
+msgstr "任意のセクション"
+
+msgid "section.section"
+msgstr "セクション"
+
+msgid "section.title"
+msgstr "セクション名"
+
+msgid "stats.name.submissionsPublished"
+msgstr "公開投稿"
+
+msgid "stats.publications.abstracts"
+msgstr "アブストラクト"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "日付ごとのアブストラクトの総閲覧数"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "日付ごとのファイルの総閲覧数"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "著者と編集者に"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "編集者に"
+
+msgid "submission.complete"
+msgstr "完了"
+
+msgid "submission.copyediting"
+msgstr "原稿整理中"
+
+msgid "submission.dashboard.view.published"
+msgstr "公開済み"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "公開予定"
+
+msgid "submission.incomplete"
+msgstr "承認待ち"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "リモートでホストされるコンテンツのURL"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "このゲラは別サイトで公開される予定です。"
+
+msgid "submission.pageProofs"
+msgstr "校正"
+
+msgid "submission.queries.production"
+msgstr "制作ディスカッション"
+
+msgid "submission.round"
+msgstr "ラウンド&nbsp;{$round}"
+
+msgid "submission.sectionNotFound"
+msgstr "この投稿のセクションが見つかりませんでした。"
+
+msgid "submission.sectionOptions"
+msgstr "セクション・オプション"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "このセクションに投稿できるのは編集スタッフのみです。"
+
+msgid "submission.status.published"
+msgstr "公開済"
+
+msgid "submission.status.scheduled"
+msgstr "予約済み"
+
+msgid "submission.submit.contributorRole"
+msgstr "寄稿者の役割"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "新規投稿の開始："
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "新規投稿"
+
+msgid "submission.submit.privacyStatement"
+msgstr "個人情報の扱いについて"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "投稿前の確認リスト"
+
+msgid "submission.submit.userGroup"
+msgstr "...の役割として提出"
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "投稿を評価する際に、編集部が知っておくべきと思われる情報を追加してください。"
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "<strong>{$title}</strong>という投稿は、編集部による査読のため、<strong>{$context}</strong>に提出されます。この投稿でよろしいですか？"
+
+msgid "submissions.queuedReview"
+msgstr "査読中"
+
+msgid "user.authorization.representationNotFound"
+msgstr "要求されたゲラが見つかりませんでした。"
+
+msgid "user.profile.profileImage"
+msgstr "プロフィール画像"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "本サイトの個人情報保護方針に同意する必要があります。"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "指定したパスワードは短すぎます。"
+
+msgid "user.register.otherContextRoles"
+msgstr "以下の役割を要求します。"
+
+msgid "user.register.privacyStatement"
+msgstr "個人情報の扱いについて"
+
+msgid "user.register.reviewerInterests"
+msgstr "査読可能な分野（分野と研究手法）を指定してください。"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "はい、{$userGroup}役割を要求します。"
+
+msgid "userAccess.search"
+msgstr "ユーザー名、役割、または所属を入力"
+
+msgid "userInvitation.searchUser.stepDescription"
+msgstr "ユーザーが存在しない場合は、役割への招待を送信できます。既存ユーザーの場合は、ユーザー情報を確認し、追加の役割へ招待できます。"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "初回投稿が完了した。"
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>{$recipientName} 様、</p><p>下記の投稿は送信されましたが、編集者が割り当てられていません。</p><p><a href=\"{$submissionUrl}\">「{$submissionTitle}」</a><br />{$authors}</p><p><b>概要</b></p>{$submissionAbstract}<p>上記のタイトルをクリックし、[参加者] セクションで編集者を割り当てることで、投稿の責任者となる編集者を割り当ててください。</p><hr><p>これは <a href=\"{$contextUrl}\">『{$contextName}』</a> からの自動送信メールです。</p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "新規投稿には担当編集者が必要: 「{$submissionTitle}」"
+
+msgid "section.sections"
+msgstr "セクション"
+
+msgid "archive.archives"
+msgstr "アーカイブ"

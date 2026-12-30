@@ -1,0 +1,184 @@
+msgid ""
+msgstr ""
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.copyedit"
+msgstr "Әд.Ред."
+
+msgid "submission.round"
+msgstr "{$round}&nbsp;раунд"
+
+msgid "submissions.queuedReview"
+msgstr "Рецензияда"
+
+msgid "submission.metadata"
+msgstr "Метадеректер"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Жаңа материалды жіберуді бастаңыз"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Жаңа материал"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Құпиялылық туралы мәлімдеме"
+
+msgid "submission.submit.contributorRole"
+msgstr "Автордың рөлі"
+
+msgid "submission.submit.metadata"
+msgstr "Метадеректер"
+
+msgid "submission.submit.confirmation"
+msgstr "Растау"
+
+msgid "submission.submit.nextSteps"
+msgstr "Келесі қадамдар"
+
+msgid "submission.submit.generalInformation"
+msgstr "жалпы ақпарат"
+
+msgid "submission.submit.userGroup"
+msgstr "Менің топтағы рөлімді ескере отырып жіберу."
+
+msgid "submission.complete"
+msgstr "Мақұлданды"
+
+msgid "submission.incomplete"
+msgstr "Мақұлдауды күтуде"
+
+msgid "submission.catalogEntry.viewSubmission"
+msgstr "Материалды қарау"
+
+msgid "submission.dependentFiles"
+msgstr "Тәуелді файлдар"
+
+msgid "submission.list.saveFeatureOrder"
+msgstr "Талапты сақтау"
+
+msgid "publication.publishedIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a> жарияланды."
+
+msgid "publication.scheduledIn"
+msgstr ""
+"<a href=\"{$issueUrl}\">{$issueName} </a> сайтында жариялануы жоспарланған."
+
+msgid "submission.publication"
+msgstr "Басылым"
+
+msgid "publication.status.published"
+msgstr "Жариялаған"
+
+msgid "submission.status.scheduled"
+msgstr "Жоспарланған"
+
+msgid "publication.status.unscheduled"
+msgstr "Жоспардан алынды"
+
+msgid "submission.publications"
+msgstr "Басылымдар"
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr ""
+"Авторлық құқық жылы жариялану күніне байланысты автоматты түрде орнатылады."
+
+msgid "publication.datePublished"
+msgstr "Жарияланған күні"
+
+msgid "publication.editDisabled"
+msgstr "Бұл нұсқа жарияланды және оны өңдеу мүмкін емес."
+
+msgid "publication.event.published"
+msgstr "Материал жарияланды."
+
+msgid "publication.event.scheduled"
+msgstr "Материалды жариялау жоспарланған."
+
+msgid "publication.event.unpublished"
+msgstr "Материал басылымнан алынып тасталды."
+
+msgid "publication.event.versionPublished"
+msgstr "Жаңа нұсқа жарияланды."
+
+msgid "publication.event.versionScheduled"
+msgstr "Жаңа нұсқа жариялауға жоспарланған."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Нұсқа жариялаудан алынып тасталды."
+
+msgid "publication.invalidSubmission"
+msgstr "Бұл басылымға арналған материал табылмады."
+
+msgid "publication.publish"
+msgstr "Жариялау"
+
+msgid "publication.publish.requirements"
+msgstr "Жарияламас бұрын келесі талаптарды орындау қажет."
+
+msgid "publication.required.declined"
+msgstr "Қабылданбаған материалды жариялау мүмкін емес."
+
+msgid "submission.license.description"
+msgstr ""
+"Автоматты түрде, жарияланғаннан кейін <a href='{$licenseUrl}' "
+"target='_blank'> {$licenseName} </a> лицензиясы тағайындалады."
+
+msgid "submission.copyrightHolder.description"
+msgstr "Авторлық құқық {$copyright} жарияланғаннан кейін бекітіледі."
+
+msgid "submission.copyrightOther.description"
+msgstr "Жарияланған материалға авторлық құқықты келесі тұжырыммен бекітіңіз."
+
+msgid "publication.unpublish"
+msgstr "Жариялаудан бас тарту"
+
+msgid "publication.unpublish.confirm"
+msgstr "Бұл материалды жариялағыңыз келмейтініне сенімдісіз бе?"
+
+msgid "publication.unschedule.confirm"
+msgstr "Сіз бұл жазбаны жариялауды жоспарлағыңыз келмейтініне сенімдісіз бе?"
+
+msgid "publication.version.details"
+msgstr "{$version} нұсқасы үшін ақпарат жариялануда"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "Басылым туралы пікірталастар"
+
+msgid "editor.submission.decision.backToReview"
+msgstr "Шолуға қайта оралу"
+
+msgid "editor.submission.decision.backToReview.description"
+msgstr ""
+"Бұл материалды қабылдау туралы шешімді өзгертіп, оны тексеру кезеңіне қайта "
+"жіберіңіз."
+
+msgid "editor.submission.decision.backToReview.log"
+msgstr ""
+"{$editorName} бұл материалды қабылдау шешімін өзгертіп, оны қайта қарау "
+"кезеңіне жіберді."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "Қайта қарауға жіберілді"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed.description"
+msgstr "{$title} атты материалы қайта қарау кезеңіне жіберілді."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.notifyAuthorsDescription"
+msgstr ""
+"Авторларға олардың материалы қайта қарау кезеңіне жіберілетінін хабарлау "
+"үшін электрондық хат жіберіңіз. Неліктен бұл шешім қабылданғанын "
+"түсіндіріңіз және авторға материалдың әрі қарай өтетін кезеңдері  жайлы "
+"хабарлаңыз."
+
+msgid "publication.chapter.licenseUrl"
+msgstr "URL лицензиясының мекенжайы"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Материалды бастапқы жіберу аяқталды."

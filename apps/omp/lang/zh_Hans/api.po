@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "api.publications.403.submissionsDidNotMatch"
+msgstr "您请求的出版物不是本稿件的一部分。"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "该版块不再接收提交稿件。"

@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Language: kab\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.description"
+msgstr "Aglam"
+
+msgid "common.action"
+msgstr "Tigawt"
+
+msgid "common.active"
+msgstr "D urmid"
+
+msgid "common.create"
+msgstr "Snulfu-d"
+
+msgid "common.description"
+msgstr "Aglam"
+
+msgid "common.details"
+msgstr "Talqayt"
+
+msgid "common.edit"
+msgstr "Ẓreg"
+
+msgid "common.enable"
+msgstr "Rmed"
+
+msgid "common.notes"
+msgstr "Tizmilin"
+
+msgid "common.options"
+msgstr "Tixtiṛiyin"
+
+msgid "common.remove"
+msgstr "Kkes"
+
+msgid "common.user"
+msgstr "Aseqdac"
+
+msgid "icon.edit.alt"
+msgstr "Ẓreg"
+
+msgid "navigation.user"
+msgstr "Aseqdac"

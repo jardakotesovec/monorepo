@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.crossref.error.publisherNotConfigured"
+msgstr "Du mangler at indskrive en udgiver af tidsskriftet! Der skal tilføjes en udgiverinstitution på <a href=\"{$journalSettingsUrl}\" target=\"_blank\">Konfigurationssiden</a>."
+
+msgid "plugins.importexport.crossref.error.issnNotConfigured"
+msgstr "Et ISSN mangler at blive indskrevet! Der skal tilføjes et ISSN på the <a href=\"{$journalSettingsUrl}\" target=\"_blank\">Konfigurationssiden</a>."
+
+msgid "plugins.importexport.crossref.registrationIntro"
+msgstr "<p>Hvis du ønsker at anvende dette plugin til direkte registrering af Digital Object Identifiers (DOI'er) hos <a href=\"http://www.crossref.org/\">Crossref</a>, skal du tilføje dit <a href=\"https://www.crossref.org/documentation/member-setup/account-credentials/\">Crossref kontooplysninger</a> i felterne til brugernavn og kodeord nedenfor.</p><p>Alt afhængigt af dit Crossref medlemskab, er der to måder at indtaste dit brugernavn og kodeord på:</p><ul><li>Hvis du anvender en konto for en organisation, skal du indtaste dit <a href=\"https://www.crossref.org/documentation/member-setup/account-credentials/#00376\">delte brugernavn og kodeord</a></li><li>Hvis du anvender en <a href=\"https://www.crossref.org/documentation/member-setup/account-credentials/#00368\">personlig konto</a>, skal du indtaste din e-mailadresse og rolle i feltet til brugernavn. Brugernavnet vil se ud på følgende måde email@example.com/rolle</li><li>Hvis du ikke kender eller har adgang til dine Crossref kontooplysninger, kan du kontakte <a href=\"https://support.crossref.org/\">Crossrefs support</a> for at få hjælp. Uden kontooplysninger kan du stadig eksportere metadata til Crossref XML formatet, men du kan ikke registrere dine DOI'er hos Crossref direkte via OJS.</li></ul>"

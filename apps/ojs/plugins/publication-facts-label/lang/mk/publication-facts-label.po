@@ -1,0 +1,114 @@
+msgid ""
+msgstr ""
+"Language: mk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.pfl.displayName"
+msgstr "Додаток за етикета со факти за публикации"
+
+msgid "plugins.generic.pfl.percentage"
+msgstr "{$num}%"
+
+msgid "plugins.generic.pfl.academicSociety.fieldLabel"
+msgstr "Име на друштвото или кратенка"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart"
+msgstr "Датум на почеток"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart.description"
+msgstr "Доколку вашето списание не го користело уредничкиот работен тек на OJS пред одреден датум, наведете го тоа овде за да ги исклучите претходните поднесоци од збирката статистика. Ознаката за факти за објавување нема да се прикажува на поднесоците пред овој датум."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj"
+msgstr "Именик на списанија со отворен пристап"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline"
+msgstr "МЕДЛАЈН"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex"
+msgstr "Латиндекс"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.scholar"
+msgstr "Гугл Сколар"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj.validationFailed"
+msgstr "Индексирањето на списанието во DOAJ не можеше да се потврди. Осигурете се дека вашето списание е индексирано и дека соодветниот ISSN е конфигуриран во Поставките на списанието."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline.validationFailed"
+msgstr "Индексирањето на списанието во MEDLINE не можеше да се потврди. Осигурете се дека вашето списание е индексирано и дека соодветниот ISSN е конфигуриран во Поставките на списанието."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex.validationFailed"
+msgstr "Индексирањето на списанието во Latindex не можеше да се потврди. Осигурете се дека вашето списание е индексирано и дека соодветниот ISSN е конфигуриран во Поставките на списанието."
+
+msgid "plugins.generic.pfl.scopus.description"
+msgstr "Одете на страницата <a href=\"https://www.scopus.com/sources.uri?zone=TopNavBar&origin=\" target=\"_new\">Извори</a> на Scopus и изберете „Наслов“ од паѓачкото мени. Внесете го насловот на списанието и ако е индексирано, ќе се појави како „Резултат.“ Доколку списанието не е индексирано, еве го <a target=\"_new\" href=\"https://www.elsevier.com/solutions/scopus/how-scopus-works/content/content-policy-and-selection\">процесот</a> за вклучување. Кликнете на насловот и залепете ја URL-адресата на добиената страница тука:"
+
+msgid "plugins.generic.pfl.wos.description"
+msgstr "Одете на <a href=\"https://mjl.clarivate.com/search-results\" target=\"_new\">Веб на науката</a> и внесете го името на списанието во полето за пребарување. Ако е индексирано во Web of Science, ќе се појави како „Резултат.“ Доколку списанието не е индексирано, еве го <a target=\"_new\" href=\"https://clarivate.com/products/scientific-and-academic-research/research-discovery-and-workflow-solutions/webofscience-platform/web-of-science-core-collection/editorial-selection-process/\">процесот</a> за вклучување. Копирајте ја URL-адресата преку „Сподели го овој дневник“ и залепете ја тука:"
+
+msgid "plugins.generic.pfl.label.metric"
+msgstr "Метрика"
+
+msgid "plugins.generic.pfl.label.otherArticles"
+msgstr "Други статии"
+
+msgid "plugins.generic.pfl.label.peerReviewers"
+msgstr "Рецензенти од колеги"
+
+msgid "plugins.generic.pfl.label.authorStatements"
+msgstr "Изјави на автори"
+
+msgid "plugins.generic.pfl.label.externalFunding"
+msgstr "Надворешно финансирање"
+
+msgid "plugins.generic.pfl.label.competingInterests"
+msgstr "Конкурентни интереси"
+
+msgid "plugins.generic.pfl.label.forThisJournal"
+msgstr "Ова списание"
+
+msgid "plugins.generic.pfl.label.otherJournals"
+msgstr "Други списанија"
+
+msgid "plugins.generic.pfl.label.articlesAccepted"
+msgstr "Прифатени статии"
+
+msgid "plugins.generic.pfl.label.indexedIn"
+msgstr "Индексирано во"
+
+msgid "plugins.generic.pfl.label.academicSociety"
+msgstr "Општество"
+
+msgid "plugins.generic.pfl.label.publisher"
+msgstr "Издавач"
+
+msgid "plugins.generic.pfl.label.informationFooter"
+msgstr "За да дознаете повеќе за овие факти за објавувањето, кликнете"
+
+msgid "plugins.generic.pfl.label.informationIcon"
+msgstr "Страница со информации за фактите за објавувањето."
+
+msgid "plugins.generic.pfl.label.notAvailable"
+msgstr "Н/П"
+
+msgid "plugins.generic.pfl.label.yes"
+msgstr "Да"
+
+msgid "plugins.generic.pfl.label.no"
+msgstr "Не"
+
+msgid "plugins.generic.pfl.label.publicationFacts"
+msgstr "Publication Facts"
+
+msgid "plugins.generic.pfl.label.thisArticle"
+msgstr "Оваа статија"
+
+msgid "plugins.generic.pfl.label.dataAvailability"
+msgstr "Достапност на податоци"
+
+msgid "plugins.generic.pfl.label.daysToPublication"
+msgstr "Денови до објавување"
+
+msgid "plugins.generic.pfl.label.editorAndBoard"
+msgstr "Уреднички тим <a href=\"{$url}\">листа</a>"

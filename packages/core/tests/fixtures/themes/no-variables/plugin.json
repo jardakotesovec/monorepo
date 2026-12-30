@@ -1,0 +1,9 @@
+{
+    "name": "no-variables",
+    "apps": ["ojs", "omp", "ops"],
+    "title": "No variables",
+    "version": "1.0.0",
+    "namespace": "NoVariables\\",
+    "provider": "NoVariablesTheme",
+    "parent": "default"
+}

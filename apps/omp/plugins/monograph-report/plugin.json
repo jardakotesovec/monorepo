@@ -1,0 +1,11 @@
+{
+    "name": "monograph-report",
+    "apps": ["omp"],
+    "title": "plugins.reports.monographReport.displayName",
+    "description": "plugins.reports.monographReport.description",
+    "version": "2.0.0",
+    "namespace": "MonographReport\\",
+    "provider": "MonographReportPlugin",
+    "settingsName": "monographreportplugin",
+    "enabledByDefault": true
+}

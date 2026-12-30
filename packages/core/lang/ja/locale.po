@@ -1,0 +1,82 @@
+# TAKASHI IMAGIRE <imagire@gmail.com>, 2021.
+# Bjorn-Ole Kamm <pkp_trans@b-ok.de>, 2024.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-06-17 01:49+0000\n"
+"Last-Translator: Bjorn-Ole Kamm <pkp_trans@b-ok.de>\n"
+"Language-Team: Japanese <http://translate.pkp.sfu.ca/projects/ojs/locale/ja/>"
+"\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+#~ msgid "category.category"
+#~ msgstr "カテゴリー"
+
+msgid "reader.purchasePrice"
+msgstr ""
+
+msgid "user.role.subscriptionManager"
+msgstr "購読管理者"
+
+msgid "payment.paid"
+msgstr "支払い"
+
+msgid "payment.unpaid"
+msgstr "未払い"
+
+msgid "payment.waived"
+msgstr "免除"
+
+msgid "payment.waive"
+msgstr "免除"
+
+msgid "payment.type.publication"
+msgstr "出版料金"
+
+msgid "payment.requestPublicationFee"
+msgstr "請求掲載料 ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "必須項目をご記入ください。"
+
+msgid "notification.type.newAnnouncement"
+msgstr "新しいお知らせが作成された。"
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "利害の競合に関するガイドライン"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "投稿イベント"
+
+msgid "reviewer.article.decision.accept"
+msgstr "採用"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "改訂を要求"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "再投稿"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "別の雑誌に投稿"
+
+msgid "reviewer.article.decision.decline"
+msgstr "不採用"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "コメント参照"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"投稿物 {$submissionId} の{$round}回目の査読の審査結果が、査読者、"
+"{$reviewerName}の代わりに編集者、{$editorName}により設定された。"
+
+msgid "payment.payNow"
+msgstr "ここで支払い"
+
+msgid "payment.paymentReceived"
+msgstr "支払い受領済み"

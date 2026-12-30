@@ -1,0 +1,118 @@
+msgid ""
+msgstr ""
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "密码重置确认"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr ""
+"我们收到您的请求，将重新设定您在{$siteTitle}网站的密码。<br />\n"
+"<br />\n"
+"如果您没有提出这个请求，请忽略这封电子邮件，同时您的密码将会保持不变。如果您"
+"希望要重置您的密码，请按下面的链接。<br />\n"
+"<br />\n"
+"重置我的密码： <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n"
+"<br />\n"
+"{$siteContactName}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "验证您的账户"
+
+msgid "emails.userValidateContext.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"您已经在《{$contextName}》创建了账户, "
+"在开始使用前，您需要验证您的电子邮件账号。要做到这一点，只需按照下面的链接："
+"<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"谢谢您,<br />\n"
+"{$contextSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "验证您的账户"
+
+msgid "emails.userValidateSite.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"您已在 {$siteTitle} 创建了账户，但在开始使用之前，您需要验证您的电子邮件账户"
+"。为此，只需点击以下链接：<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"感谢您，<br />\n"
+"{$siteSignature}"
+
+msgid "emails.reviewerRegister.subject"
+msgstr "在《{$contextName}》注册为审稿人"
+
+msgid "emails.editorAssign.subject"
+msgstr "您已被分配为 {$contextName} 提交稿件的编辑"
+
+msgid "emails.reviewRequestSubsequent.body"
+msgstr ""
+"<p>尊敬的 {$recipientName},</p><p>感谢您对 <a href=\"{$reviewAssignmentUrl}\""
+">{$submissionTitle}</a> 的评审。作者已经考虑了审稿人的反馈，并提交了修订版。"
+"我写信是想问您是否能够对该提交进行第二轮同行评审。</p> "
+"<p>如果您能够审阅该提交稿件，请在 {$reviewDueDate} 前提交您的评审意见。"
+"您可以 <a href=\"{$reviewAssignmentUrl}\">按照评审步骤</a> "
+"查看提交稿件、上传评审文件并提交您的评审意见。</p> <p><a href=\""
+"{$reviewAssignmentUrl}\">{$submissionTitle}</a></p> <p><b>摘要</b></p> "
+"{$submissionAbstract} <p>请在 <b>{$responseDueDate}</b> 前 <a href=\""
+"{$reviewAssignmentUrl}\">接受或拒绝</a> 该审稿邀请。</p> "
+"<p>如果您对提交稿件或评审流程有任何问题，欢迎随时联系我。</p> "
+"<p>感谢您考虑我们的请求，您的帮助非常感谢。</p> <p>此致，</p> {$signature}"
+
+msgid "emails.reviewCancel.subject"
+msgstr "请取消审查工作"
+
+msgid "emails.reviewReinstate.subject"
+msgstr "您仍然可以为 {$contextName} 审稿吗？"
+
+msgid "emails.reviewDecline.subject"
+msgstr "无法进行审查工作"
+
+msgid "emails.reviewRemind.subject"
+msgstr "温馨提醒，请完成您的审稿"
+
+msgid "emails.editorDecisionAccept.subject"
+msgstr "您的提交已被 {$contextName} 接受"
+
+msgid "emails.editorDecisionSkipReview.subject"
+msgstr "您的提交稿件已送交排版编辑"
+
+msgid "emails.layoutRequest.subject"
+msgstr "提交稿件 {$submissionId} 已准备好进入 {$contextAcronym} 的出版流程"
+
+msgid "emails.layoutComplete.subject"
+msgstr "排版稿完成"
+
+msgid "emails.emailLink.body"
+msgstr ""
+"我想您会有兴趣想看看{$authors}所写的〈{$submissionTitle}〉，刊行在"
+"《{$contextName}》 ，第{$volume}册，第{$number}期 ({$year}) 。网址为： &quot;"
+"{$submissionUrl}&quot;."
+
+msgid "emails.revisedVersionNotify.subject"
+msgstr "修订版上传"
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "编辑持续达 {$year} 年 {$month} 个月"
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.announcement.body"
+msgstr ""
+"<b>{$announcementTitle}</b><br />\n"
+"<br />\n"
+"{$announcementSummary}<br />\n"
+"<br />\n"
+"访问我们的网站查看<a href=\"{$announcementUrl}\">公告全文</a>。."

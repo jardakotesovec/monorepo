@@ -1,0 +1,13 @@
+{
+    "name": "citation-styles",
+    "apps": ["ojs", "omp", "ops"],
+    "title": "plugins.generic.citationStyleLanguage.displayName",
+    "description": "plugins.generic.citationStyleLanguage.description",
+    "version": "2.0.0",
+    "namespace": "CitationStyles\\",
+    "provider": {"ojs": "Ojs\\ArticleCitationsPlugin", "omp": "Omp\\BookCitationsPlugin", "ops": "Ops\\PreprintCitationsPlugin"},
+    "settingsName": "citationstylelanguageplugin",
+    "enabledByDefault": true,
+    "siteScripts": ["dist/site.js"],
+    "siteStyles": ["dist/site.css"]
+}

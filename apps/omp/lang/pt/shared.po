@@ -1,0 +1,111 @@
+msgid ""
+msgstr ""
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Resumo"
+
+msgid "article.authors"
+msgstr "Autores"
+
+msgid "article.details"
+msgstr "Detalhes"
+
+msgid "article.metadata"
+msgstr "Metadados"
+
+msgid "article.subject"
+msgstr "Palavras-chave"
+
+msgid "common.payment"
+msgstr "Pagamento"
+
+msgid "editor.article.coverImage"
+msgstr "Imagem de capa"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Formulários"
+
+msgid "manager.language.submissions"
+msgstr "Submissões"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Os utilizadores devem registar-se e aceder ao sistema para visualizar "
+"conteúdo de acesso livre."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inativa)"
+
+msgid "publication.journalIdentity"
+msgstr "Identidade da Editora"
+
+msgid "publication.publicationDate"
+msgstr "Data de Publicação"
+
+msgid "publication.publicationSettings"
+msgstr "Entrada no Catálogo"
+
+msgid "reviewer.article.recommendation"
+msgstr "Recomendação"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Etapas de Revisão"
+
+msgid "search.allJournals"
+msgstr "Todas as Editoras"
+
+msgid "search.authorDetails"
+msgstr "Perfil do Autor"
+
+msgid "search.results.orderBy"
+msgstr "Ordenar resultados por"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Para o autor e Editor"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Apenas para o Editor"
+
+msgid "submission.copyediting"
+msgstr "Edição de Texto"
+
+msgid "submission.logType.review"
+msgstr "Revisão"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Lista de verificação da submissão"
+
+msgid "submissions.published"
+msgstr "Publicado"
+
+msgid "user.profile.profileImage"
+msgstr "Imagem de Perfil"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Tem de concordar com os termos de privacidade do site."
+
+msgid "editor.issues.pages"
+msgstr "Páginas"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Esta ligação só será apresentada se tiver preenchido informação de Contacto em Configurações > Contactos."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Os formulários de revisão por pares criados aqui estarão disponíveis aos "
+"revisores para preenchimento, em vez do formulário padrão que consiste em "
+"duas caixas de texto de comentários com comentários exclusivos para o autor "
+"e outra para o Editor e o Autor. Os formulários de revisão podem ser "
+"associadas a secções específicas e os editores poderão escolher qual o "
+"formulário a utilizar no momento da revisão. De qualquer forma, os Editores "
+"poderão incluir as revisões nas correspondências com o autor."

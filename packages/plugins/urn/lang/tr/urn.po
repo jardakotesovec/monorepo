@@ -1,0 +1,74 @@
+msgid ""
+msgstr ""
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Lütfen URN'lerin atanması gereken öğeleri seçiniz."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Lütfen Tekbiçim Kaynak İsimlerine (URN) sahip olacak yayın öğelerini seçin:"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "URN Ön Eki"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"URN öneki sabittir, hiçbir zaman URN'nin bir kısmını değiştirmez (ör. \"urn:"
+"nbn:de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "URN Son Eki"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Varsayılan şablonu kullanın."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Yayınlanan her bir öğe için tek bir URN sonek girin. Her öğenin üst veri "
+"sayfasında ek bir URN giriş alanı bulacaksınız."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Kontrol Numarası"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Kontrol numarası otomatik olarak bir URN'nin son hanesi olarak hesaplanacak "
+"ve eklenecektir."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "URL Çözümleyici"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(Ör. https://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "URN'leri Yeniden Ata"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"URN yapılandırmanızı değiştirirseniz, önceden atanan URN'ler bundan "
+"etkilenmez. URN yapılandırması kaydedildikten sonra, mevcut tüm URN'leri "
+"temizlemek için bu düğmeyi kullanın, böylece yeni ayarlar mevcut öğelerle "
+"etkinleşecektir."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Mevcut tüm URN'leri silmek istediğinizden emin misiniz?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "Özel sonek eksik olduğundan URN atanamaz."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Kontrol Numarası Ekle"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "URN {$urnPrefix} öneki ile başlamalıdır."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "URN öneki şablonu şu biçiminde olmalıdır: \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;."

@@ -1,0 +1,86 @@
+# Artashes Mirzoyan <amirzoyan@sci.am>, 2022.
+# Tigran Zargaryan <tigran@flib.sci.am>, 2022, 2023, 2025.
+# Tatev Tamazyan <ta.tamazyan@gmail.com>, 2025.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-03-25 13:50+0000\n"
+"Last-Translator: Tatev Tamazyan <ta.tamazyan@gmail.com>\n"
+"Language-Team: Armenian <http://translate.pkp.sfu.ca/projects/ojs/locale/hy/>"
+"\n"
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Ձեռքով վճարում"
+
+msgid "payment.manual.instructions"
+msgstr "Ձեռքով վճարման հրահանգներ"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Բաժանորդագրության կառավարիչ"
+
+msgid "payment.paid"
+msgstr "Վճարված"
+
+msgid "payment.unpaid"
+msgstr "Չվճարված"
+
+msgid "payment.waived"
+msgstr "Հրաժարվել է"
+
+msgid "payment.waive"
+msgstr "Նկատի չառնել"
+
+msgid "payment.type.publication"
+msgstr "Հրապարակման վճար"
+
+msgid "payment.requestPublicationFee"
+msgstr "Հարցրեք հրապարակման վճարի մասին ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Խնդրում ենք լրացնել պարտադիր դաշտերը:"
+
+msgid "notification.type.newAnnouncement"
+msgstr "Ստեղծվել է նոր հայտարարություն."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Մրցակցային հետաքրքրությունների ուղեցույցներ"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Ներկայացման իրադարձություն"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Ընդունել ներկայացումը"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Պահանջվում են վերանայումներ"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Կրկին ներկայացնել գրախոսման համար"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Կրկին ներկայացնել այլ տեղ"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Մերժել ներկայացումը"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Տես Մեկնաբանությունները"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"{$round} փուլի {$submissionId} ներկայացման գրախոսությն հանձնարարականը "
+"սահմանվել է {$editorName} խմբագրի կողմից, {$reviewerName} գրախոսի անունից:"
+
+msgid "payment.payNow"
+msgstr "Վճարիր հիմա"
+
+msgid "payment.paymentReceived"
+msgstr "Վճարումը ստացված է"

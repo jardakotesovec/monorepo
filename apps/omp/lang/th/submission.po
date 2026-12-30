@@ -1,0 +1,142 @@
+msgid ""
+msgstr ""
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.copyedit"
+msgstr "ตรวจแก้ต้นฉบับ"
+
+msgid "submission.download"
+msgstr "ดาวน์โหลด"
+
+msgid "submission.round"
+msgstr "รอบที่&nbsp;{$round}"
+
+msgid "submissions.queuedReview"
+msgstr "อยู่ระหว่างการประเมิน"
+
+msgid "submission.metadata"
+msgstr "เมทาดาทาของการส่งงาน"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "การส่งงานใหม่"
+
+msgid "submission.submit.privacyStatement"
+msgstr "คำชี้แจงสิทธิส่วนบุคคล"
+
+msgid "submission.submit.contributorRole"
+msgstr "บทบาทของผู้มีส่วนร่วม"
+
+msgid "submission.submit.submissionFile"
+msgstr "ไฟล์การส่งงาน"
+
+msgid "submission.submit.confirmation"
+msgstr "การยืนยัน"
+
+msgid "submission.submit.nextSteps"
+msgstr "ขั้นตอนถัดไป"
+
+msgid "submission.submit.generalInformation"
+msgstr "ข้อมูลทั่วไป"
+
+msgid "submission.complete"
+msgstr "อนุมัติแล้ว"
+
+msgid "submission.incomplete"
+msgstr "รอการอนุมัติ"
+
+msgid "submission.catalogEntry.viewSubmission"
+msgstr "ดูการส่งงาน"
+
+msgid "submission.dependentFiles"
+msgstr "ไฟล์ที่เกี่ยวข้อง"
+
+msgid "submission.list.saveFeatureOrder"
+msgstr "บันทึกการจัดลำดับ"
+
+msgid "publication.publishedIn"
+msgstr "เผยแพร่ใน <a href=\"{$issueUrl}\">{$issueName}</a>"
+
+msgid "publication.scheduledIn"
+msgstr "กำหนดให้เผยแพร่ใน <a href=\"{$issueUrl}\">{$issueName}</a>"
+
+msgid "submission.publication"
+msgstr "การเผยแพร่"
+
+msgid "publication.status.published"
+msgstr "เผยแพร่แล้ว"
+
+msgid "submission.status.scheduled"
+msgstr "กำหนดเผยแพร่แล้ว"
+
+msgid "publication.status.unscheduled"
+msgstr "ยังไม่ได้กำหนดเผยแพร่"
+
+msgid "submission.publications"
+msgstr "รายการเผยแพร่"
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr "ระบบจะกำหนดปีลิขสิทธิ์โดยอัตโนมัติตามวันที่เผยแพร่"
+
+msgid "publication.datePublished"
+msgstr "วันที่เผยแพร่"
+
+msgid "publication.editDisabled"
+msgstr "ฉบับนี้เผยแพร่แล้วและไม่สามารถแก้ไขได้"
+
+msgid "publication.event.versionPublished"
+msgstr "เผยแพร่ฉบับใหม่แล้ว"
+
+msgid "publication.event.versionScheduled"
+msgstr "กำหนดฉบับใหม่เพื่อเผยแพร่แล้ว"
+
+msgid "publication.event.versionUnpublished"
+msgstr "ยกเลิกการเผยแพร่ฉบับหนึ่งแล้ว"
+
+msgid "publication.publish"
+msgstr "เผยแพร่"
+
+msgid "publication.publish.requirements"
+msgstr "ต้องดำเนินการตามข้อกำหนดต่อไปนี้ให้ครบถ้วนก่อนจึงจะเผยแพร่ได้"
+
+msgid "submission.license.description"
+msgstr ""
+"ระบบจะกำหนดสัญญาอนุญาตเป็น <a href='{$licenseUrl}' "
+"target='_blank'>{$licenseName}</a> โดยอัตโนมัติเมื่อเผยแพร่"
+
+msgid "submission.copyrightHolder.description"
+msgstr "ระบบจะกำหนดลิขสิทธิ์ให้แก่ {$copyright} โดยอัตโนมัติเมื่อเผยแพร่"
+
+msgid "publication.unpublish"
+msgstr "ยกเลิกการเผยแพร่"
+
+msgid "publication.unpublish.confirm"
+msgstr "คุณแน่ใจหรือไม่ว่าต้องการยกเลิกการเผยแพร่รายการนี้?"
+
+msgid "publication.unschedule.confirm"
+msgstr "คุณแน่ใจหรือไม่ว่าต้องการยกเลิกกำหนดการเผยแพร่รายการนี้?"
+
+msgid "publication.version.details"
+msgstr "รายละเอียดการเผยแพร่ฉบับที่ {$version}"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "การสนทนาในขั้นตอนจัดเตรียมเผยแพร่"
+
+msgid "editor.submission.decision.backToReview"
+msgstr "ส่งกลับไปประเมิน"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "ส่งกลับไปประเมินแล้ว"
+
+msgid "publication.chapter.licenseUrl"
+msgstr "URL ใบอนุญาต"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "การส่งงานเริ่มต้นเสร็จสมบูรณ์"
+
+msgid "reviewer.submission.abstract"
+msgstr "คำอธิบาย"

@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#, fuzzy
+msgid "plugins.importexport.datacite.intro"
+msgstr ""
+"\n"
+"\t\tPokud chcete registrovat čísla DOI v rámci DataCite, kontaktujte, prosím "
+"Managing\n"
+"\t\tAgenta pomocí odkazu <a href=\"https://datacite.org/contact\" "
+"target=\"_blank\">Domovská stránka DataCite\n"
+"\t\t</a>, který vás odkáže na vašeho lokálního správce členů DataCite. \n"
+"\t\tJakmile navážete\n"
+"\t\tvztah s členskou organizací, \n"
+"\t\tobdržíte přístupové údaje pro DataCite služby pro čísla (DOIs) \n"
+"\t\ta nahrávání příslušných metadat. Pokud nemáte vlastní login a heslo, \n"
+"\t\tbudete mít stále možnost vyexportovat DOI informace pro DataCite v XML "
+"formátu. \n"
+"\t\tUvědomte si, prosím, že heslo je ukládáno jako prostý text, tedy "
+"nezakódované \n"
+"\t\tkvůli požadavkům služeb DataCite.\n"
+"\t"
+
+msgid "plugins.importexport.datacite.settings.form.username"
+msgstr "Uživatel (symbol)"
+
+msgid "plugins.importexport.datacite.settings.form.testMode.description"
+msgstr ""
+"Použijte testovací systém DataCite pro registraci DOI. Nezapomeňte tuto "
+"možnost odstranit pro ostrý provoz."
+
+msgid "plugins.importexport.datacite.settings.form.testUsername"
+msgstr "Testovací uživatelské jméno"
+
+msgid "plugins.importexport.datacite.settings.form.testPassword"
+msgstr "Testovací heslo"
+
+msgid "plugins.importexport.datacite.settings.form.testDOIPrefix"
+msgstr "Testovací předpona DOI (DOI Prefix)"
+
+msgid "plugins.importexport.datacite.settings.form.testDOIPrefixRequired"
+msgstr ""
+"Při používání testovacího systému pro registraci DOI je nutné zadat "
+"testovací prefix DOI."
+
+msgid "plugins.generic.datacite.description"
+msgstr "Zpracovává ukládání a export metadat DataCite"
+
+msgid "plugins.generic.datacite.registrationAgency.name"
+msgstr "DataCite"

@@ -1,0 +1,203 @@
+msgid ""
+msgstr ""
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.artwork.permissions"
+msgstr "Kebenaran"
+
+msgid "submission.copyedit"
+msgstr "Suntingsalin"
+
+msgid "submission.download"
+msgstr "Muat turun"
+
+msgid "submission.round"
+msgstr "Pusingan&nbsp;{$round}"
+
+msgid "submissions.queuedReview"
+msgstr "Dalam Ulasan"
+
+msgid "submission.metadata"
+msgstr "Metadata"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Mulakan Penyerahan Baru di"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Penyerahan Baru"
+
+msgid "submission.submit.upload"
+msgstr "Muat naik Penyerahan"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Kenyataan Privasi"
+
+msgid "submission.submit.contributorRole"
+msgstr "Peranan penyumbang"
+
+msgid "submission.submit.submissionFile"
+msgstr "Fail Penyerahan"
+
+msgid "submission.submit.metadata"
+msgstr "Metadata"
+
+msgid "submission.submit.confirmation"
+msgstr "Pengesahan"
+
+msgid "submission.submit.nextSteps"
+msgstr "Langkah Seterusnya"
+
+msgid "submission.submit.generalInformation"
+msgstr "Maklumat Am"
+
+msgid "submission.submit.userGroup"
+msgstr "Serahkan dalam peranan saya sebagai ..."
+
+msgid "submission.complete"
+msgstr "Diluluskan"
+
+msgid "submission.incomplete"
+msgstr "Menunggu Kelulusan"
+
+msgid "submission.catalogEntry.viewSubmission"
+msgstr "Lihat Penyerahan"
+
+msgid "submission.dependentFiles"
+msgstr "Fail Bergantung"
+
+msgid "publication.required.issue"
+msgstr "Penerbitan mesti ditugaskan kepada terbitan sebelum dapat diterbitkan."
+
+msgid "publication.publishedIn"
+msgstr "Diterbitkan dalam <a href=\"{$issueUrl}\"> {$issueName} </a>."
+
+msgid "publication.scheduledIn"
+msgstr ""
+"Dijadualkan untuk penerbitan di <a href=\"{$issueUrl}\">{$issueName} </a>."
+
+msgid "submission.publication"
+msgstr "Penerbitan"
+
+msgid "publication.status.published"
+msgstr "Diterbitkan"
+
+msgid "submission.status.scheduled"
+msgstr "Dijadualkan"
+
+msgid "publication.status.unscheduled"
+msgstr "Tidak dijadualkan"
+
+msgid "submission.publications"
+msgstr "Penerbitan"
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr ""
+"Tahun hak cipta akan ditetapkan secara automatik berdasarkan tarikh "
+"penerbitan."
+
+msgid "publication.datePublished"
+msgstr "Tarikh Diterbitkan"
+
+msgid "publication.editDisabled"
+msgstr "Versi ini telah diterbitkan dan tidak dapat disunting."
+
+msgid "publication.event.published"
+msgstr "Penyerahan telah diterbitkan."
+
+msgid "publication.event.scheduled"
+msgstr "Penyerahan dijadualkan untuk diterbitkan."
+
+msgid "publication.event.unpublished"
+msgstr "Penyerahan tidak diterbitkan."
+
+msgid "publication.event.versionPublished"
+msgstr "Versi baru telah diterbitkan."
+
+msgid "publication.event.versionScheduled"
+msgstr "Versi baru dijadualkan untuk diterbitkan."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Versi dihapuskan dari penerbitan."
+
+msgid "publication.invalidSubmission"
+msgstr "Penyerahan untuk penerbitan ini tidak dapat dijumpai."
+
+msgid "publication.publish"
+msgstr "Terbitkan"
+
+msgid "publication.publish.requirements"
+msgstr "Keperluan berikut mesti dipenuhi sebelum ini dapat diterbitkan."
+
+msgid "publication.required.declined"
+msgstr "Penyerahan yang ditolak tidak dapat diterbitkan."
+
+msgid "submission.license.description"
+msgstr ""
+"Lesen akan ditetapkan secara automatik ke <a href='{$licenseUrl}' "
+"target='_blank'> {$licenseName} </a> apabila ini diterbitkan."
+
+msgid "submission.copyrightHolder.description"
+msgstr ""
+"Hak cipta akan diberikan secara automatik kepada {$copyright} apabila "
+"diterbitkan."
+
+msgid "submission.copyrightOther.description"
+msgstr ""
+"Berikan hak cipta untuk penyerahan yang diterbitkan kepada pihak berikut."
+
+msgid "publication.unpublish"
+msgstr "Tidak diterbitkan"
+
+msgid "publication.unpublish.confirm"
+msgstr "Adakah anda pasti tidak mahu naskah ini diterbitkan?"
+
+msgid "publication.unschedule.confirm"
+msgstr "Adakah anda pasti tidak mahu naskah ini dijadualkan untuk diterbitkan?"
+
+msgid "publication.version.details"
+msgstr "Maklumat penerbitan untuk versi {$version}"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "Perbincangan Produksi"
+
+msgid "chapter.volume"
+msgstr "Jilid"
+
+msgid "editor.submission.decision.backToReview"
+msgstr "Kembali ke Semakan"
+
+msgid "editor.submission.decision.backToReview.description"
+msgstr ""
+"Kembalikan keputusan untuk menerima penyerahan ini dan hantar semula ke "
+"peringkat semakan."
+
+msgid "editor.submission.decision.backToReview.log"
+msgstr ""
+"{$editorName} telah mengembalikan keputusan untuk menerima penyerahan ini "
+"dan menghantarnya kembali ke peringkat semakan."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "Dihantar Kembali untuk Semakan"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed.description"
+msgstr "Penyerahan, {$title}, telah dihantar semula ke peringkat semakan."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.notifyAuthorsDescription"
+msgstr ""
+"Hantar e-mel kepada pengarang untuk memberitahu mereka bahawa penyerahan "
+"mereka dihantar semula ke peringkat semakan. Terangkan mengapa keputusan ini "
+"dibuat dan maklumkan kepada pengarang tentang semakan lanjut yang akan "
+"dilakukan."
+
+msgid "publication.chapter.licenseUrl"
+msgstr "URL lesen"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Penyerahan awal selesai."

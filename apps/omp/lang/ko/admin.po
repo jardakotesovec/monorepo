@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "제목이 필요합니다."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "경로가 필요합니다."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"경로는 문자, 숫자, 특수기호(_, -)만 포함 할 수 있습니다. 문자나 숫자로 시작하"
+"고 끝나야 합니다."

@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: zh_Hant\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "此插件讓你可以配置統一資源名稱予各卷、各文章及各校樣。"
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "卷"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "文章"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "校樣"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "各期用"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "各文章用"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "各校對樣本用"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "請輸入所有卷使用的URN的後綴樣式。"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "請輸入所有文章使用的URN的後綴樣式。"
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "請輸入所有校樣使用的URN的後綴樣式。"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "清除卷項目的URN"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "是否確定刪除現有卷項目的URN？"

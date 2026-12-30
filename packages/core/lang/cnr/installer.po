@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: cnr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "installer.contentsOfConfigFile"
+msgstr "Sadržaj konfiguracijskog fajla"
+
+msgid "installer.databaseDriver"
+msgstr "Tip baze podataka"
+
+msgid "installer.databasePassword"
+msgstr "Lozinka"
+
+msgid "installer.locale.maybeIncomplete"
+msgstr "Markirane lokalizacije nisu kompletne."
+
+msgid "installer.timezone"
+msgstr "vremenska zona"

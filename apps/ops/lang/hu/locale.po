@@ -1,0 +1,869 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hu\n"
+
+msgid "about.authorGuidelines"
+msgstr "Szerzői útmutatók"
+
+msgid "about.contact"
+msgstr "Kapcsolat"
+
+msgid "about.copyrightNotice"
+msgstr "Szerzői jogi közlemény"
+
+msgid "about.editorialPolicies"
+msgstr "Szerkesztői politikák"
+
+msgid "about.focusAndScope"
+msgstr "Fókuszpont és szakterület"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Bejelentkezés"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Új beküldés készítése"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Regisztráció"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} vagy {$register} a beküldéshez."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} vagy {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Küldj be új anyagot a <a href=\"{$url}\">{$name}</a> rovatba."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "a függőben lévő beküldéseinek megtekintése"
+
+msgid "about.openAccessPolicy"
+msgstr "Nyílt hozzáférés politika"
+
+msgid "about.privacyStatement"
+msgstr "Adatvédelmi nyilatkozat"
+
+msgid "about.publicationFrequency"
+msgstr "Közzétételi gyakoriság"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Ellenőrzőlista a benyújtás előkészítéséhez"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "A benyújtási folyamat része, hogy a szerzők ellenőrizzék le a benyújtandó anyaguk mindenben megfelel az alábbi listában szereplő elvárásoknak, és azokat a beadványokat, amelyek nem tartják be a az útmutatóban leírtakat, azokat vissza lehet küldeni a szerzőnek."
+
+msgid "about.submissions"
+msgstr "Beküldések"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Az elérési útvonal csak betűket, számokat, alulvonást és kötőjelet tartalmazhat, és kezdő és zárókarakter csak betű vagy szám lehet."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Az elérési útvonal kötelező."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "A cím kötelező."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "A jelölt nyelvi környezetek hiányosak lehetnek."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>MEGJEGYZÉS!</h4>\n<p>A rendszer nem tudja automatikusan felülírni a konfigurációs állományt. A változtatások elfogadásához meg kell nyitni a <tt>config.inc.php</tt> fájlt egy szerkesztőben és lecserélni a lentebb látható szövegre.</p>"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Ez a rovat nem fogad tovább beküldéseket."
+
+msgid "archive.archivesPageNumber"
+msgstr "Archívum - Oldal {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Absztrakt"
+
+msgid "article.authors"
+msgstr "Szerzők"
+
+msgid "article.details"
+msgstr "Részletek"
+
+msgid "article.metadata"
+msgstr "Metaadat"
+
+msgid "article.subject"
+msgstr "Kulcsszavak"
+
+msgid "author.submit"
+msgstr "Új beküldés"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} elemek"
+
+msgid "catalog.category.heading"
+msgstr "Összes elem"
+
+msgid "common.homePageHeader.altText"
+msgstr "Weboldal fejléc"
+
+msgid "common.payment"
+msgstr "Fizetés"
+
+msgid "common.payments"
+msgstr "Kifizetések"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Adatelemzés"
+
+msgid "default.genres.dataSet"
+msgstr "Adathalmaz"
+
+msgid "default.genres.researchInstrument"
+msgstr "Kutatási eszköz"
+
+msgid "default.genres.researchMaterials"
+msgstr "Kutatási anyagok"
+
+msgid "default.genres.researchResults"
+msgstr "Kutatási eredmények"
+
+msgid "default.genres.sourceTexts"
+msgstr "Forrásszövegek"
+
+msgid "default.genres.transcripts"
+msgstr "Átiratok"
+
+msgid "default.groups.abbrev.editor"
+msgstr "FSZ"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "SZL"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "ElMen"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Szakmai Lektor"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Előfizetés Menedzser"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Szakmai Lektorok"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Előfizetés Menedzserek"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "DOI hozzárendelése {$pubId} ehhez {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "A DOI {$pubId} hozzárendelés megtörtént."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "A DOI nem hozzárendelhető, mert az egyéni utótag hiányzik."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "A DOI {$pubId} nem hozzárendelhető, mert feloldhatatlan mintát tartalmaz."
+
+msgid "doi.editor.assigned"
+msgstr "Ehhez a {$pubObjectType}hez már van hozzárendelt DOI."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Amit lát az a DOI előnézete. Jelölje be a jelölőnégyzetet és mentse el az DOI kiosztási űrlapot."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "DOI törlése"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Biztos, hogy törölni akarja a létező DOI-t?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "A DOI nem hozzárendelhető, mert az egyéni utótag hiányzik."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Kioszt"
+
+msgid "doi.editor.doi.description"
+msgstr "A DOI-nak az alábbival kell kezdődnie: {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "preprint"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "A megadott DOI utótag már használatban van egy másik megjelent elemnél. Kérjük, hogy minden egyes elemhez egyedi DOI utótagot írjon be."
+
+msgid "doi.editor.missingParts"
+msgstr ""
+"Nem tudja létrehozni a DOI-t, mert a DOI mintájából egy vagy több rész "
+"hiányzik."
+
+msgid "doi.editor.missingPrefix"
+msgstr "A DOI-nak {$doiPrefix}-val/vel kell kezdődnie."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "A DOI nem hozzárendelhető, mert feloldhatatlan mintát tartalmaz."
+
+msgid "doi.editor.preview.objects"
+msgstr "Tétel"
+
+msgid "doi.editor.preview.publication"
+msgstr "A cikk DOI azonosítója az alábbi lesz: {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Ehhez a cikkhez nem lett DOI hozzárendelve."
+
+msgid "doi.manager.displayName"
+msgstr "DOI-azonosítók"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "DOI-k újrakiosztása"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Biztos benne, hogy törli az összes létező DOI-t?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Ha megváltoztatja a DOI konfigurációját, a már kioszott DOI-kra nem lesznek hatással. Miután a DOI konfiguráció mentésre került, ezzel a gombbal törölheti az összes létező DOI-t, hogy az új beállítások érvénybe lépjenek a meglévő objektumokkal."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Kérjük, írja be a DOI utótag mintát a preprintekhez."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "preprinteknek"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Kérjük, hogy válassza ki azokat az megjelentetési objektumokat, amelyekhez DOI-kat fog rendelni:"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Borítókép"
+
+msgid "editor.issues.pages"
+msgstr "Oldalak"
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "A(z) \"{$title}\" című kéziratot elutasították és archiválták. Az összes értesítést elküldtük, kivéve azokat, amelyek küldését Ön kihagyta."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "A beküldés bármelyik szakaszban már feltöltött fájl hozzáadható a korrektúrázási listához az alul található Bevonva jelölőnégyzet bejelölésével és a Keresés gomb megnyomásával: az összes rendelkezésre álló fájl fel lesz sorolva, és ki lehet választani a felvételhez."
+
+msgid "editor.submissionArchive"
+msgstr "Beküldések archívuma"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Fizetendő összeg"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "A fizetendő összeg pénzneme, például USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "A fizetési mód neve"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nLátogasson el honlapunkra, és olvassa el a <a href=\"{$announcementUrl}\">teljes hirdetményt</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "A közlésre szánt fájlok elkészültek"
+
+msgid "emails.layoutRequest.subject"
+msgstr "A(z) {$submissionId} azonosítójú kézirat készen áll a tördelésre - {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Megkaptuk jelszavának visszaállítási kérését a(z) {$siteTitle} oldalhoz.<br />\n<br />\nAmennyiben nem Ön kezdeményezte, úgy hagyja figyelmen kívül értesítő levelünket és jelszava nem módosul. Ha szeretné visszaállítani jelszavát, kattintson az alábbi linkre.<br />\n<br />\nJelszavam visszaállítása: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Jelszó visszaállítás megerősítése"
+
+msgid "emails.userRoleMastheadUpdateNotify.subject"
+msgstr "Módosult az Ön szerepkörének a megjelenítése"
+
+msgid "emails.userValidateContext.body"
+msgstr "Tisztelt {$recipientName}!<br />\n<br />\nSikeresen létrehozta felhasználói fiókját a(z) {$contextName} folyóirathoz, melynek használatba vételéhez kérjük, előbb hitelesítse email címét. Ehhez kattintson az alábbi linkre:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nKöszönettel,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Hitelesítse fiókját"
+
+msgid "emails.userValidateSite.body"
+msgstr "Tisztelt {$recipientName} !<br />\n<br />\nSikeresen létrehozta felhasználói fiókját a(z) {$siteTitle} oldalnál, melynek használatba vételéhez kérjük, előbb hitelesítse email címét. Ehhez kattintson az alábbi linkre:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nKöszönettel,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Hitelesítse fiókját"
+
+msgid "grid.action.addGalley"
+msgstr "Megjelenítő létrehozása"
+
+msgid "grid.action.approveProof"
+msgstr "A korrektúra jóváhagyása megjelentetési formátumként."
+
+msgid "grid.action.pageProofApproved"
+msgstr "A korrektúra elfogadásra került, mint megjelentethető változat."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Hagyja jóvá ezt a kefelenyomatot megjelentetésre.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Jóváhagyás eltávolítása ennél a kefelenyomatnál.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Megjelenési formátum jóváhagyása"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Jóváhagyott"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Jóváhagyásra vár"
+
+msgid "grid.genres.title.short"
+msgstr "Komponensek"
+
+msgid "help.goToEditPage"
+msgstr "Szerkesztés {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Vissza a keresési eredményekhez"
+
+msgid "log.editor.archived"
+msgstr "A cikk {$submissionId} archiválásra került."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} szerkesztő hozzárendelésre került a {$submissionId} cikkhez."
+
+msgid "log.editor.restored"
+msgstr "A cikk {$submissionId} visszaállításra került az aktívak közé."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} hozzárendelte a {$proofreaderName} felhasználót, hogy végezze el a {$submissionId} cikk korrektúrázását."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName}korrektúrázó ütemezésre küldte a {$submissionId} cikket."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} szakmai lektor a {$round} lektorálási körben elfogadta a {$submissionId} cikket."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} szakmai lektor a {$round} lektorálási körben elutasította a {$submissionId} cikket."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "{$reviewerName} beállította a {$reviewDueDate} dátumot induló dátumnak a {$submissionId} beadvány {$round} fordulós lektorálásához."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Kézirat visszautasítva"
+
+#, fuzzy
+msgid "mailable.layoutComplete.name"
+msgstr "Galleys befejezve"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Új verzió létrehozva"
+
+msgid "manager.dois.filters.workflow"
+msgstr "Munkafolyamat"
+
+msgid "manager.institutions.noContext"
+msgstr "Ennek az intézménynek a kiadója nem található."
+
+msgid "manager.language.forms"
+msgstr "Űrlapok"
+
+msgid "manager.language.submissions"
+msgstr "Beküldések"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Ez a link csak akkor jelenik meg, ha kitöltötte az elérhetőségeket a Beállítások> Kapcsolat pontban."
+
+msgid "manager.people.allUsers"
+msgstr "Az összes szerepkörrel rendelkező felhasználó"
+
+msgid "manager.people.confirmDisable"
+msgstr "Inaktívvá teszi a felhasználót? Ezzel megakadályozza, hogy az a felhasználó bejelentkezhessen a rendszerbe.\n\nArra is lehetősége van, hogy megindokolja a felhasználónak a fiók letiltását."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Meglévő felhasználó felvétele"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Válasszon egy (vagy több) felhasználót más felhasználói fiókokkal való összefűzéshez (pl. amikor valakinek két fiókja van). Az először kiválasztott fiók(ok) törlésre kerülnek, és valamennyi feltöltése, feladatai stb. a második fiókhoz rendelődnek."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Válasszon egy felhasználót, akire ráruházza az előző felhasználó szerzőségét, szerkesztési feladatait stb."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Az absztrakt nem kötelező"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Biztos benne, hogy törölni akarja ezt a rovatot?"
+
+msgid "manager.sections.create"
+msgstr "Rovat létrehozása"
+
+msgid "manager.sections.policy"
+msgstr "Rovat irányelvek"
+
+msgid "manager.sections.wordCount"
+msgstr "Szó számláló"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr ""
+"Korlátozza az absztrakt szavainak számát ebben a rovatban (0 nincs "
+"korlátozás)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Tartalom"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Elem hozzáadása"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Tétel hozzáadása az ellenőrzőlistához"
+
+msgid "manager.setup.addItem"
+msgstr "Tétel hozzáadása"
+
+msgid "manager.setup.addNavItem"
+msgstr "Tétel hozzáadása"
+
+msgid "manager.setup.addSponsor"
+msgstr "Szponzoráló szervezet hozzáadása"
+
+msgid "manager.setup.announcements"
+msgstr "Értesítések"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "További információ"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Adja meg az összes információt, amelyet meg szeretne jeleníteni a bejelentések oldalon."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "5. lépés A kinézet testreszabása"
+
+msgid "manager.setup.details"
+msgstr "Részletek"
+
+msgid "manager.setup.discipline"
+msgstr "Tudományterület és Tudományágak"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(Pl., Történelem; Oktatás; Szociológia; Pszichológia; Kulturális terület; Jog)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Szerkesztői döntés"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Visszapattanó levelek kézbesítési címe"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "A nem kézbesíthető e-mailek hibaüzenetet generálnak."
+
+msgid "manager.setup.emailSignature"
+msgstr "Aláírás"
+
+msgid "manager.setup.emails"
+msgstr "Email azonosító"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Bejelentések bekapcsolása"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Fókusz és hatókör"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Szerzőknek a munkájuk indexeléséhez"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "A fő kapcsolattartó email cím kötelező."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "A fő kapcsolattartó neve kötelező."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Cikkenként a szakmai lektorok számának megadása kötelező."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Támogatói email megadása kötelező."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "A támogató nevének megadása kötelező."
+
+msgid "manager.setup.generalInformation"
+msgstr "Általános információk"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "1. lépés A részletek lekérése"
+
+msgid "manager.setup.guidelines"
+msgstr "Útmutatók"
+
+msgid "manager.setup.information"
+msgstr "Információ"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Szerzőknek"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Könyvtárosoknak"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Olvasóknak"
+
+msgid "manager.setup.institution"
+msgstr "Intézmény"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Oldalankénti tételek száma"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Korlátozza az egy oldalon megjelenő elemek számát (például beküldések, felhasználók vagy szerkesztési feladatok). A soron következők már másik oldalon jelennek meg."
+
+msgid "manager.setup.labelName"
+msgstr "Címke neve"
+
+msgid "manager.setup.lists"
+msgstr "Listák"
+
+msgid "manager.setup.look"
+msgstr "A megjelenés"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Alapvető szerkesztési lépések kezelése"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Menedzsment és kiadói beállítások"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Nincs képfájl feltöltve."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Nincs stíluslap feltöltve."
+
+msgid "manager.setup.note"
+msgstr "Megjegyzés"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Megjelenítés a főoldalon"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "A főoldalon megjelenítendő bejelentések száma. Hagyja üresen, ha nem szeretne megjeleníteni."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Oldal linkek"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Korlátozza a linkek számát, melyek a lista következő oldalain jelenjenek meg."
+
+msgid "manager.setup.onlineIssn"
+msgstr "Online ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Irányelvek"
+
+msgid "manager.setup.printIssn"
+msgstr "Nyomtatott ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Korrektúrázási útmutatók"
+
+msgid "manager.setup.publisher"
+msgstr "Kiadó"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Hivatkozás linkelés"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "A felhasználóknak regisztrálniuk kell és be kell jelentkezniük a szabad hozzáférésű tartalmak megtekintéséhez."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Szakmai lektorálási útmutató"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Automatikus email értesítő"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Fájlhozzáférés korlátozása"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "A Szakmai lektorok csak akkor férhetnek hozzá a beküldött cikkhez, ha elfogadták a lektori munkára való felkérést."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Az egy kattintásos lektori hozzáférés engedélyezése"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Biztonságos link elhelyezése a szakmai lektorok email értesítőjébe."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Keresőmotor indexelés"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Segítsen a keresőmotoroknak, mint a Google, fedezni és megjeleníteni oldalát. Arra biztatjuk, hogy adja meg <a href=\"{$sitemapUrl}\" target=\"_blank\">oldaltérképét</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Rovatok és Rovatszerkesztők"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Mindig mutassa a megjelenítő linkeket és jelezze a korlátozott hozzáférést."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Oldal hozzáférés"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(Pl. Fotószintézis; Fekete Lyukak; négyszín-tétel problematikája; Bayes-tétel)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Kulcsszavak"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Adjon példákat a kulcsszavakra vagy témákra, ami segíti a szerzőket"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Cikkbeküldési útmutató"
+
+msgid "manager.setup.submissions.description"
+msgstr "Szerzői útmutató, copyright, és indexelés (beleértve a regisztrációt)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(Pl. Történelmi vizsgálat;  Kvázi-kísérlet; Irodalmi elemzés; Felmérés/Interjú)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Típus (Módszer/Megközelítés)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Példák a terület megfelelő kutatási típusaihoz, módszereihez, megközelítéseihez"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Cím kép"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Cím szöveg"
+
+msgid "manager.setup.userRegistration"
+msgstr "Felhasználó regisztráció"
+
+msgid "navigation.infoForAuthors"
+msgstr "Szerzőknek"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Információ Szerzőknek"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Könyvtárosoknak"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Információ Könyvtárosoknak"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Jóváhagyásra vár."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"A megjelentetési formátum létrehozásához felhasználó hozzárendelése, "
+"használja a Hozzáadás linket a Felhasználói listában."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Várakozó kefelenyomatok."
+
+msgid "notification.type.editing"
+msgstr "Események szerkesztése"
+
+msgid "notification.type.public"
+msgstr "Nyilvános értesítések"
+
+msgid "notification.type.reviewing"
+msgstr "Szakmai lektorálási események"
+
+msgid "notification.type.site"
+msgstr "Oldal események"
+
+msgid "notification.type.submissions"
+msgstr "Beküldési események"
+
+msgid "notification.type.userComment"
+msgstr "A(z) \"{$title}\" című cikkhez egy olvasó megjegyzést adott hozzá."
+
+msgid "publication.editorEditWarning"
+msgstr "Figyelmeztetés: Ez a verzió már megjelent. Módosítása hatással lehet a közzétett tartalomra."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inaktív)"
+
+msgid "publication.publishedIn"
+msgstr "Megjelentetve a <a href=\"{$issueUrl}\">{$issueName}</a>-ban/ben."
+
+msgid "publication.scheduledIn"
+msgstr "Megjelentetésre ütmezve a <a href=\"{$issueUrl}\">{$issueName}</a>-ban/ben."
+
+msgid "reviewer.article.recommendation"
+msgstr "Javaslat"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Lektorálási lépések"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "A lektorálási folyamat befejezéseként a tanulmány megjelentetésére vonatkozó összefoglaló véleményét itt adhatja meg. Előtte kérjük ne feledje részletes véleményét vagy a lektorálási ablakban megadni vagy feltölteni."
+
+msgid "search.authorDetails"
+msgstr "Szerző részletek"
+
+msgid "search.results.orderBy"
+msgstr "Az eredmények rendezése az alábbi szerint"
+
+msgid "search.results.orderBy.author"
+msgstr "Szerző"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Népszerűség (mindenkori)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Népszerűség (az elmúlt hónap)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relevancia"
+
+msgid "search.results.orderDir.asc"
+msgstr "Emelkedő sorrend"
+
+msgid "search.results.orderDir.desc"
+msgstr "Csökkenő sorrend"
+
+msgid "section.abbreviation"
+msgstr "Rövidítés"
+
+msgid "section.any"
+msgstr "Bármelyik rovat"
+
+msgid "section.section"
+msgstr "Rovat"
+
+msgid "section.title"
+msgstr "Rovatcím"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Publikált beküldések"
+
+msgid "stats.publications.abstracts"
+msgstr "Absztraktok"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Összes absztrakt megtekintés dátum szerint"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Összes állomány megtekintés dátum szerint"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Szerzőnek és szerkesztőnek"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Csak a szerkesztőnek"
+
+msgid "submission.complete"
+msgstr "Jóváhagyott"
+
+msgid "submission.copyediting"
+msgstr "Technikai szerkesztés"
+
+msgid "submission.dashboard.view.published"
+msgstr "Publikálva"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "Megjelenésre ütemezve"
+
+msgid "submission.forTheEditors"
+msgstr "Olvasóknak"
+
+msgid "submission.incomplete"
+msgstr "Jóváhagyásra vár"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "A távoli hozzáférésű tartalmak URL címe"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Ez a megjelenített formátum egy külön weboldalon lesz elérhető."
+
+msgid "submission.pageProofs"
+msgstr "Korrektúrázás"
+
+msgid "submission.queries.production"
+msgstr "Publikálási megbeszélések"
+
+msgid "submission.round"
+msgstr "Forduló&nbsp;{$round}"
+
+msgid "submission.sectionOptions"
+msgstr "Rovat opciók"
+
+msgid "submission.stage.published"
+msgstr "Publikálva"
+
+msgid "submission.status.published"
+msgstr "Megjelentetett"
+
+msgid "submission.status.scheduled"
+msgstr "Ütemezett"
+
+msgid "submission.submit.contributorRole"
+msgstr "Résztvevő szerepköre"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Új beküldés indítása"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Új beküldés"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Adatvédelmi nyilatkozat"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Beküldési ellenőrzőlista"
+
+msgid "submission.submit.userGroup"
+msgstr "Benyújtás az alábbi szerepkörben..."
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Adjon hozzá minden olyan információt, amelyről úgy gondolja, hogy szerkesztőségünknek tudnia kell a beküldés elbírálásakor."
+
+msgid "submissions.queuedReview"
+msgstr "Szakmai lektorálás alatt"
+
+msgid "user.profile.profileImage"
+msgstr "Profil kép"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "El kell fogadnia a folyóirat adatkezelési nyilatkozatát."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "A megadott jelszó nem elég hosszú."
+
+msgid "user.register.otherContextRoles"
+msgstr "A következő szerepkörök igénylése."
+
+msgid "user.register.privacyStatement"
+msgstr "Adatvédelmi nyilatkozat"
+
+msgid "user.register.reviewerInterests"
+msgstr "Határozza meg a lektor érdeklődési területeit (tartalmi területeket és kutatási módszereket):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Igen, {$userGroup} szerepkörrel is regisztrálok."
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Eredeti fájl beküldése kész."
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "Új kézirathoz kell szerkesztőt rendelni: \"{$submissionTitle}\""
+
+msgid "section.sections"
+msgstr "Rovatok"
+
+msgid "archive.archives"
+msgstr "Archívum"

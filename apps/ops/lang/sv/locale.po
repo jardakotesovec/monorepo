@@ -1,0 +1,865 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+
+msgid "about.authorGuidelines"
+msgstr "Riktlinjer för författare"
+
+msgid "about.contact"
+msgstr "Kontakt"
+
+msgid "about.copyrightNotice"
+msgstr "Upphovsrättsdeklaration"
+
+msgid "about.editorialPolicies"
+msgstr "Redaktionella policyer"
+
+msgid "about.focusAndScope"
+msgstr "Ämne och fokus"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Logga in"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Skapa nytt bidrag"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Registrera dig"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} eller {$register} för att skicka in ett bidrag."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} eller {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Skicka in ett nytt bidrag till sektionen <a href=\"{$url}\">{$name}</a> ."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "visa bidrag som behandlas"
+
+msgid "about.openAccessPolicy"
+msgstr "Open access-policy"
+
+msgid "about.privacyStatement"
+msgstr "Integritetspolicy"
+
+msgid "about.publicationFrequency"
+msgstr "Publiceringsfrekvens"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Checklista vid insändning av bidrag"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Som en del av insändningsprocessen måste författare kryssa för att bidraget uppfyller följande krav. Bidrag som inte uppfyller kraven kan komma att skickas tillbaka till författaren."
+
+msgid "about.submissions"
+msgstr "Bidrag"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Sökvägen får endast innehålla alfanumeriska tecken, understreck, och bindestreck, samt måste inledas och avslutas med ett alfanumeriskt tecken."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "En sökväg krävs."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "En titel krävs."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "De markerade språken/regionerna kan vara ofullständigt översatta."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>OBSERVERA!</h4>\n<p>Systemet lyckades inte skriva över konfigurationsfilen automatiskt. För att spara dina ändringar, öppna <tt>config.inc.php</tt> i en lämplig textredigerare och ersätt innehållet med informationen i textfältet nedan.</p>"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Denna sektion tar inte längre emot bidrag."
+
+msgid "archive.archivesPageNumber"
+msgstr "Arkiv - Sida {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Abstract"
+
+msgid "article.authors"
+msgstr "Författare"
+
+msgid "article.details"
+msgstr "Detaljer"
+
+msgid "article.metadata"
+msgstr "Metadata"
+
+msgid "article.subject"
+msgstr "Nyckelord"
+
+msgid "author.submit"
+msgstr "Nytt bidrag"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} Objekt"
+
+msgid "catalog.category.heading"
+msgstr "Alla objekt"
+
+msgid "common.homePageHeader.altText"
+msgstr "Sidhuvud förstasida"
+
+msgid "common.payment"
+msgstr "Betalning"
+
+msgid "common.payments"
+msgstr "Betalningar"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Dataanalys"
+
+msgid "default.genres.dataSet"
+msgstr "Dataset"
+
+msgid "default.genres.researchInstrument"
+msgstr "Forskningsinstrument"
+
+msgid "default.genres.researchMaterials"
+msgstr "Forskningsmaterial"
+
+msgid "default.genres.researchResults"
+msgstr "Forskningsresultat"
+
+msgid "default.genres.sourceTexts"
+msgstr "Källtexter"
+
+msgid "default.genres.transcripts"
+msgstr "Transkriberingar"
+
+msgid "default.groups.abbrev.editor"
+msgstr "TR"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "G"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "PA"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Granskare"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Prenumerationsansvarig"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Granskare"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Prenumerationsansvariga"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Tilldela DOI:t {$pubId} till {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI:n {$pubId} har tilldelats. Gå till <a href=\"{$doiManagementLink}\">DOI-inställningar</a> för att redigera DOI:n."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI:t kan inte tilldelas eftersom ett anpassat suffix saknas."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI:t {$pubId} kan inte tilldelas eftersom det innehåller ett ofullständigt mönster."
+
+msgid "doi.editor.assigned"
+msgstr "DOI är tilldelat till {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Det du ser är en förhandsgranskning av DOI:t. Kryssa i rutan och spara formuläret för att tilldela DOI:t."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Rensa DOI"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Är du säker på att du vill ta bort befintlig DOI?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI kan inte tilldelas eftersom ett anpassat suffix saknas."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Tilldela"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI måste börja med {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "publiceringsversion"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Angivet DOI-suffix används redan för ett annat publicerat objekt. Fyll i ett unikt DOI-suffix för varje objekt."
+
+msgid "doi.editor.missingParts"
+msgstr ""
+"DOI kan inte genereras eftersom en eller flera delar av DOI-mönstret saknar "
+"data."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI måste börja med {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI kan inte tilldelas eftersom det innehåller ett ofullständigt mönster."
+
+msgid "doi.editor.preview.objects"
+msgstr "Objekt"
+
+msgid "doi.editor.preview.publication"
+msgstr "DOI för publikationen kommer att vara {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "DOI har inte tilldelats publikationen."
+
+msgid "doi.manager.displayName"
+msgstr "DOI:er"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Tilldela DOI igen"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Är du säker på att du vill ta bort alla befintliga DOI:er?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Om du ändrar din DOI-konfiguration kommer DOI:er som redan tilldelats inte att ändras. När DOI-konfigurationen sparats, använd denna knapp för att rensa alla befintliga DOI:er så att de nya inställningarna träder i kraft för befintliga objekt."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Fyll i DOI-suffixmönstret för publiceringsversioner."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "för publiceringsversioner"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Välj de publiceringsobjekt som kommer att få Digital Object Identifiers (DOI:er) tilldelade sig:"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Omslagsbild"
+
+msgid "editor.issues.pages"
+msgstr "Sidor"
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "Bidraget {$title} har refuserats och arkiverats. Alla meddelanden har skickats, förutom sådana som ni eventuellt har valt att hoppa över."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Alla filer som redan laddats upp i något av processens steg kan läggas till i listan för Korrekturläsning genom att kryssa i rutan \"Inkludera\" nedan och klicka på Sök: alla tillgängliga filer listas och kan väljas för inkludering."
+
+msgid "editor.submissionArchive"
+msgstr "Bidragsarkiv"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Betalningsbelopp"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Betalningsbeloppets valuta, till exempel SEK"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Namn på betalningstypen"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nBesök vår webbsida för att läsa <a href=\"{$announcementUrl}\">hela meddelandet</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Publiceringsversioner klara"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Bidraget {$submissionId} är redo att redigeras hos {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Vi har mottagit en begäran om att återställa ditt lösenord för webbplatsen {$siteTitle}.<br />\n<br />\nOm det inte var du som skickade begäran, vänligen bortse från det här e-postmeddelandet så kommer ditt lösenord fortsätta vara samma som förut. Om du vill återställa ditt lösenord, klicka på URL:en nedan.<br />\n<br />\nÅterställ mitt lösenord: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Bekräfta återställning av lösenord"
+
+msgid "emails.submissionAck.body"
+msgstr "<p>Hej {$recipientName},</p><p>Tack för ditt bidrag till {$contextName}. Vi har tagit emot ditt bidrag, \"{$submissionTitle}\", och en medlem av vår redaktion kommer att granska det inom kort. Du kommer att få ett e-postmeddelande när ett första beslut har fattats, vi kan komma att kontakta dig för ytterligare information.</p><p>Du kan följa ditt bidrag genom den redaktionella processen på följande adress:</p><p>Bidragets URL:<a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a></p><p>Om du har blivit utloggad kan du logga in igen med användarnamnet {$recipientUsername}.</p><p>Om du har några frågor kan du kontakta mig via din <a href=\"{$authorSubmissionUrl}\">översiktssida för bidraget</a>.</p><p>Tack för att du har valt {$contextName}.</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.body"
+msgstr "<p>{$recipientName},</p><p>Du har angivits som medförfattare till {$contextName}. {$submitterName} skickade med följande detaljer:</p><p>{$submissionTitle}<br>{$authorsWithAffiliation}</p><p>Kontakta gärna oss om detta behöver korrigeras, eller om du inte vill vara angiven som medförfattare till detta bidrag.</p><p>Vänliga hälsningar,</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Bekräftelse på mottaget bidrag"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nDu har skapat ett användarkonto hos {$contextName}, men innan du kan börja använda det behöver du bekräfta din e-post. För att bekräfta din e-post, följ bara länken nedan:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nVänligen,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Bekräfta ditt användarkonto"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nDu har skapat ett konto hos {$siteTitle}, men du måste verifiera din e-postadress innan du kan börja använda det. Följ länken nedan:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nTack så mycket,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Verifiera ditt konto"
+
+msgid "grid.action.addGalley"
+msgstr "Lägg till publiceringsversion"
+
+msgid "grid.action.approveProof"
+msgstr "Godkänn det här korrekturet för inkludering i publiceringsversionen."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Det här korrekturet har blivit godkänt för inkludering i publiceringsversionen."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Godkänn den här publiceringsversionen för publicering.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Ta tillbaka godkännande för den här publiceringsversionen.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Godkännande av publiceringsversion"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Godkänd"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Väntar på godkännande"
+
+msgid "grid.genres.title.short"
+msgstr "Komponenter"
+
+msgid "help.goToEditPage"
+msgstr "Redigera {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Gå tillbaka till sökresultat"
+
+msgid "log.editor.archived"
+msgstr "Bidrag {$submissionId} har arkiverats."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} har utsetts till redaktör för bidrag {$submissionId}."
+
+msgid "log.editor.restored"
+msgstr "Bidrag {$submissionId} har återplacerats i kö."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} has utsett {$proofreaderName} att korrekturläsa bidrag {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} har skickat {$submissionId} för planläggning."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} har tackat ja till omgång {$round} i granskningen av bidrag {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} har tackat nej till omgång {$round} i granskningen av bidrag {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "Deadline för omgång {$round} i granskningen av bidrag {$submissionId} av {$reviewerName} har satts till {$reviewDueDate}."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Bidraget har refuserats"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Färdiga publiceringsversioner"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Ny version skapad"
+
+msgid "manager.language.forms"
+msgstr "Formulär"
+
+msgid "manager.language.submissions"
+msgstr "Bidrag"
+
+msgid "manager.language.ui"
+msgstr "Användargränssnitt"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Den här länken visas bara om du har fyllt i kontaktinformationen under Inställningar > Kontakt."
+
+msgid "manager.people.allUsers"
+msgstr "Alla tillagda användare"
+
+msgid "manager.people.confirmDisable"
+msgstr "Vill du spärra den här användaren? Hen kommer inte längre att kunna logga in i systemet.\n\nDu kan välja att ge användaren en förklaring till varför kontot har spärrats."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Lägg till en befintlig användare"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Välj en användare (eller flera) för att slå samman med ett annat användarkonto (t. ex. när någon har två användarkonton). Det först valda kontot kommer då att raderas och alla manuskript, uppdrag, etc. kommer att flyttas över till det andra kontot."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Välj användare till vilken du vill överföra föregående användares författarskap, redaktörsuppdrag etc."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Abstracts ej obligatoriskt"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Vill du ta bort sektionen?"
+
+msgid "manager.sections.create"
+msgstr "Skapa en sektion"
+
+msgid "manager.sections.policy"
+msgstr "Sektionspolicy"
+
+msgid "manager.sections.wordCount"
+msgstr "Antal ord"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr ""
+"Begränsa antal tillåtna ord i abstract för den här sektionen (0 innebär "
+"obegränsat)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Innehåll"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Lägg till en rubrik under \"Om\""
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Lägg till en rubrik i checklistan"
+
+msgid "manager.setup.addItem"
+msgstr "Lägg till en rubrik"
+
+msgid "manager.setup.addNavItem"
+msgstr "Lägg till rubrik"
+
+msgid "manager.setup.addSponsor"
+msgstr "Lägg till sponsor"
+
+msgid "manager.setup.announcements"
+msgstr "Meddelanden"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Introduktion"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Lägg till ytterligare information som ska visas för läsare under Meddelanden."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Steg 5. Anpassa utseendet"
+
+msgid "manager.setup.details"
+msgstr "Detaljer"
+
+msgid "manager.setup.discipline"
+msgstr "Akademisk disciplin och underdiscipliner"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(t.ex., Historia; Pedagogik; Sociologi; Psykologi; Kulturstudier; Juridik)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Redaktörens beslut"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Bounce-adress"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "E-postmeddelanden som inte kan levereras producerar ett felmeddelande som skickas till denna e-postadress."
+
+msgid "manager.setup.emailSignature"
+msgstr "Signatur"
+
+msgid "manager.setup.emails"
+msgstr "E-post-identifiering"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Möjliggör för tidskriftsansvariga att lägga till meddelanden"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Ämne och fokus"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Författarens indexering av det egna arbetet"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Huvudkontaktens e-post är obligatoriskt."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Huvudkontaktens namn är obligatoriskt."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Att ange antal granskare per manuskript är obligatoriskt."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "E-post till supportkontakten är obligatoriskt."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Namn på supportkontakt är obligatoriskt."
+
+msgid "manager.setup.generalInformation"
+msgstr "Allmän information"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Steg 1. Detaljer"
+
+msgid "manager.setup.guidelines"
+msgstr "Riktlinjer"
+
+msgid "manager.setup.information"
+msgstr "Information"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "För författare"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "För bibliotekarier"
+
+msgid "manager.setup.information.forReaders"
+msgstr "För läsare"
+
+msgid "manager.setup.institution"
+msgstr "Institution"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Artiklar per sida"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Begränsa antalet objekt (till exempel, bidrag, användare, eller redigeringsuppdrag) som visas på varje sida."
+
+msgid "manager.setup.labelName"
+msgstr "Etikettsnamn"
+
+msgid "manager.setup.lists"
+msgstr "Listor"
+
+msgid "manager.setup.look"
+msgstr "Utseende"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Administration av grundläggande redaktionella steg"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Installation av administration och publicering"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Ingen bildfil har laddats upp."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Inget style sheet har uppladdats upp."
+
+msgid "manager.setup.note"
+msgstr "Anteckning"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Visas på Förstasidan"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Hur många meddelanden ska visas på förstasidan. Lämnas tomt så visas inget meddelande."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Sidlänkar"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Begränsa antalet länkar som visas på varje sida."
+
+msgid "manager.setup.onlineIssn"
+msgstr "e-ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Policyer"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Instruktioner för korrekturläsning"
+
+msgid "manager.setup.publisher"
+msgstr "Utgivare"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Länka referenser"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Användare måste vara registrerade och inloggade för att se open access-innehållet."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Riktlinjer för granskare"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Automatiska e-postpåminnelser"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Begränsa tillgången till filen"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Granskarna kommer endast ha tillgång till bidragsfilen efter att de har accepterat att vara granskare."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Aktivera granskning utan inloggning"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Inkludera en säker länk i e-postinbjudan till granskarna."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Indexering för sökmotorer"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Hjälp sökmotorer som Google att hitta och visa din sida. Skicka in din <a href=\"{$sitemapUrl}\" target=\"_blank\">översikt</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Sektioner och sektionsredaktörer"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Visa alltid länkar till publiceringsversionerna och markera när tillgången är begränsad."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Tillgång till webbplatsen"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(t.ex., Fotosyntes; Svarta hål; Zenons paradoxer)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Nyckelord"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Ger exempel på nyckelord eller ämnen som är till hjälp för författarna"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Riktlinjer för bidrag"
+
+msgid "manager.setup.submissions.description"
+msgstr "Riktlinjer för författare, upphovsrätt, och indexering (även registrering)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(t.ex., Historiska studier; Experimentella studier; Litteraturanalyser; Enkäter och intervjuer)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Metod och/eller tillvägagångssätt"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Anger exempel på typer av metoder och tillvägagångssätt inom ämnesområdet"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Titel som bild"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Titel i text"
+
+msgid "manager.setup.userRegistration"
+msgstr "Användarregistrering"
+
+msgid "navigation.infoForAuthors"
+msgstr "För författare"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Information för författare"
+
+msgid "navigation.infoForLibrarians"
+msgstr "För bibliotekarier"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Information för bibliotekarier"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Väntar på godkännande."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Låt en användare skapa publiceringsversioner genom att använda Lägg till-"
+"länken i Deltagarlistan."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Väntar på publiceringsversioner."
+
+msgid "notification.type.editing"
+msgstr "Redaktionella händelser"
+
+msgid "notification.type.public"
+msgstr "Allmänna meddelanden"
+
+msgid "notification.type.reviewing"
+msgstr "Granskningshändelser"
+
+msgid "notification.type.site"
+msgstr "Webbplatshändelser"
+
+msgid "notification.type.submissions"
+msgstr "Bidragshändelser"
+
+msgid "notification.type.userComment"
+msgstr "En läsare kommenterade \"{$title}\""
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inaktiv)"
+
+msgid "publication.publicationDate"
+msgstr "Publiceringsdatum"
+
+msgid "publication.publishedIn"
+msgstr "Publicerad i <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Planeras för publicering i <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "Rekommendation"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Steg för granskning"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Välj en rekommendation och skicka in granskningen. Du måste skriva in en bedömning eller ladda upp en fil innan du kan välja rekommendation."
+
+msgid "search.authorDetails"
+msgstr "Författardetaljer"
+
+msgid "search.results.orderBy"
+msgstr "Sortera resultat efter"
+
+msgid "search.results.orderBy.author"
+msgstr "Författare"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Popularitet (hittills)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Popularitet (senaste månaden)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relevans"
+
+msgid "search.results.orderDir.asc"
+msgstr "Stigande"
+
+msgid "search.results.orderDir.desc"
+msgstr "Fallande"
+
+msgid "section.abbreviation"
+msgstr "Förkortning"
+
+msgid "section.any"
+msgstr "Alla sektioner"
+
+msgid "section.section"
+msgstr "Sektion"
+
+msgid "section.title"
+msgstr "Sektionsnamn"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Publicerade bidrag"
+
+msgid "stats.publications.abstracts"
+msgstr "Abstract"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Abstractvisningar efter datum"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Filvisningar efter datum"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "För författare och redaktör"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Endast för redaktör"
+
+msgid "submission.complete"
+msgstr "Godkänt"
+
+msgid "submission.copyediting"
+msgstr "Manusredigering"
+
+msgid "submission.forTheEditors"
+msgstr "För läsare"
+
+msgid "submission.incomplete"
+msgstr "Väntar på godkännande"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "Extern URL"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Den här publiceringsversionen kommer att vara tillgänglig på en extern webbplats."
+
+msgid "submission.pageProofs"
+msgstr "Korrekturläsning"
+
+msgid "submission.queries.production"
+msgstr "Produktionsdiskussioner"
+
+msgid "submission.round"
+msgstr "Omgång&nbsp;{$round}"
+
+msgid "submission.sectionNotFound"
+msgstr "Sektionen som bidraget tillhör kunde inte hittas."
+
+msgid "submission.sectionOptions"
+msgstr "Sektions alternativ"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Endast redaktionell personal har behörighet att skicka in till denna sektion."
+
+msgid "submission.status.published"
+msgstr "Publicerad"
+
+msgid "submission.status.scheduled"
+msgstr "Planerad"
+
+msgid "submission.submit.contributorRole"
+msgstr "Medarbetares roll"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Skicka in ett nytt bidrag i"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Nytt bidrag"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Integritetspolicy"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Checklista för bidrag"
+
+msgid "submission.submit.userGroup"
+msgstr "Skicka in i egenskap av min roll som..."
+
+msgid "submissions.queuedReview"
+msgstr "Under granskning"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Den efterfrågade publiceringsversionen kunde inte hittas."
+
+msgid "user.profile.profileImage"
+msgstr "Profilbild"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Du måste godkänna webbplatsens integritetspolicy."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Det lösenord du angivit är för kort."
+
+msgid "user.register.otherContextRoles"
+msgstr "Begär följande roller."
+
+msgid "user.register.privacyStatement"
+msgstr "Integritetspolicy"
+
+msgid "user.register.reviewerInterests"
+msgstr "Uppge intresseområden för granskning (huvudsakliga ämnesområden och forskningsmetoder):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Ja, begär {$userGroup}-rollen."
+
+msgid "userAccess.search"
+msgstr "Ange en användares namn, roll (t.ex. redaktör) eller affiliering"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Bidraget har skickats in."
+
+msgid "section.sections"
+msgstr "Sektioner"
+
+msgid "archive.archives"
+msgstr "Arkiv"

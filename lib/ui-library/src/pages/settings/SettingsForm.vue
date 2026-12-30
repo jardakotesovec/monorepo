@@ -21,7 +21,7 @@ const props = defineProps({
 	id: {type: String, required: true},
 	/** The settings in the API that the form is for: `settings/{group}` */
 	group: {type: String, default: null},
-	/** Instead of the group: the address in the API, below the journal or the site */
+	/** Instead of the group: the address in the API, below the context or the site */
 	path: {type: String, default: null},
 	/**
 	 * Adds the fields: `(form, settings) => {}`, where `form` has the functions of

@@ -1,0 +1,1266 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fi\n"
+
+msgid "about.aboutContext"
+msgstr "Tietoa palvelimesta"
+
+msgid "about.aboutSoftware"
+msgstr "Tietoa Open Preprint Systems -järjestelmästä"
+
+msgid "about.aboutThisPublishingSystem"
+msgstr "Lisätietoja OPS/PKP:n julkaisujärjestelmästä, -alustasta ja työnkulusta."
+
+msgid "about.aboutThisPublishingSystem.altText"
+msgstr "OPS-järjestelmän seulonta- ja julkaisuprosessi"
+
+msgid "about.authorGuidelines"
+msgstr "Kirjoittajan ohjeet"
+
+msgid "about.contact"
+msgstr "Yhteystiedot"
+
+msgid "about.copyrightNotice"
+msgstr "Tekijänoikeushuomautus"
+
+msgid "about.editorialPolicies"
+msgstr "Toimitukselliset käytännöt"
+
+msgid "about.focusAndScope"
+msgstr "Tarkoitus ja toimintaperiaatteet"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Kirjaudu sisään"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Lähetä uusi käsikirjoitus"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Rekisteröidy"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} tai {$register} lähettääksesi käsikirjoituksen."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} tai {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Lähetä uusi käsikirjoitus osastoon <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "katso odottavia käsikirjoituksiasi"
+
+msgid "about.openAccessPolicy"
+msgstr "Avoimen saatavuuden periaate"
+
+msgid "about.privacyStatement"
+msgstr "Tietosuojaseloste"
+
+msgid "about.publicationFrequency"
+msgstr "Julkaisutiheys"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Käsikirjoituksen lähettämisen tarkistuslista"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Kirjoittajien tulee varmistaa, että heidän käsikirjoituksensa noudattaa kaikkia seuraavia kohtia. Jos näitä ohjeita ei noudateta, käsikirjoitus palautetaan kirjoittajalle."
+
+msgid "about.submissions"
+msgstr "Käsikirjoitukset"
+
+msgid "admin.contexts.contextDescription"
+msgstr "Palvelimen kuvaus"
+
+msgid "admin.contexts.create"
+msgstr "Luo palvelin"
+
+msgid "admin.contexts.enableContextInstructions"
+msgstr "Näytä tämä palvelin julkisesti sivustolla"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Polku voi sisältää vain aakkosnumeerisia merkkejä, alaviivoja ja yhdysmerkkejä, ja sen täytyy alkaa ja päättyä aakkosnumeeriseen merkkiin."
+
+msgid "admin.contexts.form.pathExists"
+msgstr "Valittu polku on jo toisen palvelimen käytössä."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Polku vaaditaan."
+
+msgid "admin.contexts.form.primaryLocaleNotSupported"
+msgstr "Pääasiallisen kielen tulee olla yksi palvelimen käyttämistä kielistä."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Nimi vaaditaan."
+
+msgid "admin.hostedContexts"
+msgstr "Ylläpidetyt palvelimet"
+
+msgid "admin.languages.confirmDisable"
+msgstr "Haluatko varmasti poistaa tämän kielialueen käytöstä? Se saattaa vahingoittaa muita ylläpidettyjä palvelimia, joilla on tämä kielialue käytössä."
+
+msgid "admin.languages.confirmUninstall"
+msgstr "Haluatko varmasti poistaa tämän kielialueen? Se saattaa vaikuttaa palvelimiin, joilla on tämä kielialue käytössä."
+
+msgid "admin.languages.installNewLocalesInstructions"
+msgstr "Valitse mitä tahansa lisäkielialueita asentaaksesi tuen tässä järjestelmässä. Kielialueet täytyy asentaa ennen kuin ylläpidetyt palvelimet voivat käyttää niitä. Katso OPS:n ohjeista tietoja siitä, kuinka uusille kielille lisätään tuki."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Merkityt kielialueet saattavat olla vaillinaisia."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>HUOM!</h4>\n<p>Järjestelmä ei voinut korvata määritystiedostoa automaattisesti. Ottaaksesi määritysmuutokset käyttöön avaa <tt>config.inc.php</tt> sopivassa tekstieditorissa ja korvaa sen sisältö alla olevan tekstikentän sisällöllä.</p>"
+
+msgid "admin.settings.disableBulkEmailRoles.contextDisabled"
+msgstr "Massasähköpostit on poistettu käytöstä tässä palvelimessa. Ota toiminto käyttöön kohdasta <a href=\"{$siteSettingsUrl}\">Ylläpito > Sivuston asetukset</a>."
+
+msgid "admin.settings.disableBulkEmailRoles.description"
+msgstr "Palvelimen hallinnoija ei pysty lähettämään massasähköposteja alla valituille rooleille. Tätä asetusta voi käyttää massasähköpostien väärinkäytösten rajoittamiseen. Esimerkiksi, voi olla kannattavaa rajoittaa lukijoille, kirjoittajille tai muille suurille käyttäjäryhmille lähetettäviä viestejä, jos he eivät ole antaneet lupaa sellaisten lähettämiseen.<br><br>Massasähköpostit voi ottaa kokonaan pois käytöstä kohdasta <a href=\"{$siteSettingsUrl}\">Ylläpito > Sivuston asetukset</a>."
+
+msgid "admin.settings.enableBulkEmails.description"
+msgstr "Valitse ne palvelimet, joiden sallitaan lähettää massasähköposteja. Kun tämä ominaisuus on päällä, palvelimen hallinnoija pystyy lähettämään sähköpostin kaikille sivustolleen rekisteröityneille käyttäjille.<br><br>Ominaisuuden väärinkäyttö voi rikkoa massasähköposteja koskevaa lainsäädäntöä ja voi edesauttaa sähköpostipalvelimelta lähtevien viestien päätymistä roskapostiksi. Ennen ominaisuuden käyttöönottoa kysy tarvittaessa neuvoa tekniseltä asiantuntijalta ja keskustele ominaisuuden oikeaoppisesta käytöstä sivustosi palvelimien kanssa. <br><br>Ominaisuuden käyttöä voi rajoittaa tarkemmin palvelimen asetuksista, joihin pääset <a href=\"{$hostedContextsUrl}\">palvelinten listauksesta</a>."
+
+msgid "admin.settings.redirect"
+msgstr "Palvelimen uudelleenohjaus"
+
+msgid "admin.settings.redirectInstructions"
+msgstr "Pyynnöt pääsivustolle uudelleenohjataan tähän palvelimeen. Tämä saattaa olla hyödyllinen toiminto, jos sivustolla ylläpidetään vain yhtä palvelinta."
+
+msgid "admin.settings.statistics.geo.description"
+msgstr "Valitse, minkä tyyppisiä maantieteellisiä käyttötilastoja tämän sivuston palvelimet voivat kerätä. Yksityiskohtaisemmat maantieteelliset tilastot saattavat kasvattaa tietokannan kokoa huomattavasti ja joissakin harvoissa tapauksissa heikentää kävijöiden anonymiteettiä. Kukin palvelin voi määrittää tämän asetuksen eri tavalla, mutta palvelin ei voi koskaan kerätä yksityiskohtaisempia tietueita kuin mitä tässä on määritetty. Jos sivusto esimerkiksi tukee vain maata ja aluetta, palvelin voi valita esimerkiksi maan ja alueen tai vain maan. Palvelin ei voi tallentaa maata, aluetta ja kaupunkia."
+
+msgid "admin.settings.statistics.institutions.description"
+msgstr "Ota käyttöön instituutiotilastot, jos haluat, että tämän sivuston palvelimet voivat kerätä instituutiokohtaisia käyttötilastoja. Palvelinte on lisättävä instituutio ja sen IP-alueet voidakseen käyttää tätä ominaisuutta. Instituutiotilastojen käyttöönotto voi kasvattaa tietokannan kokoa huomattavasti."
+
+msgid "admin.settings.statistics.sushi.public.description"
+msgstr "Asetetaanko SUSHI API julkisesti saataville kaikissa tämän sivuston palvelimissa. Jos otat julkisen API:n käyttöön, kukin palvelin voi ohittaa tämän asetuksen tehdäkseen tilastonsa yksityisiksi. Jos kuitenkin poistat julkisen API:n käytöstä, palvelimet eivät voi tehdä omasta API:sta julkista."
+
+#, fuzzy
+msgid "admin.settings.statistics.sushiPlatform.isSiteSushiPlatform"
+msgstr "Käytä sivustoa kaikkien julkaisukanavien alustana."
+
+msgid "admin.siteManagement.description"
+msgstr "Lisää, muokkaa tai poista palvelimia tältä sivustolta ja hallitse koko sivuston asetuksia."
+
+msgid "admin.systemConfiguration"
+msgstr "OPS:n määritys"
+
+msgid "api.emailTemplates.403.notAllowedChangeContext"
+msgstr "Sinulla ei ole lupaa siirtää tätä sähköpostipohjaa toiseen palvelimeen."
+
+msgid "api.emails.403.disabled"
+msgstr "Sähköposti-ilmoituksia ei ole otettu käyttöön tässä palvelimessa."
+
+msgid "api.publications.403.submissionsDidNotMatch"
+msgstr "Pyytämäsi julkaistu versio ei kuulu tähän käsikirjoitukseen."
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Tämä osasto ei enää vastaanota käsikirjoituksia."
+
+msgid "api.submissions.403.cantChangeContext"
+msgstr "Et voi vaihtaa käsikirjoitukseen liittyvää palvelinta."
+
+msgid "archive.archives"
+msgstr "Arkistot"
+
+msgid "archive.archivesPageNumber"
+msgstr "Arkistot - sivu {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Abstrakti"
+
+msgid "article.authors"
+msgstr "Kirjoittajat"
+
+msgid "article.details"
+msgstr "Tiedot"
+
+msgid "article.metadata"
+msgstr "Metatiedot"
+
+msgid "article.subject"
+msgstr "Avainsanat"
+
+msgid "author.submit"
+msgstr "Uusi käsikirjoitus"
+
+msgid "author.submit.notAccepting"
+msgstr "Tämä palvelin ei juuri nyt ota vastaan käsikirjoituksia."
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} nimikettä"
+
+msgid "catalog.category.heading"
+msgstr "Kaikki nimikkeet"
+
+msgid "common.homePageHeader.altText"
+msgstr "Etusivun ylätunniste"
+
+msgid "common.payment"
+msgstr "Maksu"
+
+msgid "common.payments"
+msgstr "Maksut"
+
+msgid "common.publication"
+msgstr "Ennakkojulkaisu"
+
+msgid "common.publications"
+msgstr "Ennakkojulkaisut"
+
+msgid "common.software"
+msgstr "Open Preprint Systems"
+
+msgid "context.context"
+msgstr "Palvelin"
+
+msgid "context.contexts"
+msgstr "Palvelimet"
+
+msgid "context.current"
+msgstr "Nykyinen palvelin:"
+
+msgid "context.select"
+msgstr "Vaihda toiseen palvelimeen:"
+
+msgid "default.contextSettings.authorGuidelines"
+msgstr "<p>Kirjoittajia kutsutaan julkaisemaan ennakkoversioita tällä palvelimella. Moderaattorit arvioivat kaikki ehdotukset ja päättävät, sopivatko ne palvelimen sisältöön. Sopivat ehdotukset julkaistaan ja siitä ilmoitetaan kirjoittajalle.</p><p>Tekijät ovat ennen ennakkoversion lähettämistä vastuussa siitä, että he hankkivat luvan julkaista kaikki ennakkoversioon sisältyvät aineistot, kuten valokuvat, liitteet ja tietoaineistot. Kaikkien kirjoittajien, jotka on merkitty ennakkoversioon, on annettava suostumuksensa siihen, että heidät tunnistetaan kirjoittajiksi. Tutkimuksen on oltava mahdollisuuksien mukaan asianmukaisen eettisen toimikunnan hyväksymä tutkimuksen kotimaan lakisääteisten vaatimusten mukaisesti.</p><p>Kun olet vakuuttunut siitä, että ennakkoversiosi täyttää nämä vaatimukset, voit valmistella sen lähetystä varten alla olevan tarkistuslistan avulla.</p>"
+
+msgid "default.contextSettings.checklist"
+msgstr "<p>Kaikkien käsikirjoitusten on täytettävä seuraavat vaatimukset.</p><ul><li>Tämä käsikirjoitus täyttää <a href=\"{$submissionGuidelinesUrl}\">kirjoittajaohjeissa</a> esitetyt vaatimukset.</li><li>Tätä käsikirjoitusta ei ole aiemmin julkaistu.</li><li>Kaikki viitteet on tarkistettu virheettömyyden varmistamiseksi.</li><li>Kaikki taulukot ja kuviot on numeroitu ja nimetty.</li><li>Kaikkien valokuvien, tietoaineistojen ja muun aineiston julkaisemiseen on saatu lupa.</li></ul>"
+
+msgid "default.contextSettings.forAuthors"
+msgstr "Kiinnostaako tällä palvelimella julkaiseminen? Suosittelemme, että tutustut <a href=\"{$indexUrl}/{$contextPath}/about\">Tietoa palvelimesta</a> -sivulla palvelimen käytäntöihin sekä ohjeisiin sivulla <a href=\"{$indexUrl}/{$contextPath}/about/submissions#authorGuidelines\">Kirjoittajan ohjeet</a>. Kirjoittajien tulee <a href=\"{$indexUrl}/{$contextPath}/user/register\">rekisteröityä</a> palvelimen käyttäjäksi ennen lähettämistä tai jo rekisteröidyttyään <a href=\"{$indexUrl}/index/login\">kirjautua sisään</a> aloittaakseen viisiportaisen prosessin."
+
+msgid "default.contextSettings.forLibrarians"
+msgstr "Kannustamme tutkimuskirjastojen hoitajia lisäämään tämän palvelimen kirjastojensa elektronisten julkaisujen kokoelmaan. Huomionarvoista on myös, että kirjastot voivat ylläpitää tämän palvelimen avoimen lähdekoodin julkaisujärjestelmää, ja tarjota sen tiedekuntien jäsenten käyttöön (ks. <a href=\"https://pkp.sfu.ca\">Public Knowledge Project</a>)."
+
+msgid "default.contextSettings.forReaders"
+msgstr "Kehotamme lukijoita rekisteröitymään palveluun, joka ilmoittaa tämän palvelimen uusista ennakkoversioista. Käytä tämän palvelimen etusivun yläosassa olevaa <a href=\"{$indexUrl}/{$contextPath}/user/register\">Rekisteröidy</a> -linkkiä. Tämän käyttäjälistan avulla palvelin myös saa tietoa lukijoistaan. Palvelimen <a href=\"{$indexUrl}/{$contextPath}/about/submissions#privacyStatement\">Tietosuojaseloste</a> takaa, että lukijoiden nimiä ja sähköpostiosoitteita ei käytetä muihin tarkoituksiin."
+
+msgid "default.contextSettings.openAccessPolicy"
+msgstr "Tämä palvelimen sisällöt ovat välittömästi avoimesti saatavilla noudattaen periaatetta, jonka mukaan tutkimuksen tekeminen vapaasti saatavilla olevaksi suurelle yleisölle tukee suurempaa globaalia tiedonvaihtoa."
+
+msgid "default.contextSettings.privacyStatement"
+msgstr "<p>Tälle palvelimelle annettuja nimiä ja sähköpostiosoitteita käytetään yksinomaan tämän palvelimen tarkoituksiin, eikä niitä luovuteta mihinkään muuhun tarkoitukseen tai muille osapuolille.</p>"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Data-analyysi"
+
+msgid "default.genres.dataSet"
+msgstr "Tietoaineisto"
+
+msgid "default.genres.preprint"
+msgstr "Ennakkoversion teksti"
+
+msgid "default.genres.researchInstrument"
+msgstr "Tutkimusväline"
+
+msgid "default.genres.researchMaterials"
+msgstr "Tutkimusaineisto"
+
+msgid "default.genres.researchResults"
+msgstr "Tutkimustulokset"
+
+msgid "default.genres.sourceTexts"
+msgstr "Lähdetekstit"
+
+msgid "default.genres.transcripts"
+msgstr "Transkriptiot"
+
+msgid "default.groups.abbrev.editor"
+msgstr "JT"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "A"
+
+msgid "default.groups.abbrev.manager"
+msgstr "PSM"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "MOD"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "TS"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Arvioija"
+
+msgid "default.groups.name.manager"
+msgstr "Palvelimen hallinnoija"
+
+msgid "default.groups.name.sectionEditor"
+msgstr "Moderaattori"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Tilaussihteeri"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Arvioijat"
+
+msgid "default.groups.plural.manager"
+msgstr "Palvelimen hallinnoijat"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "Moderaattorit"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Tilaussihteerit"
+
+msgid "default.submission.step.beforeYouBegin"
+msgstr "<p>Kiitos käsikirjoituksen lähettämisestä. Sinua pyydetään lataamaan tiedostoja, tunnistamaan kirjoittajia ja antamaan kuvailutietoja, kuten otsikko ja abstrakti.</p><p>Ole hyvä ja lue meidän <a href=\"{$submissionGuidelinesUrl}\" target=\"_blank\">kirjoittajaohjeet</a> mikäli et ole jo tehnyt niin. Anna käsikirjoituksestasi mahdollisimman täydelliset tiedot, jotta lukijamme löytävät työsi helpommin.</p><p>Voit tallentaa lomakkeen ja palata täyttämään sen loppuun myöhemmin. Voit korjata mitä tahansa antamiasi tietoja ennen käsikirjoituksen lopullista lähetystä.</p>"
+
+msgid "default.submission.step.contributors"
+msgstr "<p>Lisää kaikkien käsikirjoitukseen liittyvien tekijöiden tiedot. Tähän lisättäville tekijöille lähetetään sähköpostivahvistus käsikirjoituksen lähetyksestä.</p><p>Jos tekijällä ei ole sähköpostiosoitetta, älä käytä keksittyä osoitetta. Voit lisätä tiedot tällaisesta tekijästä myöhemmässä vaiheessa moderaattoreille osoitetussa viestissä.</p>"
+
+msgid "default.submission.step.forTheEditors"
+msgstr "<p>Anna seuraavat tiedot käsikirjoituksesi löytämisen helpottamiseksi.</p><p>Lisätessäsi kuvailutietoja, kuten avainsanoja, mieti miten työsi voidaan löytää helpoiten.</p>"
+
+msgid "default.submission.step.review"
+msgstr "<p>Käy läpi antamasi tiedot ennen käsikirjoituksen lähettämistä. Voit muuttaa mitä tahansa tietoja painamalla muokkaa-nappia osion kohdalla</p>"
+
+msgid "default.submission.step.uploadFiles"
+msgstr "<p>Lataa ennakkoversio, jonka haluat jakaa. Pääasiallisen käsikirjoitustiedoston lisäksi tämä voi tarkoittaa data-aineistoja, erilaisia lausuntoja tai mitä tahansa liitteitä, jotka auttavat muita tutkijoita ja lukijoita arvioimaan työtäsi.</p>"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Määritä DOI-tunniste {$pubId} tälle objektille {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI-tunniste {$pubId} on määritetty. DOI-tunnuksen muokkaaminen onnistuu <a href=\"{$doiManagementLink}\">DOI-tunnusten hallintasivulta</a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI-tunnistetta ei voida määrittää, koska mukautettu suffiksi puuttuu."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI-tunnistetta {$pubId} ei voida määrittää, koska se sisältää resolvoitumattoman rakenteen."
+
+msgid "doi.editor.assigned"
+msgstr "DOI-tunniste on määritetty objektille {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Näet nyt DOI-tunnisteen esikatselussa. Rastita valintaruutu ja tallenna muoto määrittääksesi DOI:n."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Poista DOI-tunniste"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Haluatko varmasti poistaa olemassa olevan DOI-tunnisteen?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI-tunnistetta ei voida määrittää, koska mukautettu suffiksi puuttuu."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Aseta"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI-tunnuksen alun pitää olla {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "julkaistava tiedosto"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Annettu DOI-suffiksi on jo toisen julkaistun kohteen käytössä. Anna jokaiselle kohteelle uniikki DOI-suffiksi."
+
+msgid "doi.editor.missingParts"
+msgstr ""
+"Et voi luoda DOI-tunnusta, koska jokin tunnuksen loppuosan vaatimista "
+"muuttujista puuttuu."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI-tunnuksen alun pitää olla {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI-tunnistetta ei voida määrittää, koska se sisältää resolvoitumattoman rakenteen."
+
+msgid "doi.editor.preview.objects"
+msgstr "Kohde"
+
+msgid "doi.editor.preview.publication"
+msgstr "Tämän artikkelin DOI tulee olemaan {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Tälle julkaistulle versiolle ei ole annettu DOI-tunnusta."
+
+msgid "doi.manager.displayName"
+msgstr "DOI-tunnukset"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Määritä DOI-tunnisteet uudelleen"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Haluatko varmasti poistaa kaikki olemassa olevat DOI-tunnisteet?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Jos muutat DOI-määritystäsi, se ei vaikuta aiemmin määritettyihin DOI-tunnisteisiin. Kun DOI-määritys on tallennettu, poista kaikki olemassa olevat DOI-tunnisteet tämän painikkeen avulla, jotta uudet asetukset alkavat päteä myös olemassa oleviin objekteihin."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Anna DOI-suffiksin rakenne julkaistavia tiedostoja varten."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "julkaistaville tiedostoille"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Valitse julkaisun objektit, joille DOI-tunnisteet määritetään:"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Kansikuva"
+
+msgid "editor.issues.pages"
+msgstr "Sivut"
+
+msgid "editor.publicIdentificationExistsForTheSameType"
+msgstr "Julkinen tunniste '{$publicIdentifier}' on jo olemassa toisella samantyyppisellä kohteella. Valitse samantyyppisille kohteille yksilöivät tunnisteet."
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "Käsikirjoitus {$title} on hylätty ja siirretty arkistoon. Kaikki ilmoitukset on lähetetty, lukuun ottamatta niitä, jotka päätit ohittaa."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Mitä tahansa tiedostoja, joita on ladattu käsikirjoituksen eri työvaiheissa, voidaan lisätä oikolukulistalle rastittamalla Sisällytä-valintaruutu alla ja klikkaamalla Etsi: kaikki saatavilla olevat tiedostot näytetään ja voidaan valita lisättäväksi."
+
+msgid "editor.submission.schedulePublication"
+msgstr "Julkaise ennakkoversio"
+
+msgid "editor.submissionArchive"
+msgstr "Käsikirjoitusarkisto"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Osoitettu moderaattorille"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Maksun summa"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Maksusumman valuutta, esimerkiksi EUR"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Maksutyypin nimi"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nVerkkosivuillamme voit lukea <a href=\"{$announcementUrl}\">koko ilmoituksen</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Julkaistavat tiedostot valmiita"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Käsikirjoitus {$submissionId}/{$contextAcronym} on valmiina tuotantoon"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Olemme vastaanottaneet pyynnön vaihtaa salasananne sivustolle {$siteTitle}.<br />\n<br />\nJos ette tehnyt tätä pyyntöä, voitte jättää tämän sähköpostin huomiotta. Jos haluatte vaihtaa salasanan, klikatkaa alla olevaa linkkiä.<br />\n<br />\nVaihda salasana: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Vahvista salasanan vaihtaminen"
+
+msgid "emails.submissionAckNotAuthor.body"
+msgstr "<p>Hyvä {$recipientName},</p><p>Teidät on nimetty yhdeksi kirjoittajaksi käsikirjoitukseen, joka on lähetetty sivustolle {$contextName}. Lähettäjä, {$submitterName}, antoi seuraavat tiedot:</p><p>\"{$submissionTitle}\"<br>{$authorsWithAffiliation}</p><p>Jos jokin näistä tiedoista on virheellinen tai ette halua olla mukana tässä käsikirjoituksessa, ottakaa minuun yhteyttä.</p><p>Kiitos, että harkitsette meitä julkaisupaikkananne.</p><p>Ystävällisin terveisin,</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Käsikirjoituksen vastaanottokuittaus"
+
+msgid "emails.userValidateContext.body"
+msgstr "Hyvä {$recipientName},<br />\n<br />\nOlette luonut käyttäjätunnuksen julkaisuun {$contextName}. Ennen kuin voitte alkaa käyttää tunnustanne, teidän pitää vahvistaa sähköpostiosoitteenne. Voitte tehdä sen alla olevan linkin kautta:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nYstävällisin terveisin,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Käyttäjätilin vahvistaminen"
+
+msgid "emails.userValidateSite.body"
+msgstr "Hyvä {$recipientName}<br />\n<br />\nOlette luonut tilin sivustolle {$siteTitle}. Ennen kuin voitte alkaa käyttää tiliänne, teidän pitää vahvistaa sähköpostitilinne. Voitte tehdä sen alla olevan linkin kautta:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nYstävällisin terveisin,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Vahvista käyttäjätilisi"
+
+msgid "grid.action.addGalley"
+msgstr "Lisää julkaistava tiedosto"
+
+msgid "grid.action.approveProof"
+msgstr "Hyväksy tämä korjausvedos sisällytettäväksi julkaistaviin tiedostoihin."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Tämä korjausvedos on hyväksytty sisällytettäviksi julkaistaviin tiedostoihin."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Hyväksy tämä tiedosto julkaistavaksi.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Poista tämän julkaistavan tiedoston hyväksyntä.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Julkaistavan tiedoston hyväksyntä"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Hyväksytty"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Odottaa hyväksyntää"
+
+msgid "grid.genres.title.short"
+msgstr "Osat"
+
+msgid "help.goToEditPage"
+msgstr "Muokkaa {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Takaisin hakutuloksiin"
+
+msgid "index.latestPreprints"
+msgstr "Uusimmat ennakkojulkaisut"
+
+msgid "installer.additionalLocalesInstructions"
+msgstr "Valitse muita tässä järjestelmässä tuettavia kieliä. Nämä kielet ovat sivustolla ylläpidettyjen palvelinten käytettävissä. Lisää kieliä voidaan asentaa milloin tahansa myös sivuston ylläpitokäyttöliittymän kautta."
+
+msgid "log.editor.archived"
+msgstr "Käsikirjoitus {$submissionId} on arkistoitu."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} on valittu käsikirjoituksen {$submissionId} toimittajaksi."
+
+msgid "log.editor.restored"
+msgstr "Käsikirjoitus {$submissionId} on palautettu jonoon."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} on valinnut käyttäjän {$proofreaderName} oikolukemaan käsikirjoituksen {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} on lähettänyt käsikirjoituksen {$submissionId} aikataulutukseen."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} on suostunut arvioimaan käsikirjoituksen {$submissionId} kierroksella {$round}."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} on kieltäytynyt arvioimasta käsikirjoitusta {$submissionId} kierroksella {$round}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "Kierroksen {$round} määräpäivä {$reviewerName}:n arvioinnille käsikirjoituksesta {$submissionId} on {$reviewDueDate}."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Käsikirjoitus hylätty"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Julkaistavat tiedostot valmiina"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Uusi versio luotu"
+
+msgid "manager.dois.filters.workflow"
+msgstr "Työnkulku"
+
+msgid "manager.institutions.noContext"
+msgstr "Tämän instituution julkaisijaa ei löytynyt."
+
+msgid "manager.distribution.publishingMode"
+msgstr "Sisällön saatavuus"
+
+msgid "manager.distribution.publishingMode.none"
+msgstr "OPS-järjestelmää ei käytetä palvelimen sisällön julkaisuun verkossa."
+
+msgid "manager.distribution.publishingMode.openAccess"
+msgstr "Palvelimen sisältö on avoimesti saatavilla."
+
+msgid "manager.language.confirmDefaultSettingsOverwrite"
+msgstr "Tämä korvaa kaikki tähän kielialueeseen liittyvät, kielialuekohtaiset palvelimen sivuston asetukset"
+
+msgid "manager.language.forms"
+msgstr "Lomakkeet"
+
+msgid "manager.language.submissions"
+msgstr "Käsikirjoitukset"
+
+msgid "manager.language.ui"
+msgstr "Käyttöliittymä"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Tämä linkki näkyy vain, jos olet täyttänyt asetukset kohdasta Asetukset > Yhteystiedot."
+
+msgid "manager.people.allUsers"
+msgstr "Kaikki käyttäjät, joilla on rooleja"
+
+msgid "manager.people.confirmDisable"
+msgstr "Estä tämä käyttäjä? Tämä estää käyttäjän kirjautumisen järjestelmään.\n\nVoit halutessasi kertoa käyttäjälle syyn siihen, miksi hänen käyttäjätilinsä on poistettu käytöstä."
+
+msgid "manager.people.confirmRemove"
+msgstr "Poistetaanko tämä käyttäjä tämän tältä palvelimelta? Tämä toiminto poistaa käyttäjän kaikista tähän palvelimeen liittyvistä rooleista."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Lisää olemassa oleva käyttäjä rooliin"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Valitse yksi (tai useampi) käyttäjä, joka yhdistetään toiseen käyttäjätiliin (esim. jos jollakulla on kaksi käyttäjätiliä). Ensin valitut tilit poistetaan ja käsikirjoitukset, toimeksiannot jne. siirretään toiselle tilille."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Valitse käyttäjä, kenelle aiemman käyttäjän kirjoittajahenkilöllisyys, toimitustoimeksiannot jne. siirretään."
+
+msgid "manager.people.noAdministrativeRights"
+msgstr "Sinulla ei ole hallinnollisia oikeuksia tähän käyttäjään. Syynä tähän voi olla:\t\t<ul>\t\t\t<li>Käyttäjä on sivuston ylläpitäjä</li>\t\t\t<li>Käyttäjä on aktiivisena palvelimissa, joita sinä et hallinnoi</li>\t\t</ul>\tTämän tehtävän voi suorittaa vain sivuston ylläpitäjä."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Älä vaadi abstrakteja"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Haluatko varmasti poistaa tämän osaston pysyvästi?"
+
+msgid "manager.sections.create"
+msgstr "Luo osasto"
+
+msgid "manager.sections.editorRestriction"
+msgstr ""
+"Ainoastaan hallinnoijat ja moderaattorit voivat lähettää uusia "
+"käsikirjoituksia."
+
+msgid "manager.sections.policy"
+msgstr "Osaston käytännöt"
+
+msgid "manager.sections.wordCount"
+msgstr "Sanamäärä"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "Rajaa tämän osaston abstraktien sanamäärät (0 ei rajoitusta)"
+
+msgid "manager.setup"
+msgstr "Palvelimen asetukset"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Sisältö"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Lisää Tietoa -kohta"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Lisää tarkistuslistan kohta"
+
+msgid "manager.setup.addItem"
+msgstr "Lisää kohde"
+
+msgid "manager.setup.addNavItem"
+msgstr "Lisää kohta"
+
+msgid "manager.setup.addSponsor"
+msgstr "Lisää tukiorganisaatio"
+
+msgid "manager.setup.announcements"
+msgstr "Ilmoitukset"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Esittely"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Syötä mitä tahansa lisätietoja, joiden halutaan näkyvän Ilmoitukset-sivun lukijoille."
+
+msgid "manager.setup.contextAbout"
+msgstr "Tietoa palvelimesta"
+
+msgid "manager.setup.contextAbout.description"
+msgstr "Sisällytä tähän mitä tahansa tietoa palvelimesta, joka saattaa kiinnostaa lukijoita ja kirjoittajia. Tällaisia tietoja voivat olla esim. avoimen saatavuuden periaate, palvelimen  tarkoitus ja toimintaperiaatteet, tekijänoikeushuomautus, palvelimen historia ja tietosuojaseloste."
+
+msgid "manager.setup.contextInitials"
+msgstr "Palvelimen alkukirjaimet"
+
+msgid "manager.setup.contextSummary"
+msgstr "Palvelimen yhteenveto"
+
+msgid "manager.setup.contextThumbnail"
+msgstr "Palvelimen pikkukuva"
+
+msgid "manager.setup.contextThumbnail.description"
+msgstr ""
+"Pieni logo tai palvelinta edustava kuva, jota voidaan käyttää palvelinten "
+"listauksessa."
+
+msgid "manager.setup.contextTitle"
+msgstr "Palvelimen nimi"
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Vaihe 5. Ulkoasun mukauttaminen"
+
+msgid "manager.setup.details"
+msgstr "Tiedot"
+
+msgid "manager.setup.disableSubmissions.notAccepting"
+msgstr "Palvelin ei ota vastaan käsikirjoituksia tällä hetkellä. Käy työnkulun asetuksissa sallimassa käsikirjoitukset."
+
+msgid "manager.setup.disableUserRegistration"
+msgstr "Palvelimen hallinnoija rekisteröi kaikki käyttäjätilit."
+
+msgid "manager.setup.discipline"
+msgstr "Akateeminen tieteenala ja alatieteet"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(Esim. historia; koulutus; sosiologia; psykologia; kulttuurintutkimus; laki)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Toimittajan päätös"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Palautusosoite"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Tähän osoitteeseen lähetetään virheilmoitus aina, kun sähköpostia ei voida toimittaa perille."
+
+msgid "manager.setup.emailBounceAddress.disabled"
+msgstr "Aktivoidakseen tämän valinnan sivuston ylläpitäjän täytyy ottaa käyttöön <code>allow_envelope_sender</code> -valinta OPS:n määritystiedostossa. Verkkopalvelimen lisämäärityksiä saatetaan edellyttää tämän toiminnon tukemiseksi (joka ei välttämättä ole mahdollista kaikilla verkkopalvelimilla), kuten OPS:n käyttöohjeissa mainitaan."
+
+msgid "manager.setup.emailSignature"
+msgstr "Allekirjoitus"
+
+#, fuzzy
+msgid "manager.setup.emailSignature.description"
+msgstr ""
+"Valmiisiin sähköposteihin, jotka järjestelmä lähettää palvelimen puolesta, "
+"lisätään seuraava allekirjoitus."
+
+msgid "manager.setup.emails"
+msgstr "Sähköpostitunnistautuminen"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Ota ilmoitukset käyttöön"
+
+msgid "manager.setup.enableUserRegistration"
+msgstr "Vierailijat voivat rekisteröidä käyttäjätilin palvelimelle."
+
+msgid "manager.setup.focusAndScope"
+msgstr "Tarkoitus ja toimintaperiaatteet"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Kirjoittajille töiden indeksointia varten"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Ensisijainen sähköposti yhteydenottoja varten vaaditaan."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Ensisijainen yhteyshenkilö vaaditaan."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Arvioijien määrä käsikirjoitusta kohti vaaditaan."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Teknisen tuen sähköposti vaaditaan."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Teknisen tuen henkilö vaaditaan."
+
+msgid "manager.setup.generalInformation"
+msgstr "Yleisiä tietoja"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Vaihe 1. Perustiedot"
+
+msgid "manager.setup.guidelines"
+msgstr "Ohjeet"
+
+msgid "manager.setup.identity"
+msgstr "Palvelimen tiedot"
+
+msgid "manager.setup.information"
+msgstr "Tietoa"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Kirjoittajille"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Kirjastonhoitajille"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Lukijoille"
+
+msgid "manager.setup.institution"
+msgstr "Instituutio"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Kohteita per sivu"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Rajoita niiden kohteiden (käsikirjoitus, käyttäjä jne.) lukumäärä, jotka näytetään yhdellä sivulla."
+
+msgid "manager.setup.journalAbbreviation"
+msgstr "Palvelimen lyhenne"
+
+msgid "manager.setup.labelName"
+msgstr "Selitteen nimi"
+
+msgid "manager.setup.lists"
+msgstr "Listat"
+
+msgid "manager.setup.look"
+msgstr "Ulkoasu"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Toimituksellisten perusvaiheiden hallinnointi"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Hallinnoinnin ja julkaisemisen asetukset"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Kuvatiedostoa ei ladattu."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Tyylitiedostoa ei ladattu."
+
+msgid "manager.setup.note"
+msgstr "Huomautus"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Näytä kotisivulla"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Montako ilmoitusta näytetään kotisivulla? Jätä tyhjäksi jos et halu näyttää yhtään."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Sivun linkit"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Rajoita listauksessa näkyvien sivulinkkien määrää."
+
+msgid "manager.setup.onlineIssn"
+msgstr "Verkkojulkaisun ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Toimintaperiaatteet"
+
+msgid "manager.setup.printIssn"
+msgstr "Painetun julkaisun ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Oikolukuohjeet"
+
+msgid "manager.setup.publisher"
+msgstr "Julkaisija"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Lähdeviitteiden linkitys"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Käyttäjien tulee olla rekisteröityneitä ja sisäänkirjautuneita katsellakseen avoimesti saatavilla olevaa sisältöä."
+
+msgid "manager.setup.restrictSiteAccess"
+msgstr "Käyttäjien tulee olla rekisteröityneitä ja sisäänkirjautuneita katsellakseen palvelimen sivustoa."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Arviointiohjeet"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Automaattiset sähköpostimuistutukset"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Rajoita pääsyä tiedostoihin"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Arvioijilla on pääsy käsikirjoitustiedostoon vasta suostuttuaan arvioimaan sen."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Ota käyttöön automaattisesti arvioijan sisäänkirjaavat linkit arviointipyynnöissä"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Lisää turvallinen linkki arvioijille lähtevään kutsuun."
+
+msgid "manager.setup.searchDescription.description"
+msgstr "Anna lyhyt (50-300 merkkiä) kuvaus, jonka hakukoneet voivat näyttää palvelimen sivustoa koskevissa hakutuloksissaan."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Hakukoneindeksointi"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Auta Googlea ja muita hakukoneita löytämään sivustosi. Suosittelemme sinua lähettämään <a href=\"{$sitemapUrl}\" target=\"_blank\">sivustokarttasi</a> hakukoneille tiedoksi."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Osastot ja osastotoimittajat"
+
+msgid "manager.setup.serverAbbreviation"
+msgstr "Palvelimen lyhenne"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Näytä aina julkaistavien tiedostojen linkit ja ilmaise rajoitettu saatavuus."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Pääsy verkkosivulle"
+
+msgid "manager.setup.sponsoringOrganization"
+msgstr "Tukiorganisaatiot"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(Esim. fotosynteesi; mustat aukot; neliväriteoreema; Bayesin teoreema)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Avainsanat"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Anna esimerkkejä avainsanoista tai aiheista kirjoittajien avuksi"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Käsikirjoituksen lähettämisen ohjeet"
+
+msgid "manager.setup.submissions.description"
+msgstr "Ohjeet kirjoittajille, tekijänoikeudet ja indeksointi (sis. rekisteröinnin)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(Esim. historiatutkimus; kvasikokeellinen, kirjallisuusanalyysi; kysely/haastattelu)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Tyyppi (menetelmä/lähestymistapa)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Anna esimerkkejä tälle alalle oleellisista tutkimustyypeistä ja -menetelmistä sekä lähestymistavoista"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Otsikon kuva"
+
+msgid "manager.setup.useStyleSheet"
+msgstr "Palvelimen tyylitiedosto"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Otsikon teksti"
+
+msgid "manager.setup.userRegistration"
+msgstr "Käyttäjärekisteröinti"
+
+msgid "navigation.infoForAuthors"
+msgstr "Kirjoittajille"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Tietoa kirjoittajille"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Kirjastonhoitajille"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Tietoa kirjastonhoitajille"
+
+msgid "navigation.skip.about"
+msgstr "Siirry palvelimen kuvaukseen"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Odottaa hyväksyntää."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Valitse käyttäjä laatimaan julkaistavia tiedostoja Osallistujat-listan Lisää-"
+"linkin avulla."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Odottavat julkaistavat tiedostot."
+
+msgid "notification.type.editing"
+msgstr "Toimittamiseen liittyvät tapahtumat"
+
+msgid "notification.type.public"
+msgstr "Julkiset tiedotteet"
+
+msgid "notification.type.reviewing"
+msgstr "Arviointitapahtumat"
+
+msgid "notification.type.site"
+msgstr "Sivuston tapahtumat"
+
+msgid "notification.type.submissions"
+msgstr "Käsikirjoitukseen liittyvät tapahtumat"
+
+msgid "notification.type.userComment"
+msgstr "Lukija on kommentoinut kohdetta \"{$title}.\""
+
+msgid "orcid.about.display"
+msgstr ""
+"Vahvistettujen ORCID-tunnisteiden yhteydessä näkyy ORCID-logo <img src=\"https://orcid.org/sites/default/files/images/orcid_16x16.png\" alt=\"iD icon\" width=\"16\" height=\"16\" border=\"0\">tekijän nimen vieressä ja julkisessa käyttäjäprofiilissa."
+"Lue lisää siitä <a href=\"https://orcid.org/blog/2013/02/22/how-should-orcid-id-be-displayed\">miten ORCID-tunniste tulisi esittää.</a>"
+
+msgid "publication.editorEditWarning"
+msgstr "Varoitus: Tämä versio on julkaistu. Sen muokkaaminen voi vaikuttaa julkaistuun sisältöön."
+
+msgid "publication.galley.downloads"
+msgstr "Lataukset: {$downloads}"
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Passiivinen)"
+
+msgid "publication.publishedIn"
+msgstr "Julkaistu numerossa <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Ajoitettu julkaistavaksi numerossa <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "Suositus"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Arvioinnin vaiheet"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Valitse suositus ja lähetä arviointi päättääksesi arviointiprosessin. Syötä arviointi tai lataa tiedosto ennen suosituksen valintaa."
+
+msgid "search.authorDetails"
+msgstr "Kirjoittajatiedot"
+
+msgid "search.results.orderBy"
+msgstr "Järjestä tulokset seuraavan ominaisuuden mukaan"
+
+msgid "search.results.orderBy.article"
+msgstr "Ennakkojulkaisun otsikko"
+
+msgid "search.results.orderBy.author"
+msgstr "Kirjoittaja"
+
+msgid "search.results.orderBy.date"
+msgstr "Julkaisupäivämäärä"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Suosio (kaikkien aikojen)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Suosio (viime kuussa)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relevanssi"
+
+msgid "search.results.orderDir.asc"
+msgstr "Nouseva"
+
+msgid "search.results.orderDir.desc"
+msgstr "Laskeva"
+
+msgid "search.searchFor"
+msgstr "Hae ennakkojulkaisuista"
+
+msgid "section.abbreviation"
+msgstr "Lyhenne"
+
+msgid "section.any"
+msgstr "Kaikki osastot"
+
+msgid "section.description"
+msgstr "Osaston arkiston kuvaus"
+
+msgid "section.pathDescription"
+msgstr "Osaston URL-polku. Käytä väliviivoja (-) välilyöntien sijasta."
+
+msgid "section.emptySection"
+msgstr "Tässä osastossa ei ole julkaistu vielä mitään."
+
+msgid "section.section"
+msgstr "Osasto"
+
+msgid "section.title"
+msgstr "Osaston nimi"
+
+msgid "site.noJournals"
+msgstr "Palvelimia ei saatavilla."
+
+msgid "site.upgradeAvailable.admin"
+msgstr "OPS:stä on saatavilla uusi versio! Käytät tällä hetkellä versiota OPS {$currentVersion}. Viimeisin versio on OPS {$latestVersion}. Lataa uusin versio ja tutustu päivitysohjeisiin <a href=\"https://pkp.sfu.ca/ops/ops_download/\" target=\"_new\">täällä</a>."
+
+msgid "site.upgradeAvailable.manager"
+msgstr "OPS:stä on saatavilla uusi versio! Käytät tällä hetkellä versiota OPS {$currentVersion}. Viimeisin versio on OPS {$latestVersion}. Ota yhteyttä sivustosi ylläpitäjään ({$siteAdminName} <a href=\"mailto:{$siteAdminEmail}\">{$siteAdminEmail}</a>) ja kerro tästä uudesta julkaisusta. Lisätietoja löytyy <a href=\"https://pkp.sfu.ca/ops/ops_download/\" target=\"_new\">täältä</a>."
+
+msgid "stats.name.submissionsPublished"
+msgstr "Julkaistut käsikirjoitukset"
+
+msgid "stats.publications.abstracts"
+msgstr "Abstraktit"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Abstraktien katselukerrat ajankohdan mukaan"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Tiedostojen latausmäärät ajankohdan mukaan"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Kirjoittajalle ja toimittajalle"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Vain toimittajalle"
+
+msgid "submission.complete"
+msgstr "Hyväksytty"
+
+msgid "submission.copyediting"
+msgstr "Tekninen toimittaminen"
+
+msgid "submission.dashboard.view.published"
+msgstr "Julkaistu"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "Ajoitettu julkaistavaksi"
+
+msgid "submission.forTheEditors"
+msgstr "Lukijoille"
+
+msgid "submission.dates"
+msgstr "Lähetetty {$submitted} - Julkaistu {$published}"
+
+msgid "submission.incomplete"
+msgstr "Odottaa hyväksyntää"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "Etä-ylläpidetyn sisällön URL-osoite"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Tämä julkaistava tiedosto tulee saataville erilliselle verkkosivustolle."
+
+msgid "submission.numberOfVersions"
+msgstr "Versiot: {$numberOfVersions}"
+
+msgid "submission.pageProofs"
+msgstr "Oikoluku"
+
+msgid "submission.queries.production"
+msgstr "Tuotantoon liittyvät keskustelut"
+
+msgid "submission.round"
+msgstr "Kierros&nbsp;{$round}"
+
+msgid "submission.search"
+msgstr "Ennakkojulkaisujen haku"
+
+msgid "submission.sectionNotFound"
+msgstr "Osastoa tälle käsikirjoitukselle ei löytynyt."
+
+msgid "submission.sectionOptions"
+msgstr "Osaston valinnat"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Vain toimituskunta voi julkaista tässä osastossa."
+
+msgid "submission.stage.published"
+msgstr "Julkaistu"
+
+msgid "submission.status.published"
+msgstr "Julkaistu"
+
+msgid "submission.status.scheduled"
+msgstr "Ajoitettu"
+
+msgid "submission.submit.contributorRole"
+msgstr "Tekijän rooli"
+
+msgid "submission.submit.coverNote"
+msgstr "Kommentit moderaattorille"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Aloita uusi käsikirjoituksen lähetys julkaisuun"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Uusi käsikirjoitus"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Tietosuojaseloste"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Käsikirjoituksen tarkistuslista"
+
+msgid "submission.submit.userGroup"
+msgstr "Lähetä roolissani..."
+
+msgid "submission.title"
+msgstr "Ennakkojulkaisun otsikko"
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Lisää kaikki tiedot, jotka toimituksemme tulisi mielestäsi tietää, kun se arvioi käsikirjoitustasi."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "Käsikirjoitus <strong>{$title}</strong> lähetetään toimitukselliseen käsittelyyn kohteeseen <strong>{$context}</strong>. Oletko varma, että haluat lähettää käsikirjoituksen?"
+
+msgid "submissions.published"
+msgstr "Julkaistu"
+
+msgid "submissions.queuedReview"
+msgstr "Arvioitavana"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Pyydettyä julkaistavaa tiedostoa ei löytynyt."
+
+msgid "user.noRoles.selectUsersWithoutRoles"
+msgstr "Sisällytä käyttäjät, joilla ei ole roolia tässä palvelimessa."
+
+msgid "user.profile.profileImage"
+msgstr "Profiilikuva"
+
+msgid "user.register.contextsPrompt"
+msgstr "Minkä tällä sivustolla olevien palvelinten käyttäjäksi haluat rekisteröityä?"
+
+msgid "user.register.form.missingContextConsent"
+msgstr "Sinun pitää hyväksyä niiden palvelinten tietosuojaselosteet, joihin olet rekisteröitymässä."
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Sinun pitää hyväksyä sivuston tietosuojaselosteen ehdot."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Kirjoittamasi salasana ei ole tarpeeksi pitkä."
+
+msgid "user.register.form.privacyConsentThisContext"
+msgstr "Kyllä, annan luvan tallentaa tietojani tämän palvelimen <a href=\"{$privacyUrl}\" target=\"_blank\">tietosuojaselosteen</a> kuvaamalla tavalla."
+
+msgid "user.register.noContextReviewerInterests"
+msgstr "Jos pyysit arvioijan roolia, anna sinua kiinnostavat aiheet."
+
+msgid "user.register.otherContextRoles"
+msgstr "Pyydä seuraavia rooleja."
+
+msgid "user.register.privacyStatement"
+msgstr "Tietosuojaseloste"
+
+msgid "user.register.registrationDisabled"
+msgstr "Tämän palvelimen käyttäjäksi ei voi rekisteröityä juuri nyt."
+
+msgid "user.register.reviewerInterests"
+msgstr "Kerro kiinnostavat arviointiaiheet (olennaiset alueet ja tutkimusmenetelmät):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Kyllä, pyydä {$userGroup}-roolia."
+
+msgid "user.role.manager"
+msgstr "Hallinnoija"
+
+msgid "user.role.subEditor"
+msgstr "Moderaattori"
+
+msgid "user.role.subEditors"
+msgstr "Moderaattorit"
+
+msgid "section.default.title"
+msgstr "Ennakkoversiot"
+
+msgid "section.default.abbrev"
+msgstr "PRE"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Käsikirjoituksen ensimmäinen lähetys suoritettu."
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>Hyvä {$recipientName},</p><p>Seuraava käsikirjoitus on lähetetty, mutta sille ei ole vielä osoitettu toimittajaa.</p><p><a href=\"{$submissionUrl}\">\"{$submissionTitle}\"</a><br />{$authors}</p><p><b>Tiivistelmä</b></p>{$submissionAbstract}<p>Valitse käsikirjoituksesta vastaava toimittaja klikkaamalla yllä olevaa otsikkoa ja osoittamalla toimittaja kohdasta Osallistujat.</p><hr><p>Tämä on automaattinen viesti sivustolta <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "Uusi käsikirjoitus odottaa toimittajan osoittamista: \"{$submissionTitle}\""
+
+msgid "section.sections"
+msgstr "Osastot"
+
+msgid "api.dois.400.noRegistrationAgencyConfigured"
+msgstr "Tälle palvelimelle ei ole määritetty DOI-rekisteröintitoimistoa."
+
+msgid "site.journalView"
+msgstr "Näytä palvelin"
+
+msgid "about.aboutOJSJournal"
+msgstr ""
+"Tämä palvelin käyttää Open Preprint Systems {$ojsVersion} -järjestelmää, "
+"joka on <a href=\"http://pkp.sfu.ca/\">Public Knowledge Projectin</a> "
+"kehittämä, tukema ja GNU General Public License -lisenssillä vapaasti jakama "
+"avoimen lähdekoodin ennakkojulkaisuohjelmisto. Julkaisua ja käsikirjoituksia "
+"koskevissa kysymyksissä tulee olla <a href=\"{$contactUrl}\">yhteydessä "
+"suoraan palvelimeen</a>."
+
+msgid "about.aboutOJSSite"
+msgstr ""
+"Tämä sivusto käyttää Open Preprint Systems {$ojsVersion} -järjestelmää, joka "
+"on <a href=\"http://pkp.sfu.ca/\">Public Knowledge Projectin</a> kehittämä, "
+"tukema ja GNU General Public License -lisenssillä vapaasti jakama avoimen "
+"lähdekoodin ennakkojulkaisuohjelmisto. Sivuston palvelimia ja "
+"käsikirjoituksia koskevissa kysymyksissä voit olla suoraan yhteydessä "
+"sivuston ylläpitäjiin."

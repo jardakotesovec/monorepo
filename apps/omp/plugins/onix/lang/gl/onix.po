@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.onix30.displayName"
+msgstr "Complemento de exportación de monografías ONIX 3.0"
+
+msgid "plugins.importexport.onix30.description"
+msgstr "Exportar metadatos de monografías no formato ONIX 3.0"
+
+msgid "plugins.importexport.onix30.pressMissingFields"
+msgstr ""
+"A esta editorial faltalle algunha información requirida. Vai a <a href="
+"\"{$url}\">Configuración da Editorial</a> e complete os datos que faltan."
+
+msgid "plugins.importexport.onix30.exportSubmissions"
+msgstr "Exportar envíos"

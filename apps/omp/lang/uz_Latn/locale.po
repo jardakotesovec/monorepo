@@ -1,0 +1,229 @@
+msgid ""
+msgstr ""
+"Language: uz_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "To'lovlar"
+
+msgid "monograph.publicationFormat"
+msgstr "Format"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "Ochiq kirish"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "Masofadan joylashtirilgan kontentning URL manzili"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Formatni tasdiqlash"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Tasdiqlangan"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Tasdiqlash kutilmoqda"
+
+msgid "grid.catalogEntry.representativeName"
+msgstr "Ism"
+
+msgid "series.path"
+msgstr "Yo'l"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "Internetda ISSN"
+
+msgid "catalog.manage.series.printIssn"
+msgstr "ISSN -ni chop etish"
+
+msgid "catalog.categories"
+msgstr "Kategoriyalar"
+
+msgid "common.homePageHeader.altText"
+msgstr "Bosh sahifa sarlavhasi"
+
+msgid "navigation.catalog.administration.categories"
+msgstr "Kategoriyalar"
+
+msgid "navigation.infoForAuthors"
+msgstr "Mualliflar uchun"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Kutubxonachilar uchun"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Mualliflar uchun ma'lumot"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Kutubxonachilar uchun ma'lumot"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "Taklif yuborish"
+
+msgid "user.noRoles.regReviewer"
+msgstr "Tanqidchi sifatida ro'yxatdan o'ting"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr ""
+"Taqrizchi sifatida ro'yxatdan o'ting: Hozirda sharhlovchini ro'yxatdan "
+"o'tkazish o'chirilgan."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Ha, {$userGroup} rolini so'rang."
+
+msgid "user.register.otherContextRoles"
+msgstr "Quyidagi rollarni talab qiling."
+
+msgid "user.register.privacyStatement"
+msgstr "Maxfiylik bayonoti"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Siz kiritgan parol yetarli emas."
+
+msgid "user.register.reviewerDescription"
+msgstr "Saytga yuborilgan xabarlarni o'zaro tahlil qilishni istaydi."
+
+msgid "user.register.reviewerInterests"
+msgstr ""
+"Ko'rib chiqish qiziqishlarini aniqlang (muhim sohalar va tadqiqot usullari):"
+
+msgid "about.editorialPolicies"
+msgstr "Tahririyat siyosati"
+
+msgid "about.focusAndScope"
+msgstr "Fokus va qamrov"
+
+msgid "about.submissions"
+msgstr "Taqdimotlar"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Kirish"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Ro'yxatdan o'tish"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Yuborish uchun {$login} yoki {$register}."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} / {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Yangi ariza bering"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "kutayotgan topshiriqlarni ko'rish"
+
+msgid "about.authorGuidelines"
+msgstr "Muallif ko'rsatmalar"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Arizalarni tayyorlash uchun nazorat ro'yxati"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Taqdim etish jarayonining bir qismi sifatida mualliflar o'z takliflarining "
+"quyidagi barcha bandlarga muvofiqligini tekshirishlari shart, va arizalar "
+"ushbu ko'rsatmalarga rioya qilmagan mualliflarga qaytarilishi mumkin."
+
+msgid "about.copyrightNotice"
+msgstr "Mualliflik huquqi haqida bildirishnoma"
+
+msgid "about.privacyStatement"
+msgstr "Maxfiylik bayonoti"
+
+msgid "about.reviewPolicy"
+msgstr "O'zaro baholash jarayoni"
+
+msgid "about.publicationFrequency"
+msgstr "Nashr chastotasi"
+
+msgid "about.openAccessPolicy"
+msgstr "Ochiq kirish siyosati"
+
+msgid "help.searchReturnResults"
+msgstr "Qidiruv natijalariga qaytish"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"{$reviewerName} tomonidan taqdim etilgan {$round} turini {$submissionId} "
+"ko'rib chiqish muddati {$reviewDueDate} qilib belgilandi."
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} {$submissionId} yuborish uchun {$round} turini rad etdi."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"{$reviewerName} {$submissionId} yuborish uchun {$round} turini ko'rib chiqdi."
+
+msgid "log.editor.archived"
+msgstr "{$submissionId} yuborilishi arxivlandi."
+
+msgid "log.editor.restored"
+msgstr "{$submissionId} yuborilishi navbatga tiklandi."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} {$submissionId} yuborish uchun muharrir etib tayinlandi."
+
+msgid "log.proofread.assign"
+msgstr ""
+"{$assignerName} {$proofreaderName} -ni {$submissionId} -ni qayta o'qishga "
+"topshirdi."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} rejalashtirish uchun {$submissionId} yubordi."
+
+msgid "notification.type.editing"
+msgstr "Voqealarni tahrirlash"
+
+msgid "notification.type.reviewing"
+msgstr "Voqealarni ko'rib chiqish"
+
+msgid "notification.type.site"
+msgstr "Sayt voqealari"
+
+msgid "notification.type.submissions"
+msgstr "Taqdimot tadbirlari"
+
+msgid "notification.type.public"
+msgstr "Ommaviy e'lonlar"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Tasdiqlash kutilmoqda."
+
+msgid "payment.directSales.approved"
+msgstr "Tasdiqlangan"
+
+msgid "payment.directSales.openAccess"
+msgstr "Ochiq kirish"
+
+msgid "submission.pdf.download"
+msgstr "Ushbu PDF -faylni yuklab oling"
+
+msgid "search.results.orderBy.article"
+msgstr "Maqola sarlavhasi"
+
+msgid "search.results.orderBy.author"
+msgstr "Muallif"
+
+msgid "search.results.orderBy.date"
+msgstr "Nashr qilingan sana"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Mashhurlik (hamma vaqt)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Mashhurlik (o'tgan oy)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Aloqadorlik"
+
+msgid "search.results.orderDir.asc"
+msgstr "Ko'tarilish"
+
+msgid "search.results.orderDir.desc"
+msgstr "Kamaymoqda"

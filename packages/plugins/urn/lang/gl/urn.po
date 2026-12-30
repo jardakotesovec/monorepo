@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Escolla os obxectos aos que deben asignarse as URN."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Seleccione os obxectos da publicación que terán asignados nomes de recurso "
+"uniforme (URN):"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "Prefixo URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"O prefixo URN é a parte fixa, que non cambia nunca, da URN (por exemplo, "
+"\"urn:nbn:de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "Sufixo URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Use os padróns por defecto."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Introduza un sufixo URN individual para cada elemento publicado. Atoparás un "
+"campo de entrada URN adicional na páxina de metadatos de cada elemento."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Número de comprobación"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"O número de comprobación calcularase automaticamente e engadirase ao final, "
+"como o último díxito dunha URN."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "URL de resolución"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(p. ex., http://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Reasignar URNs"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Se cambia a configuración de URN, as URN xa asignadas non se verán "
+"afectadas. Unha vez gardada a configuración URN, use este botón para borrar "
+"todas as URN existentes para que a nova configuración teña efecto cos "
+"obxectos existentes."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Estás seguro/a de que desexas eliminar todas as URN existentes?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "Non se pode asignar a URN porque falta o sufixo personalizado."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Engadir número de comprobación"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "O URN debe comezar con {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "O padrón do prefixo URN debe ter a forma \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt ;."

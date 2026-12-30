@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: an\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "installer.databasePassword"
+msgstr "Clau"
+
+msgid "installer.locale.maybeIncomplete"
+msgstr "Las configuracions rechionals marcadas pueden estar incompletas."
+
+msgid "installer.timezone"
+msgstr "Zona horaria"

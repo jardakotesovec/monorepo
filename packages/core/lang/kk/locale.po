@@ -1,0 +1,89 @@
+# Madi <nmdbzk@gmail.com>, 2021.
+# Gabit Aitbayev <gabit.aitbayev@ayu.edu.kz>, 2022.
+# Beibarys <beibarys_sultan@mail.ru>, 2022.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-06-10 09:21+0000\n"
+"Last-Translator: Beibarys <beibarys_sultan@mail.ru>\n"
+"Language-Team: Kazakh <http://translate.pkp.sfu.ca/projects/ojs/locale/kk_KZ/"
+">\n"
+"Language: kk_KZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 3.9.1\n"
+
+msgid "payment.manual"
+msgstr "\"Төлемді қолмен енгізу\" модулі"
+
+msgid "payment.manual.instructions"
+msgstr "Төлемді қолмен енгізу жөніндегі нұсқаулық"
+
+#~ msgid "category.category"
+#~ msgstr "Санаттар"
+
+msgid "reader.purchasePrice"
+msgstr "({$price} {$currency})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Хабарлама меңгерушісі"
+
+msgid "payment.paid"
+msgstr "Төленді"
+
+msgid "payment.unpaid"
+msgstr "Төленбеген"
+
+msgid "payment.waived"
+msgstr "Бас тартылды"
+
+msgid "payment.waive"
+msgstr "Төлемнен бас тарту"
+
+msgid "payment.type.publication"
+msgstr "Жариялау ақысы"
+
+msgid "payment.requestPublicationFee"
+msgstr "Жариялау ақысын сұрау ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Міндетті жолақтарды толтырыңыз."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Жаңа хабарлама."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Мүдделер қақтығысы туралы декларацияны толтыру жөніндегі Нұсқаулық"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Жөнелту оқиғасы"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Материалды қабылдау"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Қосымша өңдеуді талап етеді"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Рецензиялауға қайта жіберу"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Басқа жерге жіберіңіз"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Мақаланы қабылдамау"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Пікірлерді қарау"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Материалды қараудың {$round} раунды {$submissionId} бойынша ұсынысты "
+"редактор ({$editorName}) рецензенттің ({$reviewerName}) атынан жіберді."
+
+msgid "payment.payNow"
+msgstr "Қазір төлеу"
+
+msgid "payment.paymentReceived"
+msgstr "Төлем қабылданды"

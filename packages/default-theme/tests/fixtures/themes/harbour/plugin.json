@@ -1,0 +1,10 @@
+{
+    "name": "harbour",
+    "apps": ["ojs", "omp", "ops"],
+    "title": "Harbour",
+    "version": "1.0.0",
+    "namespace": "Harbour\\",
+    "provider": "HarbourTheme",
+    "parent": "default",
+    "siteStyles": ["dist/site.css"]
+}

@@ -1,0 +1,92 @@
+msgid ""
+msgstr ""
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "Əlaqə"
+
+msgid "article.abstract"
+msgstr "Xülasə"
+
+msgid "article.authors"
+msgstr "Müəlliflər"
+
+msgid "article.details"
+msgstr "Təfərrüatlar"
+
+msgid "article.metadata"
+msgstr "Üst data"
+
+msgid "article.subject"
+msgstr "Açar sözlər"
+
+msgid "common.payment"
+msgstr "Ödəniş"
+
+msgid "editor.article.coverImage"
+msgstr "Üzqabığı Şəkili"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Formalar"
+
+msgid "manager.language.submissions"
+msgstr "Fayllar"
+
+msgid "manager.language.ui"
+msgstr "KA"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"İstifadəçilərin açıq giriş məzmununa baxa bilmələri üçün istifadəçi "
+"qeydiyyatı kimi daxil olmaları məcburidir."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Passiv)"
+
+msgid "reviewer.article.recommendation"
+msgstr "Təklif"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Dəyərləndirmə addımları"
+
+msgid "search.authorDetails"
+msgstr "Müəllif təfərrüatları"
+
+msgid "search.results.orderBy"
+msgstr "Nəticələri aşağıdakı kimi sırala"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Redaktor və Müəllif üçün"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Sadəcə redaktor üçün"
+
+msgid "submission.copyediting"
+msgstr "Kopya redaktə etmə"
+
+msgid "submission.logType.review"
+msgstr "Fikirlərinizi yazmaq üçün simvolu klikləyin"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Müəllif təsdiqləmə düymələri"
+
+msgid "submissions.published"
+msgstr "Yayımlanıb"
+
+msgid "user.profile.profileImage"
+msgstr "Profil şəkili"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Bu saytın məxfilik bildirişini qəbul etməlisiniz."
+
+msgid "editor.issues.pages"
+msgstr "Səhifələr"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Bu link sadəcə \"Tənzimlər > Əlaqə\" altındakı şəxs məlumatlarını doldurmusunuzsa baxıla bilən olur."

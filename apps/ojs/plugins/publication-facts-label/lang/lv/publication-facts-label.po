@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart"
+msgstr "Sākuma datums"
+
+msgid "plugins.generic.pfl.label.daysToPublication"
+msgstr "Dienas līdz publicēšanai"
+
+msgid "plugins.generic.pfl.label.publisher"
+msgstr "Izdevējs"
+
+msgid "plugins.generic.pfl.label.yes"
+msgstr "Jā"
+
+msgid "plugins.generic.pfl.label.no"
+msgstr "Nē"

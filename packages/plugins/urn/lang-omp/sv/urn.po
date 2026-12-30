@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Böcker"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Kapitel"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Filer"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "för böcker"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.chapters"
+msgstr "för kapitel"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "för publiceringsformat"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.files"
+msgstr "för filer"
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr ""
+"Du kan inte generera ett URN eftersom en eller flera delar av URN:et saknar "
+"data. Du kan behöva tilldela bidraget ett nummer,  välja ett utgivar-ID "
+"eller ange sidnummer."

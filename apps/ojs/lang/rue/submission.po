@@ -1,0 +1,24 @@
+msgid ""
+msgstr ""
+"Language: rue\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.title"
+msgstr "Наголовка"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Нове зголошыня"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Політыка приватности"
+
+msgid "publication.publicationDate"
+msgstr "Даты публикациі"
+
+msgid "submission.submit.form.authorRequired"
+msgstr "Вымаганый єст хоц єден автор."
+
+msgid "submission.submit.form.titleRequired"
+msgstr "Введ наголовок пересланого тексту."

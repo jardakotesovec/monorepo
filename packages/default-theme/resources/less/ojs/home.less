@@ -1,0 +1,47 @@
+// What only the home page of a journal has.
+.pkp_page_index {
+
+	.homepage_about {
+		padding-top: @triple;
+		padding-bottom: @triple;
+
+		h2 {
+			margin-top: -@base
+		}
+	}
+
+	.latest_articles {
+		border-bottom: @bg-border;
+
+		.highlight_first {
+			margin-top: @double;
+		}
+	}
+
+	.current_issue {
+
+		.current_issue_title {
+			margin: @double 0;
+			font-weight: @bold;
+		}
+
+		.read_more {
+			.cmp_button_text(@icon-chevron-right);
+			margin-bottom: @double;
+		}
+
+		@media(min-width: @screen-tablet) {
+
+			.section:last-child {
+				margin-bottom: 0;
+			}
+		}
+	}
+
+	@media(min-width: @screen-tablet) {
+
+		.cmp_announcements + .additional_content {
+			border-top: none;
+		}
+	}
+}

@@ -1,0 +1,85 @@
+# Ieva Tiltina <pastala@gmail.com>, 2022, 2023, 2024.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-02-23 14:58+0000\n"
+"Last-Translator: Ieva Tiltina <pastala@gmail.com>\n"
+"Language-Team: Latvian <http://translate.pkp.sfu.ca/projects/ojs/locale/lv/>"
+"\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
+"19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Manuāla maksājuma veikšana"
+
+msgid "payment.manual.instructions"
+msgstr "Manuālā maksājuma instrukcijas"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Abonēšanas pārvaldnieks"
+
+msgid "payment.paid"
+msgstr "Apmaksāts"
+
+msgid "payment.unpaid"
+msgstr "Neapmaksāts"
+
+msgid "payment.waived"
+msgstr "Atteikts"
+
+msgid "payment.waive"
+msgstr "Atteikšanās"
+
+msgid "payment.type.publication"
+msgstr "Publicēšanas maksa"
+
+msgid "payment.requestPublicationFee"
+msgstr "Pieprasīt publicēšanas maksu ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Lūdzu, aizpildiet obligātos laukus."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Ir izveidots jauns paziņojums."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Interešu konflikta vadlīnijas"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Iesniegšanas notikums"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Iesniegtais materiāls pieņemts"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Nepieciešami labojumi"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Atkārtoti iesniegt recenzēšanai"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Atkārtoti iesniegt citur"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Noraidīt iesniegto materiālu"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Skatīt komentārus"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Redaktors {$editorName} recenzenta {$reviewerName} vārdā ir sagatavojis "
+"ieteikumu iesniegtā materiāla {$submissionId} {$round} recenzēšanas kārtai."
+
+msgid "payment.payNow"
+msgstr "Maksāt tagad"
+
+msgid "payment.paymentReceived"
+msgstr "Maksājums saņemts"

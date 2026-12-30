@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: ckb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.presses.pressSettings"
+msgstr "ڕێکخستنی بڵاوکراوەکە"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "ناونیشانێک داواکراوە."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "ڕێچکەیەک داواکراوە."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"ڕێچکەکە تەنیا پیت، ژمارە، کاراکتەر، خەتی ژێرەوە و سەرەوە لەخۆ دەگرێت. دەبێت "
+"دەستپێک و کۆتاییەکەی بە ژمارە یان پیت بێت."

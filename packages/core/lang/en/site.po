@@ -1,0 +1,63 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "site.error.404.title"
+msgstr "Page not found"
+
+msgid "site.error.404.message"
+msgstr "There is nothing at this address. It may have changed, or it may be mistyped."
+
+msgid "site.error.410.title"
+msgstr "No longer available"
+
+msgid "site.error.410.message"
+msgstr "What was at this address has been removed."
+
+msgid "site.error.419.title"
+msgstr "The form has expired"
+
+msgid "site.error.419.message"
+msgstr "The page was open for too long. Go back, reload it and send the form again."
+
+msgid "site.error.429.title"
+msgstr "Too many requests"
+
+msgid "site.error.429.message"
+msgstr "There were too many requests from your network. Wait a minute and try again."
+
+msgid "site.error.500.title"
+msgstr "Something went wrong"
+
+msgid "site.error.500.message"
+msgstr "The page cannot be shown because of an error. It has been recorded. Try again later."
+
+msgid "site.error.503.title"
+msgstr "Down for maintenance"
+
+msgid "site.error.503.message"
+msgstr "The website is being worked on and will be back soon."
+
+msgid "site.error.host.title"
+msgstr "The site is at another address"
+
+msgid "site.error.host.message"
+msgstr "It does not answer at this one. Do you run this server? APP_URL in the file .env says where the site is, TRUSTED_HOSTS names other hosts for it."
+
+msgid "site.confirmSignOut"
+msgstr "Do you want to sign out?"
+
+msgid "site.signInTo"
+msgstr "Sign in to your account at {$to}."
+
+msgid "site.registerAt"
+msgstr "Sign up for a new account at {$at}."
+
+msgid "site.manageNotifications"
+msgstr "Manage Notifications"
+
+msgid "site.homeBlock.aboutSite"
+msgstr "About the Site with Homepage Menu"

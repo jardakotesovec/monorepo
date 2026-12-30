@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Pasirinkite objektus, kuriems turi būti priskirti URN."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Pasirinkite publikavimo objektus, kuriems bus priskirti vienodi išteklių "
+"pavadinimai (URN):"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "URN priešdėlis"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"URN priešdėlis yra fiksuota, nekintanti URN dalis (pvz., „urn:nbn:de:0000-“)."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "URN sufiksas"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Naudoti numatytuosius šablonus."
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "Negalima priskirti URN, nes trūksta pasirinktinio sufikso."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Pridėti kontrolinį skaitmenį"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Kiekvienam publikuotam objektui įveskite atskirą URN sufiksą. Kiekvieno "
+"objekto metaduomenų puslapyje rasite papildomą URN įvesties lauką."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Kontrolinis skaitmuo"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Kontrolinis skaitmuo bus automatiškai apskaičiuotas ir pridėtas pabaigoje "
+"kaip paskutinis URN skaitmuo."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "Rezoliuterio URL"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(pvz., https://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Iš naujo priskirti URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Jei pakeisite URN konfigūraciją, jau priskirti URN bus išvalyti, kad nauji "
+"nustatymai būtų pritaikyti esamiems objektams."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Ar tikrai norite ištrinti visus esamus URN?"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "URN turi prasidėti {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "URN priešdėlio šablonas turi būti formos „urn:“&lt;NID&gt;:“&lt;NSS&gt;."

@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.onix30.displayName"
+msgstr "ONIX 3.0 монография экспорттоо плагини"
+
+msgid "plugins.importexport.onix30.description"
+msgstr "Монографиянын метаберилиштерин ONIX 3.0 форматында экспорттоо"
+
+msgid "plugins.importexport.onix30.pressMissingFields"
+msgstr ""
+"Бул басмада кээ бир милдеттүү маалыматтар жок. <a href=\"{$url}\">Басманын "
+"жөндөөлөрүнө</a> өтүп, жетишпеген маалыматтарды толтуруңуз."
+
+msgid "plugins.importexport.onix30.exportSubmissions"
+msgstr "Материалдарды экспорттоо"

@@ -1,0 +1,20 @@
+# Emma U <emmaupkp@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"MIME-Version: 1.0\n"
+"X-Generator: Weblate\n"
+
+msgid "admin.settings"
+msgstr "Achustes"
+
+msgid "admin.settings.about"
+msgstr "Sobre lo puesto"
+
+msgid "admin.cli.tool.jobs.pagination.current"
+msgstr "Actual"
+
+msgid "admin.storage.private"
+msgstr "Fichers de ninvio"

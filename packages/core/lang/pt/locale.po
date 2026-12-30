@@ -1,0 +1,95 @@
+# José Carvalho <josekarvalho@gmail.com>, 2022.
+# Carla Marques <carla.marques@usdb.uminho.pt>, 2022, 2023.
+# José Carvalho <jcarvalho@keep.pt>, 2022, 2023, 2026.
+# António Moreira <amdsmoreira@gmail.com>, 2025.
+# Lívia Carolina Gouvêa de Faria <livia@mail.mayfirst.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:30+00:00\n"
+"PO-Revision-Date: 2026-02-24 03:08+0000\n"
+"Last-Translator: José Carvalho <jcarvalho@keep.pt>\n"
+"Language-Team: Portuguese <http://translate.pkp.sfu.ca/projects/ojs/locale/"
+"pt/>\n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Plugin de Pagamento Manual"
+
+msgid "payment.manual.instructions"
+msgstr "Configurações para Pagamento Manual"
+
+#~ msgid "category.category"
+#~ msgstr "Categorias"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Gestor de Subscrições"
+
+msgid "payment.paid"
+msgstr "Pago"
+
+msgid "payment.unpaid"
+msgstr "Não pago"
+
+msgid "payment.waived"
+msgstr "Dispensado"
+
+msgid "payment.waive"
+msgstr "Isenção de Taxa"
+
+msgid "payment.type.publication"
+msgstr "Taxa de Publicação"
+
+msgid "payment.requestPublicationFee"
+msgstr "Solicitar taxa de publicação ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Preencha os campos obrigatórios."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Foi publicada uma nova notícia."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Instruções para Conflito de Interesses"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Evento da submissão"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Aceitar Submissão"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Revisões requeridas"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Submeter novamente para revisão"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Enviar a outra revista"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Rejeitar Submissão"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Ver comentários"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"O Editor {$editorName} definiu a recomendação em nome do Revisor "
+"{$reviewerName}, para a ronda {$round} de revisão da submissão "
+"{$submissionId}."
+
+msgid "payment.payNow"
+msgstr "Pagar agora"
+
+msgid "payment.paymentReceived"
+msgstr "Pagamento recebido"

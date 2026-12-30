@@ -13,15 +13,15 @@ The categories are the example to copy: `Category`, `CategoryPolicy`,
 - A comment says *why*, or what a reader cannot see. It never mentions the old
   code, this refactoring or a ticket.
 - No dead code, no options that nobody uses, no `// TODO`.
-- Something is awkward to do? Improve the platform (`app/Fields`, `app/Access`,
-  `app/Http/Resources/Resource.php` …) instead of working around it.
-- `vendor/bin/pint` formats. `vendor/bin/phpstan analyse --memory-limit=3G` must pass.
+- Something is awkward to do? Improve the platform (`src/Fields`, `src/Access`,
+  `src/Http/Resources/Resource.php` … of `packages/core`) instead of working around it.
+- `composer lint` formats, also the packages. `composer analyse` must pass.
   It knows fields and relations, so relations need `@return HasMany<Issue, $this>`.
   Do not silence an error; correct its cause.
 
 ## Models
 
-- In `app/Models`, extending `App\Models\Model`. Key and table names follow the
+- In `app/Models`, extending `Pkp\Core\Models\Model`. Key and table names follow the
   database. `$model->id` always works.
 - `casts()` for columns, `fields()` for the settings table. Dates are
   `datetime`, flags `boolean`, numbers with a meaning an enum.
@@ -40,8 +40,8 @@ API and its description. An editorial note of an issue, for editors only:
     Field::string('editorial_note')->rules('max:5000')->visibleTo('update')
 
 `visibleTo()` is an ability of the policy. The form is `issueForm.js`: `addFieldTextArea('editorialNote', {…})`, with its
-texts in `lang/en`. A resource or a request that names its fields one by one needs it there as well, and the native XML has
-its own list in `plugins/native`.
+texts in `lang/en`, of the core or of the application. A resource or a request that names its fields one by one needs it there as well, and the native XML has
+its own list in `packages/plugins/native`.
 
 A column is for what is sorted or searched by: a new migration with a date after the last one, `casts()`, a rule in
 the request and a line in the resource.
@@ -134,22 +134,52 @@ be read:
 - `tests/run.sh` runs everything in parallel, `tests/run.sh --filter=Category` a part.
   Both print failures only.
 - `$this->userWithRole(Role::Manager, $journal)`, `$this->assign(...)`.
-- Raw SQL and migrations have to work on PostgreSQL and MySQL. For MySQL:
-  `DB_CONNECTION=mysql DB_HOST=… DB_PORT=3306 DB_USERNAME=… DB_DATABASE=ojs_refactor_test tests/run.sh`.
-  A foreign key to an `increments` column has to be unsigned.
+- Raw SQL and migrations have to work on PostgreSQL, MySQL and MariaDB. For MySQL:
+  `DB_CONNECTION=mysql DB_HOST=… DB_PORT=3306 DB_USERNAME=… DB_DATABASE=ojs_test tests/run.sh`.
+  A foreign key to an `increments` column has to be unsigned. For MariaDB see [below](#mariadb).
+- Keys and indexes have other names in databases that began with 3.3 or 3.4. A migration that takes one away or changes it
+  finds it by its columns, with `Pkp\Core\Upgrade\TableRepair` or `Schema::getForeignKeys()`.
 - One database per process: set `DB_DATABASE` to use your own.
+- `.github/workflows/tests.yml` runs all of it for the three applications, `nightly.yml` the oldest databases, all upgrades
+  and releases behind nginx and Apache. Composer copies the packages there: links to them do not exist in a release.
+
+### MariaDB
+
+The three suites need a user who can create databases, and the server 10.6 or later. In the root:
+
+    export DB_CONNECTION=mariadb DB_HOST=127.0.0.1 DB_PORT=3306 DB_USERNAME=root DB_PASSWORD=… DB_DATABASE=mariadb_test
+    mariadb -h 127.0.0.1 -u root -p -e "create database mariadb_test"
+    for application in ojs omp ops; do (cd apps/$application && sh tests/run.sh); done
+    DB_PREFIX=mariadb_upgrade DATABASES=mariadb sh packages/core/tests/upgrade/all.sh …
+
+What it does otherwise than MySQL, as far as we know:
+
+- Every column that is selected with `group by` has to be named there. MySQL also takes what depends on a key.
+- A subquery in `from` cannot use columns from outside of it.
+- `information_schema` gives the default of a column as SQL: `NULL` as a word, texts in quotes.
+- JSON is a text with a check. `->>` does not exist in raw SQL, the query builder knows both.
+- Tables made with a character set but without an order of letters get another one from MariaDB 11.5 on than in MySQL. Name both.
+- Lists by name from `information_schema` come in another order ("users" before "user_comments").
+
+With Homebrew: `mariadb@11.8` does not replace `mysql`, but its installation tries to make its tables in the data directory of
+`mysql` and leaves two files there (`aria_log*`), which can go. Start it with a data directory, a port and a socket of its own. On macOS
+it waits for the disk at every change of a table, also with `innodb_flush_method=nosync`: a suite that takes three minutes had not
+finished after twelve. What helped is a small library, loaded with `DYLD_INSERT_LIBRARIES`, in which `fsync` and
+`fcntl(F_FULLFSYNC)` do nothing. `nohup` drops this variable, so start the server without it.
 
 ## Editorial interface
 
-`resources/js/editorial` is the application: start, router, menu, header. Pages,
-managers and components are in `lib/ui-library/src`. The categories are the
+`packages/core/resources/js/editorial` starts the interface of every application and has the header, the pages (`*Routes.js`)
+and entries of the menu that all have; `resources/js/editorial` has what is only in this one: `definition.js` says what it has
+instead of something, such as the tabs of the settings, `settingsFields.js` and `extend.js` what it adds. Pages,
+managers and components are in `lib/ui-library/src`. `border.test.js` counts the words of journals in what OMP and OPS build. The categories are the
 example to copy: `managers/CategoryManager` with `pages/settings/ContextSettingsPage.vue`.
 
-- Laravel serves one page (`resources/views/editorial.blade.php`) for all
-  addresses in `routes/web/editorial.php`. It carries addresses, language and
+- Laravel serves one page (`packages/core/resources/views/editorial.blade.php`) for all
+  addresses in `packages/core/routes/web/editorial.php`. It carries addresses, language and
   token; everything else comes from the API, first `GET me` (`useSessionStore()`).
-- A page is a route in `router.js`, loaded when it is opened. A new first part of
-  the address also goes into `routes/web/editorial.php`. Inside the application
+- A page is a route in `routes.js`, loaded when it is opened. A new first part of
+  the address also goes into `$pages` in `routes/web.php`. Inside the application
   navigate with the router, not with `window.location`.
 - A manager has: `{Name}Manager.vue`, `{name}ManagerStore.js` (loads, opens, saves),
   `use{Name}ManagerConfig.js` (columns and actions, pure, open to plugins through
@@ -169,6 +199,8 @@ example to copy: `managers/CategoryManager` with `pages/settings/ContextSettings
   saving, says so, and asks before changes are lost. The same form in a page is
   `<BuiltForm :id :build @success>`, settings are `formTab()` of `pages/settings`. All are
   open to plugins, as `builtForm_{id}` and `settingsForm_{id}`.
+- A setting that only one application has: a field in its `settingsFields.js`, by the id of the form. A tab of its own is in
+  `settingsTabs` of its `definition.js`, see `pages/settings/settingsTabs.js`.
 - Used by several: `useConfirmedRequest` (a question, then the request),
   `useSavedOrdering` (`ordering` of `ItemTable`), `useRouteList` (search and page in the
   address), `setCurrentPage` of `useFetchPaginated` (back from an empty page),
@@ -186,7 +218,8 @@ example to copy: `managers/CategoryManager` with `pages/settings/ContextSettings
   store where there is no resource yet. Not roles.
 - Only literal `t('…')` and `tk('…')` keys from the `.po` files: the build includes
   only messages it finds this way. `npm run storybook-messages` brings new ones to Storybook.
-- No internal review: `getAppStages()` has the four stages.
+- The stages come from the server (`utils/stages.js`): never write a list of them, a press has one more.
+- What only some applications have is behind `journal.features` of the session store (`issues`, `galleys`), which a `ContextFeatures` of the application fills.
 - Arabic and Persian run from the right, here and on the public site: `margin-inline-start`,
   `inset-inline-end`, `text-align: start`, `ms-2`, never left and right. `dir="auto"` on the element
   of a title, name or other text that people wrote.

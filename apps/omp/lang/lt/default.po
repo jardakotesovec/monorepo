@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Prenumeratos redaktorius (-ė)"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Prenumeratos redaktoriai (-ės)"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "Prenum."

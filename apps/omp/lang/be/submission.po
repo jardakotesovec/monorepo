@@ -1,0 +1,39 @@
+msgid ""
+msgstr ""
+"Language: be\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Пачаць адпраўку новага матэрыялу ў"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Новы матэрыял"
+
+msgid "submission.submit.upload"
+msgstr "Загрузка матэрыялу"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Заява аб канфідэнцыяльнасці"
+
+msgid "submission.submit.contributorRole"
+msgstr "Роля адпраўніка"
+
+msgid "submission.submit.submissionFile"
+msgstr "Файл для адпраўкі"
+
+msgid "submission.submit.nextSteps"
+msgstr "Наступныя крокі"
+
+msgid "submission.submit.generalInformation"
+msgstr "Агульная інфармацыя"
+
+msgid "submission.submit.userGroup"
+msgstr "Адправіць з выкарыстаннем маёй ролі ..."
+
+msgid "submission.complete"
+msgstr "Адобраны"
+
+msgid "submission.incomplete"
+msgstr "Чакае адабрэння"

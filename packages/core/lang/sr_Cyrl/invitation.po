@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: sr_Cyrl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "invitation.role.dateStart"
+msgstr "Датум почетка"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "Датум почетка"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "Датум завршетка"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "Сачувај и настави"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "Сачувај и настави"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "Сачувај и настави"
+
+msgid "acceptInvitation.privacyStatement.btn"
+msgstr "Изјава о приватности"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "Детаљи корисника"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "Повратак"

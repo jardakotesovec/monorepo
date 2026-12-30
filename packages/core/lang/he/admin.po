@@ -1,0 +1,80 @@
+# Emma U <emmaupkp@gmail.com>, 2025.
+# Michal Pinkas <pinkasm@bgu.ac.il>, 2025.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Language-Team: Hebrew <http://translate.pkp.sfu.ca/projects/pkp-lib/admin/he/>\n"
+"Last-Translator: Michal Pinkas <pinkasm@bgu.ac.il>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2025-03-04 12:41+0000\n"
+"Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && n % 10 == 0) ? 2 : 3));\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "admin.settings.about"
+msgstr "על אודות האתר"
+
+msgid "admin.cli.tool.jobs.pagination.previous"
+msgstr "הקודם"
+
+msgid "admin.cli.tool.jobs.pagination.next"
+msgstr "הבא"
+
+msgid "admin.settings.statistics.storage"
+msgstr "אחסון מידע"
+
+msgid "admin.settings.statistics.sushi"
+msgstr "פרוטוקול סושי"
+
+msgid "admin.settings.statistics.keepDaily"
+msgstr "סטטיסטיקות חודשיות או יומיות"
+
+msgid "admin.settings.statistics.keepDaily.description"
+msgstr "האם לבצע מעקב יומי או חודשי על סטטיסטיקות שימוש. מעקב יומי של סטטיסטיקות עשוי להעלות את נפח מאגר המידע באופן ניכר."
+
+msgid "admin.settings.statistics.keepDaily.keep"
+msgstr "מעקב סטטיסטי יומי או חודשי"
+
+msgid "admin.settings.statistics.keepDaily.discard"
+msgstr "עקוב רק אחרי סטטיסטיקות חודשיות"
+
+#~ msgid "admin.languages.downloadUnavailable"
+#~ msgstr ""
+#~ "<p>הורדת שפות מ-PKP לא זמין כעת כי:</p>\n"
+#~ "\t<ul>\n"
+#~ "\t\t<li>השרת שלך אינו מאפשר ביצוע של כלי השירות \"tar\" של GNU.</li>\n"
+#~ "\t\t<li>OJS לא יכול לשנות את קובץ הרישום, בד\"כ\"registry/locales.xml\".</li>\n"
+#~ "\t</ul>\n"
+#~ "<p>אפשר להוריד שפות ידני מאתר PKP <a href=\"http://pkp.sfu.ca\"></a>.</p>"
+
+#~ msgid "admin.contexts.form.edit.success"
+#~ msgstr "{name$} נערך בהצלחה."
+
+#~ msgid "admin.contexts.form.create.success"
+#~ msgstr "{name$} נוצר בהצלחה."
+
+#~ msgid "admin.languages.download.cannotModifyRegistry"
+#~ msgstr "לא ניתן להוסיף את האזור החדש לקובץ הרישום המקומי, בדרך כלל \"registry / locales.xml\"."
+
+#~ msgid "admin.languages.download.cannotOpen"
+#~ msgstr "לא ניתן לפתוח את מתאר השפה מאתר האינטרנט של PKP."
+
+#~ msgid "admin.languages.download"
+#~ msgstr "הורד אזור"
+
+#~ msgid "admin.languages.localeInstalled"
+#~ msgstr "האזור \"{$ locale}\" הותקן."
+
+#~ msgid "admin.languages.downloadFailed"
+#~ msgstr "הורדת האזור נכשלה. הודעת השגיאה להלן מתארת את הכישלון."
+
+#~ msgid "admin.settings.info.success"
+#~ msgstr "מידע האתר עודכן בהצלחה."
+
+#~ msgid "admin.settings.config.success"
+#~ msgstr "הגדרות תצורת האתר עודכנו בהצלחה."
+
+#~ msgid "admin.settings.appearance.success"
+#~ msgstr "הגדרות מראה האתר עודכנו בהצלחה."

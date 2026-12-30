@@ -1,0 +1,245 @@
+msgid ""
+msgstr ""
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "Betalingen"
+
+msgid "monograph.coverImage"
+msgstr "Omslagafbeelding"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "URL van inhoud die elders wordt aangeboden"
+
+msgid "grid.catalogEntry.isNotAvailable"
+msgstr "Niet beschikbaar"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Goedkeuring formaat"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Goedgekeurd"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "In afwachting van goedkeuring"
+
+msgid "grid.catalogEntry.dateValue"
+msgstr "Datum"
+
+msgid "grid.catalogEntry.dateRole"
+msgstr "Rol"
+
+msgid "grid.catalogEntry.representativeRole"
+msgstr "Rol"
+
+msgid "grid.catalogEntry.representativeName"
+msgstr "Naam"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "Telefoon"
+
+msgid "series.path"
+msgstr "Pad"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "ISSN online versie"
+
+msgid "catalog.categories"
+msgstr "Categorieën"
+
+msgid "catalog.parentCategory"
+msgstr "Bovenliggende categorie"
+
+msgid "common.homePageHeader.altText"
+msgstr "Homepage kop"
+
+msgid "navigation.catalog.administration.categories"
+msgstr "Categorieën"
+
+msgid "navigation.infoForAuthors"
+msgstr "Voor auteurs"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Voor bibliothecarissen"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Informatie voor auteurs"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Informatie voor bibliothecarissen"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "Zend een voorstel in"
+
+msgid "user.noRoles.regReviewer"
+msgstr "Registreren als reviewer"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr "Registreren als reviewer: registratie is momenteel uitgeschakeld."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Ja, vraag de {$userGroup} rol aan."
+
+msgid "user.register.otherContextRoles"
+msgstr "Vraag volgende rollen aan."
+
+msgid "user.register.privacyStatement"
+msgstr "Privacyverklaring"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Het ingevoerde wachtwoord is niet lang genoeg."
+
+msgid "user.register.reviewerInterests"
+msgstr "Geef review-interesses (kennisgebieden en onderzoeksmethodes):"
+
+msgid "user.register.form.userGroupRequired"
+msgstr "Selecteer minstens één rol."
+
+msgid "about.editorialPolicies"
+msgstr "Redactioneel beleid"
+
+msgid "about.focusAndScope"
+msgstr "Focus en missie"
+
+msgid "about.submissions"
+msgstr "Inzendingen"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Ga naar inloggen"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Registeer"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} of {$register} om een manuscript te kunnen inzenden."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} of {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "Bekijk uw inzendingen die in behandeling zijn"
+
+msgid "about.authorGuidelines"
+msgstr "Richtlijnen voor auteurs"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Checklist ter voorbereiding van inzending"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Als onderdeel van de inzendingsprocedure moeten auteurs verklaren dat hun "
+"inzending voldoet aan de volgende richtlijnen. Inzendingen kunnen "
+"geretourneerd worden als ze daar niet aan voldoen."
+
+msgid "about.copyrightNotice"
+msgstr "Auteursrechtverklaring"
+
+msgid "about.privacyStatement"
+msgstr "Privacyverklaring"
+
+msgid "about.reviewPolicy"
+msgstr "Peer review procedure"
+
+msgid "about.publicationFrequency"
+msgstr "Verschijningsfrequentie"
+
+msgid "about.openAccessPolicy"
+msgstr "Open Access beleid"
+
+msgid "help.searchReturnResults"
+msgstr "Terug naar zoekresultaten"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"De uiterste reviewdatum voor ronde {$round} van inzending {$submissionId} "
+"door {$reviewerName} is ingesteld op {$reviewDueDate}."
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"{$reviewerName} heeft de review voor ronde {$round} van inzending "
+"{$submissionId} geweigerd."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"{$reviewerName} heeft de review voor ronde {$round} van inzending "
+"{$submissionId} geaccepteerd."
+
+msgid "log.editor.archived"
+msgstr "Inzending {$submissionId} is gearchiveerd."
+
+msgid "log.editor.restored"
+msgstr "Inzending {$submissionId} staat weer in de wachtrij."
+
+msgid "log.editor.editorAssigned"
+msgstr ""
+"{$editorName} is als redacteur toegekend aan de inzending {$submissionId}."
+
+msgid "log.proofread.assign"
+msgstr ""
+"{$assignerName} heeft {$proofreaderName} aangwezen voor het proeflezen van "
+"inzending {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} heeft {$submissionId} ingezonden voor inplannen."
+
+msgid "notification.removedSubmission"
+msgstr "Inzending verwijderd."
+
+msgid "notification.type.editing"
+msgstr "Redactieberichten"
+
+msgid "notification.type.reviewing"
+msgstr "Nieuws over reviews"
+
+msgid "notification.type.site"
+msgstr "Nieuws over de site"
+
+msgid "notification.type.submissions"
+msgstr "Nieuws over inzendingen"
+
+msgid "notification.type.public"
+msgstr "Aankondigingen"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "In afwachting van goedkeuring."
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr "U heeft geen toegangsrechten tot deze reviewtaak."
+
+msgid "payment.directSales.notAvailable"
+msgstr "Niet beschikbaar"
+
+msgid "submission.pdf.download"
+msgstr "Download als PDF file"
+
+msgid "catalog.coverImageTitle"
+msgstr "Omslagafbeelding"
+
+msgid "search.results.orderBy.article"
+msgstr "Artikel titel"
+
+msgid "search.results.orderBy.author"
+msgstr "Auteur"
+
+msgid "search.results.orderBy.date"
+msgstr "Publicatiedatum"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Populariteit (algemeen)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Populariteit (voorbije maand)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relevantie"
+
+msgid "search.results.orderDir.asc"
+msgstr "Oplopend"
+
+msgid "search.results.orderDir.desc"
+msgstr "Aflopend"

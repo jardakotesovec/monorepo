@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "invitation.role.dateStart"
+msgstr "Alguskuupäev"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "Alguskuupäev"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "Lõpukuupäev"

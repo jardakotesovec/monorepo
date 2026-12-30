@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: sr_Cyrl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "editor.submissionArchive"
+msgstr "Архива предаја"
+
+msgid "editor.monograph.copyediting.personalMessageToUser"
+msgstr "Порука за корисника"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Додељено за"

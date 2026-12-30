@@ -1,0 +1,202 @@
+msgid ""
+msgstr ""
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.workflowType.change"
+msgstr "Aldatu"
+
+msgid "submission.artwork.permissions"
+msgstr "Baimenak"
+
+msgid "submission.copyedit"
+msgstr "Zuzendu"
+
+msgid "submission.download"
+msgstr "Deskargatu"
+
+msgid "submission.round"
+msgstr "{$round}. itzulia"
+
+msgid "submissions.queuedReview"
+msgstr "Ebaluatzen"
+
+msgid "submission.metadata"
+msgstr "Metadatuak"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Hasi bidalketa berri bat"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Bidalketa berria"
+
+msgid "submission.submit.upload"
+msgstr "Bidalketa kargatu"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Pribatutasun-adierazpena"
+
+msgid "submission.submit.contributorRole"
+msgstr "Kolaboratzailearen rola"
+
+msgid "submission.submit.submissionFile"
+msgstr "Bidalketa-fitxategia"
+
+msgid "submission.submit.metadata"
+msgstr "Metadatuak"
+
+msgid "submission.submit.nextSteps"
+msgstr "Hurrengo urratsak"
+
+msgid "submission.submit.generalInformation"
+msgstr "Informazio orokorra"
+
+msgid "submission.submit.userGroup"
+msgstr "Bidalketa egiteko rola…"
+
+msgid "submission.complete"
+msgstr "Onartua"
+
+msgid "submission.incomplete"
+msgstr "Onarpenaren zain"
+
+msgid "submission.catalogEntry.viewSubmission"
+msgstr "Ikusi bidalketa"
+
+msgid "submission.dependentFiles"
+msgstr "Menpeko fitxategiak"
+
+msgid "submission.list.saveFeatureOrder"
+msgstr "Gorde eskaera"
+
+msgid "publication.required.issue"
+msgstr "Argitalpena zenbaki bati esleitu behar zaio argitaratu aurretik."
+
+msgid "publication.publishedIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a> zenbakian argitaratua."
+
+msgid "publication.scheduledIn"
+msgstr ""
+"<a href=\"{$issueUrl}\">{$issueName}</a>. zenbakian argitaratzeko "
+"programatua."
+
+msgid "submission.publication"
+msgstr "Argitalpena"
+
+msgid "publication.status.published"
+msgstr "Argitaratua"
+
+msgid "submission.status.scheduled"
+msgstr "Programatua"
+
+msgid "publication.status.unscheduled"
+msgstr "Programatu gabe"
+
+msgid "submission.publications"
+msgstr "Argitalpenak"
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr ""
+"Egile-eskubideen urtea argitaratze-dataren arabera ezarriko da automatikoki."
+
+msgid "publication.datePublished"
+msgstr "Argitaratze-data"
+
+msgid "publication.editDisabled"
+msgstr "Bertsio hau argitaratu da eta ezin da editatu."
+
+msgid "publication.event.published"
+msgstr "Bidalketa argitaratu da."
+
+msgid "publication.event.scheduled"
+msgstr "Bidalketa argitaratzeko programatu da."
+
+msgid "publication.event.unpublished"
+msgstr "Bidalketa hau argitalpenetik kendu da."
+
+msgid "publication.event.versionPublished"
+msgstr "Bertsio berri bat argitaratu da."
+
+msgid "publication.event.versionScheduled"
+msgstr "Bertsio berri bat programatu da argitaratzeko."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Bertsio bat argitalpenetik kendu da."
+
+msgid "publication.invalidSubmission"
+msgstr "Ezin izan da argitalpen honetarako bidalketa aurkitu."
+
+msgid "publication.publish"
+msgstr "Argitaratu"
+
+msgid "publication.publish.requirements"
+msgstr "Argitaratu ahal izateko, ondorengo baldintzak bete behar dira."
+
+msgid "publication.required.declined"
+msgstr "Baztertutako bidalketa ezin da argitaratu."
+
+msgid "submission.license.description"
+msgstr ""
+"Lizentzia automatikoki ezarriko da <a href='{$licenseUrl}' "
+"target='_blank'>{$licenseName}</a> gisa, hau argitaratzen denean."
+
+msgid "submission.copyrightHolder.description"
+msgstr ""
+"Egile-eskubideak {$copyright}-i esleituko zaizkio automatikoki argitaratzen "
+"denean."
+
+msgid "submission.copyrightOther.description"
+msgstr ""
+"Argitaratutako bidalketen egile-eskubideen aitormena honako honi esleitu."
+
+msgid "publication.unpublish"
+msgstr "Desargitaratu"
+
+msgid "publication.unpublish.confirm"
+msgstr "Ziur zaude hau ez duzula argitaratu nahi?"
+
+msgid "publication.unschedule.confirm"
+msgstr "Ziur zaude ez duzula nahi hau argitaratzeko programatzea?"
+
+msgid "publication.version.details"
+msgstr "{$version} bertsioaren argitalpen-xehetasunak"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "Ekoizpenari buruzko eztabaidak"
+
+msgid "editor.submission.decision.backToReview"
+msgstr "Ebaluaziora bueltatu"
+
+msgid "editor.submission.decision.backToReview.description"
+msgstr ""
+"Bidalketa onartzeko erabakia atzera bota eta berriz ere ebaluazio-fasera "
+"bidali."
+
+msgid "editor.submission.decision.backToReview.log"
+msgstr ""
+"{$editorName}-(e)k bidalketa hau onartzeko erabakia atzera bota du eta "
+"ebaluazio-fasera bidali du berriro."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "Ebaluatzeko birbidalia"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed.description"
+msgstr "Bidalketa, {$title}, ebaluazio-fasera bueltan bidali da."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.notifyAuthorsDescription"
+msgstr ""
+"Bidali mezu elektroniko bat egileei beren lana ebaluazio-fasera itzuliko "
+"dela jakinarazteko. Azaldu zergatik hartu den erabaki hau eta jakinarazi "
+"egileari zer ebaluazio gehiago egingo den."
+
+msgid "publication.chapter.licenseUrl"
+msgstr "Lizentziaren URLa"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Hasierako bidalketa burutua."

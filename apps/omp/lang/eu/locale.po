@@ -1,0 +1,261 @@
+msgid ""
+msgstr ""
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "Ordainketak"
+
+msgid "monograph.publicationFormat"
+msgstr "Formatua"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "Sarbide irekia"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "Urrun ostatatutako edukiaren URL"
+
+msgid "grid.catalogEntry.isNotAvailable"
+msgstr "Ez dago eskuragarri"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Formatua onartzea"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Onartua"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Onarpenaren zain"
+
+msgid "grid.catalogEntry.dateValue"
+msgstr "Data"
+
+msgid "grid.catalogEntry.dateRole"
+msgstr "Rola"
+
+msgid "grid.catalogEntry.representativeRole"
+msgstr "Rola"
+
+msgid "grid.catalogEntry.representativeName"
+msgstr "Izena"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "Telefonoa"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "Lineako ISSN"
+
+msgid "catalog.categories"
+msgstr "Kategoriak"
+
+msgid "catalog.parentCategory"
+msgstr "Kategoria gurasoa"
+
+msgid "common.moreInfo"
+msgstr "Informazio gehiago"
+
+msgid "common.homePageHeader.altText"
+msgstr "Hasierako orriaren goiburua"
+
+msgid "navigation.catalog.administration.categories"
+msgstr "Kategoriak"
+
+msgid "navigation.infoForAuthors"
+msgstr "Egileentzat"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Liburuzainentzat"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Egileentzako informazioa"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Liburuzainentzako informazioa"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "Bidali proposamen bat"
+
+msgid "user.noRoles.regReviewer"
+msgstr "Izena eman ebaluatzaile gisa"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr ""
+"Izena eman ebaluatzaile gisa: ebaluatzailearen izen-ematea desgaituta dago "
+"une honetan."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Bai, eskatu {$userGroup} rola."
+
+msgid "user.register.otherContextRoles"
+msgstr "Eskatu hurrengo rolak."
+
+msgid "user.register.privacyStatement"
+msgstr "Pribatutasun-adierazpena"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Sartu duzun pasahitza laburregia da."
+
+msgid "user.register.reviewerDescription"
+msgstr "Gunera bidalitako lanen adituen ebaluazioa egiteko prest nago."
+
+msgid "user.register.reviewerInterests"
+msgstr ""
+"Adierazi ebaluatzeko interesak (oinarrizko arloak eta ikerketa-metodoak):"
+
+msgid "user.register.form.userGroupRequired"
+msgstr "Gutxienez rol bat hautatu behar duzu."
+
+msgid "about.editorialPolicies"
+msgstr "Politika editorialak"
+
+msgid "about.focusAndScope"
+msgstr "Helburua eta esparrua"
+
+msgid "about.submissions"
+msgstr "Bidalketak"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Hasi saioa"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Izena eman"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} edo {$register} bidalketa egiteko."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} edo {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Egin bidalketa berria"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "ikusi ebatzi gabeko bidalketak"
+
+msgid "about.authorGuidelines"
+msgstr "Egileentzako gidalerroak"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Bidalketa prestatzeko egiaztatu beharrekoen zerrenda"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Bidalketa-prozesuan, egileek egiaztatu behar dute beren bidalketak betetzen "
+"dituela ondoren eskatzen diren guztiak, eta baliteke bidalketa egileari "
+"itzultzea gidalerro horiek bete ezean."
+
+msgid "about.copyrightNotice"
+msgstr "Egile-eskubideen oharra"
+
+msgid "about.privacyStatement"
+msgstr "Pribatutasun-adierazpena"
+
+msgid "about.reviewPolicy"
+msgstr "Adituen ebaluazio-prozesua"
+
+msgid "about.publicationFrequency"
+msgstr "Argitalpen-maiztasuna"
+
+msgid "about.openAccessPolicy"
+msgstr "Sarbide irekiko politika"
+
+msgid "help.searchReturnResults"
+msgstr "Itzuli bilaketaren emaitzetara"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"{$reviewerName} ebaluatzailearen {$submissionId} bidalketaren {$round}. "
+"ebaluazio-itzuliaren mugaeguna {$reviewDueDate} izango da."
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"{$reviewerName} ebaluatzaileak uko egin dio {$submissionId} bidalketaren "
+"{$round}. ebaluazio-itzulia egiteari."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"{$reviewerName} ebaluatzaileak {$submissionId} bidalketaren {$round}. "
+"ebaluazio-itzulia egitea onartu du."
+
+msgid "log.editor.archived"
+msgstr "{$submissionId} bidalketa artxibatu da."
+
+msgid "log.editor.restored"
+msgstr "{$submissionId} bidalketa ilaran berrezarri da."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} izendatu da {$submissionId} bidalketaren editore gisa."
+
+msgid "log.proofread.assign"
+msgstr ""
+"{$assignerName} editoreak {$proofreaderName} izendatu du {$submissionId} "
+"bidalketaren probak zuzentzeko."
+
+msgid "log.proofread.complete"
+msgstr ""
+"{$proofreaderName} proba-zuzentzaileak programatzeko bidali du "
+"{$submissionId}."
+
+msgid "notification.removedSubmission"
+msgstr "Ezabatutako bidalketa."
+
+msgid "notification.type.editing"
+msgstr "Edizio-lanaren gertaerak"
+
+msgid "notification.type.reviewing"
+msgstr "Ebaluazioaren gertaerak"
+
+msgid "notification.type.site"
+msgstr "Guneko gertaerak"
+
+msgid "notification.type.submissions"
+msgstr "Bidalketaren gertaerak"
+
+msgid "notification.type.public"
+msgstr "Iragarki publikoak"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Onarpenaren zain."
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr "Ez duzu baimenik ebaluazio esleipen hau atzitzeko."
+
+msgid "payment.directSales.approved"
+msgstr "Onartua"
+
+msgid "payment.directSales.notAvailable"
+msgstr "Ez dago eskuragarri"
+
+msgid "payment.directSales.openAccess"
+msgstr "Sarbide irekia"
+
+msgid "submission.pdf.download"
+msgstr "PDF fitxategi hau jaitsi"
+
+msgid "search.results.orderBy.article"
+msgstr "Artikuluaren izenburua"
+
+msgid "search.results.orderBy.author"
+msgstr "Egilea"
+
+msgid "search.results.orderBy.date"
+msgstr "Argitalpen data"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Ospea (guztira)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Ospea (azken hilabetean)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Garrantzia"
+
+msgid "search.results.orderDir.asc"
+msgstr "Gorantz"
+
+msgid "search.results.orderDir.desc"
+msgstr "Beherantz"

@@ -1,0 +1,105 @@
+msgid ""
+msgstr ""
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "Կապ"
+
+msgid "article.abstract"
+msgstr "Ամփոփում"
+
+msgid "article.authors"
+msgstr "Հեղինակներ"
+
+msgid "article.details"
+msgstr "Մանրամասներ"
+
+msgid "article.metadata"
+msgstr "Մետատվյալներ"
+
+msgid "article.subject"
+msgstr "Բանալի բառեր"
+
+msgid "common.payment"
+msgstr "Վճարում"
+
+msgid "editor.article.coverImage"
+msgstr "Շապիկի պատկեր"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Ձևեր"
+
+msgid "manager.language.submissions"
+msgstr "Ներկայացումներ"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Բաց հասանելիության բովանդակությունը դիտելու համար օգտատերերը պետք է գրանցված "
+"լինեն և մուտք գործեն:"
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Ոչ ակտիվ)"
+
+msgid "reviewer.article.recommendation"
+msgstr "Հանձնարարական"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Գրախոսման քայլեր"
+
+msgid "search.authorDetails"
+msgstr "Հեղինակի մանրամասները"
+
+msgid "search.results.orderBy"
+msgstr "Դասավորել արդյունքները ըստ"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Հեղինակի և գրախոսողի համար"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Խմբագրի համար"
+
+msgid "submission.copyediting"
+msgstr "Սրբագրում"
+
+msgid "submission.logType.review"
+msgstr "Գրախոս"
+
+msgid "submission.preview"
+msgstr "Նախադիտում"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Ներկայացման ստուգաթերթ"
+
+msgid "submissions.published"
+msgstr "Հրատարակվել է"
+
+msgid "user.profile.profileImage"
+msgstr "Պրոֆիլի պատկերը"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Դուք պետք է համաձայնեք այս կայքի գաղտնիության հայտարարությանը:"
+
+msgid "editor.issues.pages"
+msgstr "Էջեր"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Այս հղումը կցուցադրվի միայն այն դեպքում, եթե լրացրել եք Կոնտակտային տվյալները այստեղից՝ Կարգավորումներ > Կոնտակտ:"
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Այստեղ ստեղծված գրախոսական ձևերը կներկայացվեն գրախոսներին՝ լրացնելու համար՝ "
+"լռելյայն ձևի փոխարեն, որը բաղկացած է երկու բաց տեքստային տուփերից, առաջինը՝ "
+"«հեղինակի և խմբագրի համար», իսկ երկրորդը՝ «խմբագրի համար»: Գրախոսման ձևերը "
+"կարող են նշանակվել տպագրության որոշակի բաժնի համար, և խմբագիրները "
+"հնարավորություն կունենան ընտրել, թե որ ձևն օգտագործեն գրախոսությունը "
+"նշանակելիս: Բոլոր դեպքերում, խմբագիրները հնարավորություն կունենան ներառել "
+"գրախոսությունները հեղինակի հետ նամակագրության մեջ:"

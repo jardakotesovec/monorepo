@@ -1,0 +1,90 @@
+msgid ""
+msgstr ""
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Potvrdenie o resetovaní hesla"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr ""
+"Dostali sme žiadosť o resetovanie Vášho hesla pre stránku {$siteTitle}.<br /"
+">\n"
+"<br />\n"
+"Ak ste túto žiadosť neodoslali, ignorujte prosím tento email a Vaše heslo "
+"nebude zmenené. Ak chcete svoje heslo resetovať, kliknite na URL adresu "
+"nižšie.<br />\n"
+"<br />\n"
+"Resetovať moje heslo: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n"
+"<br />\n"
+"{$siteContactName}"
+
+#, fuzzy
+msgid "emails.userValidateContext.subject"
+msgstr "Overenie Vášho účtu"
+
+#, fuzzy
+msgid "emails.userValidateContext.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"Vytvoril ste si účet pre {$contextName}, ale pred tým, než ho budete môcť "
+"začať používať, musí byť overený Váš emailový účet. Pre jeho overenie "
+"jednoducho nasledujte odkaz uvedený nižšie:<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"Ďakujeme,<br />\n"
+"{$contextSignature}"
+
+msgid "emails.reviewerRegister.subject"
+msgstr "Zaregistrovaný na pozícii recenzenta pre {$contextName}"
+
+#, fuzzy
+msgid "emails.editorAssign.subject"
+msgstr "Editorská úloha"
+
+msgid "emails.reviewCancel.subject"
+msgstr "Žiadosť o zrušenie recenzie"
+
+#, fuzzy
+msgid "emails.reviewReinstate.subject"
+msgstr "Žiadosť o recenziu bola obnovená"
+
+msgid "emails.reviewDecline.subject"
+msgstr "Nemôžem spracovať recenziu"
+
+#, fuzzy
+msgid "emails.reviewRemind.subject"
+msgstr "Pripomenutie recenzie príspevku"
+
+#, fuzzy
+msgid "emails.editorDecisionAccept.subject"
+msgstr "Rozhodnutie editora"
+
+#, fuzzy
+msgid "emails.layoutRequest.subject"
+msgstr "Žiadosť o sadzobnice"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Sadzobnice dokončené"
+
+msgid "emails.revisedVersionNotify.subject"
+msgstr "Nahraná opravená verzia príspevku"
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "Aktivita redakcie pre {$month}, {$year}"
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.announcement.body"
+msgstr ""
+"<b>{$announcementTitle}</b><br />\n"
+"<br />\n"
+"{$announcementSummary}<br />\n"
+"<br />\n"
+"Navštívte našu webovú stránku, ak si chcete prečítať<a href="
+"\"{$announcementUrl}\">plný text</a>."

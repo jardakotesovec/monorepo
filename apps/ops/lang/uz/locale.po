@@ -1,0 +1,207 @@
+msgid ""
+msgstr ""
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.privacyStatement"
+msgstr "Maxfiylik bayonoti"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"Yo'l(Path) faqat harflar, raqamlar va _ va - belgilaridan iborat bo'lishi "
+"mumkin. U harf yoki raqam bilan boshlanishi va tugashi kerak."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Path kerak."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Sarlavha kerak."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Белгиланган тиллар тоʻлиқ боʻлмаслиги мумкин."
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Bu boʻlim endi yubormalarni qabul qilmayapti."
+
+msgid "article.abstract"
+msgstr "Annotatsiya"
+
+msgid "article.authors"
+msgstr "Mualliflar"
+
+msgid "article.details"
+msgstr "Tafsilotlar"
+
+msgid "article.metadata"
+msgstr "Meta ma'lumot"
+
+msgid "article.subject"
+msgstr "Kalit so'zlar"
+
+msgid "author.submit"
+msgstr "Янги ариза юбориш"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} ta element"
+
+msgid "catalog.category.heading"
+msgstr "Barcha elementlar"
+
+msgid "common.homePageHeader.altText"
+msgstr "Bosh sahifa sarlavhasi"
+
+msgid "common.payment"
+msgstr "To'lov"
+
+msgid "common.payments"
+msgstr "To'lovlar"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Data Analysis"
+
+msgid "default.genres.dataSet"
+msgstr "Ma'lumotlar to'plami"
+
+msgid "default.genres.researchInstrument"
+msgstr "Tadqiqot vositasi"
+
+msgid "default.genres.researchMaterials"
+msgstr "Tadqiqot materiallari"
+
+msgid "default.genres.researchResults"
+msgstr "Tadqiqot natijalari"
+
+msgid "default.genres.sourceTexts"
+msgstr "Manba matnlari"
+
+msgid "default.genres.transcripts"
+msgstr "Transkripsiyalar"
+
+msgid "default.groups.abbrev.editor"
+msgstr "JE"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "SubM"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Taqrizchi"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Obuna menejeri"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Taqrizchilar"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Obuna menejerlari"
+
+msgid "editor.article.coverImage"
+msgstr "Muqova rasmi"
+
+msgid "editor.submissionArchive"
+msgstr "Taqdim etish(submission) arxivi"
+
+msgid "grid.action.approveProof"
+msgstr "Ushbu dalilning galleylarga kiritilishini ma'qullash."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Ushbu dalil galleylarga qo'shish uchun tasdiqlangan."
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Tasdiqlash kutilmoqda"
+
+msgid "manager.people.allUsers"
+msgstr "Barcha ro'yxatdan o'tgan foydalanuvchilar"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr ""
+"Boshqa foydalanuvchi hisobiga birlashish uchun foydalanuvchini (yoki bir "
+"nechtasini) tanlang (masalan, kimdir ikkita foydalanuvchi hisobiga ega "
+"bo'lsa). Avval tanlangan hisob(lar) o‘chiriladi va har qanday topshiriqlar, "
+"topshiriqlar va boshqalar ikkinchi hisobga tegishli bo‘ladi."
+
+msgid "manager.sections.policy"
+msgstr "Bo'lim siyosati"
+
+msgid "manager.setup.editorDecision"
+msgstr "Muharrir qarori"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Mualliflar uchun"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Kutubxonachilar uchun"
+
+msgid "navigation.infoForAuthors"
+msgstr "Mualliflar uchun"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Mualliflar uchun ma'lumot"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Kutubxonachilar uchun"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Kutubxonachilar uchun ma'lumot"
+
+msgid "section.abbreviation"
+msgstr "Qisqartma"
+
+msgid "section.any"
+msgstr "Har qanday bo'lim"
+
+msgid "section.section"
+msgstr "Bo'lim"
+
+msgid "section.title"
+msgstr "Bo'lim nomi"
+
+msgid "submission.complete"
+msgstr "Tasdiqlangan"
+
+msgid "submission.incomplete"
+msgstr "Tasdiqlash kutilmoqda"
+
+msgid "submission.pageProofs"
+msgstr "Tekshirish"
+
+msgid "submission.round"
+msgstr "{$round} &nbsp; bosqich"
+
+msgid "submission.sectionOptions"
+msgstr "Bo'lim parametrlari"
+
+msgid "submission.submit.contributorRole"
+msgstr "Ishtirokchining roli"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "... da yangi yuborishni boshlash"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Yangi ariza yuborish"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Maxfiylik bayonoti"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Ariza tekshirish roʻyxati"
+
+msgid "submission.submit.userGroup"
+msgstr "... rolida yuborish"
+
+msgid "submissions.queuedReview"
+msgstr "Taqrizda"
+
+msgid "user.register.privacyStatement"
+msgstr "Maxfiylik bayonoti"
+
+msgid "section.sections"
+msgstr "Bo'limlar"
+
+msgid "archive.archives"
+msgstr "Arxivlar"

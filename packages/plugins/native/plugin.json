@@ -1,0 +1,11 @@
+{
+    "name": "native",
+    "apps": ["ojs", "omp", "ops"],
+    "title": "plugins.importexport.native.displayName",
+    "description": "plugins.importexport.native.description",
+    "version": "2.0.0",
+    "namespace": "NativeXml\\",
+    "provider": {"ojs": "Ojs\\NativePlugin", "omp": "Omp\\NativePlugin", "ops": "Ops\\NativePlugin"},
+    "settingsName": "nativeimportexportplugin",
+    "enabledByDefault": true
+}

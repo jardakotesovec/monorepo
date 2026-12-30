@@ -1,0 +1,114 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "결제"
+
+msgid "monograph.coverImage"
+msgstr "커버 이미지"
+
+msgid "common.homePageHeader.altText"
+msgstr "홈페이지 상단"
+
+msgid "navigation.infoForAuthors"
+msgstr "저자를 위해"
+
+msgid "navigation.infoForLibrarians"
+msgstr "도서관 사서를 위해"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "저자(들)을 위한 정보"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "도서관 사서(들)을 위한 정보"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "계획서 투고"
+
+msgid "user.noRoles.regReviewer"
+msgstr "심사위원으로 등록"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr "심사위원으로 등록: 현재 심사위원 등록이 불가능합니다."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "네, {$userGroup} 역할을 요청합니다."
+
+msgid "user.register.otherContextRoles"
+msgstr "다음 역할에 대해 요청하기."
+
+msgid "user.register.privacyStatement"
+msgstr "개인정보보호정책"
+
+msgid "about.editorialPolicies"
+msgstr "편집 규정"
+
+msgid "about.submissions"
+msgstr "투고"
+
+msgid "about.onlineSubmissions.login"
+msgstr "로그인"
+
+msgid "about.onlineSubmissions.register"
+msgstr "등록"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "새로 투고하기"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "계류 중인 투고"
+
+msgid "about.authorGuidelines"
+msgstr "저자 지침"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "투고 준비 체크리스트"
+
+msgid "about.copyrightNotice"
+msgstr "저작권 안내"
+
+msgid "about.privacyStatement"
+msgstr "개인정보보호정책"
+
+msgid "about.reviewPolicy"
+msgstr "교차 심사 과정"
+
+msgid "about.publicationFrequency"
+msgstr "발간 주기"
+
+msgid "about.openAccessPolicy"
+msgstr "오픈 액세스 정책"
+
+msgid "submission.pdf.download"
+msgstr "PDF 파일 다운로드"
+
+msgid "catalog.coverImageTitle"
+msgstr "커버 이미지"
+
+msgid "search.results.orderBy.article"
+msgstr "논문 제목"
+
+msgid "search.results.orderBy.author"
+msgstr "저자"
+
+msgid "search.results.orderBy.date"
+msgstr "게재일"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "인기 (전체)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "인기 (지난달)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "관련성"
+
+msgid "search.results.orderDir.asc"
+msgstr "오름차순"
+
+msgid "search.results.orderDir.desc"
+msgstr "내림차순"

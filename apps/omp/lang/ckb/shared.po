@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"Language: ckb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "پوختە"
+
+msgid "article.authors"
+msgstr "توێژەران"
+
+msgid "article.details"
+msgstr "وردەکارییەکان"
+
+msgid "article.metadata"
+msgstr "زانیاریی ناسێنەر"
+
+msgid "article.subject"
+msgstr "کلیلە وشەکان"
+
+msgid "common.payment"
+msgstr "پارەدان"
+
+msgid "editor.article.coverImage"
+msgstr "وێنەی بەرگ"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "فۆڕمەکان"
+
+msgid "manager.language.submissions"
+msgstr "پێشکەشکردنەکان"
+
+msgid "manager.language.ui"
+msgstr "ڕوکاری بەکارهێنەر"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"بەکار‌هێنەرکان دەبێت تۆمارکراوبن و بچنە ژوورەوە بۆ بینینی ناوەڕۆکی "
+"دەستپێگەیشتنی کراوە."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (ناچالاک)"
+
+msgid "publication.journalIdentity"
+msgstr "ناسنامەی بڵاوکراوە"
+
+msgid "publication.publicationDate"
+msgstr "ڕێککەوتی بڵاوکردنەوە"
+
+msgid "reviewer.article.recommendation"
+msgstr "پێشنیاز"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "هەنگاوەکانی هەڵسەنگاندن"
+
+msgid "search.allJournals"
+msgstr "هەمو بڵاوکراوەکان"
+
+msgid "search.authorDetails"
+msgstr "زانیارییەکانی توێژەر"
+
+msgid "search.results.orderBy"
+msgstr "ئەنجامەکان ڕێک بخە بە گوێرەی"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "بۆ توێژەر و سەرنوسەر"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "تەنیا بۆ سەرنوسەر"
+
+msgid "submission.copyediting"
+msgstr "وردبینیکردن"
+
+msgid "submission.logType.review"
+msgstr "هەڵسەنگاندن"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "لیستی پێشکەشکراوەکان"
+
+msgid "submissions.published"
+msgstr "بڵاو کرایەوە"
+
+msgid "user.profile.profileImage"
+msgstr "وێنەی پڕۆفایل"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "تۆ دەبێت بە دەستەواژەکانی تایبەتێتی ئەم پەڕەیە ڕازی ببیت."
+
+msgid "editor.issues.pages"
+msgstr "پەڕەکان"

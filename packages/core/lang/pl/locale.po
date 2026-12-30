@@ -1,0 +1,291 @@
+# rl <biuro@fimagis.pl>, 2022.
+# Dariusz Lis <Dariusz@Lis.PL>, 2023.
+# Mikołaj Machowski <mikmach@gmail.com>, 2025.
+# Adam <koleszka2006@hotmail.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2020-01-30T17:55:22+00:00\n"
+"PO-Revision-Date: 2025-09-25 18:08+0000\n"
+"Last-Translator: Adam <koleszka2006@hotmail.com>\n"
+"Language-Team: Polish <http://translate.pkp.sfu.ca/projects/ojs/locale/pl/>\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Ręczne dokonanie opłaty"
+
+msgid "payment.manual.instructions"
+msgstr "Wytyczne w zakresie ręcznej płatności"
+
+#~ msgid "common.openJournalSystems"
+#~ msgstr "Open Journal Systems"
+
+#~ msgid "common.publishedSubmission"
+#~ msgstr "Artykuł"
+
+#~ msgid "common.publishedSubmissions"
+#~ msgstr "Artykuły"
+
+#~ msgid "submissions.scheduled"
+#~ msgstr "Zaplanowane"
+
+#~ msgid "journal.journals"
+#~ msgstr "Czasopisma"
+
+#~ msgid "manager.setup.lockssDescription"
+#~ msgstr ""
+#~ "LOCKSS jest otwartoźródłowym systemem opracowanym przez Bibliotekę "
+#~ "Uniwerytetu Stanford, który umożliwia archiwizowanie wybranych czasopism "
+#~ "publikowanych w internecie. Każdy zarchiwizowany artykuł jest "
+#~ "wielokrotnie sprawdzany, a jego kopia przywracana w przypadku występienia "
+#~ "błędów lub nieciągłości danych.\n"
+#~ "<br /><br />\n"
+#~ "Konfiguracja LOCKSS dla OJS może zostać przeprowadzona zarówno przed jak "
+#~ "i po opublikowaniu treści w czasopiśmie. Możesz włączyć system LOCKSS "
+#~ "poniżej:"
+
+#~ msgid "manager.setup.authorCopyrightNotice.sample"
+#~ msgstr ""
+#~ "<h3>Informacje o prawach autorskich zaproponowane przez Creative Commons</"
+#~ "h3>\n"
+#~ "<h4>1. Zaproponowana polityka dla czasopisma, które zapewnia otwarty "
+#~ "dostęp</h4>\n"
+#~ "Autorzy publikujący w czasopiśmie zgadzają się na następujące zasady:\n"
+#~ "<ol type=\"a\">\n"
+#~ "\t<li>Autorzy zachowują prawa autorskie i przyznają czasopismu prawo do "
+#~ "pierwszej publikacji utworu na licencji <a target=\"_new\" href=\"http://"
+#~ "creativecommons.org/licenses/by/3.0/\">Creative Commons Uznanie "
+#~ "autorstwa</a> która pozwala innym udostępniać utwór pod warunkiem uznania "
+#~ "autorska oraz podania tytułu czasopisma, jako miejsca pierwszej "
+#~ "publikacji.</li>\n"
+#~ "\t<li>Autorzy mogą zawierać dodatkowe umowy niewyłączne na "
+#~ "rozpowszechnianie opublikowanej wersji utworu (np. udostępnienie w "
+#~ "instytucjonalnym repozytorium lub opublikowanie w książce), które "
+#~ "zobowiązywać będą do podania tytułu czasopisma, jako miejsca pierwszej "
+#~ "publikacji.</li>\n"
+#~ "\t<li>Autorzy mogą udostępniać swoje utwory online (np. w "
+#~ "instytucjonalnym repozytorium lub na stronie internetowej) przed oraz "
+#~ "podczas procesu rozpatrywania zgłoszenia, co może zapewnić pierwszeństwo "
+#~ "pracy, jak również zapewnić wcześniejsze cytowania pracy (zob. <a target="
+#~ "\"_new\" href=\"http://opcit.eprints.org/oacitation-biblio.html\">The "
+#~ "Effect of Open Access</a>).</li>\n"
+#~ "</ol>\n"
+#~ "\n"
+#~ "<h4>Zaproponowana polityka dla czasopisma, które zapewnia opóźniony "
+#~ "otwarty dostęp</h4>\n"
+#~ "Autorzy publikujący w czasopiśmie zgadzają się na następujące zasady:\n"
+#~ "<ol type=\"a\">\n"
+#~ "\t<li>Autorzy zachowują prawa autorskie i przyznają czasopismu prawo do "
+#~ "pierwszej publikacji utworu w okresie [OKREŚL CZAS], na licencji <a "
+#~ "target=\"_new\" href=\"http://creativecommons.org/licenses/by/3.0/"
+#~ "\">Creative Commons Uznanie autorstwa</a> która pozwala innym udostępniać "
+#~ "utwór pod warunkiem uznania autorska oraz podania tytułu czasopisma, jako "
+#~ "miejsca pierwszej publikacji.</li>\n"
+#~ "\t<li>Autorzy mogą zawierać dodatkowe umowy niewyłączne na "
+#~ "rozpowszechnianie opublikowanej wersji utworu (np. udostępnienie w "
+#~ "instytucjonalnym repozytorium lub opublikowanie w książce), które "
+#~ "zobowiązywać będą do podania tytułu czasopisma, jako miejsca pierwszej "
+#~ "publikacji.</li>\n"
+#~ "<li>Autorzy mogą udostępniać swoje utwory online (np. w instytucjonalnym "
+#~ "repozytorium lub na stronie internetowej) przed oraz podczas procesu "
+#~ "rozpatrywania zgłoszenia, co może zapewnić pierwszeństwo pracy, jak "
+#~ "również zapewnić wcześniejsze cytowania pracy (zob. <a target=\"_new\" "
+#~ "href=\"http://opcit.eprints.org/oacitation-biblio.html\">The Effect of "
+#~ "Open Access</a>).</li>\n"
+#~ "</ol>"
+
+#~ msgid "about.authorSelfArchive"
+#~ msgstr "Archiwizowanie dla autorów"
+
+#~ msgid "log.review.reviewReinitiated"
+#~ msgstr ""
+#~ "{$reviewerName} ponownie rozpoczął(ęła) recenzję tekstu {$submissionId} w "
+#~ "{$round} rundzie."
+
+#~ msgid "log.review.reviewCleared"
+#~ msgstr ""
+#~ "{$reviewerName} usunął(ęła) recenzję tekstu {$submissionId} w {$round} "
+#~ "rundzie."
+
+#~ msgid "rt.admin.settings"
+#~ msgstr "Opcje narzędzi dla czytelników"
+
+#~ msgid "rt.admin.settings.description"
+#~ msgstr ""
+#~ "Opcje narzędzi dla czytelników pojawiają się w ramce obok opublikowanych "
+#~ "pozycji w działach czasopisma, które zostały skonfigurowane jako "
+#~ "indeksowane. Narzędzia dla czytelników składają się z zestawu "
+#~ "opcjonalnych narzędzi wymienionych poznizej."
+
+#~ msgid "rt.admin.settings.enableReadingTools"
+#~ msgstr ""
+#~ "Włącz Narzędzia dla czytelników, dla oznaczonych działów czasopisma."
+
+#~ msgid "rt.admin.settings.relatedItems"
+#~ msgstr "Dziedzina"
+
+#~ msgid "rt.admin.settings.relatedItemsLink"
+#~ msgstr ""
+#~ "Zobacz <a href=\"{$relatedItemsLink}\" class=\"action\">Ustawienia "
+#~ "powiązanych pozycji</a> aby zobaczyć, dodać, poprawić lub usunąć "
+#~ "powiązane pozycje dla każdej dziedziny."
+
+#~ msgid "rt.admin.options"
+#~ msgstr "Journal Item Tools"
+
+#~ msgid "rt.admin.relatedItems"
+#~ msgstr "Narzędzia powiązanych pozycji"
+
+#~ msgid "rt.admin.settings.addComment"
+#~ msgstr ""
+#~ "Dodaj komentarz (włącza możliwość umieszczania komentarzy przez "
+#~ "czytelników, które mogą być usuwane przez Administratora czasopisma)."
+
+#~ msgid "rt.admin.settings.addComment.authenticated"
+#~ msgstr ""
+#~ "Użytkownik musi być zarejestrowany i zalogowany aby umieścić komentarz. "
+#~ "Zamieszczanie komentarzy przez osoby anonimowe nie jest dozwolone. "
+
+#~ msgid "rt.admin.settings.addComment.anonymous"
+#~ msgstr ""
+#~ "Użytkownik musi być zarejestrowany i zalogowany aby umieścić komentarz. "
+#~ "Zamieszczanie komentarzy przez osoby anonimowe jest dozwolone."
+
+#~ msgid "rt.admin.settings.addComment.unauthenticated"
+#~ msgstr ""
+#~ "Użytkownik nie musi być zarejestrowany i zalogowany aby umieścić "
+#~ "komentarz. Zamieszczanie komentarzy przez osoby anonimowe jest dozwolone."
+
+#~ msgid "rt.admin.validateUrls.description"
+#~ msgstr ""
+#~ "Poniżej wyświetlone są prawdopodobnie niepoprawne adresy URL "
+#~ "wyszukiwanych stron.<br/>\n"
+#~ "Powinieneś(naś) ręcznie zweryfikować każdy URL i oznaczyć jako poprawny, "
+#~ "jako że automatyczne testowanie URL nie zawsze działa w 100%.<br/>\n"
+#~ "Sprawdzanie poprawności może nie działać w przypadku adresów URL, które "
+#~ "wymagają opublikowania danych formularza."
+
+#~ msgid "rt.metadata.dublinCore.primaryAuthor"
+#~ msgstr "Autor"
+
+#~ msgid "rt.metadata.pkp.primaryAuthor"
+#~ msgstr "Imię, nazwisko autora, afiliacja, kraj"
+
+#~ msgid "rt.metadata.pkp.peerReviewed"
+#~ msgstr "Recenzowany artykuł"
+
+#~ msgid "rt.beNotifiedWhen"
+#~ msgstr "Powiadom gdy..."
+
+#~ msgid "rt.thisJournal"
+#~ msgstr "Wyszukaj w czasopiśmie"
+
+#~ msgid "manager.setup.clockssDescription"
+#~ msgstr ""
+#~ "Open Journal Systems również wspiera <a href=\"http://clockss.org/\" "
+#~ "target=\"_blank\">CLOCKSS</a> (Controlled Lots of Copies Keep Stuff Safe) "
+#~ "system zapewniający ochronę i stałą archiwizacje czasopisma. CLOCKSS jest "
+#~ "oparty na otwartoźródłowym oprogramowaniu LOCKSS, rozwijanym przez "
+#~ "Bibliotekę Uniwersytetu Stanforda, który włącza ochronę wybranych stron "
+#~ "czasopism poprzez regularne sprawdzanie stron internetowych "
+#~ "zarejestrowanych czasopism w zakresie nowo opublikowanych treści i ich "
+#~ "archiwizację. Każdy zarchiwizowany artykuł jest wielokrotnie sprawdzany, "
+#~ "a jego kopia przywracana w przypadku wystąpienia błędów lub nieciągłości "
+#~ "danych.\n"
+#~ "<br /><br />\n"
+#~ "Skonfigurowanie CLOCKSS w Open Journal Systems nie wymaga posiadania "
+#~ "opublikowanych treści na stronie czasopisma."
+
+#~ msgid "manager.setup.porticoDescription"
+#~ msgstr ""
+#~ "Portico jest serwisem not-for-profit powołanym do zachowania cyfrowych "
+#~ "publikacji, w tym e-czasopism, e-książek oraz zdigitalizowanych kolekcji "
+#~ "materiałów historycznych. Jeżeli twoje czasopismo podpisało umowę z "
+#~ "Portico, zaznacz to tutaj:"
+
+#~ msgid "rt.context.authorTermsDescription"
+#~ msgstr ""
+#~ "W przypadku tekstów, które mają więcej niż jednego autora, pozostaw "
+#~ "zaznaczone wszystkie nazwiska, aby wyszukać podobne współautorskie teksty "
+#~ "lub zaznacz jedno nazwisko, aby wyszukać teksty tylko dla zaznaczonego "
+#~ "autora. Aby dowiedzieć się więcej o przeszukiwanym zasobie, kliknij "
+#~ "ABOUT. Zasoby te zostały wybrane ze względu na ich znaczenie i otwarty "
+#~ "(bezpłatny) dostęp do całości lub części ich zawartości."
+
+#~ msgid "notification.type.publicationScheduled"
+#~ msgstr "Ten tekst został zaplanowany do publikacji."
+
+#~ msgid "category.category"
+#~ msgstr "Kategorie"
+
+msgid "reader.purchasePrice"
+msgstr "({$price} {$currency})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Administrator subskrypcji"
+
+msgid "payment.paid"
+msgstr "Zapłacone"
+
+msgid "payment.unpaid"
+msgstr "Niezapłacone"
+
+msgid "payment.waived"
+msgstr "Umorzone"
+
+msgid "payment.waive"
+msgstr "Umorzenie opłaty"
+
+msgid "payment.type.publication"
+msgstr "Opłata za publikację"
+
+msgid "payment.requestPublicationFee"
+msgstr "Prośba o wniesienie opłaty za publikację ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Wypełnij wymagane pola."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Nowe ogłoszenie zostało utworzone."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Wytyczne w zakresie konfliktu interesów"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Akcja"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Zaakceptuj tekst"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Wymagane poprawki"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Wymagane poprawki i ponowna recenzja"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Do zgłoszenia w innym czasopiśmie"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Odrzuć tekst"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Rekomendacje w komentarzu"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Redaktor {$editorName} wskazał(a) rekomendacje w {$round} rundzie recenzji "
+"tekstu {$submissionId}, w imieniu recenzenta {$reviewerName}."
+
+msgid "payment.payNow"
+msgstr "Zapłać teraz"
+
+msgid "payment.paymentReceived"
+msgstr "Otrzymano płatność"

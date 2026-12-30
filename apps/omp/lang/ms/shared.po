@@ -1,0 +1,108 @@
+msgid ""
+msgstr ""
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "Kenalan"
+
+msgid "article.abstract"
+msgstr "Abstrak"
+
+msgid "article.authors"
+msgstr "Pengarang"
+
+msgid "article.details"
+msgstr "Butiran"
+
+msgid "article.metadata"
+msgstr "Metadata"
+
+msgid "article.subject"
+msgstr "Kata kunci"
+
+msgid "common.payment"
+msgstr "Bayaran"
+
+msgid "editor.article.coverImage"
+msgstr "Gambar muka depan"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Borang"
+
+msgid "manager.language.submissions"
+msgstr "Penyerahan"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Pengguna mesti didaftarkan dan log masuk untuk melihat kandungan akses "
+"terbuka."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Tidak aktif)"
+
+msgid "publication.publicationDate"
+msgstr "Tarikh penerbitan"
+
+msgid "reviewer.article.recommendation"
+msgstr "Cadangan"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Semak semula Langkah"
+
+msgid "search.authorDetails"
+msgstr "Perincian Pengarang"
+
+msgid "search.results.orderBy"
+msgstr "Susun hasil carian mengikut"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Untuk pengarang dan editor"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Untuk editor sahaja"
+
+msgid "submission.copyediting"
+msgstr "Copyediting"
+
+msgid "submission.logType.review"
+msgstr "Ulasan"
+
+msgid "submission.preview"
+msgstr "Pratonton"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Senarai Semak Penyerahan"
+
+msgid "submissions.published"
+msgstr "Diterbitkan"
+
+msgid "user.profile.profileImage"
+msgstr "Gambar Profil"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Anda mesti bersetuju dengan kenyataan privasi laman web ini."
+
+msgid "editor.issues.pages"
+msgstr "Muka surat"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Pautan ini hanya akan dipaparkan jika anda telah mengisi maklumat Kenalan di bawah Tetapan > Kenalan."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Borang ulasan rakan sejawat yang dicipta di sini akan dibentangkan kepada "
+"pengulas untuk dilengkapkan, bukannya borang lalai yang terdiri daripada dua "
+"kotak teks terbuka, yang pertama \"untuk pengarang dan editor,\" dan yang "
+"kedua \"untuk editor.\" Borang ulasan boleh ditetapkan untuk bahagian akhbar "
+"tertentu, dan editor akan mempunyai pilihan untuk memilih borang yang hendak "
+"digunakan dalam memberikan ulasan. Dalam semua kes, editor akan mempunyai "
+"pilihan untuk memasukkan ulasan yang sepadan dengan pengarang."

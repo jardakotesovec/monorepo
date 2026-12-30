@@ -1,0 +1,11 @@
+{
+    "name": "pdf-viewer",
+    "apps": ["ojs", "omp", "ops"],
+    "title": "plugins.generic.pdfJsViewer.displayName",
+    "description": "plugins.generic.pdfJsViewer.description",
+    "version": "2.0.0",
+    "namespace": "PdfViewer\\",
+    "provider": "PdfViewerPlugin",
+    "settingsName": "pdfjsviewerplugin",
+    "enabledByDefault": true
+}

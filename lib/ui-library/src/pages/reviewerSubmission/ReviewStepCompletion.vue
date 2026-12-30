@@ -5,7 +5,7 @@
 		<DiscussionManager
 			v-if="store.submission && isMounted"
 			:submission="store.submission"
-			stage="review"
+			:stage="store.review.stage"
 		/>
 	</div>
 </template>

@@ -1,0 +1,43 @@
+msgid ""
+msgstr ""
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#, fuzzy
+msgid "plugins.importexport.datacite.intro"
+msgstr ""
+"\n"
+"\t\tЕгер сіз DOI идентификаторларын DataCite көмегімен тіркегіңіз келсе, \n"
+"\t<a href=\"https://datacite.org/contact\" target= \"_blank\">DataCite "
+"порталының басты бетіндегі</a>\n"
+"\tбайланыс ақпаратын пайдалана отырып басқармаға хабарласыңыз, ол сізді\n"
+"\tDataCite операторына бағыттайды. Байланыс орнатылғаннан кейін, тұрақты\n"
+"\tидентификаторларды (DOI) беру мақсатында сіз DataCite қызметіне рұқсат "
+"аласыз.\n"
+"\tҚолданушы атыңыз және құпия сөзіңіз болмаған жағдайдың өзінде,\n"
+"\tсіз DOI идентификаторларын DataCite XML форматына экспорттай  аласыз,\n"
+"\tалайда DOI-ді OJS-тен DataCite-ке тіркей алмайсыз. Есіңізде болсын,\n"
+"\tқұпия сөз қарапайым мәтін ретінде сақталады, яғни ол шифрланбайды, бұл "
+"DataCite\n"
+"\tтіркеу қызметінің талаптары.\n"
+"\t"
+
+msgid "plugins.importexport.datacite.settings.form.username"
+msgstr "Қолданушы аты (символ)"
+
+#, fuzzy
+msgid "plugins.importexport.datacite.settings.form.testMode.description"
+msgstr ""
+"DOI идентификаторын тіркеу үшін DataCite сынақ префиксін қолданыңыз. Нақты "
+"жұмыс үшін осы параметрді алып тастауды ұмытпаңыз."
+
+msgid "plugins.importexport.datacite.settings.form.testUsername"
+msgstr "Тестілеуге арналған қолданушы аты"
+
+msgid "plugins.importexport.datacite.settings.form.testPassword"
+msgstr "Тестілеуге арналған құпия сөз"
+
+msgid "plugins.importexport.datacite.settings.form.testDOIPrefix"
+msgstr "Тестілеуге арналған DOI префиксі"

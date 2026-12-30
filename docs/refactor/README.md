@@ -3,9 +3,14 @@
 This branch rewrites Open Journal Systems as a plain Laravel application. What
 the software does and its database stay the same. How it is built is new.
 
+The directories `app`, `routes`, `tests` and the like in these documents are those of an application, here of
+`apps/ojs`, and `php artisan` and `tests/run.sh` run there. What begins with `packages`, `lib`, `docs` or `npm` is in the
+root of the repository, which only has what serves OJS, OMP and OPS.
+
 | Read | For |
 |---|---|
 | [architecture.md](architecture.md) | how the application is put together and why |
+| [core or application?](../core-or-application.md) | where new code goes, before you write it |
 | [conventions.md](conventions.md) | how to write a model, an endpoint, a screen, a test |
 | [services.md](services.md) | what the areas build on: mail, notifications, files, accounts |
 | [models.md](models.md) | all models and enums at a glance |

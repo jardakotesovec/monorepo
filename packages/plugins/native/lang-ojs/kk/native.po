@@ -1,0 +1,33 @@
+# Madi <nmdbzk@gmail.com>, 2021.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2021-07-14 06:03+0000\n"
+"Last-Translator: Madi <nmdbzk@gmail.com>\n"
+"Language-Team: Kazakh <http://translate.pkp.sfu.ca/projects/ojs/importexport-"
+"native/kk_KZ/>\n"
+"Language: kk_KZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 3.9.1\n"
+
+msgid "plugins.importexport.native.displayName"
+msgstr "\"Ішкі XML\" модулі"
+
+msgid "plugins.importexport.native.description"
+msgstr ""
+"OJS ережелері бойынша XML форматындағы мақалалар мен басылымдарды "
+"импорттайды және экспорттайды."
+
+msgid "plugins.importexport.native.exportSubmissions"
+msgstr "Мақалаларды экспорттау"
+
+msgid "plugins.importexport.native.exportIssues"
+msgstr "Журнал басылымдарын экспорттау"
+
+msgid "plugins.importexport.native.import.error.issueIdentificationDuplicate"
+msgstr ""
+"{$issueId} идентификаторы \"{$issueIdentification}\" қолданыстағы журнал "
+"басылымының идентификаторымен сәйкес келеді. Бұл журнал басылымы "
+"өзгертілмейді, бірақ мақалалар қосылады."

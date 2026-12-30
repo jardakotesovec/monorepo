@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "لطفاً، إختر المكونات التي على URN أن تعين لها."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"لطفاً، إختر مكونات النشر التي ستكون لها تسميات موارد موحدة (URN) معينة لها:"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "بادئة URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"إن بادئة URN هي الجزء الثابت الذي لا يتغير أبداً من URN (مثل: \"urn:nbn:"
+"de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "لاحقة URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "استعمل الأنماط الإفتراضية."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"أدخل لاحقة URN منفردة لكل فقرة منشورة. ستجد حقل إدخال URN إضافي في كل صفحة "
+"بيانات وصفية."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "رقم التحقق"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"إن ر قم التحقق سيتم احتسابه وإضافته تلقائياً في النهاية، كرقم أخير في URN."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "محلل رابط الإنترنت"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(مثل: https://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "إعادة تعيين URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"إذا غيرت إعدادات URN، فإن قيم URN التي سبق منحها لن تتأثر. بمجرد حفظ إعدادات "
+"URN، استعمل هذا الزر لإزالة كل قيم URN الموجودة سابقاً بحيث تصير الإعدادات "
+"الجديدة مؤثرة على المكونات السابقة أيضاً."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "هل أنت متأكد من رغبتك في حذف كل قيم URN الموجودة حالياً؟"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "تعذر تعيين URN لأن اللاحقة المخصصة مفقودة."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "أضف رقم التحقق"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "إن URN لا بد له أن يبدأ بـ {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "نمط بادئة URN ينبغي أن يكون بشكل: \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;."

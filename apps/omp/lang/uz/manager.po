@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.people.allUsers"
+msgstr "Barcha ro'yxatdan o'tgan foydalanuvchilar"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"Oldingi foydalanuvchining mualliflik huquqi, tahrirlash topshiriqlari va "
+"h.k.larga tegishli foydalanuvchini tanlang."
+
+msgid "manager.setup.editorDecision"
+msgstr "Muharrir qarori"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Mualliflar uchun"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Kutubxonachilar uchun"

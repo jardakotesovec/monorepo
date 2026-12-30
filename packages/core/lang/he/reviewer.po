@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "reviewer.submission.reviewerGuidelines"
+msgstr "הנחיות לסוקר"
+
+msgid "reviewer.submission.competingInterests"
+msgstr "ניגודי אינטרסים"
+
+msgid "reviewer.submission.reviewRound.metadata.abstract"
+msgstr "תקציר"
+
+msgid "reviewer.submission.reviewRound.metadata.keywords"
+msgstr "מילות מפתח"
+
+msgid "reviewer.complete"
+msgstr "הסקירה נשלחה"
+
+msgid "openReview.sortByReviewRound"
+msgstr "סבב סקירה"
+
+msgid "openReview.roundStatusInProgress"
+msgstr "בביצוע"

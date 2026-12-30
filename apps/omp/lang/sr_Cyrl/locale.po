@@ -1,0 +1,242 @@
+msgid ""
+msgstr ""
+"Language: sr_Cyrl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "Плаћања"
+
+msgid "monograph.publicationFormat"
+msgstr "Формат"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "Отворен приступ"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "URL за садржај на удаљеном серверу"
+
+msgid "grid.catalogEntry.isNotAvailable"
+msgstr "Није доступно"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Одобрење формата"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Одобрено"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Чека се одобрење"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "Телефон"
+
+msgid "series.path"
+msgstr "Путања"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "Онлајн ISSN"
+
+msgid "catalog.manage.series.printIssn"
+msgstr "Штампани ISSN"
+
+msgid "catalog.published"
+msgstr "Објављено"
+
+msgid "catalog.categories"
+msgstr "Категорије"
+
+msgid "common.moreInfo"
+msgstr "Више информација"
+
+msgid "common.homePageHeader.altText"
+msgstr "Заглавље насловне стране"
+
+msgid "navigation.catalog.administration.categories"
+msgstr "Категорије"
+
+msgid "navigation.infoForAuthors"
+msgstr "За ауторе"
+
+msgid "navigation.infoForLibrarians"
+msgstr "За библиотекаре"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Информације за ауторе"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Информације за библиотекаре"
+
+msgid "navigation.published"
+msgstr "Објављено"
+
+msgid "user.noRoles.regReviewer"
+msgstr "Региструјте се као рецензент"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr ""
+"Регистрација као рецензент: Регистрација рецензената тренутно је онемогућена."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Да, захтевам улогу {$userGroup}."
+
+msgid "user.register.otherContextRoles"
+msgstr "Захтевај следеће улоге."
+
+msgid "user.register.privacyStatement"
+msgstr "Изјава о приватности"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Лозинка коју сте унели није довољно дуга."
+
+msgid "user.register.reviewerInterests"
+msgstr ""
+"Идентификујте рецензентове интересе (суштинска подручја и истраживачке "
+"методе)."
+
+msgid "user.register.form.userGroupRequired"
+msgstr "Барем једна улога мора бити означена"
+
+msgid "about.editorialPolicies"
+msgstr "Уређивачка политика"
+
+msgid "about.focusAndScope"
+msgstr "Фокус и подручје деловањa"
+
+msgid "about.submissions"
+msgstr "Пријаве прилога"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Пријавите се"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Регистрација"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login}  или {$register} да пријавите чланак."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} или {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Направи нову предају"
+
+msgid "about.authorGuidelines"
+msgstr "Смернице за ауторе"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Услови за предају прилога"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Као део поступка пријаве прилога, аутори су дужни потврдити складност "
+"прилога који пријављују са свим следећим ставкама. Ауторима који се не "
+"придржавају ових смерница пријаве могу бити враћене."
+
+msgid "about.copyrightNotice"
+msgstr "Ауторска права"
+
+msgid "about.privacyStatement"
+msgstr "Изјава о приватности"
+
+msgid "about.reviewPolicy"
+msgstr "Рецензентски поступак"
+
+msgid "about.publicationFrequency"
+msgstr "Учесталост издавања"
+
+msgid "about.openAccessPolicy"
+msgstr "Отворени приступ"
+
+msgid "help.searchReturnResults"
+msgstr "Повратак на резултате претраживања"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"Крајњи рок за {$round}. круг рецензије за прилог {$submissionId} за "
+"рецензента {$reviewerName} је промењен на {$reviewDueDate}."
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"{$reviewerName} је одбио израду {$round}. круга рецензије за прилог "
+"{$submissionId}."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"{$reviewerName} је прихватио израду {$round}. круга рецензије за прилог "
+"{$submissionId}."
+
+msgid "log.editor.archived"
+msgstr "Пријава {$submissionId} је архивирана."
+
+msgid "log.editor.restored"
+msgstr "Пријава {$submissionId} је враћена у уређивачки поступак."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} је додељен као уредник прлога {$submissionId}."
+
+msgid "log.proofread.assign"
+msgstr ""
+"Коректура прилога {$submissionId} додељена је {$proofreaderName} од стране "
+"{$assignerName}."
+
+msgid "log.proofread.complete"
+msgstr ""
+"{$proofreaderName} је поставио прилог {$submissionId} у распоред за издавање."
+
+msgid "notification.removedSubmission"
+msgstr "Обрисана предаја."
+
+msgid "notification.type.editing"
+msgstr "Догађаји у уредништву"
+
+msgid "notification.type.reviewing"
+msgstr "Догађаји у читалачком делу"
+
+msgid "notification.type.site"
+msgstr "Догађаји на сајту"
+
+msgid "notification.type.submissions"
+msgstr "Догађаји у делу за предаје"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Чека се одобрење."
+
+msgid "payment.directSales.approved"
+msgstr "Одобрено"
+
+msgid "payment.directSales.notAvailable"
+msgstr "Није доступно"
+
+msgid "payment.directSales.openAccess"
+msgstr "Отворен приступ"
+
+msgid "submission.pdf.download"
+msgstr "Преузми овај PDF фајл"
+
+msgid "search.results.orderBy.article"
+msgstr "Наслов чланка"
+
+msgid "search.results.orderBy.author"
+msgstr "Аутор"
+
+msgid "search.results.orderBy.date"
+msgstr "Дан објављивања"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Популарност (све време)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Популарност (последњи месец)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Релевантност"
+
+msgid "search.results.orderDir.asc"
+msgstr "Растући"
+
+msgid "search.results.orderDir.desc"
+msgstr "Опадајући"

@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "user.profile.form.profileImage"
+msgstr "프로파일 이미지"
+
+msgid "user.login.registerNewAccount"
+msgstr "등록"
+
+msgid "user.register"
+msgstr "등록"
+
+msgid "user.title"
+msgstr "제목"

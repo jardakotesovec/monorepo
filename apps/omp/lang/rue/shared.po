@@ -1,0 +1,63 @@
+msgid ""
+msgstr ""
+"Language: rue\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "Контакт"
+
+msgid "article.abstract"
+msgstr "Резуме"
+
+msgid "article.authors"
+msgstr "Авторе"
+
+msgid "article.details"
+msgstr "Деталі"
+
+msgid "article.metadata"
+msgstr "Метаданы"
+
+msgid "article.subject"
+msgstr "Ключовы слова"
+
+msgid "common.payment"
+msgstr "Оплата"
+
+msgid "editor.article.coverImage"
+msgstr "Образ окладинкы"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "publication.publicationDate"
+msgstr "Даты публикациі"
+
+msgid "reviewer.article.recommendation"
+msgstr "Рекомендациі"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Етапы рецензуваня"
+
+msgid "search.authorDetails"
+msgstr "Автор - дрібниці"
+
+msgid "search.results.orderBy"
+msgstr "Порядкуй результаты подля"
+
+msgid "submission.copyediting"
+msgstr "Коректа тексту"
+
+msgid "submission.logType.review"
+msgstr "Рецензия"
+
+msgid "submissions.published"
+msgstr "Опубликуване"
+
+msgid "user.profile.profileImage"
+msgstr "Профільова знимка"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Мусиш згодити ся на принципы політыкы приватности для той стороны."

@@ -1,0 +1,1710 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: de\n"
+
+msgid "about.aboutContext"
+msgstr "Über den Server"
+
+msgid "about.aboutSoftware"
+msgstr "Über Open Preprint Systems"
+
+msgid "about.aboutThisPublishingSystem"
+msgstr "Weitere Informationen über dieses System, Plattform und Workflow von OPS/PKP."
+
+msgid "about.aboutThisPublishingSystem.altText"
+msgstr "OPS Screening- und Entsendungsprozess"
+
+msgid "about.authorGuidelines"
+msgstr "Richtlinien für Autor/innen"
+
+msgid "about.contact"
+msgstr "Kontakt"
+
+msgid "about.copyrightNotice"
+msgstr "Copyright-Vermerk"
+
+msgid "about.editorialPolicies"
+msgstr "Zeitschriftenrichtlinien und Publikationsprozess"
+
+msgid "about.focusAndScope"
+msgstr "Konzept"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Zum Login"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Neuen Beitrag einreichen"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Registrieren"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Um Beiträge online einzureichen oder den aktuellen Status eines eingereichten Beitrags zu überprüfen, müssen Sie registriert und eingeloggt sein. In einen existierenden Account {$login} oder einen neuen Account {$register}."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} oder {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Eine neue Einreichung in Rubrik <a href=\"{$url}\">{$name}</a> machen."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "Beiträge in Bearbeitung ansehen"
+
+msgid "about.openAccessPolicy"
+msgstr "Open-Access-Richtlinie"
+
+msgid "about.privacyStatement"
+msgstr "Schutz personenbezogener Daten"
+
+msgid "about.publicationFrequency"
+msgstr "Erscheinungsfrequenz"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Checkliste für Beitragseinreichungen"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Als Teil des Einreichungsverfahren werden die Autor/innen gebeten, anhand der Checkliste für Beiträge die Übereinstimmung ihres Beitrags Punkt für Punkt mit den angegebenen Vorgaben abzugleichen. Beiträge können an Autor/innen, die die Richtlinien nicht befolgen, zurückgegeben werden."
+
+msgid "about.submissions"
+msgstr "Beitragseinreichung"
+
+msgid "admin.contexts.contextDescription"
+msgstr "Server-Beschreibung"
+
+msgid "admin.contexts.create"
+msgstr "Server anlegen"
+
+msgid "admin.contexts.enableContextInstructions"
+msgstr ""
+"Aktivieren Sie diesen Preprint-Server, damit er öffentlich auf der Website "
+"erscheint"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Der Zugangspfad darf nur Buchstaben und Zahlen, Unterstriche und Bindestriche enthalten und muss mit einem Buchstaben oder einer Zahl beginnen und enden."
+
+msgid "admin.contexts.form.pathExists"
+msgstr "Der von Ihnen angegebene Pfad wird bereits von einem anderen Server verwendet."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Die Angabe eines Zugangspfads ist erforderlich."
+
+msgid "admin.contexts.form.primaryLocaleNotSupported"
+msgstr "Das primäre Gebietsschema muss eines der unterstützten Gebietsschemata des Servers sein."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Die Angabe eines Titels ist erforderlich."
+
+msgid "admin.hostedContexts"
+msgstr "Gehostete Server"
+
+msgid "admin.languages.confirmDisable"
+msgstr "Sind Sie sicher, dass Sie dieses Gebietsschema deaktivieren möchten? Dies kann sich auf alle gehosteten Server auswirken, die dieses Gebietsschema derzeit verwenden."
+
+msgid "admin.languages.confirmUninstall"
+msgstr "Sind Sie sicher, dass Sie dieses Gebietsschema deinstallieren möchten? Dies kann sich auf alle gehosteten Server auswirken, die das Gebietsschema derzeit verwenden."
+
+msgid "admin.languages.installNewLocalesInstructions"
+msgstr "Wählen Sie alle zusätzlichen Gebietsschemata aus, für die Sie in diesem System Unterstützung installieren möchten. Gebietsschemas müssen installiert werden, bevor sie von gehosteten Servern verwendet werden können. In der OPS-Dokumentation finden Sie Informationen zum Hinzufügen von Unterstützung für neue Sprachen."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Gekennzeichnete Lokaleinstellungen können unvollständig sein."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>Beachten Sie:</h4>\n<p>Das System konnte die Konfigurationsdatei nicht automatisch überschreiben. Öffnen Sie <tt>config.inc.php</tt> mit einem geeigneten Texteditor und ersetzen Sie den Inhalt durch den Text im nachstehenden Textfeld.</p>"
+
+msgid "admin.settings.disableBulkEmailRoles.contextDisabled"
+msgstr "Die Massen-E-Mail-Funktion wurde für diesen Server deaktiviert. Aktivieren Sie diese Funktion in <a href=\"{$siteSettingsUrl}\">Admin > Site Settings</a>."
+
+msgid "admin.settings.disableBulkEmailRoles.description"
+msgstr "Ein Servermanager kann keine Massen-E-Mails an eine der unten ausgewählten Rollen senden. Verwenden Sie diese Einstellung, um den Missbrauch der E-Mail-Benachrichtigungsfunktion einzuschränken. So kann es beispielsweise sicherer sein, Massen-E-Mails an Leser, Autoren oder andere große Benutzergruppen zu deaktivieren, die dem Erhalt solcher E-Mails nicht zugestimmt haben.<br><br>Die Massen-E-Mail-Funktion kann für diesen Server unter <a href=\"{$siteSettingsUrl}\">Admin >Site-Einstellungen</a> vollständig deaktiviert werden."
+
+msgid "admin.settings.enableBulkEmails.description"
+msgstr "Wählen Sie die gehosteten Server aus, denen das Versenden von Massen-E-Mails gestattet werden soll. Wenn diese Funktion aktiviert ist, kann ein Servermanager eine E-Mail an alle auf seinem Server registrierten Benutzer senden.<br><br>Die missbräuchliche Verwendung dieser Funktion zum Senden unerwünschter E-Mails kann in einigen Ländern gegen Anti-Spam-Gesetze verstoßen und dazu führen, dass die E-Mails Ihres Servers als Spam blockiert werden. Holen Sie technischen Rat ein, bevor Sie diese Funktion aktivieren, und ziehen Sie in Erwägung, sich mit den Servermanagern zu beraten, um sicherzustellen, dass sie angemessen verwendet wird.<br><br>Weitere Einschränkungen dieser Funktion können für jeden Server aktiviert werden, indem Sie seinen Einstellungsassistenten in der Liste der <a href=\"{$hostedContextsUrl}\">gehosteten Server</a> besuchen."
+
+msgid "admin.settings.redirect"
+msgstr "Server-Weiterleitung"
+
+msgid "admin.settings.redirectInstructions"
+msgstr "Anfragen an die Hauptseite werden an diesen Server weitergeleitet. Dies kann z. B. nützlich sein, wenn die Website nur auf einem einzigen Server gehostet wird."
+
+msgid "admin.settings.statistics.geo.description"
+msgstr "Wählen Sie die Art der geografischen Nutzungsstatistiken, die von Servern auf dieser Website erfasst werden können. Detailliertere geografische Statistiken können die Größe Ihrer Datenbank beträchtlich erhöhen und in einigen seltenen Fällen die Anonymität Ihrer Besucher/innen gefährden. Jeder Verlag kann diese Einstellungen anders konfigurieren, aber ein Verlag kann niemals detailliertere Datensätze als die hier konfigurierten sammeln. Wenn die Website zum Beispiel nur Land und Region unterstützt, kann der Verlag Land und Region oder nur Land auswählen. Der Verlag ist nicht in der Lage, Land, Region und Ort zu erfassen."
+
+msgid "admin.settings.statistics.institutions.description"
+msgstr "Aktivieren Sie institutionelle Statistiken, wenn Sie möchten, dass die Server auf dieser Website Nutzungsstatistiken nach Institutionen sammeln können. Die Server müssen die Einrichtung und ihre IP Ranges hinzufügen, um diese Funktion nutzen zu können. Die Aktivierung der institutionellen Statistiken kann die Größe Ihrer Datenbank beträchtlich erhöhen."
+
+msgid "admin.settings.statistics.sushi.public.description"
+msgstr "Ob die SUSHI-API-Endpunkte für alle Server auf dieser Website öffentlich zugänglich sein sollen oder nicht. Wenn Sie die öffentliche API aktivieren, kann jeder Server diese Einstellung außer Kraft setzen, um seine Statistiken privat zu machen. Wenn Sie jedoch die öffentliche API deaktivieren, können die Server ihre eigene API nicht öffentlich machen."
+
+msgid "admin.settings.statistics.sushiPlatform.isSiteSushiPlatform"
+msgstr "Seite als Plattform für alle Server verwenden."
+
+msgid "admin.siteManagement.description"
+msgstr "Preprint Server hinzufügen, bearbeiten, oder löschen und seitenübergreifende Einstellungen verwalten."
+
+msgid "admin.systemConfiguration"
+msgstr "OPS-Konfiguration"
+
+msgid "api.emailTemplates.403.notAllowedChangeContext"
+msgstr "Sie haben nicht die Erlaubnis, diese E-Mail-Vorlage auf einen anderen Server zu verschieben."
+
+msgid "api.emails.403.disabled"
+msgstr "Die E-Mail-Benachrichtigungsfunktion wurde für diesen Server nicht aktiviert."
+
+msgid "api.publications.403.submissionsDidNotMatch"
+msgstr "Die von Ihnen angeforderte Version ist nicht Teil dieser Vorlage."
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Für diese Rubrik sind keine Einreichungen mehr möglich."
+
+msgid "api.submissions.403.cantChangeContext"
+msgstr "Sie können den Server einer Einreichung nicht ändern."
+
+msgid "archive.archives"
+msgstr "Archive"
+
+msgid "archive.archivesPageNumber"
+msgstr "Archiv - Seite {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Abstract"
+
+msgid "article.articles"
+msgstr "Preprints"
+
+msgid "article.authors"
+msgstr "Autor/innen"
+
+msgid "article.details"
+msgstr "Angaben zum Artikel"
+
+msgid "article.metadata"
+msgstr "Metadaten"
+
+msgid "article.subject"
+msgstr "Schlagwörter"
+
+msgid "author.submit"
+msgstr "Neuer Beitrag"
+
+msgid "author.submit.notAccepting"
+msgstr "Dieser Server nimmt zur Zeit keine Einreichungen an."
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} Elemente"
+
+msgid "catalog.category.heading"
+msgstr "Alle Elemente"
+
+msgid "catalog.sortBy"
+msgstr "Reihenfolge der Preprints"
+
+msgid "catalog.sortBy.categoryDescription"
+msgstr "Auswählen, wie Preprints in dieser Kategorie sortiert werden sollen."
+
+msgid "common.homePageHeader.altText"
+msgstr "Kopfzeile der Startseite"
+
+msgid "common.payment"
+msgstr "Zahlung"
+
+msgid "common.payments"
+msgstr "Zahlungen"
+
+msgid "common.publication"
+msgstr "Preprint"
+
+msgid "common.publications"
+msgstr "Preprints"
+
+msgid "common.software"
+msgstr "Open Preprint Systems"
+
+msgid "context.context"
+msgstr "Server"
+
+msgid "context.contexts"
+msgstr "Server"
+
+msgid "context.current"
+msgstr "Aktueller Server:"
+
+msgid "context.select"
+msgstr "Wechseln Sie zu einem anderen Server:"
+
+msgid "default.contextSettings.authorGuidelines"
+msgstr "<p>Forschende sind dazu eingeladen, einen Preprint bei diesem Server einzureichen. Alle Einreichungen werden von einem/r Redakteur/in daraufhin geprüft, ob sie den Zielen und dem Umfang dieses Servers entsprechen. Diejenigen, die als geeignet erachtet werden, werden veröffentlicht und die Autor/innen werden benachrichtigt.</p><p>Vor der Einreichung eines Beitrags sind die Autor/innen dazu verpflichtet, die Erlaubnis zur Veröffentlichung von Material einzuholen, das dem Beitrag beigefügt ist, wie Fotos, Dokumente und Datensätze. Alle in der Einreichung genannten Autor/innen müssen damit einverstanden sein, als Autor/in genannt zu werden. Gegebenenfalls sollte die Forschung von einer geeigneten Ethikkommission in Übereinstimmung mit den gesetzlichen Bestimmungen des Landes, in dem die Studie durchgeführt wurde, genehmigt werden.</p><p>Wenn Sie sich vergewissert haben, dass Ihr Beitrag diesem Standard entspricht, folgen Sie bitte der nachstehenden Checkliste, um Ihren Beitrag vorzubereiten.</p>"
+
+msgid "default.contextSettings.checklist"
+msgstr "<p>Alle Einreichungen müssen die folgenden Kriterien erfüllen.</p><ul><li>Diese Einreichung erfüllt die Anforderungen, die in den <a href=\"{$submissionGuidelinesUrl}\">Author Guidelines</a> gelistet sind.</li><li>Diese Einreichung wurde nicht zuvor veröffentlicht. </li><li>Alle Literaturangaben wurden auf ihre Richtigkeit und Vollständigkeit überprüft.</li><li>Alle Diagramme und Abbildungen sind nummeriert und beschriftet.</li><li>Die Erlaubnis zur Veröffentlichung aller Fotos, Datensätze und sonstiger Materialien, die mit diesem Beitrag eingereicht wurden, wurde eingeholt.</li></ul>"
+
+msgid "default.contextSettings.forAuthors"
+msgstr "Sind Sie daran interessiert, sich auf diesem Server anzumelden? Wir empfehlen Ihnen, die Seite <a href=\"{$indexUrl}/{$contextPath}/about\">About</a> für die Richtlinien sowie die <a href=\"{$indexUrl}/{$contextPath}/about/submissions#authorGuidelines\">Autorenrichtlinien</a> zu lesen. Autoren müssen sich vor der Einreichung <a href=\"{$indexUrl}/{$contextPath}/user/register\">registrieren</a> oder, wenn sie bereits registriert sind, können sie sich einfach <a href=\"{$indexUrl}/index/login\">anmelden</a> und den Prozess beginnen."
+
+msgid "default.contextSettings.forLibrarians"
+msgstr "Wir ermutigen wissenschaftliche Bibliothekare, diesen Server in den Bestand ihrer Bibliothek aufzunehmen. Es ist auch erwähnenswert, dass das Open-Source-System dieses Servers für Bibliotheken geeignet ist, um es für ihre Fakultätsmitglieder zu hosten (siehe <a href=\"http://pkp.sfu.ca\">Public Knowledge Project</a>)."
+
+msgid "default.contextSettings.forReaders"
+msgstr "Wir empfehlen den Lesern, sich für den Posting-Benachrichtigungsdienst für diesen Server zu registrieren. Benutzen Sie den <a href=\"{$indexUrl}/{$contextPath}/user/register\">Registrieren</a> Link oben auf der Homepage. Diese Liste ermöglicht es dem Server auch, einen bestimmten Grad an Unterstützung oder Leserschaft zu beanspruchen. Siehe die <a href=\"{$indexUrl}/{$contextPath}/about/submissions#privacyStatement\">Datenschutzerklärung</a>, die den Lesern versichert, dass ihr Name und ihre E-Mail-Adresse nicht für andere Zwecke verwendet werden."
+
+msgid "default.contextSettings.openAccessPolicy"
+msgstr "Dieser Server bietet einen sofortigen offenen Zugang zu seinen Inhalten nach dem Grundsatz, dass die freie Zugänglichkeit von Forschungsergebnissen für die Öffentlichkeit einen größeren globalen Wissensaustausch fördert."
+
+msgid "default.contextSettings.privacyStatement"
+msgstr "<p>Die auf dieser Serverseite eingegebenen Namen und E-Mail-Adressen werden ausschließlich für die angegebenen Zwecke dieses Servers verwendet und werden nicht für andere Zwecke oder an andere Parteien weitergegeben.</p>"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Datenanalyse"
+
+msgid "default.genres.dataSet"
+msgstr "Datenbestand"
+
+msgid "default.genres.preprint"
+msgstr "Preprint-Text"
+
+msgid "default.genres.researchInstrument"
+msgstr "Forschungsinstrument"
+
+msgid "default.genres.researchMaterials"
+msgstr "Forschungsmaterialien"
+
+msgid "default.genres.researchResults"
+msgstr "Forschungsergebnisse"
+
+msgid "default.genres.sourceTexts"
+msgstr "Quellentexte"
+
+msgid "default.genres.transcripts"
+msgstr "Abschriften"
+
+msgid "default.groups.abbrev.editor"
+msgstr "ZR"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "G"
+
+msgid "default.groups.abbrev.manager"
+msgstr "PSM"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "MOD"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "AV"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "externe/r Gutachter/in"
+
+msgid "default.groups.name.manager"
+msgstr "Preprint-Server-Manager"
+
+msgid "default.groups.name.sectionEditor"
+msgstr "Moderator/in"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Abonnementverwalter/in"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Gutachter/innen"
+
+msgid "default.groups.plural.manager"
+msgstr "Preprint-Server-Manager"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "Moderatoren"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Abonnementverwalter/innen"
+
+msgid "default.submission.step.beforeYouBegin"
+msgstr "<p>Vielen Dank für die Einreichung Ihres Preprints bei {$contextName}. Sie werden gebeten, Dateien hochzuladen, Co-Autor/innen zu benennen und Informationen wie Titel und Abstract anzugeben.</p><p>Bitte lesen Sie unsere <a href=\"{$submissionGuidelinesUrl}\" target=\"_blank\">Einreichungsrichtlinien</a>, falls Sie dies nicht bereits getan haben. Wenn Sie die Formulare ausfüllen, sollten Sie so viele Angaben wie möglich machen, um unseren Leser/innen dabei zu helfen, Ihr Werk zu finden.</p><p>Sie können Ihren Beitrag speichern und später noch einmal darauf zurückkommen. So können Sie alle Informationen überprüfen und korrigieren, bevor Sie sie einreichen.</p>"
+
+msgid "default.submission.step.contributors"
+msgstr "<p>Geben Sie die Details für alle Mitwirkenden an diesem Beitrag an. Die hier hinzugefügten Mitwirkenden erhalten eine E-Mail-Bestätigung der Einreichung.</p><p>Wenn ein/e Mitwirkende/r nicht per E-Mail kontaktiert werden kann, weil er/sie anonym bleiben muss oder kein E-Mail-Konto hat, geben Sie bitte keine gefälschte E-Mail-Adresse ein. Sie können Informationen über diese/n Mitarbeiter/in in einer Nachricht an die Moderatoren zu einem späteren Zeitpunkt im Einreichungsprozess hinzufügen.</p>"
+
+msgid "default.submission.step.forTheEditors"
+msgstr "<p>Bitte geben Sie die folgenden Angaben an, um Leser/innen dabei zu helfen, Ihren Preprint zu finden.</p><p>Bei der Eingabe von Metadaten wie z.B. Schlagwörtern, geben Sie die Einträge an, von denen Sie glauben, dass sie für Leser/innen, die nach Forschung wie Ihrer suchen, am hilfreichsten sind.</p>"
+
+msgid "default.submission.step.review"
+msgstr "<p>Prüfen Sie die von Ihnen eingegebenen Informationen, bevor Sie Ihre Einreichung abschließen. Sie können alle hier angezeigten Angaben ändern, indem Sie auf die Schaltfläche \"Bearbeiten\" oben in jedem Abschnitt klicken.</p>"
+
+msgid "default.submission.step.uploadFiles"
+msgstr "<p>Laden Sie den Preprint, den Sie teilen möchten, hoch. Zusätzlich zur Hauptarbeit können Sie auch Datensätze oder andere ergänzende Dateien einreichen, die Forschenden dabei helfen Ihr Werk zu verstehen und zu evaluieren.</p>"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "DOI {$pubId} zu diesem Objekt vom Typ {$pubObjectType} zuweisen"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI {$pubId} wurde zugewiesen. Um die DOI zu bearbeiten, rufen Sie die <a href=\"{$doiManagementLink}\">DOI Management Seite</a> auf."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "Es kann kein DOI zugewiesen werden, weil der angepasste Suffix fehlt."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI {$pubId} kann nicht zugewiesen werden, weil ein ungültiges Muster verwendet wird."
+
+msgid "doi.editor.assigned"
+msgstr "Der DOI ist diesem Objekt vom Typ {$pubObjectType} zugewiesen."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Sie sehen eine Voransicht des DOI. Wählen Sie die Checkbox und speichern Sie das Formular, um den DOI zuzuweisen."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "DOI entfernen"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Sind Sie sicher, dass Sie den existierenden DOI entfernen möchten?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "Es kann kein DOI zugewiesen werden, weil der angepasste Suffix fehlt."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Zuweisen"
+
+msgid "doi.editor.doi.description"
+msgstr "Die DOI muss mit {$prefix} beginnen."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "Fahne"
+
+msgid "doi.editor.doiObjectTypeSubmission"
+msgstr "Preprint"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Der angegebene DOI-Suffix wird bereits für ein anderes veröffentlichtes Element benutzt. Bitte vergeben Sie einen eindeutigen DOI-Suffix für jedes Element."
+
+msgid "doi.editor.missingParts"
+msgstr "Sie können keinen DOI erzeugen, weil ein oder mehrere Teile des DOI-Musters fehlen."
+
+msgid "doi.editor.missingPrefix"
+msgstr "Die DOI muss mit {$doiPrefix} beginnen."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "Es kann kein DOI zugewiesen werden, weil ein ungültiges Muster verwendet wird."
+
+msgid "doi.editor.preview.objects"
+msgstr "Element"
+
+msgid "doi.editor.preview.publication"
+msgstr "Die DOI für diese Veröffentlichung wird {$doi} sein."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Dieser Publikation wurde keine DOI zugeordnet."
+
+msgid "doi.manager.displayName"
+msgstr "DOIs"
+
+msgid "doi.manager.settings.description"
+msgstr "Bitte konfigurieren Sie das DOI-Plugin, damit Sie DOIs in OPS verwalten und verwenden können:"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "Bei Erreichen der Produktionsphase"
+
+msgid "doi.manager.settings.doiObjectsRequired"
+msgstr "Bitte wählen Sie die Art von Werken, die auf diesem Server veröffentlicht sind, denen DOIs zugewiesen werden sollen. Die meisten Preprint Server weisen DOIs Preprints zu, aber Sie möchten möglicherweise auch Preprintfahnen DOIs zuweisen."
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "DOI neu zuweisen"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Sind Sie sicher, dass Sie alle existierenden DOI löschen möchten?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Wenn Sie Ihre DOI-Konfiguration ändern, sind bereits vergebene DOI nicht betroffen. Sobald die DOI-Konfiguration gespeichert wird, nutzen Sie diesen Knopf, um alle existierenden DOI zu löschen, so dass die neuen Einstellungen auch bereits existierende Objekte mit betreffen."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Bitte geben Sie das DOI-Suffix-Muster für Fahnen ein."
+
+msgid "doi.manager.settings.doiSuffixPattern"
+msgstr "Geben Sie für jeden Publikationstyp ein benutzerdefiniertes Suffix-Muster ein. Das benutzerdefinierte Suffix-Muster kann die folgenden Symbole verwenden, um das Suffix zu erzeugen:<br><br> <code>%j.%a</code> Preprints<br> <code>%j.%a.g%g</code> Fahnen<br><br>Beachten Sie, dass benutzerdefinierte Suffix-Muster oft zu Problemen bei der Erstellung und Hinterlegung von DOIs führen. Wenn Sie ein benutzerdefiniertes Suffix-Muster verwenden, prüfen Sie sorgfältig, ob die Herausgeber DOIs erzeugen und bei einer Registrierungsagentur wie Crossref hinterlegen können. "
+
+msgid "doi.manager.settings.doiSuffixPattern.example"
+msgstr "Zum Beispiel könnte %j.%a einen DOI wie 10.1234/server_initials.12345 erzeugen"
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "für Fahnen"
+
+msgid "doi.manager.settings.doiSuffixPattern.submissions"
+msgstr "für Preprints"
+
+msgid "doi.manager.settings.doiVersioning.description"
+msgstr ""
+"Eine neue DOI für jede Veröffentlichungsversion zuweisen? Die meisten "
+"Preprint-Server werden die Default Option (ja) verwenden wollen, um "
+"sicherzugehen, dass Preprint-Versionen korrekt DOIs zugewiesen bekommen."
+
+msgid "doi.manager.settings.doiVersioning.no"
+msgstr "Nein, alle Versionen eines Preprints sollen dieselbe DOI haben."
+
+msgid "doi.manager.settings.doiVersioning.yes"
+msgstr "Ja, eine unikate DOI zu jeder Version eines Preprints zuweisen."
+
+msgid "doi.manager.settings.enableRepresentationDoi"
+msgstr "Preprint Fahnen"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Bitte wählen Sie die Publikationsobjekte, denen Digital Object Identifiers (DOI) zugewiesen werden:"
+
+msgid "doi.manager.settings.galleysWithDescription"
+msgstr "Preprint-Fahnen, wie z.B. ein veröffentlichtes PDF"
+
+msgid "doi.manager.submissionDois"
+msgstr "Preprint DOIs"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "doi.submission.incorrectContext"
+msgstr "Es konnte keine DOI für die Einreichung {$pubObjectTitle} erstellt werden. Sie existiert im aktuelle Server-Kontext nicht."
+
+msgid "editor.article.coverImage"
+msgstr "Titelbild"
+
+msgid "editor.issues.pages"
+msgstr "Seiten"
+
+msgid "editor.publicIdentificationExistsForTheSameType"
+msgstr "Der öffentliche Bezeichner '{$publicIdentifier}' existiert bereits für ein anderes Objekt desselben Typs. Bitte wählen Sie eindeutige Bezeichner für die Objekte desselben Typs auf Ihrem Server."
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "Die Einreichung {$title} wurde abgelehnt und in das Archiv geschickt. Alle Benachrichtigungen, die Sie nicht übersprungen haben, wurden versandt."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Alle Dateien, die bisher zu irgendeiner Phase der Einreichung hochgeladen worden sind, können zur Korrekturliste hinzugefügt werden, indem die Auswahlbox unten angeklickt wird und auf Suchen geklickt wird: Alle verfügbaren Dateien werden aufgelistet und können ausgewählt werden."
+
+msgid "editor.submission.schedulePublication"
+msgstr "Den Preprint veröffentlichen"
+
+msgid "editor.submissionArchive"
+msgstr "Beitragsarchiv"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Zugewiesen an Moderator"
+
+msgid "emailTemplate.variable.context.contactEmail"
+msgstr "Die E-Mail-Adresse der Hauptkontaktperson des Servers"
+
+msgid "emailTemplate.variable.context.contactName"
+msgstr "Der Name des Hauptkontakts des Servers"
+
+msgid "emailTemplate.variable.context.contextName"
+msgstr "Name des Servers"
+
+msgid "emailTemplate.variable.context.contextSignature"
+msgstr "Die E-Mail-Signatur des Servers für automatisierte E-Mails"
+
+msgid "emailTemplate.variable.context.contextUrl"
+msgstr "Die URL zur Homepage des Servers"
+
+msgid "emailTemplate.variable.context.mailingAddress"
+msgstr "Adresse des Servers"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Der zu zahlende Betrag"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Die Währung des zu zahlenden Betrags, z.B. USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Der Name der Bezahlungsart"
+
+msgid "emailTemplate.variable.site.siteTitle"
+msgstr "Name der Website, wenn mehr als ein Server gehostet wird"
+
+msgid "emailTemplate.variable.statisticsReportNotify.publicationStatsLink"
+msgstr "Link zur Statistikseite der Preprints"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nBesuchen Sie unsere Website, um die <a href=\"{$announcementUrl}\">vollständige Ankündigung</a> zu lesen."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.editorAssign.body"
+msgstr "<p>Guten Tag {$recipientName},</p><p>die folgende Einreichung wurde Ihnen zugewiesen, um in Ihrer Rolle als Moderator/in den Screening-Prozess zu durchlaufen.</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$authors}</p><p><b>Abstract</b></p>{$submissionAbstract}<p>Bitte melden Sie sich an, um den<a href=\"{$submissionUrl}\">Preprint zu betrachten</a>. Benutzen Sie den Diskussionsbereich, um den/die Autor/in zu kontaktieren, falls Sie Fragen haben. Bitte veröffentlichen Sie den Preprint, sobald er Ihrer Meinung nach alle Anforderungen erfüllt.</p><p>Danke im Voraus.</p><p>Mit freundlichen Grüßen</p>{$contextSignature}"
+
+#, fuzzy
+msgid "emails.editorAssign.subject"
+msgstr "Moderatoren-Zuweisung"
+
+msgid "emails.editorDecisionRevertInitialDecline.body"
+msgstr "<p>Guten Tag {$recipientName},</p>\n<p>die Entscheidung, Ihre Einreichung {$submissionTitle} abzulehnen, wurde rückgängig gemacht. Ein/e Redakteur/in wird Ihre Einreichung betrachten, bevor die Entscheidung für eine Annahme oder Ablehung Ihrer Einreichung getroffen wird.</p>\n<p>Gelegentlich wird die Entscheidung, eine Einreichung abzulehnen, versehentlich in unserem System gespeichert und muss dann rückgängig gemacht werden. Ich möchte mich für die Verwirrung entschuldigen, die dies verursacht haben könnte.</p>\n<p>Wir werden uns mit Ihnen in Verbindung setzen, wenn wir weitere Unterstützung benötigen.</p>\n<p>Wenn Sie Fragen haben, kontaktieren Sie mich bitte über das <a href=\"{$authorSubmissionUrl}\">Dashboard Ihrer Einreichung</a>.</p>\n<p>Mit freundlichen Grüßen</p>\n<p>{$signature}</p>\n"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Fahnen vollständig"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Die Einreichung {$submissionId} ist bereit für die Produktion bei {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Wir wurden aufgefordert, Ihr Passwort für die Webseite {$siteTitle} neu zu setzen.<br />\n<br />\nFalls die Aufforderung nicht von Ihnen stammt, ignorieren Sie bitte diese E-Mail und Ihr Passwort bleibt unverändert. Falls Sie Ihr Passwort neu setzen möchten, klicken Sie bitte auf die folgende URL:<br />\n<br />\nMein Passwort neu setzen: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Bestätigung der Passwortzurücksetzung"
+
+msgid "emails.postedAck.subject"
+msgstr "Preprint Veröffentlicht Bestätigung"
+
+msgid "emails.postedNewVersionAck.body"
+msgstr "<p>Guten Tag {$recipientName},</p><p>vielen Dank, dass Sie eine neue Version Ihres Preprints bei {$contextName} veröffentlichen. Die neue Version ist nun<a href=\"{$submissionPublishedUrl}\">verfügbar</a>.</p><p>Kontakieren Sie mich bitte, wenn Sie Fragen haben.</p>{$contextSignature}"
+
+msgid "emails.postedNewVersionAck.subject"
+msgstr "Bestätigung der Veröffentlichung einer neuen Version"
+
+msgid "emails.statisticsReportNotification.body"
+msgstr "\n{$recipientName}, <br />\n<br />\nIhr Preprint Statusbericht für {$month}, {$year} ist jetzt verfügbar. Ihre wichtigsten Statistiken für diesen Monat sind unten aufgeführt.<br />\n<ul>\n\t<li>Neue Einreichungen diesen Monat: {$newSubmissions}</li>\n\t<li>Abgelehnte Einreichungen diesen Monat: {$declinedSubmissions}</li>\n\t<li>Angenommene Einsendungen in diesem Monat: {$acceptedSubmissions}</li>\n\t<li>Gesamtanzahl der Einreichungen im System: {$totalSubmissions}</li>\n</ul>\nLoggen Sie sich auf dem Preprint-Server ein, um detailliertere <a href=\"{$editorialStatsLink}\">Trends</a> und <a href=\"{$publicationStatsLink}\">Statistiken der veröffentlichten Preprints</a> zu sehen. Eine vollständige Kopie der Trends für diesen Monat ist beigefügt.<br />\n<br />\nMit freundlichen Grüßen<br />\n{$contextSignature}"
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "Preprintserver-Aktivität für {$month}, {$year}"
+
+msgid "emails.submissionAck.body"
+msgstr "<p>Guten Tag {$recipientName},</p><p>vielen Dank für Ihre Einreichung bei {$contextName}. Wir haben Ihre Einreichung {$submissionTitle} erhalten und ein/e Redakteur/in wird sie bald betrachten. Sobald Ihre Einreichung begutachtet wurde, wird Ihr Preprint veröffentlicht oder Sie werden kontaktiert.</p><p>Sie können Ihre Einreichung und den Fortschritt durch den Redaktionsprozess hier betrachten:</p><p>Einreichungs-URL: <a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a></p><p>Falls Sie abgemeldet wurden, können Sie sich mit dem Benutzer/innennamen {$recipientUsername} wieder anmelden.</p><p>Bei jeglichen Fragen können Sie mich gerne über Ihr <a href=\"{$authorSubmissionUrl}\">Einreichungs-Dashboard</a> kontaktieren.</p><p>Vielen Dank, dass Sie {$contextName} verwenden, um Ihre Arbeit zu teilen.</p>{$contextSignature}"
+
+msgid "emails.submissionAckCanPost.body"
+msgstr "<p>Guten Tag {$recipientName},</p><p>vielen Dank für Ihre Einreichung bei {$contextName}. Dies ist eine automatische Nachricht, um Ihnen mitzuteilen, dass wir Ihre Einreichung {$submissionTitle} erhalten haben. Als bereits vertraute/r Autor/in benötigt Ihr Beitrag keiner Moderation und wir laden Sie ein, <a href=\"{$authorSubmissionUrl}\">Ihren Preprint zu veröffentlichen</a>, sobald Sie dazu bereit sind.</p><p>Falls Sie abgemeldet wurden, können Sie sich mit dem Benutzer/innennamen {$recipientUsername} wieder anmelden.</p><p>Vielen Dank, dass Sie {$contextName} verwenden, um Ihre Arbeit zu teilen.</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.body"
+msgstr "<p>Guten Tag {$recipientName},</p><p>Sie wurden als Ko-Autor/in bei einem Preprint genannt, der bei {$contextName} eingereicht wurde. Die einreichende Person, {$submitterName}, hat folgende Details angegeben:</p><p>{$submissionTitle}<br>{$authorsWithAffiliation}</p><p>Sollten diese Details inkorrekt sein oder falls Sie nicht als Ko-Autor/in dieses Preprints genannt werden möchten, kontaktieren Sie mich bitte.</p><p>Vielen Dank, dass Sie {$contextName} verwenden, um Ihre Arbeit zu teilen.</p><p>Mit freundlichen Grüßen</p>{$contextSignature}"
+
+#, fuzzy
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Einreichung Bestätigung"
+
+msgid "emails.userRegister.body"
+msgstr "{$recipientName}<br />\n<br />\nSie sind jetzt als Benutzer mit {$contextName} registriert. In dieser E-Mail haben wir Ihren Benutzernamen und Ihr Passwort angegeben, die Sie für die Arbeit mit diesem Server über seine Website benötigen. Sie können sich jederzeit von der Benutzerliste des Servers streichen lassen, indem Sie sich mit mir in Verbindung setzen.<br />\n<br />\nBenutzername: {$recipientUsername}<br />\nPasswort: {$password}<br />\n<br />\nVielen Dank,<br />\n{$signature}"
+
+msgid "emails.userRegister.subject"
+msgstr "Server-Registrierung"
+
+msgid "emails.userRoleMastheadUpdateNotify.subject"
+msgstr "Ihre Sichtbarkeit im redaktionellen Impressum wurde geändert"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nSie haben ein Benutzer/innenkonto bei {$contextName} angelegt, aber bevor Sie es benutzen können, müssen Sie Ihre E-Mail-Adresse bestätigen. Dazu folgen Sie bitte einfach dem folgenden Link:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nVielen Dank<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Account validieren"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nSie haben ein Benutzer/innenkonto bei {$siteTitle} angelegt, aber bevor Sie es benutzen können, müssen Sie Ihre E-Mail-Adresse bestätigen. Dazu folgen Sie bitte einfach dem folgenden Link:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nVielen Dank<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Account validieren"
+
+msgid "grid.action.addGalley"
+msgstr "Fahne hinzufügen"
+
+msgid "grid.action.approveProof"
+msgstr "Diese Korrektur für die Aufnahme in die Fahne freigeben."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Diese Korrektur wurde für die Aufnahme in die Fahne freigegeben."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Diese Fahne zur Veröffentlichung freigeben.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Freigabe dieser Fahne entfernen.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Fahnenfreigabe"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Freigegeben"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Warte auf Freigabe"
+
+msgid "grid.genres.title"
+msgstr "Preprint-Komponenten"
+
+msgid "grid.genres.title.short"
+msgstr "Bestandteile"
+
+msgid "help.goToEditPage"
+msgstr "{$sectionTitle} bearbeiten"
+
+msgid "help.searchReturnResults"
+msgstr "Zurück zu Suchergebnissen"
+
+msgid "index.latestPreprints"
+msgstr "Neueste Preprints"
+
+msgid "installer.additionalLocalesInstructions"
+msgstr "Wählen Sie weitere Sprachen aus, die in diesem System unterstützt werden sollen. Server, die auf dieser Website gehostet sind, können diese Sprachen verwenden. Weitere Sprachen können ebenfalls jederzeit installiert werden, und zwar über das Website-Administration-Interface."
+
+msgid "log.editor.archived"
+msgstr "Beitrag {$submissionId} wurde archiviert."
+
+msgid "log.editor.decision"
+msgstr "Eine Moderationsentscheidung ({$decision}) für Preprint {$submissionId} wurde von {$editorName} festgehalten."
+
+msgid "log.editor.editorAssigned"
+msgstr "Beitrag {$submissionId} wurde Redakteur/in {$editorName} zugewiesen."
+
+msgid "log.editor.recommendation"
+msgstr "Eine Moderationsempfehlung ({$decision}) für Preprint {$submissionId} wurde von {$editorName} festgehalten."
+
+msgid "log.editor.restored"
+msgstr "Beitrag {$submissionId} wurde wieder auf die Liste gesetzt."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} hat Beitrag {$submissionId} {$proofreaderName} zum Korrekturlektorat zugewiesen."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} hat Beitrag {$submissionId} auf den Zeitplan gesetzt."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} hat die Begutachtung von Beitrag {$submissionId} in Durchgang {$round} angenommen."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} hat die Begutachtung von Beitrag {$submissionId} in Durchgang {$round} abgelehnt."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "Abgabetermin für Durchgang {$round} der Begutachtung von Beitrag {$submissionId} durch {$reviewerName} festgesetzt auf {$reviewDueDate}."
+
+msgid "mailable.decision.accept.notifyAuthor.description"
+msgstr "Diese E-Mail benachrichtigt die Autor/innen, dass ihr Preprint zur Veröffentlichung angenommen wurde."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.description"
+msgstr "Diese E-Mail benachrichtigt Autor/innen, dass ihr Preprint abgelehnt wurde und nicht veröffentlicht wird."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Einreichung abgelehnt"
+
+msgid "mailable.editorAssigned.description"
+msgstr "Diese E-Mail wird an eine/n Moderator/in geschickt, wenn sie automatisch einer Einreichung zugewiesen wurden."
+
+msgid "mailable.editorAssigned.name"
+msgstr "Moderator/in zugewiesen (Automatisch)"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Fahnen vollständig"
+
+msgid "mailable.postedAck.description"
+msgstr "Diese E-Mail wird, wenn die Funktion aktiviert ist, automatisch an den Autor gesendet, wenn der Preprint auf dem Server online gestellt wird."
+
+msgid "mailable.postedAck.name"
+msgstr "Bestätigung der Veröffentlichung"
+
+msgid "mailable.postedNewVersionAck.description"
+msgstr "Diese E-Mail wird an Autor/innen geschickt, wenn eine neue Version ihres Preprints veröffentlicht wird."
+
+msgid "mailable.postedNewVersionAck.name"
+msgstr "Neue Version wurde veröffentlicht"
+
+msgid "mailable.publicationVersionNotify.description"
+msgstr "Diese E-Mail benachrichtigt automatisch die zugewiesenen Moderator/innen, wenn eine neue Version eines Preprints erstellt wird."
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Neue Version kreiert"
+
+msgid "mailable.statisticsReportNotify.description"
+msgstr "Diese E-Mail wird monatlich automatisch an Moderator/innen und Server-Manager/innen versandt, um ihnen einen Überblick über den Systemzustand zu geben."
+
+msgid "mailable.submissionAck.description"
+msgstr "Diese E-Mail wird automatisch an Autor/innen geschickt, wenn Sie einen Beitrag einreichen und ein/e Moderator/in ihn annehmen muss."
+
+msgid "mailable.submissionAck.name"
+msgstr "Bestätigung einer Einreichung (Moderation ausstehend)"
+
+msgid "mailable.submissionAckCanPost.description"
+msgstr "Diese E-Mail wird automatisch an Autor/innen geschickt, wenn Sie einen Beitrag einreichen und keine Moderation benötigt wird. Autor/innen können ihren Preprint sofort veröffentlichen."
+
+msgid "mailable.submissionAckCanPost.name"
+msgstr "Bestätigung einer Einreichung (Keine Moderation benötigt)"
+
+msgid "mailable.validateEmailContext.description"
+msgstr "Diese E-Mail wird automatisch an neue Nutzer/innen gesendet wenn sie sich mit einem Server registrieren, der die Überprüfung der E-Mail Adresse verlangt."
+
+msgid "mailable.validateEmailContext.name"
+msgstr "E-Mail überprüfen (Serverregistrierung)"
+
+msgid "manager.dois.filters.workflow"
+msgstr "Workflow"
+
+msgid "manager.editorialStatistics.description"
+msgstr "Ob eine monatliche E-Mail an Redakteur/innen mit den redaktionellen Statistiken geschickt werden soll, wie z.B. Annahme- und Ablehnungsquoten. Redakteur/innen können diese E-Mail von ihrem Profil aus abbestellen."
+
+msgid "manager.distribution.publishingMode"
+msgstr "Posting-Modus"
+
+msgid "manager.distribution.publishingMode.none"
+msgstr "OPS wird nicht verwendet, um den Inhalt des Servers online zu stellen."
+
+msgid "manager.distribution.publishingMode.openAccess"
+msgstr "Der Server bietet freien Zugang zu seinem Inhalt."
+
+msgid "manager.institutions.noContext"
+msgstr "Der Verlag der Institution konnte nicht gefunden werden."
+
+msgid "manager.language.confirmDefaultSettingsOverwrite"
+msgstr "Dies ersetzt alle lokal-spezifischen Servereinstellungen, die Sie für dieses Gebietsschema hatten"
+
+msgid "manager.language.forms"
+msgstr "Formulare"
+
+msgid "manager.language.submissions"
+msgstr "Beiträge"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.manageEmails.description"
+msgstr "Nachrichten bearbeiten, die in E-Mails von diesem Preprint Server versandt werden."
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Dieser Link wird nur angezeigt, wenn Sie die Kontaktinformationen unter Einstellungen > Kontakt ausgefüllt haben."
+
+msgid "manager.payment.options.enablePayments"
+msgstr ""
+"Zahlungen werden für diesen Server aktiviert. Beachten Sie, dass sich die "
+"Nutzer/innen anmelden müssen, um Zahlungen zu tätigen."
+
+msgid "manager.people.allUsers"
+msgstr "Alle eingetragenen Benutzer/innen"
+
+msgid "manager.people.confirmDisable"
+msgstr "Diese Nutzerin/diesen Nutzer sperren? Dies wird die Nutzerin/den Nutzer daran hindern, sich bei diesem System anzumelden.\n\nSie können der Nutzerin/dem Nutzer einen Grund für die Sperrung des Zugangs angeben."
+
+msgid "manager.people.confirmRemove"
+msgstr "Diesen Benutzer von diesem Server entfernen? Mit dieser Aktion wird der Benutzer aus allen Rollen auf diesem Server entfernt."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Eine/n bereits existierende/n Benutzer/in eintragen"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Wählen Sie eine/n Benutzer/in aus, deren/dessen Daten in einem anderen Konto zusammengeführt werden sollen (wenn jemand z.B. zwei Konten hat). Das zuerst ausgewählte Konto wird gelöscht, seine Beiträge, Aufgaben usw. werden dem zweiten Konto zugeschrieben."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Wählen Sie ein Benutzer/innen-Konto, dem die Autor/innenschaft, die Aufgaben usw. der/des vorherigen Benutzer/in zugeschrieben werden sollen."
+
+msgid "manager.people.noAdministrativeRights"
+msgstr "Tut mir leid, Sie haben keine administrativen Rechte für diesen Benutzer. Dies kann folgende Gründe haben: \t\t\t<ul>\t\t\t<li>Der Benutzer ist ein Site-Administrator</li> <li>Der Benutzer ist auf Servern aktiv, die Sie nicht verwalten</li> </ul> Diese Aufgabe muss von einem Site-Administrator durchgeführt werden."
+
+msgid "manager.publication.library"
+msgstr "Preprint-Server-Bibliothek"
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Keine Abstracts verlangen"
+
+msgid "manager.sections.alertDelete"
+msgstr "Bevor dieser Bereich gelöscht werden kann, müssen Sie die dort eingestellten Preprints in einen anderen Bereich verschieben."
+
+msgid "manager.sections.confirmDelete"
+msgstr "Sind Sie sicher, dass Sie diesen Abschnitt endgültig löschen wollen?"
+
+msgid "manager.sections.create"
+msgstr "Abschnitt erstellen"
+
+msgid "manager.sections.editorRestriction"
+msgstr "Einträge können nur von Managern und Moderatoren eingereicht werden."
+
+msgid "manager.sections.policy"
+msgstr "Sektionspolitik"
+
+msgid "manager.sections.wordCount"
+msgstr "Wortzahl"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr ""
+"Begrenzen Sie die Anzahl der Wörter in Abstracts für diesen Abschnitt (0 für "
+"keine Begrenzung)"
+
+msgid "manager.setup"
+msgstr "Server-Einstellungen"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Inhalt"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Über-uns-Abschnitt hinzufügen"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Der Checkliste einen Punkt hinzufügen"
+
+msgid "manager.setup.addItem"
+msgstr "Einen Punkt hinzufügen"
+
+msgid "manager.setup.addNavItem"
+msgstr "Einen Eintrag hinzufügen"
+
+msgid "manager.setup.addSponsor"
+msgstr "Eine Organisation hinzufügen"
+
+msgid "manager.setup.announcements"
+msgstr "Mitteilungen"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Zusätzliche Informationen"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Geben Sie zusätzliche Informationen ein, die den Leser/innen auf der Mitteilungsseite angezeigt werden."
+
+msgid "manager.setup.contextAbout"
+msgstr "Über den Server"
+
+msgid "manager.setup.contextAbout.description"
+msgstr "Fügen Sie alle Informationen über Ihren Server hinzu, die für Leser oder Autoren von Interesse sein könnten. Dies könnte Ihre Open-Access-Politik, den Schwerpunkt und den Umfang des Servers, die Politik der Moderation und des Screenings, den Hinweis auf das Urheberrecht, die Offenlegung des Sponsorings, die Geschichte des Servers und eine Datenschutzerklärung umfassen."
+
+msgid "manager.setup.contextInitials"
+msgstr "Server-Initialen"
+
+msgid "manager.setup.contextSummary"
+msgstr "Server Zusammenfassung"
+
+msgid "manager.setup.contextSummary.description"
+msgstr "Bieten Sie eine kurze Beschreibung des Servers an, um Informationen zu den Inhalten und Zwecken zu teilen."
+
+msgid "manager.setup.contextThumbnail"
+msgstr "Server-Vorschaubild"
+
+msgid "manager.setup.contextThumbnail.description"
+msgstr ""
+"Ein kleines Logo oder eine Darstellung des Servers, die in Listen von "
+"Servern verwendet werden kann."
+
+msgid "manager.setup.contextTitle"
+msgstr "Server-Titel"
+
+msgid "manager.setup.customizingTheLook"
+msgstr "5. Schritt: Individuelle Gestaltung der Zeitschrift"
+
+msgid "manager.setup.details"
+msgstr "Angaben zur Zeitschrift"
+
+msgid "manager.setup.disableSubmissions.description"
+msgstr "Verhindern Sie, dass Benutzer neue Preprints zu dem Server einreichen. Die Einreichung kann für einzelne Serverbereiche auf der Einstellungsseite <a href=\"{$url}\">Serverbereiche</a> deaktiviert werden."
+
+msgid "manager.setup.disableSubmissions.notAccepting"
+msgstr "Dieser Server nimmt zur Zeit keine Anmeldungen an. Besuchen Sie die Workflow-Einstellungen, um Einreichungen zuzulassen."
+
+msgid "manager.setup.disableUserRegistration"
+msgstr "Der Server Manager wird alle Benutzerkonten registrieren."
+
+msgid "manager.setup.discipline"
+msgstr "Fachgebiet und Untergebiet"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(z.B. Geschichte; Erziehungswissenschaften; Soziologie; Psychologie; Kulturwissenschaften; Jura)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Redaktionsentscheidung"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Antwortadresse"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Jede E-Mail, die nicht zugestellt werden kann, erzeugt eine Fehlermeldung, die an diese Adresse geschickt wird."
+
+msgid "manager.setup.emailBounceAddress.disabled"
+msgstr "Um unzustellbare E-Mails an eine Bounce-Adresse zu senden, muss der Site-Administrator die Option <code>allow_envelope_sender</code> in der Site-Konfigurationsdatei aktivieren. Möglicherweise ist eine Serverkonfiguration erforderlich, wie in der OPS-Dokumentation angegeben."
+
+msgid "manager.setup.emailSignature"
+msgstr "Signatur"
+
+msgid "manager.setup.emailSignature.description"
+msgstr "E-Mails, die vom System im Namen des Servers versendet werden, werden mit der folgenden Signatur versehen."
+
+msgid "manager.setup.emails"
+msgstr "E-Mail-Kennzeichnung"
+
+msgid "manager.setup.enableAnnouncements.description"
+msgstr "Ankündigungen können veröffentlicht werden, um die Leser über Neuigkeiten und Ereignisse auf dem Server zu informieren. Veröffentlichte Ankündigungen erscheinen auf der Seite Ankündigungen."
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Mitteilungen aktivieren"
+
+msgid "manager.setup.enableDois.description"
+msgstr "Erlauben Sie die Zuweisung von Digital Object Identifiers (DOIs) für auf diesem Server veröffentlichte Werke."
+
+msgid "manager.setup.enableUserRegistration"
+msgstr "Besucher können ein Benutzerkonto auf dem Server anlegen."
+
+msgid "manager.setup.focusAndScope"
+msgstr "Konzept"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Indizierung von Arbeiten für Autor/innen"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Die E-Mail-Adresse des Hauptkontakts ist erforderlich."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Der Name des Hauptkontakts ist erforderlich."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Die Zahl der Gutachter/innen pro Beitrag wird benötigt."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Die E-Mail-Adresse des Kontakts bei technischen Fragen ist erforderlich."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Der Name des Support-Kontakts ist erforderlich."
+
+msgid "manager.setup.generalInformation"
+msgstr "Allgemeine Informationen"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "1. Schritt: Angaben zur Zeitschrift festlegen"
+
+msgid "manager.setup.guidelines"
+msgstr "Richtlinien"
+
+msgid "manager.setup.identity"
+msgstr "Preprint-Server-Identität"
+
+msgid "manager.setup.information"
+msgstr "Informationen"
+
+msgid "manager.setup.information.description"
+msgstr "Kurze Beschreibungen des Servers für Bibliothekare und potenzielle Autoren und Leser. Diese werden in der Seitenleiste der Website zur Verfügung gestellt, wenn der Informationsblock hinzugefügt wurde."
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Für Autor/innen"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Für Bibliothekar/innen"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Für Leser/innen"
+
+msgid "manager.setup.institution"
+msgstr "Institution"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Einträge pro Seite"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Begrenzen Sie die Anzahl an Objekten (z.B. Einreichungen, Nutzer oder Zuweisungen durch die Redaktion), die in einer Liste angezeigt werden sollen, bevor weitere auf einer Folgeseite angezeigt werden."
+
+msgid "manager.setup.journalAbbreviation"
+msgstr "Server-Abkürzung"
+
+msgid "manager.setup.labelName"
+msgstr "Seitenbenennung"
+
+msgid "manager.setup.lists"
+msgstr "Listen"
+
+msgid "manager.setup.look"
+msgstr "Gestaltung"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Grundlegende Schritte bei der redaktionellen Arbeit"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Einstellungen zur Zeitschriftenverwaltung"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Keine Grafikdatei hochgeladen."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Kein Style Sheet hochgeladen."
+
+msgid "manager.setup.note"
+msgstr "Anmerkung"
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.description"
+msgstr "Senden Sie eine Kopie der Bestätigungs-E-Mail an den Hauptkontakt dieses Preprint-Servers."
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.disabled.description"
+msgstr "Für diesen Preprint-Server wurde kein Hauptkontakt definiert. Sie können einen Hauptkontakt in den <a href=\"{$url}\">Preprint-Servereinstellungen</a> eingeben"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Auf der Homepage anzeigen"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Anzahl der Mitteilungen, die auf der Homepage angezeigt werden sollen. Lassen Sie dieses Feld leer, wenn keine angezeigt werden sollen."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Links"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Begrenzen Sie die Zahl der angezeigten Links auf Folgeseiten in einer Liste."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN Internet"
+
+msgid "manager.setup.policies"
+msgstr "Zur Zeitschrift"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN Druck"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Anweisungen für das Korrekturlektorat"
+
+msgid "manager.setup.publisher"
+msgstr "Verlag, Organisation"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Verlinkung von Literaturverweisen"
+
+msgid "manager.setup.resetPermissions"
+msgstr "Preprint-Berechtigungen zurücksetzen"
+
+msgid "manager.setup.resetPermissions.confirm"
+msgstr "Sind Sie sicher, dass Sie die Berechtigungsdaten für alle Preprints zurücksetzen möchten? Diese Aktion kann nicht rückgängig gemacht werden."
+
+msgid "manager.setup.resetPermissions.description"
+msgstr "Entfernen Sie die Urheberrechtserklärung und die Lizenzinformationen für jeden veröffentlichten Preprint und setzen Sie sie damit auf die aktuellen Standardeinstellungen des Servers zurück. Dadurch werden alle früheren Urheberrechts- und Lizenzinformationen, die den Preprints beigefügt sind, dauerhaft entfernt. In einigen Fällen ist es Ihnen möglicherweise rechtlich nicht gestattet, Arbeiten, die unter einer anderen Lizenz veröffentlicht wurden, erneut zu lizenzieren. Bitte gehen Sie bei der Verwendung dieses Tools vorsichtig vor und konsultieren Sie Rechtsexperten, wenn Sie sich nicht sicher sind, welche Rechte Sie an den auf Ihrem Server eingestellten Preprints haben."
+
+msgid "manager.setup.resetPermissions.success"
+msgstr "Die Preprint-Berechtigungen wurden erfolgreich zurückgesetzt."
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Benutzer/innen müssen registriert und angemeldet sein, um Open-Access-Inhalte aufrufen zu können."
+
+msgid "manager.setup.restrictSiteAccess"
+msgstr "Die Benutzer müssen registriert sein und sich anmelden, um die Server-Seite zu sehen."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Begutachtungsrichtlinien"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Automatische E-Mail-Erinnerungen"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Eingeschränkter Dateizugriff"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Erst wenn sie der Übernahme der Begutachtung zugestimmt haben, erhalten Gutachter/innen Zugriff auf die jeweilige Beitragsdatei."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Ein-Klick-Zugang für Gutachter/innen"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Sicheren Link in die Einladungs-E-Mail für Gutachter/innen einfügen."
+
+msgid "manager.setup.searchDescription.description"
+msgstr "Geben Sie eine kurze Beschreibung (50-300 Zeichen) des Servers an, die Suchmaschinen bei der Auflistung des Servers in den Suchergebnissen anzeigen können."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Für Suchmaschinen indizieren"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Helfen Sie Google und anderen Suchmaschinen Ihre Seite zu etndecken und anzuzeigen. Reichen Sie Ihre <a href=\"{$sitemapUrl}\" target=\"_blank\">sitemap</a> ein."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Rubriken und Rubrikredakteur/innen"
+
+msgid "manager.setup.selectCountry"
+msgstr "Wählen Sie das Land, in dem sich der Server befindet, oder das Land der Postanschrift des Servers oder des Herausgebers."
+
+msgid "manager.setup.serverAbbreviation"
+msgstr "Server-Abkürzung"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Links auf die Fahne immer anzeigen und beschränkten Zugang kennzeichnen."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Seitenzugriff"
+
+msgid "manager.setup.siteAccess.viewContent"
+msgstr "Preprint-Inhalt anzeigen"
+
+msgid "manager.setup.sponsoringOrganization"
+msgstr "Sponsororganisation"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(z.B. Photosynthese; Schwarze Löcher; Vier-Farben-Theorem; Bayes' Theorie)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Schlagwörter"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Geben Sie als Hilfestellung für die Autor/innen Beispiele für Schlagwörter oder Themen an"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Richtlinien für die Beitragseinreichung"
+
+msgid "manager.setup.submissions.description"
+msgstr "Richtlinien für Autor/innen, Copyright und Indizierung (einschließlich Registrierung)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(z.B. historische Untersuchung; quasi-experimentell; Literaturanalyse; Umfrage/Interview)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Forschungsansatz, -methode oder -verfahren"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Beispiele für im Fachgebiet relevante Forschungsansätze, -methoden oder -verfahren angeben"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Titelgrafik"
+
+msgid "manager.setup.useStyleSheet"
+msgstr "Server-Formatvorlage"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Titeltext"
+
+msgid "manager.setup.userRegistration"
+msgstr "Registrierung von Benutzer/innen"
+
+msgid "manager.setup.workflow.forTheEditorsHelp.description"
+msgstr "Die folgenden Informationen wird Autor/innenen während des Schritts \"Für Leser/innen\" angezeigt, wenn sie aufgefordert werden, Metadaten wie Schlagwörter, Lizenzinformationen und andere Details anzugeben, um die Auffindbarkeit und die Moderation zu unterstützen."
+
+msgid "navigation.infoForAuthors"
+msgstr "Für Autor/innen"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Informationen für Autor/innen"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Für Bibliothekar/innen"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Informationen für Bibliothekar/innen"
+
+msgid "navigation.skip.about"
+msgstr "Weiter zu Über den Server"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Warte auf Freigabe."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Nutzen Sie die Schaltfläche Zuweisen in der Beteiligten-Liste, um eine/n "
+"Nutzer/in zum Erzeugen von Fahnen einzutragen."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Fahnen werden erwartet."
+
+msgid "notification.type.editing"
+msgstr "Redaktionelle Ereignisse"
+
+msgid "notification.type.editorAssignmentTask"
+msgstr "Ein neuer Preprint wurde eingereicht, dem ein/e Moderator/in zugewiesen werden muss."
+
+msgid "notification.type.public"
+msgstr "Öffentliche Ankündigungen"
+
+msgid "notification.type.reviewing"
+msgstr "Begutachtungsereignisse"
+
+msgid "notification.type.site"
+msgstr "Site-Ereignisse"
+
+msgid "notification.type.submissionSubmitted"
+msgstr "Ein neuer Preprint, \"{$title}\", wurde eingereicht."
+
+msgid "notification.type.submissions"
+msgstr "Einreichungsereignisse"
+
+msgid "notification.type.userComment"
+msgstr "Ein/e Leser/in hat \"{$title}\" kommentiert."
+
+msgid "preprint.entry"
+msgstr "Preprint-Eintrag"
+
+msgid "publication.copyrightYearBasis.issueDescription"
+msgstr "Das Jahr des Urheberrechts wird bei der Veröffentlichung automatisch eingestellt."
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr "Das Jahr des Urheberrechts wird automatisch auf der Basis des Veröffentlichungsdatums festgelegt."
+
+msgid "publication.datePublished"
+msgstr "Datum der Veröffentlichung"
+
+msgid "publication.editDisabled"
+msgstr "Diese Version wurde bereits veröffentlicht und kann nicht mehr bearbeitet werden."
+
+msgid "publication.editorEditWarning"
+msgstr "Achtung: Diese Version wurde veröffentlicht. Die Bearbeitung kann Auswirkungen auf den veröffentlichten Inhalt haben."
+
+msgid "publication.event.published"
+msgstr "Die Einreichung wurde veröffentlicht."
+
+msgid "publication.event.scheduled"
+msgstr "Die Einreichung war zur Veröffentlichung geplant."
+
+msgid "publication.event.unpublished"
+msgstr "Die Einreichung wurde unveröffentlicht."
+
+msgid "publication.event.versionPublished"
+msgstr "Eine neue Version wurde veröffentlicht."
+
+msgid "publication.event.versionScheduled"
+msgstr "Die Veröffentlichung einer neuen Version war geplant."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Diese Version wurde unveröffentlicht und ist nicht mehr öffentlich zugänglich."
+
+msgid "publication.galley.downloads"
+msgstr "Downloads: {$downloads}"
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inaktiv)"
+
+msgid "publication.invalidSubmission"
+msgstr "Die Einreichung von diesem Preprint konnte nicht gefunden werden."
+
+msgid "publication.publicationDate"
+msgstr "Publikationsdatum"
+
+msgid "publication.publish"
+msgstr "Posten"
+
+msgid "publication.publish.confirmation"
+msgstr "Alle Anforderungen sind erfüllt. Sind Sie sicher, dass Sie dies veröffentlichen wollen?"
+
+msgid "publication.publish.requirements"
+msgstr "Die folgenden Voraussetzungen müssen erfüllt sein, damit die Stelle ausgeschrieben werden kann."
+
+msgid "publication.publishedIn"
+msgstr "Veröffentlicht in <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.relation.description"
+msgstr "Bitte geben Sie an, ob dieser Preprint bereits an anderer Stelle veröffentlicht oder zur Veröffentlichung eingereicht wurde."
+
+msgid "publication.relation.label"
+msgstr "Status der Verbindungen"
+
+msgid "publication.relation.none"
+msgstr "Dieser Preprint wurde nicht an anderer Stelle veröffentlicht."
+
+msgid "publication.relation.published"
+msgstr "Der Preprint wurde an einer anderen Stelle veröffentlicht."
+
+msgid "publication.relation.vorDoi"
+msgstr "DOI des veröffentlichten Preprints"
+
+msgid "publication.required.declined"
+msgstr "Ein abgelehnter Beitrag kann nicht veröffentlicht werden."
+
+msgid "publication.scheduledIn"
+msgstr "Vorgesehen zur Veröffentlichung in <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.status.published"
+msgstr "Veröffentlicht"
+
+msgid "publication.status.unscheduled"
+msgstr "Unveröffentlicht"
+
+msgid "publication.unpublish"
+msgstr "unveröffentlichen"
+
+msgid "publication.unpublish.confirm"
+msgstr "Sind Sie sicher, dass Sie nicht möchten, dass dies veröffentlicht wird?"
+
+msgid "publication.unschedule.confirm"
+msgstr "Sind Sie sicher, dass Sie nicht möchten, dass dieser Beitrag veröffentlicht wird?"
+
+msgid "publication.version.details"
+msgstr "Details für Version {$version}"
+
+msgid "reviewer.article.recommendation"
+msgstr "Empfehlung"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Begutachtungsschritte"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Wählen Sie eine Empfehlung aus und reichen Sie Ihr Gutachten ein, um den Begutachtungsprozess abzuschließen. Sie müssen das Gutachten direkt eingeben oder eine Datei hochladen, bevor Sie eine Empfehlung auswählen können."
+
+msgid "search.authorDetails"
+msgstr "Nähere Angaben zu den Autor/innen"
+
+msgid "search.cli.rebuildIndex.indexing"
+msgstr "Indizierung von \"{$serverName}\""
+
+msgid "search.results.orderBy"
+msgstr "Ergebnisse sortieren nach"
+
+msgid "search.results.orderBy.author"
+msgstr "Autor/in"
+
+msgid "search.results.orderBy.date"
+msgstr "Datum veröffentlicht"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Beliebtheit (gesamte Zeit)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Beliebtheit (letzter Monat)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relevanz"
+
+msgid "search.results.orderDir.asc"
+msgstr "Aufsteigend"
+
+msgid "search.results.orderDir.desc"
+msgstr "Absteigend"
+
+msgid "search.searchFor"
+msgstr "Suche nach Preprints für"
+
+msgid "section.abbreviation"
+msgstr "Abkürzung"
+
+msgid "section.any"
+msgstr "Alle Rubriken"
+
+msgid "section.description"
+msgstr "Abschnittsarchiv Beschreibung"
+
+msgid "section.pathDescription"
+msgstr ""
+"Abschnitt URL-Pfad. Verwenden Sie Bindestriche (-) anstelle von Leerzeichen."
+
+msgid "section.emptySection"
+msgstr "In diesem Abschnitt ist noch nichts veröffentlicht worden."
+
+msgid "section.section"
+msgstr "Rubrik"
+
+msgid "section.title"
+msgstr "Abschnittstitel"
+
+msgid "site.noJournals"
+msgstr "Es sind keine Server verfügbar."
+
+msgid "site.upgradeAvailable.admin"
+msgstr "Eine neue Version von OPS ist verfügbar! Sie benutzen momentan OPS {$currentVersion}. Die aktuelleste Version ist OPS {$latestVersion}. Bitte gehen Sie zu <a href=\"https://pkp.sfu.ca/ops/ops_download/\" target=\"_new\">dieser Seite</a>, um die aktuelle Version herunterzuladen und um Informationen zum Upgrade einzusehen."
+
+msgid "site.upgradeAvailable.manager"
+msgstr "Eine neue Version von OPS ist verfügbar! Sie benutzen momentan OPS {$currentVersion}. Die aktuellste Version ist OPS {$latestVersion}. Bitte benachrichtigen Sie Ihre/n Website-Administrator/in ({$siteAdminName}, <a href=\"mailto:{$siteAdminEmail}\">{$siteAdminEmail}</a>), um sie/ihn über dieses neue Release zu informieren. Mehr Informationen können <a href=\"https://pkp.sfu.ca/ops/ops_download/\" target=\"_new\">hier</a> gefunden werden."
+
+msgid "stats.context.downloadReport.description"
+msgstr "Laden Sie eine CSV/Excel-Datei mit Nutzungsstatistiken für diesen Server herunter, die den folgenden Parametern entsprechen."
+
+msgid "stats.context.downloadReport.downloadContext"
+msgstr "Server herunterladen"
+
+msgid "stats.context.downloadReport.downloadContext.description"
+msgstr "Anzahl der Anzeigen der Server-Indexseite."
+
+msgid "stats.context.tooltip.label"
+msgstr "Über Serverstatistiken"
+
+msgid "stats.context.tooltip.text"
+msgstr "Anzahl der Besucher/innen der Indexseite des Servers."
+
+msgid "stats.contextStats"
+msgstr "Server Statistiken"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Veröffentlichte Einreichungen"
+
+msgid "stats.publicationStats"
+msgstr "Preprint-Statistiken"
+
+msgid "stats.publications.abstracts"
+msgstr "Zusammenfassungen"
+
+msgid "stats.publications.countOfTotal"
+msgstr "{$count} von {$total} Preprints"
+
+msgid "stats.publications.details"
+msgstr "Preprint-Details"
+
+msgid "stats.publications.downloadReport.description"
+msgstr "Laden Sie eine CSV/Excel-Datei mit Nutzungsstatistiken für Preprints herunter, die den folgenden Parametern entsprechen."
+
+msgid "stats.publications.downloadReport.downloadSubmissions"
+msgstr "Preprints herunterladen"
+
+msgid "stats.publications.downloadReport.downloadSubmissions.description"
+msgstr "Anzahl der Abstract-Besuche und Datei-Downloads für jeden Preprint."
+
+msgid "stats.publications.none"
+msgstr "Es wurden keine Preprints gefunden, deren Nutzungsstatistiken diesen Parametern entsprechen."
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Anzahl der Abstract-Aufrufe nach Datum"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Anzahl der Dateiansichten nach Datum"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Für Autor/in und Redakteur/in"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Nur für Redakteur/in"
+
+msgid "submission.complete"
+msgstr "Freigegeben"
+
+msgid "submission.copyediting"
+msgstr "Lektorat"
+
+msgid "submission.copyright.description"
+msgstr "Bitte lesen und verstehen Sie die Copyright-Bestimmungen für Einreichungen an diesen Preprint-Server."
+
+msgid "submission.copyrightHolder.description"
+msgstr "Das Urheberrecht wird automatisch {$copyright} zugewiesen, wenn dies veröffentlicht wird."
+
+msgid "submission.copyrightOther.description"
+msgstr "Das Urheberrecht für die eingereichten Beiträge ist an die folgende Organisation zu übertragen."
+
+msgid "submission.dashboard.view.published"
+msgstr "Veröffentlicht"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "Zur Veröffentlichung vorgesehen"
+
+msgid "submission.dates"
+msgstr "Eingereicht {$submitted} - Veröffentlicht {$published}"
+
+msgid "submission.forTheEditors"
+msgstr "Für Leser/innen"
+
+msgid "submission.incomplete"
+msgstr "Warte auf Freigabe"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "URL des extern bereitgestellten Inhalts"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Diese Fahne wird an einem externen Ort bereitgestellt werden."
+
+msgid "submission.license.description"
+msgstr "Die Lizenz wird automatisch auf <a href='{$licenseUrl}' target='_blank'>{$licenseName}</a> gesetzt, wenn dies veröffentlicht wird."
+
+msgid "submission.licenseUrl.missing"
+msgstr "Keine Lizenz ausgewählt."
+
+msgid "submission.metadataDescription"
+msgstr "Diese Spezifikationen basieren auf dem Dublin-Core-Metadatensatz, einem internationalen Standard zur Beschreibung von Inhalten."
+
+msgid "submission.numberOfVersions"
+msgstr "Versionen: {$numberOfVersions}"
+
+msgid "submission.pageProofs"
+msgstr "Korrekturlesen"
+
+msgid "submission.publication"
+msgstr "Preprint"
+
+msgid "submission.publications"
+msgstr "Preprints"
+
+msgid "submission.queries.production"
+msgstr "Diskussion zur Produktion"
+
+msgid "submission.round"
+msgstr "Durchgang {$round}"
+
+msgid "submission.search"
+msgstr "Preprint-Suche"
+
+msgid "submission.sectionNotFound"
+msgstr "Die Rubrik für diese Einreichung konnte nicht gefunden werden."
+
+msgid "submission.sectionOptions"
+msgstr "Abschnitt Optionen"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Nur die Reaktion kann Beiträge in dieser Rubrik einreichen."
+
+msgid "submission.stage.published"
+msgstr "Veröffentlicht"
+
+msgid "submission.status.published"
+msgstr "Veröffentlicht"
+
+msgid "submission.status.scheduled"
+msgstr "Eingeplant"
+
+msgid "submission.submit.complete.canPost"
+msgstr ""
+"Vielen Dank für die Einreichung Ihres Preprints. Sie können jetzt<a href=\""
+"{$workflowUrl}\">Ihren Preprint veröffentlichen</a>."
+
+msgid "submission.submit.contributorRole"
+msgstr "Rolle der Beiträgerin/des Beiträgers"
+
+msgid "submission.submit.coverNote"
+msgstr "Kommentare für den Moderator"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Eine neue Einreichung beginnen in"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Neue Einreichung"
+
+msgid "submission.submit.noContext"
+msgstr "Der Einreichungsserver konnte nicht gefunden werden."
+
+msgid "submission.submit.privacyStatement"
+msgstr "Datenschutzerklärung"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Einreichungs-Checkliste"
+
+msgid "submission.submit.userGroup"
+msgstr "Einreichen in meiner Rolle als ..."
+
+msgid "submission.title"
+msgstr "Preprint-Titel"
+
+msgid "submission.upload.fileContents"
+msgstr "Preprint-Komponente"
+
+msgid "submission.upload.selectComponent"
+msgstr "Preprint-Komponente auswählen"
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Fügen Sie jegliche Informationen zu, die Ihrer Meinung nach wichtig für unsere Moderator/innen sind, bevor sie Ihren Preprint veröffentlichen."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "Sind Sie sicher, dass Sie <strong>{$title}</strong> bei <strong>{$context}</strong> einreichen wollen? Sobald Sie eingereicht haben, wird ein/e Moderator/in den Preprint prüfen, bevor er online veröffentlicht wird."
+
+msgid "submission.wizard.confirmSubmit.canPublish"
+msgstr ""
+"Sind Sie sicher, dass Sie <strong>{$title}</strong> bei <strong>{$context}</"
+"strong> einreichen wollen? Sobald Sie eingereicht haben, können Sie Ihre "
+"Einreichung überprüfen und online veröffentlichen."
+
+msgid "submission.wizard.sectionClosed.message"
+msgstr "{$contextName} akzeptiert keine Einreichungen für die Sektion {$section}. Wenn Sie Hilfe bei der Wiederherstellung Ihrer Einreichung benötigen, bitte kontaktieren Sie <a href='mailto:{$email}'>{$name}</a>."
+
+msgid "submissions.published"
+msgstr "Veröffentlicht"
+
+msgid "submissions.queuedReview"
+msgstr "In Begutachtung"
+
+msgid "user.authorization.noContext"
+msgstr "Kein Server im Kontext!"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Die angefragte Fahne konnte nicht gefunden werden."
+
+msgid "user.noRoles.selectUsersWithoutRoles"
+msgstr "Benutzer ohne Rollen auf diesem Server einbeziehen."
+
+msgid "user.profile.form.hideOtherContexts"
+msgstr "Andere Server ausblenden"
+
+msgid "user.profile.form.showOtherContexts"
+msgstr "Auf anderen Servern registrieren"
+
+msgid "user.profile.profileImage"
+msgstr "Profilbild"
+
+msgid "user.register.contextsPrompt"
+msgstr "Bei welchen Servern auf dieser Website möchten Sie sich anmelden?"
+
+msgid "user.register.form.missingContextConsent"
+msgstr "Sie müssen die Datenschutzerklärung für jeden Server zustimmen, bei dem Sie sich registrieren."
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Sie müssen der Datenschutzerklärung dieser Website zustimmen."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Das eingetragene Passwort ist zu kurz."
+
+msgid "user.register.form.privacyConsentThisContext"
+msgstr "Ja, ich bin damit einverstanden, dass meine Daten gemäß der <a href=\"{$privacyUrl}\" target=\"_blank\">Datenschutzerklärung</a> dieses Servers erfasst und gespeichert werden."
+
+msgid "user.register.noContextReviewerInterests"
+msgstr "Wenn Sie ein Rezensent sein möchten, geben Sie bitte Ihre Themeninteressen an."
+
+msgid "user.register.otherContextRoles"
+msgstr "Die folgenden Rollen beantragen."
+
+msgid "user.register.privacyStatement"
+msgstr "Schutz personenbezogener Daten"
+
+msgid "user.register.registrationDisabled"
+msgstr "Dieser Server nimmt derzeit keine Benutzerregistrierungen an."
+
+msgid "user.register.reviewerInterests"
+msgstr "Bitte geben Sie Begutachtungsinteressen an (Wissenschaftsbereiche und Forschungsmethoden):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Ja, die {$userGroup}-Rolle beantragen."
+
+msgid "user.role.manager"
+msgstr "Manager"
+
+msgid "user.role.subEditor"
+msgstr "Moderator/in"
+
+msgid "user.role.subEditors"
+msgstr "Moderatoren"
+
+msgid "userAccess.search"
+msgstr ""
+"Geben Sie einen Benutzer/innennamen, Rolle (z.B. Autor/in) oder Affiliation "
+"ein"
+
+msgid "section.default.title"
+msgstr "Preprints"
+
+msgid "section.default.abbrev"
+msgstr "PRE"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Ersteinreichung abgeschlossen."
+
+#, fuzzy
+msgid "emails.postedAck.body"
+msgstr ""
+"{$recipientName}:<br />\n"
+"<br />\n"
+"Ihr Preprint, &quot;{$submissionTitle}&quot; wurde auf {$contextName} online "
+"gestellt.<br />\n"
+"<br />\n"
+"Preprint URL: <a href=\"{$submissionUrl}\">{$submissionUrl}</a><br />\n"
+"<br />\n"
+"Wenn Sie Fragen haben, kontaktieren Sie mich bitte.<br />\n"
+"<br />\n"
+"{$contextSignature}"
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>Guten Tag {$recipientName},</p><p>Der folgende Beitrag wurde eingereicht und es ist kein/e Redakteur/in zugewiesen.</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$authors}</p><p><b>Abstract</b></p>{$submissionAbstract}<p>Bitte weisen Sie eine/n Redakteur/in zu, der/die für die Einreichung verantwortlich sein wird, indem Sie auf den Titel oben klicken, und dann eine/n Redakteur/in unter der Rubrik Beteiligte zuweisen.</p><hr><p>Dies ist eine automatische E-Mail von <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "Einer neuen Einreichung muss ein Redakteur/eine Redakteurin zugewiesen werden: \"{$submissionTitle}\""
+
+msgid "mailable.authorPublicationPublished.name"
+msgstr "Preprint veröffentlicht"
+
+msgid "mailable.authorPublicationPublished.subject"
+msgstr "Preprint veröffentlicht"
+
+#, fuzzy
+msgid "manager.setup.authorScreening"
+msgstr "Autorenscreening-Plugins"
+
+msgid "section.sections"
+msgstr "Rubriken der Zeitschrift"
+
+msgid "api.dois.400.noRegistrationAgencyConfigured"
+msgstr ""
+"Für diesen Server wurde noch keine DOI-Registrierungsagentur eingetragen."
+
+msgid "site.journalView"
+msgstr "Server anzeigen"
+
+msgid "about.aboutOJSJournal"
+msgstr ""
+"Dieser Server verwendet Open Preprint Systems {$ojsVersion}, eine Open-"
+"Source-Software zur Verwaltung von Preprint-Servern, die vom Public "
+"Knowledge Project unter der GNU General Public License entwickelt, "
+"unterstützt und frei verteilt wird. Besuchen Sie die Website von PKP, um <a "
+"href=\"http://pkp.sfu.ca/\">mehr über die Software zu erfahren</a>. Wenden "
+"Sie sich bitte <a href=\"{$contactUrl}\">direkt an den Server</a>, wenn Sie "
+"Fragen zum Server und zur Einreichung von Preprints haben."
+
+msgid "about.aboutOJSSite"
+msgstr ""
+"Diese Seite verwendet Open Preprint Systems {$ojsVersion}, eine Open-Source-"
+"Software zur Verwaltung von Preprint-Servern, die vom Public Knowledge "
+"Project unter der GNU General Public License entwickelt, unterstützt und "
+"frei verteilt wird. Besuchen Sie die Website des PKP, um <a href=\"http://"
+"pkp.sfu.ca/\">mehr über die Software zu erfahren</a>. Bei Fragen zu den "
+"Servern und zur Einreichung von Preprints wenden Sie sich bitte direkt an "
+"die Website."

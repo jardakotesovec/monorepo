@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "invitation.role.dateStart"
+msgstr "تاریخ شروع"
+
+msgid "userInvitation.roleTable.role"
+msgstr "نقش"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "تاریخ شروع"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "تاریخ انقضا"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "ذخیره و ادامه"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "ذخیره و ادامه"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "ذخیره و ادامه"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "اطلاعات کاربر"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "بازگشت"

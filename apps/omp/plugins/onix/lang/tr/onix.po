@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.onix30.displayName"
+msgstr "ONIX 3.0 Risale Dışa Aktarma Eklentisi"
+
+msgid "plugins.importexport.onix30.description"
+msgstr "Risale üst verilerini ONIX 3.0 biçiminde dışa aktarın"
+
+msgid "plugins.importexport.onix30.pressMissingFields"
+msgstr ""
+"Bu yayınevinde bazı gerekli bilgiler eksik. Lütfen <a href="
+"\"{$url}\">Yayınevi Ayarları'na</a> gidin ve eksik ayrıntıları doldurun."
+
+msgid "plugins.importexport.onix30.exportSubmissions"
+msgstr "Başvuruları Gönder"

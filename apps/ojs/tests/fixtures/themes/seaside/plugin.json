@@ -1,0 +1,11 @@
+{
+    "name": "seaside",
+    "apps": ["ojs"],
+    "title": "Seaside",
+    "version": "1.2.0",
+    "namespace": "Seaside\\",
+    "provider": "SeasideTheme",
+    "parent": "eidos",
+    "siteScripts": ["dist/site.js"],
+    "siteStyles": ["dist/site.css"]
+}

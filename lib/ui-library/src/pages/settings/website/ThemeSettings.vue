@@ -20,6 +20,6 @@ import Spinner from '@/components/Spinner/Spinner.vue';
 import PluginSettings from '@/managers/PluginManager/PluginSettings.vue';
 import {useThemeSettingsStore} from './themeSettingsStore.js';
 
-/** How the website of the journal, or of the site, looks: the theme, and the options of the one in use. */
+/** How the website of the context, or of the site, looks: the theme, and the options of the one in use. */
 const themeSettingsStore = useThemeSettingsStore();
 </script>

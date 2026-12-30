@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: es_MX\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Se requiere un título."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Se requiere una ruta."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"La ruta sólo puede contener caracteres alfanuméricos, guiones y guiones "
+"bajos, y debe empezar y terminar con un carácter alfanumérico."

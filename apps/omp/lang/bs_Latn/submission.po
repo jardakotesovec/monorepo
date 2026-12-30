@@ -1,0 +1,154 @@
+msgid ""
+msgstr ""
+"Language: bs_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.copyedit"
+msgstr "Lektura"
+
+msgid "submission.round"
+msgstr "Krug {$round}"
+
+msgid "submissions.queuedReview"
+msgstr "U recenziji"
+
+msgid "submission.metadata"
+msgstr "Metapodaci"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Započnite novu predaju u"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Nova predaja"
+
+msgid "submission.submit.upload"
+msgstr "Prilaganje datoteke"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Izjava o privatnosti"
+
+msgid "submission.submit.contributorRole"
+msgstr "Uloga saradnika"
+
+msgid "submission.submit.submissionFile"
+msgstr "Datoteka s prilogom"
+
+msgid "submission.submit.metadata"
+msgstr "Metapodaci"
+
+msgid "submission.submit.confirmation"
+msgstr "Potvrda"
+
+msgid "submission.submit.nextSteps"
+msgstr "Sljedeći koraci"
+
+msgid "submission.submit.generalInformation"
+msgstr "Opće informacije"
+
+msgid "submission.submit.userGroup"
+msgstr "Pošalji u mojoj ulozi kao..."
+
+msgid "submission.complete"
+msgstr "Odobreno"
+
+msgid "submission.incomplete"
+msgstr "Čeka odobrenje"
+
+msgid "publication.required.issue"
+msgstr ""
+"Objava mora biti dodijeljena izdanju prije nego što može biti objavljena."
+
+msgid "publication.publishedIn"
+msgstr "Objavljeno u <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Zakazano za objavljivanje u <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "submission.publication"
+msgstr "Objava"
+
+msgid "publication.status.published"
+msgstr "Objavljeno"
+
+msgid "submission.status.scheduled"
+msgstr "Zakazano"
+
+msgid "publication.status.unscheduled"
+msgstr "Nije zakazano"
+
+msgid "submission.publications"
+msgstr "Objave"
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr ""
+"Godina autorskih prava bit će postavljena automatski na osnovu datuma "
+"objavljivanja."
+
+msgid "publication.datePublished"
+msgstr "Datum objavljivanja"
+
+msgid "publication.editDisabled"
+msgstr "Ova verzija je objavljena i ne može se uređivati."
+
+msgid "publication.event.published"
+msgstr "Predaja je objavljena."
+
+msgid "publication.event.scheduled"
+msgstr "Predaja je zakazana za objavljivanje."
+
+msgid "publication.event.unpublished"
+msgstr "Predaja nije objavljena."
+
+msgid "publication.event.versionPublished"
+msgstr "Nova verzija je objavljena."
+
+msgid "publication.event.versionScheduled"
+msgstr "Nova verzija je zakazana za objavljivanje."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Verzija je uklonjena iz publikacije."
+
+msgid "publication.invalidSubmission"
+msgstr "Predaja rada za ovu publikaciju nije pronađena."
+
+msgid "publication.publish"
+msgstr "Objavi"
+
+msgid "publication.publish.requirements"
+msgstr "Da bi se ovo moglo objaviti, moraju se ispuniti sljedeći zahtjevi."
+
+msgid "publication.required.declined"
+msgstr "Odbijena predaja rada ne može se objaviti."
+
+msgid "submission.license.description"
+msgstr ""
+"Licenca će biti automatski postavljena na <a href='{$licenseUrl}' "
+"target='_blank'>{$licenseName}</a> kada se ovo objavi."
+
+msgid "submission.copyrightHolder.description"
+msgstr ""
+"Autorska prava će se automatski dodijeliti {$copyright} kada se ovo objavi."
+
+msgid "submission.copyrightOther.description"
+msgstr "Dodijelite autorska prava za objavljene predaje rada sljedećoj strani."
+
+msgid "publication.unpublish"
+msgstr "Ne objavljuj"
+
+msgid "publication.unpublish.confirm"
+msgstr "Jeste li sigurni da ne želite da ovo bude objavljeno?"
+
+msgid "publication.unschedule.confirm"
+msgstr "Jeste li sigurni da ne želite da ovo bude zakazano za objavljivanje?"
+
+msgid "publication.version.details"
+msgstr "Detalji o publikaciji za verziju {$version}"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "Rasprave o produkciji"
+
+msgid "reviewer.submission.abstract"
+msgstr "Opis"

@@ -41,7 +41,7 @@ import {useSessionStore} from '@/stores/sessionStore';
 const props = defineProps({item: {type: Object, required: true}});
 
 const {t, localize} = useLocalize();
-const features = computed(() => useSessionStore().journal.features);
+const features = computed(() => useSessionStore().context.features);
 const affiliations = computed(() =>
 	props.item.affiliations
 		.map(({displayName}) => displayName)

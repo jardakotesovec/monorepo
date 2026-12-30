@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Vælg de objekter, som skal have tildelt en URN."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Vælg de publiceringsobjekter, der skal have tildelt Uniform Resource Names "
+"(URN):"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "URN-præfiks"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"URN-præfikset er den del af URN'en, der aldrig ændres (e.g. \"urn:nbn:"
+"de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "URN-suffiks"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Anvend stadardmønstre."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Indsæt et individuelt URN-suffiks for hvert publiceret element. Du finder et "
+"ekstra URN-indtastningsfelt på hvert elements metadata-side."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Kontrolnummer"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Kontrolnummeret beregnes automatisk og tilføjes i slutningen som det sidste "
+"ciffer i en URN."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "Resolver-URL"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(f.eks. https://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Omfordel URN'er"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Hvis du ændrer din URN-konfiguration, vil de URN'er, der allerede er blevet "
+"tildelt, ikke blive påvirket. Når URN-konfigurationen er gemt, skal du bruge "
+"denne knap til at slette alle eksisterende URN'er, så de nye indstillinger "
+"træder i kraft med eksisterende objekter."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Er du sikker på, at du vil slette alle eksisterende URN'er?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "URN'en kan ikke tildeles, da det brugerdefinerede suffiks mangler."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Tilføj tjeknummer"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "URN skal begynde med {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "URN-præfiksets skal være i overensstemmese med følgende formular \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;."

@@ -1,0 +1,443 @@
+msgid ""
+msgstr ""
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "Ziurtatu baliozko ebaluazio-inprimaki bat aukeratu duzula."
+
+msgid "manager.series.open"
+msgstr "Bidalketa irekiak"
+
+msgid "manager.series.readingTools"
+msgstr "Irakurtzeko tresnak"
+
+msgid "manager.series.submissionReview"
+msgstr "Ez zaie egingo adituen ebaluaziorik"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "Ez zaie eskatuko laburpenik"
+
+msgid "manager.settings"
+msgstr "Ezarpenak"
+
+msgid "manager.users.currentRoles"
+msgstr "Egungo rolak"
+
+msgid "manager.people.allUsers"
+msgstr "Inskribatutako erabiltzaile guztiak"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Inskribatu lehendik dagoen erabiltzaile bat"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"Hautatu erabiltzaile bat lehengo erabiltzailearen egiletasuna, edizio-"
+"esleipenak, etab. egozteko."
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"Erabiltzailea desgaitu? Horrek erabiltzaileari eragotziko dio aurrerantzean "
+"sisteman sartzea.\n"
+"\n"
+"Aukeran, kontua zergatik desgaitu diozun azal diezaiokezu erabiltzaileari."
+
+msgid "manager.system.archiving"
+msgstr "Artxibatzea"
+
+msgid "manager.system.reviewForms"
+msgstr "Ebaluazio-inprimakiak"
+
+msgid "manager.system.readingTools"
+msgstr "Irakurtzeko tresnak"
+
+msgid "manager.system.payments"
+msgstr "Ordainketak"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Edukia"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Gehitu zerrendako puntua"
+
+msgid "manager.setup.addItem"
+msgstr "Gehitu puntua"
+
+msgid "manager.setup.addNavItem"
+msgstr "Gehitu elementua"
+
+msgid "manager.setup.addSponsor"
+msgstr "Gehitu Erakunde babeslea"
+
+msgid "manager.setup.announcements"
+msgstr "Iragarkiak"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "Zuzenketak egiteko jarraibideak"
+
+msgid "manager.setup.coverage"
+msgstr "Estaldura"
+
+msgid "manager.setup.details"
+msgstr "Xehetasunak"
+
+msgid "manager.setup.discipline"
+msgstr "Diziplina eta azpidiziplina akademikoak"
+
+msgid "manager.setup.disciplineExamples"
+msgstr ""
+"(Adib., Historia; Hezkuntza; Soziologia; Psikologia; Kultura-gaiak; "
+"Zuzenbidea)"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "Edizio-fasera iritsitakoan"
+
+msgid "manager.setup.editorDecision"
+msgstr "Editorearen erabakia"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Erreboteko helbidea"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr ""
+"Mezu bat bidali ezinda geratzen den bakoitzean, errore-mezu bat iritsiko da "
+"helbide honetara."
+
+msgid "manager.setup.emails"
+msgstr "Helbide elektronikoen identifikazioa"
+
+msgid "manager.setup.emailSignature"
+msgstr "Sinadura"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Gaitu oharrak"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Erakutsi hasiera-orria"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"Zenbat iragarki bistaratu hasierako orrian. Utzi hutsik bat ere ez "
+"bistaratzeko."
+
+msgid "manager.setup.focusScope"
+msgstr "Helburua eta esparrua"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Egileek beren lana indexatzen lagundu dezaten"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Kontaktu nagusiaren helbide elektronikoa eman behar da."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Kontaktu nagusiaren izena eman behar da."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Bidalketa bakoitzeko ebaluatzaile kopurua zehaztu behar da."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Laguntza teknikoko kontaktuaren helbide elektronikoa eman behar da."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Laguntza teknikoko kontaktuaren izena eman behar da."
+
+msgid "manager.setup.generalInformation"
+msgstr "Informazio orokorra"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "1. urratsa. Xehetasunak"
+
+msgid "manager.setup.guidelines"
+msgstr "Gidalerroak"
+
+msgid "manager.setup.information"
+msgstr "Informazioa"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Egileentzat"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Liburuzainentzat"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Irakurleentzat"
+
+msgid "manager.setup.institution"
+msgstr "Erakundea"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Orrialdeko elementuak"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"Mugatu zerrenda batean agertzeko elementu-kopurua (adibidez, bidalketak, "
+"erabiltzaileak edo edizio-esleipenak) ondorengo elementuak beste orri batean "
+"erakutsi aurretik."
+
+msgid "manager.setup.layoutAndGalleys"
+msgstr "Maketatzaileak"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "Maketatzeko jarraibideak"
+
+msgid "manager.setup.lists"
+msgstr "Zerrendak"
+
+msgid "manager.setup.settings"
+msgstr "Ezarpenak"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"Sarbidea eta segurtasuna, programazioa, anuntzioak, zuzenketa, maketazioa "
+"eta proba-zuzenketa."
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Oinarrizko urrats editorialen kudeaketa"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Kudeaketa eta argitalpena konfiguratzea"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Ez da irudi-fitxategirik kargatu."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Ez da estilo-orririk kargatu."
+
+msgid "manager.setup.note"
+msgstr "Oharra"
+
+msgid "manager.setup.numPageLinks"
+msgstr "Orrialdeetarako estekak"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr ""
+"Mugatu zerrenda bateko hurrengo orrialdeetara bistaratuko diren esteka-"
+"kopurua."
+
+msgid "manager.setup.onlineIssn"
+msgstr "Lineako ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Politikak"
+
+msgid "manager.setup.policies.description"
+msgstr ""
+"Orientazioa, adituen ebaluazioa, atalak, pribatutasuna, segurtasuna eta "
+"antzekoak."
+
+msgid "manager.setup.printIssn"
+msgstr "Inprimatzeko ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Probak zuzentzeko instrukzioak"
+
+msgid "manager.setup.publisher"
+msgstr "Argitaratzailea"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Erreferentziarako esteka"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr ""
+"Sarrera libreko edukia ikusteko, erabiltzaileak erregistratuta egon behar du "
+"eta saioa hasi."
+
+msgid "manager.setup.reviewOptions"
+msgstr "Ebaluazio-aukerak"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr ""
+"Mezu elektroniko automatikoak (OJSren mezu elektroniko lehenetsietan daude) "
+"bi puntutan bidal dakizkieke oroigarri gisa ebaluatzaileei (hala ere, "
+"editoreak nahi duenean bidal diezazkioke mezuak zuzenean ebaluatzaileari)"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"Editoreek bost puntuko kalitate-eskala baten arabera baloratuko dituzte "
+"ebaluatzaileak, ebaluazio bakoitzaren ondoren."
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Mugatu fitxategirako sarbidea"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "Ebaluatzaileen sarbidea"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Gaitu klik bakarreko ebaluatzaile-sarbidea"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr ""
+"Sartu esteka seguru bat ebaluatzaileei bidalitako gonbidapen elektronikoan."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "Ebaluatzaileen kalifikazioa"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "Ebaluatzaileentzako oroigarriak"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "Ebaluazio-politika"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Bilatzailearen indexatzea"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"Lagundu Google bezalako bilatzaileei zure gunea aurkitzen eta erakusten. "
+"Horretarako, zure <a href=\"{$sitemapUrl}\" target=\"_blank\">gunearen mapa</"
+"a> bidaltzera animatzen zaitugu."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Atalak eta Ataleko editoreak"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Beti erakutsi galerada-estekak eta adierazi sarbide murriztua."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Gunerako sarbidea"
+
+msgid "manager.setup.subjectExamples"
+msgstr ""
+"(Adib., Fotosintesia; Zulo beltzak; Lau koloretako maparen teorema; Bayes-en "
+"teorema)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Gako-hitzak"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Eman gako-hitzen edo gaien adibideak, egileentzako laguntza gisa"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Bidalketei buruzko gidalerroak"
+
+msgid "manager.setup.submissions.description"
+msgstr ""
+"Egileentzako gidalerroak, egile-eskubideak eta indexatzea (erregistratzea "
+"barne)."
+
+msgid "manager.setup.typeExamples"
+msgstr ""
+"(Adib., Ikerketa historikoa; Kuasi-esperimentala; Literatura-analisia; "
+"Inkesta/Galdeketa)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Mota (metodoa/hurbilketa)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Eman ikerketa mota, metodo eta hurbilketen adibideak"
+
+msgid "manager.setup.userRegistration"
+msgstr "Erabiltzaileen erregistratzea"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Testua"
+
+msgid "manager.setup.publicationFormat.code"
+msgstr "Formatua"
+
+msgid "manager.setup.reviewForms"
+msgstr "Ebaluazio-inprimakiak"
+
+msgid "manager.setup.currentRoles"
+msgstr "Egungo rolak"
+
+msgid "manager.setup.files"
+msgstr "Fitxategiak"
+
+msgid "grid.genres.title.short"
+msgstr "Osagaiak"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Fitxategiaren bistaratze guztiak dataren arabera"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Ordainketa-motaren izena"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Ordainketaren zenbatekoa"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Ordainketaren zenbatekoaren moneta, adibidez, USD"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.displayName"
+msgstr "DOIak"
+
+msgid "doi.manager.settings.explainDois"
+msgstr ""
+"Hautatu Objektu Digitalen Identifikatzaileak (DOI) esleituta izango dituzten "
+"argitalpen-objektuak:"
+
+msgid "doi.manager.settings.enableSubmissionFileDoi"
+msgstr "Fitxategiak"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Berriro esleitu DOIak"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Ziur zaude dauden DOI guztiak ezabatu nahi dituzula?"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.description"
+msgstr "DOIak {$prefix} aurrizkiarekin hasi behar du."
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Esleitu"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "Ezin da DOIa esleitu, atzizki pertsonalizatua falta delako."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "Ezin da DOIa esleitu, konpondu gabeko eredu bat duelako."
+
+msgid "doi.editor.canBeAssigned"
+msgstr ""
+"Ikusten duzuna DOIaren aurrebista bat da. Hautatu kontrol-laukia eta gorde "
+"formularioa DOIa esleitzeko."
+
+msgid "doi.editor.assigned"
+msgstr "DOIa {$pubObjectType} honi esleituta dago."
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr ""
+"Emandako DOI atzizkia argitaratutako beste elementu batean erabiltzen da "
+"dagoeneko. Mesedez, sartu DOI atzizki bakarra elementu bakoitzerako."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Garbitu"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Ziur zaude lehendik dagoen DOIa ezabatu nahi duzula?"
+
+msgid "doi.editor.assignDoi"
+msgstr "Esleitu {$pubId} DOIa {$pubObjectType} honi"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOIa ezin da esleitu, atzizki pertsonalizatua falta delako."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "Ezin da {$pubId} DOIa esleitu, konpondu gabeko eredu bat duelako."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOIa {$doiPrefix} balioarekin hasi behar da."
+
+msgid "doi.editor.preview.publication"
+msgstr "Argitalpen honen DOIa {$doi} izango da."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Argitalpen honi ez zaio DOIrik esleitu."
+
+msgid "doi.editor.preview.objects"
+msgstr "Elementua"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Galeradak osatuta"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Bertsio berria sortu da"

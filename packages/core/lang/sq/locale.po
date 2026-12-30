@@ -1,0 +1,76 @@
+# Rudin Dakli <rdakli@gmail.com>, 2023.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-02-22 04:18+0000\n"
+"Last-Translator: Rudin Dakli <rdakli@gmail.com>\n"
+"Language-Team: Albanian <http://translate.pkp.sfu.ca/projects/ojs/locale/sq/"
+">\n"
+"Language: sq\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.13.1\n"
+
+msgid "reader.purchasePrice"
+msgstr ""
+
+msgid "user.role.subscriptionManager"
+msgstr ""
+
+msgid "payment.paid"
+msgstr ""
+
+msgid "payment.unpaid"
+msgstr ""
+
+msgid "payment.waived"
+msgstr ""
+
+msgid "payment.waive"
+msgstr ""
+
+msgid "payment.type.publication"
+msgstr ""
+
+msgid "payment.requestPublicationFee"
+msgstr ""
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Plotëso fushat e kërkuara."
+
+msgid "notification.type.newAnnouncement"
+msgstr ""
+
+msgid "navigation.competingInterestGuidelines"
+msgstr ""
+
+msgid "submission.event.general.defaultEvent"
+msgstr ""
+
+msgid "reviewer.article.decision.accept"
+msgstr ""
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr ""
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr ""
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr ""
+
+msgid "reviewer.article.decision.decline"
+msgstr ""
+
+msgid "reviewer.article.decision.seeComments"
+msgstr ""
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+
+msgid "payment.payNow"
+msgstr ""
+
+msgid "payment.paymentReceived"
+msgstr ""

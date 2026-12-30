@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preprints xmlns="http://pkp.sfu.ca" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+  <preprint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="en" date_submitted="2023-04-18" status="5" submission_progress="" current_publication_id="1" stage="production">
+    <id type="internal" advice="ignore">1</id>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="1" created_at="2023-04-18" file_id="1" stage="proof" updated_at="2023-04-18" viewable="false" genre="Preprint Text" uploader="ccorino" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">The influence of lactation on the quantity and quality of cashmere production.pdf</name>
+      <file id="1" filesize="10" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMQ==</embed>
+      </file>
+    </submission_file>
+    <publication xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version_stage="AO" version_minor="0" version_major="1" id="1" status="5" primary_contact_id="1" url_path="" seq="0" access_status="0" date_published="2030-01-01" section_ref="PRE" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <id type="internal" advice="ignore">1</id>
+      <title locale="en">The influence of lactation on the quantity and quality of cashmere production</title>
+      <abstract locale="en">&lt;p&gt;The effects of pressed beet pulp silage (PBPS) replacing barley for 10% and 20% (DM basis) were studied on heavy pigs fed dairy whey-diluted diets.&lt;/p&gt;</abstract>
+      <keywords locale="en">
+        <keyword>
+          <name>pigs</name>
+        </keyword>
+        <keyword>
+          <name>food security</name>
+        </keyword>
+      </keywords>
+      <authors xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+        <author include_in_browse="true" seq="0" id="1" contributor_type="PERSON">
+          <givenname locale="en">Carlo</givenname>
+          <familyname locale="en">Corino</familyname>
+          <affiliation>
+            <name locale="en">University of Bologna</name>
+          </affiliation>
+          <country>IT</country>
+          <email>ccorino@mailinator.com</email>
+          <contributor_roles>
+            <contributor_role_id>1</contributor_role_id>
+          </contributor_roles>
+        </author>
+      </authors>
+      <preprint_galley xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="en" approved="false" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+        <id type="internal" advice="ignore">1</id>
+        <name locale="en">PDF</name>
+        <seq>0</seq>
+        <submission_file_ref id="1"/>
+      </preprint_galley>
+    </publication>
+  </preprint>
+  <preprint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="en" date_submitted="2023-04-18" status="3" submission_progress="" current_publication_id="2" stage="production">
+    <id type="internal" advice="ignore">2</id>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="2" created_at="2023-04-18" file_id="2" stage="proof" updated_at="2023-04-18" viewable="false" genre="Preprint Text" uploader="ckwantes" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence.pdf</name>
+      <file id="2" filesize="10" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMg==</embed>
+      </file>
+    </submission_file>
+    <publication xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version_stage="AO" version_minor="0" version_major="1" id="2" status="3" primary_contact_id="2" url_path="rich" seq="0" access_status="0" date_published="2026-02-10" section_ref="PRE" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <id type="internal" advice="ignore">2</id>
+      <id type="public" advice="update">preprint-2</id>
+      <id type="doi" advice="update">10.1234/pub.2</id>
+      <title locale="en">The Facets Of Job Satisfaction</title>
+      <title locale="fr_CA">Un titre en français</title>
+      <subtitle locale="en">A Nine-Nation Comparative Study Of Construct Equivalence</subtitle>
+      <abstract locale="en">&lt;p&gt;Archival data from an attitude survey of employees in a single multinational organization were used to examine the degree to which national culture affects the nature of job satisfaction.&lt;/p&gt;</abstract>
+      <dataAvailability locale="en">&lt;p&gt;On request.&lt;/p&gt;</dataAvailability>
+      <licenseUrl>https://creativecommons.org/licenses/by/4.0</licenseUrl>
+      <copyrightHolder locale="en">Public Knowledge Preprint Server</copyrightHolder>
+      <copyrightHolder locale="fr_CA">Serveur de prépublication de la connaissance du public</copyrightHolder>
+      <copyrightYear>2023</copyrightYear>
+      <keywords locale="en">
+        <keyword>
+          <name>employees</name>
+        </keyword>
+        <keyword>
+          <name>governance</name>
+        </keyword>
+        <keyword>
+          <name>survey</name>
+        </keyword>
+        <keyword>
+          <name>teams</name>
+        </keyword>
+        <keyword>
+          <name>multinational</name>
+        </keyword>
+      </keywords>
+      <keywords locale="fr_CA">
+        <keyword>
+          <name>gouvernance</name>
+        </keyword>
+      </keywords>
+      <authors xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+        <author include_in_browse="true" seq="0" id="2" contributor_type="PERSON">
+          <givenname locale="en">Catherine</givenname>
+          <familyname locale="en">Kwantes</familyname>
+          <affiliation>
+            <name locale="en">University of British Columbia</name>
+          </affiliation>
+          <affiliation>
+            <name locale="en">University of Windsor</name>
+          </affiliation>
+          <country>CA</country>
+          <email>ckwantes@mailinator.com</email>
+          <orcid>https://orcid.org/0000-0002-1825-0097</orcid>
+          <biography locale="en">&lt;p&gt;Teaches in Vancouver.&lt;/p&gt;</biography>
+          <contributor_roles>
+            <contributor_role_id>1</contributor_role_id>
+          </contributor_roles>
+        </author>
+        <author include_in_browse="true" seq="1" id="3" contributor_type="PERSON">
+          <givenname locale="en">Urho</givenname>
+          <familyname locale="en">Kekkonen</familyname>
+          <affiliation>
+            <name locale="en">Academy of Finland</name>
+          </affiliation>
+          <country>FI</country>
+          <email>ukk@mailinator.com</email>
+          <contributor_roles>
+            <contributor_role_id>1</contributor_role_id>
+          </contributor_roles>
+        </author>
+      </authors>
+      <preprint_galley xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="en" approved="false" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+        <id type="internal" advice="ignore">2</id>
+        <id type="doi" advice="update">10.1234/pub.2.g2</id>
+        <name locale="en">PDF</name>
+        <seq>0</seq>
+        <submission_file_ref id="2"/>
+      </preprint_galley>
+      <preprint_galley xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="en" approved="true" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+        <id type="internal" advice="ignore">21</id>
+        <name locale="en">Data</name>
+        <seq>2</seq>
+        <remote src="https://example.org/data"/>
+      </preprint_galley>
+      <citations>
+        <citation>Adams, B. (2020). About Teams. https://doi.org/10.1234/teams</citation>
+        <citation>Baker, C. (2021). More About Teams.</citation>
+      </citations>
+      <contextName locale="fr_CA">Serveur de prépublication de la connaissance du public</contextName>
+      <contextName locale="en">Public Knowledge Preprint Server</contextName>
+      <contextAbbreviation locale="en">publicknowledgePub Know Pre</contextAbbreviation>
+      <contextPrimaryLocale>en</contextPrimaryLocale>
+      <covers>
+        <cover locale="en">
+          <cover_image>rich.png</cover_image>
+          <cover_image_alt_text>A drawing</cover_image_alt_text>
+          <embed encoding="base64">iVBORw0KGgoAAAANSUhEUgAAASwAAAGQCAIAAACbF8osAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAFQklEQVR4nO3bS3LaQABAQZzyOcLdwprLmDWH4yZZUKUiEhjZfJ4cupegEbPQY0aiePv952MFdH7VE4BXJ0KIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKE2B0iPOy3h/32EQfDK7ASQuz99lOsN7vbTwIv60qEx63jerM73UOeVje8Pk1xtO0cHfDJwDnTGEZ98tbZORz2W98aLMrb1T/1ji7u4aIfHXC2saupnB37pTlcfWs0hzkfB880955wuHDXm93MZk4PG406Pdtqsl7NmcNo1PwTKpCl8WAGYnd4MLNYx93vpbtZWIiHrITTPeFdfkscXvzSneRxJzxnFw2Jm1bCUWarf+/NvrcKnZY2GnLpEegl0znMnwY8zfWno8838wHs084DD7XECKe+Hc90W6tAluZnRAj/MT9RQEyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAgxEUJMhBATIcRECDERQkyEEPsLdZ22vc9TbSIAAAAASUVORK5CYII=</embed>
+        </cover>
+      </covers>
+    </publication>
+  </preprint>
+  <preprint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="en" date_submitted="2023-04-18" status="3" submission_progress="" current_publication_id="4" stage="production">
+    <id type="internal" advice="ignore">3</id>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="3" created_at="2023-04-18" file_id="3" stage="proof" updated_at="2023-04-18" viewable="false" genre="Preprint Text" uploader="cmontgomerie" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice.pdf</name>
+      <file id="3" filesize="10" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMw==</embed>
+      </file>
+    </submission_file>
+    <publication xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version_stage="AO" version_minor="0" version_major="1" id="3" status="3" primary_contact_id="4" url_path="" seq="0" access_status="0" date_published="2023-05-03" section_ref="PRE" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <id type="internal" advice="ignore">3</id>
+      <id type="doi" advice="update">10.1234/pub.3.1</id>
+      <title locale="en">Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice</title>
+      <abstract locale="en">&lt;p&gt;The integration of technology into the classroom is a major issue in education today.&lt;/p&gt;</abstract>
+      <copyrightHolder locale="en">Public Knowledge Preprint Server</copyrightHolder>
+      <copyrightHolder locale="fr_CA">Serveur de prépublication de la connaissance du public</copyrightHolder>
+      <copyrightYear>2023</copyrightYear>
+      <keywords locale="en">
+        <keyword>
+          <name>Integrating Technology</name>
+        </keyword>
+        <keyword>
+          <name>Computer Skills</name>
+        </keyword>
+        <keyword>
+          <name>Survey</name>
+        </keyword>
+        <keyword>
+          <name>Alberta</name>
+        </keyword>
+        <keyword>
+          <name>National</name>
+        </keyword>
+        <keyword>
+          <name>Provincial</name>
+        </keyword>
+        <keyword>
+          <name>Professional Development</name>
+        </keyword>
+        <keyword>
+          <name>employees</name>
+        </keyword>
+      </keywords>
+      <authors xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+        <author include_in_browse="true" seq="0" id="4" contributor_type="PERSON">
+          <givenname locale="en">Craig</givenname>
+          <familyname locale="en">Montgomerie</familyname>
+          <affiliation>
+            <name locale="en">University of Alberta</name>
+          </affiliation>
+          <country>CA</country>
+          <email>cmontgomerie@mailinator.com</email>
+          <contributor_roles>
+            <contributor_role_id>1</contributor_role_id>
+          </contributor_roles>
+        </author>
+        <author include_in_browse="true" seq="1" id="5" contributor_type="PERSON">
+          <givenname locale="en">Mark</givenname>
+          <familyname locale="en">Irvine</familyname>
+          <affiliation>
+            <name locale="en">University of Victoria</name>
+          </affiliation>
+          <country>CA</country>
+          <email>mirvine@mailinator.com</email>
+          <contributor_roles>
+            <contributor_role_id>1</contributor_role_id>
+          </contributor_roles>
+        </author>
+      </authors>
+      <preprint_galley xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="en" approved="false" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+        <id type="internal" advice="ignore">3</id>
+        <name locale="en">PDF</name>
+        <seq>0</seq>
+        <submission_file_ref id="3"/>
+      </preprint_galley>
+      <contextName locale="fr_CA">Serveur de prépublication de la connaissance du public</contextName>
+      <contextName locale="en">Public Knowledge Preprint Server</contextName>
+      <contextAbbreviation locale="en">publicknowledgePub Know Pre</contextAbbreviation>
+      <contextPrimaryLocale>en</contextPrimaryLocale>
+    </publication>
+    <publication xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version_stage="AO" version_minor="0" version_major="2" source_publication_id="3" id="4" status="3" primary_contact_id="6" url_path="" seq="0" access_status="0" date_published="2023-05-04" section_ref="PRE" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <id type="internal" advice="ignore">4</id>
+      <id type="doi" advice="update">10.1234/pub.3.2</id>
+      <title locale="en">Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice</title>
+      <abstract locale="en">&lt;p&gt;The integration of technology into the classroom is a major issue in education today.&lt;/p&gt;</abstract>
+      <copyrightHolder locale="fr_CA">Serveur de prépublication de la connaissance du public</copyrightHolder>
+      <copyrightHolder locale="en">Craig Montgomerie</copyrightHolder>
+      <copyrightYear>2023</copyrightYear>
+      <keywords locale="en">
+        <keyword>
+          <name>Integrating Technology</name>
+        </keyword>
+        <keyword>
+          <name>Computer Skills</name>
+        </keyword>
+        <keyword>
+          <name>Survey</name>
+        </keyword>
+        <keyword>
+          <name>Alberta</name>
+        </keyword>
+        <keyword>
+          <name>National</name>
+        </keyword>
+        <keyword>
+          <name>Provincial</name>
+        </keyword>
+        <keyword>
+          <name>Professional Development</name>
+        </keyword>
+        <keyword>
+          <name>employees</name>
+        </keyword>
+      </keywords>
+      <authors xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+        <author include_in_browse="true" seq="0" id="6" contributor_type="PERSON">
+          <givenname locale="en">Craig</givenname>
+          <familyname locale="en">Montgomerie</familyname>
+          <affiliation>
+            <name locale="en">University of Alberta</name>
+          </affiliation>
+          <country>CA</country>
+          <email>cmontgomerie@mailinator.com</email>
+          <contributor_roles>
+            <contributor_role_id>1</contributor_role_id>
+          </contributor_roles>
+        </author>
+        <author include_in_browse="true" seq="1" id="7" contributor_type="PERSON">
+          <givenname locale="en">Mark</givenname>
+          <familyname locale="en">Irvine</familyname>
+          <affiliation>
+            <name locale="en">University of Victoria</name>
+          </affiliation>
+          <country>CA</country>
+          <email>mirvine@mailinator.com</email>
+          <contributor_roles>
+            <contributor_role_id>1</contributor_role_id>
+          </contributor_roles>
+        </author>
+      </authors>
+      <preprint_galley xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="en" approved="false" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+        <id type="internal" advice="ignore">4</id>
+        <name locale="en">PDF</name>
+        <seq>0</seq>
+        <submission_file_ref id="3"/>
+      </preprint_galley>
+      <contextName locale="fr_CA">Serveur de prépublication de la connaissance du public</contextName>
+      <contextName locale="en">Public Knowledge Preprint Server</contextName>
+      <contextAbbreviation locale="en">publicknowledgePub Know Pre</contextAbbreviation>
+      <contextPrimaryLocale>en</contextPrimaryLocale>
+    </publication>
+  </preprint>
+</preprints>

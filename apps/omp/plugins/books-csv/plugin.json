@@ -1,0 +1,11 @@
+{
+    "name": "books-csv",
+    "apps": ["omp"],
+    "title": "plugins.importexport.csv.displayName",
+    "description": "plugins.importexport.csv.description",
+    "version": "2.0.0",
+    "namespace": "BooksCsv\\",
+    "provider": "BooksCsvPlugin",
+    "settingsName": "csvimportexportplugin",
+    "enabledByDefault": true
+}

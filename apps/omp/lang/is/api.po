@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: is\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "api.publications.403.submissionsDidNotMatch"
+msgstr "Ritverkið sem þú baðst um er ekki hluti af þessari innsendingu."
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Þessi hluti tekur ekki lengur við innsendingum."

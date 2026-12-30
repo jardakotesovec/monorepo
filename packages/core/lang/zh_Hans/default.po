@@ -1,0 +1,47 @@
+# Adam <2069408861@qq.com>, 2024.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_Hans\n"
+"Language-Team: Chinese (Simplified) <http://translate.pkp.sfu.ca/projects/pkp-lib/default/zh_Hans/>\n"
+"Last-Translator: Adam <2069408861@qq.com>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2024-03-28 15:38+0000\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+#, fuzzy
+msgid "default.groups.name.author"
+msgstr "作者"
+
+msgid "default.groups.name.siteAdmin"
+msgstr "站点管理"
+
+msgid "default.groups.name.layoutEditor"
+msgstr "布局编辑"
+
+msgid "default.groups.plural.layoutEditor"
+msgstr "布局编辑"
+
+msgid "default.groups.plural.author"
+msgstr "作者"
+
+msgid "default.genres.other"
+msgstr "其他"
+
+#~ msgid "default.contextSettings.checklist.notPreviouslyPublished"
+#~ msgstr "该稿件未发表过，也没有被其他期刊录用（或者在评论中给编辑说明）。"
+
+#~ msgid "default.contextSettings.checklist.fileFormat"
+#~ msgstr "稿件文件格式可以是 OpenOffice 格式、微软 Word 格式或 RTF 格式。"
+
+#~ msgid "default.contextSettings.checklist.addressesLinked"
+#~ msgstr "条件允许，尽可能提供参考文献的 URL。"
+
+#~ msgid "default.contextSettings.checklist.submissionAppearance"
+#~ msgstr "该文本设置为单倍行距；字号大小为12点； 采用斜体，而不是下划线格式（URL 地址除外），所有的插图、图片以及表格放在文稿的适当位置，而不一定非得是文末。"
+
+#~ msgid "default.contextSettings.checklist.bibliographicRequirements"
+#~ msgstr "文章要遵循作者指南中要求的排版格式和书目要求。"

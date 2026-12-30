@@ -1,0 +1,426 @@
+msgid ""
+msgstr ""
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "გთხოვთ, დარწმუნდეთ, რომ შეარჩიეთ განხილვის სწორი ფორმა."
+
+msgid "manager.series.open"
+msgstr "ღიაა მასალების წარსადგენად"
+
+msgid "manager.series.readingTools"
+msgstr "მკითხველის ხელსაწყოები"
+
+msgid "manager.series.submissionReview"
+msgstr "არ იქნება რეცენზირებადი"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "არ საჭიროებს აბსტრაქტს"
+
+msgid "manager.settings"
+msgstr "პარამეტრები"
+
+msgid "manager.users.currentRoles"
+msgstr "მიმდინარე როლები"
+
+msgid "manager.people.allUsers"
+msgstr "ყველა დარეგისტრირებული მომხმარებელი"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "არსებული მომხმარებლის დარეგისტრირება"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"აირჩიეთ მომხმარებელი, რომელსაც გადაეცემა წინა მომხმარებლის ავტორობა, მისი "
+"სარედაქციო დავალებები და ა.შ."
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"გამოვრთოთ ეს მომხმარებელი? ეს ქმედება აუკრძალავს მომხმარებელს სისტემაში "
+"შესვლას.\n"
+"\n"
+"ასევე შეგიძლიათ მიუთითოთ გამორთვის მიზეზი."
+
+msgid "manager.system.archiving"
+msgstr "დაარქივება"
+
+msgid "manager.system.reviewForms"
+msgstr "მიმოხილვის ფორმები"
+
+msgid "manager.system.readingTools"
+msgstr "მკითხველის ხელსაწყოები"
+
+msgid "manager.system.payments"
+msgstr "გადახდები"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "შიგთავსი"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "საკონტროლო სიაში ელემენტის დამატება"
+
+msgid "manager.setup.addItem"
+msgstr "ელემენტის დამატება"
+
+msgid "manager.setup.addNavItem"
+msgstr "ელემენტის დამატება"
+
+msgid "manager.setup.addSponsor"
+msgstr "სპონსორი ორგანიზაციის დამატება"
+
+msgid "manager.setup.announcements"
+msgstr "განცხადებები"
+
+msgid "manager.setup.copyediting"
+msgstr "ლიტერატურული რედაქტორები"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "ლიტერატურული რედაქტირების ინსტრუქციები"
+
+msgid "manager.setup.coverage"
+msgstr "დაფარვა"
+
+msgid "manager.setup.details"
+msgstr "დეტალები"
+
+msgid "manager.setup.discipline"
+msgstr "აკადემიური დისციპლინები და დისციპლინების განყოფილებები"
+
+msgid "manager.setup.disciplineExamples"
+msgstr ""
+"(მაგ.: ისტორია; განათლება; სოციალოგია; ფსიქოლოგია; კულტუროლოგია; სამართალი)"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "კოპირების რედაქტირების ეტაპზე"
+
+msgid "manager.setup.editorDecision"
+msgstr "რედაქტორის გადაწყვეტილება"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "მისამართი შეცდომების გადასაგზავნად"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "ნებისმიერი გაუგზავნელი ელწერილი გამოიწვევს შეცდომას ამ მისამართზე."
+
+msgid "manager.setup.emails"
+msgstr "ელფოსტის იდენტიფიკაცია"
+
+msgid "manager.setup.emailSignature"
+msgstr "ხელმოწერა"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "განცხადებების ჩართვა"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "ეკრანზე განთავსება"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"რამდენი განცხადება გამოჩნდება მთავარ გვერდზე. დატოვეთ ეს ცარიელი, რომ არ "
+"გამოჩნდეს."
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "ავტორებისათვის მათი ნამუშევრების ინდექსირების მიზნით"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "აუცილებელია პირველადი საკონტაქტო ელფოსტა."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "აუცილებელია პირველადი საკონტაქტო სახელი."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "რეცენზენტების რაოდენობა საჭიროა ყოველ წარდგენაზე."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "მხარდაჭერის ელფოსტა აუცილებელია."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "მხარდაჭერის სახელი აუცილებელია."
+
+msgid "manager.setup.generalInformation"
+msgstr "ზოგადი ინფორმაცია"
+
+msgid "manager.setup.guidelines"
+msgstr "სახელმძღვანელო"
+
+msgid "manager.setup.information"
+msgstr "ინფორმაცია"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "ავტორებისთვის"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "ბიბლიოთეკებისთვის"
+
+msgid "manager.setup.information.forReaders"
+msgstr "მკითხველთათვის"
+
+msgid "manager.setup.institution"
+msgstr "ორგანიზაცია"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "ელემენტები თითო გვერდზე"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"შეზღუდეთ ელემენტების რაოდენობა (მაგალითად, მასალა, მომხმარებელი ან "
+"რედაქტირების დავალება), რომ აჩვენოთ სიაში, სანამ სხვა გვერდზე სხვა "
+"ელემენტებს არ აჩვენებთ."
+
+msgid "manager.setup.layoutAndGalleys"
+msgstr "განლაგების რედაქტორები"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "განლაგების ინსტრუქცია"
+
+msgid "manager.setup.lists"
+msgstr "სიები"
+
+msgid "manager.setup.settings"
+msgstr "პარამეტრები"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"წვდომა და უსაფრთხოება, დაგეგმვა, განცხადებები, კოპირება, განლაგება და "
+"კორექტურა."
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "ძირითადი სარედაქციო ნაბიჯების მართვა"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "მართვა და გამოქვეყნება"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "სურათის ფაილი არ აიტვირთა."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "სტილის ფაილი არ აიტვირთა."
+
+msgid "manager.setup.note"
+msgstr "შენიშვნა"
+
+msgid "manager.setup.numPageLinks"
+msgstr "გვერდის ბმულები"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "ბმულების რაოდენობის შეზღუდვა სიაში მომდევნო გვერდებზე."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ონლაინ ISSN"
+
+msgid "manager.setup.policies"
+msgstr "წესები"
+
+msgid "manager.setup.printIssn"
+msgstr "ბეჭდვითი ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "კორექტურის სახელმძღვანელო"
+
+msgid "manager.setup.proofreading"
+msgstr "კორექტორები"
+
+msgid "manager.setup.publisher"
+msgstr "გამომცემელი"
+
+msgid "manager.setup.referenceLinking"
+msgstr "წყაროებზე ბმულების ჩასმა"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr ""
+"მომხმარებლები უნდა დარეგისტრირდნენ და შევიდნენ სისტემაში ღია წვდომის "
+"შინაარსის სანახავად."
+
+msgid "manager.setup.reviewOptions"
+msgstr "რეცენზირების პარამეტრები"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "ავტომატიზირებული ელფოსტის შეხსენებები"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"ყოველი რევიზიის შემდეგ რედაქტორები შეაფასებენ რეცენზენტებს ხუთქულიანი შკალით."
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "ფაილებზე წვდომის შეზღუდვა"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "რეცენზენტის წვდომა"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "რეცენზენტის პირდაპირი წვდომა"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "ჩართეთ უსაფრთხო ბმული მიმომხილველებისთვის გაგზავნილ ელწერილში."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "მიმომხილველის რეიტინგი"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "რეცენზენტის შეხსენებები"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "რეცენზირების წესები"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "ძებნის ინდექსაცია"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"დაეხმარეთ საძიებო სისტემებს, როგორიცაა Google, აღმოაჩინონ და აჩვენონ თქვენი "
+"საიტი. გთხოვთ, წარადგინოთ თქვენი <a href=\"{$sitemapUrl}\" target=\"_blank"
+"\">საიტის რუკა</a> ."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "განყოფილებები და სექციების რედაქტორები"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "ყოველთვის აჩვენეთ სვეტის ბმულები და მიუთითეთ შეზღუდული წვდომა."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "საიტის წვდომა"
+
+msgid "manager.setup.subjectExamples"
+msgstr ""
+"(მაგ., ფოტოსინთეზი; შავი ხვრელები; ოთხფერადი რუკის პრობლემა; ბაიესის თეორია)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "საკვანძო სიტყვები"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr ""
+"შემოგთავაზეთ საკვანძო სიტყვების ან თემების მაგალითები, როგორც სახელმძღვანელო "
+"ავტორებისთვის"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "წარდგენის სახელმძღვანელო მითითებები"
+
+msgid "manager.setup.submissions.description"
+msgstr ""
+"ავტორის სახელმძღვანელო მითითებები, საავტორო უფლებები და ინდექსირება "
+"(რეგისტრაციის ჩათვლით)."
+
+msgid "manager.setup.typeExamples"
+msgstr ""
+"(მაგ., ისტორიული გამოკვლევა; კვაზი-ექსპერიმენტული; ლიტერატურული ანალიზი; "
+"გამოკითხვა/ინტერვიუ)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "ტიპი (მეთოდი/მიდგომა)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "შეიტანეთ შესაბამისი დონის კვლევის ტიპები, მეთოდები და მიდგომები"
+
+msgid "manager.setup.userRegistration"
+msgstr "მომხმარებლის რეგისტრაცია"
+
+msgid "manager.setup.useTextTitle"
+msgstr "სათაურის ტექსტი"
+
+msgid "manager.setup.publicationFormat.code"
+msgstr "ფორმატი"
+
+msgid "manager.setup.reviewForms"
+msgstr "მიმოხილვის ფორმები"
+
+msgid "manager.setup.currentRoles"
+msgstr "მიმდინარე როლები"
+
+msgid "manager.setup.files"
+msgstr "ფაილები"
+
+msgid "grid.genres.title.short"
+msgstr "კომპონენტები"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "ფაილის ყველა ნახვა თარიღის მიხედვით"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "გადახდის ტიპის დასახელება"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "გადახდის თანხა"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "გადახდის თანხის ვალუტა, მაგალითად აშშ დოლარი"
+
+msgid "doi.displayName"
+msgstr "მოდული DOI"
+
+msgid "doi.manager.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "გთხოვთ აირჩიოთ გამოქვეყნებული ობიექტები, რომლებსაც ექნებათ DOI:"
+
+msgid "doi.manager.settings.enableSubmissionFileDoi"
+msgstr "ფაილები"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "DOI-ს ამოცვლა"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "დარწმუნებული ხართ, რომ გსურთ ყველა არსებული DOI-ს წაშლა?"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI უნდა დაიწყოს {$prefix} პრეფიქსით."
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "მინიჭება"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI არ შეიძლება მიენიჭოს, ვინაიდან არ არსებობს სამომხმარებლო სუფიქსი."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI ვერ მიენიჭება, ვინაიდან ის შეიცავს გაუმართავ შაბლონს."
+
+msgid "doi.editor.canBeAssigned"
+msgstr ""
+"თქვენ ხედავთ, თუ როგორი იქნება DOI. დასვით თოლია და შეინახეთ ფორმა, DOI-ს "
+"მისანიჭებლად."
+
+msgid "doi.editor.assigned"
+msgstr "DOI მინიჭებულია: {$pubObjectType}."
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr ""
+"DOI-ს მითითებული სუფიქსი უკვე გამოიყენება სხვა გამოქვეყნებული "
+"ელემენტისათვის. გთხოვთ შეიტანეთ DOI-ს უნიკალური სუფიქსი, ყოველი "
+"ელემენტისათვის."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "გასუფთავება"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "დარწმუნებული ხართ, რომ გსურთ არსებული DOI-ს წაშლა?"
+
+msgid "doi.editor.assignDoi"
+msgstr "DOI-ს მინიჭება {$pubId}: {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI ვერ იქნება მინიჭებული, ვინაიდან არ არის სამომხმარებლო სუფიქსი."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr ""
+"DOI {$pubId} ვერ იქნება მინიჭებული, ვინაიდან ის შეიცავს გაუმართავ შაბლონს."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI უნდა დაიწყოს: {$doiPrefix}."
+
+msgid "doi.editor.preview.publication"
+msgstr "DOI ამ პუბლიკაციისათვის: {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "DOI ვერ მიენიჭა ამ პუბლიკაციას."
+
+msgid "doi.editor.preview.objects"
+msgstr "ელემენტი"
+
+msgid "mailable.layoutComplete.name"
+msgstr "გალერეები შექმნილია"

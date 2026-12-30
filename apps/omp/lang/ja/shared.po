@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "連絡先"
+
+msgid "article.abstract"
+msgstr "要旨"
+
+msgid "article.authors"
+msgstr "著者"
+
+
+msgid "article.details"
+msgstr "詳細"
+
+msgid "article.metadata"
+msgstr "メタデーター"
+
+msgid "article.subject"
+msgstr "キーワード"
+
+msgid "common.payment"
+msgstr "支払い"
+
+msgid "editor.article.coverImage"
+msgstr "表紙画像"
+
+msgid "manager.language.forms"
+msgstr "フォーム"
+
+msgid "manager.language.submissions"
+msgstr "投稿物"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"オープンアクセスコンテンツの閲覧には、ユーザー登録とログインが必要です。"
+
+msgid "reviewer.article.recommendation"
+msgstr "審査結果"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "査読処理"
+
+msgid "search.authorDetails"
+msgstr "著者情報"
+
+msgid "search.results.orderBy"
+msgstr "結果の並べ替え"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "著者と編集者に"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "編集者に"
+
+msgid "submission.copyediting"
+msgstr "原稿整理中"
+
+msgid "submission.logType.review"
+msgstr "査読"
+
+msgid "submission.preview"
+msgstr "プレビュー"
+
+#, fuzzy
+msgid "submission.submit.submissionChecklist"
+msgstr "投稿前の確認リスト"
+
+msgid "submissions.published"
+msgstr "発行日"
+
+msgid "user.profile.profileImage"
+msgstr "プロフィール画像"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "本サイトの個人情報保護方針に同意する必要があります。"
+
+msgid "editor.issues.pages"
+msgstr "ページ"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "このリンクは、「設定」→「連絡先」で連絡先情報を入力した場合にのみ表示されます。"
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"ここで作成された査読フォームは、2つのオープンテキストボックス（1つ目は「著者"
+"と編集者へ」、2つ目は「編集者へ」）で構成されるデフォルトのフォームの代わりに"
+"査読者に提示・記入されます。査読フォームは、特定の出版セクション用に指定する"
+"ことができ、編集者は査読を任命に使用するフォームを選択できます。いずれの場合"
+"も、編集者は著者に対応する査読を含めるオプションがあります。"

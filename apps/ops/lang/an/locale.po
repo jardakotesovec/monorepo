@@ -1,0 +1,851 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: an\n"
+
+msgid "about.authorGuidelines"
+msgstr "Directrices pa autors/as"
+
+msgid "about.contact"
+msgstr "Contacto"
+
+msgid "about.copyrightNotice"
+msgstr "Aviso de dreitos d'autor/a"
+
+msgid "about.editorialPolicies"
+msgstr "Politicas d'a editorial"
+
+msgid "about.focusAndScope"
+msgstr "Enfoque y aconsiga"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Ir a Iniciar sesión"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Realizar un nuevo ninvio"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Rechistrar"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Lo rechistro y l'inicio de sesión son necesarios pa ninviar elementos en linia y pa comprebar lo estau d'os ninvios recients. {$login} a una cuenta existent u {$register} una nueva conta."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} u {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Realizar un nuevo ninvio a la sección <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "Veyer los suyos ninvios pendients"
+
+msgid "about.openAccessPolicy"
+msgstr "Politica d'acceso ubierto"
+
+msgid "about.privacyStatement"
+msgstr "Declaración de privacidat"
+
+msgid "about.publicationFrequency"
+msgstr "Frecuencia de publicación"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Lista de comprebación pa la preparación de ninvios"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Como parte d'o proceso de ninvio, los autors/as son obligaus a comprebar que lo suyo ninvio cumpla toz los elementos que s'amuestran contino. Se tornarán a los autors/as aquels ninvios que no cumplan estas directrices."
+
+msgid "about.submissions"
+msgstr "Ninvios"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "La rota nomás puede contener carácters alfanumericos, guions e guions baixos, y ha d'empecipiar y rematar con un carácter alfanumerico."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Escriba una rota."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Fa falta un títol."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Las configuracions rechionals marcadas pueden estar incompletas."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>NOTA!</h4>\n<p>Lo sistema no puede sobrescribir automaticament lo fichero de configuración. Pa aplicar los cambios de configuración ye necesario ubrir <tt>config.inc.php</tt> en un editor de texto adecuau y reemplazar los contenius per los d'o campo de texto que s'amuestran contino.</p>"
+
+msgid "archive.archivesPageNumber"
+msgstr "Archius - Pachina {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Resumen"
+
+msgid "article.authors"
+msgstr "Autors/as"
+
+msgid "article.details"
+msgstr "Detalles"
+
+msgid "article.metadata"
+msgstr "Metadatos"
+
+msgid "article.subject"
+msgstr "Parolas clau"
+
+msgid "author.submit"
+msgstr "Nuevo ninvio"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} elementos"
+
+msgid "catalog.category.heading"
+msgstr "Toz los ítems"
+
+msgid "common.homePageHeader.altText"
+msgstr "Cabecera d'a pachina inicial"
+
+msgid "common.payment"
+msgstr "Pago"
+
+msgid "common.payments"
+msgstr "Pagos"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Analisi de datos"
+
+msgid "default.genres.dataSet"
+msgstr "Conchunto de datos"
+
+msgid "default.genres.researchInstrument"
+msgstr "Estrumento d'investigación"
+
+msgid "default.genres.researchMaterials"
+msgstr "Materials d'investigación"
+
+msgid "default.genres.researchResults"
+msgstr "Resultaus d'a investigación"
+
+msgid "default.genres.sourceTexts"
+msgstr "Textos fuent"
+
+msgid "default.genres.transcripts"
+msgstr "Transcripcions"
+
+msgid "default.groups.abbrev.editor"
+msgstr "ER"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "ChSubs"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Revisor/a"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Chestor/a de subscripción"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Revisors/as"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Chestors/as de subscripción"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Asignar lo DOI {$pubId} a este {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "S'ha asignau lo DOI {$pubId}. Pa editar-lo visite la pachina de <a href=\"{$doiManagementLink}\">Chestión d'o DOI</a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "Lo DOI no puede estar asignau perque falta lo sufixo personalizau."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "Lo DOI {$pubId} no puede estar asignau perque contiene un patrón irresoluble."
+
+msgid "doi.editor.assigned"
+msgstr "S'ha asignau un DOI a este {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Esto ye una previsualización d'o DOI. Tríe la caixeta de verificación y alce lo formulario pa asignar lo DOI."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Limpiar"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Seguro que quiere eliminar lo DOI existent?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "Lo DOI no puede estar asignau perque falta lo sufixo personalizau."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Asignar"
+
+msgid "doi.editor.doi.description"
+msgstr "Lo DOI ha d'empecipiar con {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "galerada"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Lo sufixo DOI proporcionau ya ye en uso per unatro obchecto publicau. Introduzca un sufixo DOI solo pa cada obchecto."
+
+msgid "doi.editor.missingPrefix"
+msgstr "Lo DOI ha d'empecipiar con {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "Lo DOI no puede estar asignau perque contiene un patrón irresoluble."
+
+msgid "doi.editor.preview.objects"
+msgstr "Elemento"
+
+msgid "doi.editor.preview.publication"
+msgstr "Lo DOI d'esta publicación será {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "No s'ha asignau garra DOI a esta publicación."
+
+msgid "doi.manager.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Reasignar DOIs"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Seguro que quiere eliminar toz los DOI existents?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Si cambia la suya configuración, los DOIs que ya han estau asignaus no se veyerán afectaus. Si lo deseya, cuan alce la configuración d'o DOI, use este botón pa borrar toz los DOIs existents y que los nuevos achustes tamién tiengan efecto sobre los identificadors ya asignaus."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Introduzca lo patrón d'o sufixo DOI pa galeradas."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "pa galeradas"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Tríe los obchectos de publicación que tendrán Identificadors d'Obchectos Dichitals (Dichital Object Identifier, DOI) asignaus:"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Imachen de portalada"
+
+msgid "editor.issues.pages"
+msgstr "Pachinas"
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "Lo ninvio, {$title}, ha estau refusau y archivado. S'han ninviau totas las notificacions, fueras d'as cualas haiga decidiu omitir."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Cualsequier fichero que ya haiga estau asignau a una fase d'o ninvio puede anyadir-se a la lista de corrección d'orichinals marcando la caixeta \"Anyadir\" y fendo clic en \"Buscar\": se listarán toz los fichers disponibles y podrán estar triaus pa la suya inclusión."
+
+msgid "editor.submissionArchive"
+msgstr "Archiu de ninvios"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "L'amonto d'o pago"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "La moneda de l'importe d'o pago, per eixemplo USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Lo nombre d'o tipo de pago"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nVisite lo nuestro puesto web pa leyer l'anuncio <a href=\"{$announcementUrl}\"> completo</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Galeradas completadas"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Lo ninvio {$submissionId} ye presto pa producción en {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Hemos recibiu una petición pa cambiar la suya clau en {$siteTitle}.<br />\n<br />\nSi no ha feito vusté esta petición ignore este correu-e y la suya clau no cambiará. Si deseya cambiar la suya clau punche en o vinclo que le amostramos contino.<br />\n<br />\nCambiar la mía clau: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Confirmación de cambio de clau"
+
+msgid "emails.userValidateContext.body"
+msgstr "Estimau/a {$recipientName}<br />\n<br />\nHa creau una cuenta d'usuario/a en {$contextName}, pero antes de poder utilizar-la ha de validar lo suyo correu electronico. Pa ixo, simplament faiga clic en o siguient vinclo:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nGracias,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Valide la suya cuenta"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nHa creau una cuenta en {$siteTitle}, pero antes de poder utilizar-la, ha de validar lo suyo correu. Pa fer-lo, simplament faga clic en o siguient vinclo:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nGracias,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Valide la suya cuenta"
+
+msgid "grid.action.addGalley"
+msgstr "Anyadir galerada"
+
+msgid "grid.action.approveProof"
+msgstr "Aceptar esta preba pa incluyir-la en a galerada."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Esta preba ha estau acceptada pa la suya inclusión en a galerada."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Aceptar esta galerada pa la suya publicación.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Cancelar l'aceptación d'esta galerada.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Aceptación de galerada"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Aceptau"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Asperando aceptación"
+
+msgid "grid.genres.title.short"
+msgstr "Components"
+
+msgid "help.goToEditPage"
+msgstr "Editar {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Tornar a los resultaus d'a busqueda"
+
+msgid "log.editor.archived"
+msgstr "Lo ninvio {$submissionId} s'ha archivau."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} ha estau asignau/a como editor/a pa lo ninvio {$submissionId}."
+
+msgid "log.editor.restored"
+msgstr "Lo ninvio {$submissionId} s'ha tornau a meter en coda."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} ha asignau a {$proofreaderName} la corrección de prebas d'o ninvio {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} ha ninviau {$submissionId} a planificación."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} ha aceptau la tongada de revisión {$round} pa lo ninvio {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} ha refusau la tongada de revisión {$round} pa lo ninvio {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "La calendata limite pa la tongada de revisión {$round} d'o ninvio {$submissionId} de {$reviewerName} s'ha establiu pa {$reviewDueDate}."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Ninvio refusau"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Galeradas completas"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Nueva versión creada"
+
+msgid "manager.language.forms"
+msgstr "Formularios"
+
+msgid "manager.language.submissions"
+msgstr "Ninvios"
+
+msgid "manager.language.ui"
+msgstr "IU"
+
+msgid "manager.people.allUsers"
+msgstr "Toz los usuarios/as rechistraus"
+
+msgid "manager.people.confirmDisable"
+msgstr "Deshabilitar este usuario/a? Esta acción no permitirá a l'usuario/a iniciar sesión en o sistema. \n\nOpcionalment puede indicar lo motivo per lo cual s'ha deshabilitau la cuenta."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Asignar un rol a un usuario/a existent"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Tríe un usuario/a (u varios) pa fusionar con unatra cuenta d'usuario/a (p. eix., si se tienen dos cuentas d'usuario/a). Las cuentas triadas en primer puesto s'eliminarán, y los ninvios, fayenas, etc. s'atribuyirán a la segunda cuenta."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Tríe l'usuario/a final a lo cual se le atribuyirán las autorías, fayenas d'edición, etc. d'os usuarios/as anteriors."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "No se requiere un resumen"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Ye seguro/a que deseya eliminar esta sección de forma permanent?"
+
+msgid "manager.sections.create"
+msgstr "Crear sección"
+
+msgid "manager.sections.policy"
+msgstr "Politica d'a sección"
+
+msgid "manager.sections.wordCount"
+msgstr "N.º de parolas"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr ""
+"Limitar lo numero de parolas d'o resumen en esta sección (escriba 0 si no "
+"deseya meter un limite)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Conteniu"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Anyadir un elemento \"Sobre\""
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Anyadir un elemento de lista de comprebación"
+
+msgid "manager.setup.addItem"
+msgstr "Anyadir elemento"
+
+msgid "manager.setup.addNavItem"
+msgstr "Anyadir elemento"
+
+msgid "manager.setup.addSponsor"
+msgstr "Anyadir patrocinador"
+
+msgid "manager.setup.announcements"
+msgstr "Avisos"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Introducción"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Introduzca la información adicional que ha d'amostrar-se en a pachina Avisos."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Paso 5. Apariencia personalizada"
+
+msgid "manager.setup.details"
+msgstr "Detalles"
+
+msgid "manager.setup.discipline"
+msgstr "Disciplina academica y subdisciplinas"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(p. eix., historia, educación, sociolochía, psicolochía, estudios culturals, dreito)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Decisión d'o editor/a"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Adreza pa los mensaches tornaus"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Si un correu electronico no se puede ninviar, se recibirá un mensache d'error en esta adreza."
+
+msgid "manager.setup.emailSignature"
+msgstr "Sinyatura"
+
+msgid "manager.setup.emails"
+msgstr "Identificación d'o correu electronico"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Habilitar avisos"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Obchecto y aconsiga"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Instruccions d'indexación pa los autors/as"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Especifique lo correu electronico de contacto prencipal."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Especifique lo nombre d'o contacto prencipal."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Especifique lo numero de revisors/as per ninvio."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Especifique lo correu electronico secundario."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Especifique lo nombre secundario."
+
+msgid "manager.setup.generalInformation"
+msgstr "Información cheneral"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Paso 1. Profundizar en os detalles"
+
+msgid "manager.setup.guidelines"
+msgstr "Indicacions"
+
+msgid "manager.setup.information"
+msgstr "Información"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Pa autors/as"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Pa bibliotecarios/as"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Pa lectors/as"
+
+msgid "manager.setup.institution"
+msgstr "Institución"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Elementos per pachina"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Limitar lo numero de ítems (per eixemplo, ninvios, usuarios/as u asignacions d'edición) que amostrar en una lista antes d'amostrar los ítems subsiguients en unatra pachina."
+
+msgid "manager.setup.labelName"
+msgstr "Nombre d'a etiqueta"
+
+msgid "manager.setup.lists"
+msgstr "Listas"
+
+msgid "manager.setup.look"
+msgstr "Apariencia"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Chestión d'os pasos basicos d'a editorial"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Chestión y configuración d'a publicación"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "No se cargó garra fichero d'imachen."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "No se cargó garra fuella d'estilo."
+
+msgid "manager.setup.note"
+msgstr "Nota"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Amostrar en a pachina d'inicio"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Cantidat d'avisos que amostrar en a pachina d'inicio. lo Deixe vuedo pa no amostrar garra."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Vinclos d'a pachina"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Limitar lo numero de vinclos que amostrar en as pachinas subsiguients d'una lista."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN en linia"
+
+msgid "manager.setup.policies"
+msgstr "Politicas"
+
+msgid "manager.setup.printIssn"
+msgstr "Imprentar ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Instruccions de corrección de prebas"
+
+msgid "manager.setup.publisher"
+msgstr "Editorial"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Vinclos de referencia"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Los usuarios/as han de rechistrar-se y iniciar sesión pa veyer lo conteniu de acceso ubierto."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Indicacions pa la revisión"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Recordatorios de correu automaticos"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Restrinchir l'acceso a lo fichero"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Permitir que los revisors/as tiengan acceso a los fichers de ninvio nomás dimpués que estes/as haigan acceptau la revisión."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Acceso pa revisors/as con un solo clic"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Incluyir un vinclo seguro en o correu electronico d'invitación pa los revisors/as."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Indización en buscadores"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Aduye a buscadores como Google a descubrir y amostrar lo suyo puesto. Pa ixo le animamos a ninviar lo suyo <a href=\"{$sitemapUrl}\" target=\"_blank\">mapa d'o puesto</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Seccions y editors/as de seccions"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Amostrar siempre los vinclos de galeradas y indicar que l'acceso ye restrinchiu."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Acceso a lo puesto"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(p. eix., fotosintesi; foraus negros; Teorema d'as cuatro colors; Teoría de Bayes)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Parolas clau"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Proporcione eixemplos de parolas clau y temas que sirvan de guía pa los autors/as"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Indicacions pa lo ninvio"
+
+msgid "manager.setup.submissions.description"
+msgstr "Indicacions pa los autors/as, dreitos d'autor/a y indexación (incluyiu lo rechistro)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(p. eix., investigación historica; cuasi experimental; analisi literaria; enquesta/columbrada)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Tipo (metodo/enfoque)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Proporcione eixemplos de tipos d'investigación, metodos y enfoques pa este campo"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Títol en formato d'imachen"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Títol en formato de texto"
+
+msgid "manager.setup.userRegistration"
+msgstr "Rechistro d'usuarios/as"
+
+msgid "navigation.infoForAuthors"
+msgstr "Pa autors/as"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Información pa autors/as"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Pa bibliotecarios/as"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Información pa bibliotecarios/as"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Asperando aceptación."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Asigne la persona encargada d'a maquetación per medio d'a opción \"Asignar\" "
+"d'o panel de participants."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Asperando galeradas."
+
+msgid "notification.type.editing"
+msgstr "Edición d'eventos"
+
+msgid "notification.type.public"
+msgstr "Avisos publicos"
+
+msgid "notification.type.reviewing"
+msgstr "Revisar eventos"
+
+msgid "notification.type.site"
+msgstr "Eventos d'o puesto"
+
+msgid "notification.type.submissions"
+msgstr "Eventos d'os ninvios"
+
+msgid "notification.type.userComment"
+msgstr "Un lector/a ha feito un comentario en \"{$title}\""
+
+msgid "publication.editorEditWarning"
+msgstr "Atención: Esta versión ya ha estau publicada. Editar-la podría tener impacto en o conteniu publicau."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inactivo)"
+
+msgid "publication.publishedIn"
+msgstr "Publicau en <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Programau pa publicar-se en <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "Recomendación"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Pasos de revisión"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Tríe una recomendación y ninvie la revisión pa completar lo proceso. Ha d'introducir la revisión u puyar un fichero antes de triar una recomendación."
+
+msgid "search.authorDetails"
+msgstr "Detalles d'autor/a"
+
+msgid "search.results.orderBy"
+msgstr "Ordenar resultaus per"
+
+msgid "search.results.orderBy.author"
+msgstr "Autor/a"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Popularidat (historico)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Popularidat (zaguer mes)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relevancia"
+
+msgid "search.results.orderDir.asc"
+msgstr "Ascendent"
+
+msgid "search.results.orderDir.desc"
+msgstr "Descendent"
+
+msgid "section.abbreviation"
+msgstr "Abreviatura"
+
+msgid "section.any"
+msgstr "Cualsequier sección"
+
+msgid "section.section"
+msgstr "Sección"
+
+msgid "section.title"
+msgstr "Títol de sección"
+
+msgid "stats.publications.abstracts"
+msgstr "Resúmenes"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Visualizacions totals d'o resumen per data"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Visualizacions totals d'o fichero per data"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Pa l'autor/a y l'editor/a"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Nomás pa l'editor/a"
+
+msgid "submission.complete"
+msgstr "Aceptau"
+
+msgid "submission.copyediting"
+msgstr "Edición"
+
+msgid "submission.dashboard.view.published"
+msgstr "Publicau"
+
+msgid "submission.forTheEditors"
+msgstr "Pa lectors/as"
+
+msgid "submission.incomplete"
+msgstr "Asperando aceptación"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "URL d'o conteniu alochau remotament"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Esta galerada s'ubrirá en una pachina web nueva."
+
+msgid "submission.pageProofs"
+msgstr "Corrección de prebas"
+
+msgid "submission.queries.production"
+msgstr "Discusions de producción"
+
+msgid "submission.round"
+msgstr "Tongada&nbsp;{$round}"
+
+msgid "submission.sectionNotFound"
+msgstr "No s'ha puesto trobar la sección pa este ninvio."
+
+msgid "submission.sectionOptions"
+msgstr "Opcions de sección"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Nomás lo personal editorial puede ninviar a esta sección."
+
+msgid "submission.stage.published"
+msgstr "Publicau"
+
+msgid "submission.status.published"
+msgstr "Publicau"
+
+msgid "submission.status.scheduled"
+msgstr "Programau"
+
+msgid "submission.submit.contributorRole"
+msgstr "Rol d'o colaborador"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Empecipiar un nuevo ninvio en"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Nuevo ninvio"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Declaración de privacidat"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Lista de verificación d'o ninvio"
+
+msgid "submission.submit.userGroup"
+msgstr "Ninviar en o mío rol como..."
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Anyada la información que considere que lo nuestro personal editorial habría de conoixer en o momento d'avaluar lo suyo ninvio."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "Lo ninvio <strong>{$title}</strong> se remitirá a <strong>{$context}</strong> pa la revisión editorial. Seguro que quiere completar este ninvio?"
+
+msgid "submissions.queuedReview"
+msgstr "En revisión"
+
+msgid "user.authorization.representationNotFound"
+msgstr "No s'ha puesto trobar la galerada solicitada."
+
+msgid "user.profile.profileImage"
+msgstr "Imachen de perfil"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Ha d'aceptar la declaración de privacidat d'este puesto."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "La clau que ha introduciu no ye pro larga."
+
+msgid "user.register.otherContextRoles"
+msgstr "Solicitar los siguients rols."
+
+msgid "user.register.privacyStatement"
+msgstr "Declaración de privacidat"
+
+msgid "user.register.reviewerInterests"
+msgstr "Identificar intereses de revisión (arias fundamentals y metodos de investigación):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Sí, solicitar lo rol {$userGroup}."
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Ninvio inicial completau."
+
+msgid "section.sections"
+msgstr "Seccions d'a revista"
+
+msgid "archive.archives"
+msgstr "Archius"

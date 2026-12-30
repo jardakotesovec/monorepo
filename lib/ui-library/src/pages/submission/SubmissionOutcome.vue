@@ -42,7 +42,7 @@ const links = computed(() =>
 					label: t('submission.submit.whatNext.review'),
 					to: props.submissionLink,
 				},
-				session.journal.features.submissions && {
+				session.context.features.submissions && {
 					label: t('submission.submit.whatNext.create'),
 					to: {name: 'submission.start'},
 				},

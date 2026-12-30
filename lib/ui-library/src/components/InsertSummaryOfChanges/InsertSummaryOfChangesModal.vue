@@ -28,6 +28,7 @@ import {useUrl} from '@/composables/useUrl';
 import {useFetch} from '@/composables/useFetch';
 import {useLocalize} from '@/composables/useLocalize';
 import {useDate} from '@/composables/useDate';
+import {getFileStages, isRevision} from '@/managers/FileManager/fileLists.js';
 import {stripHtml} from '@/utils/html';
 
 const props = defineProps({
@@ -44,7 +45,7 @@ const {
 	fetch: fetchFiles,
 	isLoading: isLoadingFiles,
 } = useFetch(useUrl(`${path}/files`).apiUrl, {
-	query: {fileStages: ['reviewRevision']},
+	query: {fileStages: getFileStages().filter(isRevision)},
 });
 const {data: rounds, fetch: fetchRounds} = useFetch(
 	useUrl(`${path}/reviewRounds`).apiUrl,

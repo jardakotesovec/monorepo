@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: mr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "हे प्लगइन OJS मधील अंक, लेख आणि गॅलींसारख्या संसाधनांना एकसमान नावं (Uniform Resource Names) देण्याचे काम कार्यान्वित (enable) करते."
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "लेख"
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "अंक"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "गॅली संचय"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "अंकांसाठी"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "लेखांसाठी"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "गॅलींसाठी"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "कृपया अंकांसाठी संसाधनाच्या एकसमान नावापुढील जोड (प्रत्यय) (URN Suffix) नमुना नोंदवा."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr "जोपर्यंत हे प्रकाशन एखाद्या अंकाशी जोडले जात नाही तोपर्यंत तुम्ही त्याला URN देऊ शकत नाही."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "URN प्रारूपाच्या (pattern) एक किंवा अधिक भागामध्ये डेटा नसल्याने तुम्ही URN निर्माण करू शकत नाही. तुम्हाला हा लेख एखाद्या अंकाशी जोडावा लागेल, प्रकाशक ID ठरवावा लागेल किंवा पृष्ठ क्रमांकाची नोंद करावी लागेल."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "कृपया लेखांसाठी संसाधनाच्या एकसमान नावापुढील जोड (प्रत्यय) (URN Suffix) नमुना नोंदवा."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "कृपया गॅलींसाठी संसाधनाच्या एकसमान नावापुढील जोड (प्रत्यय) (URN Suffix) नमुना नोंदवा."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "अंकांसाठी %j.v%vi%i<br />लेखांसाठी %j.v%vi%i.%a <br />गॅलींसाठी %j.v%vi%i.%a.g%g."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "संसाधनाच्या एकसमान नावापुढील जोड (प्रत्यय) (URN Suffix) निर्माण करायला खाली दिलेले प्रारूप (pattern) वापरा. नियतकालिकाच्या आद्याक्षरांसाठी %j, खंड क्रमांकासाठी %v, अंकासाठी %i, वर्षासाठी %Y, OJS लेख IDसाठी %a, OJS गॅली IDसाठी %g, पृष्ठ क्रमांकासाठी %p आणि \"कस्टम आयडेंटिफायर\" साठी %x वापरा."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "अंकांना दिलेले URN (संसाधनाचे एकसमान नाव) पुसून टाका"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "तुम्हाला खात्री आहे की तुम्ही विद्यमान अंकांना दिलेले URN (संसाधनाचे एकसमान नाव) पुसून टाकू इच्छिता?"

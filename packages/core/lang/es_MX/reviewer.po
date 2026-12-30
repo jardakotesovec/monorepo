@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: es_MX\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "reviewer.submission.reviewRound.metadata.abstract"
+msgstr "Resumen"
+
+msgid "openReview.sortByReviewRound"
+msgstr "Ronda de revisión"
+
+msgid "reviewer.submission.abstract"
+msgstr "Resumen"

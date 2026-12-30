@@ -1,0 +1,100 @@
+# Jordi LC <jordi.lacruz@uab.cat>, 2021, 2022, 2023, 2024.
+# pep sanso <pep.sanso@uab.cat>, 2023.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:17+00:00\n"
+"PO-Revision-Date: 2024-05-03 13:49+0000\n"
+"Last-Translator: Jordi LC <jordi.lacruz@uab.cat>\n"
+"Language-Team: Catalan <http://translate.pkp.sfu.ca/projects/ojs/locale/ca/>"
+"\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Pagament manual de la quota"
+
+msgid "payment.manual.instructions"
+msgstr "Configuració del pagament manual"
+
+#~ msgid "user.register.loginToRegister"
+#~ msgstr ""
+#~ "Introduïu el vostre nom d’usuari/ària i la vostra contrasenya per a "
+#~ "registrar-vos en aquesta revista."
+
+#~ msgid "about.onlineSubmissions"
+#~ msgstr "Trameses en línia"
+
+#~ msgid "category.category"
+#~ msgstr "Categories"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Administrador/a de subscripcions"
+
+msgid "payment.paid"
+msgstr "Pagat"
+
+msgid "payment.unpaid"
+msgstr "No pagat"
+
+msgid "payment.waived"
+msgstr "No exigit"
+
+msgid "payment.waive"
+msgstr "Eximeix"
+
+msgid "payment.type.publication"
+msgstr "Quota de publicació"
+
+msgid "payment.requestPublicationFee"
+msgstr "Sol·licitar la taxa de publicació ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Empleneu els camps obligatoris."
+
+msgid "notification.type.newAnnouncement"
+msgstr "S'ha creat un nou avís."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Directrius per a conflictes d’interessos"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Esdeveniment de tramesa"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Accepta la tramesa"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Publicable amb modificacions"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Modifica per tornar a avaluar"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Torna a trametre a una altra publicació"
+
+msgid "reviewer.article.decision.decline"
+msgstr "No publicable"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Visualitza els comentaris"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"En nom del revisor/a, {$reviewerName}, l’editor/a {$editorName} ha definit "
+"la recomanació per a la ronda {$round} de revisió de la tramesa "
+"{$submissionId}."
+
+msgid "payment.payNow"
+msgstr "Paga"
+
+msgid "payment.paymentReceived"
+msgstr "Pagament rebut"

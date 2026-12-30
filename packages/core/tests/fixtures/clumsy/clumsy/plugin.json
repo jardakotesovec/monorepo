@@ -1,0 +1,8 @@
+{
+    "name": "clumsy",
+    "apps": ["ojs", "omp", "ops"],
+    "title": "Clumsy",
+    "version": "1.0.0",
+    "namespace": "Clumsy\\",
+    "provider": "ClumsyPlugin"
+}

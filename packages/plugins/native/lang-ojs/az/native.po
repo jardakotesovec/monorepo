@@ -1,0 +1,32 @@
+# Osman Durmaz <osmandurmaz@hotmail.de>, 2023, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-14 13:31+0000\n"
+"Last-Translator: Osman Durmaz <osmandurmaz@hotmail.de>\n"
+"Language-Team: Azerbaijani <http://translate.pkp.sfu.ca/projects/ojs/"
+"importexport-native/az/>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "plugins.importexport.native.displayName"
+msgstr "Native XML qoşması"
+
+msgid "plugins.importexport.native.exportSubmissions"
+msgstr "Məqalələri ixrac edin"
+
+msgid "plugins.importexport.native.exportIssues"
+msgstr "Nömrələri ixrac edin"
+
+msgid "plugins.importexport.native.description"
+msgstr ""
+"Məqalələri və nömrələri OJS-nin təbii XML formatına idxal və ixrac edin."
+
+msgid "plugins.importexport.native.import.error.issueIdentificationDuplicate"
+msgstr ""
+"{$issueId} ID-si ilə mövcud nömrə, \"{$issueIdentification}\" ID-si ilə "
+"verilən nömrə məlumatı ilə uyuşur. Bu nömrə dəyişdirilməyəcək, ancaq "
+"məqalələr əlavə ediləcəkdir."

@@ -1,0 +1,25 @@
+msgid ""
+msgstr ""
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "user.mailingAddress"
+msgstr "डाक पता"
+
+msgid "user.name"
+msgstr "नाम"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "user.profile.form.profileImage"
+msgstr "प्रोफ़ाइल छवि"
+
+msgid "user.title"
+msgstr "शीर्षक"
+
+msgid "user.userHome"
+msgstr "उपयोगकर्ता होम"
+
+msgid "user.apiKey.remove"
+msgstr "हटाएं"

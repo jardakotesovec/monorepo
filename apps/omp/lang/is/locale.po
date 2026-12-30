@@ -1,0 +1,254 @@
+msgid ""
+msgstr ""
+"Language: is\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "Greiðslur"
+
+msgid "monograph.coverImage"
+msgstr "Forsíðumynd"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "Opinn aðgangur"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "Vefslóð á efni í fjarvistun"
+
+msgid "grid.catalogEntry.isNotAvailable"
+msgstr "Ekki tiltækt"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Samþykki á uppsetningu"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Samþykkt"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Bíður samþykkis"
+
+msgid "grid.catalogEntry.representativeName"
+msgstr "Nafn"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "Sími"
+
+msgid "series.path"
+msgstr "Slóð"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "eISSN"
+
+msgid "catalog.manage.series.printIssn"
+msgstr "Prent ISSN"
+
+msgid "catalog.published"
+msgstr "Útgefið"
+
+msgid "catalog.categories"
+msgstr "Flokkar"
+
+msgid "catalog.parentCategory"
+msgstr "Yfirflokkur"
+
+msgid "common.homePageHeader.altText"
+msgstr "Haus forsíðu"
+
+msgid "navigation.catalog.administration.categories"
+msgstr "Flokkar"
+
+msgid "navigation.infoForAuthors"
+msgstr "Til höfunda"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Til bókasafna"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Upplýsingar fyrir höfunda"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Upplýsingar fyrir bókasafnsfræðinga"
+
+msgid "navigation.published"
+msgstr "Útgefið"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "Senda inn tillögu"
+
+msgid "user.noRoles.regReviewer"
+msgstr "Skráing sem ritrýnir"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr "Skráing sem ritrýnir: Skráning ritrýna er óvirk sem stendur."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Ef já, biddu þá um hlutverkið {$userGroup}."
+
+msgid "user.register.otherContextRoles"
+msgstr "Biddu um eftirfarandi hlutverk."
+
+msgid "user.register.privacyStatement"
+msgstr "Persónuvernd"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Lykilorðið sem þú slóst inn er ekki nógu langt."
+
+msgid "user.register.reviewerDescription"
+msgstr "Get tekið að mér ritrýni á innsendingum til vefsíðunnar."
+
+msgid "user.register.reviewerInterests"
+msgstr "Staðfesta áhugasvið ritrýni (efnissvið og rannsóknaraðferðir):"
+
+msgid "user.register.form.userGroupRequired"
+msgstr "Það þarf að velja a.m.k. eitt hlutverk."
+
+msgid "about.editorialPolicies"
+msgstr "Ritstjórnarstefna"
+
+msgid "about.focusAndScope"
+msgstr "Áherslur og svið"
+
+msgid "about.submissions"
+msgstr "Senda inn efni"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Innskráning"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Nýskráning"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} eða {$register} til að senda inn grein."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} eða {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Ný innsending"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "Skoða þínar innsendingar"
+
+msgid "about.authorGuidelines"
+msgstr "Leiðbeiningar til höfunda"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Minnislisti höfunda"
+
+msgid "about.copyrightNotice"
+msgstr "Höfundaréttur"
+
+msgid "about.privacyStatement"
+msgstr "Persónuvernd"
+
+msgid "about.reviewPolicy"
+msgstr "Ritrýniferli"
+
+msgid "about.publicationFrequency"
+msgstr "Útgáfutíðni"
+
+msgid "about.openAccessPolicy"
+msgstr "Stefna um opinn aðang"
+
+msgid "help.searchReturnResults"
+msgstr "Til baka í leitarniðurstöður"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"Skiladagur fyrir ritrýniumferð {$round} fyrir {$submissionId} framkvæmd af "
+"{$reviewerName} er {$reviewDueDate}."
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"{$reviewerName} hefur hafnað ritrýni í umferð {$round} fyrir {$submissionId}."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"{$reviewerName} hefur samþykkt ritrýni í umferð {$round} fyrir "
+"{$submissionId}."
+
+msgid "log.editor.archived"
+msgstr "Innsending {$submissionId} hefur verið vistuð í safni (archived)."
+
+msgid "log.editor.restored"
+msgstr "Innsending {$submissionId} hefur verið sett aftur í verkröðina."
+
+msgid "log.editor.editorAssigned"
+msgstr ""
+"{$editorName} hefur verið úthlutað sem ritstjóra fyrir innsendingu "
+"{$submissionId}."
+
+msgid "log.proofread.assign"
+msgstr ""
+"{$assignerName} hefur úthlutað {$proofreaderName} fyrir prófarkalestur á "
+"innsendingu {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} hefur skilað {$submissionId} fyrir verkröð."
+
+msgid "notification.removedSubmission"
+msgstr "Fjarlægð innsending."
+
+msgid "notification.type.editing"
+msgstr "Ritstjórn"
+
+msgid "notification.type.reviewing"
+msgstr "Ritrýni"
+
+msgid "notification.type.site"
+msgstr "Viðburðir á síðu"
+
+msgid "notification.type.submissions"
+msgstr "Innsendingar"
+
+msgid "notification.type.public"
+msgstr "Tilkynningar"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Bíður samþykkis."
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr "Þú hefur ekki aðgang að  þessari ritrýniúthlutun."
+
+msgid "payment.directSales.approved"
+msgstr "Samþykkt"
+
+msgid "payment.directSales.notAvailable"
+msgstr "Ekki tiltækt"
+
+msgid "payment.directSales.openAccess"
+msgstr "Opinn aðgangur"
+
+msgid "submission.pdf.download"
+msgstr "Hlaða niður PDF skrá"
+
+msgid "catalog.coverImageTitle"
+msgstr "Forsíðumynd"
+
+msgid "search.results.orderBy.article"
+msgstr "Titill greinar"
+
+msgid "search.results.orderBy.author"
+msgstr "Höfundur"
+
+msgid "search.results.orderBy.date"
+msgstr "Útgáfudagur"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Vinsældir (allra tíma)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Vinsældir (síðasta mánuð)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Mikilvægi"
+
+msgid "search.results.orderDir.asc"
+msgstr "Hækkandi"
+
+msgid "search.results.orderDir.desc"
+msgstr "Lækkandi"

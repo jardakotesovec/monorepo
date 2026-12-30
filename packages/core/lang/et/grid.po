@@ -1,0 +1,63 @@
+msgid ""
+msgstr ""
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "grid.settings"
+msgstr "Seaded"
+
+msgid "grid.action.addItem"
+msgstr "Lisa üksus"
+
+msgid "grid.action.delete"
+msgstr "Kustuta"
+
+msgid "grid.action.remove"
+msgstr "Eemalda"
+
+msgid "grid.action.edit"
+msgstr "Muuda"
+
+msgid "grid.action.addAuthor"
+msgstr "Lisa autor"
+
+msgid "grid.action.deleteAuthor"
+msgstr "Kustuta autor"
+
+msgid "grid.action.settings"
+msgstr "Seaded"
+
+msgid "grid.action.enable"
+msgstr "Luba"
+
+msgid "grid.action.preview"
+msgstr "Eelvaade"
+
+msgid "grid.columns.institution"
+msgstr "Asutus"
+
+msgid "grid.submissionChecklist.title"
+msgstr "Esitamise kontrollnimekiri"
+
+msgid "contributor.listPanel.preview"
+msgstr "Eelvaade"
+
+msgid "contributor.listPanel.preview.format"
+msgstr "Formaat"
+
+msgid "grid.user.selectUser"
+msgstr "Vali kasutaja"
+
+msgid "grid.user.mergeUsers"
+msgstr "Ühenda kasutajad"
+
+msgid "grid.user.mergeUsers.mergeUser"
+msgstr "Ühenda kasutaja"
+
+msgid "grid.user.mergeUsers.allUsers"
+msgstr "Kõik registreeritud kasutajad"
+
+msgid "grid.publication.itemSubmissionId"
+msgstr "Kaastöö ID"

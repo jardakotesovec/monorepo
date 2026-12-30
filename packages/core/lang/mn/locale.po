@@ -1,0 +1,84 @@
+# Gantulga <cybermon@gmail.com>, 2023, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-07-29 09:09+0000\n"
+"Last-Translator: Gantulga <cybermon@gmail.com>\n"
+"Language-Team: Mongolian <http://translate.pkp.sfu.ca/projects/ojs/locale/mn/"
+">\n"
+"Language: mn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Гар аргаар төлбөр төлөх"
+
+msgid "payment.manual.instructions"
+msgstr "Гараар төлөх зааварчилгаа"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "payment.unpaid"
+msgstr "Төлөөгүй"
+
+msgid "payment.waived"
+msgstr "Чөлөөлөгдсөн"
+
+msgid "payment.waive"
+msgstr "Чөлөөлөх"
+
+msgid "payment.type.publication"
+msgstr "Нийтлэлийн хураамж"
+
+msgid "user.role.subscriptionManager"
+msgstr "Захиалгын менежер"
+
+msgid "payment.paid"
+msgstr "Төлсөн"
+
+msgid "payment.requestPublicationFee"
+msgstr "Нийтлэлийн хураамж нэхэмжлэх ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Шаардлагатай талбаруудыг бөглөнө үү."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Шинэ зарлал үүслээ."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Ашиг сонирхлын зөрчлийн удирдамж"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Илгээлтийн үйл явдал"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Илгээлтийг зөвшөөрөх"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Засвар хийх шаардлагатай"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Дахин хянуулахаар илгээх"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Өөр газар илгээхийг санал болгох"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Сэтгэгдлийг үзнэ үү"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"{$submissionId} илгээлтийн {$round}-р үеийн хяналтын зөвлөмжийг хянагч "
+"{$reviewerName}-ийн нэрийн өмнөөс редактор {$editorName} тохирууллаа."
+
+msgid "reviewer.article.decision.decline"
+msgstr "Илгээлтээс татгалзах"
+
+msgid "payment.payNow"
+msgstr "Одоо төлөх"
+
+msgid "payment.paymentReceived"
+msgstr "Төлбөр хүлээн авсан"

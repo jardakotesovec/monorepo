@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: be\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.details"
+msgstr "Дэталі"
+
+msgid "common.itemsPerPage"
+msgstr "Элементаў на старонцы"
+
+msgid "navigation.infoForReaders"
+msgstr "Для чытачоў"

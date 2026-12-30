@@ -1,0 +1,10 @@
+{
+    "name": "pkp/default-theme",
+    "version": "4.0.x-dev",
+    "type": "library",
+    "description": "The default theme of OJS, OMP and OPS 3. A plugin like others.",
+    "license": "GPL-3.0-or-later",
+    "require": {
+        "pkp/core": "*"
+    }
+}

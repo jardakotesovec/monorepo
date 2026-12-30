@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: es_MX\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.abstract"
+msgstr "Resumen"
+
+msgid "common.title"
+msgstr "Título"
+
+msgid "help.toc"
+msgstr "Tabla de contenidos"
+
+msgid "navigation.archives"
+msgstr "Archivos"
+
+msgid "search.author"
+msgstr "Por autor/a"
+
+msgid "search.abstract"
+msgstr "Resumen"
+
+msgid "search.date"
+msgstr "Fecha de publicación"
+
+msgid "search.title"
+msgstr "Título"

@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr ""
+"Bạn không thể tạo URN vì một hoặc nhiều phần của mẫu URN bị thiếu dữ liệu. "
+"Bạn có thể cần chỉ định ấn phẩm cho một số, đặt ID nhà xuất bản hoặc nhập số "
+"trang."

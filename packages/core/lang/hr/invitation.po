@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: hr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "Spremi i nastavi"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "Spremi i nastavi"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "Spremi i nastavi"
+
+msgid "acceptInvitation.privacyStatement.btn"
+msgstr "Izjava o privatnosti"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "Podaci o korisniku"
+
+msgid "acceptInvitation.modal.button"
+msgstr "Pregledajte sve prijave"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "Povratak"
+
+msgid "acceptInvitation.privacyConsent"
+msgstr "Pristanak za privatnost"

@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: is\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Þörf er á titli."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Þörf er á vefslóð."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"Slóðin má aðeins innihalda bókstafi, tölur og táknin _ og -. Hún verður að "
+"byrja og enda á bókstaf eða tölu."

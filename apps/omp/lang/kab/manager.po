@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Language: kab\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.readingTools"
+msgstr "Ifecka n tɣuṛi"
+
+msgid "manager.system.readingTools"
+msgstr "Ifecka n tɣuṛi"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Agbur"
+
+msgid "manager.setup.addItem"
+msgstr "Rnu aferdis"
+
+msgid "manager.setup.addNavItem"
+msgstr "Rnu aferdis"
+
+msgid "manager.setup.details"
+msgstr "Talqayt"
+
+msgid "manager.setup.information"
+msgstr "Talɣut"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "I yimeskaren"
+
+msgid "manager.setup.lists"
+msgstr "Tibdarin"
+
+msgid "manager.setup.note"
+msgstr "Tazmilt"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Sfeḍ"
+
+msgid "doi.editor.preview.objects"
+msgstr "Aferdis"

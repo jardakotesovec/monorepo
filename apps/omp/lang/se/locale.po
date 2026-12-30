@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Language: se\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "catalog.published"
+msgstr "Almmuhuvvon"
+
+msgid "navigation.infoForAuthors"
+msgstr "Čálliide"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Girjerájusbargiide"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Dieđut čálliide"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Dieđut girjerájusbargiide"
+
+msgid "navigation.published"
+msgstr "Almmuhuvvon"
+
+msgid "user.register.privacyStatement"
+msgstr "Persovdnasuodjalus-cealkámuš"
+
+msgid "about.focusAndScope"
+msgstr "Váldofokus ja viidodat"
+
+msgid "about.submissions"
+msgstr "Boahtán čállosat"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Logge sisa"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Registrere iežat"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} dahje {$register} vai beasat sáddet čállosa."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} dahje {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Sádde čállosa sisa"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "geahča iežat sisasáddejuvvon čállosiid"
+
+msgid "about.authorGuidelines"
+msgstr "Čállinrávvagat"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Sisasáddema muitinlistu"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Čálli ferte sázustit ahte sisasáddejuvvon čálus deavdá gáibádusaid mat leat "
+"namuhuvvon vuollelis. Sisasáddejuvvon čálus sáhttá máhcahuvvot jus dat bargu "
+"ii leat čađahuvvon."
+
+msgid "about.copyrightNotice"
+msgstr "Copyright cealkámuš"
+
+msgid "about.privacyStatement"
+msgstr "Persovdnasuodjalus-cealkámuš"
+
+msgid "about.reviewPolicy"
+msgstr "Fágaguoibmeárvvoštallama proseassa"
+
+msgid "about.openAccessPolicy"
+msgstr "Open Access njuolggadusat"
+
+msgid "search.results.orderBy.article"
+msgstr "Artihkkala namma"
+
+msgid "search.results.orderBy.author"
+msgstr "Čálli"

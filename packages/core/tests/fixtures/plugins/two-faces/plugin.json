@@ -1,0 +1,9 @@
+{
+    "name": "two-faces",
+    "apps": ["ojs", "omp"],
+    "title": "plugins.twoFaces.title",
+    "description": "plugins.twoFaces.description",
+    "version": "1.0.0",
+    "namespace": "TwoFaces\\",
+    "provider": {"ojs": "Ojs\\TwoFacesPlugin", "omp": "Omp\\TwoFacesPlugin"}
+}

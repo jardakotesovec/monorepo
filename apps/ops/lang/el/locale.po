@@ -1,0 +1,854 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+
+msgid "about.authorGuidelines"
+msgstr "Οδηγίες για τους Συγγραφείς"
+
+msgid "about.contact"
+msgstr "Επικοινωνία"
+
+msgid "about.copyrightNotice"
+msgstr "Δήλωση Πνευματικών Δικαιωμάτων"
+
+msgid "about.editorialPolicies"
+msgstr "Πολιτικές Σύνταξης"
+
+msgid "about.focusAndScope"
+msgstr "Θεματική περιοχή και περιεχόμενο"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Συνδεθείτε"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Ξεκινήστε μία νέα υποβολή"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Εγγραφείτε"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} ή {$register} για να κάνετε μία υποβολή."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} ή {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Κάντε μια νέα υποβολή στην ενότητα <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "Προβολή των υποβολών που εκκρεμούν"
+
+msgid "about.openAccessPolicy"
+msgstr "Πολιτική ανοικτής πρόσβασης"
+
+msgid "about.privacyStatement"
+msgstr "Πολιτική Προστασίας Προσωπικών Δεδομένων"
+
+msgid "about.publicationFrequency"
+msgstr "Συχνότητα δημοσίευσης"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Λίστα Ελέγχου Προετοιμασίας Υποβολής"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Κατά την υποβολή εργασιών στο περιοδικό, ζητείται από τους Συγγραφείς να επιβεβαιώσουν ότι η υποβολή ανταποκρίνεται στα ακόλουθα κριτήρια. Μη συμβατές υποβολές ενδέχεται να επιστραφούν στους Συγγραφείς."
+
+msgid "about.submissions"
+msgstr "Υποβολές"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Η διαδρομή πρέπει να αρχίζει και να λήγει με αλφαριθμητικό χαρακτήρα και να περιέχει μόνο αλφαριθμητικούς χαρακτήρες, κάτω παύλες ή παύλες."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Απαιτείται διαδρομή για το περιοδικό."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Απαιτείται τίτλος για το περιοδικό."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Ενδέχεται να μην υπάρχουν πλήρεις μεταφράσεις για τις επιλεγμένες γλώσσες."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>ΣΗΜΕΙΩΣΗ!</h4>\n        <p>Δεν ήταν δυνατή η αυτόματη αντικατάσταση του αρχείου ρυθμίσεων από το σύστημα. Για να εφαρμόσετε τις αλλαγές, θα πρέπει να ανοίξετε το <tt>config.inc.php</tt> με έναν κατάλληλο επεξεργαστή κειμένου και να αντικαταστήσετε τα περιεχόμενά του με τα περιεχόμενα του παρακάτω πεδίου κειμένου.</p>"
+
+msgid "archive.archivesPageNumber"
+msgstr "Αρχείο - Σελίδα {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Περίληψη"
+
+msgid "article.authors"
+msgstr "Συγγραφείς"
+
+msgid "article.details"
+msgstr "Λεπτομέρειες"
+
+msgid "article.metadata"
+msgstr "Μεταδεδομένα"
+
+msgid "article.subject"
+msgstr "Λέξεις-κλειδιά"
+
+msgid "author.submit"
+msgstr "Νέα υποβολή"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} Τεκμήρια"
+
+msgid "catalog.category.heading"
+msgstr "Όλα τα Τεκμήρια"
+
+msgid "common.homePageHeader.altText"
+msgstr "Κεφαλίδα αρχικής σελίδας"
+
+msgid "common.payment"
+msgstr "Πληρωμή"
+
+msgid "common.payments"
+msgstr "Πληρωμές"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Ανάλυση δεδομένων"
+
+msgid "default.genres.dataSet"
+msgstr "Σύνολο δεδομένων"
+
+msgid "default.genres.researchInstrument"
+msgstr "Ερευνητικό όργανο"
+
+msgid "default.genres.researchMaterials"
+msgstr "Ερευνητικά υλικά"
+
+msgid "default.genres.researchResults"
+msgstr "Ερευνητικά αποτελέσματα"
+
+msgid "default.genres.sourceTexts"
+msgstr "Κείμενα πηγής"
+
+msgid "default.genres.transcripts"
+msgstr "Μεταγραφές"
+
+msgid "default.groups.abbrev.editor"
+msgstr "ΕΠ"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "ΑΞ"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "ΔΣΠ"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Αξιολογητής"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Διαχειριστής Συνδρομής"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Αξιολογητές"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Διαχειριστές Συνδρομής"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Εκχώρηση του DOI {$pubId} σε αυτό το {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "Το DOI {$pubId} εκχωρήθηκε επιτυχώς. Για να το επεξεργαστείτε, επισκεφθείτε την <a href=\"{$doiManagementLink}\">Σελίδα Διαχείρισης DOI </a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "Το DOI δεν μπορεί να εκχωρηθεί γιατί λείπει η προσαρμοσμένη κατάληξη."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "Το DOI {$pubId} δεν μπορεί να εκχωρηθεί καθώς περιέχει ένα μοτίβο που δεν μπορεί να επιλυθεί."
+
+msgid "doi.editor.assigned"
+msgstr "Το DOI έχει εκχωρηθεί σε αυτό το {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Αυτό που βλέπετε είναι μια προεπισκόπηση του DOI. Επιλέξτε το πλαίσιο ελέγχου και αποθηκεύστε τη φόρμα για να εκχωρήσετε το DOI."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Καθαρισμός"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Θέλετε σίγουρα να διαγράψετε το υπάρχον DOI;"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "Το DOI δεν μπορεί να εκχωρηθεί, καθώς λείπει η προσαρμοσμένη κατάληξη."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Ανάθεση"
+
+msgid "doi.editor.doi.description"
+msgstr "Το DOI πρέπει να ξεκινάει με {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "τυπογραφικό δοκίμιο"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Το συγκεκριμένο DOI χρησιμοποιείται ήδη για ένα άλλο δημοσιευμένο στοιχείο. Παρακαλώ εισάγετε ένα μοναδικό DOI για κάθε στοιχείο."
+
+msgid "doi.editor.missingPrefix"
+msgstr "Το DOI πρέπει να ξεκινάει με {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "Το DOI δεν μπορεί να εκχωρηθεί, καθώς περιέχει ένα μοτίβο που δεν επιλύεται."
+
+msgid "doi.editor.preview.objects"
+msgstr "Αντικείμενο"
+
+msgid "doi.editor.preview.publication"
+msgstr "Το DOI για αυτή τη δημοσίευση θα είναι {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Δεν έχει εκχωρηθεί DOI σε αυτή τη δημοσίευση."
+
+msgid "doi.manager.displayName"
+msgstr "DOIs"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Εκ νέου εκχώρηση DOIs"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Θέλετε σίγουρα να διαγράψετε όλα τα υπάρχοντα DOIs;"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Εάν αλλάξετε τις ρυθμίσεις των DOI, τα DOI που έχουν ήδη εκχωρηθεί δεν θα επηρεαστούν. Μόλις αποθηκευτούν οι ρυθμίσεις των DOI, χρησιμοποιήστε αυτό το κουμπί για να διαγράψετε όλα τα υπάρχοντα DOI, ώστε οι νέες ρυθμίσεις να εφαρμοστούν στα υπάρχοντα αντικείμενα."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Παρακαλώ εισάγετε το μοτίβο κατάληξης του DOI για τα τυπογραφικά δοκίμια."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "για τυπογραφικά δοκίμια"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Παρακαλώ επιλέξτε τα δημοσιευμένα αντικείμενα στα οποία θα αποδοθούν Αναγνωριστικοί Κωδικοί Ψηφιακών Αντικειμένων (DOI):"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Εικόνα εξωφύλλου"
+
+msgid "editor.issues.pages"
+msgstr "Σελίδες"
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "Η υποβολή με τίτλο {$title} απορρίφθηκε και μεταφέρθηκε στο αρχείο. Έχουν αποσταλεί όλες οι ειδοποιήσεις, εκτός από όσες επιλέξατε να παραλείψετε."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Αρχεία που έχουν ήδη μεταφορτωθεί σε οποιοδήποτε στάδιο υποβολής μπορούν να προστεθούν στον κατάλογο για διόρθωση τυπογραφικών δοκιμίων, επιλέγοντας το πλαίσιο ελέγχου \"Συμπερίληψη\" παρακάτω και πατώντας Αναζήτηση"
+
+msgid "editor.submissionArchive"
+msgstr "Αρχείο υποβολών"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Το ποσό πληρωμής"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Το νόμισμα του ποσού πληρωμής, όπως πχ το δολάριο ΗΠΑ"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Το όνομα του τρόπου πληρωμής"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nΕπισκεφθείτε τον ιστότοπό μας για να διαβάσετε την <a href=\"{$announcementUrl}\">πλήρη ανακοίνωση</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Ολοκλήρωση δημιουργίας τυπογραφικών δοκιμίων"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Αίτημα σελιδοποίησης"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Έχουμε λάβει ένα αίτημα για αλλαγή του κωδικού πρόσβασής σας για τον ιστότοπο {$siteTitle}.<br />\n<br />\nΕάν δεν κάνατε εσείς το εν λόγω αίτημα, παρακαλούμε αγνοήστε το μήνυμα αυτό και ο κωδικός πρόσβασής σας δε θα αλλάξει. Εάν επιθυμείτε να αλλάξετε τον κωδικό πρόσβασής σας, ακολουθήστε τον παρακάτω σύνδεσμο.<br />\n<br />\nΑλλαγή του κωδικού πρόσβασής μου: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Επιβεβαίωση αλλαγής κωδικού πρόσβασης"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Επιβεβαίωση υποβολής"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nΈχετε δημιουργήσει λογαριασμό στο περιοδικό {$contextName}, αλλά για να αρχίσετε να τον χρησιμοποιείτε, πρέπει πρώτα να επικυρώσετε τη διεύθυνση email σας. Για να το κάνετε αυτό, απλά ακολουθήστε τον παρακάτω σύνδεσμο:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nΣας ευχαριστούμε,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Επικύρωση του λογαριασμού σας"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nΈχετε δημιουργήσει έναν λογαριασμό με τον δικτυακό τόπο: {$siteTitle}, αλλά πριν αρχίσετε να το χρησιμοποιείτε, πρέπει να επικυρώσετε τον λογαριασμό email σας. Για να το κάνετε αυτό, απλώς ακολουθήστε τον παρακάτω σύνδεσμο:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nΕυχαριστούμε,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Επικυρώστε τον λογαριασμό σας"
+
+msgid "grid.action.addGalley"
+msgstr "Προσθήκη τυπογραφικού δοκιμίου"
+
+msgid "grid.action.approveProof"
+msgstr "Έγκριση αυτού του διορθωμένου δοκιμίου για συμπερίληψη στο τυπογραφικό δοκίμιο."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Αυτό το διορθωμένο δοκίμιο εγκρίθηκε για συμπερίληψη στο τυπογραφικό δοκίμιο."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Εγκρίνετε αυτό το τυπογραφικό δοκίμιο για δημοσίευση.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Αποσύρετε την έγκριση για αυτό το τυπογραφικό δοκίμιο.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Έγκριση τυπογραφικού δοκιμίου"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Εγκρίθηκε"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Σε αναμονή έγκρισης"
+
+msgid "grid.genres.title.short"
+msgstr "Συνιστώσες"
+
+msgid "help.goToEditPage"
+msgstr "Επεξεργασία {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Επιστροφή στα αποτελέσματα της αναζήτησης"
+
+msgid "log.editor.archived"
+msgstr "Η υποβολή {$submissionId} αρχειοθετήθηκε."
+
+msgid "log.editor.editorAssigned"
+msgstr "Ο/Η {$editorName} έχει αναλάβει ως Επιμελητής της υποβολής {$submissionId}."
+
+msgid "log.editor.restored"
+msgstr "Η υποβολή {$submissionId} επανατοποθετήθηκε στη σειρά αναμονής."
+
+msgid "log.proofread.assign"
+msgstr "Ο/Η {$assignerName} ανέθεσε στον/ην {$proofreaderName} τη διόρθωση του τυπογραφικού δοκιμίου της υποβολής {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "Ο/Η {$proofreaderName} υπέβαλε το {$submissionId} για προγραμματισμό."
+
+msgid "log.review.reviewAccepted"
+msgstr "Ο/Η {$reviewerName} έχει αποδεχτεί το αίτημα αξιολόγησης του {$round}ου γύρου για την υποβολή {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "Ο/Η {$reviewerName} έχει απορρίψει το αίτημα αξιολόγησης του {$round}ου γύρου για την υποβολή {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "Ως ημερομηνία λήξης για τον γύρο αξιολόγησης {$round} της υποβολής {$submissionId} από τον/την {$reviewerName} έχει οριστεί η {$reviewDueDate}."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Η Υποβολή Απορρίφθηκε"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Δημιουργήθηκε Νέα Έκδοση"
+
+msgid "manager.language.forms"
+msgstr "Φόρμες"
+
+msgid "manager.language.submissions"
+msgstr "Υποβολές"
+
+msgid "manager.language.ui"
+msgstr "Διεπαφή Χρήστη"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Αυτός ο σύνδεσμος θα εμφανίζεται μόνο εάν έχετε συμπληρώσει τα στοιχεία επικοινωνίας στην περιοχή Ρυθμίσεις > Επικοινωνία."
+
+msgid "manager.people.allUsers"
+msgstr "Όλοι οι εγγεγραμμένοι Χρήστες"
+
+msgid "manager.people.confirmDisable"
+msgstr "Απενεργοποίηση του Χρήστη; Δεν θα επιτρέπεται στον Χρήστη τη σύνδεση στο σύστημα.\n\n        Προαιρετικά, μπορείτε να ενημερώσετε τον Χρήστη για τους λόγους απενεργοποίησης του λογαριασμού του."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Ανάθεση ρόλου σε υπάρχοντα Χρήστη"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Επιλέξτε έναν ή περισσότερους Χρήστες για συγχώνευση με τον λογαριασμό ενός άλλου Χρήστη (π.χ. σε περίπτωση όπου ένας Χρήστης έχει δύο λογαριασμούς). Ο λογαριασμός(-οί) που επιλέχθηκε πρώτος θα διαγραφεί και όλες οι υποβολές, οι αναθέσεις, κτλ. θα αποδοθούν στον δεύτερο λογαριασμό."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Επιλέξτε έναν Χρήστη στον οποίο θα αποδοθούν οι εργασίες και αναθέσεις του προηγούμενου Χρήστη."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Δεν απαιτούνται περιλήψεις"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Είστε βέβαιοι ότι επιθυμείτε να διαγράψετε οριστικά την ενότητα αυτή;"
+
+msgid "manager.sections.create"
+msgstr "Δημιουργία ενότητας"
+
+msgid "manager.sections.policy"
+msgstr "Πολιτική ενότητας"
+
+msgid "manager.sections.wordCount"
+msgstr "Καταμέτρηση λέξεων"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr ""
+"Καθορίστε ένα όριο λέξεων για τις περιλήψεις αυτής της ενότητας (εισάγετε 0 "
+"αν δεν υπάρχει όριο)."
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Περιεχόμενο"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Προσθήκη περιεχομένου στο μενού \"Σχετικά\""
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Προσθήκη αντικειμένου στη λίστα ελέγχου"
+
+msgid "manager.setup.addItem"
+msgstr "Προσθήκη περιεχομένου"
+
+msgid "manager.setup.addNavItem"
+msgstr "Προσθήκη περιεχομένου"
+
+msgid "manager.setup.addSponsor"
+msgstr "Προσθήκη οργανισμού χορηγίας"
+
+msgid "manager.setup.announcements"
+msgstr "Ανακοινώσεις"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Πρόσθετες πληροφορίες"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Εισαγάγετε τυχόν πληροφορίες που θέλετε να εμφανίζονται στη σελίδα ανακοινώσεων."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Βήμα 5. Διαμόρφωση της όψης του περιοδικού"
+
+msgid "manager.setup.details"
+msgstr "Λεπτομέρειες"
+
+msgid "manager.setup.discipline"
+msgstr "Επιστημονικά πεδία και υπο-πεδία"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(π.χ., Ιστορία, Εκπαίδευση, Κοινωνιολογία, Ψυχολογία, Πολιτισμικές σπουδές, Νομική)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Απόφαση Επιμελητή"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Διεύθυνση αποστολής σφαλμάτων"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Μηνύματα σφάλματος για μη επιτυχή παράδοση ηλεκτρονικών μηνυμάτων θα αποστέλονται στη συγκεκριμένη διεύθυνση."
+
+msgid "manager.setup.emailSignature"
+msgstr "Υπογραφή"
+
+msgid "manager.setup.emails"
+msgstr "Αναγνώριση μηνυμάτων"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Ενεργοποίηση ανακοινώσεων"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Θεματική περιοχή και περιεχόμενο"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Οδηγίες προς τους Συγγραφείς για την ευρετηρίαση του έργου τους"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Απαιτείται η διεύθυνση ηλεκτρονικού ταχυδρομείου του κύριου προσώπου επαφής."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Απαιτείται το όνομα του κύριου προσώπου επαφής."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Απαιτείται ο αριθμός των Αξιολογητών ανά υποβολή."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Απαιτείται η διεύθυνση ηλεκτρονικού ταχυδρομείου για την υποστήριξη Χρηστών."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Απαιτείται το όνομα του Υπεύθυνου Υποστήριξης."
+
+msgid "manager.setup.generalInformation"
+msgstr "Γενικές πληροφορίες"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Βήμα 1. Λεπτομέρειες"
+
+msgid "manager.setup.guidelines"
+msgstr "Κατευθυντήριες γραμμές"
+
+msgid "manager.setup.information"
+msgstr "Πληροφορίες"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Για Συγγραφείς"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Για Υπευθύνους βιβλιοθηκών"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Για Αναγνώστες"
+
+msgid "manager.setup.institution"
+msgstr "Ίδρυμα"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Τεκμήρια ανά σελίδα"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Περιορίστε τον αριθμό τεκμηρίων (για παράδειγμα, υποβολές, χρήστες ή αναθέσεις επιμέλειας) που εμφανίζονται σε κάθε σελίδα μιας λίστας."
+
+msgid "manager.setup.labelName"
+msgstr "Όνομα πεδίου"
+
+msgid "manager.setup.lists"
+msgstr "Λίστες"
+
+msgid "manager.setup.look"
+msgstr "Εμφάνιση του περιοδικού"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Διαχείριση βασικών βημάτων επιμέλειας"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Ρυθμίσεις διαχείρισης και δημοσίευσης"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Δεν έχει μεταφορτωθεί κάποιο αρχείο εικόνας."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Δεν έχει μεταφορτωθεί κάποιο αρχείο μορφοποίησης."
+
+msgid "manager.setup.note"
+msgstr "Σημείωση"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Εμφάνιση στην Αρχική Σελίδα"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Πόσες ανακοινώσεις θα εμφανίζονται στην Αρχική Σελίδα. Αφήστε το κενό για να μην εμφανίζεται κανένα."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Σύνδεσμοι σελίδας"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Περιορίστε τον αριθμό των συνδέσμων που θα εμφανίζονται σε κάθε σελίδα μιας λίστας."
+
+msgid "manager.setup.onlineIssn"
+msgstr "Διαδικτυακό ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Πολιτικές"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN εντύπου"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Οδηγίες διόρθωσης τυπογραφικών δοκιμίων"
+
+msgid "manager.setup.publisher"
+msgstr "Εκδότης"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Σύνδεση αναφορών"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Για την προβολή των περιεχομένων του περιοδικού, απαιτείται εγγραφή και σύνδεση των Χρηστών στον ιστότοπο."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Κατευθυντήριες γραμμές αξιολόγησης"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Αυτοματοποιημένες υπενθυμίσεις μέσω μηνυμάτων"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Περιορισμός πρόσβασης σε αρχεία"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Οι Αξιολογητές θα έχουν πρόσβαση στο αρχείο υποβολής μόνο αφού αποδεχτούν το αίτημα αξιολόγησης."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Ενεργοποίηση πρόσβασης Αξιολογητή με ένα κλικ."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Να συμπεριλαμβάνεται ένας ασφαλής σύνδεσμος στην πρόσκληση μέσω ηλεκτρονικού ταχυδρομείου στους Αξιολογητές."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Ευρετηρίαση μηχανών αναζήτησης"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Βοηθήστε τις μηχανές αναζήτησης όπως το Google να ανακαλύψουν και να εμφανίσουν τον ιστότοπό σας. Σας συνιστούμε να υποβάλετε τον <a href=\"{$sitemapUrl}\" target=\"_blank\">χάρτη ιστότοπου</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Ενότητες και Επιμελητές ενότητας"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Να προβάλλονται πάντα οι σύνδεσμοι των τυπογραφικών δοκιμίων και να υποδεικνύεται η περιορισμένη πρόσβαση."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Πρόσβαση στον Ιστότοπο"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(π.χ., Φωτοσύνθεση; Μαύρες τρύπες; Πρόβλημα των χαρτών των τεσσάρων χρωμάτων; Θεωρία Bayes)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Λέξεις-κλειδιά"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Παραθέστε παραδείγματα λέξεων-κλειδιών ή θεμάτων για την καθοδήγηση των Συγγραφέων"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Οδηγίες υποβολής"
+
+msgid "manager.setup.submissions.description"
+msgstr "Οδηγίες προς τους Συγγραφείς, πνευματικά δικαιώματα και ευρετηρίαση (συμπεριλαμβανομένης της εγγραφής)"
+
+msgid "manager.setup.typeExamples"
+msgstr "(π.χ., Ιστορική έρευνα, Πειραμα, Λογοτεχνική ανάλυση, Έρευνα/συνέντευξη)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Τύπος (Μέθοδος/Προσέγγιση)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Παραθέστε παραδείγματα σχετικών τύπων έρευνας, μεθόδων και προσεγγίσεων για το συγκεκριμένο πεδίο"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Εικόνα τίτλου"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Κείμενο τίτλου"
+
+msgid "manager.setup.userRegistration"
+msgstr "Εγγραφή Χρήστη"
+
+msgid "navigation.infoForAuthors"
+msgstr "Για Συγγραφείς"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Πληροφορίες για Συγγραφείς"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Για Υπεύθυνους βιβλιοθηκών"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Πληροφορίες για Υπευθύνους βιβλιοθηκών"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Σε αναμονή έγκρισης"
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Αναθέστε σε έναν Χρήστη να δημιουργήσει τυπογραφικά δοκίμια, χρησιμοποιώντας "
+"τον σύνδεσμο \"Ανάθεση\" στον κατάλογο των συμμετεχόντων."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Αναμονή για τυπογραφικά δοκίμια"
+
+msgid "notification.type.editing"
+msgstr "Επεξεργασία συμβάντων"
+
+msgid "notification.type.public"
+msgstr "Δημόσιες ανακοινώσεις"
+
+msgid "notification.type.reviewing"
+msgstr "Συμβάντα αξιολόγησης"
+
+msgid "notification.type.site"
+msgstr "Συμβάντα ιστοτόπου"
+
+msgid "notification.type.submissions"
+msgstr "Συμβάντα υποβολής"
+
+msgid "notification.type.userComment"
+msgstr "Ένας Αναγνώστης έχει κάνει ένα σχόλιο για το \"{$title}\""
+
+msgid "publication.editorEditWarning"
+msgstr "Προειδοποίηση: Αυτή η έκδοση έχει ήδη δημοσιευτεί. Η επεξεργασία της ενδέχεται να επηρεάσει το δημοσιευμένο περιεχόμενο."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (ανενεργό)"
+
+msgid "publication.publishedIn"
+msgstr "Δημοσιεύτηκε στο <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Προγραμματισμένο για δημοσίευση στο  <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "Εισήγηση"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Βήματα αξιολόγησης"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Υποβάλετε την εισήγηση και την αξιολόγησή σας, για την ολοκλήρωση της διαδικασίας. Πριν υποβάλετε την εισήγηση, θα πρέπει να εισάγετε τα σχόλιά σας, ή να μεταφορτώσετε κάποιο αρχείο με την αξιολόγηση."
+
+msgid "search.authorDetails"
+msgstr "Στοιχεία Συγγραφέα"
+
+msgid "search.results.orderBy"
+msgstr "Διάταξη αποτελεσμάτων ανά:"
+
+msgid "search.results.orderBy.author"
+msgstr "Συγγραφέα"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Επισκεψιμότητα (σε όλο το χρονικό διάστημα)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Επισκεψιμότητα (τον τελευταίο μήνα)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Συνάφεια"
+
+msgid "search.results.orderDir.asc"
+msgstr "Με αύξουσα σειρά"
+
+msgid "search.results.orderDir.desc"
+msgstr "Με φθίνουσα σειρά"
+
+msgid "section.abbreviation"
+msgstr "Συντομογραφία"
+
+msgid "section.any"
+msgstr "Όλες οι ενότητες"
+
+msgid "section.section"
+msgstr "Ενότητα"
+
+msgid "section.title"
+msgstr "Τίτλος ενότητας"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Δημοσιευμένες Υποβολές"
+
+msgid "stats.publications.abstracts"
+msgstr "Περιλήψεις"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Σύνολο προβολών περίληψης κατά ημερομηνία"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Σύνολο προβολών αρχείων κατά ημερομηνία"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Για Συγγραφείς και Επιμελητές"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Μόνο για Επιμελητές"
+
+msgid "submission.complete"
+msgstr "Εγκρίθηκε"
+
+msgid "submission.copyediting"
+msgstr "Επιμέλεια"
+
+msgid "submission.dashboard.view.published"
+msgstr "Δημοσιευμένες Υποβολές"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "Προγραμματισμένες για δημοσίευση"
+
+msgid "submission.forTheEditors"
+msgstr "Για Αναγνώστες"
+
+msgid "submission.incomplete"
+msgstr "Σε αναμονή για έγκριση"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "Σύνδεσμος περιεχομένου που φιλοξενείται σε εξωτερικό ιστότοπο"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Αυτό το τυπογραφικό δοκίμιο θα είναι διαθέσιμο σε έναν ξεχωριστό ιστότοπο."
+
+msgid "submission.pageProofs"
+msgstr "Διόρθωση τυπογραφικών δοκιμίων"
+
+msgid "submission.queries.production"
+msgstr "Συζητήσεις Παραγωγής"
+
+msgid "submission.round"
+msgstr "Γύρος&nbsp;{$round}"
+
+msgid "submission.sectionOptions"
+msgstr "Επιλογές Ενότητας"
+
+msgid "submission.stage.published"
+msgstr "Δημοσιευμένες"
+
+msgid "submission.status.published"
+msgstr "Δημοσιεύτηκε"
+
+msgid "submission.status.scheduled"
+msgstr "Προγραμματισμένο"
+
+msgid "submission.submit.contributorRole"
+msgstr "Ρόλος Συνεργάτη"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Ξεκινήστε μία νέα υποβολή στο"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Νέα υποβολή"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Πολιτική Προστασίας Προσωπικών Δεδομένων"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Λίστα ελέγχου υποβολής"
+
+msgid "submission.submit.userGroup"
+msgstr "Υποβολή με τον ρόλο μου ως..."
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Προσθέστε οποιαδήποτε πληροφορία θεωρείτε ότι θα πρέπει να γνωρίζει η ομάδα των επιμελητών κατά την αξιολόγηση της υποβολής σας."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "Η υποβολή με τίτλο <strong>{$title}</strong>, θα υποβληθεί στο <strong>{$context}</strong> για αξιολόγηση από επιμελητή. Είστε σίγουροι ότι θέλετε να ολοκληρώσετε αυτήν την υποβολή;"
+
+msgid "submissions.queuedReview"
+msgstr "Υπό αξιολόγηση"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Δεν βρέθηκε το τυπογραφικό δοκίμιο που ζητήθηκε."
+
+msgid "user.profile.profileImage"
+msgstr "Εικόνα προφίλ"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Πρέπει να συναινέσετε στη δήλωση απορρήτου αυτού του ιστότοπου."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Ο κωδικός πρόσβασης που εισάγατε περιέχει λιγότερους χαρακτήρες από τον ελάχιστο επιτρεπτό αριθμό χαρακτήρων."
+
+msgid "user.register.otherContextRoles"
+msgstr "Ζητήστε τους ακόλουθους ρόλους."
+
+msgid "user.register.privacyStatement"
+msgstr "Πολιτική Προστασίας Προσωπικών Δεδομένων"
+
+msgid "user.register.reviewerInterests"
+msgstr "Ενδιαφέροντα αξιολόγησης (θεματικά πεδία και ερευνητικές μέθοδοι):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Ναι, ζητήστε τον ρόλο {$userGroup}."
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Η πρωτότυπη Υποβολή ολοκληρώθηκε."
+
+msgid "section.sections"
+msgstr "Ενότητες"
+
+msgid "archive.archives"
+msgstr "Αρχείο τευχών"

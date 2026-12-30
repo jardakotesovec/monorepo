@@ -1,0 +1,24 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: \n"
+"Language-Team: \n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2021-12-01T09:54:38-07:00\n"
+"POT-Creation-Date: 2021-12-01T09:54:38-07:00\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+
+msgid "sushi.reports.pr.description"
+msgstr "Activities summarized across the press."
+
+msgid "sushi.reports.pr_p1.description"
+msgstr "Press-level usage summarized by Metric_Type."
+
+msgid "sushi.reports.tr.description"
+msgstr "Activities at the book level."
+
+msgid "sushi.reports.tr_b3.description"
+msgstr "Reports on book usage showing all applicable Metric_Types broken down by Access_Type."

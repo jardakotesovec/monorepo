@@ -1,0 +1,19 @@
+msgid ""
+msgstr ""
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.csv.displayName"
+msgstr "Плагін для імпорту даних, розділених табуляцією"
+
+msgid "plugins.importexport.csv.description"
+msgstr "Імпортувати подання до е-видавництв із даних, розділених табуляцією."
+
+msgid "plugins.importexport.csv.noSeries"
+msgstr ""
+"Шлях для серії {$seriesPath} не існує. Неможливо додати до цього подання."
+
+msgid "plugins.importexport.csv.invalidAuthor"
+msgstr "Автор \"{$author}\" має некоректний формат і був пропущений."

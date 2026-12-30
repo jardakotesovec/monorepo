@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Tento plugin umožňuje přiřazení jednotných názvů zdrojů (Uniform Resource Names) k číslům, článkům a sazebnicím, v OJS."
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Čísla"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Články"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Sazebnice"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Pro generaci URN suffixu použijte následující vzor. Použijte %j pro iniciály časopisu, %v pro číslo svazku, %i pro číslo časopisu, %Y pro rok, %a pro ID článku v rámci OJS, %g ID sazebnice v rámci OJS, %p pro číslo stránky a %x pro \"Vlastní identifikátor\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "pro čísla"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "pro články"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "pro sazebnice"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Zadejte, prosím, vzor URN pro čísla."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Zadejte vzor přípony URN pro články."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Zadejte, prosím, vzor URN pro sazebnice."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%j.v%vi%i pro čísla<br />%j.v%vi%i.%a pro články<br />%j.v%vi%i.%a.g%g pro sazebnice."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr "Dokud nebude tato publikace přiřazena k číslu, nemůžete vygenerovat URN."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Nelze vygenerovat URN, protože v jedné nebo více částech vzoru URN chybí data. Možná budete muset publikaci přiřadit problém, nastavit ID vydavatele nebo zadat čísla stránek."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Vymazat URN objektů čísla"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Jste si jisti, že chcete vymazat existující URN objektů čísla?"

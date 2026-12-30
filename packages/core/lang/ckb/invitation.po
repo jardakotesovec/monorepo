@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: ckb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "invitation.role.dateStart"
+msgstr "ڕێککەوتی دەستپێک"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "ڕێککەوتی دەستپێک"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "کۆتا ڕۆژ"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "وەردەکارییەکانی بەکارهێنەر"
+
+msgid "invitation.tableHeader.name"
+msgstr "ناو"

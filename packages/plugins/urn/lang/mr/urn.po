@@ -1,0 +1,79 @@
+msgid ""
+msgstr ""
+"Language: mr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN (संसाधनाचे एकसमान नाव)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "कुठल्या संसाधनांना URN (एकसमान नाव) द्यायचे ते कृपया निवडा."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "संसाधनाच्या एकसमान नावासाठी उपसर्ग (URN Prefix)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "संसाधनाच्या एकसमान नावापुढील जोड (प्रत्यय) (URN Suffix)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "सर्वसाधारण प्रारूप (default patterns) वापरा."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "नियंत्रण क्रमांक (Check Number)"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"नियंत्रण क्रमांकाचे (Check Number) निर्मिती आपोआप केली जाईल आणि शेवटी "
+"संसाधनाच्या एकसमान नावाचा (URN) शेवटचा अंक म्हणून जोडला जाईल."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "URL रिझोल्व्हर"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(उदा. https://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "URN (संसाधनाचे एकसमान नाव) पुन्हा द्या (Reassign)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr ""
+"तुम्ही खात्रीने अस्तित्वात असलेले सगळे URN (संसाधनाची एकसमान नावं) हटवू "
+"इच्छिता का?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr ""
+"सानुकूल प्रत्यय (custom suffix) नसल्याने संसाधनाचे एकसमान नाव (URN) देता येणे"
+" अशक्य आहे."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "नियंत्रण क्रमांकाचा (Check Number) समावेश करा"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "URN {$urnPrefix} त्याच्या उपसर्गाने सुरू होणे आवश्यक आहे."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"कुठल्या कुठल्या प्रकाशनांच्या संसाधनांना URN (एकसमान नाव) द्यायचे ती निवडा:"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"संसाधनाच्या एकसमान नावाचा उपसर्ग (URN Prefix) हा URN चा कधीही न बदलणारा भाग "
+"असतो (उदा. \"urn:nbn:de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"प्रत्येक प्रकाशित लेखासाठी स्वतंत्र संसाधनाच्या एकसमान नावापुढील जोड "
+"(प्रत्यय) (URN Suffix) नोंदवा. प्रत्येक लेखाच्या मेटाडेटा पृष्ठावर तुम्हाला "
+"एक अतिरिक्त एकसमान संसाधनाच्या नावाची (URN) नोंद करायला फील्ड असेल."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"जर तुम्ही तुमचे URN (संसाधनाचे एकसमान नाव) कॉन्फिगरेशन बदलले तर, आधीच "
+"दिलेल्या URN वर परिणाम होणार नाही. एकदा URN कॉन्फिगरेशन सेव्ह झाल्यानंतर, हे "
+"बटण वापरले की अस्तित्वातले सर्व URN पुसून टाकले जाऊन सगळ्या जुन्या ऑब्जेक्टना"
+" नवा URN मिळेल."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "संसाधनाच्या एकसमान नावाच्या उपसर्गाचे (URN Prefix) प्रारूप (pattern) \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt; या स्वरूपात (form) असावे."

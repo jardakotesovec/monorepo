@@ -1,0 +1,11 @@
+{
+    "name": "paypal",
+    "apps": ["ojs", "omp"],
+    "title": "plugins.paymethod.paypal.displayName",
+    "description": "plugins.paymethod.paypal.description",
+    "version": "2.0.0",
+    "namespace": "Paypal\\",
+    "provider": "PaypalPlugin",
+    "settingsName": "paypalpayment",
+    "enabledByDefault": true
+}

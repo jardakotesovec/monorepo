@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.onix30.displayName"
+msgstr "ONIX 3.0 -vientilisäosa"
+
+msgid "plugins.importexport.onix30.description"
+msgstr "Vie teosten kuvailutietoja ONIX 3.0 -muodossa"
+
+msgid "plugins.importexport.onix30.pressMissingFields"
+msgstr ""
+"Julkaisijan asetuksista puuttuu tarvittavia tietoja. Siirry <a href="
+"\"{$url}\">julkaisijan asetuksiin</a> ja täytä puuttuvat tiedot."
+
+msgid "plugins.importexport.onix30.exportSubmissions"
+msgstr "Vie käsikirjoituksia"

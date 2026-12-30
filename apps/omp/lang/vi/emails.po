@@ -1,0 +1,104 @@
+msgid ""
+msgstr ""
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Xác nhận đặt lại mật khẩu"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr ""
+"Chúng tôi đã nhận được yêu cầu đặt lại mật khẩu của bạn cho {$siteTitle}."
+"<br />\n"
+"<br />\n"
+"Nếu bạn không thực hiện yêu cầu này, vui lòng bỏ qua email này và mật khẩu "
+"của bạn sẽ không bị thay đổi. Nếu bạn muốn đặt lại mật khẩu của mình, nhấp "
+"vào URL bên dưới.<br />\n"
+"<br />\n"
+"Đặt lại mật khẩu của tôi: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n"
+"<br />\n"
+"{$siteContactName}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Xác thực tài khoản của bạn"
+
+msgid "emails.userValidateContext.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"Bạn đã tạo một tài khoản với {$contextName}, nhưng trước khi bạn có thể bắt "
+"đầu sử dụng nó, bạn cần xác thực tài khoản email của mình. Để làm điều này, "
+"chỉ cần truy cập liên kết dưới đây:<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"Trân trọng,<br />\n"
+"{$contextSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Kiểm tra tài khoản của bạn"
+
+msgid "emails.userValidateSite.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"Bạn đã tạo 1 tài khoản với {$siteTitle}, nhưng trước khi bắt đầu sử dụng, "
+"bạn cần phải xác nhận email. Để xác nhận, hãy click link dưới đây:<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"Cảm ơn,<br />\n"
+"{$siteSignature}"
+
+msgid "emails.reviewerRegister.subject"
+msgstr "Đăng ký làm Người phản biện cho {$contextName}"
+
+msgid "emails.editorAssign.subject"
+msgstr "Bạn đã được chỉ định là người biên tập cho bài gửi {$contextName}"
+
+msgid "emails.reviewReinstate.subject"
+msgstr "Bạn vẫn còn đang review thêm gì đó cho {$contextName}?"
+
+msgid "emails.reviewDecline.subject"
+msgstr "Không thể nhận đánh giá"
+
+msgid "emails.reviewRemind.subject"
+msgstr "Nhắc việc hoàn thành review"
+
+msgid "emails.editorDecisionAccept.subject"
+msgstr "Bài gửi của bạn đã được chấp nhận cho {$contextName}"
+
+msgid "emails.editorDecisionSkipReview.subject"
+msgstr "Bài gửi của bạn đã được gửi để sao chép"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Bài gửi {$submissionId} đã sẵn sàng xuất bản ở {$contextAcronym}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Hoàn thành bản in"
+
+msgid "emails.emailLink.body"
+msgstr ""
+"Tôi nghĩ rằng bạn có thể quan tâm &quot;{$submissionTitle}&quot; bởi "
+"{$authors} xuất bản trong Vol {$volume}, No {$number} ({$year}) của "
+"{$contextName} tại &quot;{$submissionUrl}&quot;."
+
+msgid "emails.revisedVersionNotify.subject"
+msgstr "Tải lên bản sửa chữa"
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "Hoạt động cho {$month}, {$year}"
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.announcement.body"
+msgstr ""
+"<b>{$announcementTitle}</b><br />\n"
+"<br />\n"
+"{$announcementSummary}<br />\n"
+"<br />\n"
+"Ghé thăm trang web của chúng tôi để đọc <a href=\"{$announcementUrl}\">thông "
+"báo đầy đủ</a>."

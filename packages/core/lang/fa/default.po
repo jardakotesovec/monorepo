@@ -1,0 +1,174 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa_IR\n"
+"Language-Team: \n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2019-11-19T10:49:46+00:00\n"
+"POT-Creation-Date: 2019-11-19T10:49:46+00:00\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+
+msgid "default.groups.name.siteAdmin"
+msgstr "مدیر سایت"
+
+msgid "default.groups.plural.siteAdmin"
+msgstr "مدیران سایت"
+
+msgid "default.groups.name.productionEditor"
+msgstr "مدیر تولید"
+
+msgid "default.groups.plural.productionEditor"
+msgstr "مدیران تولید"
+
+msgid "default.groups.abbrev.productionEditor"
+msgstr "م.تولید"
+
+msgid "default.groups.name.copyeditor"
+msgstr "ویراستار"
+
+msgid "default.groups.plural.copyeditor"
+msgstr "ویراستاران"
+
+msgid "default.groups.abbrev.copyeditor"
+msgstr "ویراستار"
+
+msgid "default.groups.name.proofreader"
+msgstr "بازبین نهایی"
+
+msgid "default.groups.plural.proofreader"
+msgstr "بازبینان نهایی"
+
+msgid "default.groups.abbrev.proofreader"
+msgstr "ب.نهایی"
+
+msgid "default.groups.name.designer"
+msgstr "طراح"
+
+msgid "default.groups.plural.designer"
+msgstr "طراحان"
+
+msgid "default.groups.abbrev.designer"
+msgstr "طراح"
+
+msgid "default.groups.name.internalReviewer"
+msgstr "داور داخلی"
+
+msgid "default.groups.plural.internalReviewer"
+msgstr "داوران داخلی"
+
+msgid "default.groups.abbrev.internalReviewer"
+msgstr "داور.د"
+
+msgid "default.groups.name.marketing"
+msgstr "بازاریاب و مسئول فروش"
+
+msgid "default.groups.plural.marketing"
+msgstr "بازاریاب‌ها و مسئولان فروش"
+
+msgid "default.groups.abbrev.marketing"
+msgstr "بازاریاب"
+
+msgid "default.groups.name.funding"
+msgstr "مدیر مالی"
+
+msgid "default.groups.plural.funding"
+msgstr "مدیران مالی"
+
+msgid "default.groups.abbrev.funding"
+msgstr "م.مالی"
+
+msgid "default.groups.name.indexer"
+msgstr "نمایه کننده"
+
+msgid "default.groups.plural.indexer"
+msgstr "نمایه کنندگان"
+
+msgid "default.groups.abbrev.indexer"
+msgstr "نمایه"
+
+msgid "default.groups.name.layoutEditor"
+msgstr "صفحه‌آرا"
+
+msgid "default.groups.plural.layoutEditor"
+msgstr "صفحه‌آراها"
+
+msgid "default.groups.abbrev.layoutEditor"
+msgstr "صفحه‌آرا"
+
+msgid "default.groups.name.author"
+msgstr "نویسنده"
+
+msgid "default.groups.plural.author"
+msgstr "نویسندگان"
+
+msgid "default.groups.abbrev.author"
+msgstr "نویسنده"
+
+msgid "default.groups.name.translator"
+msgstr "مترجم"
+
+msgid "default.groups.plural.translator"
+msgstr "مترجمان"
+
+msgid "default.groups.abbrev.translator"
+msgstr "مترجم"
+
+msgid "default.groups.name.reader"
+msgstr "خواننده"
+
+msgid "default.groups.plural.reader"
+msgstr "خوانندگان"
+
+msgid "default.groups.abbrev.reader"
+msgstr "خواننده"
+
+msgid "default.genres.other"
+msgstr "سایر"
+
+msgid "default.genres.multimedia"
+msgstr "چندرسانه‌ای"
+
+msgid "default.genres.image"
+msgstr "تصویر"
+
+msgid "default.genres.styleSheet"
+msgstr "استایل شیت"
+
+msgid "default.contextSettings.emailSignature"
+msgstr ""
+
+msgid "default.submission.step.beforeYouBegin"
+msgstr ""
+
+msgid "default.submission.step.uploadFiles"
+msgstr ""
+
+msgid "default.submission.step.contributors"
+msgstr ""
+
+msgid "default.submission.step.details"
+msgstr ""
+
+msgid "default.submission.step.forTheEditors"
+msgstr ""
+
+msgid "default.submission.step.review"
+msgstr ""
+
+#~ msgid "default.contextSettings.checklist.notPreviouslyPublished"
+#~ msgstr "مقاله ارسالی قبلاً چاپ نشده و هم در هیچ مجله دیگری تحت داوری برای چاپ نمی‌باشد. "
+
+#~ msgid "default.contextSettings.checklist.fileFormat"
+#~ msgstr "فایل ارسال شده به فرمت OpenOffice, Microsoft Word, RTF, یا WordPerfect می‌باشد."
+
+#~ msgid "default.contextSettings.checklist.addressesLinked"
+#~ msgstr "در صورت امکان لینک مراجع در داخل متن قرار داده شده است."
+
+#~ msgid "default.contextSettings.checklist.submissionAppearance"
+#~ msgstr "فاصله سطور در متن مقاله تک فاصله‌ای است ، فونت 12 در صورت لزوم از فونت ایتالیک بجای زیرخط دار استفاده شده است ، تمام تصاویر و نمودارها و جداول در خود متن در محل مناسب و یا در انتهای متن قرار داده شده است."
+
+#~ msgid "default.contextSettings.checklist.bibliographicRequirements"
+#~ msgstr "متن مقاله بر طبق اصول مقاله‌نویسی و مرجع‌نگاری اشاره شده در <a href=\"{$indexUrl}/{$contextPath}/about/submissions#authorGuidelines\"> راهنمای نویسندگان </a> می‌باشد. این راهنما در قسمت درباره مجله قابل مشاهده است."

@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Language: uz_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "grid.settings"
+msgstr "Sozlamalar"
+
+msgid "grid.action.addItem"
+msgstr "Element qo'shish"
+
+msgid "grid.action.delete"
+msgstr "O'chirish"
+
+msgid "grid.action.edit"
+msgstr "Tahrirlash"
+
+msgid "grid.action.addAuthor"
+msgstr "Muallif qo'shish"
+
+msgid "grid.action.deleteAuthor"
+msgstr "Muallifni o'chirish"
+
+msgid "grid.action.settings"
+msgstr "Sozlamalar"
+
+msgid "grid.action.enable"
+msgstr "Yoqish"
+
+msgid "grid.reviewForm.title"
+msgstr "Ko'rib chiqish shakllari"
+
+msgid "grid.submissionChecklist.title"
+msgstr "Taqdim etish ro'yxati"
+
+msgid "contributor.listPanel.preview.format"
+msgstr "Format"
+
+msgid "grid.user.selectUser"
+msgstr "Foydalanuvchi -ni tanlang"
+
+msgid "grid.user.mergeUsers"
+msgstr "Foydalanuvchilarni birlashtirish"
+
+msgid "grid.user.mergeUsers.mergeUser"
+msgstr "Birlashtirish"
+
+msgid "grid.user.mergeUsers.allUsers"
+msgstr "Barcha ro'yxatdan o'tgan foydalanuvchilar"
+
+msgid "grid.publication.itemSubmissionId"
+msgstr "Yuborish identifikatori"
+
+msgid "author.users.contributor.name"
+msgstr "Ism"

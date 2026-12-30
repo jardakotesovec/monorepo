@@ -1,0 +1,131 @@
+# rl <biuro@fimagis.pl>, 2022.
+# Adam <koleszka2006@hotmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pl\n"
+"Language-Team: Polish <http://translate.pkp.sfu.ca/projects/pkp-lib/default/pl/>\n"
+"Last-Translator: Adam <koleszka2006@hotmail.com>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2025-10-02 11:52+0000\n"
+"POT-Creation-Date: 2019-11-19T10:49:57+00:00\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "section.default.title"
+msgstr "Artykuły"
+
+msgid "section.default.abbrev"
+msgstr "ART"
+
+msgid "section.default.policy"
+msgstr "Zbiór zasad dla działu"
+
+msgid "default.genres.article"
+msgstr "Tekst artykułu"
+
+msgid "default.contextSettings.authorGuidelines"
+msgstr "<p>Autorzy są proszeni o zgłoszenie materiałów do tego czasopisma. Wszystkie zgłoszenia zostaną ocenione przez redaktora w celu ustalenia czy spełniają cele i zakres tego czasopisma. Te uznane za spełniające zostaną przesłane do recenzji, których wyniki mają pomóc redakcji w podjęciu decyzji o akceptacji albo odrzuceniu do publikacji.</p><p>Jeszcze przed wysłaniem zgłoszenia autorzy są odpowiedzialni za uzyskanie pozwolenia na publikację wszelkich materiałów dołączonych do zgłoszenia, takich jak zdjęcia, dokumenty i zbiory danych. Wszyscy autorzy wskazani w zgłoszeniu muszą wyrazić zgodę na identyfikację jako autorzy. W stosownych przypadkach badania powinny zostać zatwierdzone przez odpowiednią komisję etyczną zgodnie z wymogami prawnymi kraju badania.</p><p>Redaktor może odrzucić zgłoszenie, jeśli nie spełnia ono minimalnych standardów jakości. Przed zgłoszeniem należy upewnić się, że projekt badania i argumenty badawcze są odpowiednio ustrukturyzowane i sformułowane. Tytuł powinien być zwięzły, a abstrakt powinien być niezależny od tekstu. Zwiększy to prawdopodobieństwo, że recenzenci zgodzą się zrecenzować artykuł. Gdy uznasz, że Twoje zgłoszenie spełnia ten standard, postępuj zgodnie z poniższą listą kontrolną, aby przygotować zgłoszenie.</p>"
+
+msgid "default.contextSettings.checklist"
+msgstr "<p>Wszystkie zgłoszenia muszą spełniać następujące wymagania:</p><ul><li>Zgodność ze <a href=\"{$submissionGuidelinesUrl}\"> wskazówkami dla autorów</a>.</li ><li>Brak wcześniejszej publikacji i brak równoległych zgłoszeń w innych czasopismach.</li><li>Dokładność i kompletność wszystkich odniesień.</li><li>Ponumerowanie i oznaczenie wszystkich użytych tabel i rycin.</li><li>Posiadanie pozwoleń na publikację wszystkich użytych zdjęć, zestawów danych i innych materiałów.</li></ul>"
+
+msgid "default.contextSettings.privacyStatement"
+msgstr "<p>Nazwy i adresy e-mail wprowadzone w witrynie tego czasopisma będą używane wyłącznie dla celów określonych przez to czasopismo i nie będą udostępniane nikomu ani do innych celów.</p>"
+
+msgid "default.contextSettings.openAccessPolicy"
+msgstr "To czasopismo zapewnia każdemu natychmiastowy swobodny dostęp do swej zawartości, zgodnie z przekonaniem, że taki dostęp do badań wspiera globalną wymianę wiedzy."
+
+msgid "default.contextSettings.forReaders"
+msgstr "Zachęcamy czytelników do rejestrowania się na liście tych, których powiadamiamy o publikacjach naszego czasopisma. W tym celu kliknij na odsyłacz <a href=\"{$indexUrl}/{$contextPath}/user/register\">Rejestracja</a> znajdujący się w prawym górnym rogu strony głównej czasopisma. Rejestracja zapewni czytelnikowi otrzymywanie wiadomości e-mail ze spisem treści każdego wydania czasopisma. Dodatkowo, lista ta umożliwia czasopismu zdobywanie większego poziomu wsparcia i wzrost czytelnictwa. Zobacz <a href=\"{$indexUrl}/{$contextPath}/about/privacy\"> Oświadczenie o ochronie prywatności</a>, które gwarantuje czytelnikom, że ich nazwy i adresy e-mail nie będą wykorzystane w celach innych niż te określone dla czasopisma."
+
+msgid "default.contextSettings.forAuthors"
+msgstr "Zainteresowany zgłoszeniem swego tekstu do publikacji w naszym czasopiśmie? Polecamy, abyś wcześniej na stronie <a href=\"{$indexUrl}/{$contextPath}/about\">O czasopiśmie</a> przejrzał sekcję zasad czasopisma, a także zapoznał się z naszymi <a href=\"{$indexUrl}/{$contextPath}/about/submissions#authorGuidelines\">wskazówkami dla autorów</a>. Autorzy przed zgłoszeniem muszą <a href=\"{$indexUrl}/{$contextPath}/user/register\">zarejestrować się</a>, a jeżeli już to zrobili, to <a href=\"{$indexUrl}/index/login\">zalogować się</a> i rozpocząć pięciostopniowy proces zgłaszania."
+
+msgid "default.contextSettings.forLibrarians"
+msgstr "Zachęcamy bibliotekarzy naukowych, aby zamieszczali to czasopismo w swoich elektronicznych zbiorach czasopism. Co więcej, system otwartego publikowania tego czasopisma może być odpowiedni dla bibliotekarzy, aby zapewnić członkom ich wydziałów wgląd do czasopism, które wspólnie tworzą (zobacz <a href=\"https://pkp.sfu.ca/ojs\">Open Journal Systems</a>)."
+
+msgid "default.contextSettings.lockssLicense"
+msgstr "To czasopismo wykorzystuje system LOCKSS, aby stworzyć system archiwizacji wśród uczestniczących badaczy i umożliwia tym badaczom tworzenie trwałych archiwów czasopisma w celach utrwalenia i ochrony. <a href=\"https://www.lockss.org/\">Więcej...</a>"
+
+msgid "default.contextSettings.clockssLicense"
+msgstr "To czasopismo wykorzystuje system CLOCKSS, aby stworzyć system archiwizacji wśród uczestniczących badaczy i umożliwia tym badaczom tworzenie trwałych archiwów czasopisma w celach utrwalenia i ochrony. <a href=\"https://www.lockss.org/\">Więcej...</a>"
+
+msgid "default.groups.name.manager"
+msgstr "Administrator czasopisma"
+
+msgid "default.groups.plural.manager"
+msgstr "Administratorzy czasopisma"
+
+msgid "default.groups.abbrev.manager"
+msgstr "ADMIN"
+
+msgid "default.groups.name.editor"
+msgstr "Redaktor czasopisma"
+
+msgid "default.groups.plural.editor"
+msgstr "Redaktorzy czasopisma"
+
+msgid "default.groups.abbrev.editor"
+msgstr "RED"
+
+msgid "default.groups.name.guestEditor"
+msgstr "Redaktor gościnny"
+
+msgid "default.groups.plural.guestEditor"
+msgstr "Redaktorzy gościnni"
+
+msgid "default.groups.abbrev.guestEditor"
+msgstr "RED G"
+
+msgid "default.groups.name.sectionEditor"
+msgstr "Redaktor działu"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "Redaktorzy działu"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "RED DZ"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Menadżer subskrypcji"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Menadżerowie subskrypcji"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "SUB"
+
+msgid "default.genres.researchInstrument"
+msgstr "Narzędzie badawcze"
+
+msgid "default.genres.researchMaterials"
+msgstr "Materiały"
+
+msgid "default.genres.researchResults"
+msgstr "Wyniki badań"
+
+msgid "default.genres.transcripts"
+msgstr "Transkrypcje"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Analiza danych"
+
+msgid "default.genres.dataSet"
+msgstr "Zestaw danych"
+
+msgid "default.genres.sourceTexts"
+msgstr "Kody źródłowe"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Recenzent"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Recenzenci"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "REC"

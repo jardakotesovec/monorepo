@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Fail"
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr ""
+"Anda tidak dapat menghasilkan URN kerana satu atau lebih bahagian corak URN "
+"kekurangan data. Anda mungkin perlu menetapkan penerbitan untuk terbitan, "
+"menetapkan ID penerbit atau memasukkan nombor halaman."

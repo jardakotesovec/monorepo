@@ -1,0 +1,106 @@
+msgid ""
+msgstr ""
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "パスワードリセットの確認"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr ""
+"{$siteTitle}のウェブサイトにログインするパスワードのリセット依頼を受け取りま"
+"した。<br />\n"
+"<br />\n"
+"リセット依頼をした覚えがない場合は、申し訳ありませんが、このメールを無視し、"
+"パスワードは変更しないでください。パスワードのリセットを希望される場合は、下"
+"記のURLをクリックしてください。<br />\n"
+"<br />\n"
+"パスワードのリセット: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n"
+"<br />\n"
+"{$siteContactName}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "アカウントの確認"
+
+msgid "emails.userValidateSite.subject"
+msgstr "アカウントの確認"
+
+msgid "emails.userValidateSite.body"
+msgstr ""
+"{$recipientName}様<br />\n"
+"<br />\n"
+"{$siteTitle}でアカウントを作成しました。このアカウントを有効にするには、メー"
+"ルアドレスの確認が必要です。以下のリンクをクリックして確認してください。<br "
+"/>\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"ありがとうございました。<br />\n"
+"{$siteSignature}"
+
+msgid "emails.reviewerRegister.subject"
+msgstr "ユーザー名『{$contextName}』で査読者として登録されました"
+
+msgid "emails.editorAssign.subject"
+msgstr "『{$contextName}』への投稿の編集者任命のお知らせ"
+
+msgid "emails.reviewRequestSubsequent.subject"
+msgstr "修正された投稿の査読依頼"
+
+msgid "emails.reviewRequestSubsequent.body"
+msgstr ""
+"<p>{$recipientName} 様、</p><p><a href=\"{$reviewAssignmentUrl}\""
+">「{$submissionTitle}」</a> を査読していただき、ありがとうございます。著者は"
+"査読者のフィードバックを考慮し、改訂版を提出しました。この投稿に対して 2 回目"
+"の査読を実施していただけるかどうかお伺いしたく、このメールをお送りします。</p"
+"><p>この投稿を査読していただける場合は、査読の期限は {$reviewDueDate} です。 "
+"<a href=\"{$reviewAssignmentUrl}\">査読手順</a>に従うと、投稿内容の確認、査読"
+"ファイルのアップロード、査読コメントの送信ができます。</p><p><a href=\""
+"{$reviewAssignmentUrl}\""
+">「{$submissionTitle}」</a></p><p><b>概要</b></p>{$submissionAbstract}"
+"<p>査読は <b>{$responseDueDate}</b> までに <a href=\"{$reviewAssignmentUrl}\""
+">承認または拒否</a>してください。</p><p>投稿内容や査読 プロセスに関するご質問"
+"は、お気軽にお問い合わせください。</p><p>この依頼をご検討いただきありがとうご"
+"ざいます。ご協力いただければ幸いです。</p><p>よろしくお願いいたします。</p>{$"
+"signature}"
+
+msgid "emails.reviewCancel.subject"
+msgstr "査読依頼取消のお願い"
+
+msgid "emails.reviewReinstate.subject"
+msgstr "『{$contextName}』のためにまだ査読していただけませんか？"
+
+msgid "emails.reviewDecline.subject"
+msgstr "査読依頼の謝絶"
+
+msgid "emails.reviewRemind.subject"
+msgstr "査読を完了するためのリマインダー"
+
+msgid "emails.editorDecisionAccept.subject"
+msgstr "投稿は『{$contextName}』に採用されました"
+
+msgid "emails.editorDecisionSkipReview.subject"
+msgstr "投稿は原稿整理に送られました"
+
+msgid "emails.layoutRequest.subject"
+msgstr "投稿{$submissionId}は{$contextAcronym}での制作準備が整いました"
+
+msgid "emails.layoutComplete.subject"
+msgstr "ゲラ作成の完了"
+
+msgid "emails.revisedVersionNotify.subject"
+msgstr "改訂版アップロード"
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "{$month}月{$year}年の編集活動"
+
+msgid "emails.announcement.body"
+msgstr ""
+"<b>{$announcementTitle}</b><br />\n"
+"<br />\n"
+"{$announcementSummary}<br />\n"
+"<br />\n"
+"詳しいお知らせを読むためにウェブサイト<a href=\"{$announcementUrl}\">をご覧く"
+"ださい。</a>."

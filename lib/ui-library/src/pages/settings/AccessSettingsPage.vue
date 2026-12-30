@@ -33,7 +33,7 @@ function getTabs() {
 	return [
 		{id: 'users', label: t('manager.users'), component: UsersTab},
 		{id: 'roles', label: t('manager.roles'), component: RolesTab},
-		session.journal.features.bulkEmails && {
+		session.context.features.bulkEmails && {
 			id: 'notify',
 			label: t('manager.setup.notifyUsers'),
 			component: NotifyUsers,

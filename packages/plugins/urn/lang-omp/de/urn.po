@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Dieses Plugin ermöglicht die Zuordnung der Uniform Resource Names zu Monographien, Kapiteln, Publikationsformaten und Dateien in OMP."
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Monographien"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Kapitel"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Veröffentlichungsformate"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Dateien"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Verwenden Sie das unten eingegebene Muster, um URN-Suffixe zu generieren. Verwenden Sie %p für Presseinitialen, %m für die Monographie-ID, %c für die Kapitel-ID, %f für die Veröffentlichungsformat-ID, %s für die Datei-ID und %x für \"Custom Identifier\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "für Monographien"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.chapters"
+msgstr "für Kapitel"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "für Publikationsformate"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.files"
+msgstr "für Dateien"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Bitte geben Sie das URN-Suffix-Muster für Monographien ein."
+
+msgid "plugins.pubIds.urn.manager.settings.urnChapterSuffixPatternRequired"
+msgstr "Bitte geben Sie das URN-Suffixmuster für Kapitel ein."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Bitte geben Sie das URN-Suffix-Muster für Veröffentlichungsformate ein."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSubmissionFileSuffixPatternRequired"
+msgstr "Bitte geben Sie das URN-Suffixmuster für Dateien ein."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%p.%m für Monographien<br />%p.%m.c%c für Kapitel<br />%p.%m.%f für Publikationsformate<br />%p.%m.%s für Dateien."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Sie können keinen URN generieren, da in einem oder mehreren Teilen des URN-Musters Daten fehlen. Möglicherweise müssen Sie die Publikation einer Ausgabe zuordnen, eine Verlags-ID festlegen oder Seitenzahlen eingeben."

@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"Language: bs_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Potvrda o promjeni lozinke"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr ""
+"Zaprimili smo vaš zahtjev za promjenu lozinke za mrežnu stranicu "
+"{$siteTitle}.<br />\n"
+"<br />\n"
+"U slučaju da takav zahtjev niste poslali, molimo vas da ignorirate ovu e-"
+"poštu i vaša će lozinka ostati nepromijenjena. U slučaju da želite "
+"promijeniti lozinku, molimo vas da kliknete na dolje priloženu poveznicu."
+"<br />\n"
+"<br />\n"
+"Promjena lozinke: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n"
+"<br />\n"
+"{$siteContactName}"
+
+#, fuzzy
+msgid "emails.userValidateContext.subject"
+msgstr "Validacija korisničkog računa"
+
+#, fuzzy
+msgid "emails.editorAssign.subject"
+msgstr "Dodjela uredničkog zaduženja"
+
+msgid "emails.reviewCancel.subject"
+msgstr "Povlačenje zamolbe za recenziju"
+
+msgid "emails.reviewDecline.subject"
+msgstr "Nisam u mogućnosti izvršiti recenziju"
+
+#, fuzzy
+msgid "emails.reviewRemind.subject"
+msgstr "Podsjetnik za predaju Recenzije"
+
+#, fuzzy
+msgid "emails.layoutRequest.subject"
+msgstr "Zamolba za prijelom"
+
+#, fuzzy
+msgid "emails.layoutComplete.subject"
+msgstr "Napravljen prijelom"
+
+#, fuzzy
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"

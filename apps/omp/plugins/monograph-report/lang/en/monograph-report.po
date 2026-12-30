@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.monographReport.displayName"
+msgstr "Monograph Report"
+
+msgid "plugins.reports.monographReport.description"
+msgstr "This plugin outputs a report with monographs in the .CSV format."

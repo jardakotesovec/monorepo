@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Language: is\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.browse"
+msgstr "Vafra"
+
+msgid "plugins.block.browse.category"
+msgstr "Flokkar"
+
+msgid "plugins.block.developedBy.displayName"
+msgstr "\"Þróað af\" Blokk"
+
+msgid "plugins.block.developedBy.blockTitle"
+msgstr "Þróað af"
+
+msgid "plugins.block.information.displayName"
+msgstr "Upplýsingablokk"
+
+msgid "plugins.block.information.link"
+msgstr "Upplýsingar"
+
+msgid "plugins.block.languageToggle.displayName"
+msgstr "Blokk til að breyta um tungumál"
+
+msgid "plugins.block.makeSubmission.displayName"
+msgstr "\"Senda inn efni\" blokk"
+
+msgid "plugins.block.makeSubmission.linkLabel"
+msgstr "Senda inn efni"
+
+msgid "plugins.generic.customBlock.content"
+msgstr "Innihald"

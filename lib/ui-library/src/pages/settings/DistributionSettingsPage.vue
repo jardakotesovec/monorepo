@@ -16,7 +16,7 @@ import {getDistributionTabs} from './distribution/distributionTabs.js';
 
 const {t} = useLocalize();
 
-/** The site decides what is collected. Often nothing is left for the journal to choose. */
+/** The site decides what is collected. Often nothing is left for the context to choose. */
 const {data, fetch} = useFetch(useUrl('settings/statistics').apiUrl);
 fetch();
 const hasStatistics = computed(() => {

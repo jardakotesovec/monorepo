@@ -1,0 +1,120 @@
+msgid ""
+msgstr ""
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Аннотация"
+
+msgid "article.authors"
+msgstr "Авторлор"
+
+msgid "article.details"
+msgstr "Деталдар"
+
+msgid "article.metadata"
+msgstr "Метадата"
+
+msgid "article.subject"
+msgstr "Ачкыч сөздөр"
+
+msgid "common.payment"
+msgstr "Төлөм"
+
+msgid "editor.article.coverImage"
+msgstr "Каптама сүрөт"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Формалар"
+
+msgid "manager.language.submissions"
+msgstr "Тапшыруулар"
+
+msgid "manager.language.ui"
+msgstr "Интерфейс"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Ачык жеткиликтүү мазмунду көрүү үчүн колдонуучулар катталып, системага "
+"кириши керек."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Иштебейт)"
+
+msgid "publication.journalIdentity"
+msgstr "Басманын идентификациясы"
+
+msgid "publication.publicationSettings"
+msgstr "Каталогдук жазуу"
+
+msgid "reviewer.article.recommendation"
+msgstr "Сунуш"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Кароо кадамдары"
+
+msgid "search.allJournals"
+msgstr "Бардык басмалар"
+
+msgid "search.authorDetails"
+msgstr "Автордун деталдары"
+
+msgid "search.results.orderBy"
+msgstr "Натыйжаларды тартипке салуу"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Автор жана редактор үчүн"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Редактор үчүн гана"
+
+msgid "submission.copyediting"
+msgstr "Тексттик редакциялоо"
+
+msgid "submission.logType.review"
+msgstr "Кароо"
+
+msgid "submission.preview"
+msgstr "Алдын ала көрүү"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Тапшырма текшерүү тизмеси"
+
+msgid "submissions.published"
+msgstr "Жарыяланган"
+
+msgid "user.profile.profileImage"
+msgstr "Профиль сүрөтү"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Бул сайттын купуялык билдирүүсүнө макулдугуңузду беришиңиз керек."
+
+msgid "editor.issues.pages"
+msgstr "Беттер"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Бул шилтеме Орнотуулар > Байланыш бөлүмүндө маалымат толтурулса гана көрсөтүлөт."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Бул жерде түзүлгөн рецензия формалары рецензенттерге толтурууга берилет, эки "
+"ачык текст кутучасынан турган баштапкы форма ордуна: биринчиси «автор жана "
+"редактор үчүн», экинчиси «редактор үчүн». Рецензия формалары белгилүү бир "
+"басма бөлүмүнө дайындалышы мүмкүн жана редакторлор рецензия дайындоодо кайсы "
+"форманы колдонорун тандап алышат. Бардык учурларда редакторлор рецензияларды "
+"автор менен байланышууда кошууга мүмкүнчүлүк алышат."
+
+msgid "orcid.about.display"
+msgstr ""
+"Сиз iD’ни колдонгонуңузду жана анын ырасталганын көрсөтүү үчүн, биз ORCID iD "
+"белгисин <img src=\"https://info.orcid.org/wp-content/uploads/2020/12/"
+"ORCIDiD_icon16x16.png\" alt=\"iD icon\" width=\"16\" height=\"16\" border=\"0"
+"\"> сиздин атыңыздын жанында материалдын барагында жана коомдук колдонуучу "
+"профилиңизде көрсөтөбүз.<br>\n"
+"\t\tКөбүрөөк маалымат алуу үчүн <a href=\"https://info.orcid.org/"
+"how-should-an-orcid-id-be-displayed/\">ORCID iD кантип көрсөтүлүшү керек</a>."

@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Ce plugin permet l'attribution dans OMP des noms uniformes de ressources (URN) aux monographies, chapitres, formats de publication et fichiers."
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Monographies"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Chapitres"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Formats de publication"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Fichiers"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Utilisez le modèle saisi ci-dessous pour générer des suffixes URN. Utilisez %p pour les initiales de la presse, %m pour l'identifiant de la monographie, %c pour l'identifiant du chapitre, %f pour l'identifiant du format de publication, %s pour l'identifiant du fichier et %x pour \"Identifiant personnalisé\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "pour des livres"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.chapters"
+msgstr "pour des chapitres"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "pour des formats de publication"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.files"
+msgstr "pour des fichiers"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Merci de saisir le motif du suffixe URN pour les livres."
+
+msgid "plugins.pubIds.urn.manager.settings.urnChapterSuffixPatternRequired"
+msgstr "Merci de saisir le motif du suffixe URN pour les chapitres."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Merci de saisir le motif du suffixe URN pour les formats de publication."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSubmissionFileSuffixPatternRequired"
+msgstr "Merci de saisir le motif du suffixe URN pour les fichiers."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%p.%m pour des livres<br />%p.%m.c%c pour des chapitres<br />%p.%m.%f pour des formats de publication<br />%p.%m.%s pour des fichiers."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Vous ne pouvez pas générer un URN car il manque des éléments dans une ou plusieurs parties du modèle URN . Il faut peut-être attribuer cette publication à un numéro, définir un identifiant d'éditeur ou saisir des numéros de pages."

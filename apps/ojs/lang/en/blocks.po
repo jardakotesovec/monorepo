@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.subscription.displayName"
+msgstr "Subscription Block"
+
+msgid "plugins.block.subscription.blockTitle"
+msgstr "Subscription"
+
+msgid "plugins.block.subscription.providedBy"
+msgstr "Access provided by: {$institutionName}"
+
+msgid "plugins.block.subscription.comingFromIP"
+msgstr "Accessed from: {$ip}"
+
+msgid "plugins.block.subscription.loginToVerifySubscription"
+msgstr "Login to access subscriber-only resources."
+
+msgid "plugins.block.subscription.subscriptionRequired"
+msgstr "A subscription is required to access some resources."
+
+msgid "plugins.block.subscription.subscriptionRequired.learnMore"
+msgstr "Learn More"

@@ -1,0 +1,66 @@
+# Andrea Dohovičová <andrea.dohovicova@upjs.sk>, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-06-03 17:16+0000\n"
+"Last-Translator: Andrea Dohovičová <andrea.dohovicova@upjs.sk>\n"
+"Language-Team: Slovak <http://translate.pkp.sfu.ca/projects/ojs/admin/sk/>\n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "admin.settings.security.rateLimit.enable"
+msgstr "Povoliť"
+
+msgid ""
+"admin.scheduledTask.usageStatsLoader.invalidLogEntry.issueAssocTypeNoMatch"
+msgstr "ID čísla sa nezhoduje s ID priradenia."
+
+#~ msgid "admin.contexts.form.edit.success"
+#~ msgstr "{$name} bol úspěšne upravený."
+
+#~ msgid "admin.contexts.form.create.success"
+#~ msgstr "{$name} bol úspešne vytvorený."
+
+#~ msgid "admin.languages.download"
+#~ msgstr "Stiahnuť jazykovú lokalizáciu"
+
+#~ msgid "admin.languages.download.cannotModifyRegistry"
+#~ msgstr ""
+#~ "Nemožno pridať novú jazykovú lokalizáciu do registračného súboru "
+#~ "lokalizácií - typicky \"registry/locales.xml\"."
+
+#~ msgid "admin.languages.download.cannotOpen"
+#~ msgstr "Nemožno otvoriť popisovač jazyka z webovej stránky PKP."
+
+#~ msgid "admin.languages.localeInstalled"
+#~ msgstr "Lokalizácia \"{$locale}\" bola nainštalovaná."
+
+#~ msgid "admin.languages.downloadFailed"
+#~ msgstr ""
+#~ "Sťahovanie jazykovej lokalizácie zlyhalo. Nižšie uvedené chybové hlásenie "
+#~ "popisuje zlyhanie."
+
+#~ msgid "admin.languages.downloadUnavailable"
+#~ msgstr ""
+#~ "<p>Sťahovanie jazykových balíčkov z webu Public Knowledge Project je "
+#~ "momentálne nedostupné pretože: </p>\n"
+#~ "\t<ul>\n"
+#~ "\t\t<li>Váš server nemá, alebo nepovoľuje využitie GNU utility \"tar\". </"
+#~ "li>\n"
+#~ "\t\t<li>OJS nemôže zmeniť lokálny súbor registrácia lokalizácie, typicky  "
+#~ "\"registry/locales.xml\".</li>\n"
+#~ "\t</ul>\n"
+#~ "<p>Jazykové balíčky možno stiahnuť manuálne z  <a href=\"http://pkp.sfu.ca"
+#~ "\">PKP web site</a>.</p>"
+
+#~ msgid "admin.settings.info.success"
+#~ msgstr "Informácie o webe boli úspešne aktualizované."
+
+#~ msgid "admin.settings.config.success"
+#~ msgstr "Nastavenie konfigurácie webu bola úspešne aktualizovaná."
+
+#~ msgid "admin.settings.appearance.success"
+#~ msgstr "Nastavenie vzhľadu webu bola úspešne aktualizovaná."

@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Language: sq\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "Kontakto"
+
+msgid "article.abstract"
+msgstr "Abstrakti"
+
+msgid "article.authors"
+msgstr "Autorët"
+
+msgid "article.details"
+msgstr "Detajet"
+
+#, fuzzy
+msgid "article.metadata"
+msgstr "Metadata"
+
+msgid "article.subject"
+msgstr "Fjalëkyçet"
+
+msgid "manager.language.submissions"
+msgstr "Punimet"
+
+msgid "publication.publicationDate"
+msgstr "Data e publikimit"

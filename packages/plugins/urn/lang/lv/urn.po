@@ -1,0 +1,74 @@
+msgid ""
+msgstr ""
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Lūdzu, izvēlieties objektus, kuriem jāpiešķir URN."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "URN prefikss"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "URN sufikss"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Izmantot noklusējuma modeļus."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Pārbaudes numurs"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Pārbaudes numurs tiks automātiski aprēķināts un pievienots beigās kā URN "
+"pēdējais cipars."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "Atrisinātāja URL"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(piemēram, https://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Piešķirt URN no jauna"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Vai tiešām vēlaties dzēst visus esošos URN?"
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Lūdzu, atlasiet publicēšanas objektus, kuriem tiks piešķirti vienotie "
+"resursu nosaukumi (URN):"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"URN prefikss ir fiksētā, nekad nemainīgā URN daļa (piemēram, \"urn"
+":nbn:de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Ja mainīsiet URN konfigurāciju, tas neietekmēs jau piešķirtos URN. Kad URN "
+"konfigurācija ir saglabāta, izmantojiet šo pogu, lai dzēstu visus esošos "
+"URN, lai jaunie iestatījumi stātos spēkā ar esošajiem objektiem."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Ievadiet individuālu URN sufiksu katram publicētajam vienumam. Papildu URN "
+"ievades lauku atradīsiet katra objekta metadatu lapā."
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "URN nav iespējams piešķirt, jo trūkst pielāgotā sufiksa."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Pievienot pārbaudes numuru"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "URN jāsākas ar {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "URN prefiksa veidnei jābūt formātā \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;."

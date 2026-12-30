@@ -1,5 +1,9 @@
 # Architecture
 
+What a press and a journal have in common is in `packages/core` (`Pkp\Core\…`), what only a journal has in `apps/ojs/app`. Both have the
+same directories. `apps/ojs/app/JournalDefinition.php` tells the core what a journal is. How they work together: [multi-app/prototype.md](../multi-app/prototype.md). Where new code goes:
+[core or application?](../core-or-application.md)
+
 ## The parts
 
     Editorial interface (Vue)  ─┐
@@ -12,19 +16,20 @@
   It has no private endpoints, so whatever the interface can do, a script can.
 - **Blade pages** (`routes/web.php`) are for readers: the journal site, login
   and registration, payments, OAI, feeds.
-- **Models** (`app/Models`) are Eloquent models on the existing tables.
-- **Actions** (`app/Actions/{Area}`) change something when this is more than
+- **Models** (`Models`) are Eloquent models on the existing tables.
+- **Actions** (`Actions/{Area}`) change something when this is more than
   saving a model: `PublishPublication`, `RecordDecision`. One class, one public
   method `handle()`, one transaction. API, console, imports and plugins call the
   same action, so a rule exists once.
-- **Queries** (`app/Queries`) build lists with filters and counts.
-- **Events** (`app/Events`) say that something happened. Mail, notifications,
+- **Queries** (`Queries`) build lists with filters and counts.
+- **Events** (`Events`) say that something happened. Mail, notifications,
   search index, DOIs and statistics hang on listeners, mostly queued.
 
 ## Storage
 
-The tables are those of OJS 3.6. `database/migrations/2026_01_01_*` creates them
-in a new installation; `ojs:upgrade` notes them as run in an existing one.
+The tables are those of OJS 3.6. `database/migrations/2026_01_01_*` of the core and the application create them
+in a new installation; `ojs:upgrade` notes them as run in an existing one, with the batch 0. Older databases go to 3.6 first,
+with its own code (`Pkp\Core\Upgrade\LegacyStep`).
 Migrations from `2026_02_01` on run in both. They add tables, columns and indexes, and bring some values into a new form.
 MySQL cannot undo a migration that was stopped, so each looks for what is there already and can run again.
 
@@ -41,8 +46,8 @@ and plugins add fields in the same way.
 
 Names: `snake_case` in PHP, `camelCase` in the settings table and in JSON.
 
-Numbers in the database become enums (`app/Enums`). `assoc_type` and `assoc_id`
-are polymorphic relations with a morph map (`App\Support\AssocType`).
+Numbers in the database become enums (`Enums`). `assoc_type` and `assoc_id`
+are polymorphic relations with a morph map (`Pkp\Core\Support\AssocType`).
 
 Dates are stored in the time zone of the site (`APP_TIMEZONE`), as they always
 were, and leave the API in ISO 8601 with an offset.
@@ -71,7 +76,7 @@ policy and answers 403. The second is checked in the action and answers 409
 ## Plugins
 
 See [plugins.md](plugins.md). A plugin is a Laravel service provider in
-`plugins/{name}`. All installed plugins are booted; whether one takes effect is
+`plugins/{name}` of the application. All installed plugins are booted; whether one takes effect is
 asked for the current journal. That is what makes plugins work in queue workers.
 
 ## Languages
@@ -80,7 +85,7 @@ The community's `.po` files in `lang/` are the source. `__('submission.title')`
 works in PHP and Blade, `t('submission.title')` in Vue. A missing translation
 falls back to the journal's and then the site's language.
 
-Localized content is an `App\Support\Localized`. Printed in a template it gives
+Localized content is an `Pkp\Core\Support\Localized`. Printed in a template it gives
 the best text for the reader.
 
 ## Performance

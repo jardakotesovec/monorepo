@@ -1,0 +1,860 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+
+msgid "about.authorGuidelines"
+msgstr "คำแนะนำสำหรับผู้เขียน"
+
+msgid "about.contact"
+msgstr "ติดต่อ"
+
+msgid "about.copyrightNotice"
+msgstr "ประกาศลิขสิทธิ์"
+
+msgid "about.editorialPolicies"
+msgstr "นโยบายกองบรรณาธิการ"
+
+msgid "about.focusAndScope"
+msgstr "วัตถุประสงค์และขอบเขต"
+
+msgid "about.onlineSubmissions.login"
+msgstr "เข้าสู่ระบบ"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "ส่งบทความใหม่"
+
+msgid "about.onlineSubmissions.register"
+msgstr "ลงทะเบียน"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} หรือ {$register} เพื่อส่งบทความ"
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} หรือ {$viewSubmissions}"
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "ส่งบทความใหม่ไปยังหมวด <a href=\"{$url}\">{$name}</a>"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "ดูบทความที่อยู่ระหว่างดำเนินการของคุณ"
+
+msgid "about.openAccessPolicy"
+msgstr "นโยบายการเข้าถึงแบบเสรี"
+
+msgid "about.privacyStatement"
+msgstr "คำชี้แจงสิทธิส่วนบุคคล"
+
+msgid "about.publicationFrequency"
+msgstr "กำหนดการเผยแพร่"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "รายการตรวจสอบก่อนส่งบทความ"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "ในขั้นตอนการส่งบทความ ผู้เขียนต้องตรวจสอบว่าบทความเป็นไปตามข้อกำหนดทุกข้อด้านล่าง บทความที่ไม่เป็นไปตามแนวทางเหล่านี้อาจถูกส่งกลับให้ผู้เขียนแก้ไข"
+
+msgid "about.submissions"
+msgstr "การส่งบทความ"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "ที่อยู่วารสารใช้ได้เฉพาะตัวอักษร ตัวเลข เครื่องหมาย _ และ - เท่านั้น และต้องขึ้นต้นและลงท้ายด้วยตัวอักษรหรือตัวเลข"
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "จำเป็นต้องระบุที่อยู่ของวารสาร"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "จำเป็นต้องระบุชื่อวารสาร"
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "ภาษาที่มีเครื่องหมายกำกับอาจมีคำแปลไม่ครบถ้วน"
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>หมายเหตุ!</h4>\n<p>ระบบไม่สามารถเขียนทับไฟล์การตั้งค่าโดยอัตโนมัติได้ หากต้องการใช้การเปลี่ยนแปลงการตั้งค่า โปรดเปิด <tt>config.inc.php</tt> ด้วยโปรแกรมแก้ไขข้อความที่เหมาะสม แล้วแทนที่เนื้อหาในไฟล์ด้วยข้อความในช่องด้านล่าง</p>"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "หมวดนี้ไม่เปิดรับบทความแล้ว"
+
+msgid "archive.archivesPageNumber"
+msgstr "ฉบับย้อนหลัง - หน้า {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "บทคัดย่อ"
+
+msgid "article.authors"
+msgstr "ผู้เขียน"
+
+msgid "article.details"
+msgstr "รายละเอียด"
+
+msgid "article.metadata"
+msgstr "ข้อมูลเมตา"
+
+msgid "article.subject"
+msgstr "คำสำคัญ"
+
+msgid "author.submit"
+msgstr "ส่งบทความใหม่"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} รายการ"
+
+msgid "catalog.category.heading"
+msgstr "รายการทั้งหมด"
+
+msgid "common.homePageHeader.altText"
+msgstr "ส่วนหัวของหน้าหลัก"
+
+msgid "common.payment"
+msgstr "การชำระเงิน"
+
+msgid "common.payments"
+msgstr "การชำระเงิน"
+
+msgid "default.genres.dataAnalysis"
+msgstr "การวิเคราะห์ข้อมูล"
+
+msgid "default.genres.dataSet"
+msgstr "ชุดข้อมูล"
+
+msgid "default.genres.researchInstrument"
+msgstr "เครื่องมือวิจัย"
+
+msgid "default.genres.researchMaterials"
+msgstr "วัสดุหรือข้อมูลสำหรับการวิจัย"
+
+msgid "default.genres.researchResults"
+msgstr "ผลการวิจัย"
+
+msgid "default.genres.sourceTexts"
+msgstr "ข้อความต้นฉบับ"
+
+msgid "default.genres.transcripts"
+msgstr "บันทึกถอดความ"
+
+msgid "default.groups.abbrev.editor"
+msgstr "JE"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "SubM"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "ผู้ประเมิน"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "ผู้จัดการสมาชิกวารสาร"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "ผู้ประเมิน"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "ผู้จัดการสมาชิกวารสาร"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "กำหนด DOI {$pubId} ให้กับ {$pubObjectType} นี้"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI {$pubId} ได้รับการกำหนดแล้ว หากต้องการแก้ไข DOI ให้ไปที่ <a href=\"{$doiManagementLink}\">หน้าการจัดการ DOI</a>"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "ไม่สามารถกำหนด DOI ได้เนื่องจากไม่มีส่วนต่อท้ายแบบกำหนดเอง"
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "ไม่สามารถกำหนด DOI {$pubId} ได้เนื่องจากมีรูปแบบที่ยังไม่ได้รับการแก้ไข"
+
+msgid "doi.editor.assigned"
+msgstr "DOI ถูกกำหนดให้กับ {$pubObjectType} นี้แล้ว"
+
+msgid "doi.editor.canBeAssigned"
+msgstr "สิ่งที่คุณเห็นนี้เป็นการแสดงตัวอย่างของ DOI เลือกช่องทำเครื่องหมายแล้วบันทึกฟอร์มเพื่อกำหนด DOI"
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "ล้างข้อมูล"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "คุณแน่ใจหรือว่าต้องการลบ DOI ที่มีอยู่?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "ไม่สามารถกำหนด DOI ได้เนื่องจากไม่มีส่วนต่อท้ายแบบกำหนดเอง"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "กำหนด"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI ต้องเริ่มต้นด้วย {$prefix}"
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "กัลเลย์"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "ส่วนต่อท้าย DOI ที่ให้ไว้ถูกใช้กับรายการที่เผยแพร่อื่นแล้ว กรุณาใส่ส่วนต่อท้าย DOI ที่ไม่ซ้ำกันสำหรับแต่ละรายการ"
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI ต้องเริ่มต้นด้วย {$doiPrefix}"
+
+msgid "doi.editor.patternNotResolved"
+msgstr "ไม่สามารถกำหนด DOI ได้เนื่องจากมีรูปแบบที่ยังไม่ได้รับการแก้ไข"
+
+msgid "doi.editor.preview.objects"
+msgstr "รายการ"
+
+msgid "doi.editor.preview.publication"
+msgstr "DOI สำหรับการเผยแพร่นี้จะเป็น {$doi}"
+
+msgid "doi.editor.preview.publication.none"
+msgstr "DOI ยังไม่ได้รับการกำหนดให้กับการเผยแพร่นี้"
+
+msgid "doi.manager.displayName"
+msgstr "DOIs"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "กำหนด DOI ใหม่"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "คุณแน่ใจหรือว่าต้องการลบ DOI ที่มีอยู่ทั้งหมด?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "หากคุณเปลี่ยนการกำหนดค่า DOI, DOI ที่ได้รับการกำหนดแล้วจะไม่ถูกเปลี่ยนแปลง เมื่อบันทึกการกำหนดค่า DOI แล้ว ให้ใช้ปุ่มนี้เพื่อลบ DOI ที่มีอยู่ทั้งหมดเพื่อให้การตั้งค่าใหม่มีผลกับวัตถุที่มีอยู่"
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "โปรดใส่รูปแบบส่วนต่อท้าย DOI สำหรับกัลเลย์"
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "สำหรับกัลเลย์"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "โปรดเลือกวัตถุที่เผยแพร่ที่จะมีการกำหนด Digital Object Identifiers (DOI):"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "ภาพปก"
+
+msgid "editor.issues.pages"
+msgstr "หน้า"
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "การส่งงาน, {$title}, ถูกปฏิเสธและถูกเก็บถาวร การแจ้งเตือนทั้งหมดถูกส่งแล้ว ยกเว้นที่คุณเลือกข้าม"
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "ไฟล์ที่เคยอัปโหลดไว้ในขั้นตอนใดของการส่งบทความสามารถเพิ่มลงในรายการพิสูจน์อักษรได้ โดยเลือกช่องรวมด้านล่างแล้วคลิกค้นหา ระบบจะแสดงไฟล์ทั้งหมดที่มีให้เลือกเพื่อเพิ่มลงในรายการ"
+
+msgid "editor.submissionArchive"
+msgstr "คลังบทความ"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "จำนวนเงินที่ต้องชำระ"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "สกุลเงินของจำนวนเงินที่ต้องชำระ เช่น USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "ชื่อประเภทการชำระเงิน"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nโปรดเยี่ยมชมเว็บไซต์ของเราเพื่ออ่าน <a href=\"{$announcementUrl}\">ประกาศฉบับเต็ม</a>"
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "จัดเตรียมไฟล์เผยแพร่เสร็จแล้ว"
+
+msgid "emails.layoutRequest.subject"
+msgstr "บทความ {$submissionId} พร้อมสำหรับการจัดเตรียมเผยแพร่ใน {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "เราได้รับคำขอให้รีเซ็ตรหัสผ่านของคุณสำหรับเว็บไซต์ {$siteTitle}<br />\n<br />\nหากคุณไม่ได้เป็นผู้ส่งคำขอนี้ โปรดเพิกเฉยต่ออีเมลฉบับนี้ รหัสผ่านของคุณจะไม่ถูกเปลี่ยนแปลง <br />\n<br />\nหากต้องการรีเซ็ตรหัสผ่าน โปรดคลิกลิงก์ด้านล่างรีเซ็ตรหัสผ่านของฉัน: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "ยืนยันการรีเซ็ตรหัสผ่าน"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "ยืนยันการส่งงาน"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nคุณได้สร้างบัญชีกับ {$contextName} แล้ว แต่ก่อนเริ่มใช้งาน คุณต้องยืนยันอีเมลของคุณก่อน โดยคลิกลิงก์ด้านล่าง<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nขอบคุณ<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "ยืนยันบัญชีของคุณ"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nคุณได้สร้างบัญชีกับ {$siteTitle} แล้ว แต่ก่อนเริ่มใช้งาน คุณต้องยืนยันอีเมลของคุณก่อน โดยคลิกลิงก์ด้านล่าง<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nขอบคุณ<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "ยืนยันบัญชีของคุณ"
+
+msgid "grid.action.addGalley"
+msgstr "เพิ่มไฟล์เผยแพร่"
+
+msgid "grid.action.approveProof"
+msgstr "อนุมัติไฟล์พิสูจน์นี้เพื่อรวมในไฟล์เผยแพร่"
+
+msgid "grid.action.pageProofApproved"
+msgstr "อนุมัติไฟล์พิสูจน์นี้เพื่อรวมในไฟล์เผยแพร่แล้ว"
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>อนุมัติไฟล์เผยแพร่นี้สำหรับการเผยแพร่</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>ยกเลิกการอนุมัติไฟล์เผยแพร่นี้</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "การอนุมัติไฟล์เผยแพร่"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "อนุมัติแล้ว"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "รอการอนุมัติ"
+
+msgid "grid.genres.title.short"
+msgstr "องค์ประกอบ"
+
+msgid "help.goToEditPage"
+msgstr "แก้ไข {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "กลับไปยังผลการค้นหา"
+
+msgid "log.editor.archived"
+msgstr "ย้ายบทความ {$submissionId} ไปยังคลังแล้ว"
+
+msgid "log.editor.editorAssigned"
+msgstr "มอบหมาย {$editorName} เป็นบรรณาธิการของบทความ {$submissionId} แล้ว"
+
+msgid "log.editor.restored"
+msgstr "นำบทความ {$submissionId} กลับเข้าสู่คิวแล้ว"
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} มอบหมาย {$proofreaderName} ให้พิสูจน์อักษรบทความ {$submissionId} แล้ว"
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} ส่งบทความ {$submissionId} เพื่อกำหนดเผยแพร่แล้ว"
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} ตอบรับการประเมินบทความ {$submissionId} รอบที่ {$round}"
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} ปฏิเสธการประเมินบทความ {$submissionId} รอบที่ {$round}"
+
+msgid "log.review.reviewDueDateSet"
+msgstr "กำหนดวันครบกำหนดการประเมินบทความ {$submissionId} รอบที่ {$round} โดย {$reviewerName} เป็น {$reviewDueDate} แล้ว"
+
+msgid "mailable.layoutComplete.name"
+msgstr "กัลเลย์เสร็จสมบูรณ์"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "สร้างเวอร์ชันใหม่"
+
+msgid "manager.language.forms"
+msgstr "แบบฟอร์ม"
+
+msgid "manager.language.submissions"
+msgstr "การส่ง"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "ลิงก์นี้จะแสดงเฉพาะเมื่อคุณกรอกข้อมูลติดต่อใน การตั้งค่า > ติดต่อ"
+
+msgid "manager.people.allUsers"
+msgstr "ผู้ใช้ที่ลงทะเบียนทั้งหมด"
+
+msgid "manager.people.confirmDisable"
+msgstr "ปิดใช้งานผู้ใช้นี้หรือไม่? ผู้ใช้จะไม่สามารถเข้าสู่ระบบได้\n\nคุณสามารถระบุเหตุผลในการปิดใช้งานบัญชีให้ผู้ใช้ทราบได้ หากต้องการ"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "ลงทะเบียนผู้ใช้ที่มีอยู่แล้ว"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "เลือกผู้ใช้ (หรือหลายคน) เพื่อรวมเข้ากับบัญชีผู้ใช้อีกบัญชีหนึ่ง (เช่น เมื่อบุคคลใดมีบัญชีผู้ใช้สองบัญชี) บัญชีที่เลือกก่อนจะถูกลบและงานใดๆ เช่น การส่ง การมอบหมาย ฯลฯ จะถูกกำหนดให้กับบัญชีที่สอง"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "เลือกผู้ใช้ที่ท่านต้องการให้ผู้ใช้เดิมทำหน้าที่ เช่น การเป็นผู้แต่ง การมอบหมายงานแก้ไข ฯลฯ"
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "ไม่ต้องการบทคัดย่อ"
+
+msgid "manager.sections.confirmDelete"
+msgstr "ท่านแน่ใจหรือว่าต้องการลบส่วนนี้อย่างถาวร?"
+
+msgid "manager.sections.create"
+msgstr "สร้างส่วน"
+
+msgid "manager.sections.policy"
+msgstr "นโยบายส่วน"
+
+msgid "manager.sections.wordCount"
+msgstr "จำนวนคำ"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "จำกัดจำนวนคำในบทคัดย่อสำหรับส่วนนี้ (0 หมายถึงไม่มีการจำกัด)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "เนื้อหา"
+
+msgid "manager.setup.addAboutItem"
+msgstr "เพิ่มรายการเกี่ยวกับ"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "เพิ่มรายการตรวจสอบ"
+
+msgid "manager.setup.addItem"
+msgstr "เพิ่มรายการ"
+
+msgid "manager.setup.addNavItem"
+msgstr "เพิ่มรายการ"
+
+msgid "manager.setup.addSponsor"
+msgstr "เพิ่มองค์กรผู้สนับสนุน"
+
+msgid "manager.setup.announcements"
+msgstr "ประกาศ"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "บทนำ"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "ป้อนข้อมูลที่ท่านต้องการให้แสดงในหน้าประกาศของท่าน"
+
+msgid "manager.setup.customizingTheLook"
+msgstr "ขั้นตอนที่ 5 การปรับแต่งรูปลักษณ์"
+
+msgid "manager.setup.details"
+msgstr "รายละเอียด"
+
+msgid "manager.setup.discipline"
+msgstr "สาขาวิชาการและสาขาย่อย"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(เช่น ประวัติศาสตร์; การศึกษา; สังคมวิทยา; จิตวิทยา; การศึกษาวัฒนธรรม; กฎหมาย)"
+
+msgid "manager.setup.editorDecision"
+msgstr "การตัดสินใจของบรรณาธิการ"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "ที่อยู่อีเมลที่ไม่ได้ส่ง"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "อีเมลที่ไม่สามารถส่งได้จะส่งผลให้มีข้อความแสดงข้อผิดพลาดไปยังที่อยู่นี้"
+
+msgid "manager.setup.emailSignature"
+msgstr "ลายเซ็น"
+
+msgid "manager.setup.emails"
+msgstr "การระบุอีเมล"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "เปิดใช้งานประกาศ"
+
+msgid "manager.setup.focusAndScope"
+msgstr "จุดเน้นและขอบเขต"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "สำหรับผู้แต่งเพื่อจัดทำดัชนีงานของพวกเขา"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "ต้องระบุอีเมลติดต่อหลัก"
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "ต้องระบุชื่อติดต่อหลัก"
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "ต้องระบุจำนวนผู้รีวิวต่อการส่งแต่ละครั้ง"
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "ต้องระบุอีเมลสำหรับการสนับสนุน"
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "ต้องระบุชื่อสำหรับการสนับสนุน"
+
+msgid "manager.setup.generalInformation"
+msgstr "ข้อมูลทั่วไป"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "ขั้นตอนที่ 1 การระบุรายละเอียด"
+
+msgid "manager.setup.guidelines"
+msgstr "แนวทางปฏิบัติ"
+
+msgid "manager.setup.information"
+msgstr "ข้อมูล"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "สำหรับผู้แต่ง"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "สำหรับบรรณารักษ์"
+
+msgid "manager.setup.information.forReaders"
+msgstr "สำหรับผู้อ่าน"
+
+msgid "manager.setup.institution"
+msgstr "สถาบัน"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "รายการต่อหน้า"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "จำกัดจำนวนรายการ (เช่น การส่ง ผู้ใช้ หรือการมอบหมายงานแก้ไข) ที่จะแสดงในรายการก่อนแสดงรายการถัดไปในหน้าอื่น"
+
+msgid "manager.setup.labelName"
+msgstr "ชื่อป้าย"
+
+msgid "manager.setup.lists"
+msgstr "รายการ"
+
+msgid "manager.setup.look"
+msgstr "รูปลักษณ์"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "การจัดการขั้นตอนการบรรณาธิการขั้นพื้นฐาน"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "การจัดการและการตั้งค่าการเผยแพร่"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "ไม่มีการอัปโหลดไฟล์รูปภาพ"
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "ไม่มีการอัปโหลดสไตล์ชีท"
+
+msgid "manager.setup.note"
+msgstr "หมายเหตุ"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "แสดงบนหน้าแรก"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "จำนวนประกาศที่จะแสดงบนหน้าแรก เว้นว่างเพื่อไม่แสดงประกาศ"
+
+msgid "manager.setup.numPageLinks"
+msgstr "ลิงก์หน้า"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "จำกัดจำนวนลิงก์ที่จะแสดงไปยังหน้าถัดไปในรายการ"
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN ออนไลน์"
+
+msgid "manager.setup.policies"
+msgstr "นโยบาย"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN ฉบับพิมพ์"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "คำแนะนำการพิสูจน์อักษร"
+
+msgid "manager.setup.publisher"
+msgstr "ผู้จัดพิมพ์"
+
+msgid "manager.setup.referenceLinking"
+msgstr "การเชื่อมโยงอ้างอิง"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "ผู้ใช้ต้องลงทะเบียนและเข้าสู่ระบบเพื่อดูเนื้อหาที่เข้าถึงแบบเปิด"
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "แนวทางการทบทวน"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "การเตือนทางอีเมลอัตโนมัติ"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "จำกัดการเข้าถึงไฟล์"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "ผู้ทบทวนจะไม่ได้รับสิทธิ์เข้าถึงไฟล์การส่งจนกว่าพวกเขาจะตกลงที่จะทบทวน"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "การเข้าถึงของผู้ทบทวนแบบคลิกเดียว"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "ใส่ลิงก์ที่ปลอดภัยในคำเชิญทางอีเมลถึงผู้ทบทวน"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "การทำดัชนีการค้นหา"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "ช่วยให้เครื่องมือค้นหาอย่าง Google ค้นพบและแสดงเว็บไซต์ของคุณ คุณควรที่จะส่ง <a href=\"{$sitemapUrl}\" target=\"_blank\">แผนผังเว็บไซต์</a> ของคุณ"
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "ส่วนและบรรณาธิการส่วนต่างๆ"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "แสดงลิงก์กัลลีย์เสมอและระบุการเข้าถึงที่ถูกจำกัด"
+
+msgid "manager.setup.siteAccess.view"
+msgstr "การเข้าถึงเว็บไซต์"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(เช่น การสังเคราะห์แสง; หลุมดำ; ปัญหาแผนที่สี่สี; ทฤษฎีแบบเบย์)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "คำสำคัญ"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "ให้ตัวอย่างคำสำคัญหรือหัวข้อเพื่อเป็นแนวทางให้กับผู้เขียน"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "แนวทางการส่งบทความ"
+
+msgid "manager.setup.submissions.description"
+msgstr "แนวทางการส่งบทความ, ลิขสิทธิ์, และการทำดัชนี (รวมถึงการลงทะเบียน)"
+
+msgid "manager.setup.typeExamples"
+msgstr "(เช่น การสืบสวนทางประวัติศาสตร์; การทดลองกึ่งเชิง; การวิเคราะห์วรรณกรรม; แบบสอบถาม/สัมภาษณ์)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "ประเภท (วิธีการ/แนวทาง)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "ให้ตัวอย่างประเภทการวิจัย วิธีการ และแนวทางที่เกี่ยวข้องสำหรับสาขานี้"
+
+msgid "manager.setup.useImageTitle"
+msgstr "ภาพหัวเรื่อง"
+
+msgid "manager.setup.useTextTitle"
+msgstr "ข้อความหัวเรื่อง"
+
+msgid "manager.setup.userRegistration"
+msgstr "การลงทะเบียนผู้ใช้"
+
+msgid "navigation.infoForAuthors"
+msgstr "สำหรับผู้เขียน"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "ข้อมูลสำหรับผู้เขียน"
+
+msgid "navigation.infoForLibrarians"
+msgstr "สำหรับบรรณารักษ์"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "ข้อมูลสำหรับบรรณารักษ์"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "รอการอนุมัติ"
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"มอบหมายผู้ใช้ให้จัดทำไฟล์เผยแพร่โดยใช้ลิงก์ มอบหมาย ในรายชื่อผู้เข้าร่วม"
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "รอไฟล์เผยแพร่"
+
+msgid "notification.type.editing"
+msgstr "เหตุการณ์ด้านการแก้ไขต้นฉบับ"
+
+msgid "notification.type.public"
+msgstr "ประกาศสาธารณะ"
+
+msgid "notification.type.reviewing"
+msgstr "เหตุการณ์ด้านการประเมิน"
+
+msgid "notification.type.site"
+msgstr "เหตุการณ์ของเว็บไซต์"
+
+msgid "notification.type.submissions"
+msgstr "เหตุการณ์ของบทความที่ส่ง"
+
+msgid "notification.type.userComment"
+msgstr "ผู้อ่านแสดงความคิดเห็นเกี่ยวกับ \"{$title}\""
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (ปิดใช้งาน)"
+
+msgid "publication.publishedIn"
+msgstr "เผยแพร่ใน <a href=\"{$issueUrl}\">{$issueName}</a>"
+
+msgid "publication.scheduledIn"
+msgstr "กำหนดให้เผยแพร่ใน <a href=\"{$issueUrl}\">{$issueName}</a>"
+
+msgid "reviewer.article.recommendation"
+msgstr "ข้อเสนอแนะ"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "ขั้นตอนการประเมิน"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "เลือกข้อเสนอแนะและส่งผลการประเมินเพื่อเสร็จสิ้นขั้นตอน คุณต้องกรอกผลการประเมินหรืออัปโหลดไฟล์ก่อนจึงจะเลือกข้อเสนอแนะได้"
+
+msgid "search.authorDetails"
+msgstr "รายละเอียดผู้เขียน"
+
+msgid "search.results.orderBy"
+msgstr "เรียงผลลัพธ์ตาม"
+
+msgid "search.results.orderBy.author"
+msgstr "ผู้เขียน"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "ความนิยม (ทั้งหมด)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "ความนิยม (เดือนที่ผ่านมา)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "ความเกี่ยวข้อง"
+
+msgid "search.results.orderDir.asc"
+msgstr "จากน้อยไปมาก"
+
+msgid "search.results.orderDir.desc"
+msgstr "จากมากไปน้อย"
+
+msgid "section.abbreviation"
+msgstr "ชื่อย่อ"
+
+msgid "section.any"
+msgstr "ทุกหมวด"
+
+msgid "section.section"
+msgstr "หมวด"
+
+msgid "section.title"
+msgstr "ชื่อหมวด"
+
+msgid "stats.name.submissionsPublished"
+msgstr "การส่งที่ได้รับการตีพิมพ์"
+
+msgid "stats.publications.abstracts"
+msgstr "บทคัดย่อ"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "จำนวนครั้งที่ดูบทคัดย่อทั้งหมดตามวันที่"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "จำนวนครั้งที่ดูไฟล์ทั้งหมดตามวันที่"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "สำหรับผู้เขียนและบรรณาธิการ"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "สำหรับบรรณาธิการเท่านั้น"
+
+msgid "submission.complete"
+msgstr "อนุมัติแล้ว"
+
+msgid "submission.copyediting"
+msgstr "การตรวจสำเนา"
+
+msgid "submission.dashboard.view.published"
+msgstr "เผยแพร่แล้ว"
+
+msgid "submission.forTheEditors"
+msgstr "สำหรับผู้อ่าน"
+
+msgid "submission.incomplete"
+msgstr "รอการอนุมัติ"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "URL ของเนื้อหาที่อยู่บนเว็บไซต์อื่น"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "ไฟล์เผยแพร่นี้จะเปิดให้เข้าถึงผ่านเว็บไซต์อื่น"
+
+msgid "submission.pageProofs"
+msgstr "การพิสูจน์อักษร"
+
+msgid "submission.queries.production"
+msgstr "การสนทนาในขั้นตอนจัดเตรียมเผยแพร่"
+
+msgid "submission.round"
+msgstr "รอบที่&nbsp;{$round}"
+
+msgid "submission.sectionNotFound"
+msgstr "ไม่พบหมวดของบทความนี้"
+
+msgid "submission.sectionOptions"
+msgstr "ตัวเลือกหมวด"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "เฉพาะกองบรรณาธิการเท่านั้นที่สามารถส่งบทความมายังหมวดนี้ได้"
+
+msgid "submission.stage.published"
+msgstr "เผยแพร่แล้ว"
+
+msgid "submission.status.published"
+msgstr "เผยแพร่แล้ว"
+
+msgid "submission.status.scheduled"
+msgstr "กำหนดเผยแพร่แล้ว"
+
+msgid "submission.submit.contributorRole"
+msgstr "บทบาทของผู้มีส่วนร่วม"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "เริ่มส่งบทความใหม่ใน"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "ส่งบทความใหม่"
+
+msgid "submission.submit.privacyStatement"
+msgstr "คำชี้แจงสิทธิส่วนบุคคล"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "รายการตรวจสอบการส่งบทความ"
+
+msgid "submission.submit.userGroup"
+msgstr "ส่งบทความในบทบาทของ..."
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "เพิ่มข้อมูลใด ๆ ที่คุณคิดว่าทีมบรรณาธิการควรทราบเมื่อประเมินการส่งงานของคุณ"
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "การส่งงาน <strong>{$title}</strong> จะถูกส่งไปยัง <strong>{$context}</strong> เพื่อการทบทวนทางบรรณาธิการ คุณแน่ใจหรือไม่ว่าต้องการส่งการส่งงานนี้?"
+
+msgid "submissions.queuedReview"
+msgstr "อยู่ระหว่างการประเมิน"
+
+msgid "user.authorization.representationNotFound"
+msgstr "ไม่พบไฟล์เผยแพร่ที่ร้องขอ"
+
+msgid "user.profile.profileImage"
+msgstr "รูปโปรไฟล์"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "คุณต้องยอมรับคำชี้แจงสิทธิส่วนบุคคลของเว็บไซต์นี้"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "รหัสผ่านที่กรอกสั้นเกินไป"
+
+msgid "user.register.otherContextRoles"
+msgstr "ขอรับบทบาทต่อไปนี้"
+
+msgid "user.register.privacyStatement"
+msgstr "คำชี้แจงสิทธิส่วนบุคคล"
+
+msgid "user.register.reviewerInterests"
+msgstr "ระบุหัวข้อที่สนใจประเมิน (สาขาเนื้อหาและระเบียบวิธีวิจัย):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "ใช่ ขอรับบทบาท {$userGroup}"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "การส่งงานเริ่มต้นเสร็จสมบูรณ์"
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>เรียนคุณ {$recipientName},</p><p>การส่งงานต่อไปนี้ถูกส่งเข้ามาและยังไม่มีบรรณาธิการได้รับการมอบหมาย</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$authors}</p><p><b>บทคัดย่อ</b></p>{$submissionAbstract}<p>กรุณามอบหมายบรรณาธิการที่รับผิดชอบการส่งงานโดยคลิกที่ชื่อเรื่องด้านบนและมอบหมายบรรณาธิการภายใต้ส่วนของผู้มีส่วนร่วม</p><hr><p>นี่คืออีเมลอัตโนมัติจาก <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "การส่งงานใหม่ต้องการบรรณาธิการในการจัดการ: {$submissionTitle}"
+
+msgid "section.sections"
+msgstr "หมวด"
+
+msgid "archive.archives"
+msgstr "ฉบับย้อนหลัง"

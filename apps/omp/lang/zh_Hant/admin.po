@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: zh_Hant\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "必須提供標題。"
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "必須提供路徑。"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "路徑只能包括字母、數字及符號_和-。起首和結尾必須為字母或數字。"

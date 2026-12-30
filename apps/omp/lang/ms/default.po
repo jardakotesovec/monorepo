@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Pengurus Langganan"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Pengurus Langganan"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "MLang"

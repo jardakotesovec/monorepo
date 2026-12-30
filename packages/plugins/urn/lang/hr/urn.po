@@ -1,0 +1,73 @@
+msgid ""
+msgstr ""
+"Language: hr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Molimo odaberite objekte za objavljivanje kojima će biti dodijeljen URN:"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "URN prefiks"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"URN prefiks je fiksni, nepromjenjivi dio URN-a (npr. \"urn:nbn:de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "URN sufiks"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Unesite pojedinačni URN sufiks za svaku objavljenu stavku. Na stranici s "
+"metapodacima svake stavke se nalazi dodatno polje za unos URN-a."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Broj provjere"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "URL rezolvera"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(npr. http://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Molimo odaberite objekte kojima treba dodijeliti URN."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Broj provjere će biti automatski izračunat i dodan na kraju, kao posljednji "
+"broj URN-a."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Koristi zadane uzorke."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Ponovno dodijeli URN-ove"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Jeste li sigurni da želite izbrisati sve postojeće URN-ove?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "Nije moguće dodijeliti URN jer nedostaje prilagođeni sufiks."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Dodaj broj provjere"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "URN mora započinjati s {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Ako promijenite svoju URN konfiguraciju, to neće utjecati na DOI-je koji su "
+"već dodijeljeni. Nakon što je URN konfiguracija spremljena, koristite ovu "
+"tipku za brisanje svih postojećih DOI-ja kako bi nove postavke imale učinka "
+"na postojeće objekte."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "Uzorak URN prefiksa mora biti u formatu \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;."

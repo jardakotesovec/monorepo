@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: mk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.subscription.displayName"
+msgstr "Блок за претплата"
+
+msgid "plugins.block.subscription.blockTitle"
+msgstr "Претплата"
+
+msgid "plugins.block.subscription.providedBy"
+msgstr "Пристапот е овозможен од: {$institutionName}"
+
+msgid "plugins.block.subscription.comingFromIP"
+msgstr "Пристапено од: {$ip}"
+
+msgid "plugins.block.subscription.loginToVerifySubscription"
+msgstr "Најавете се за да пристапите до ресурсите само за претплатници."
+
+msgid "plugins.block.subscription.subscriptionRequired"
+msgstr "Мора да бидете претплатени за да пристапите до некои од ресурсите."
+
+msgid "plugins.block.subscription.subscriptionRequired.learnMore"
+msgstr "Дознајте повеќе"

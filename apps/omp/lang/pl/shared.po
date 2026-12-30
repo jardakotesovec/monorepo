@@ -1,0 +1,107 @@
+msgid ""
+msgstr ""
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Abstrakt"
+
+msgid "article.authors"
+msgstr "Autor"
+
+msgid "article.details"
+msgstr "Szczegóły"
+
+msgid "article.metadata"
+msgstr "Metadane"
+
+msgid "article.subject"
+msgstr "Słowa kluczowe"
+
+msgid "common.payment"
+msgstr "Płatność"
+
+msgid "editor.article.coverImage"
+msgstr "Obraz okładki"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Formularze"
+
+msgid "manager.language.submissions"
+msgstr "Zgłoszenia"
+
+msgid "manager.language.ui"
+msgstr "Interfejs użytkownika"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Użytkownicy muszą być zarejestrowani i zalogowani, aby wyświetlić zawartość "
+"czasopisma w otwartym dostępie (open access)."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Niekatywny)"
+
+msgid "publication.journalIdentity"
+msgstr "Tożsamość wydawnictwa"
+
+msgid "publication.publicationSettings"
+msgstr "Pozycja katalogowa"
+
+msgid "reviewer.article.recommendation"
+msgstr "Rekomendacje"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Etapy recenzowania"
+
+msgid "search.allJournals"
+msgstr "Wszystkie wydania"
+
+msgid "search.authorDetails"
+msgstr "Autor - szczegóły"
+
+msgid "search.results.orderBy"
+msgstr "Porządkuj wyniki wg"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Widoczne dla autora i redaktora"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Widoczne tylko do redaktora"
+
+msgid "submission.copyediting"
+msgstr "Korekta"
+
+msgid "submission.logType.review"
+msgstr "Recenzja"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Lista kontrolna zgłoszenia"
+
+msgid "submissions.published"
+msgstr "Opublikowane"
+
+msgid "user.profile.profileImage"
+msgstr "Zdjęcie profilowe"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Musisz zgodzić się na zasady polityki prywatności dla tej strony."
+
+msgid "editor.issues.pages"
+msgstr "Strony"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Link będzie wyświetlany w przypadku wypełnienia danych do kontaktu na stronie Ustawienia > Kontakt."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Formularze recenzji utworzone w tym miejscu będą dostępne dla recenzentów "
+"zamiast domyślnych formularzy, które składają się z dwóch pól - \"dla autora "
+"i redaktora\" oraz \"dla redaktora\". Formularze recenzji mogą zostać "
+"przydzielone do wybranych działów a redaktorzy będą mogli wybrać formularz "
+"najbardziej odpowiedni dla recenzowanego tekstu. W każdym wypadku redaktorzy "
+"posiadają możliwość dołączenia recenzji w korespondencji z autorem."

@@ -1,0 +1,14 @@
+msgid ""
+msgstr ""
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Failai"
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr ""
+"Negalite sugeneruoti URN, nes trūksta vienos ar kelių dalių. Priskirkite "
+"publikaciją numeriui, nustatykite leidėjo ID arba įveskite puslapių numerius."

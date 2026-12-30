@@ -1,0 +1,389 @@
+msgid ""
+msgstr ""
+"Language: mr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "तुम्ही योग्य असा समीक्षण फॉर्म निवडला आहे याची कृपया खात्री करा."
+
+msgid "manager.series.open"
+msgstr "मुक्त सादरीकरणे"
+
+msgid "manager.series.readingTools"
+msgstr "वाचन साधने"
+
+msgid "manager.series.submissionReview"
+msgstr "तज्ज्ञ समीक्षण केले जाणार नाही"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "गोषवार्‍याची गरज नाही"
+
+msgid "manager.settings"
+msgstr "सेटिंग्ज"
+
+msgid "manager.users.currentRoles"
+msgstr "सध्याच्या भूमिका"
+
+msgid "manager.people.allUsers"
+msgstr "नोंदणी केलेले सगळे वापरकर्ते"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "अस्तित्वात असलेल्या वापरकर्त्याची नोंदणी करा"
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"हा वापरकर्ता अकार्यान्वित (disable) करायचा का? यामुळे वापरकर्त्यास "
+"प्रणालीमध्ये लॉग-इन करता येणार नाही.\n"
+"\n"
+"वापरकर्त्याला त्यांचे खाते अकार्यान्वित (disable) करण्याचे कारण द्यायचे की "
+"नाही हे ठरवण्याचा पर्याय तुमच्याकडे असेल."
+
+msgid "manager.system.archiving"
+msgstr "संग्रहण"
+
+msgid "manager.system.readingTools"
+msgstr "वाचन साधने"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "मजकूर"
+
+msgid "manager.setup.addAboutItem"
+msgstr "(आमच्या) बद्दल (About) चे कलम जोडा"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "पर्यायांच्या यादीचे (चेकलिस्ट) कलम जोडा"
+
+msgid "manager.setup.addItem"
+msgstr "कलम जोडा"
+
+msgid "manager.setup.addNavItem"
+msgstr "कलमाला जोड द्या"
+
+msgid "manager.setup.addSponsor"
+msgstr "प्रायोजक संस्थेचे नाव जोडा"
+
+msgid "manager.setup.announcements"
+msgstr "निवेदने"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "अचूकता तपासण्यासाठी (कॉपीएडिट) सूचना"
+
+msgid "manager.setup.details"
+msgstr "तपशील"
+
+msgid "manager.setup.discipline"
+msgstr "शैक्षणिक ज्ञानशाखा आणि उपशाखा"
+
+msgid "manager.setup.disciplineExamples"
+msgstr ""
+"(उदा., इतिहास; शिक्षण; समाजशास्त्र; मानसशास्त्र; सांस्कृतिक अभ्यास; कायदा)"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "कॉपी संपादनाच्या टप्प्यावर पोहोचल्यावर"
+
+msgid "manager.setup.editorDecision"
+msgstr "संपादकाचा निर्णय"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "चुकीचा पत्ता"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr ""
+"न पोहोचलेल्या ई-मेलबद्दल या पत्त्यावर त्रुटी संदेश (error message) येईल."
+
+msgid "manager.setup.emails"
+msgstr "ई-मेल ओळख"
+
+msgid "manager.setup.emailSignature"
+msgstr "ई-मेल स्वाक्षरी"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "निवेदन प्रक्रिया कार्यान्वित (enable) करा"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "मुख्यपृष्ठावर प्रदर्शित करा"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"मुख्यपृष्ठावर किती निवेदने प्रदर्शित करायची आहेत? काहीही न प्रदर्शित "
+"करण्यासाठी हे रिक्त ठेवा."
+
+msgid "manager.setup.focusScope"
+msgstr "लक्ष्य आणि व्याप्ती"
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "प्रत्येक सादरीकरणासाठी समीक्षकांची संख्या आवश्यक आहे."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "आधारासाठी ई-मेल आवश्यक आहे."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "आधारासाठी नाव आवश्यक आहे."
+
+msgid "manager.setup.generalInformation"
+msgstr "सर्वसाधारण माहिती"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "टप्पा 1. तपशील मिळवणे"
+
+msgid "manager.setup.guidelines"
+msgstr "मार्गदर्शक सूचना"
+
+msgid "manager.setup.information"
+msgstr "माहिती"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "ग्रंथपालांसाठी"
+
+msgid "manager.setup.information.forReaders"
+msgstr "वाचकांसाठी"
+
+msgid "manager.setup.institution"
+msgstr "संस्था"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "प्रत्येक पानावरचे मुद्दे"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"अन्य पृष्ठावर पुढील माहिती दाखवण्यापूर्वी यादीमध्ये किती कलमे (उदाहरणार्थ, "
+"सादरीकरण, वापरकर्ते किंवा संपादन कार्ये) असावीत यावर मर्यादा घाला."
+
+msgid "manager.setup.layoutInstructions"
+msgstr "मांडणी संबंधी (layout) सूचना"
+
+msgid "manager.setup.lists"
+msgstr "याद्या"
+
+msgid "manager.setup.settings"
+msgstr "सेटिंग्ज"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "मूलभूत संपादकीय टप्प्यांचे व्यवस्थापन"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "व्यवस्थापन आणि प्रकाशनाचे नियोजन (सेटअप)"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "प्रतिमा फाईल संक्रमित (अपलोड) केलेली नाही."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "शैली पत्रक (स्टाईल शीट) संक्रमित (अपलोड) केलेले नाही."
+
+msgid "manager.setup.note"
+msgstr "टीप"
+
+msgid "manager.setup.numPageLinks"
+msgstr "पृष्ठांचे दुवे (लिंक्स)"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr ""
+"पुढील पृष्ठे प्रदर्शित करण्यासाठी यादीतील दुव्यांची (लिंक्स) संख्या मर्यादित "
+"करा."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ऑनलाइन आवृत्तीचा ISSN"
+
+msgid "manager.setup.policies"
+msgstr "धोरणे"
+
+msgid "manager.setup.policies.description"
+msgstr ""
+"लक्ष्य, तज्ज्ञ समीक्षण, विभाग, गोपनीयता, सुरक्षा आणि अतिरिक्त जोडण्यांविषयी."
+
+msgid "manager.setup.printIssn"
+msgstr "छापील आवृत्तीचा ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "मुद्रित शोधन (प्रूफिंग) सूचना"
+
+msgid "manager.setup.publisher"
+msgstr "प्रकाशक"
+
+msgid "manager.setup.referenceLinking"
+msgstr "संदर्भ जोडणी"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr ""
+"वापरकर्ते नोंदणीकृत असणे आणि मुक्त उपलब्ध लेखन वाचण्यासाठी त्यांनी लॉग-इन "
+"करणे आवश्यक आहे."
+
+msgid "manager.setup.reviewOptions"
+msgstr "पर्यायांचा आढावा घेणे"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "स्वनियंत्रित ई-मेल स्मरणपत्रे"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"प्रत्येक समीक्षणानंतर संपादक समीक्षकाचे पाच-बिंदू (पॉइंट) गुणपट्टीवर मूल्यां"
+"कन करतील."
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "फाईलची उपलब्धता प्रतिबंधित करा"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "समीक्षकांना फाईल पहाण्याची संधी"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "एका क्लिकवर समीक्षकांना फाईल पहाण्याची संधी"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr ""
+"ई-मेलने पाठवलेल्या आमंत्रणात समीक्षकांसाठी एक सुरक्षित दुवा (लिंक) समाविष्ट "
+"करा."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "समीक्षकाचे मूल्यांकन"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "समीक्षकांसाठी स्मरणपत्रे"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "समीक्षण धोरण"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "शोधसूची"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"गुगलसारख्या शोध इंजिनांना तुमचे संकेतस्थळ शोधण्यास आणि त्यावरील माहिती प्रदा"
+"न करण्यास मदत करा. तुम्हाला तुमचे <a href=\"{$sitemapUrl}\" target=\"_blank\""
+">संकेतस्थळ आराखडा (साइटमॅप)</a> सादर करण्यासाठी प्रोत्साहित केले जात आहे."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "विभाग आणि विभागांचे संपादक"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "नेहमीच गॅलीला दुव्याने (लिंक) जोडा आणि प्रतिबंधित उपलब्धता सूचित करा."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "संकेतस्थळ प्रवेश"
+
+msgid "manager.setup.subjectExamples"
+msgstr ""
+"(उदा., संत साहित्य; ग्रामीण साहित्य; प्रकाशसंश्लेषण; कृष्णविवर; बायेसियन "
+"सिद्धांत)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "शोधशब्द"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "सादरीकरणासाठी मार्गदर्शक तत्त्वे"
+
+msgid "manager.setup.typeExamples"
+msgstr ""
+"(उदा., ऐतिहासिक तपास; अर्ध-प्रायोगिक; साहित्यिक विश्लेषण; सर्वेक्षण/मुलाखत)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "प्रकार (पद्धत/दृष्टिकोन)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr ""
+"या विषयासाठी संबंधित संशोधन प्रकार, पद्धती आणि दृष्टिकोनांची उदाहरणे द्या"
+
+msgid "manager.setup.userRegistration"
+msgstr "वापरकर्त्याची नोंदणी"
+
+msgid "manager.setup.useTextTitle"
+msgstr "शीर्षकाचा मजकूर"
+
+msgid "manager.setup.currentRoles"
+msgstr "सध्याच्या भूमिका"
+
+msgid "manager.setup.files"
+msgstr "फाईल्स"
+
+msgid "grid.genres.title.short"
+msgstr "घटक"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "तारखेगणिक फाईल बघणार्‍यांची एकूण संख्या"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "रक्कम भरणा करायच्या (पेमेंट) प्रकाराचे नाव"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "देय रक्कम"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "देय रकमेचे चलन, जसे की रुपये"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.displayName"
+msgstr "DOIs"
+
+msgid "doi.manager.settings.explainDois"
+msgstr ""
+"कृपया डिजीटल ऑब्जेक्ट आयडेंटिफायर्स (DOI) दिलेला प्रकाशनयोग्य मजकूर निवडा :"
+
+msgid "doi.manager.settings.enableSubmissionFileDoi"
+msgstr "फाईल्स"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "DOI पुन्हा नव्याने द्या"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "तुम्ही खात्रीपूर्वक सर्व विद्यमान DOI ना हटवू इच्छिता ना?"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI {$prefix} ने सुरू होणे आवश्यक आहे."
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "निर्दिष्ट करा"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr ""
+"सानुकूल प्रत्यय प्रारूपातील (suffix pattern) माहिती उपलब्ध नसल्यामुळे DOI "
+"दिले जाऊ शकत नाही."
+
+msgid "doi.editor.patternNotResolved"
+msgstr ""
+"DOI दिला जाऊ शकत नाही कारण त्यामध्ये निराकरण न झालेले प्रारूप (पॅटर्न) वापरले"
+" आहे."
+
+msgid "doi.editor.canBeAssigned"
+msgstr ""
+"तुम्ही जे पाहत आहात ते DOI चे पूर्वावलोकन आहे. चेकबॉक्स निवडा आणि DOI "
+"देण्यासाठी फॉर्म सेव्ह करा."
+
+msgid "doi.editor.assigned"
+msgstr "DOI या {$pubObjectType} ला दिला आहे."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "मोकळा करा"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "तुम्ही खात्रीपूर्वक विद्यमान DOI हटवू इच्छिता का?"
+
+msgid "doi.editor.assignDoi"
+msgstr "या {$pubObjectType} ला DOI {$pubId} द्या"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI देणे शक्य नाही कारण सानुकूल प्रत्यय (suffix) अस्तित्त्वात नाही."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr ""
+"DOI {$pubId} देणे शक्य नाही कारण त्याच्या प्रारूपाची योग्य उकल केलेली नाही."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI ची सुरुवात {$doiPrefix} ने होणे आवश्यक आहे."
+
+msgid "doi.editor.preview.publication"
+msgstr "या प्रकाशनासाठी DOI {$doi} असेल."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "या प्रकाशनासाठी DOI दिला गेलेला नाही."
+
+msgid "mailable.layoutComplete.name"
+msgstr "कच्च्या मुद्रितांचे (गॅली) काम पूर्ण"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "नवे प्रारूप तयार केले"

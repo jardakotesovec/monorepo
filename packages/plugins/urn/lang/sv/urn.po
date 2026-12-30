@@ -1,0 +1,74 @@
+msgid ""
+msgstr ""
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Välj objekt som ska tilldelas URN:er."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Välj de publiceringsobjekt som ska tilldelas Uniform Resource Names (URN):"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "URN-prefix"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"URN-prefixet är den delen fasta delen av URN:et, som aldrig ändras (t.ex. "
+"\"urn:nbn:de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "URN-suffix"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Använd standardmönster."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Ange ett individuellt URN-suffix för varje publicerat objekt. Det finns ett "
+"extra URN-fält på varje objekts metadatasida."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Kontrollnummer"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Kontrollnumret kommer automatiskt att räknas fram och läggas på slutet, som "
+"den sista siffran i ett URN."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "Resolver-URL"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(t.ex. https://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Tilldela om URN:er"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Om du ändrar URN-konfigurationen kommer URN:er som redan har tilldelats inte "
+"att påverkas. När URN konfigurationen är sparad, använd den här knappen för "
+"att ta bort alla existerande URN:er så att inställningarna påverkar alla "
+"existerande objekt."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Vill du ta bort alla existerande URN:er?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "URN:et kan inte tilldelas eftersom det anpassade suffixet saknas."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Lägg till kontrollnummer"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "URN måste börja med {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "Mönstret för URN-prefixet måste ha formen \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;."

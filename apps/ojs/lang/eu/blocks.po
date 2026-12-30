@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.subscription.displayName"
+msgstr "Harpidetza-blokea"
+
+msgid "plugins.block.subscription.blockTitle"
+msgstr "Harpidetza"
+
+msgid "plugins.block.subscription.providedBy"
+msgstr "Sarbide-emailea: {$institutionName}"
+
+msgid "plugins.block.subscription.comingFromIP"
+msgstr "IP honetatik: {$ip}"
+
+msgid "plugins.block.subscription.loginToVerifySubscription"
+msgstr "Hasi saioa harpidetza egiaztatzeko."
+
+msgid "plugins.block.subscription.subscriptionRequired"
+msgstr "Baliabide batzuk eskuratzeko harpidetza beharrezkoa da."
+
+msgid "plugins.block.subscription.subscriptionRequired.learnMore"
+msgstr "Gehiago jakin"

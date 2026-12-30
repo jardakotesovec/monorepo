@@ -2,13 +2,7 @@
 	<ListPanel :items="store.items" :is-sidebar-visible="true">
 		<template #header>
 			<PkpHeader>
-				<h2>
-					{{
-						of === 'issues'
-							? t('doi.manager.issueDois')
-							: t('doi.manager.submissionDois')
-					}}
-				</h2>
+				<h2>{{ title }}</h2>
 				<Spinner v-if="store.isLoading" />
 				<template #actions>
 					<Search
@@ -107,23 +101,27 @@
 					<h4>{{ heading }}</h4>
 				</PkpHeader>
 				<PkpFilter
-					v-for="{value, title} in filters"
+					v-for="{value, title: label} in filters"
 					:key="value"
 					param="filter"
 					:value="value"
-					:title="title"
+					:title="label"
 					:is-filter-active="store.activeFilter === value"
 					@add-filter="store.setFilter(value)"
 					@remove-filter="store.setFilter(null)"
 				/>
 			</div>
-			<div v-if="store.issueOptions" class="listPanel__block">
+			<div
+				v-for="{param, heading, options} in store.furtherFilters"
+				:key="param"
+				class="listPanel__block"
+			>
 				<FilterSearch
-					name="issueIds"
-					:label="t('issue.issues')"
-					:options="store.issueOptions"
-					:value="store.issueIds"
-					@change="store.setIssueIds"
+					:name="param"
+					:label="heading"
+					:options="options"
+					:value="store.furtherQuery[param]"
+					@change="(ids) => store.setFurtherFilter(param, ids)"
 				/>
 			</div>
 		</template>
@@ -171,8 +169,11 @@ import DoiItem from './DoiItem.vue';
 import {useDoiManagerStore} from './doiManagerStore.js';
 
 const props = defineProps({
-	/** What the list is about: `submissions` or `issues` */
+	/** What the list is about: `submissions`, or the path of another list in `app.doiTypes` */
 	of: {type: String, required: true},
+	title: {type: String, required: true},
+	/** What the API calls the ids of those that were chosen */
+	idsParam: {type: String, default: 'submissionIds'},
 	/** From the API, `dois` */
 	settings: {type: Object, required: true},
 });

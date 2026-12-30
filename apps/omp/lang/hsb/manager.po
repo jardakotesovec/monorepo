@@ -1,0 +1,24 @@
+msgid ""
+msgstr ""
+"Language: hsb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.setup.announcements"
+msgstr "Zdźělenja"
+
+msgid "manager.setup.focusScope"
+msgstr "Koncept"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Za awtorow/awtorki"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Za bibliotekarow/bibliotekarki"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Za čitarjow/čitarki"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Hesła"

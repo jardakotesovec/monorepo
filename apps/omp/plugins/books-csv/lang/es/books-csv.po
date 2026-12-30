@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.csv.displayName"
+msgstr "Módulo de importación de contenido delimitado por tabuladores"
+
+msgid "plugins.importexport.csv.description"
+msgstr ""
+"Importar envíos en las publicaciones desde datos delimitados por tabuladores."
+
+msgid "plugins.importexport.csv.noSeries"
+msgstr ""
+"La ruta de series {$seriesPath} no existe. Imposible añadirla a este envío."
+
+msgid "plugins.importexport.csv.invalidAuthor"
+msgstr "El autor/a \"{$author}\" tiene un formato inválido y se omitió."

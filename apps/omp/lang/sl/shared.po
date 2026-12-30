@@ -1,0 +1,104 @@
+msgid ""
+msgstr ""
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Povzetek"
+
+msgid "article.authors"
+msgstr "Avtorji"
+
+msgid "article.details"
+msgstr "Podrobnosti"
+
+msgid "article.metadata"
+msgstr "Meta podatki"
+
+msgid "article.subject"
+msgstr "Ključne besede"
+
+msgid "common.payment"
+msgstr "Plačilo"
+
+msgid "editor.article.coverImage"
+msgstr "Slika naslovnice"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Obrazci"
+
+msgid "manager.language.ui"
+msgstr "UV"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Uporabniki morajo biti registrirani in prijavljeni, da lahko vidijo prosto "
+"dostopno vsebino."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Neaktivno)"
+
+msgid "publication.journalIdentity"
+msgstr "Identiteta založbe"
+
+msgid "publication.publicationSettings"
+msgstr "Vnos v katalog"
+
+msgid "reviewer.article.recommendation"
+msgstr "Priporočilo"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Koraki recenzije"
+
+msgid "search.allJournals"
+msgstr "Vse publikacije"
+
+msgid "search.authorDetails"
+msgstr "Podrobnosti avtorja"
+
+msgid "search.results.orderBy"
+msgstr "Uredi rezultate po"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Za avtorja in urednika"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Samo za urednika"
+
+msgid "submission.copyediting"
+msgstr "Lektoriranje"
+
+msgid "submission.logType.review"
+msgstr "Recenzija"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Kontrolni seznam za oddajo"
+
+msgid "submissions.published"
+msgstr "Objavljeno"
+
+msgid "user.profile.profileImage"
+msgstr "Slika profila"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Strinjati se morate z izjavo o varovanju podatkov."
+
+msgid "editor.issues.pages"
+msgstr "Strani"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Ta povezava bo prikazana le, če ste izpolnili kontaktne podatke v Nastavitve > Kontakti."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Pripravljeni recenzijski obrazci so namenjeni recenzentom namesto privzetih "
+"le z dvema opisnima poljema in običajno vsebujejo več različnih polj. Enim, "
+"ki je namenjen avtorju in uredniku, ter drugim, ki je namenjen le uredniku. "
+"Recenzijski obrazec je lahko oddljen določeni rubriki ali pa ga izbere "
+"urednik. V vsakem primeru bo urednik avtorju lahko posredoval mnenje "
+"recenzenta."

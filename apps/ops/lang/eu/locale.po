@@ -1,0 +1,867 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: eu\n"
+
+msgid "about.authorGuidelines"
+msgstr "Egileentzako gidalerroak"
+
+msgid "about.contact"
+msgstr "Kontaktua"
+
+msgid "about.copyrightNotice"
+msgstr "Egile-eskubideen oharra"
+
+msgid "about.editorialPolicies"
+msgstr "Politika editorialak"
+
+msgid "about.focusAndScope"
+msgstr "Helburua eta esparrua"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Hasi saioa"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Egin bidalketa berria"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Izena eman"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} edo {$register} bidalketa egiteko."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} edo {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Egin bidalketa berria <a href=\"{$url}\">{$name}</a> atalera."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "ikusi ebatzi gabeko bidalketak"
+
+msgid "about.openAccessPolicy"
+msgstr "Sarbide irekiko politika"
+
+msgid "about.privacyStatement"
+msgstr "Pribatutasun-adierazpena"
+
+msgid "about.publicationFrequency"
+msgstr "Argitalpen-maiztasuna"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Bidalketa prestatzeko egiaztatu beharrekoen zerrenda"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Bidalketa-prozesuan, egileek egiaztatu behar dute beren bidalketak betetzen dituela ondoren eskatzen diren guztiak, eta baliteke bidalketa egileari itzultzea gidalerro horiek bete ezean."
+
+msgid "about.submissions"
+msgstr "Bidalketak"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Bide-izenean alfazenbakizko karaktereak, azpimarra eta marratxoak bakarrik onartzen dira, eta lehen karakterea eta azkena alfazenbakizkoak izan behar dira."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Bidea zehaztu behar da."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Izenburu bat behar da."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Markatutako localeak osatu gabe egon daitezke."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>ADI!</h4>\n<p>Sistemak ezin izan du konfigurazio-fitxategia automatikoki gainidatzi. Konfigurazio-aldaketak aplikatzeko, <tt>config.inc.php</tt> testu-editore egoki batekin ireki beharko duzu eta bertako edukiaren ordez beheko testu-eremuaren edukia jarri.</p>"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Atal honek jada ez du bidalketarik jasotzen."
+
+msgid "archive.archivesPageNumber"
+msgstr "Artxiboak - {$pageNumber}. orrialdea"
+
+msgid "article.abstract"
+msgstr "Laburpena"
+
+msgid "article.authors"
+msgstr "Egileak"
+
+msgid "article.details"
+msgstr "Xehetasunak"
+
+msgid "article.metadata"
+msgstr "Metadatuak"
+
+msgid "article.subject"
+msgstr "Gako-hitzak"
+
+msgid "author.submit"
+msgstr "Bidalketa berria"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} elementuak"
+
+msgid "catalog.category.heading"
+msgstr "Elementu guztiak"
+
+msgid "common.homePageHeader.altText"
+msgstr "Hasierako orriaren goiburua"
+
+msgid "common.payment"
+msgstr "Ordainketa"
+
+msgid "common.payments"
+msgstr "Ordainketak"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Datu-analisiak"
+
+msgid "default.genres.dataSet"
+msgstr "Datu-sorta"
+
+msgid "default.genres.researchInstrument"
+msgstr "Ikerketa-tresna"
+
+msgid "default.genres.researchMaterials"
+msgstr "Ikerketa-materialak"
+
+msgid "default.genres.researchResults"
+msgstr "Ikerketaren emaitzak"
+
+msgid "default.genres.sourceTexts"
+msgstr "Iturri-testuak"
+
+msgid "default.genres.transcripts"
+msgstr "Transkripzioak"
+
+msgid "default.groups.abbrev.editor"
+msgstr "EDIT"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "EBAL"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "BKUD"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Ebaluatzailea"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Harpidetzen arduraduna"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Ebaluatzaileak"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Harpidetzen arduradunak"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Esleitu {$pubId} DOIa {$pubObjectType} honi"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "{$pubId} DOIa esleitu da. DOIa editatzeko, bisitatu <a href=\"{$doiManagementLink}\">DOI Kudeaketa orria</a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOIa ezin da esleitu, atzizki pertsonalizatua falta delako."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "Ezin da {$pubId} DOIa esleitu, konpondu gabeko eredu bat duelako."
+
+msgid "doi.editor.assigned"
+msgstr "DOIa {$pubObjectType} honi esleituta dago."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Ikusten duzuna DOIaren aurrebista bat da. Hautatu kontrol-laukia eta gorde formularioa DOIa esleitzeko."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Garbitu"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Ziur zaude lehendik dagoen DOIa ezabatu nahi duzula?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "Ezin da DOIa esleitu, atzizki pertsonalizatua falta delako."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Esleitu"
+
+msgid "doi.editor.doi.description"
+msgstr "DOIak {$prefix} aurrizkiarekin hasi behar du."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "galerada"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Emandako DOI atzizkia argitaratutako beste elementu batean erabiltzen da dagoeneko. Mesedez, sartu DOI atzizki bakarra elementu bakoitzerako."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOIa {$doiPrefix} balioarekin hasi behar da."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "Ezin da DOIa esleitu, konpondu gabeko eredu bat duelako."
+
+msgid "doi.editor.preview.objects"
+msgstr "Elementua"
+
+msgid "doi.editor.preview.publication"
+msgstr "Argitalpen honen DOIa {$doi} izango da."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Argitalpen honi ez zaio DOIrik esleitu."
+
+msgid "doi.manager.displayName"
+msgstr "DOIak"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Berriro esleitu DOIak"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Ziur zaude dauden DOI guztiak ezabatu nahi dituzula?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "DOI konfigurazioa aldatzen baduzu, esleitutako DOIak ez dira aldatuko. DOI konfigurazioa gorde ondoren, erabili botoi hau dauden DOI guztiak ezabatzeko, ezarpen berriak dauden objektuetan eragina izan dezan."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Mesedez, sartu DOI atzizkiaren eredua galeradetarako."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "galeradentzat"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Hautatu Objektu Digitalen Identifikatzaileak (DOI) esleituta izango dituzten argitalpen-objektuak:"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Azaleko irudia"
+
+msgid "editor.issues.pages"
+msgstr "Orrialdeak"
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "Bidalketa, {$title}, baztertu eta artxibora bidali da. Jakinarazpen guztiak bidali dira, saltatzea aukeratu dituzunak izan ezik."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Dagoeneko bidalketaren edozein fasetan kargatu den edozein fitxategi proba-zuzenketen zerrendara gehi daiteke \"Sartu\" izeneko hurrengo laukia markatuz eta \"Bilatu\"-n klik eginez. Eskuragarri dauden fitxategi guztiak zerrendatuko dira eta sartzeko aukera izango dute."
+
+msgid "editor.submissionArchive"
+msgstr "Bidalketa-artxiboa"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Ordainketaren zenbatekoa"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Ordainketaren zenbatekoaren moneta, adibidez, USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Ordainketa-motaren izena"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nJo gure webgunera <a href=\"{$announcementUrl}\">jakinarazpen osoa</a> irakurtzeko."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Galeradak prest"
+
+msgid "emails.layoutRequest.subject"
+msgstr "{$submissionId} bidalketa {$contextAcronym} aldizkarian produkziorako prest"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "{$siteTitle} webgunean sartzeko daukazun pasahitza berrezartzeko eskaera jaso dugu.<br />\n<br />\nEskaera ez baduzu zuk egin, ez jaramonik egin mezu honi, eta zure pasahitza ez da aldatuko. Pasahitza berrezartzea nahi baduzu, egin klik beheko URLan.<br />\n<br />\nBerrezarri nire pasahitza: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Pasahitza berrezartzeko berrespena"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Bidalketa jaso izanaren baieztapena"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\n{$contextName} aldizkarian kontu bat sortu duzu, baina kontu hori erabiltzen hasteko zure helbide elektronikoa baliozkotu behar duzu. Horretarako, sakatu beheko esteka:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nEskerrik asko,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Baliozkotu zure kontua"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nKontu bat sortu duzu {$siteTitle} gunean, baina erabili ahal izateko, lehenik eta behin, zure helbide elektronikoa baliozkotu behar duzu. Horretarako, sakatu esteka hau:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nEskerrik asko,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Baliozkotu zure kontua"
+
+msgid "grid.action.addGalley"
+msgstr "Galerada gehitu"
+
+msgid "grid.action.approveProof"
+msgstr "Onartu proba hau galeradan sartzeko."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Proba hau galeradan sartzeko onartu da."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Onartu galerada hau argitaratzeko.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Ezeztatu galerada honen onarpena.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Galeradaren onarpena"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Onartua"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Onarpenaren zain"
+
+msgid "grid.genres.title.short"
+msgstr "Osagaiak"
+
+msgid "help.goToEditPage"
+msgstr "Editatu {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Itzuli bilaketaren emaitzetara"
+
+msgid "log.editor.archived"
+msgstr "{$submissionId} bidalketa artxibatu da."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} izendatu da {$submissionId} bidalketaren editore gisa."
+
+msgid "log.editor.restored"
+msgstr "{$submissionId} bidalketa ilaran berrezarri da."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} editoreak {$proofreaderName} izendatu du {$submissionId} bidalketaren probak zuzentzeko."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} proba-zuzentzaileak programatzeko bidali du {$submissionId}."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} ebaluatzaileak {$submissionId} bidalketaren {$round}. ebaluazio-itzulia egitea onartu du."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} ebaluatzaileak uko egin dio {$submissionId} bidalketaren {$round}. ebaluazio-itzulia egiteari."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "{$reviewerName} ebaluatzailearen {$submissionId} bidalketaren {$round}. ebaluazio-itzuliaren mugaeguna {$reviewDueDate} izango da."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Bidalketa ez da onartu"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Galeradak osatuta"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Bertsio berria sortu da"
+
+msgid "manager.language.forms"
+msgstr "Inprimakiak"
+
+msgid "manager.language.submissions"
+msgstr "Bidalketak"
+
+msgid "manager.language.ui"
+msgstr "Erabiltzailearen interfazea"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Esteka hori Ezarpenak > Kontaktua ataleko \"Harremanetarako informazioa\" atala bete baduzu bakarrik bistaratuko da."
+
+msgid "manager.people.allUsers"
+msgstr "Inskribatutako erabiltzaile guztiak"
+
+msgid "manager.people.confirmDisable"
+msgstr "Erabiltzailea desgaitu? Horrek erabiltzaileari eragotziko dio aurrerantzean sisteman sartzea.\n\nAukeran, kontua zergatik desgaitu diozun azal diezaiokezu erabiltzaileari."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Inskribatu lehendik dagoen erabiltzaile bat"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Hautatu erabiltzaile bat beste erabiltzaile-kontu batekin batzeko (adib., bi kontu dituen erabiltzaile bat denean). Lehenengo hautatutako kontua ezabatu egingo da, eta dituen bidalketak, esleipenak, etab. bigarren kontuari egotziko zaizkio."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Hautatu erabiltzaile bat lehengo erabiltzailearen egiletasuna, edizio-esleipenak, etab. egozteko."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Ez zaie eskatuko laburpenik"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Ziur al zaude atal hau behin betiko ezabatu nahi duzula?"
+
+msgid "manager.sections.create"
+msgstr "Sortu atala"
+
+msgid "manager.sections.policy"
+msgstr "Atalaren politika"
+
+msgid "manager.sections.wordCount"
+msgstr "Hitz kopurua"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "Mugatu atal honetako laburpenen hitz kopurua (0 mugarik ez jartzeko)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Edukia"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Gehitu \"Aldizkariari buruz\" elementua"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Gehitu zerrendako puntua"
+
+msgid "manager.setup.addItem"
+msgstr "Gehitu puntua"
+
+msgid "manager.setup.addNavItem"
+msgstr "Gehitu elementua"
+
+msgid "manager.setup.addSponsor"
+msgstr "Gehitu Erakunde babeslea"
+
+msgid "manager.setup.announcements"
+msgstr "Iragarkiak"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Sarrera"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Idatzi Anuntzioen orrian irakurleei erakutsi nahi zaien gainerako informazioa."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "5. urratsa. Aldizkariaren itxura"
+
+msgid "manager.setup.details"
+msgstr "Xehetasunak"
+
+msgid "manager.setup.discipline"
+msgstr "Diziplina eta azpidiziplina akademikoak"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(Adib., Historia; Hezkuntza; Soziologia; Psikologia; Kultura-gaiak; Zuzenbidea)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Editorearen erabakia"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Erreboteko helbidea"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Mezu bat bidali ezinda geratzen den bakoitzean, errore-mezu bat iritsiko da helbide honetara."
+
+msgid "manager.setup.emailSignature"
+msgstr "Sinadura"
+
+msgid "manager.setup.emails"
+msgstr "Helbide elektronikoen identifikazioa"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Gaitu oharrak"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Orientazioa eta esparrua"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Egileek beren lana indexatzen lagundu dezaten"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Kontaktu nagusiaren helbide elektronikoa eman behar da."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Kontaktu nagusiaren izena eman behar da."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Bidalketa bakoitzeko ebaluatzaile kopurua zehaztu behar da."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Laguntza teknikoko kontaktuaren helbide elektronikoa eman behar da."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Laguntza teknikoko kontaktuaren izena eman behar da."
+
+msgid "manager.setup.generalInformation"
+msgstr "Informazio orokorra"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "1. urratsa. Xehetasunak"
+
+msgid "manager.setup.guidelines"
+msgstr "Gidalerroak"
+
+msgid "manager.setup.information"
+msgstr "Informazioa"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Egileentzat"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Liburuzainentzat"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Irakurleentzat"
+
+msgid "manager.setup.institution"
+msgstr "Erakundea"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Orrialdeko elementuak"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Mugatu zerrenda batean agertzeko elementu-kopurua (adibidez, bidalketak, erabiltzaileak edo edizio-esleipenak) ondorengo elementuak beste orri batean erakutsi aurretik."
+
+msgid "manager.setup.labelName"
+msgstr "Etiketa-izena"
+
+msgid "manager.setup.lists"
+msgstr "Zerrendak"
+
+msgid "manager.setup.look"
+msgstr "Itxura"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Oinarrizko urrats editorialen kudeaketa"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Kudeaketa eta argitalpena konfiguratzea"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Ez da irudi-fitxategirik kargatu."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Ez da estilo-orririk kargatu."
+
+msgid "manager.setup.note"
+msgstr "Oharra"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Erakutsi hasiera-orria"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Zenbat iragarki bistaratu hasierako orrian. Utzi hutsik bat ere ez bistaratzeko."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Orrialdeetarako estekak"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Mugatu zerrenda bateko hurrengo orrialdeetara bistaratuko diren esteka-kopurua."
+
+msgid "manager.setup.onlineIssn"
+msgstr "Lineako ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Politikak"
+
+msgid "manager.setup.printIssn"
+msgstr "Inprimatzeko ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Probak zuzentzeko instrukzioak"
+
+msgid "manager.setup.publisher"
+msgstr "Argitaratzailea"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Erreferentziarako esteka"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Sarrera libreko edukia ikusteko, erabiltzaileak erregistratuta egon behar du eta saioa hasi."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Ebaluazioa egiteko gidalerroak"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Mezu elektroniko automatikoak (OJSren mezu elektroniko lehenetsietan daude) bi puntutan bidal dakizkieke oroigarri gisa ebaluatzaileei (hala ere, editoreak nahi duenean bidal diezazkioke mezuak zuzenean ebaluatzaileari)"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Mugatu fitxategirako sarbidea"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Ebaluazioa egitea onartu ondoren bakarrik izango dute ebaluatzaileek bidalketa-fitxategian sartzeko baimena."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Gaitu klik bakarreko ebaluatzaile-sarbidea"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Sartu esteka seguru bat ebaluatzaileei bidalitako gonbidapen elektronikoan."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Bilatzailearen indexatzea"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Lagundu Google bezalako bilatzaileei zure gunea aurkitzen eta erakusten. Horretarako, zure <a href=\"{$sitemapUrl}\" target=\"_blank\">gunearen mapa</a> bidaltzera animatzen zaitugu."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Atalak eta Ataleko editoreak"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Beti erakutsi galerada-estekak eta adierazi sarbide murriztua."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Gunerako sarbidea"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(Adib., Fotosintesia; Zulo beltzak; Lau koloretako maparen teorema; Bayes-en teorema)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Gako-hitzak"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Eman gako-hitzen edo gaien adibideak, egileentzako laguntza gisa"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Bidalketei buruzko gidalerroak"
+
+msgid "manager.setup.submissions.description"
+msgstr "Egileentzako gidalerroak, egile-eskubideak eta indexatzea (erregistratzea barne)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(Adib., Ikerketa historikoa; Kuasi-esperimentala; Literatura-analisia; Inkesta/Galdeketa)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Mota (metodoa/hurbilketa)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Eman ikerketa mota, metodo eta hurbilketen adibideak"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Irudia"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Testua"
+
+msgid "manager.setup.userRegistration"
+msgstr "Erabiltzaileen erregistratzea"
+
+msgid "navigation.infoForAuthors"
+msgstr "Egileentzat"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Egileentzako informazioa"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Liburuzainentzat"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Liburuzainentzako informazioa"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Onarpenaren zain."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Eskatu erabiltzaile bati galeradak sor ditzan parte-hartzaileen zerrendako "
+"\"Esleitu\" esteka erabiliz."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Galeraden zain."
+
+msgid "notification.type.editing"
+msgstr "Edizio-lanaren gertaerak"
+
+msgid "notification.type.public"
+msgstr "Iragarki publikoak"
+
+msgid "notification.type.reviewing"
+msgstr "Ebaluazioaren gertaerak"
+
+msgid "notification.type.site"
+msgstr "Guneko gertaerak"
+
+msgid "notification.type.submissions"
+msgstr "Bidalketaren gertaerak"
+
+msgid "notification.type.userComment"
+msgstr "Irakurle batek ohar bat egin du \"{$title}\" artikuluari buruz"
+
+msgid "publication.editorEditWarning"
+msgstr "Oharra: Bertsio hau argitaratu da. Editatzeak eragina izan dezake argitaratutako edukian."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Ez-aktiboa)"
+
+msgid "publication.publishedIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a> zenbakian argitaratua."
+
+msgid "publication.scheduledIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a>. zenbakian argitaratzeko programatua."
+
+msgid "reviewer.article.recommendation"
+msgstr "Gomendioa"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Ebaluazioaren urratsak"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Hautatu gomendio bat eta bidali ebaluazio-prozesua osatzeko. Gomendio bat hautatu aurretik, ebaluazio bat sartu behar duzu edo fitxategi bat igo."
+
+msgid "search.authorDetails"
+msgstr "Egilearen xehetasunak"
+
+msgid "search.results.orderBy"
+msgstr "Antolatu emaitzak honen arabera:"
+
+msgid "search.results.orderBy.author"
+msgstr "Egilea"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Ospea (guztira)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Ospea (azken hilabetean)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Garrantzia"
+
+msgid "search.results.orderDir.asc"
+msgstr "Gorantz"
+
+msgid "search.results.orderDir.desc"
+msgstr "Beherantz"
+
+msgid "section.abbreviation"
+msgstr "Laburdura"
+
+msgid "section.any"
+msgstr "Atal guztiak"
+
+msgid "section.section"
+msgstr "Atala"
+
+msgid "section.title"
+msgstr "Atalaren izenburua"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Argitaratutako bidalketak"
+
+msgid "stats.publications.abstracts"
+msgstr "Laburpena"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Laburpenaren bistaratze guztiak dataren arabera"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Fitxategiaren bistaratze guztiak dataren arabera"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Egile eta editorearentzat"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Editorearentzat bakarrik"
+
+msgid "submission.complete"
+msgstr "Onartua"
+
+msgid "submission.copyediting"
+msgstr "Zuzenketa"
+
+msgid "submission.dashboard.view.published"
+msgstr "Argitaratuta"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "Argitaratzeko programatuta"
+
+msgid "submission.forTheEditors"
+msgstr "Irakurleentzat"
+
+msgid "submission.incomplete"
+msgstr "Onarpenaren zain"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "Urrun ostatatutako edukiaren URL"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Galerada hau webgune bereizi batean egongo da erabilgarri."
+
+msgid "submission.pageProofs"
+msgstr "Proba-zuzenketa"
+
+msgid "submission.queries.production"
+msgstr "Ekoizpenari buruzko eztabaidak"
+
+msgid "submission.round"
+msgstr "{$round}. itzulia"
+
+msgid "submission.sectionNotFound"
+msgstr "Bidalketa honen atala ezin izan da aurkitu."
+
+msgid "submission.sectionOptions"
+msgstr "Atalaren aukerak"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Erredakzioko langileek bakarrik bidali ahal izango dituzte artikuluak atal honetara."
+
+msgid "submission.stage.published"
+msgstr "Argitaratua"
+
+msgid "submission.status.published"
+msgstr "Argitaratuta"
+
+msgid "submission.status.scheduled"
+msgstr "Programatua"
+
+msgid "submission.submit.contributorRole"
+msgstr "Kolaboratzailearen rola"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Hasi bidalketa berri bat"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Bidalketa berria"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Pribatutasun-adierazpena"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Bidalketaren kontrol-zerrenda"
+
+msgid "submission.submit.userGroup"
+msgstr "Bidalketa egiteko rola…"
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Gehitu gure erredakzio-taldeak zure bidalketa ebaluatzerakoan jakin beharko lukeen edozein informazio."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "<strong>{$title}</strong> bidalketa <strong>{$context}</strong>-era bidaliko da ebaluazio editoriala egiteko. Ziur zaude bidalketa hau osatu nahi duzula?"
+
+msgid "submissions.queuedReview"
+msgstr "Ebaluatzen"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Eskatutako galerada ezin izan da aurkitu."
+
+msgid "user.profile.profileImage"
+msgstr "Profilaren irudia"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Gune honetako pribatutasun-adierazpena onartu behar duzu."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Sartu duzun pasahitza laburregia da."
+
+msgid "user.register.otherContextRoles"
+msgstr "Eskatu hurrengo rolak."
+
+msgid "user.register.privacyStatement"
+msgstr "Pribatutasun-adierazpena"
+
+msgid "user.register.reviewerInterests"
+msgstr "Adierazi ebaluatzeko interesak (oinarrizko arloak eta ikerketa-metodoak):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Bai, eskatu {$userGroup} rola."
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Hasierako bidalketa burutua."
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "Bidalketa berri batean editore bat esleitu behar da: \"{$submissionTitle}\""
+
+msgid "section.sections"
+msgstr "Aldizkariaren atalak"
+
+msgid "archive.archives"
+msgstr "Artxiboak"

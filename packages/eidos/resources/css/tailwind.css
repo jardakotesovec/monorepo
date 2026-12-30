@@ -1,0 +1,9 @@
+/**
+ * Tailwind resets the styles of the browser. Its classes can be used in all views of the public website.
+ */
+@import 'tailwindcss' source(none);
+@source '../views';
+@source '../../../core/resources/views/auth';
+@source '../../../core/resources/views/notifications';
+/* The applications. */
+@source '../../../../apps/*/resources/views';

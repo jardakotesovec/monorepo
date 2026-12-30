@@ -1,0 +1,71 @@
+msgid ""
+msgstr ""
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "URN ต้องขึ้นต้นด้วย {$urnPrefix}"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "โปรดเลือกรายการที่ต้องการกำหนด URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "คำนำหน้า URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"คำนำหน้า URN เป็นส่วนที่กำหนดไว้ตายตัวและไม่เปลี่ยนแปลง เช่น \"urn"
+":nbn:de:0000-\""
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "คำต่อท้าย URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "ใช้รูปแบบเริ่มต้น"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "คุณแน่ใจหรือไม่ว่าต้องการลบ URN ที่มีอยู่ทั้งหมด?"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "เลขตรวจสอบ"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"ระบบจะคำนวณเลขตรวจสอบโดยอัตโนมัติและเพิ่มไว้ท้ายสุดเป็นหลักสุดท้ายของ URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "URL สำหรับแปลง URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(เช่น https://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "กำหนด URN ใหม่"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"หากเปลี่ยนการตั้งค่า URN ค่า URN ที่กำหนดไว้แล้วจะไม่เปลี่ยนแปลง "
+"หลังจากบันทึกการตั้งค่า URN ใหม่แล้ว ให้ใช้ปุ่มนี้เพื่อล้าง URN ที่มีอยู่ทั้"
+"งหมด เพื่อให้การตั้งค่าใหม่มีผลกับรายการเดิม"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "ไม่สามารถกำหนด URN ได้ เนื่องจากยังไม่ได้ระบุคำต่อท้ายแบบกำหนดเอง"
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "เพิ่มเลขตรวจสอบ"
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr "โปรดเลือกรายการเผยแพร่ที่จะกำหนด Uniform Resource Name (URN):"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"ระบุคำต่อท้าย URN สำหรับแต่ละรายการที่เผยแพร่ด้วยตนเอง โดยจะมีช่อง URN "
+"เพิ่มเติมในหน้าข้อมูลเมตาของแต่ละรายการ"
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "รูปแบบคำนำหน้า URN ต้องเป็น \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;"

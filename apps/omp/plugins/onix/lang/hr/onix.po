@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: hr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.onix30.displayName"
+msgstr "Dodatak za izvoz monografije ONIX 3.0"
+
+msgid "plugins.importexport.onix30.description"
+msgstr "Izvezi metapodatke monografije u ONIX 3.0 format"
+
+msgid "plugins.importexport.onix30.pressMissingFields"
+msgstr ""
+"Neke potrebne informacije nedostaju u podacima o izdavaču. Molimo idite na "
+"<a href=\"{$url}\">Postavke izdavača</a> i ispunite informacije koje "
+"nedostaju."
+
+msgid "plugins.importexport.onix30.exportSubmissions"
+msgstr "Eksport prijava"

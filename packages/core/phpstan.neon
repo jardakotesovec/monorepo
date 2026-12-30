@@ -1,0 +1,26 @@
+# The core by itself, with the tables of the application in whose directory it runs. What only one application adds is not known
+# here: `$publication->issue` or `chapters` is an error. Run by `composer analyse` in each application.
+includes:
+    - %currentWorkingDirectory%/vendor/larastan/larastan/extension.neon
+    - phpstan/extension.neon
+
+parameters:
+    databaseMigrationsPath:
+        - %currentWorkingDirectory%/vendor/pkp/core/database/migrations
+        - %currentWorkingDirectory%/database/migrations
+    configDirectories:
+        - %currentWorkingDirectory%/vendor/pkp/core/config
+        - %currentWorkingDirectory%/config
+    level: 5
+    paths:
+        - database
+        - routes
+        - src
+    excludePaths:
+        # Only used by the tests of the applications, and analysed with them.
+        - src/Testing
+    tmpDir: %currentWorkingDirectory%/storage/framework/cache/phpstan-core
+    parseModelCastsMethod: true
+    ignoreErrors:
+        # Those that only applications use.
+        - identifier: trait.unused

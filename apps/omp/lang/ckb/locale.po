@@ -1,0 +1,228 @@
+msgid ""
+msgstr ""
+"Language: ckb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "پارە دراوەکان"
+
+msgid "monograph.coverImage"
+msgstr "وێنەی بەرگ"
+
+msgid "monograph.publicationFormat"
+msgstr "ڕێکخستن"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "لینک یان میوانی دەرەکیی ناوەرۆک"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "قبوڵکردنی ڕێکخستنەکە"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "قبوڵ کرا"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "چاوەڕێی قبوڵ کردنە"
+
+msgid "grid.catalogEntry.representativeName"
+msgstr "ناو"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "تەلەفۆن"
+
+msgid "series.path"
+msgstr "ڕێچکە"
+
+msgid "catalog.manage.newReleases"
+msgstr "بەرهەمی نوێ"
+
+msgid "catalog.newReleases"
+msgstr "بەرهەمی نوێ"
+
+msgid "catalog.categories"
+msgstr "هاوپۆلەکان"
+
+msgid "common.homePageHeader.altText"
+msgstr "سەرپەڕەی سەرەکی"
+
+msgid "navigation.catalog.administration.categories"
+msgstr "هاوپۆلەکان"
+
+msgid "navigation.infoForAuthors"
+msgstr "بۆ توێژەران"
+
+msgid "navigation.infoForLibrarians"
+msgstr "بۆ کەسانێک کە لە کتێبخانە کار دەکەن"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "زانیاری بۆ توێژەران"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "زانیاری بۆ کەسانی کتێبخانەکان"
+
+msgid "navigation.newReleases"
+msgstr "بەرهەمی نوێ"
+
+msgid "navigation.navigationMenus.newRelease"
+msgstr "بەرهەمی نوێ"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "پڕۆپۆزەڵێک پێشکەش بکە"
+
+msgid "user.noRoles.regReviewer"
+msgstr "وەک هەڵسەنگێنەر خۆت تۆمار بکە"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr ""
+"وەک هەڵسەنگێنەر خۆت تۆمار بکە: لە ئێستادا خۆتۆمارکردن وەک هەڵسەنگێنەر چالاک "
+"نییە."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "بەڵێ، ڕۆڵی  {$userGroup} لە ئەستۆ دەگرم."
+
+msgid "user.register.otherContextRoles"
+msgstr "ئەم ڕۆڵانەی خوارەوە لە ئەستۆ دەگرم."
+
+msgid "user.register.privacyStatement"
+msgstr "دەستەواژەی تایبەتێتییەکان"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "ئەو وشە نهێنییەی کە تۆ داخلت کردووە کەمە."
+
+msgid "user.register.reviewerDescription"
+msgstr "ئارەزوی ئەنجامدانی هەڵسەنگاندنی نهێنی بۆ پێشکەشکراوەکانی ئەم پەڕەیە."
+
+msgid "user.register.form.userGroupRequired"
+msgstr "لانی کەم دەبێت ڕۆڵێک دیاری بکرێت."
+
+msgid "about.aboutContext"
+msgstr "دەربارەی بڵاوکراوەکە"
+
+msgid "about.focusAndScope"
+msgstr "سەرنج و بوواری کارکردن"
+
+msgid "about.submissions"
+msgstr "پێشکەشکردنەکان"
+
+msgid "about.onlineSubmissions.login"
+msgstr "داخلبون"
+
+msgid "about.onlineSubmissions.register"
+msgstr "خۆتۆمارکردن"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} یان{$register} بۆ پێشکەشکردنی توێژینەو."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} یان {$viewSubmissions}."
+
+msgid "about.authorGuidelines"
+msgstr "ڕێنمایی بۆ توێژەر"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "داواکارییەکان بۆ پێشکەشکردن"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"وەک بەشێک لە پرۆسەی پێشکەشکردن، توێژەران دەبێت وردبینی لە "
+"پێشکەشکردنەکانیاندا بکەن. چونکە پێشکەشکردنەکە لەوانەیە بۆ توێژەر "
+"بگەڕێندرێتەوە لە ئەگەری کەموکوڕی و جێبەجێنەکردنی ڕێنماییەکان."
+
+msgid "about.copyrightNotice"
+msgstr "ڕێنماییەکانی مافی خاوەندارێتی"
+
+msgid "about.privacyStatement"
+msgstr "دەستەواژەی تایبەتمەندێتی"
+
+msgid "about.reviewPolicy"
+msgstr "پرۆسەی هەڵسەنگاندنی نهێنی"
+
+msgid "about.publicationFrequency"
+msgstr "ڕێژەی بڵاوکردنەوە"
+
+msgid "about.openAccessPolicy"
+msgstr "سیاسەتی دەستپێڕاگەیشتنی کراوە"
+
+msgid "help.searchReturnResults"
+msgstr "گەڕانەوە بۆ ئەنجامەکانی گەڕانەکە"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"دوا وادە بۆ خولی {$round} هەڵسەنگاندنی {$submissionId} لە لایەن "
+"{$reviewerName}ئەمەیە: {$reviewDueDate}."
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"هەڵسەنگێنەر{$reviewerName}بەخشرا لە خولی {$round} بۆ هەڵسەنگاندنی "
+"{$submissionId}."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"هەڵسەنگێنەر{$reviewerName} خولی {$round} پەسەند کرد بۆ هەڵسەنگاندنی "
+"{$submissionId}."
+
+msgid "log.editor.archived"
+msgstr "ئەم پێشکەشکردنە {$submissionId} ئەرشیف کرا."
+
+msgid "log.proofread.assign"
+msgstr ""
+"{$assignerName} دیاری کرا {$proofreaderName} بۆ هەڵسەنگاندنیی زمانیی "
+"{$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName}پێشکەش کرا {$submissionId} بۆ."
+
+msgid "notification.type.editing"
+msgstr "گۆڕانەکان"
+
+msgid "notification.type.reviewing"
+msgstr "ڕوداوەکانی هەڵسەنگاندن"
+
+msgid "notification.type.site"
+msgstr "ڕوداوەکانی پەڕە"
+
+msgid "notification.type.submissions"
+msgstr "ڕوداوەکانی پێشکەشکردن"
+
+msgid "notification.type.public"
+msgstr "ڕاگەیاندنە گشتییەکان"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "چاوەڕێی قبوڵ کردنە."
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr "تۆ ناتوانیت ئەم هەڵسەنگاندنە بکەیت چونکە ئەرکدار نەکراویت."
+
+msgid "submission.pdf.download"
+msgstr "دابەزاندنی ئەم فایلە PDFە"
+
+msgid "catalog.coverImageTitle"
+msgstr "وێنەی بەرگ"
+
+msgid "search.results.orderBy.article"
+msgstr "ناونیشانی توێژینەوە"
+
+msgid "search.results.orderBy.author"
+msgstr "توێژەر"
+
+msgid "search.results.orderBy.date"
+msgstr "ڕێککەوتی بڵاوکردنەوە"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "ژمارەی بینینەکان (هەمو کاتێک)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "ئاستی بینین (لە مانگی ڕابردودا)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "پەیوەندیدار"
+
+msgid "search.results.orderDir.asc"
+msgstr "بەرزبونەوە"
+
+msgid "search.results.orderDir.desc"
+msgstr "دابەزین"

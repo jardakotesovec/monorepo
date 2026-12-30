@@ -1,0 +1,389 @@
+msgid ""
+msgstr ""
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "Uistite sa prosím, že ste vybral platný formulár posudku."
+
+msgid "manager.series.open"
+msgstr "Otvorené príspevky"
+
+msgid "manager.series.readingTools"
+msgstr "Nástroje na čítanie"
+
+msgid "manager.series.submissionReview"
+msgstr "Nebudú recenzované"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "Nepožadovať abstrakty"
+
+msgid "manager.people.allUsers"
+msgstr "Všetci zapísaní užívatelia"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Zapísať existujúceho používateľa"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"Vyberte používateľa, ktorému majú byť priradené autorstvá, pridelené úlohy "
+"atď. predchádzajúceho užívateľa."
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"Zablokovať tohto používateľa? Táto akcia zabráni užívateľovi, aby sa "
+"prihlásil do systému.\n"
+"\n"
+"Voliteľne môžete užívateľovi poskytnúť zdôvodnenie, prečo bol jeho účet "
+"zablokovaný."
+
+msgid "manager.system.archiving"
+msgstr "Archivácia"
+
+msgid "manager.system.readingTools"
+msgstr "Nástroje na čítanie"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Obsah"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Pridať položku"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Pridať položku zaškrtávacieho zoznamu"
+
+msgid "manager.setup.addItem"
+msgstr "Pridať položku"
+
+msgid "manager.setup.addNavItem"
+msgstr "Pridať položku"
+
+msgid "manager.setup.addSponsor"
+msgstr "Pridať sponzorujúcu organizáciu"
+
+msgid "manager.setup.announcements"
+msgstr "Oznámenie"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "Inštrukcie pre redigovanie"
+
+msgid "manager.setup.details"
+msgstr "Detaily"
+
+msgid "manager.setup.discipline"
+msgstr "Akademický odbor a pododbory"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(Napr. História; Pedagogika; Sociológia; Psychológia; Právo)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Rozhodnutie editora"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Adresa pre nedoručiteľné správy"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr ""
+"Akékoľvek nedoručiteľné e-maily povedú k zaslaniu chybovej správy na túto "
+"adresu."
+
+msgid "manager.setup.emails"
+msgstr "E-mailová identifikácia"
+
+msgid "manager.setup.emailSignature"
+msgstr "Podpis"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Zobraziť na úvodnej stránke"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"Koľko oznámení sa zobrazí na úvodnej stránke. Ak nechcete žiadne, nechajte "
+"pole prázdne."
+
+msgid "manager.setup.focusScope"
+msgstr "Zameranie a záber"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Autorom pre indexáciu ich práce"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Je vyžadovaný e-mail hlavného kontaktu."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Je vyžadované meno hlavného kontaktu."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Je vyžadovaný počet recenzentov na príspevok."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Je vyžadovaný e-mail technickej podpory."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Je vyžadované meno technickej podpory."
+
+msgid "manager.setup.generalInformation"
+msgstr "Všeobecné informácie"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Krok 1. Zistenie podrobností"
+
+msgid "manager.setup.guidelines"
+msgstr "Inštrukcie"
+
+msgid "manager.setup.information"
+msgstr "Informácie"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Pre autorov"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Pre knihovníkov"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Pre čitateľov"
+
+msgid "manager.setup.institution"
+msgstr "Inštitúcia"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Položiek na stránku"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"Pred zobrazením ďalších položiek na inej stránke obmedzte počet položiek "
+"(napríklad príspevky, používatelia alebo práva), ktoré sa majú zobraziť v "
+"zozname."
+
+msgid "manager.setup.layoutInstructions"
+msgstr "Inštrukcie pre typografické úpravy"
+
+msgid "manager.setup.layoutTemplates.title"
+msgstr "Názov"
+
+msgid "manager.setup.lists"
+msgstr "Zoznamy"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"Prístup a zebezpečenie, plánovanie, oznámenia, redigovanie, typografické "
+"úpravy a korektúry."
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Správa Základných editorských krokov"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Nastavenia správy a publikovania"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Nebol nahraný žiadny súbor s obrázkom."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Nebol nahraný žiadny súbor štýlu."
+
+msgid "manager.setup.note"
+msgstr "Poznámka"
+
+msgid "manager.setup.numPageLinks"
+msgstr "Odkazy na stránky"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr ""
+"Obmedzte počet odkazov, ktoré sa majú zobraziť na nasledujúcich stránkach v "
+"zozname."
+
+msgid "manager.setup.onlineIssn"
+msgstr "Online ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Pravidlá"
+
+msgid "manager.setup.policies.description"
+msgstr ""
+"Zameranie, recenzné riadenie, sekcia, súkromie, bezpečnosť a ďalšie položky."
+
+msgid "manager.setup.printIssn"
+msgstr "Tlačové ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Inštrukcie pre korektúry"
+
+msgid "manager.setup.publisher"
+msgstr "Vydavateľ"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Odkazovanie na referencie"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr ""
+"Používatelia musia byť registrovaní, aby mohli prezerať obsah s otvoreným "
+"prístupom."
+
+msgid "manager.setup.reviewOptions"
+msgstr "Možnosti recenzií"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr ""
+"Automatická e-mailové pripomenutie (dostupné vo východiskových e-mailoch "
+"OJS) môžu byť posielané recenzentom v dvoch bodoch (editor pritom vždy tiež "
+"môže zaslať e-mail priamo recenzentovi)"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"Editor bude hodnotiť recenzentov na päťstupňovej škále kvality pre každú "
+"recenziu."
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Obmedzte prístup k súborom"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "Prístup pre recenzenta"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Umožniť prístup recenzentovi na-jedno-kliknutie"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Zahrnúť zabezpečený odkaz do e-mailovej pozvánky recenzentom."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "Hodnotenie recenzenta"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "Pripomenutie pre recenzenta"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "Pravidlá pre recenzie"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Indexácia vyhľadávacími nástrojmi"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"Pomôžte vyhľadávačom, ako je napríklad Google, objaviť a zobraziť vaše "
+"stránky. Odporúčame vám odoslať súbor <a href=\"{$sitemapUrl}\" target="
+"\"_blank\">sitemap</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Sekcia a editori sekcií"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Vždy zobrazovať odkazy sadzobnice a indikovať obmedzený prístup."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Prístup na stránky"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(napr. fotosyntéza; čierne diery; Bayesova teória; atď.)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Kľúčové slová"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Poskytnite príklady kľúčových slov ako vodítko pre autorov"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Inštrukcie pre príspevky"
+
+msgid "manager.setup.submissions.description"
+msgstr "Inštrukcie pre autorov, copyright a indexácia (vrátane registrácie)."
+
+msgid "manager.setup.typeExamples"
+msgstr ""
+"(napr. Historické dotazovanie; kvaziexperiment; literárna analýza; interview)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Typ (Metóda/Prístup)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr ""
+"Poskytnite príklady relevantných typov výskumu, metód a prístupov pre tento "
+"odbor"
+
+msgid "manager.setup.userRegistration"
+msgstr "Registrácia užívateľov"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Text nadpisu"
+
+msgid "manager.setup.publicationFormat.code"
+msgstr "Formát"
+
+msgid "grid.genres.title.short"
+msgstr "Komponenty"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Celkový počet zobrazení súborov podľa dátumu"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.explainDois"
+msgstr ""
+"Zvoľte, prosím, publikačné objekty, ktoré majú mať pridelené Digital Object "
+"Identifiers (DOI):"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Znovu prideliť DOI"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Ste si istý, že chcete zmazať všetky existujúce identifikátory DOI?"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI musí začínať {$prefix}."
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Priradiť"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI sa nedá priradiť, pretože chýba vlastný suffix."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI nemôže byť pridelené, pretože obsahuje neplatný vzorec."
+
+msgid "doi.editor.canBeAssigned"
+msgstr ""
+"To, čo vidíte, je náhľad DOI. Vyberte zaškrtávacie políčko a uložte formulár "
+"pre priradenie DOI."
+
+msgid "doi.editor.assigned"
+msgstr "Tomuto {$pubObjectType} bolo pridelené DOI."
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr ""
+"Uvedený suffix DOI sa už používa pre ďalšiu publikovanú položku. Pre každú "
+"položku zadejte jedinečný suffix DOI."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Vymazať DOI"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Ste si istý, že chcete zmazať existujúcu DOI?"
+
+msgid "doi.editor.assignDoi"
+msgstr "Priradiť {$pubId} tomuto {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI nemôže byť pridelené, pretože vlastný suffix je prázdny."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI {$pubId} sa nedá priradiť, pretože obsahuje neplatný vzor."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI musí začínať {$doiPrefix}."
+
+msgid "doi.editor.preview.publication"
+msgstr "DOI pre túto publikáciu bude {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Do tejto publikácie nebol priradený DOI."
+
+msgid "doi.editor.preview.objects"
+msgstr "Položka"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Sadzobnice dokončené"

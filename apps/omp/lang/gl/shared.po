@@ -1,0 +1,110 @@
+msgid ""
+msgstr ""
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Resumo"
+
+msgid "article.authors"
+msgstr "Autores/as"
+
+msgid "article.details"
+msgstr "Detalles"
+
+msgid "article.metadata"
+msgstr "Metadatos"
+
+msgid "article.subject"
+msgstr "Palabras clave"
+
+msgid "common.payment"
+msgstr "Pagamento"
+
+msgid "editor.article.coverImage"
+msgstr "Imaxe da cuberta"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Formularios"
+
+msgid "manager.language.submissions"
+msgstr "Envíos"
+
+msgid "manager.language.ui"
+msgstr "IU"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Os usuarios/as deben estar rexistrados/as e iniciar sesión para ver o "
+"contido de acceso aberto."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inactiva)"
+
+msgid "publication.journalIdentity"
+msgstr "Identidade da editorial"
+
+msgid "publication.publicationDate"
+msgstr "Data de publicación"
+
+msgid "publication.publicationSettings"
+msgstr "Catálogo"
+
+msgid "reviewer.article.recommendation"
+msgstr "Recomendación"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Pasos para a revisión"
+
+msgid "search.allJournals"
+msgstr "Todas as editoriais"
+
+msgid "search.authorDetails"
+msgstr "Detalles do autor/a"
+
+msgid "search.results.orderBy"
+msgstr "Ordenar resultados por"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Para o autor/a e o editor/a"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Só para o editor/a"
+
+msgid "submission.copyediting"
+msgstr "Corrección dos orixinais"
+
+msgid "submission.logType.review"
+msgstr "Revisión"
+
+#, fuzzy
+msgid "submission.submit.submissionChecklist"
+msgstr "Lista de verificación do envío"
+
+msgid "submissions.published"
+msgstr "Publicada"
+
+msgid "user.profile.profileImage"
+msgstr "Imaxe do perfil"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Debe aceptar a declaración de privacidade deste sitio."
+
+msgid "editor.issues.pages"
+msgstr "Páxinas"
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Os formularios de revisión por pares creados aquí presentaranse aos "
+"revisores para completalos, no canto do formulario predeterminado que consta "
+"de dous cadros de texto abertos, o primeiro para \"autor/a e editor/a\" e o "
+"segundo \"para editor/a\". Os formularios de revisión pódense asignar para "
+"unha sección editorial específica e os editores terán a opción de escoller o "
+"formulario que se usará para asignar a revisión. En todos os casos, os "
+"editores terán a opción de incluír as revisións na correspondencia co autor/"
+"a."

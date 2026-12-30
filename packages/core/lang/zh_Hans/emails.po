@@ -1,0 +1,494 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+"Language-Team: Chinese (Simplified) <http://translate.pkp.sfu.ca/projects/ojs/emails/zh_Hans/>\n"
+"Last-Translator: Yukari Chiba <Charles@nia.ac.cn>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2020-07-02 12:03+0000\n"
+"POT-Creation-Date: 2019-12-02T16:17:18-08:00\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: Weblate 3.9.1\n"
+
+#, fuzzy
+msgid "emails.submissionAck.subject"
+msgstr "投稿致谢函"
+
+#, fuzzy
+msgid "emails.submissionAck.body"
+msgstr ""
+"{$recipientName}:<br />\n"
+"<br />\n"
+"感谢您将稿件 〈{$submissionTitle}〉 投稿至《{$contextName}》。透过我们所使用的期刊管理系统，您将能够登入期刊网站来追踪稿件的编辑进度：<br />\n"
+"<br />\n"
+"稿件网址：<a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a><br />\n"
+"用户名称：{$recipientUsername}<br />\n"
+"<br />\n"
+"如果您有任何问题，请与我们联络。再次感谢您考虑本期刊出版您的作品。<br />\n"
+"<br />\n"
+"{$contextSignature}"
+
+msgid "emails.submissionAck.description"
+msgstr ""
+
+#, fuzzy
+msgid "emails.reviewAck.subject"
+msgstr "文章审查感谢函"
+
+#, fuzzy
+msgid "emails.reviewAck.body"
+msgstr ""
+"{$recipientName}:<br />\n"
+"<br />\n"
+"感谢您为《{$contextName}》完成了稿件〈{$submissionTitle}〉的审查工作。我们非常感激您对我们出版文章之品质的重要贡献。"
+
+msgid "emails.decision.notifyReviewers.subject"
+msgstr ""
+
+msgid "emails.decision.notifyReviewers.body"
+msgstr ""
+
+msgid "emails.decision.notifyOtherAuthors.subject"
+msgstr ""
+
+msgid "emails.decision.notifyOtherAuthors.body"
+msgstr ""
+
+#, fuzzy
+msgid "emails.editorDecisionSendToExternal.subject"
+msgstr "编辑决策"
+
+#, fuzzy
+msgid "emails.editorDecisionSendToExternal.body"
+msgstr ""
+"{$authors}:<br />\n"
+"<br />\n"
+"我们已经收到您的稿件： {$contextName}, &quot;{$submissionTitle}&quot;.<br />\n"
+"<br />\n"
+"我们决定：将您的稿件送去评审<br />\n"
+"<br />\n"
+"稿件的地址：{$submissionUrl}"
+
+#, fuzzy
+msgid "emails.editorDecisionSendToProduction.subject"
+msgstr "总编决定"
+
+#, fuzzy
+msgid "emails.editorDecisionSendToProduction.body"
+msgstr ""
+"{$authors}:<br />\n"
+"<br />\n"
+"您的稿件 &quot;{$submissionTitle}&quot; 修改结束。我们将要安排出版。<br />\n"
+"<br />\n"
+"稿件地址： {$submissionUrl}"
+
+#, fuzzy
+msgid "emails.editorDecisionRevisions.subject"
+msgstr "编辑决定"
+
+#, fuzzy
+msgid "emails.editorDecisionRevisions.body"
+msgstr ""
+"{$authors}:<br />\n"
+"<br />\n"
+"我们对于您在《{$contextName}》提交的〈{$submissionTitle}〉达成一项决定。<br />\n"
+"<br />\n"
+"我们的决定是："
+
+#, fuzzy
+msgid "emails.editorDecisionResubmit.subject"
+msgstr "编辑决定"
+
+#, fuzzy
+msgid "emails.editorDecisionResubmit.body"
+msgstr ""
+"{$authors}:<br />\n"
+"<br />\n"
+"我们对于您在《{$contextName}》提交的〈{$submissionTitle}〉达成一项决定。<br />\n"
+"<br />\n"
+"我们的决定是："
+
+#, fuzzy
+msgid "emails.editorDecisionDecline.subject"
+msgstr "编辑决定"
+
+#, fuzzy
+msgid "emails.editorDecisionDecline.body"
+msgstr ""
+"{$authors}:<br />\n"
+"<br />\n"
+"我们对于您在《{$contextName}》提交的〈{$submissionTitle}〉达成一项决定。<br />\n"
+"<br />\n"
+"我们的决定是："
+
+msgid "emails.editorRecommendation.subject"
+msgstr "总编建议"
+
+#, fuzzy
+msgid "emails.editorRecommendation.body"
+msgstr ""
+"{$editors}:<br />\n"
+"<br />\n"
+"关于稿件 {$contextName}, &quot;{$submissionTitle}&quot; 的建议是： {$recommendation}"
+
+#, fuzzy
+msgid "emails.copyeditRequest.subject"
+msgstr "编辑要求"
+
+#, fuzzy
+msgid "emails.copyeditRequest.body"
+msgstr ""
+"{$recipientName}您好：<br />\n"
+"<br />\n"
+"我想请您为《{$contextName}》担任稿件〈{$submissionTitle}〉的校样编辑。您可以在网站上找到这份稿件，以及校样编辑的工作指引。<br />\n"
+"<br />\n"
+"稿件网址：<a href=\"{$submissionUrl}\">{$submissionUrl}</a>\"<br />\n"
+"用户名称：{$recipientUsername}<br />\n"
+"<br />\n"
+"如果您目前无法进行这份工作，或者对这项工作有任何的疑问，请直接回信与我联络。非常感谢您同意为这份期刊进行这份重要的工作。"
+
+msgid "emails.editorDecisionNewReviewRound.subject"
+msgstr ""
+
+msgid "emails.editorDecisionNewReviewRound.body"
+msgstr ""
+
+msgid "emails.editorDecisionRevertDecline.subject"
+msgstr ""
+
+msgid "emails.editorDecisionRevertDecline.body"
+msgstr ""
+
+msgid "emails.editorDecisionRevertInitialDecline.subject"
+msgstr ""
+
+msgid "emails.editorDecisionRevertInitialDecline.body"
+msgstr ""
+
+#, fuzzy
+msgid "emails.editorDecisionInitialDecline.subject"
+msgstr "总编决定"
+
+#, fuzzy
+msgid "emails.editorDecisionInitialDecline.body"
+msgstr ""
+"\n"
+"\t\t\t{$authors}:<br />\n"
+"<br />\n"
+"我们对于稿件 {$contextName}, &quot;{$submissionTitle}&quot; 形成了一个最终共识。<br />\n"
+"<br />\n"
+"我们的决定是：拒绝稿件"
+
+msgid "emails.editorialReminder.subject"
+msgstr ""
+
+msgid "emails.editorialReminder.body"
+msgstr ""
+
+msgid "discussion.notification.description"
+msgstr ""
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromProduction.subject"
+msgstr ""
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromProduction.body"
+msgstr ""
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromCopyediting.subject"
+msgstr ""
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromCopyediting.body"
+msgstr ""
+
+msgid "emails.editorDecisionCancelReviewRound.subject"
+msgstr ""
+
+msgid "emails.editorDecisionCancelReviewRound.body"
+msgstr ""
+
+msgid "emails.reviewResendRequest.subject"
+msgstr ""
+
+msgid "emails.reviewResendRequest.body"
+msgstr ""
+
+msgid "emails.footer.unsubscribe"
+msgstr ""
+
+msgid "emails.footer.unsubscribe.discussion"
+msgstr ""
+
+msgid "emails.footer.unsubscribe.automated"
+msgstr ""
+
+msgid "emailTemplate.variable.unsubscribe"
+msgstr ""
+
+msgid "emails.discussion.subject"
+msgstr "关于{$contextName} 的信息"
+
+msgid "emails.discussion.body"
+msgstr "请输入您的信息。"
+
+msgid "emails.versionCreated.subject"
+msgstr ""
+
+msgid "emails.versionCreated.body"
+msgstr ""
+
+msgid "emails.reviewComplete.subject"
+msgstr ""
+
+msgid "emails.reviewComplete.body"
+msgstr ""
+
+msgid "emails.reviewEdit.subject"
+msgstr ""
+
+msgid "emails.reviewEdit.body"
+msgstr ""
+
+#, fuzzy
+msgid "emails.reviewConfirm.subject"
+msgstr "可以进行审查工作"
+
+#, fuzzy
+msgid "emails.reviewConfirm.body"
+msgstr ""
+"{$recipientName}:<br />\n"
+"<br />\n"
+"我可以并且愿意为《{$contextName}》审查稿件〈{$submissionTitle}〉。谢谢您考虑我当审查人，而我计划在审查截止日{$reviewDueDate}前完成审查。<br />\n"
+"<br />\n"
+"{$senderName}"
+
+msgid "emails.submissionSavedForLater.subject"
+msgstr ""
+
+msgid "emails.submissionSavedForLater.body"
+msgstr ""
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr ""
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr ""
+
+msgid "emails.submissionAckNotUser.description"
+msgstr ""
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "投稿致谢函"
+
+#, fuzzy
+msgid "emails.submissionAckNotAuthor.body"
+msgstr ""
+"您好,<br />\n"
+"<br />\n"
+"{$submitterName} 已将稿件 &quot;{$submissionTitle}&quot; 投稿给 {$contextName}. <br />\n"
+"<br />\n"
+"如果您有任何问题，请立即与我们联系。 感谢您考虑在本杂志出版您的作品。<br />\n"
+"<br />\n"
+"{$contextSignature}"
+
+msgid "emails.manualPaymentNotification.subject"
+msgstr "人工支付通知"
+
+#, fuzzy
+#~ msgid "emails.reviewAck.description"
+#~ msgstr "这封电子邮件是由一位区段编辑发出，确认收到已完成审查工作的回条，并感谢审查人之贡献。"
+
+msgid "emails.emailLink.description"
+msgstr "这份电子邮件样版让一个注册的读者有机会将有关一篇文章的相关信息寄给可能会感兴趣的人。这可以透过「阅读工具」进行，并且一定要由期刊管理员在「阅读工具管理」页面中启用这项功能。"
+
+#~ msgid "emails.submissionComment.subject"
+#~ msgstr "稿件评论"
+
+#~ msgid "emails.submissionComment.body"
+#~ msgstr ""
+#~ "{$name}:<br />\n"
+#~ "<br />\n"
+#~ "{$commentName}已新增了一份对于《{$contextName}》中〈〈{$submissionTitle}〉的稿件评论 ：<br />\n"
+#~ "<br />\n"
+#~ "{$comments}"
+
+#~ msgid "emails.submissionComment.description"
+#~ msgstr "这封电子邮件通知参与稿件编辑作业的许多人说，有了一份新评论。"
+
+#~ msgid "emails.submissionDecisionReviewers.subject"
+#~ msgstr "对于〈{$submissionTitle}〉的决定意见"
+
+#~ msgid "emails.submissionDecisionReviewers.body"
+#~ msgstr ""
+#~ "您身为投稿到《{$contextName}》之稿件〈{$submissionTitle}〉的审查人之一，我寄给您已经寄发给作者的审查意见书以及编辑决定意见。再次感谢您对这个审查程序所做出的重要贡献。<br />\n"
+#~ "<br />\n"
+#~ "{$signature}<br />\n"
+#~ "<br />\n"
+#~ "{$comments}"
+
+#~ msgid "emails.submissionDecisionReviewers.description"
+#~ msgstr "这封电子邮件通知一份稿件的所有审查人，告知审查程序已经完成。邮件包含关于该份文章的信息与做出的决定，并感谢审查人的贡献。"
+
+#, fuzzy
+#~ msgid "emails.layoutAck.subject"
+#~ msgstr "排版工作致谢"
+
+#~ msgid "emails.layoutAck.body"
+#~ msgstr ""
+#~ "{$recipientName}:<br />\n"
+#~ "<br />\n"
+#~ "感谢您为对投稿《{$contextName}》之稿件〈{$submissionTitle}〉完成了制版的工作。这份工作在出版的过程中有著相当重要的贡献。<br />\n"
+#~ "<br />\n"
+#~ "谢谢您<br />\n"
+#~ "<br />\n"
+#~ "{$signature}"
+
+#~ msgid "emails.layoutAck.description"
+#~ msgstr "这封电子邮件是由区段编辑寄发给版面编辑的感谢函，感谢他们为成版面的编辑工作以及他们的贡献。"
+
+#~ msgid "emails.proofreadAuthorRequest.subject"
+#~ msgstr "请作者进行校对工作"
+
+#~ msgid "emails.proofreadAuthorRequest.body"
+#~ msgstr ""
+#~ "{$authors}:<br />\n"
+#~ "<br />\n"
+#~ "您的稿件&quot;{$submissionTitle}&quot; t（投向《{$contextName}》）现在需要通过如下步骤进行校对：<br />\n"
+#~ "<br />\n"
+#~ "1. 点击下面稿件URL.<br />\n"
+#~ "2. 登录到期刊并阅读校对向导（PROOFING INSTRUCTIONS）<br />\n"
+#~ "3. 点击查看校样（VIEW PROOF，一种或者多种格式）.<br />\n"
+#~ "4. 在校对更正里输入更正意见(文字和格式方面的).<br />\n"
+#~ "5. 保存并电邮更正意见给排版编辑和校对人员.<br />\n"
+#~ "6. 发送完成电邮给编辑.<br />\n"
+#~ "<br />\n"
+#~ "稿件URL: {$submissionUrl}<br />\n"
+#~ "<br />\n"
+#~ "{$signature}"
+
+#~ msgid "emails.proofreadAuthorRequest.description"
+#~ msgstr "这封电子邮件是由区段编辑寄发给作者，通知他们一篇文章的排版稿已经可以进行校对了。邮件中含有稿件的信息以及如何取得稿件的指引。"
+
+#~ msgid "emails.proofreadAuthorComplete.subject"
+#~ msgstr "作者已完成校对工作"
+
+#~ msgid "emails.proofreadAuthorComplete.body"
+#~ msgstr ""
+#~ "{$recipientName}:<br />\n"
+#~ "<br />\n"
+#~ "我目前已经为投稿《{$contextName}》之稿件〈{$submissionTitle}〉完成了校对工作。排版稿目前已经可以让校对者与版面编辑进行任何的最后修订。<br />\n"
+#~ "<br />\n"
+#~ "{$authors}"
+
+#~ msgid "emails.proofreadAuthorComplete.description"
+#~ msgstr "这封电子邮件是由作者寄发给校对者与编辑，通知他们作者端的校对已经完成，而细节可以参见文章的评论意见。"
+
+#~ msgid "emails.proofreadAuthorAck.subject"
+#~ msgstr "作者校对致谢"
+
+#~ msgid "emails.proofreadAuthorAck.body"
+#~ msgstr ""
+#~ "{$authors}:<br />\n"
+#~ "<br />\n"
+#~ "感谢您为您投稿《{$contextName}》之稿件〈{$submissionTitle}〉完成了校对工作。短期内我们将会很快地出版您的作品。<br />\n"
+#~ "<br />\n"
+#~ "如果您有订阅我们的出版通知服务，您将会在期刊出版的时候收到一封附有目录的电子邮件通知。如果您有任何问题，请与我们联络。<br />\n"
+#~ "<br />\n"
+#~ "{$signature}"
+
+#~ msgid "emails.proofreadAuthorAck.description"
+#~ msgstr "这封电子邮件是由区段编辑寄发给作者，感谢他们完成了初步的校对流程并感谢他们的贡献。"
+
+#~ msgid "emails.proofreadRequest.subject"
+#~ msgstr "请进行文章校对工作"
+
+#~ msgid "emails.proofreadRequest.body"
+#~ msgstr ""
+#~ "{$proofreaderName}:<br />\n"
+#~ "<br />\n"
+#~ "稿件 &quot;{$submissionTitle}&quot; （投稿《{$contextName}》）现在需要通过如下步骤进行校对：<br />\n"
+#~ "1. 点击下面的稿件URL.<br />\n"
+#~ "2. 登录到期刊并查看校对向导（PROOFING INSTRUCTIONS）.<br />\n"
+#~ "3. 点击查看校样（VIEW PROOF），可以是一种或者多种校样并存.<br />\n"
+#~ "4. 在校对更正里输入更正意见(文字和格式方面的).<br />\n"
+#~ "5. 保存并电邮更正意见给排版编辑和校对人员.<br />\n"
+#~ "6. 发送完成电邮给编辑.<br />\n"
+#~ "<br />\n"
+#~ "稿件URL: {$submissionUrl}<br />\n"
+#~ "用户名: {$proofreaderUsername}<br />\n"
+#~ "<br />\n"
+#~ "如果您这次不能完成这项工作或者有任何质询，请联系我们，感谢您对本刊的贡献.<br />\n"
+#~ "<br />\n"
+#~ "{$signature}"
+
+#~ msgid "emails.proofreadRequest.description"
+#~ msgstr "这封电子邮件是由区段编辑寄发给校对者，请他们进行文章排版稿的校对工作。邮件中含有稿件的信息以及如核取得稿件的指引"
+
+#~ msgid "emails.proofreadComplete.subject"
+#~ msgstr "已完成校对工作"
+
+#~ msgid "emails.proofreadComplete.body"
+#~ msgstr ""
+#~ "{$recipientName}:<br />\n"
+#~ "<br />\n"
+#~ "我已经完成投稿《{$contextName}》之稿件〈{$submissionTitle}〉的校对工作。排版稿目前已经可以由版面编辑进行最后的修订。<br />\n"
+#~ "<br />\n"
+#~ "{$proofreaderName}"
+
+#~ msgid "emails.proofreadComplete.description"
+#~ msgstr "这封电子邮件是由校对者寄发给区段编辑，通知他们校对者已经完成校对流程。"
+
+#~ msgid "emails.proofreadAck.subject"
+#~ msgstr "校对致谢"
+
+#~ msgid "emails.proofreadAck.body"
+#~ msgstr ""
+#~ "{$proofreaderName}:<br />\n"
+#~ "<br />\n"
+#~ "感谢您为您投稿《{$contextName}》之稿件〈{$submissionTitle}〉完成了校对工作。这份工作对本期刊的品质有著很重要的贡献。<br />\n"
+#~ "<br />\n"
+#~ "谢谢您<br />\n"
+#~ "<br />\n"
+#~ "{$signature}"
+
+#~ msgid "emails.proofreadAck.description"
+#~ msgstr "这封电子邮件是由区段编辑寄发给校对者，确认校对者完成了校对流程，并感谢他们的贡献。"
+
+#~ msgid "emails.proofreadLayoutComplete.subject"
+#~ msgstr "版面编辑的校对工作已经完成"
+
+#~ msgid "emails.proofreadLayoutComplete.body"
+#~ msgstr ""
+#~ "{$recipientName}:<br />\n"
+#~ "<br />\n"
+#~ "投稿《{$contextName}》之稿件〈{$submissionTitle}〉的排版稿已经依照校对结果完成修订。这篇文章现在已经可以出版了。<br />\n"
+#~ "<br />\n"
+#~ "{$recipientName}"
+
+#~ msgid "emails.proofreadLayoutComplete.description"
+#~ msgstr ">这封电子邮件是由版面编辑寄发给区段编辑，通知他们已经完成了最后的校对阶段以及文章目前已经可以出版了。"
+
+#~ msgid "emails.proofreadLayoutAck.subject"
+#~ msgstr "版面编辑校对工作致谢"
+
+#~ msgid "emails.proofreadLayoutAck.body"
+#~ msgstr ""
+#~ "{$recipientName}:<br />\n"
+#~ "<br />\n"
+#~ "感谢您为您投稿《{$contextName}》之稿件〈{$submissionTitle}〉完成了校对修订的工作。这份工作对本期刊的品质有著很重要的贡献。<br />\n"
+#~ "<br />\n"
+#~ "谢谢您<br />\n"
+#~ "<br />\n"
+#~ "{$signature}"
+
+#~ msgid "emails.proofreadLayoutAck.description"
+#~ msgstr "这封电子邮件是由区段编辑寄发给版面编辑，感谢他们完成了最后阶段的校对工作以及他们的贡献。"
+
+msgid "emails.reviewRemindAuto.subject"
+msgstr "温馨提醒，请完成您的审稿"

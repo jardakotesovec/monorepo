@@ -1,0 +1,201 @@
+msgid ""
+msgstr ""
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "การชำระเงิน"
+
+msgid "monograph.publicationFormat"
+msgstr "รูปแบบ"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "เข้าถึงแบบเสรี"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "URL ของเนื้อหาที่อยู่บนเว็บไซต์อื่น"
+
+msgid "grid.catalogEntry.isNotAvailable"
+msgstr "ไม่มีเวอร์ชันที่ใช้งานได้"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "การอนุมัติรูปแบบ"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "อนุมัติแล้ว"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "รอการอนุมัติ"
+
+msgid "grid.catalogEntry.dateValue"
+msgstr "วันที่"
+
+msgid "grid.catalogEntry.dateRole"
+msgstr "บทบาท"
+
+msgid "grid.catalogEntry.representativeRole"
+msgstr "บทบาท"
+
+msgid "grid.catalogEntry.representativeName"
+msgstr "ชื่อ"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "โทรศัพท์"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "ISSN ออนไลน์"
+
+msgid "catalog.published"
+msgstr "เผยแพร่แล้ว"
+
+msgid "catalog.categories"
+msgstr "หมวดหมู่"
+
+msgid "catalog.parentCategory"
+msgstr "หมวดหมู่หลัก"
+
+msgid "common.moreInfo"
+msgstr "ข้อมูลเพิ่มเติม"
+
+msgid "common.homePageHeader.altText"
+msgstr "ส่วนหัวของหน้าหลัก"
+
+msgid "navigation.catalog.administration.categories"
+msgstr "หมวดหมู่"
+
+msgid "navigation.infoForAuthors"
+msgstr "สำหรับผู้เขียน"
+
+msgid "navigation.infoForLibrarians"
+msgstr "สำหรับบรรณารักษ์"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "ข้อมูลสำหรับผู้เขียน"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "ข้อมูลสำหรับบรรณารักษ์"
+
+msgid "navigation.published"
+msgstr "เผยแพร่แล้ว"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "ส่งข้อเสนอ"
+
+msgid "user.noRoles.regReviewer"
+msgstr "ลงทะเบียนเป็นผู้ประเมิน"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr "ลงทะเบียนเป็นผู้ประเมิน: ขณะนี้ปิดการลงทะเบียนผู้ประเมิน"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "ใช่ ขอรับบทบาท {$userGroup}"
+
+msgid "user.register.otherContextRoles"
+msgstr "ขอรับบทบาทต่อไปนี้"
+
+msgid "user.register.privacyStatement"
+msgstr "คำชี้แจงสิทธิส่วนบุคคล"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "รหัสผ่านที่กรอกสั้นเกินไป"
+
+msgid "user.register.reviewerInterests"
+msgstr "ระบุหัวข้อที่สนใจประเมิน (สาขาเนื้อหาและระเบียบวิธีวิจัย):"
+
+msgid "user.register.form.userGroupRequired"
+msgstr "ต้องเลือกบทบาทอย่างน้อยหนึ่งบทบาท"
+
+msgid "about.editorialPolicies"
+msgstr "นโยบายกองบรรณาธิการ"
+
+msgid "about.focusAndScope"
+msgstr "วัตถุประสงค์และขอบเขต"
+
+msgid "about.onlineSubmissions.login"
+msgstr "เข้าสู่ระบบ"
+
+msgid "about.onlineSubmissions.register"
+msgstr "ลงทะเบียน"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} หรือ {$register} เพื่อส่งบทความ"
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} หรือ {$viewSubmissions}"
+
+msgid "about.authorGuidelines"
+msgstr "คำแนะนำสำหรับผู้เขียน"
+
+msgid "about.copyrightNotice"
+msgstr "ประกาศลิขสิทธิ์"
+
+msgid "about.privacyStatement"
+msgstr "คำชี้แจงสิทธิส่วนบุคคล"
+
+msgid "about.reviewPolicy"
+msgstr "กระบวนการประเมินโดยผู้ทรงคุณวุฒิ"
+
+msgid "about.publicationFrequency"
+msgstr "กำหนดการเผยแพร่"
+
+msgid "about.openAccessPolicy"
+msgstr "นโยบายการเข้าถึงแบบเสรี"
+
+msgid "help.searchReturnResults"
+msgstr "กลับไปยังผลการค้นหา"
+
+msgid "notification.type.editing"
+msgstr "เหตุการณ์ด้านการแก้ไขต้นฉบับ"
+
+msgid "notification.type.reviewing"
+msgstr "เหตุการณ์ด้านการประเมิน"
+
+msgid "notification.type.site"
+msgstr "เหตุการณ์ของเว็บไซต์"
+
+msgid "notification.type.public"
+msgstr "ประกาศสาธารณะ"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "รอการอนุมัติ"
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr "คุณไม่มีสิทธิ์เข้าถึงการมอบหมายการรีวิวนี้"
+
+msgid "payment.directSales.approved"
+msgstr "อนุมัติแล้ว"
+
+msgid "payment.directSales.notAvailable"
+msgstr "ไม่มีเวอร์ชันที่ใช้งานได้"
+
+msgid "payment.directSales.openAccess"
+msgstr "เข้าถึงแบบเสรี"
+
+msgid "submission.pdf.download"
+msgstr "ดาวน์โหลดไฟล์ PDF นี้"
+
+msgid "search.results.orderBy.article"
+msgstr "ชื่อบทความ"
+
+msgid "search.results.orderBy.author"
+msgstr "ผู้เขียน"
+
+msgid "search.results.orderBy.date"
+msgstr "วันที่เผยแพร่"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "ความนิยม (ทั้งหมด)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "ความนิยม (เดือนที่ผ่านมา)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "ความเกี่ยวข้อง"
+
+msgid "search.results.orderDir.asc"
+msgstr "จากน้อยไปมาก"
+
+msgid "search.results.orderDir.desc"
+msgstr "จากมากไปน้อย"

@@ -1,0 +1,434 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: bs_BA\n"
+"Language-Team: Bosnian <http://translate.pkp.sfu.ca/projects/ojs/emails/bs_BA/>\n"
+"Last-Translator: Haris Dulic <dulicharis@gmail.com>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2020-12-25 11:52+0000\n"
+"POT-Creation-Date: 2019-12-02T16:17:19-08:00\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: Weblate 3.9.1\n"
+
+#, fuzzy
+msgid "emails.submissionAck.subject"
+msgstr "Prilog zaprimljen"
+
+#, fuzzy
+msgid "emails.submissionAck.body"
+msgstr ""
+"Poštovana/i {$recipientName},<br />\n"
+"<br />\n"
+"zahvaljujemo što ste prijavili prilog &quot;{$submissionTitle}&quot; našem časopisu {$contextName}. Pomoću sustava upravljanja časopisom koji koristimo, moći ćete aktivno pratiti kretanje članka kroz postupak uređivanja prijavljujući se na mrežnu stranicu časopisa:<br />\n"
+"<br />\n"
+"URL rukopisa: <a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a><br />\n"
+"Korisničko ime: {$recipientUsername}<br />\n"
+"<br />\n"
+"U slučaju da imate bilo kakvih pitanja, molimo vas da nam se obratite.<br />\n"
+"<br />\n"
+"Srdačno,<br />\n"
+"{$contextSignature}"
+
+msgid "emails.submissionAck.description"
+msgstr ""
+
+#, fuzzy
+msgid "emails.reviewAck.subject"
+msgstr "Zaprimljena recenzija članka"
+
+#, fuzzy
+msgid "emails.reviewAck.body"
+msgstr ""
+"Poštovana/i {$recipientName},<br />\n"
+"<br />\n"
+"hvala vam što ste izradili recenziju članka &quot;{$submissionTitle}&quot; za časopis {$contextName}. Cijenimo vaš doprinos kvaliteti radova objavljenih u našem časopisu.<br />\n"
+"<br />\n"
+"Srdačno,"
+
+msgid "emails.decision.notifyReviewers.subject"
+msgstr ""
+
+msgid "emails.decision.notifyReviewers.body"
+msgstr ""
+
+msgid "emails.decision.notifyOtherAuthors.subject"
+msgstr ""
+
+msgid "emails.decision.notifyOtherAuthors.body"
+msgstr ""
+
+msgid "emails.editorDecisionSendToExternal.subject"
+msgstr ""
+
+msgid "emails.editorDecisionSendToExternal.body"
+msgstr ""
+
+msgid "emails.editorDecisionSendToProduction.subject"
+msgstr ""
+
+msgid "emails.editorDecisionSendToProduction.body"
+msgstr ""
+
+msgid "emails.editorDecisionRevisions.subject"
+msgstr ""
+
+msgid "emails.editorDecisionRevisions.body"
+msgstr ""
+
+msgid "emails.editorDecisionResubmit.subject"
+msgstr ""
+
+msgid "emails.editorDecisionResubmit.body"
+msgstr ""
+
+msgid "emails.editorDecisionDecline.subject"
+msgstr ""
+
+msgid "emails.editorDecisionDecline.body"
+msgstr ""
+
+msgid "emails.editorRecommendation.subject"
+msgstr ""
+
+msgid "emails.editorRecommendation.body"
+msgstr ""
+
+#, fuzzy
+msgid "emails.copyeditRequest.subject"
+msgstr "Zamolba za lekturu"
+
+#, fuzzy
+msgid "emails.copyeditRequest.body"
+msgstr ""
+"Poštovana/i {$recipientName},<br />\n"
+"<br />\n"
+"željeli bismo vas zamoliti da prihvatite lekturu rukopisa &quot;{$submissionTitle}&quot; za časopis {$contextName}. Prijavljeni rukopis, kao i upute za lektoriranje možete pronaći na mrežnim stranicama časopisa.<br />\n"
+"<br />\n"
+"URL rukopisa: <a href=\"{$submissionUrl}\">{$submissionUrl}</a><br />\n"
+"Korisničko ime: {$recipientUsername}<br />\n"
+"<br />\n"
+"U slučaju da trenutačno niste u mogućnosti preuzeti lekturu ili da imate bilo kakvih dodatnih pitanja, molimo vas da nam se obratite.<br />\n"
+"<br />\n"
+"Srdačno,"
+
+msgid "emails.editorDecisionNewReviewRound.subject"
+msgstr ""
+
+msgid "emails.editorDecisionNewReviewRound.body"
+msgstr ""
+
+msgid "emails.editorDecisionRevertDecline.subject"
+msgstr ""
+
+msgid "emails.editorDecisionRevertDecline.body"
+msgstr ""
+
+msgid "emails.editorDecisionRevertInitialDecline.subject"
+msgstr ""
+
+msgid "emails.editorDecisionRevertInitialDecline.body"
+msgstr ""
+
+msgid "emails.editorDecisionInitialDecline.subject"
+msgstr ""
+
+msgid "emails.editorDecisionInitialDecline.body"
+msgstr ""
+
+msgid "emails.editorialReminder.subject"
+msgstr ""
+
+msgid "emails.editorialReminder.body"
+msgstr ""
+
+msgid "discussion.notification.description"
+msgstr ""
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromProduction.subject"
+msgstr ""
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromProduction.body"
+msgstr ""
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromCopyediting.subject"
+msgstr ""
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromCopyediting.body"
+msgstr ""
+
+msgid "emails.editorDecisionCancelReviewRound.subject"
+msgstr ""
+
+msgid "emails.editorDecisionCancelReviewRound.body"
+msgstr ""
+
+msgid "emails.reviewResendRequest.subject"
+msgstr ""
+
+msgid "emails.reviewResendRequest.body"
+msgstr ""
+
+msgid "emails.footer.unsubscribe"
+msgstr ""
+
+msgid "emails.footer.unsubscribe.discussion"
+msgstr ""
+
+msgid "emails.footer.unsubscribe.automated"
+msgstr ""
+
+msgid "emailTemplate.variable.unsubscribe"
+msgstr ""
+
+msgid "emails.discussion.subject"
+msgstr ""
+
+msgid "emails.discussion.body"
+msgstr ""
+
+msgid "emails.versionCreated.subject"
+msgstr ""
+
+msgid "emails.versionCreated.body"
+msgstr ""
+
+msgid "emails.reviewComplete.subject"
+msgstr ""
+
+msgid "emails.reviewComplete.body"
+msgstr ""
+
+msgid "emails.reviewEdit.subject"
+msgstr ""
+
+msgid "emails.reviewEdit.body"
+msgstr ""
+
+#, fuzzy
+msgid "emails.reviewConfirm.subject"
+msgstr "U mogućnosti sam izvršiti recenziju"
+
+#, fuzzy
+msgid "emails.reviewConfirm.body"
+msgstr ""
+"Poštovana/i {$recipientName},<br />\n"
+"<br />\n"
+"u mogućnosti sam izvršiti recenziju članka &quot;{$submissionTitle}&quot; za časopis {$contextName}. Recenziju namjeravam izvršiti  unutar dogovorenog vremenskog roka, {$reviewDueDate}.<br />\n"
+"<br />\n"
+"Srdačno,<br />\n"
+"{$senderName}"
+
+msgid "emails.submissionSavedForLater.subject"
+msgstr ""
+
+msgid "emails.submissionSavedForLater.body"
+msgstr ""
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr ""
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr ""
+
+msgid "emails.submissionAckNotUser.description"
+msgstr ""
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr ""
+
+msgid "emails.submissionAckNotAuthor.body"
+msgstr ""
+
+#, fuzzy
+#~ msgid "emails.reviewAck.description"
+#~ msgstr "Ovim obrascem e-pošte  urednik rubrike potvrđuje recenzentu primitak završene recenzije."
+
+msgid "emails.emailLink.description"
+msgstr "Ovaj obrazac e-pošte omogućuje registriranom čitatelju da šalje informaciju o članku nekome tko je zainteresiran. Ovaj je obrazac dostupan putem alata za čitanje i njegovu upotrebu mora aktivirati glavni urednik unutar postavki alata za čitanje među postavkama časopisa."
+
+#~ msgid "emails.submissionComment.subject"
+#~ msgstr "Komentar priloga"
+
+#~ msgid "emails.submissionComment.body"
+#~ msgstr ""
+#~ "Poštovana/i {$name},<br />\n"
+#~ "<br />\n"
+#~ "{$commentName} je upravo priložio komentar članka &quot;{$submissionTitle}&quot; u časopisu {$contextName}:<br />\n"
+#~ "<br />\n"
+#~ "{$comments}<br />\n"
+#~ ""
+
+#~ msgid "emails.submissionComment.description"
+#~ msgstr "Ovaj obrazac e-pošte obavještava osobe uključene u postupak uređivanja nekog priloga o tome da je unesen novi komentar."
+
+#~ msgid "emails.submissionDecisionReviewers.subject"
+#~ msgstr "Odluka o članku \"{$submissionTitle}\""
+
+#~ msgid "emails.submissionDecisionReviewers.body"
+#~ msgstr ""
+#~ "Kao jednom od recenzenata članka &quot;{$submissionTitle}&quot; za časopis {$contextName} šaljemo vam recenzije i uredničke odluke koje su poslane autoru ovog rada. Željeli bismo vam još jednom zahvaliti na vašem važnom doprinosu ovom postupku.<br />\n"
+#~ "<br />\n"
+#~ "Srdačno,<br />\n"
+#~ "{$signature}<br />\n"
+#~ "<br />\n"
+#~ "{$comments}"
+
+#~ msgid "emails.submissionDecisionReviewers.description"
+#~ msgstr "Ovim se obrascem e-pošte obavještavaju recenzenti da je recenzijski postupak završen. Poruka sadrži informacije o članku i donesenoj odluci."
+
+#, fuzzy
+#~ msgid "emails.layoutAck.subject"
+#~ msgstr "Zaprimljen prijelom"
+
+#~ msgid "emails.layoutAck.body"
+#~ msgstr ""
+#~ "Poštovana/i {$recipientName},<br />\n"
+#~ "<br />\n"
+#~ "zahvaljujem vam što ste pripremili prijelom priloga &quot;{$submissionTitle}&quot; za časopis {$contextName}.<br />\n"
+#~ "<br />\n"
+#~ "Srdačno,<br />\n"
+#~ "{$signature}"
+
+#~ msgid "emails.layoutAck.description"
+#~ msgstr "Ovim obrascem e-pošte grafički urednik obavještava urednika rubrike da je postupak prijeloma završen."
+
+#~ msgid "emails.proofreadAuthorRequest.subject"
+#~ msgstr "Zahtjev za korekturu (Autor)"
+
+#~ msgid "emails.proofreadAuthorRequest.body"
+#~ msgstr ""
+#~ "Poštovana/i {$authors},<br />\n"
+#~ "<br />\n"
+#~ "molimo vas da izvršite korekturu prijeloma vašeg priloga &quot;{$submissionTitle}&quot; za časopis {$contextName}. Kako biste pristupili radnom primjerku prijeloma, molimo vas da otiđete na mrežnu stranicu časopisa koristeći se poveznicom koja se nalazi u nastavku teksta. Koristite poveznicu VIEW PROOF kako biste pregledali postoje li tiskarske pogreške i greške u prijelomu u tekstu oblikovanom za objavljivanje. Ispravke zabilježite unutar okvira Korektorski ispravci, koristeći se priloženim uputama za ispravke.<br />\n"
+#~ "<br />\n"
+#~ "URL Rukopisa: {$submissionUrl}<br />\n"
+#~ "<br />\n"
+#~ "U slučaju da trenutačno niste u mogućnosti izraditi korekturu svog priloga ili ako imate bilo kakvih dodatnih pitanja, molim vas da nam se obratite.<br />\n"
+#~ "<br />\n"
+#~ "Srdačno,<br />\n"
+#~ "{$signature}"
+
+#~ msgid "emails.proofreadAuthorRequest.description"
+#~ msgstr "Ovim obrascem e-pošte urednik rubrike obavještava autora da je prijelom članka spreman za korekturu. Poruka uključuje informacije o članku i kako mu pristupiti."
+
+#~ msgid "emails.proofreadAuthorComplete.subject"
+#~ msgstr "Napravljena korektura (Autor)"
+
+#~ msgid "emails.proofreadAuthorComplete.body"
+#~ msgstr ""
+#~ "Poštovana/i {$recipientName},<br />\n"
+#~ "<br />\n"
+#~ "korektura prijeloma mog priloga &quot;{$submissionTitle}&quot; za časopis {$contextName} je napravljena. Prijelom je sada spreman za završne ispravke korektora.<br />\n"
+#~ "<br />\n"
+#~ "Srdačno,<br />\n"
+#~ "{$authors}"
+
+#~ msgid "emails.proofreadAuthorComplete.description"
+#~ msgstr "Ovim obrascem e-pošte autor obavještava korektora i urednika završio autorsku korekturu. Autorski ispravci mogu se pronaći u komentarima članka."
+
+#~ msgid "emails.proofreadAuthorAck.subject"
+#~ msgstr "Zaprimljena korektura (Autor)"
+
+#~ msgid "emails.proofreadAuthorAck.body"
+#~ msgstr ""
+#~ "Poštovana/i {$authors},<br />\n"
+#~ "<br />\n"
+#~ "zahvaljujemo vam na korekturi prijeloma vašeg priloga &quot;{$submissionTitle}&quot; za časopis {$contextName}. Bit će nam zadovoljstvo uskoro objaviti vaš rad.<br />\n"
+#~ "<br />\n"
+#~ "Ako se predbilježite za naš sustav obavještavanja, dobivat ćete e-poštu sadržaja broja čim se on objavi. U slučaju da imate bilo kakva dodatna pitanja, molimo vas da nam se obratite.<br />\n"
+#~ "<br />\n"
+#~ "Srdačno,<br />\n"
+#~ "{$signature}"
+
+#~ msgid "emails.proofreadAuthorAck.description"
+#~ msgstr "Ovim obrascem e-pošte urednik rubrike potvrđuje autoru primitak korekture."
+
+#~ msgid "emails.proofreadRequest.subject"
+#~ msgstr "Zamolba za korekturu"
+
+#~ msgid "emails.proofreadRequest.body"
+#~ msgstr ""
+#~ "Poštovana/i {$proofreaderName},<br />\n"
+#~ "<br />\n"
+#~ "molim vas da izvršite korekturu prijeloma priloga &quot;{$submissionTitle}&quot; za časopis {$contextName}.<br />\n"
+#~ "<br />\n"
+#~ "URL Rukopisa: {$submissionUrl}<br />\n"
+#~ "Korisničko ime: {$proofreaderUsername}<br />\n"
+#~ "<br />\n"
+#~ "U slučaju da trenutačno niste u mogućnosti preuzeti ovu korekturu ili u slučaju da imate bilo kakvih pitanja, molimo vas da nam se obratite.<br />\n"
+#~ "<br />\n"
+#~ "Srdačno,<br />\n"
+#~ "{$signature}"
+
+#~ msgid "emails.proofreadRequest.description"
+#~ msgstr "Ovim obrascem e-pošte urednik rubrike šalje korektoru zamolbu za korekturu prijeloma članka. Poruka daje osnovne informacije o članku i kako mu pristupiti."
+
+#~ msgid "emails.proofreadComplete.subject"
+#~ msgstr "Napravljena korektura"
+
+#~ msgid "emails.proofreadComplete.body"
+#~ msgstr ""
+#~ "Poštovana/i {$recipientName},<br />\n"
+#~ "<br />\n"
+#~ "korektura prijeloma priloga &quot;{$submissionTitle}&quot; za časopis {$contextName} je napravljena. Prijelom je spreman za unos završnih ispravaka od strane grafičkog urednika.<br />\n"
+#~ "<br />\n"
+#~ "Srdačno,<br />\n"
+#~ "{$proofreaderName}"
+
+#~ msgid "emails.proofreadComplete.description"
+#~ msgstr "Ovim obrascem e-pošte korektor obavještava urednika rubrike da je završio postupak korekture."
+
+#~ msgid "emails.proofreadAck.subject"
+#~ msgstr "Zaprimljena korektura"
+
+#~ msgid "emails.proofreadAck.body"
+#~ msgstr ""
+#~ "Poštovana/i {$proofreaderName},<br />\n"
+#~ "<br />\n"
+#~ "zahvaljujem vam na korekturi prijeloma priloga &quot;{$submissionTitle}&quot; za časopis {$contextName}.<br />\n"
+#~ "<br />\n"
+#~ "Srdačno,<br />\n"
+#~ "{$signature}"
+
+#~ msgid "emails.proofreadAck.description"
+#~ msgstr "Ovim obrascem e-pošte urednik rubrike potvrđuje korektoru zaprimanje korekture."
+
+#~ msgid "emails.proofreadLayoutComplete.subject"
+#~ msgstr "Napravljena korektura (grafički urednik)"
+
+#~ msgid "emails.proofreadLayoutComplete.body"
+#~ msgstr ""
+#~ "Poštovana/i {$recipientName},<br />\n"
+#~ "<br />\n"
+#~ "prijelom priloga &quot;{$submissionTitle}&quot; za časopis {$contextName} ispravljen je prema priloženim korektorskim uputama. Članak je sada spreman za objavljivanje.<br />\n"
+#~ "<br />\n"
+#~ "Srdačno,<br />\n"
+#~ "{$recipientName}"
+
+#~ msgid "emails.proofreadLayoutComplete.description"
+#~ msgstr "Ovim obrascem e-pošte grafički urednik obavještava urednika rubrike da je unos korekture završen i da je članak spreman za objavljivanje."
+
+#~ msgid "emails.proofreadLayoutAck.subject"
+#~ msgstr "Zaprimljena korektura (grafički urednik)"
+
+#~ msgid "emails.proofreadLayoutAck.body"
+#~ msgstr ""
+#~ "Poštovana/i {$recipientName},<br />\n"
+#~ "<br />\n"
+#~ "hvala vam što ste završili unos korektura u prijelom priloga &quot;{$submissionTitle}&quot; za časopis {$contextName}.<br />\n"
+#~ "<br />\n"
+#~ "Srdačno,<br />\n"
+#~ "{$signature}"
+
+#~ msgid "emails.proofreadLayoutAck.description"
+#~ msgstr "Ovim obrascem e-pošte urednik rubrike potvrđuje grafičkom uredniku da je zaprimio prijelom sa unesenim  korekturama."
+
+msgid "emails.reviewRemindAuto.subject"
+msgstr "Automatski podsjetnik za predaju recenzije"

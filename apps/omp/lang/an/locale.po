@@ -1,0 +1,255 @@
+msgid ""
+msgstr ""
+"Language: an\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "Pagos"
+
+msgid "monograph.publicationFormat"
+msgstr "Formato"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "Acceso ubierto"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "URL d'o conteniu alochau remotament"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Aceptación de formato"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Aceptau"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Asperando aceptación"
+
+msgid "grid.catalogEntry.representativeName"
+msgstr "Nombre"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "Telefono"
+
+msgid "series.path"
+msgstr "Rota"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "ISSN en linia"
+
+msgid "catalog.manage.series.printIssn"
+msgstr "Imprentar ISSN"
+
+msgid "catalog.published"
+msgstr "Publicau"
+
+msgid "catalog.categories"
+msgstr "Categorías"
+
+msgid "common.homePageHeader.altText"
+msgstr "Cabecera d'a pachina inicial"
+
+msgid "navigation.catalog.administration.categories"
+msgstr "Categorías"
+
+msgid "navigation.infoForAuthors"
+msgstr "Pa autors/as"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Pa bibliotecarios/as"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Información pa autors/as"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Información pa bibliotecarios/as"
+
+msgid "navigation.published"
+msgstr "Publicau"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "Ninvie una proposada"
+
+msgid "user.noRoles.regReviewer"
+msgstr "Rechistrar-se como revisor/a"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr ""
+"Rechistrar-se como revisor/a: En este momento lo rechistro de revisors/as se "
+"troba deshabilitau."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Sí, solicitar lo rol {$userGroup}."
+
+msgid "user.register.otherContextRoles"
+msgstr "Solicitar los siguients rols."
+
+msgid "user.register.privacyStatement"
+msgstr "Declaración de privacidat"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "La clau que ha introduciu no ye pro larga."
+
+msgid "user.register.reviewerDescription"
+msgstr "Deseyo realizar l'avaluación per pars de ninvios a lo puesto."
+
+msgid "user.register.reviewerInterests"
+msgstr ""
+"Identificar intereses de revisión (arias fundamentals y metodos de "
+"investigación):"
+
+msgid "user.register.form.userGroupRequired"
+msgstr "Ha de triar un rol como minimo."
+
+msgid "about.editorialPolicies"
+msgstr "Politicas d'a editorial"
+
+msgid "about.focusAndScope"
+msgstr "Enfoque y aconsiga"
+
+msgid "about.submissions"
+msgstr "Ninvios"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Ir a Iniciar sesión"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Rechistrar"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr ""
+"Lo rechistro y l'inicio de sesión son necesarios pa ninviar elementos en "
+"linia y pa comprebar lo estau d'os ninvios recients. {$login} a una cuenta "
+"existent u {$register} una nueva conta."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} u {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Realizar un nuevo ninvio"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "Veyer los suyos ninvios pendients"
+
+msgid "about.authorGuidelines"
+msgstr "Directrices pa autors/as"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Lista de comprebación pa la preparación de ninvios"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Como parte d'o proceso de ninvio, los autors/as son obligaus a comprebar que "
+"lo suyo ninvio cumpla toz los elementos que s'amuestran contino. Se tornarán "
+"a los autors/as aquels ninvios que no cumplan estas directrices."
+
+msgid "about.copyrightNotice"
+msgstr "Aviso de dreitos d'autor/a"
+
+msgid "about.privacyStatement"
+msgstr "Declaración de privacidat"
+
+msgid "about.reviewPolicy"
+msgstr "Proceso d'avaluación per pars"
+
+msgid "about.publicationFrequency"
+msgstr "Frecuencia de publicación"
+
+msgid "about.openAccessPolicy"
+msgstr "Politica d'acceso ubierto"
+
+msgid "help.searchReturnResults"
+msgstr "Tornar a los resultaus d'a busqueda"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"La calendata limite pa la tongada de revisión {$round} d'o ninvio "
+"{$submissionId} de {$reviewerName} s'ha establiu pa {$reviewDueDate}."
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"{$reviewerName} ha refusau la tongada de revisión {$round} pa lo ninvio "
+"{$submissionId}."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"{$reviewerName} ha aceptau la tongada de revisión {$round} pa lo ninvio "
+"{$submissionId}."
+
+msgid "log.editor.archived"
+msgstr "Lo ninvio {$submissionId} s'ha archivau."
+
+msgid "log.editor.restored"
+msgstr "Lo ninvio {$submissionId} s'ha tornau a meter en coda."
+
+msgid "log.editor.editorAssigned"
+msgstr ""
+"{$editorName} ha estau asignau/a como editor/a pa lo ninvio {$submissionId}."
+
+msgid "log.proofread.assign"
+msgstr ""
+"{$assignerName} ha asignau a {$proofreaderName} la corrección de prebas d'o "
+"ninvio {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} ha ninviau {$submissionId} a planificación."
+
+msgid "notification.removedSubmission"
+msgstr "Ninvio eliminau."
+
+msgid "notification.type.editing"
+msgstr "Edición d'eventos"
+
+msgid "notification.type.reviewing"
+msgstr "Revisar eventos"
+
+msgid "notification.type.site"
+msgstr "Eventos d'o puesto"
+
+msgid "notification.type.submissions"
+msgstr "Eventos d'os ninvios"
+
+msgid "notification.type.public"
+msgstr "Avisos publicos"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Asperando aceptación."
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr "No tiene permiso pa acceder a esta asignación de revisión."
+
+msgid "payment.directSales.approved"
+msgstr "Aceptau"
+
+msgid "payment.directSales.openAccess"
+msgstr "Acceso ubierto"
+
+msgid "submission.pdf.download"
+msgstr "Descargar este fichero PDF"
+
+msgid "search.results.orderBy.article"
+msgstr "Títol de l'articlo"
+
+msgid "search.results.orderBy.author"
+msgstr "Autor/a"
+
+msgid "search.results.orderBy.date"
+msgstr "Data de publicación"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Popularidat (historico)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Popularidat (zaguer mes)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relevancia"
+
+msgid "search.results.orderDir.asc"
+msgstr "Ascendent"
+
+msgid "search.results.orderDir.desc"
+msgstr "Descendent"

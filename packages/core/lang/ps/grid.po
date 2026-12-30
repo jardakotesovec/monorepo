@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: ps\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "grid.action.remove"
+msgstr "لیرې کول"
+
+msgid "grid.action.addAuthor"
+msgstr "ليکوال اضافه کړئ"
+
+msgid "grid.action.deleteAuthor"
+msgstr "ليکوال لرې کړئ"
+
+msgid "grid.action.preview"
+msgstr "مخکتنه"
+
+msgid "contributor.listPanel.preview"
+msgstr "مخکتنه"
+
+msgid "grid.user.mergeUsers"
+msgstr "د کاروونکو يوځای کول"
+
+msgid "grid.user.mergeUsers.mergeUser"
+msgstr "د کاروونکي يوځای کول"
+
+msgid "grid.user.mergeUsers.allUsers"
+msgstr "ټول ثبت/ شامل شوي کاروونکي"

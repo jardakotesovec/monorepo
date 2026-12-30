@@ -1,0 +1,94 @@
+msgid ""
+msgstr ""
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "Contact"
+
+msgid "article.abstract"
+msgstr "Samenvatting"
+
+msgid "article.authors"
+msgstr "Auteurs"
+
+msgid "article.details"
+msgstr "Details"
+
+msgid "article.metadata"
+msgstr "Metadata"
+
+msgid "article.subject"
+msgstr "Trefwoorden"
+
+msgid "common.payment"
+msgstr "Betaling"
+
+msgid "editor.article.coverImage"
+msgstr "Omslagafbeelding"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Formulieren"
+
+msgid "manager.language.submissions"
+msgstr "Inzendingen"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Gebruikers moeten geregistreerd en ingelogd zijn om open access materiaal te "
+"bekijken."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inactief)"
+
+msgid "reviewer.article.recommendation"
+msgstr "Aanbeveling"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Review stappen"
+
+msgid "search.authorDetails"
+msgstr "Auteursdetails"
+
+msgid "search.results.orderBy"
+msgstr "Sorteer zoekresultaten volgens"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Voor auteur en redacteur"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Enkel voor de redacteur"
+
+msgid "submission.copyediting"
+msgstr "Tekstredactie"
+
+msgid "submission.logType.review"
+msgstr "Review"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Checklist voor inzendingen"
+
+msgid "submissions.published"
+msgstr "Gepubliceerd"
+
+msgid "user.profile.profileImage"
+msgstr "Profielafbeelding"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "U moet instemmen met de privacyverklaring van deze site."
+
+msgid "editor.issues.pages"
+msgstr "Pagina's"
+
+msgid "orcid.about.display"
+msgstr ""
+"Om aan te geven dat u uw ID heeft gebruikt en dat dit geauthenticeerd is, wordt het ORCID ID icoon <img src=\"https://orcid.org/sites/default/files/images/orcid_16x16.png\" alt=\"iD icon\" width=\"16\" height=\"16\" border=\"0\"/> getoond naast uw naam bij de weergave van uw inzending en op uw publieke gebruikersprofiel.<br/>\n"
+"\t\tMeer informatie op <a href=\"https://orcid.org/blog/2013/02/22/how-should-orcid-id-be-displayed\">How should an ORCID iD be displayed.</a>"

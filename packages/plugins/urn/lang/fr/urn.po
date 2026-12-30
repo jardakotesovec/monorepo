@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Veuillez choisir les objets auxquels des URN doivent être attribués."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr "Sélectionner les objets publiés auxquels des URN seront attribués :"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "Préfixe URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"Le préfixe URN est la partie fixe, qui ne change jamais (exemple :urn:nbn:"
+"de:0000-)."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "Suffixe URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Utiliser les modèles par défaut."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Saisissez un suffixe URN individuel pour chaque élément publié. Vous "
+"trouverez un champ supplémentaire de saisie URN sur la page de métadonnées "
+"de chaque élément."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Numéro de vérification"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Le numéro de vérification sera automatiquement calculé et ajouté à la fin, "
+"comme dernier chiffre de l'URN."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "Résolveur d'URL"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(p. ex. https://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Réassigner les URNs"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Si vous modifiez votre configuration URN, les URN déjà attribués ne seront "
+"pas affectés. Une fois la configuration URN enregistrée, utilisez ce bouton "
+"pour effacer tous les URNs existants afin que les nouveaux paramètres "
+"s'appliquent à tous les objets existants."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Voulez-vous vraiment supprimer tous les URNs existants ?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr ""
+"L'URN ne peut pas être attribué car le suffixe personnalisé est manquant."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Ajouter un numéro de contrôle"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "L'URN doit commencer par {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "Le préfixe URN doit se présenter sous la forme \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;."

@@ -1,0 +1,135 @@
+msgid ""
+msgstr ""
+"Language: mn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.description"
+msgstr "Тайлбар"
+
+msgid "common.startDate"
+msgstr "Эхлэх огноо"
+
+msgid "common.abstract"
+msgstr "Хураангуй"
+
+msgid "common.action"
+msgstr "Үйлдэл"
+
+msgid "common.active"
+msgstr "Идэвхтэй"
+
+msgid "common.add"
+msgstr "Нэмэх"
+
+msgid "common.name"
+msgstr "Нэр"
+
+msgid "common.create"
+msgstr "Үүсгэх"
+
+msgid "common.default"
+msgstr "Үндсэн"
+
+msgid "common.delete"
+msgstr "Устгах"
+
+msgid "common.description"
+msgstr "Тайлбар"
+
+msgid "common.details"
+msgstr "Дэлгэрэнгүй"
+
+msgid "common.edit"
+msgstr "Засварлах"
+
+msgid "common.enable"
+msgstr "Идэвхжүүлэх"
+
+msgid "common.itemsPerPage"
+msgstr "Хуудас дахь зүйлийн тоо"
+
+msgid "common.keywords"
+msgstr "Түлхүүр үгс"
+
+msgid "common.notes"
+msgstr "Тэмдэглэл"
+
+msgid "common.options"
+msgstr "Сонголтууд"
+
+msgid "common.prefix"
+msgstr "Угтвар"
+
+msgid "common.preview"
+msgstr "Урьдчилан харах"
+
+msgid "common.remove"
+msgstr "Устгах"
+
+msgid "common.role"
+msgstr "Үүрэг"
+
+msgid "common.status"
+msgstr "Төлөв"
+
+msgid "common.title"
+msgstr "Гарчиг"
+
+msgid "common.user"
+msgstr "Хэрэглэгч"
+
+msgid "help.toc"
+msgstr "Гарчиг (Table of Contents)"
+
+msgid "icon.delete.alt"
+msgstr "Устгах"
+
+msgid "icon.edit.alt"
+msgstr "Засварлах"
+
+msgid "navigation.archives"
+msgstr "Архив"
+
+msgid "navigation.infoForReaders"
+msgstr "Уншигчдад"
+
+msgid "navigation.register"
+msgstr "Бүртгүүлэх"
+
+msgid "navigation.submissions"
+msgstr "Илгээлтүүд"
+
+msgid "navigation.user"
+msgstr "Хэрэглэгч"
+
+msgid "search.author"
+msgstr "Зохиогчоор"
+
+msgid "search.abstract"
+msgstr "Хураангуй"
+
+msgid "search.coverage"
+msgstr "Хамрах хүрээ"
+
+msgid "search.date"
+msgstr "Нийтэлсэн огноо"
+
+msgid "search.deleteFilter"
+msgstr "Устгах"
+
+msgid "search.title"
+msgstr "Гарчиг"
+
+msgid "context.path"
+msgstr "Зам (Path)"
+
+msgid "reviewer.submission.reviewSchedule"
+msgstr "Хяналтын хуваарь"
+
+msgid "reviewer.submission.reviewRequestDate"
+msgstr "Редакторын хүсэлт"
+
+msgid "common.saveOrdering"
+msgstr "Эрэмбэ хадгалах"

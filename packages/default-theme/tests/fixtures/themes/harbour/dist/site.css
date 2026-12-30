@@ -1,0 +1,7 @@
+.harbour {
+	border-top: 4px solid var(--base-colour);
+}
+
+.harbour_menu li {
+	display: inline-block;
+}

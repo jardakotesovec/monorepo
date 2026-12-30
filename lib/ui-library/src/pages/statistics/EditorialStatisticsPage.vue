@@ -1,6 +1,8 @@
 <template>
 	<h1 class="app__pageHeading">{{ t('stats.editorialActivity') }}</h1>
+	<!-- Where there is only one stage, everything that is not over is in it. -->
 	<section
+		v-if="hasStages"
 		class="editorialStatistics__stages mb-4 flex flex-wrap items-center gap-6 pe-4"
 	>
 		<div class="w-64">
@@ -19,9 +21,9 @@
 					<dt class="text-base-normal">
 						<span
 							class="me-1 inline-block h-2 w-2 rounded-full"
-							:style="{background: stages[stage].color}"
+							:style="{background: StageColors[stage]}"
 						></span>
-						{{ stages[stage].label }}
+						{{ getLabel(stage) }}
 					</dt>
 				</div>
 			</dl>
@@ -97,6 +99,7 @@
 
 <script setup>
 import {computed, watch} from 'vue';
+import {app} from '@/app/app.js';
 import PkpButton from '@/components/Button/Button.vue';
 import DoughnutChart from '@/components/Chart/DoughnutChart.vue';
 import Icon from '@/components/Icon/Icon.vue';
@@ -110,17 +113,21 @@ import Tooltip from '@/components/Tooltip/Tooltip.vue';
 import {useDownload} from '@/composables/useDownload';
 import {useFetch} from '@/composables/useFetch';
 import {useLocalize} from '@/composables/useLocalize';
+import {useSubmissionFilters} from '@/composables/useSubmissionFilters.js';
 import {useUrl} from '@/composables/useUrl';
+import {getStages} from '@/utils/stages';
 import StatisticsDateRange from './StatisticsDateRange.vue';
 import StatisticsFilters from './StatisticsFilters.vue';
 import {getEditorialRanges} from './statisticsPeriod.js';
 import {useStatisticsPeriod} from './useStatisticsPeriod.js';
-import {useSubmissionFilters} from './useSubmissionFilters.js';
 
 const {t} = useLocalize();
 const {download, isDownloading} = useDownload();
 const period = useStatisticsPeriod(getEditorialRanges);
-const filters = useSubmissionFilters(['sectionIds']);
+// The numbers of the editors are known for sections, not for what else the application has.
+const filters = useSubmissionFilters({
+	sectionIds: app.statisticsFilters.sectionIds,
+});
 
 const query = computed(() => ({...period.query, ...filters.query}));
 const {data, isLoading, fetch} = useFetch(
@@ -139,27 +146,22 @@ const totalActive = computed(() =>
 	activeByStage.value.reduce((sum, {count}) => sum + count, 0),
 );
 
-/** With the colours that the stages have in the lists of submissions */
-const stages = {
-	submission: {
-		label: t('manager.publication.submissionStage'),
-		color: '#9b6ff8',
-	},
-	review: {label: t('manager.publication.reviewStage'), color: '#e08914'},
-	copyediting: {label: t('submission.copyediting'), color: '#f66aaf'},
-	production: {
-		label: t('manager.publication.productionStage'),
-		color: '#4ac7e2',
-	},
+/** As in the lists of submissions, where both reviews have one colour. A chart has to tell them apart. */
+const StageColors = {
+	submission: '#9b6ff8',
+	internalReview: '#e05c14',
+	review: '#e08914',
+	copyediting: '#f66aaf',
+	production: '#4ac7e2',
 };
+const hasStages = getStages().length > 1;
+const getLabel = (name) => getStages().find(({stage}) => stage === name)?.label;
 const chartData = computed(() => ({
-	labels: activeByStage.value.map(({stage}) => stages[stage].label),
+	labels: activeByStage.value.map(({stage}) => getLabel(stage)),
 	datasets: [
 		{
 			data: activeByStage.value.map(({count}) => count),
-			backgroundColor: activeByStage.value.map(
-				({stage}) => stages[stage].color,
-			),
+			backgroundColor: activeByStage.value.map(({stage}) => StageColors[stage]),
 		},
 	],
 }));

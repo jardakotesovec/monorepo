@@ -340,8 +340,8 @@ that each new address in these tables exists.
 | `GET stats/issues/{issueId}/timeline` | `GET statistics/issues/timeline` | `issueIds[]=` |
 | `GET stats/contexts` | `GET /api/v2/site/statistics` |  |
 | `GET stats/contexts/{contextId}` | `GET /api/v2/site/statistics` |  |
-| `GET stats/contexts/timeline` | `GET statistics/journal/timeline` |  |
-| `GET stats/contexts/{contextId}/timeline` | `GET statistics/journal/timeline` |  |
+| `GET stats/contexts/timeline` | `GET statistics/context/timeline` |  |
+| `GET stats/contexts/{contextId}/timeline` | `GET statistics/context/timeline` |  |
 | `GET stats/editorial` | `GET statistics/editorial` |  |
 | `GET stats/editorial/averages` | `GET statistics/editorial` |  |
 | `GET stats/users` | `GET statistics/users` |  |

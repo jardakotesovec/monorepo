@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: an\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Fa falta un títol."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Escriba una rota."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"La rota nomás puede contener carácters alfanumericos, guions e guions "
+"baixos, y ha d'empecipiar y rematar con un carácter alfanumerico."

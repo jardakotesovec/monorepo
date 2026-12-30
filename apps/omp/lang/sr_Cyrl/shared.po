@@ -1,0 +1,83 @@
+msgid ""
+msgstr ""
+"Language: sr_Cyrl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "Контакт"
+
+msgid "article.abstract"
+msgstr "Апстракт"
+
+msgid "article.authors"
+msgstr "Аутори"
+
+msgid "article.details"
+msgstr "Детаљи"
+
+msgid "article.metadata"
+msgstr "Метаподаци"
+
+msgid "article.subject"
+msgstr "Кључне речи"
+
+msgid "common.payment"
+msgstr "Плаћање"
+
+msgid "editor.article.coverImage"
+msgstr "Слика насловне стране"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Обрасци"
+
+msgid "manager.language.ui"
+msgstr "УИ"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Корисници морају бити регистровани и пријављени да би приступили садржају "
+"отвореног приступа."
+
+msgid "reviewer.article.recommendation"
+msgstr "Препорука"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Кораци рецензије"
+
+msgid "search.authorDetails"
+msgstr "Детаљи о аутору"
+
+msgid "search.results.orderBy"
+msgstr "Поређај резултате по"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "За уредника и аутора"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Само за уредника"
+
+msgid "submission.copyediting"
+msgstr "Лектура"
+
+msgid "submission.logType.review"
+msgstr "Текст рецензије"
+
+msgid "submission.preview"
+msgstr "Прикажи"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Чеклиста предаје"
+
+msgid "submissions.published"
+msgstr "Објављено"
+
+msgid "user.profile.profileImage"
+msgstr "Слика профила"
+
+msgid "editor.issues.pages"
+msgstr "Стране"

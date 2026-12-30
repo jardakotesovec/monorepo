@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.onix30.displayName"
+msgstr "Плагін експорту монографій ONIX 3.0"
+
+msgid "plugins.importexport.onix30.description"
+msgstr "Експортувати метадані монографії у формат ONIX 3.0"
+
+msgid "plugins.importexport.onix30.pressMissingFields"
+msgstr ""
+"Цьому е-видавництву не вистачає певної необхідної інформації. Будь ласка, "
+"перейдіть до <a href=\"{$url}\">Налаштування е-видавництва</a> і введіть "
+"відсутні дані."
+
+msgid "plugins.importexport.onix30.exportSubmissions"
+msgstr "Експортувати подання"

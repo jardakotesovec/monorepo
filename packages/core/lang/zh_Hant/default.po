@@ -1,0 +1,176 @@
+# Emma U <emmaupkp@gmail.com>, 2023.
+# HKBU Library <libms@hkbu.edu.hk>, 2023.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_TW\n"
+"Language-Team: Chinese (Traditional) <http://translate.pkp.sfu.ca/projects/pkp-lib/default/zh_TW/>\n"
+"Last-Translator: HKBU Library <libms@hkbu.edu.hk>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2023-02-01 11:28+0000\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 4.13.1\n"
+
+msgid "default.groups.name.siteAdmin"
+msgstr ""
+
+msgid "default.groups.plural.siteAdmin"
+msgstr ""
+
+msgid "default.groups.name.productionEditor"
+msgstr ""
+
+msgid "default.groups.plural.productionEditor"
+msgstr ""
+
+msgid "default.groups.abbrev.productionEditor"
+msgstr ""
+
+msgid "default.groups.name.copyeditor"
+msgstr ""
+
+msgid "default.groups.plural.copyeditor"
+msgstr ""
+
+msgid "default.groups.abbrev.copyeditor"
+msgstr ""
+
+msgid "default.groups.name.proofreader"
+msgstr ""
+
+msgid "default.groups.plural.proofreader"
+msgstr ""
+
+msgid "default.groups.abbrev.proofreader"
+msgstr ""
+
+msgid "default.groups.name.designer"
+msgstr ""
+
+msgid "default.groups.plural.designer"
+msgstr ""
+
+msgid "default.groups.abbrev.designer"
+msgstr ""
+
+msgid "default.groups.name.internalReviewer"
+msgstr ""
+
+msgid "default.groups.plural.internalReviewer"
+msgstr ""
+
+msgid "default.groups.abbrev.internalReviewer"
+msgstr ""
+
+msgid "default.groups.name.marketing"
+msgstr ""
+
+msgid "default.groups.plural.marketing"
+msgstr ""
+
+msgid "default.groups.abbrev.marketing"
+msgstr ""
+
+msgid "default.groups.name.funding"
+msgstr ""
+
+msgid "default.groups.plural.funding"
+msgstr ""
+
+msgid "default.groups.abbrev.funding"
+msgstr ""
+
+msgid "default.groups.name.indexer"
+msgstr ""
+
+msgid "default.groups.plural.indexer"
+msgstr ""
+
+msgid "default.groups.abbrev.indexer"
+msgstr ""
+
+msgid "default.groups.name.layoutEditor"
+msgstr ""
+
+msgid "default.groups.plural.layoutEditor"
+msgstr ""
+
+msgid "default.groups.abbrev.layoutEditor"
+msgstr ""
+
+msgid "default.groups.name.author"
+msgstr "作者"
+
+msgid "default.groups.plural.author"
+msgstr "作者"
+
+msgid "default.groups.abbrev.author"
+msgstr ""
+
+msgid "default.groups.name.translator"
+msgstr "譯者"
+
+msgid "default.groups.plural.translator"
+msgstr ""
+
+msgid "default.groups.abbrev.translator"
+msgstr ""
+
+msgid "default.groups.name.reader"
+msgstr "讀者"
+
+msgid "default.groups.plural.reader"
+msgstr "讀者"
+
+msgid "default.groups.abbrev.reader"
+msgstr ""
+
+msgid "default.genres.other"
+msgstr ""
+
+msgid "default.genres.multimedia"
+msgstr ""
+
+msgid "default.genres.image"
+msgstr ""
+
+msgid "default.genres.styleSheet"
+msgstr ""
+
+msgid "default.contextSettings.emailSignature"
+msgstr ""
+
+msgid "default.submission.step.beforeYouBegin"
+msgstr ""
+
+msgid "default.submission.step.uploadFiles"
+msgstr ""
+
+msgid "default.submission.step.contributors"
+msgstr ""
+
+msgid "default.submission.step.details"
+msgstr ""
+
+msgid "default.submission.step.forTheEditors"
+msgstr ""
+
+msgid "default.submission.step.review"
+msgstr ""
+
+#~ msgid "default.contextSettings.checklist.notPreviouslyPublished"
+#~ msgstr "此投稿並無在被出版過，也非另一期刊考慮過（或已在意見欄提供解釋予編輯）。"
+
+#~ msgid "default.contextSettings.checklist.fileFormat"
+#~ msgstr "投稿檔案為OpenOffice、Microsoft Word或RTF格式。"
+
+#~ msgid "default.contextSettings.checklist.addressesLinked"
+#~ msgstr "已提供參考文獻網址（如有）。"
+
+#~ msgid "default.contextSettings.checklist.submissionAppearance"
+#~ msgstr "內文行距為單行間距；使用12點字型大小；採用斜體而非加上底線（網址除外）；以及所有圖像、數字和圖表放置在文中的適當位置而非文末。"
+
+#~ msgid "default.contextSettings.checklist.bibliographicRequirements"
+#~ msgstr "檔案內文遵從作者指引中之格式及參考文獻要求。"

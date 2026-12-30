@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Plugin ini mendayakan penugasan Uniform Resource Names untuk terbitan, artikel dan galley di OJS."
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Terbitan"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Artikel"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Galley"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Gunakan corak yang dimasukkan di bawah untuk menghasilkan akhiran URN. Gunakan %j untuk awal jurnal, %v untuk nombor jilid, %i untuk nombor terbitan,%Y untuk tahun, %a untuk ID artikel OJS, %g untuk ID galley OJS, %p untuk nombor halaman dan %x untuk \"Custom Identifier\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "untuk terbitan"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "untuk artikel"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "untuk galley"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Sila masukkan corak akhiran URN untuk terbitan."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Sila masukkan corak akhiran URN untuk artikel."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Sila masukkan corak akhiran URN untuk galley."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%j.v%vi%i untuk terbitan<br />%j.v%vi%i.%a untuk artikel<br />%j.v%vi%i.%a.g%g untuk galley."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr "Anda tidak dapat menghasilkan URN sehingga penerbitan ini ditugaskan kepada terbitan."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Anda tidak dapat menghasilkan URN kerana satu atau lebih bahagian corak URN kekurangan data. Anda mungkin perlu menetapkan penerbitan untuk terbitan, menetapkan ID penerbit atau memasukkan nombor halaman."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Kosongkan Terbitan Objek URN"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Adakah anda pasti mahu menghapus objek terbitan URN yang wujud?"

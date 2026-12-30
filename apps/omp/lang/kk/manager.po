@@ -1,0 +1,401 @@
+msgid ""
+msgstr ""
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "Дұрыс рецензия формасын таңдағаныңызға көз жеткізіңіз."
+
+msgid "manager.series.open"
+msgstr "Материалдарды қабылдау үшін ашық"
+
+msgid "manager.series.readingTools"
+msgstr "Оқырман құралдары"
+
+msgid "manager.series.submissionReview"
+msgstr "Рецензияланбайды"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "Аннотация қажет емес"
+
+msgid "manager.users.currentRoles"
+msgstr "Ағымдағы рөлдері"
+
+msgid "manager.people.allUsers"
+msgstr "Барлық тіркелген қолданушылар"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Бар қолданушыны тіркеу"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"Алдыңғы пайдаланушының авторлығын, тағайындауды және т.б. жатқызатын "
+"пайдаланушыны таңдаңыз."
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"Бұл қолданушыны жүйеден өшіру керек пе? Бұдан кейін қолданушы өзінің "
+"жойылған есептік жазбасымен жүйеге ене алмайды.\n"
+"\n"
+"Сондай-ақ, сіз (қажет болған жағдайда) қолданушыларға олардың есептік "
+"жазбасын өшіру себебін көрсете аласыз."
+
+msgid "manager.system.readingTools"
+msgstr "Оқырман құралдары"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Контент"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Добавить элемент в контрольный список"
+
+msgid "manager.setup.addItem"
+msgstr "Добавить элемент"
+
+msgid "manager.setup.addNavItem"
+msgstr "Добавить элемент"
+
+msgid "manager.setup.addSponsor"
+msgstr "Добавить организацию-спонсора"
+
+msgid "manager.setup.announcements"
+msgstr "Объявления"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "Әдеби редакциялауға арналған нұсқаулық"
+
+msgid "manager.setup.coverage"
+msgstr "Қамту"
+
+msgid "manager.setup.details"
+msgstr "Детали"
+
+msgid "manager.setup.discipline"
+msgstr "Академические дисциплины и разделы дисциплин"
+
+msgid "manager.setup.disciplineExamples"
+msgstr ""
+"(Например: История; Образование; Социология; Психология; Культурология; "
+"Право)"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "Көшірмені өңдеу кезеңінде"
+
+msgid "manager.setup.editorDecision"
+msgstr "Решение редакции"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Адрес для ошибок"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr ""
+"В случае возникновения проблем с доставкой письма электронной почты "
+"сообщение об ошибке будет направлено на этот адрес."
+
+msgid "manager.setup.emails"
+msgstr "Идентификация в письме электронной почты"
+
+msgid "manager.setup.emailSignature"
+msgstr "Подпись"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Включить объявления"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Показывать на главной странице"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"Сколько объявлений показывать на главной странице. Оставьте поле пустым, "
+"если вы не хотите показывать объявления на главной странице."
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Для авторов, чтобы проиндексировать их работу"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Байланысатын адамның электрондық пошта мекенжайы қажет."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Байланысатын адамның аты -жөні қажет."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Бір материалға рецензенттер саны қажет."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr ""
+"Техникалық қолдау көрсететін адамның электрондық пошта мекенжайы қажет."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Техникалық қолдау көрсететін адамның аты -жөні міндетті."
+
+msgid "manager.setup.generalInformation"
+msgstr "жалпы ақпарат"
+
+msgid "manager.setup.guidelines"
+msgstr "Басқару"
+
+msgid "manager.setup.information"
+msgstr "Ақпарат"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Авторлар үшін"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Кітапханалар үшін"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Оқырмандар үшін"
+
+msgid "manager.setup.institution"
+msgstr "Ұйым"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Әр бетке арналған элементтер"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"Тізімде көрсетілген элементтер санын (мазмұн, пайдаланушылар немесе өңдеу "
+"тапсырмалары сияқты) шектеңіз. Келесі бетте келесі элементтер көрсетіледі."
+
+msgid "manager.setup.layoutAndGalleys"
+msgstr "Орналасу редакторлары"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "Макет дизайнеріне арналған нұсқаулық"
+
+msgid "manager.setup.lists"
+msgstr "Списки"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"Доступ и безопасность, планирование, объявления, литературное "
+"редактирование, верстка и корректура."
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Управление основными шагами редакционного процесса"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Управление и настройка процесса публикации"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Файл изображения не загружен."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Таблица стилей не загружена."
+
+msgid "manager.setup.note"
+msgstr "Примечание"
+
+msgid "manager.setup.numPageLinks"
+msgstr "Ссылки на страницы"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr ""
+"Ограничение числа ссылок, показываемых на последующих страницах в списке."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN онлайн-версии"
+
+msgid "manager.setup.policies"
+msgstr "Правила"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN печатной версии"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Руководство по корректуре"
+
+msgid "manager.setup.publisher"
+msgstr "Издатель"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Вставка гиперссылок на источники"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr ""
+"Пользователи должны быть зарегистрированы и войти в систему под своей "
+"учетной записью, чтобы просмотреть находящийся в открытом доступе контент."
+
+msgid "manager.setup.reviewOptions"
+msgstr "Параметры рецензирования"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Автоматические напоминания по электронной почте"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"Редакторы будут оценивать качество работы рецензентов по пятибалльной шкале "
+"после каждой рецензии."
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Ограничить доступ к файлам"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "Доступ рецензента"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Прямой доступ для рецензента"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Добавить безопасную ссылку в письмо-приглашение для рецензентов."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "Рейтинги рецензентов"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "Напоминания рецензентам"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "Правила рецензирования"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Индексация для поиска"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"Помогите поисковым машинам вроде Google находить и показывать ваш сайт. "
+"Рекомендуется отправить <a href=\"{$sitemapUrl}\" target=\"_blank\">карту "
+"вашего сайта</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Разделы и редакторы разделов"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr ""
+"Всегда показывать ссылки на гранки и уведомлять об ограниченном доступе."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Доступ к сайту"
+
+msgid "manager.setup.subjectExamples"
+msgstr ""
+"(Например, Фотосинтез; Черные дыры; Проблема четырех красок; Теория Байеса)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Ключевые слова"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr ""
+"Введите примеры ключевых слов или тем, на которые могут ориентироваться "
+"авторы"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Руководство по отправке материала"
+
+msgid "manager.setup.submissions.description"
+msgstr ""
+"Руководство для авторов, авторские права и индексирование (включая "
+"регистрацию)."
+
+msgid "manager.setup.typeExamples"
+msgstr ""
+"(Например, Историческая справка; Квазиэкспериментальный; Литературный "
+"анализ; Исследование/Опрос)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Тип (метод/подход)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr ""
+"Введите примеры соответствующих типов исследования, методов и подходов для "
+"данной области"
+
+msgid "manager.setup.userRegistration"
+msgstr "Регистрация пользователей"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Текст заголовка"
+
+msgid "manager.setup.currentRoles"
+msgstr "Ағымдағы рөлдері"
+
+msgid "grid.genres.title.short"
+msgstr "Компоненты"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Общее число просмотров файлов по датам"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Төлем түрінің атауы"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Төлем сомасы"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Төлем сомасының валютасы, мысалы, АҚШ доллары"
+
+msgid "doi.displayName"
+msgstr "\"DOI\" модулі"
+
+msgid "doi.manager.displayName"
+msgstr "ДОИ-лар"
+
+msgid "doi.manager.settings.explainDois"
+msgstr ""
+"Берілген сандық нысандардың идентификаторлары бар жарияланатын нысандарды "
+"таңдаңыз (Digital Object Identifier, DOI) :"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "DOIs қайта тағайындау"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Сіз барлық қолданыстағы DOI-ді жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI {$prefix}-пен басталуы тиіс."
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Тағайындау"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr ""
+"DOI-ді тағайындау мүмкін емес, өйткені қолданушы жұрнағы көрсетілмеген."
+
+msgid "doi.editor.patternNotResolved"
+msgstr ""
+"DOI-ді тағайындау мүмкін емес, өйткені оның құрамында реттелмеген үлгі бар."
+
+msgid "doi.editor.canBeAssigned"
+msgstr ""
+"Сіз DOI идентификаторын алдын ала көре аласыз. Белгіні орнатып, DOI "
+"тағайындау үшін пішінді сақтаңыз."
+
+msgid "doi.editor.assigned"
+msgstr "DOI тағайындалған {$pubObjectType}."
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr ""
+"Сіз енгізген DOI жұрнағы басқа мақалалардың бірінде орнатылған. Әр элемент "
+"үшін бірегей DOI жұрнағын енгізіңіз."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Өшіру"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "DOI идентификаторын жою керек пе?"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr ""
+"DOI-ді тағайындау мүмкін емес, өйткені қолданушы жұрнағы көрсетілмеген."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr ""
+"DOI {$pubId} тағайындалуы мүмкін емес, өйткені оның құрамында реттелмеген "
+"DOI үлгісі бар."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI идентификаторы {$doiPrefix} префиксімен басталуы керек."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "DOI бұл басылымға берілмеген."
+
+msgid "doi.editor.preview.objects"
+msgstr "Элемент"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Галереялар аяқталды"

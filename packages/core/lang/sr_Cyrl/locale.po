@@ -1,0 +1,161 @@
+# Biljana Cubrovic <biljana.cubrovic@gmail.com>, 2021.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:33+00:00\n"
+"PO-Revision-Date: 2021-07-08 13:00+0000\n"
+"Last-Translator: Biljana Cubrovic <biljana.cubrovic@gmail.com>\n"
+"Language-Team: Serbian (cyrillic) <http://translate.pkp.sfu.ca/projects/ojs/"
+"locale/sr_Cyrl/>\n"
+"Language: sr_RS@cyrillic\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
+"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 3.9.1\n"
+
+#~ msgid "admin.settings.oaiRegistrationDescription"
+#~ msgstr ""
+#~ "Како бисте учинили садржај свих часописа објављених у оквиру овог сајта "
+#~ "индексираним унутар глобално дистрибуисаног система истраживачких база "
+#~ "података, <a href=\"http://pkp.sfu.ca/harvester/add.php\" target=\"_blank"
+#~ "\">региструјте</a> URL ове странице на <a href=\"http://pkp.sfu.ca/"
+#~ "harvester/\" target=\"_blank\">сакупљачу</a> metapodataka Public "
+#~ "Knowledge Project-a. Овај алат сакупља метаподатке из сваког индексираног "
+#~ "прилога сваког часописа на овом сајту, омогућавајући прецизно и "
+#~ "колективно претраживање истраживачких страница које суделују у <a href="
+#~ "\"http://www.openarchives.org/OAI/openarchivesprotocol.htm#Introduction\" "
+#~ "target=\"_blank\">Open Archives Initiative Protocol for Metadata "
+#~ "Harvesting</a>.\n"
+#~ "<br /><br />\n"
+#~ "За регистрацију на PKP сакупљачу <a href=\"http://pkp.sfu.ca/harvester/"
+#~ "add.php\" target=\"_blank\">кликните овде</a> и упишите: <span class="
+#~ "\"highlight\">{$siteUrl}</span> унутар <b>Site URL</b>-а и <span class="
+#~ "\"highlight\">{$oaiUrl}</span> унутар <b>Base URL for OAI Archive</b>.\n"
+#~ "<br /><br />\n"
+#~ "Aктивирани OAI протокол може бити искључен на нивоу читавог сајта "
+#~ "променом системске конфигурације OJS-a. Будуће верзије OJS-а омогући ће "
+#~ "да се OAI суделовање у OAI протоколу може укључити или искључити "
+#~ "индивидуално за сваки часопис који се налази на сајту."
+
+#~ msgid "manager.setup.subjectClassificationDescription"
+#~ msgstr ""
+#~ "[Часопис ће користити предметну класификацију система доступну на мрежи."
+#~ "<br />\n"
+#~ "Наслов класификационог система"
+
+#~ msgid "manager.setup.registerJournalForIndexingDescription"
+#~ msgstr ""
+#~ "Како бисте учинили садржај овог часописа индексираним унутар глобално "
+#~ "дистрибуисаног система истраживачких база података, <a href=\"http://pkp."
+#~ "sfu.ca/harvester/add.php\" target=\"_blank\">региструјте</a> URL вашег "
+#~ "часописа на <a href=\"http://pkp.sfu.ca/harvester/\" target=\"_blank"
+#~ "\">сакупљачу</a> метаподатака Public Knowledge Project-а. Овај алат "
+#~ "сакупља метаподатке из сваког индексираног прилога у овом часопису, "
+#~ "омогућавајући прецизно и колективно претраживање истраживачких сајтова "
+#~ "који суделују у <a href=\"http://www.openarchives.org/OAI/"
+#~ "openarchivesprotocol.htm#Introduction\" target=\"_blank\">Open Archives "
+#~ "Initiative Protocol for Metadata Harvesting</a>.\n"
+#~ "<br /><br />\n"
+#~ "Ако је ваш администратор већ регистровао овај сајт код PKP сакупљача, ваш "
+#~ "часопис ће бити индексиран аутоматски.\n"
+#~ "<br /><br />\n"
+#~ "За регистрацију на PKP сакупљачу <a href=\"http://pkp.sfu.ca/harvester/"
+#~ "add.php\" target=\"_blank\">кликните овде</a> и унесите: <span class="
+#~ "\"highlight\">{$siteUrl}</span> унутар <b>Site URL</b> и <span class="
+#~ "\"highlight\">{$oaiUrl}</span> унутар <b>Base URL for OAI Archive</b>."
+
+#~ msgid "user.register.loginToRegister"
+#~ msgstr ""
+#~ "Унесите ваше постојеће корисничко име и лозинку да бисте се регистровали "
+#~ "за овај часопис."
+
+#~ msgid "about.onlineSubmissions"
+#~ msgstr "Онлајн пријаве чланака"
+
+#~ msgid "log.review.reviewCancelled"
+#~ msgstr ""
+#~ "Рецензија {$round}. круга рецензента {$reviewerName} за прилог "
+#~ "{$submissionId} је поништена."
+
+#~ msgid "manager.setup.reviewProcessEmailDescription"
+#~ msgstr ""
+#~ "Уредник шаље рецензентима захтев са радом путем имејла. Рецензент "
+#~ "обавештава уредника да ли привхвата израду рецензије и сугестије. Уредник "
+#~ "уноси податке о одлуци рецензента."
+
+#~ msgid "user.role.guestEditor"
+#~ msgstr "Гост уредник"
+
+#~ msgid "user.role.guestEditors"
+#~ msgstr "Гост уредници"
+
+#~ msgid "about.editorialPOLICY"
+#~ msgstr "Уређивачка политика"
+
+msgid "reader.purchasePrice"
+msgstr ""
+
+msgid "user.role.subscriptionManager"
+msgstr "Менаџер претплата"
+
+msgid "payment.paid"
+msgstr "Уплаћено"
+
+msgid "payment.unpaid"
+msgstr ""
+
+msgid "payment.waived"
+msgstr ""
+
+msgid "payment.waive"
+msgstr "Изузеће"
+
+msgid "payment.type.publication"
+msgstr "Цена објављивања чланка"
+
+msgid "payment.requestPublicationFee"
+msgstr ""
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Испуните обавезана поља."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Ново обавештење је направљено."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Упутства за сукоб интереса"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Промена статуса прилога"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Објавити без измена"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Објавити уз предложене измене"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Вратити на рецензију"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Предложити за објављивање другде"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Текст није за објављивање"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Погледајте коментаре"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"{$editorName} је унео у име рецензента {$reviewerName} препоруку за "
+"{$round}. круг рецензије за прилог {$submissionId}."
+
+msgid "payment.payNow"
+msgstr "Уплатите сада"
+
+msgid "payment.paymentReceived"
+msgstr "Уплата примљена"

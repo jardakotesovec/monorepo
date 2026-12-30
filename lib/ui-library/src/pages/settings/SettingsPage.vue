@@ -4,8 +4,8 @@
 	<Notification
 		v-if="
 			isAboutSubmissions &&
-			session.journal &&
-			!session.journal.features.submissions
+			session.context &&
+			!session.context.features.submissions
 		"
 		class="mb-8"
 	>
@@ -27,7 +27,7 @@ const props = defineProps({
 	/** The last part of the name of the store, for plugins: `settingsPage_workflow` */
 	name: {type: String, required: true},
 	title: {type: String, required: true},
-	/** Whether the page says so if the journal does not accept submissions */
+	/** Whether the page says so if the context does not accept submissions */
 	isAboutSubmissions: {type: Boolean, default: true},
 	/** Returns the tabs, see SettingsTabs */
 	getTabs: {type: Function, required: true},

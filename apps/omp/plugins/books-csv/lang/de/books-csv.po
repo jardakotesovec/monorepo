@@ -1,0 +1,22 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.csv.displayName"
+msgstr "Tab getrennter Inhalt Import Plugin"
+
+msgid "plugins.importexport.csv.description"
+msgstr "Einreichungen aus Tab getrennten Daten in Verlage importieren."
+
+msgid "plugins.importexport.csv.noSeries"
+msgstr ""
+"Der Reihenpfad {$seriesPath} existiert nicht.  Der Pfad kann dieser "
+"Einreichung nicht hinzugefügt werden."
+
+msgid "plugins.importexport.csv.invalidAuthor"
+msgstr ""
+"Der/Die Autor/in \"{$author}\" hat ein ungültiges Format und wurde "
+"übersprungen."

@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "metadata.property.displayName.date"
+msgstr "게재일"
+
+msgid "metadata.property.displayName.publisher-loc"
+msgstr "출판사 위치"
+
+msgid "metadata.property.displayName.title"
+msgstr "제목"
+
+msgid "metadata.property.displayName.abstract"
+msgstr "초록"
+
+msgid "submission.changeComments"
+msgstr "바꾸기"
+
+msgid "submission.citations.structured.label.title"
+msgstr "제목"
+
+msgid "submission.citations.structured.label.date"
+msgstr "게재일"
+
+msgid "submission.dataCitations.title"
+msgstr "제목"
+
+msgid "submission.dataCitations.label.title"
+msgstr "제목"
+
+msgid "submission.history.submissionEventLog"
+msgstr "이벤트 로그"
+
+msgid "submissions.queuedEditing"
+msgstr "편집중"
+
+msgid "submission.indexingInformation"
+msgstr "인덱스 정보"
+
+msgid "submission.status.review"
+msgstr "심사 중"
+
+msgid "submission.status.unassigned"
+msgstr "할당되지 않은"
+
+msgid "editor.submission.decision.accept"
+msgstr "투고 승인"
+
+msgid "editor.submission.decision.decline"
+msgstr "투고 거절"
+
+msgid "category.coverImage"
+msgstr "커버 이미지"

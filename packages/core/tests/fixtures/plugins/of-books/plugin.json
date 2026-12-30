@@ -1,0 +1,9 @@
+{
+    "name": "of-books",
+    "apps": ["omp"],
+    "title": "plugins.ofBooks.title",
+    "version": "1.0.0",
+    "namespace": "OfBooks\\",
+    "provider": "OfBooksPlugin",
+    "enabledByDefault": true
+}

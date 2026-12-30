@@ -1,0 +1,128 @@
+# Biljana Cubrovic <biljana.cubrovic@gmail.com>, 2021.
+# Marko Simendic <marko.simendic@gmail.com>, 2026.
+# lena bojcic <lenabojcicck@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:34+00:00\n"
+"PO-Revision-Date: 2026-09-22 12:59+0000\n"
+"Last-Translator: lena bojcic <lenabojcicck@gmail.com>\n"
+"Language-Team: Serbian (latin) <http://translate.pkp.sfu.ca/projects/ojs/"
+"locale/sr_Latn/>\n"
+"Language: sr_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Manuelno plaćanje"
+
+msgid "payment.manual.instructions"
+msgstr "Podešavanja manuelnog plaćanja"
+
+#~ msgid "admin.settings.oaiRegistrationDescription"
+#~ msgstr ""
+#~ "Kako biste učinili sadržaj svih časopisa objavljenih u okviru ovog sajta "
+#~ "indeksiranim unutar globalno distribuisanog sistema istraživačkih baza "
+#~ "podataka, <a href=\"http://pkp.sfu.ca/harvester/add.php\" target=\"_blank"
+#~ "\">региструјте</a> URL ove stranice na <a href=\"http://pkp.sfu.ca/"
+#~ "harvester/\" target=\"_blank\">sakupljaču</a> metapodataka Public "
+#~ "Knowledge Project-a. Ovaj alat sakuplja metapodatke iz svakog "
+#~ "indeksiranog priloga svakog časopisa na ovom sajtu, omogućavajući "
+#~ "precizno i kolektivno pretraživanje istraživačkih stranica koje sudeluju "
+#~ "u <a href=\"http://www.openarchives.org/OAI/openarchivesprotocol."
+#~ "htm#Introduction\" target=\"_blank\">Open Archives Initiative Protocol "
+#~ "for Metadata Harvesting</a>.\n"
+#~ "<br /><br />\n"
+#~ "Za registraciju na PKP sakupljaču <a href=\"http://pkp.sfu.ca/harvester/"
+#~ "add.php\" target=\"_blank\">kliknite ovde</a> и упишите: <span class="
+#~ "\"highlight\">{$siteUrl}</span> unutar <b>Site URL</b>-а и <span class="
+#~ "\"highlight\">{$oaiUrl}</span> унутар <b>Base URL for OAI Archive</b>.\n"
+#~ "<br /><br />\n"
+#~ "Aktivirani OAI protokol može biti isključen na nivou čitavog sajta "
+#~ "promenom sistemske konfiguracije OJS-a. Buduće verzije OJS-a omogući će "
+#~ "da se OAI sudelovanje u OAI protokolu može uključiti ili isključiti "
+#~ "individualno za svaki časopis koji se nalazi na sajtu."
+
+#~ msgid "log.review.reviewCancelled"
+#~ msgstr ""
+#~ "Recenzija {$round}. kruga recenzenta {$reviewerName} za prilog "
+#~ "{$submissionId} je poništena."
+
+#~ msgid "user.role.guestEditor"
+#~ msgstr "Gost urednik"
+
+#~ msgid "user.role.guestEditors"
+#~ msgstr "Gost urednici"
+
+#~ msgid "category.category"
+#~ msgstr "Категорије"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Menadžer pretplata"
+
+msgid "payment.paid"
+msgstr "Uplaćeno"
+
+msgid "payment.unpaid"
+msgstr "Neplaćeno"
+
+msgid "payment.waived"
+msgstr "Oslobođeno plaćanja"
+
+msgid "payment.waive"
+msgstr "Izuzeće"
+
+msgid "payment.type.publication"
+msgstr "Cena objavljivanja članka"
+
+msgid "payment.requestPublicationFee"
+msgstr "Zahtev za naknadu za objavljivanje ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Ispunite obavezana polja."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Novo obaveštenje je napravljeno."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Uputstva za sukob interesa"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Promena statusa priloga"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Objaviti bez izmena"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Objaviti uz predložene izmene"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Vratiti na recenziju"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Predložiti za objavljivanje drugde"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Tekst nije za objavljivanje"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Pogledajte komentare"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"{$editorName} je uneo u ime recenzenta {$reviewerName} preporuku za "
+"{$round}. krug recenzije za prilog {$submissionId}."
+
+msgid "payment.payNow"
+msgstr "Uplatite sada"
+
+msgid "payment.paymentReceived"
+msgstr "Uplata primljena"

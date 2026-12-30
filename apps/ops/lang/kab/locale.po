@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: kab\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Abrid yettwasra."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Azwel yettwasra."
+
+msgid "article.authors"
+msgstr "Imeskaren"
+
+msgid "article.details"
+msgstr "Talqayt"
+
+msgid "article.subject"
+msgstr "Awalen tisura"
+
+msgid "common.payment"
+msgstr "Lexlaṣ"
+
+msgid "default.genres.sourceTexts"
+msgstr "Iḍrisen iɣbula"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Sfeḍ"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.preview.objects"
+msgstr "Aferdis"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.issues.pages"
+msgstr "Isebtar"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Agbur"
+
+msgid "manager.setup.addItem"
+msgstr "Rnu aferdis"
+
+msgid "manager.setup.addNavItem"
+msgstr "Rnu aferdis"
+
+msgid "manager.setup.details"
+msgstr "Talqayt"
+
+msgid "manager.setup.information"
+msgstr "Talɣut"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "I yimeskaren"
+
+msgid "manager.setup.labelName"
+msgstr "Isem n tebzimt"
+
+msgid "manager.setup.lists"
+msgstr "Tibdarin"
+
+msgid "manager.setup.note"
+msgstr "Tazmilt"
+
+msgid "navigation.infoForAuthors"
+msgstr "I yimeskaren"

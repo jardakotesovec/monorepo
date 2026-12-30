@@ -1,0 +1,109 @@
+msgid ""
+msgstr ""
+"Language: mr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "संकेतशब्द (पासवर्ड) नव्याने नोंदल्याचा (रिसेट) दुजोरा"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr ""
+"आम्हाला {$siteTitle} या संकेतस्थळावर तुमचा संकेतशब्द (पासवर्ड) नव्याने "
+"नोंदण्यासंबंधीची (रिसेट) विनंती पोहोचली आहे.<br />\n"
+"<br />\n"
+"तुम्ही ही विनंती केली नसेल, तर कृपया या ई-मेलकडे दुर्लक्ष करा, तुमचा संकेतशब्"
+"द (पासवर्ड) बदलला जाणार नाही. मात्र तुम्हाला तुमचा संकेतशब्द (पासवर्ड) "
+"नव्याने नोंदवायचा (रिसेट) असल्यास, खालील URL वर क्लिक करा. <br />\n"
+"<br />\n"
+"माझा संकेतशब्द (पासवर्ड) नव्याने नोंदवा (रिसेट): <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n"
+"<br />\n"
+"{$siteContactName}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "संकेतशब्द (पासवर्ड)"
+
+msgid "emails.userValidateContext.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"तुम्ही {$contextName} करता खाते तयार केले आहे, परंतु त्याचा वापर सुरू "
+"करण्यापूर्वी, तुम्हाला तुमचे ई-मेल खाते वैध (validate) करणे आवश्यक आहे. "
+"त्याकरता फक्त खालील दुवा (लिंक) क्लिक करा :<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"धन्यवाद,<br />\n"
+"{$contextSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "तुमचे खाते वैध (validate) असल्याचे सिद्ध करा"
+
+msgid "emails.userValidateSite.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"तुम्ही {$siteTitle} वर खाते तयार केले आहे, परंतु त्याचा वापर सुरू "
+"करण्यापूर्वी, तुम्हाला तुमचे ई-मेल खाते वैध करणे आवश्यक आहे. त्याकरता फक्त "
+"खालील दुवा (लिंक) क्लिक करा :<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"धन्यवाद,<br />\n"
+"{$siteSignature}"
+
+msgid "emails.reviewerRegister.subject"
+msgstr "{$contextName} साठी समीक्षक म्हणून नोंदणी"
+
+msgid "emails.editorAssign.subject"
+msgstr ""
+"तुम्हाला {$contextName} मध्ये आलेल्या सादरीकरणासाठी संपादक म्हणून नियुक्त "
+"केले गेले आहे"
+
+msgid "emails.reviewRequestSubsequent.subject"
+msgstr "सुधारित सादरीकरणाचे पुनरावलोकन करण्यासाठी विनंती"
+
+msgid "emails.reviewCancel.subject"
+msgstr "समीक्षणाची विनंती रद्द"
+
+msgid "emails.reviewReinstate.subject"
+msgstr "तुम्ही अजूनही {$contextName} साठी समीक्षण करू शकता का?"
+
+msgid "emails.reviewDecline.subject"
+msgstr "समीक्षण करणे शक्य नाही"
+
+msgid "emails.reviewRemind.subject"
+msgstr "तुमचे समीक्षण पूर्ण करण्यासाठी स्मरणपत्र"
+
+msgid "emails.editorDecisionAccept.subject"
+msgstr "तुमचे सादरीकरण {$contextName} वर स्वीकारले गेले आहे"
+
+msgid "emails.editorDecisionSkipReview.subject"
+msgstr ""
+"तुमचे सादरीकरण आता त्याची सुसंगतता आणि अचूकता तपासणी (कॉपी एडिटिंग) "
+"करण्यासाठी पाठवले गेले आहे"
+
+msgid "emails.layoutRequest.subject"
+msgstr "{$submissionId} सादरीकरण {$contextAcronym} येथे प्रकाशनासाठी तयार आहे"
+
+msgid "emails.layoutComplete.subject"
+msgstr "कच्ची मुद्रिते (गॅली) तयार झाली"
+
+msgid "emails.revisedVersionNotify.subject"
+msgstr "सुधारित आवृत्ती संक्रमित (अपलोड) केली"
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "{$month}, {$year} साठी संपादकीय क्रियाकलाप"
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.announcement.body"
+msgstr ""
+"<b>{$announcementTitle}</b><br />\n"
+"<br />\n"
+"{$announcementSummary}<br />\n"
+"<br />\n"
+"<a href=\"{$announcementUrl}\">संपूर्ण सूचना</a> वाचण्यासाठी आमच्या "
+"संकेतस्थळाला भेट द्या."

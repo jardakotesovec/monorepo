@@ -1,0 +1,43 @@
+# Stefan Schneider <mail@stefan-schneider.at>, 2023.
+# Germán Huélamo Bautista <germanhuelamo@gmail.com>, 2024.
+# Stéphanie Louison <stephanie.louison@u-bordeaux-montaigne.fr>, 2026.
+# Jean-Blaise Claivaz <jean-blaise.claivaz@unige.ch>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:23+00:00\n"
+"PO-Revision-Date: 2026-09-07 14:43+0000\n"
+"Last-Translator: Jean-Blaise Claivaz <jean-blaise.claivaz@unige.ch>\n"
+"Language-Team: French <http://translate.pkp.sfu.ca/projects/ojs/author/fr/>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+#~ msgid "author.submit.howToSubmit"
+#~ msgstr ""
+#~ "Vous éprouvez des difficultés? Communiquez avec <a href=\"mailto:"
+#~ "{$supportEmail}\">{$supportName}</a> pour obtenir de l'aide "
+#~ "({$supportPhone})."
+
+#~ msgid "author.submit.howToSubmitNoPhone"
+#~ msgstr ""
+#~ "Vous éprouvez des difficultés? Communiquez avec <a href=\"mailto:"
+#~ "{$supportEmail}\">{$supportName}</a> pour obtenir de l'aide."
+
+#~ msgid "submission.submit.selectSection"
+#~ msgstr "Veuillez sélectionner une rubrique..."
+
+#~ msgid "author.submit.submissionChecklist"
+#~ msgstr "Liste de vérification de la soumission"
+
+#~ msgid "author.submit.submissionLocale"
+#~ msgstr "Langue de la soumission"
+
+#~ msgid "author.submit.submissionLocaleDescription"
+#~ msgstr ""
+#~ "Ce journal accepte des soumissions dans plusieurs langues. Choisissez la "
+#~ "langue principale de la soumission à partir du menu déroulant."

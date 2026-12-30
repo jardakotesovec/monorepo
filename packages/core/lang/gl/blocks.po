@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.browse"
+msgstr "Navegar"
+
+msgid "plugins.block.browse.displayName"
+msgstr "Bloque de exploración"
+
+msgid "plugins.block.browse.category"
+msgstr "Categorías"
+
+msgid "plugins.block.developedBy.displayName"
+msgstr "Bloque \"Desenvolvido por\""
+
+msgid "plugins.block.developedBy.blockTitle"
+msgstr "Desenvolvido por"
+
+msgid "plugins.block.information.displayName"
+msgstr "Bloque de información"
+
+msgid "plugins.block.information.link"
+msgstr "Información"
+
+msgid "plugins.block.languageToggle.displayName"
+msgstr "Bloque de cambio de lingua"
+
+msgid "plugins.block.makeSubmission.displayName"
+msgstr "Bloque \"Facer un envío\""
+
+msgid "plugins.block.makeSubmission.linkLabel"
+msgstr "Facer un envío"
+
+msgid "plugins.generic.customBlockManager.customBlocks"
+msgstr "Bloques personalizados"
+
+msgid "plugins.generic.customBlockManager.blockName"
+msgstr "Nome do bloque"
+
+msgid "plugins.generic.customBlockManager.addBlock"
+msgstr "Engadir bloque"
+
+msgid "plugins.generic.customBlockManager.noneCreated"
+msgstr "Non se crearon bloques personalizados."
+
+msgid "plugins.generic.customBlock.content"
+msgstr "Contido"
+
+msgid "plugins.generic.customBlock.nameSuffix"
+msgstr "(Bloque Personalizado)"
+
+msgid "plugins.generic.customBlock.showName"
+msgstr "Amosar nome"
+
+msgid "plugins.generic.customBlock.showName.description"
+msgstr "Amosa o nome deste bloque sobre o seu contido."

@@ -1,0 +1,210 @@
+msgid ""
+msgstr ""
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "Mokesčiai"
+
+msgid "monograph.publicationFormat"
+msgstr "Formatas"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "Atviroji prieiga"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "Nuotoliniu būdu talpinamo turinio URL adresas"
+
+msgid "grid.catalogEntry.isNotAvailable"
+msgstr "Neprieinamas"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Formato patvirtinimas"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Patvirtinta"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Laukiama patvirtinimo"
+
+msgid "grid.catalogEntry.dateValue"
+msgstr "Data"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "Telefono numeris"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "Internetinio leidinio ISNN"
+
+msgid "catalog.categories"
+msgstr "Kategorijos"
+
+msgid "catalog.parentCategory"
+msgstr "Tėvinė kategorija"
+
+msgid "common.moreInfo"
+msgstr "Daugiau informacijos"
+
+msgid "common.homePageHeader.altText"
+msgstr "Pradinio puslapio antraštė"
+
+msgid "navigation.catalog.administration.categories"
+msgstr "Kategorijos"
+
+msgid "navigation.infoForAuthors"
+msgstr "Autoriams"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Bibliotekininkams"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Informacija autoriams"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Informacija bibliotekininkams"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "Pateikti paraišką"
+
+msgid "user.noRoles.regReviewer"
+msgstr "Registruotis recenzentu"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr "Registruotis recenzentu: šiuo metu recenzentų registracija negalima."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Taip, norėčiau būti {$userGroup}."
+
+msgid "user.register.otherContextRoles"
+msgstr "Prašyti priskirti šiuos vaidmenis."
+
+msgid "user.register.privacyStatement"
+msgstr "Privatumo politika"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Įvedėte per trumpą slaptažodį."
+
+msgid "user.register.form.userGroupRequired"
+msgstr "Reikia pasirinkti bent vieną funkciją."
+
+msgid "about.editorialPolicies"
+msgstr "Redakcinė politika"
+
+msgid "about.focusAndScope"
+msgstr "Tematika ir aprėptis"
+
+msgid "about.submissions"
+msgstr "Paraiškos"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Prisijungti"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Registruotis"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Norint pateikti straipsnį, reikia {$login} arba {$register}."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} arba {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Teikti naują straipsnį"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "Peržiūrėti laukiančias paraiškas"
+
+msgid "about.authorGuidelines"
+msgstr "Nurodymai autoriams"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Paraiškos pateikimo kontrolinis sąrašas"
+
+msgid "about.copyrightNotice"
+msgstr "Autorių teisių sąlygos"
+
+msgid "about.privacyStatement"
+msgstr "Privatumo nuostatos"
+
+msgid "about.reviewPolicy"
+msgstr "Recenzavimas"
+
+msgid "about.publicationFrequency"
+msgstr "Leidybos periodiškumas"
+
+msgid "about.openAccessPolicy"
+msgstr "Atvirosios prieigos nuostatos"
+
+msgid "help.searchReturnResults"
+msgstr "Grįžti prie paieškos rezultatų"
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"Recenzentas {$reviewerName} atsisakė recenzuoti paraišką {$submissionId} "
+"{$round} recenzavimo etape."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"{$reviewerName} priėmė kvietimą recenzuoti paraišką {$submissionId} {$round}-"
+"ajame recenzavimo etape."
+
+msgid "notification.type.editing"
+msgstr "Redagavimo istorija"
+
+msgid "notification.type.reviewing"
+msgstr "Recenzavimo istorija"
+
+msgid "notification.type.site"
+msgstr "Žiniatinklio įvykiai"
+
+msgid "notification.type.submissions"
+msgstr "Paraiškos istorija"
+
+msgid "notification.type.public"
+msgstr "Vieši pranešimai"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Laukiama patvirtinimo."
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr "Neturite teisės peržiūrėti šios recenzijos."
+
+msgid "payment.directSales.approved"
+msgstr "Patvirtinta"
+
+msgid "payment.directSales.notAvailable"
+msgstr "Neprieinamas"
+
+msgid "payment.directSales.openAccess"
+msgstr "Atviroji prieiga"
+
+msgid "submission.pdf.download"
+msgstr "Atsisiųsti šį PDF"
+
+msgid "search.results.orderBy.article"
+msgstr "Straipsnio antraštė"
+
+msgid "search.results.orderBy.author"
+msgstr "Autorių"
+
+msgid "search.results.orderBy.date"
+msgstr "Publikavimo data"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Populiarumas (per visą laikotarpį)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Skaitomumas (paskutinio mėnesio)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Aktualumas"
+
+msgid "search.results.orderDir.asc"
+msgstr "Didėjimo tvarka"
+
+msgid "search.results.orderDir.desc"
+msgstr "Mažėjimo tvarka"

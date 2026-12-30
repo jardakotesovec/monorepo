@@ -1,0 +1,413 @@
+msgid ""
+msgstr ""
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "Zəhmət olmasa etibarlı bir dəyərləndirmə formu seçdiyinizdən əmin olun."
+
+msgid "manager.series.open"
+msgstr "Müraciət açıqdır"
+
+msgid "manager.series.submissionReview"
+msgstr "Rəyçi dəyərləndirməsindən keçməyəcək"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "Xülasə məcburi deyil"
+
+msgid "manager.settings"
+msgstr "Tənzimlər"
+
+msgid "manager.users.currentRoles"
+msgstr "Cari vəzifələr"
+
+msgid "manager.people.allUsers"
+msgstr "Bütün qeydiyyatdan keçmiş istifadəçilər"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Mövcud bir istifadəçini qeyd edin/yadda saxlayın"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"Əvvəlki istifadəçinin müəlliflik redaktorluq təyinatları və başqa "
+"özəlliklərin əlaqələndiriləcəyi bir istifadəçi seçin."
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"Bu abunəni passivləşdir. Sistemə girən abunəni rədd edəcək.\n"
+"\n"
+"Sərbəst hesabları deaktiv etmək üçün səbəb göstərərək istifadəçini "
+"passivləşdir."
+
+msgid "manager.system.archiving"
+msgstr "Arxivləşdirmə"
+
+msgid "manager.system.payments"
+msgstr "Ödənişlər"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Məzmun"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Haqqında elementi əlavə edin"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Yoxlama siyahısı elementi əlavə edin"
+
+msgid "manager.setup.addItem"
+msgstr "Element əlavə edin"
+
+msgid "manager.setup.addNavItem"
+msgstr "Element əlavə edin"
+
+msgid "manager.setup.addSponsor"
+msgstr "Sponsor təşkilat əlavə edin"
+
+msgid "manager.setup.announcements"
+msgstr "Elanlar"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "Səhifə tərtibatı təlimatı"
+
+msgid "manager.setup.details"
+msgstr "Detallar"
+
+msgid "manager.setup.discipline"
+msgstr "Elm sahələri və alt ixtisaslar"
+
+msgid "manager.setup.disciplineExamples"
+msgstr ""
+"(Məs. Tarix; Təhsil; Sosiologiya; Psixologiya; Kültür çalışmaları; Hüquq)"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "Son surət redaktə mərhələsindədir"
+
+msgid "manager.setup.editorDecision"
+msgstr "Redaktor qərarı"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Cavab verməyən email adresi"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Təslim edilməyən emaillər bu adresə bir xəta mesajı kimi göndərilər."
+
+msgid "manager.setup.emails"
+msgstr "Email identifikasiyası"
+
+msgid "manager.setup.emailSignature"
+msgstr "İmza"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Elanları aktivləşdirin"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Ana səhifədə göstərin"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"Ana səhifədə göstəriləcək elan sayı. Heç göstərmək istəmirsinizsə boş buraxa "
+"bilərsiniz."
+
+msgid "manager.setup.focusScope"
+msgstr "Fokus və əhatə dairəsi"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Çalışmalarını indeksləmək istəyən müəlliflər üçün"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Əsas əlaqə email adresi tələb olunur."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Əsas əlaqə adı tələb olunur."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Dəstək email adresi tələb olunur."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Dəstək adı tələb olunur."
+
+msgid "manager.setup.generalInformation"
+msgstr "Ümumi məlumat"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Addım 1: Detalları tənzimləmə"
+
+msgid "manager.setup.guidelines"
+msgstr "Bələdçilər"
+
+msgid "manager.setup.information"
+msgstr "Məlumat"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Müəlliflər üçün"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Kitabxanalar üçün"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Oxucular üçün"
+
+msgid "manager.setup.institution"
+msgstr "Qurum"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Səhifə başına göstəriləcək element"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "Tərtibat təlimatı"
+
+msgid "manager.setup.layoutTemplates.title"
+msgstr "Başlıq"
+
+msgid "manager.setup.lists"
+msgstr "Siyahılar"
+
+msgid "manager.setup.settings"
+msgstr "Tənzimlər"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"Giriş və təhlükəsizlik, nəşr planlaşdırma, elanlar, redaktə etmə, tərtibat "
+"və son oxuma."
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Əsas proses addımlarının idarə edilməsi"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "İdarəetmə və nəşriyyat konfiqurasiyası"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Şəkil faylı yüklənmədi."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Formatlama stili yüklənmədi."
+
+msgid "manager.setup.note"
+msgstr "Qeyd"
+
+msgid "manager.setup.numPageLinks"
+msgstr "Səhifə linkləri"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr ""
+"Göstəriləcək link sayını bir siyahıdakı sonrakı səhifələrlə məhdudlaşdırın."
+
+msgid "manager.setup.onlineIssn"
+msgstr "e-ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Politikalar"
+
+msgid "manager.setup.policies.description"
+msgstr ""
+"Fokus, rəyçi dəyərləndirməsi, bölmələr, məxfilik, təhlükəsizlik və giriş "
+"elementləri haqqında əlavə edər."
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Oxuma təlimatı"
+
+msgid "manager.setup.publisher"
+msgstr "Naşir"
+
+msgid "manager.setup.referenceLinking"
+msgstr "İstinad linkləmə"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr ""
+"İstifadəçilərin açıq giriş məzmununa baxa bilmələri üçün istifadəçi "
+"qeydiyyatı kimi daxil olmaları məcburidir."
+
+msgid "manager.setup.reviewOptions"
+msgstr "Dəyərləndirmə seçimləri"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Avtomatik xatırlatma emailləri"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"Redaktorlar hər dəfə bir rəyçi incələməsindən sonra rəyçilər üçün 1-5 bal "
+"arasında keyfiyyət ölçümünə görə dəyərləndirmə edilməlidir."
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Fayl girişini məhdudlaşdırın"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "rəyçi girişi"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Bir kliklə rəyçi Girişi"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr ""
+"rəyçilərə göndərilən dəvət emailinə təhlükəsiz bir şəkildə giriş linki əlavə "
+"edin."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "rəyçi dərəcələndirmə"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "rəyçi xatırladıcıları"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "Dəyərləndirmə politikası"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Axtarış motoru indeksləşdirmə"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"Google kimi axtarış motorlarının saytı indeskləşdirməsinə köməklik edin. "
+"Jurnalınızın <a href=\"{$sitemapUrl}\" target=\"_blank\">site haritasını</a> "
+"axtarış indekslərinə yükləyə bilərsiniz."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Bölmə və bölmə redaktorları"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Həmişə dizayn linkini göstərin və məhdud girişi qeyd edin."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Sayt girişi"
+
+msgid "manager.setup.subjectExamples"
+msgstr ""
+"(Məsələn Fotosintez; Qara Dəliklər, Dörd Rəngli Xəritə Problemi; Bayes "
+"Nəzəriyyəsi )"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Açar sözlər"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Müəlliflər üçün açar sözlər və ya mövzu başlığı təklifləri verin"
+
+msgid "manager.setup.submissions.description"
+msgstr "Müəllif bələdçiləri, müəllif hüququ və indeksləmə (qeydiyyat daxil)"
+
+msgid "manager.setup.typeExamples"
+msgstr ""
+"(Məs. Tarixi araşdırma; Yarım təcrübi; Ədəbiyyat analizi; Anket/İntervü)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Növlər (metod / yanaşma)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr ""
+"Bu sahə üçün araşdırma növləri, metodları və yanaşmaları ilə bağlı nümunələr "
+"verin"
+
+msgid "manager.setup.userRegistration"
+msgstr "İstifadəçi qeydiyyatı"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Başlıq mətni"
+
+msgid "manager.setup.publicationFormat.code"
+msgstr "Format"
+
+msgid "manager.setup.currentRoles"
+msgstr "Cari vəzifələr"
+
+msgid "manager.setup.files"
+msgstr "Fayllar"
+
+msgid "grid.genres.title.short"
+msgstr "Komponentlər"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Tarixə görə ümumi fayl baxış sayı"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Ödəniş növünün adı"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Ödəniş məbləği"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Ödəniş məbləğinin pul vahidi, məs; USD"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.displayName"
+msgstr "DOI-lər"
+
+msgid "doi.manager.settings.explainDois"
+msgstr ""
+"Zəhmət olmasa rəqəmsal Obyekt Müəyyənedici (DOI) təyin ediləcək nəşr edilmiş "
+"obyektləri seçin:"
+
+msgid "doi.manager.settings.enableSubmissionFileDoi"
+msgstr "Fayllar"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "DOI-ləri yenidən təyin edin"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Mövcud olan bütün DOI-ləri silmək istədiyinizdən əminsinizmi?"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI {$prefix} prefiksi ilə başlamalıdır."
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Təyin edin"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "Xüsusi son şəkilçi əskik olduğuna görə URN təyin edilə bilmir"
+
+msgid "doi.editor.patternNotResolved"
+msgstr ""
+"Həll edilə bilməyən bir şablon ehtiva etdiyinə görə DOI təyin edilə bilməz."
+
+msgid "doi.editor.canBeAssigned"
+msgstr ""
+"Gördüyünüz şey DOI-nin bir ön baxışıdır. DOI-ni təyin etmək üçün təsdiq "
+"qutusunu seçin və formu yadda saxlayın."
+
+msgid "doi.editor.assigned"
+msgstr "DOI {$pubObjectType} elementinə təyin edilmişdir"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr ""
+"Verilən DOI son şəkilçi nəşr edilmiş başqa bir element üçün zatən istifadə "
+"edilir. Hər element üçün unikal bir DOI sən şəkilçisi daxil edin."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "DOI təmizləyin"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Mövcud DOI-ni silmək istədiyinizdən əminsinizmi?"
+
+msgid "doi.editor.assignDoi"
+msgstr "Bu {$pubObjectType} üçün DOI {$pubId} təyin edin"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "Xüsusi son şəkilçi əskik olduğuna görə DOI təyin edilə bilmir"
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI {$pubId}, həll edilməmiş bir şablon məzmunundan təyin edilə bilməz"
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI {$doiPrefix} prefiksi ilə başlamalıdır."
+
+msgid "doi.editor.preview.publication"
+msgstr "Bu nəşrin DOI nömrəsi {$doi} olaraq tənzimlənəcəkdir"
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Bu nəşr üçün bir DOI nömrəsi təyin edilmədi."
+
+msgid "doi.editor.preview.objects"
+msgstr "Element"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Nəşr maketləri hazırdır"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Yeni versiya yaradıldı"

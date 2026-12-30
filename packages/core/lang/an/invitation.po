@@ -1,0 +1,39 @@
+msgid ""
+msgstr ""
+"Language: an\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "invitation.role.dateStart"
+msgstr "Data d'inicio"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "Data d'inicio"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "Data de finalización"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "Alzar y continar"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "Alzar y continar"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "Alzar y continar"
+
+msgid "acceptInvitation.privacyStatement.btn"
+msgstr "Declaración de privacidat"
+
+msgid "acceptInvitation.modal.button"
+msgstr "Veyer toz los ninvios"
+
+msgid "invitation.tableHeader.name"
+msgstr "Nombre"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "Tornar"
+
+msgid "acceptInvitation.privacyConsent"
+msgstr "Consentimiento de privacidat"

@@ -1,0 +1,90 @@
+msgid ""
+msgstr ""
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "Kontakt"
+
+msgid "article.abstract"
+msgstr "Abstrakt"
+
+msgid "article.authors"
+msgstr "Autori"
+
+msgid "article.details"
+msgstr "Detaily"
+
+msgid "article.metadata"
+msgstr "Metadáta"
+
+msgid "article.subject"
+msgstr "Kľúčové slová"
+
+msgid "common.payment"
+msgstr "Platba"
+
+msgid "editor.article.coverImage"
+msgstr "Titulný obrázok"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Formuláre"
+
+msgid "manager.language.submissions"
+msgstr "Príspevky"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Používatelia musia byť registrovaní, aby mohli prezerať obsah s otvoreným "
+"prístupom."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Neaktívne)"
+
+msgid "publication.publicationDate"
+msgstr "Dátum zverejnenia"
+
+msgid "reviewer.article.recommendation"
+msgstr "Odporúčanie"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Kroky recenzie"
+
+msgid "search.authorDetails"
+msgstr "Detaily autora"
+
+msgid "search.results.orderBy"
+msgstr "Radiť výsledky podľa"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Pre autora a editora"
+
+msgid "submission.copyediting"
+msgstr "Redigovanie"
+
+msgid "submission.logType.review"
+msgstr "Recenzia"
+
+#, fuzzy
+msgid "submission.submit.submissionChecklist"
+msgstr "Kontrolný zoznam pre príspevok"
+
+msgid "submissions.published"
+msgstr "Publikované"
+
+msgid "user.profile.profileImage"
+msgstr "Profilový obrázok"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Musíte súhlasiť s prehlásením o ochrane osobných údajov na tomto webe."
+
+msgid "editor.issues.pages"
+msgstr "Stránky"

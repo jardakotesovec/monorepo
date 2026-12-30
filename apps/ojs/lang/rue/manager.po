@@ -1,0 +1,100 @@
+msgid ""
+msgstr ""
+"Language: rue\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.people.allJournals"
+msgstr "Вшыткы часописы"
+
+msgid "manager.sections.editors"
+msgstr "Редакторы ділу"
+
+msgid "manager.sections.policy"
+msgstr "Принципы ділу"
+
+msgid "manager.setup.history"
+msgstr "Істория часопису"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Для авторів"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Для бібліотекарів"
+
+msgid "manager.setup.contextAbout"
+msgstr "О часописі"
+
+msgid "manager.setup.contextTitle"
+msgstr "Наголовока часопису"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Інструкциі односячы ся до авторской коректы"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Лінкуваня однесінь"
+
+msgid "manager.subscriptionPolicies.delayedOpenAccess"
+msgstr "Одставленый в часі свобідный доступ до змісту"
+
+msgid "manager.subscriptions.form.status"
+msgstr "Статус"
+
+msgid "manager.subscriptions.form.typeIdValid"
+msgstr "Выбер властивый рід субскрипциі."
+
+msgid "manager.subscriptions.form.membershipRequired"
+msgstr "Выбраны роды субскрипциі вымагают інформациі о членстві."
+
+msgid "manager.subscriptions.form.institutionName"
+msgstr "Назва інституциі"
+
+msgid "manager.subscriptions.form.institutionNameRequired"
+msgstr "Вымагана є назва інституциі."
+
+msgid "manager.subscriptions.form.institutionMailingAddress"
+msgstr "Адрес"
+
+msgid "manager.subscriptions.form.domainInstructions"
+msgstr ""
+"Кєд подано домену, зарес IP є опцийом.<br />Правильны вартости то назвы "
+"домен (нп. lib.sfu.ca)."
+
+msgid "manager.subscriptions.form.domainIPRangeRequired"
+msgstr ""
+"Выбраный тып субскрипциі вымагат поданя домены і/або обсягу адресів IP на "
+"авторизациі субскрипциі."
+
+msgid "manager.subscriptions.form.domainValid"
+msgstr "Прошу о поданя правильной домены."
+
+msgid "manager.subscriptions.form.ipRange"
+msgstr "обсяг IP"
+
+msgid "manager.subscriptions.form.ipRangeInstructions"
+msgstr ""
+"Кед подано обсяг IP, домена є опцийом.<br />Правильны вартости то адрес IP ("
+"нп. 142.58.103.1), обсяг IP (нп. 142.58.103.1 -142.58.103.4), обсяг IP разом "
+"з '*' (нп. 142.58.*.*) як тіж обсяг IP з CIDR (нп. 142.58.100.0/24)."
+
+msgid "manager.subscriptions.form.ipRangeValid"
+msgstr "Введ правильный обсяг IP."
+
+msgid "manager.subscriptions.subscriptionType"
+msgstr "Вид субскрипциі"
+
+msgid "manager.subscriptionTypes.form.format"
+msgstr "Формат"
+
+msgid "plugins.importexport.common.export.articles"
+msgstr "Статі"
+
+msgid "plugins.importexport.common.action.register"
+msgstr "Зареґіструй"
+
+msgid "mailable.subscriptionPurchaseIndividual.name"
+msgstr "Куп індивідуальну субскрипцию"
+
+msgid "mailable.subscriptionPurchaseInstitutional.name"
+msgstr "Куп інституцийональну субскрипцию"

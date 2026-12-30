@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: gd\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "grid.settings"
+msgstr "Roghainnean"
+
+msgid "grid.action.delete"
+msgstr "Sguab às"
+
+msgid "grid.action.moreInformation"
+msgstr "Barrachd fiosrachaidh"
+
+msgid "grid.action.addAuthor"
+msgstr "Cuir ùghdar ris"
+
+msgid "grid.action.deleteAuthor"
+msgstr "Sguab an t-ùghdar às"
+
+msgid "grid.action.saveOrdering"
+msgstr "An t-òrdugh sàbhalaidh"
+
+msgid "grid.action.settings"
+msgstr "Roghainnean"
+
+msgid "grid.action.search"
+msgstr "Lorg"
+
+msgid "grid.libraryFiles.column.files"
+msgstr "Faidhlichean"
+
+msgid "grid.submissionChecklist.title"
+msgstr "Liosta-chromagan an tagraidh"
+
+msgid "contributor.listPanel.preview.format"
+msgstr "Fòrmat"
+
+msgid "grid.publication.itemSubmissionId"
+msgstr "ID an tagraidh"
+
+msgid "grid.action.view"
+msgstr "Sealladh"
+
+msgid "author.users.contributor.name"
+msgstr "Ainm"
+
+msgid "author.users.contributor.role"
+msgstr "Dreuchd"

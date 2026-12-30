@@ -1,0 +1,327 @@
+# Emma U <emmaupkp@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"MIME-Version: 1.0\n"
+"X-Generator: Weblate\n"
+
+msgid "manager.announcements"
+msgstr "Avisos"
+
+msgid "manager.announcements.createTitle"
+msgstr "Crear"
+
+msgid "manager.announcements.datePublish"
+msgstr "Publicau"
+
+msgid "manager.announcements.editTitle"
+msgstr "Editar"
+
+msgid "manager.announcements.form.saveAndCreateAnother"
+msgstr "Alzar y crear nuevo"
+
+msgid "manager.announcements.form.title"
+msgstr "Títol"
+
+msgid "manager.announcements.form.typeId"
+msgstr "Tipo"
+
+msgid "manager.announcements.title"
+msgstr "Títol"
+
+msgid "manager.announcements.type"
+msgstr "Tipo"
+
+msgid "manager.announcementTypes.createTitle"
+msgstr "Crear"
+
+msgid "manager.announcementTypes.editTitle"
+msgstr "Editar"
+
+msgid "manager.announcementTypes.form.saveAndCreateAnother"
+msgstr "Alzar y crear nuevo"
+
+msgid "manager.announcementTypes.form.typeName"
+msgstr "Nombre"
+
+msgid "manager.dois.actions.assign.label"
+msgstr "Asignar DOI"
+
+msgid "manager.dois.registration.viewError"
+msgstr "Veyer la error"
+
+msgid "manager.institutions.form.ipRanges"
+msgstr "Rangos d'IP"
+
+msgid "manager.publication.submissionStage"
+msgstr "Ninvio"
+
+msgid "manager.publication.reviewStage"
+msgstr "Revisión"
+
+msgid "manager.emails.emailTemplates"
+msgstr "Plantillas de correu electronico"
+
+msgid "manager.files.uploadFile"
+msgstr "Cargar fichero"
+
+msgid "manager.groups.membership"
+msgstr "Afiliación"
+
+msgid "manager.groups.title"
+msgstr "Títol"
+
+msgid "manager.language.submissionMetadata"
+msgstr "Metadatos"
+
+msgid "manager.people.editProfile"
+msgstr "Editar perfil"
+
+msgid "manager.people.mergeUser"
+msgstr "Fusionar usuario/a"
+
+msgid "manager.people.mergeUsers.confirm"
+msgstr ""
+"Ye seguro/a que deseya fusionar la cuenta/s triada {$oldAccountCount} con a "
+"cuenta con o nombre d'usuario/a \"{$newUsername}\"? Las cuentas triadas "
+"{$oldAccountCount} deixarán de existir. Esta acción no ye reversible."
+
+msgid "manager.people.mergeUsers"
+msgstr "Fusionar usuarios/as"
+
+msgid "manager.people.noneEnrolled"
+msgstr "Usuarios/as no rechistraus."
+
+msgid "manager.people.remove"
+msgstr "Eliminar"
+
+msgid "manager.people.saveAndCreateAnotherUser"
+msgstr "Alzar y crear nuevo"
+
+msgid "manager.readingTools"
+msgstr "Ferramientas de lectura"
+
+msgid "manager.setup.statistics"
+msgstr "Estatisticas"
+
+msgid "manager.statistics.counterR5Report.settings.startDate"
+msgstr "Data d'inicio"
+
+msgid "manager.statistics.counterR5Report.settings.endDate"
+msgstr "Data de finalización"
+
+msgid "manager.statistics.counterR5Report.settings.itemId"
+msgstr "Id. d'o ninvio"
+
+msgid "manager.payment.item"
+msgstr "Elemento"
+
+msgid "manager.importExport.status.done"
+msgstr "Completau"
+
+msgid "manager.importExport.messages"
+msgstr "Mensaches"
+
+msgid "manager.importExport.errors"
+msgstr "Errors"
+
+msgid "manager.statistics.reports.counter.institution"
+msgstr "Lectors/as"
+
+msgid "manager.setup.doiPrefix"
+msgstr "Prefixo DOI"
+
+msgid "manager.setup.publisherLocation"
+msgstr "Ubicación d'o editor"
+
+msgid "manager.setup.copyrightNotice"
+msgstr "Aviso de dreitos d'autor/a"
+
+msgid "manager.setup.authorGuidelines"
+msgstr "Directrices pa autors/as"
+
+msgid "manager.setup.noTemporaryFile"
+msgstr ""
+"Lo fichero que ha cargau no se podió trobar. Intente cargar-lo de nuevo."
+
+msgid "manager.setup.notifyUsers.send"
+msgstr "Ninviar correu electronico"
+
+msgid "manager.setup.openAccessPolicy"
+msgstr "Politica d'acceso ubierto"
+
+msgid "manager.setup.principalContact"
+msgstr "Contacto principal"
+
+msgid "manager.setup.privacyStatement"
+msgstr "Declaración de privacidat"
+
+msgid "manager.setup.reviewOptions.reminders.min.label"
+msgstr "Garra"
+
+msgid "manager.setup.submissionPreparationChecklist"
+msgstr "Lista de verificación d'o ninvio"
+
+msgid "manager.plugins.pluginGallery.status"
+msgstr "Estau"
+
+msgid "manager.plugins.settings"
+msgstr "Achustes"
+
+msgid "manager.paymentMethod.method"
+msgstr "Forma de pago"
+
+msgid "manager.paymentMethod.currency"
+msgstr "Moneda"
+
+msgid "settings.libraryFiles.category.permissions"
+msgstr "Permisos"
+
+msgid "settings.libraryFiles.category.other"
+msgstr "Unatro"
+
+msgid "manager.setup.genres.label"
+msgstr "Tipo de fichero"
+
+msgid "manager.reviewForms.completed"
+msgstr "Completau"
+
+msgid "manager.reviewForms.edit"
+msgstr "Formulario de revisión"
+
+msgid "manager.reviewForms.inReview"
+msgstr "En revisión"
+
+msgid "manager.reviewForms.title"
+msgstr "Títol"
+
+msgid "manager.reviewFormElements.description"
+msgstr "Descripción"
+
+msgid "manager.setup.metadata.coverage"
+msgstr "Cobertura"
+
+msgid "manager.setup.permissions"
+msgstr "Permisos"
+
+msgid "doi.manager.settings.doiPrefix"
+msgstr "Prefixo DOI"
+
+msgid "doi.manager.settings.registrationAgency"
+msgstr "Achencia de rechistro"
+
+msgid "doi.manager.settings.registrationAgency.description"
+msgstr "Tríe l'achencia de rechistro que le fería goyo utilizar cuan se depositen los DOI."
+
+msgid "doi.manager.settings.registrationAgency.none"
+msgstr "Garra"
+
+msgid "grid.category.path"
+msgstr "Rota"
+
+msgid "manager.distribution.access"
+msgstr "Acceso"
+
+msgid "manager.setup.enableOai"
+msgstr "Habilitar OAI"
+
+msgid "manager.setup.enableOai.description"
+msgstr "Proporcione metadatos pa servicios d'indexación de tercers a traviés de la <a href=\"https://www.openarchives.org/\">iniciativa de archius ubiertos</a>."
+
+msgid "manager.setup.reviewOptions.numWeeksPerReview"
+msgstr "Lo plazo habitual establiu pa las revisions ye de"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.description"
+msgstr "Se puede ninviar un vinclo seguro a los revisors/as en o correu electronico d'invitación, que les ferá iniciar sesión automaticament cuan faigan clic en o vinclo."
+
+msgid "plugins.importexport.common.missingRequirements"
+msgstr "No se cumplen los requisitos d'o modulo"
+
+msgid "manager.payment.noPayments"
+msgstr "Sin pagos"
+
+msgid "manager.payment.amount"
+msgstr "Importe"
+
+msgid "manager.payment.details"
+msgstr "Detalles"
+
+msgid "manager.payment.paymentId"
+msgstr "Iz. d'o pago"
+
+msgid "manager.payment.paymentMethod"
+msgstr "Forma de pago"
+
+msgid "manager.payment.paymentType"
+msgstr "Tipo de pago"
+
+msgid "plugins.importexport.common.settings.form.password"
+msgstr "Clau"
+
+msgid "manager.navigationMenus.form.title"
+msgstr "Títol"
+
+msgid "manager.navigationMenus.form.path"
+msgstr "Rota"
+
+msgid "manager.navigationMenus.form.content"
+msgstr "Conteniu"
+
+msgid "manager.navigationMenu.assigned"
+msgstr "Asignau"
+
+msgid "manager.navigationMenus.remoteUrl"
+msgstr "URL remota"
+
+msgid "grid.category.name"
+msgstr "Nombre"
+
+msgid "grid.category.description"
+msgstr "Descripción"
+
+msgid "stats.downloads"
+msgstr "Descargas"
+
+msgid "stats.file.type.suppFile"
+msgstr "Fichero complementario"
+
+msgid "stats.submissionsActive"
+msgstr "Ninvios activos"
+
+msgid "mailable.decision.accept.notifyAuthor.name"
+msgstr "Ninvio acceptau"
+
+msgid "mailable.decision.decline.notifyAuthor.name"
+msgstr "Ninvio refusau"
+
+msgid "mailable.decision.requestRevisions.notifyAuthor.name"
+msgstr "Revisions solicitadas"
+
+msgid "mailable.decision.sendToProduction.notifyAuthor.name"
+msgstr "Ninviau a producción"
+
+msgid "mailable.reviewRemind.name"
+msgstr "Recordatorio de revisión"
+
+msgid "manager.newSubmission"
+msgstr "Nuevo ninvio"
+
+msgid "mailable.editorAssignedManual.name"
+msgstr "Asignar Editor"
+
+msgid "manager.userComment.comment"
+msgstr "Comentario"
+
+msgid "manager.userComment.comments"
+msgstr "Comentarios"
+
+msgid "manager.userComment.approved"
+msgstr "Aceptau"
+
+msgid "manager.reviewerRecommendations.type.approved"
+msgstr "Aceptau"
+
+msgid "manager.reviewerRecommendations.type.revisionsRequested"
+msgstr "Revisions solicitadas"

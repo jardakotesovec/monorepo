@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Pealkiri on kohustuslik."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Tee on kohustuslik."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"Tee võib sisaldada ainult tähti, numbreid ja märke _ ja -. See peab algama "
+"ja lõppema tähe või numbriga."

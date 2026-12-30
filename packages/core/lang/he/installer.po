@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "installer.locale.maybeIncomplete"
+msgstr "אזורים מסומנים עשויים להיות לא שלמים."
+
+msgid "installer.timezone"
+msgstr "אזור זמן"

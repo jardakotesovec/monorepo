@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.subscription.displayName"
+msgstr "Secció Subscripció"
+
+msgid "plugins.block.subscription.blockTitle"
+msgstr "Subscripció"
+
+msgid "plugins.block.subscription.providedBy"
+msgstr "Accés proporcionat per {$institutionName}"
+
+msgid "plugins.block.subscription.comingFromIP"
+msgstr "De {$ip}"
+
+msgid "plugins.block.subscription.loginToVerifySubscription"
+msgstr ""
+"Inicieu la sessió per accedir als recursos exclusius per a subscriptors/es."
+
+msgid "plugins.block.subscription.subscriptionRequired"
+msgstr "Es necessita una subscripció per accedir a alguns recursos."
+
+msgid "plugins.block.subscription.subscriptionRequired.learnMore"
+msgstr "Saber-ne més"

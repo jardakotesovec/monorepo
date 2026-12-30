@@ -1,0 +1,24 @@
+msgid ""
+msgstr ""
+"Language: gd\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "userInvitation.roleTable.role"
+msgstr "Dreuchd"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "Sàbhail agus lean air adhart"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "Sàbhail agus lean air adhart"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "Sàbhail agus lean air adhart"
+
+msgid "acceptInvitation.privacyStatement.btn"
+msgstr "An aithris prìobhaideachd"
+
+msgid "invitation.tableHeader.name"
+msgstr "Ainm"

@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Este módulo habilita la asignación de nombres de recurso uniforme (URN) a monografías, capítulos, formatos de publicación y archivos en OMP."
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Monografías"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Capítulos"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Formatos de publicación"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Archivos"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Utilice el patrón introducido a continuación para generar sufijos URN. Use %p para iniciales editoriales, %m para el identificador de la monografía, %c para el identificador del capítulo, %f para el identificador del formato de publicación, %s para el archivo y %x para \"identificador personalizado\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "para monografías"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.chapters"
+msgstr "para capítulos"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "para formatos de publicación"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.files"
+msgstr "para archivos"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Introduzca el patrón de sufijo URN para monografías."
+
+msgid "plugins.pubIds.urn.manager.settings.urnChapterSuffixPatternRequired"
+msgstr "Introduzca el patrón de sufijo URN para capítulos."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Introduzca el patrón de sufijo URN para formatos de publicación."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSubmissionFileSuffixPatternRequired"
+msgstr "Introduzca el patrón de sufijo URN para archivos."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%p.%m para monografías<br />%p.%m.c%c para capítuloss<br />%p.%m.%f para formatos de publicación<br />%p.%m.%s para archivos."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "No puede generar un URN porque faltan datos en una o más partes del patrón URN. Puede que sea necesario asignar la publicación a un número, establecer un identificador editorial o introducir el número de páginas."

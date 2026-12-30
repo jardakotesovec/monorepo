@@ -1,0 +1,13 @@
+{
+    "name": "urn",
+    "apps": ["ojs", "omp"],
+    "title": "plugins.pubIds.urn.displayName",
+    "description": "plugins.pubIds.urn.description",
+    "version": "2.0.0",
+    "namespace": "Urn\\",
+    "provider": {"ojs": "Ojs\\UrnPlugin", "omp": "Omp\\UrnPlugin"},
+    "settingsName": "urnpubidplugin",
+    "scripts": [
+        "dist/editorial.js"
+    ]
+}

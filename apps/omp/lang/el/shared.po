@@ -1,0 +1,107 @@
+msgid ""
+msgstr ""
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Περίληψη"
+
+msgid "article.authors"
+msgstr "Συγγραφείς"
+
+msgid "article.details"
+msgstr "Λεπτομέρειες"
+
+msgid "article.metadata"
+msgstr "Μεταδεδομένα"
+
+msgid "article.subject"
+msgstr "Λέξεις-κλειδιά"
+
+msgid "common.payment"
+msgstr "Πληρωμή"
+
+msgid "editor.article.coverImage"
+msgstr "Εικόνα εξωφύλλου"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Φόρμες"
+
+msgid "manager.language.submissions"
+msgstr "Υποβολές"
+
+msgid "manager.language.ui"
+msgstr "Διεπαφή Χρήστη"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Για την προβολή των περιεχομένων του περιοδικού, απαιτείται εγγραφή και "
+"σύνδεση των Χρηστών στον ιστότοπο."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (ανενεργό)"
+
+msgid "publication.publicationSettings"
+msgstr "Κατάλογος"
+
+msgid "reviewer.article.recommendation"
+msgstr "Εισήγηση"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Βήματα αξιολόγησης"
+
+msgid "search.allJournals"
+msgstr "Όλες οι εκδόσεις"
+
+msgid "search.authorDetails"
+msgstr "Στοιχεία Συγγραφέα"
+
+msgid "search.results.orderBy"
+msgstr "Διάταξη αποτελεσμάτων ανά:"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Για Συγγραφείς και Επιμελητές"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Μόνο για Επιμελητές"
+
+msgid "submission.copyediting"
+msgstr "Επιμέλεια"
+
+msgid "submission.logType.review"
+msgstr "Αξιολόγηση"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Λίστα ελέγχου υποβολής"
+
+msgid "submissions.published"
+msgstr "Δημοσιευμένα"
+
+msgid "user.profile.profileImage"
+msgstr "Εικόνα προφίλ"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Πρέπει να συναινέσετε στη δήλωση απορρήτου αυτού του ιστότοπου."
+
+msgid "editor.issues.pages"
+msgstr "Σελίδες"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Αυτός ο σύνδεσμος θα εμφανίζεται μόνο εάν έχετε συμπληρώσει τα στοιχεία επικοινωνίας στην περιοχή Ρυθμίσεις > Επικοινωνία."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Οι φόρμες αξιολόγησης που δημιουργήθηκαν εδώ, θα εμφανιστούν στους "
+"αξιολογητές για να συμπληρωθούν, αντί για τις εξ΄ορισμού φόρμες που "
+"συνίστανται από δύο ανοικτά πλαίσια κειμένου, το πρώτο \"για τον συγγραφέα "
+"και τον επιμελητή\" και το δεύτερο \"για τον επιμελητή\". Οι φόρμες "
+"αξιολόγησης μπορούν να χρησιμοποιηθούν σε μια συγκεκριμένη ενότητα της "
+"έκδοσης, και οι επιμελητές θα έχουν τη δυνατότητα να επιλέξουν ποια φόρμα θα "
+"χρησιμοποιήσουν για την αξιολόγηση. Σε κάθε περίπτωση, οι επιμελητές θα "
+"έχουν την επιλογή να συμπεριλάβουν τις αξιολογήσεις στην επικοινωνία τους με "
+"τους συγγραφείς."

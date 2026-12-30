@@ -1,0 +1,387 @@
+# Simon Mathdoc <karacaca38@outlook.fr>, 2021.
+# Stefan Schneider <mail@stefan-schneider.at>, 2023.
+# Germán Huélamo Bautista <germanhuelamo@gmail.com>, 2024.
+# Pierre Couchet <pierre.couchet@gmail.com>, 2024.
+# Jean-Blaise Claivaz <jean-blaise.claivaz@unige.ch>, 2024, 2025, 2026.
+# Stéphanie Louison <stephanie.louison@u-bordeaux-montaigne.fr>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:24+00:00\n"
+"PO-Revision-Date: 2026-10-02 15:20+0000\n"
+"Last-Translator: Jean-Blaise Claivaz <jean-blaise.claivaz@unige.ch>\n"
+"Language-Team: French <http://translate.pkp.sfu.ca/projects/ojs/locale/fr/>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Paiement manuel des frais"
+
+msgid "payment.manual.instructions"
+msgstr "Instructions pour le paiement manuel"
+
+#~ msgid "admin.settings.oaiRegistrationDescription"
+#~ msgstr ""
+#~ "Pour indexer le contenu de toutes les revues hébergées sur ce site selon "
+#~ "un système distribué de bases de données de recherche, <a href=\"http://"
+#~ "pkp.sfu.ca/harvester/add.php\" target=\"_blank\">inscrire</a> l'adresse "
+#~ "URL de votre site dans le <a href=\"http://pkp.sfu.ca/harvester/\" target="
+#~ "\"_blank\">collecteur</a> de métadonnées du Public Knowledge Project. Cet "
+#~ "outil récolte les métadonnées de chaque article indexé de la revue, "
+#~ "permettant ainsi une recherche précise et globale parmi les sites de "
+#~ "recherche qui adhèrent au protocole de collecte de métadonnées du <a href="
+#~ "\"http://www.openarchives.org/OAI/openarchivesprotocol.htm#Introduction\" "
+#~ "target=\"_blank\">Open Archives Initiative</a>.\n"
+#~ "<br /><br />\n"
+#~ "<a href=\"http://pkp.sfu.ca/harvester/add.php\" target=\"_blank\">Cliquer "
+#~ "ici</a> et saisir <span class=\"highlight\">{$siteUrl}</span> sous "
+#~ "<b>Site URL</b>, et <span class=\"highlight\">{$oaiUrl}</span> sous "
+#~ "<b>Base URL for OAI Archive</b>.\n"
+#~ "<br /><br />\n"
+#~ "À noter que l'interface OAI peut être désactivée pour ce site en "
+#~ "modifiant la configuration OJS. Les futures versions d'OJS permettront "
+#~ "d'activer ou de désactiver l'interface OAI pour chacune des revues du "
+#~ "site."
+
+#~ msgid "plugins.block.information.link"
+#~ msgstr "Information"
+
+#~ msgid "manager.setup.lockssDescription"
+#~ msgstr ""
+#~ "Open Journal Systems prend en charge le système <a href=\"http://lockss."
+#~ "org/\" target=\"_blank\">LOCKSS</a> (Lots of Copies Keep Stuff Safe) afin "
+#~ "d'assurer l'archivage sécuritaire et permanent pour la revue. LOCKSS est "
+#~ "un logiciel libre développé à la bibliothèque de l'Université Stanford "
+#~ "qui permet aux bibliothécaires de préserver des revues numériques "
+#~ "sélectionnées en interrogant régulièrement les sites Web des revues "
+#~ "inscrites pour du contenu récemment publié et en l'archivant. Chaque "
+#~ "archive est continuellement validée  par rapport aux caches des autres "
+#~ "bibliothèques, et si son contenu est corrompu ou perdu, les autres caches "
+#~ "de la revue sont utilisés pour le restaurer.\n"
+#~ "\t<br /><br />\n"
+#~ "\tLa configuration de la prise en charge de LOCKSS pour Open Journal "
+#~ "Systems n'a pas à être effectuée avant que le processus de publication "
+#~ "soit bien enclenché, en quel cas, suivre ces deux étapes :"
+
+#~ msgid "manager.setup.registerJournalForIndexingDescription"
+#~ msgstr ""
+#~ "Pour que le contenu de cette revue soit indexé dans un système distribué "
+#~ "de bases de données de recherche, veuillez lire <a href=\"http://www.oclc."
+#~ "org/oaister/contribute.en.html\" target=\"_blank\">les étapes pour "
+#~ "devenir un fournisseur de données</a> et inscrire votre revue avec le <a "
+#~ "href=\"http://www.openarchives.org/data/registerasprovider.html\" target="
+#~ "\"_blank\">registre Open Archives</a> officiel. Pour vous inscrire, vous "
+#~ "aurez besoin de l'URL de base de votre dépôt : <span class=\"highlight"
+#~ "\">{$oaiUrl}</span>.\n"
+#~ "Par la suite, vous pouvez inscrire votre revue au <a href=\"http://gita."
+#~ "grainger.uiuc.edu/registry/\" target=\"_blank\">registre UIUC OAI</"
+#~ "a> et <a href=\"http://www.oclc.org/oaister\" target=\"_blank\">OAIster</"
+#~ "a>.\n"
+#~ "<br /><br />\n"
+#~ "Prendre note que si votre administrateur de site a déjà inscrit ce site "
+#~ "auprès de ces services, votre revue sera indexée automatiquement et vous "
+#~ "n'avez pas besoin d'inscrire votre revue."
+
+#~ msgid "editor.article.selectReviewerNotes"
+#~ msgstr ""
+#~ "Nom des liens vers le profil de l'évaluateur.<br />\n"
+#~ "Notation est sur 5 (Excellent).<br />\n"
+#~ "Semaines réfèrent au temps moyen nécessaire pour compléter une évaluation."
+#~ "<br />\n"
+#~ "Dernière est la date de la plus récente évaluation acceptée.<br />\n"
+#~ "Active indique combien d'évaluations sont présentement considérées ou en "
+#~ "cours."
+
+#~ msgid "copyeditor.article.uploadedFile"
+#~ msgstr "Fichier déposé"
+
+#~ msgid "user.register.loginToRegister"
+#~ msgstr ""
+#~ "Saisir vos nom d'utilisateur et mot de passe actuels pour vous inscrire à "
+#~ "cette revue"
+
+#~ msgid "about.onlineSubmissions"
+#~ msgstr "Soumissions en ligne"
+
+#~ msgid "log.review.reviewCancelled"
+#~ msgstr ""
+#~ "Le cycle {$round} d'évaluation par {$reviewerName} pour la soumission "
+#~ "{$submissionId} a été annulé."
+
+#~ msgid "plugins.categories.citationFormats.description"
+#~ msgstr ""
+#~ "Les modules de format de citation fournissent aux utilisateurs différents "
+#~ "formats par lesquels ils peuvent accéder aux citations d'articles."
+
+#~ msgid "payment.fastTrack.payFastTrack"
+#~ msgstr "Payer pour le mode accéléré"
+
+#~ msgid "payment.fastTrack.inFastTrack"
+#~ msgstr "en mode accéléré"
+
+#~ msgid "reviewer.article.reviewFormResponse.form.responseRequired"
+#~ msgstr "Veuillez remplir les champs obligatoires."
+
+#~ msgid "manager.setup.subjectClassificationDescription"
+#~ msgstr ""
+#~ "La revue utilisera un système de classification sujet disponible sur le "
+#~ "Web.<br />\n"
+#~ "Titre du système de classification"
+
+#~ msgid "rt.admin.validateUrls.description"
+#~ msgstr ""
+#~ "Des URLs de sites de recherche possiblement invalides sont affichés ci-"
+#~ "dessous.<br />\n"
+#~ "Vous devriez vérifier manuellement tous les URLs indentifiés comme "
+#~ "invalides, car ce test n'est pas fiable à 100%.<br />\n"
+#~ "La validation peut échouer sur les URL de recherche qui nécessitent des "
+#~ "formulaires de données enregistrés."
+
+#~ msgid "notification.mailListDescription"
+#~ msgstr ""
+#~ "Saisir votre adresse de courriel pour être avisé immédiatement de tout "
+#~ "nouveau contenu important ajouté à la revue."
+
+#~ msgid "notification.notificationsPublicDescription"
+#~ msgstr ""
+#~ "Cette page montre les mises à jour importantes associées avec cette revue "
+#~ "tel que les nouvelles parutions et les annonces. Vous pouvez vous abonner "
+#~ "à ces avis par l'intermédiaire des flux RSS (en cliquant sur les images à "
+#~ "droite), ou <a href=\"{$emailUrl}\">par courriel.</a>"
+
+#~ msgid "notification.type.articleSubmitted"
+#~ msgstr "Un nouvel article, \"{$title}\", a été soumis."
+
+#~ msgid "gifts.buyer"
+#~ msgstr "De"
+
+#~ msgid "gifts.buyerDescription"
+#~ msgstr "De qui est ce cadeau?"
+
+#~ msgid "gifts.recipient"
+#~ msgstr "À"
+
+#~ msgid "gifts.recipientDescription"
+#~ msgstr "À qui est destiné ce cadeau?"
+
+#~ msgid "gifts.thankYou"
+#~ msgstr "Merci"
+
+#~ msgid "gifts.thankYouMessage"
+#~ msgstr ""
+#~ "La procédure d'achat cadeau est complétée. Vous recevrez une copie du "
+#~ "courriel d'accompagnement envoyé au bénéficiaire après traitement de "
+#~ "votre règlement."
+
+#~ msgid "gifts.purchaseGiftIndividualSubscription"
+#~ msgstr "Abonnement en cadeau"
+
+#~ msgid "gifts.subscriptionFormIntroduction"
+#~ msgstr ""
+#~ "Veuillez remplir le formulaire ci-dessous et fournir les coordonnées "
+#~ "demandées. Le bénéficiaire recevra votre carte-cadeau par courriel et "
+#~ "sera avisé de l'abonnement offert."
+
+#~ msgid "gifts.details"
+#~ msgstr "Description du cadeau"
+
+#~ msgid "gifts.detailsDescription"
+#~ msgstr ""
+#~ "Veuillez sélectionner le cadeau ci-dessous et fournir un message "
+#~ "personnalisé qui sera envoyé par courriel au bénéficiaire (vous recevrez "
+#~ "une copie de ce courriel)."
+
+#~ msgid "gifts.gift"
+#~ msgstr "Cadeau"
+
+#~ msgid "gifts.noteTitle"
+#~ msgstr "Titre"
+
+#~ msgid "gifts.note"
+#~ msgstr "Carte-cadeau"
+
+#~ msgid "gifts.noteTitleRequired"
+#~ msgstr "Veuillez donner un titre à votre message personnalisé."
+
+#~ msgid "gifts.noteRequired"
+#~ msgstr "Veuillez rédiger un message personnalisé."
+
+#~ msgid "gifts.localeRequired"
+#~ msgstr "Veuillez sélectionner la langue de votre message personnalisé."
+
+#~ msgid "gifts.myGifts"
+#~ msgstr "Mes cadeaux"
+
+#~ msgid "gifts.manageMyGifts"
+#~ msgstr "Gérer mes cadeaux"
+
+#~ msgid "gifts.redeemGift"
+#~ msgstr "Valider un cadeau"
+
+#~ msgid "gifts.status.notRedeemed"
+#~ msgstr "Disponible"
+
+#~ msgid "gifts.status.redeemed"
+#~ msgstr "Validé"
+
+#~ msgid "gifts.status.redeemGift"
+#~ msgstr "Cadeau validé"
+
+#~ msgid "gifts.subscriptions"
+#~ msgstr "Abonnements"
+
+#~ msgid "gifts.subscriptionsDescription"
+#~ msgstr ""
+#~ "La validation ici d'un abonnement en cadeau rendra caduque votre "
+#~ "abonnement actuel (si vous en avez un). L'abonnement sera valide du jour "
+#~ "de la validation au terme de la durée stipulée selon le type d'abonnement "
+#~ "offert."
+
+#~ msgid "gifts.purchaseGiftSubscription"
+#~ msgstr "Offrir un abonnement en cadeau"
+
+#~ msgid "gifts.giftSubscriptionsAvailable"
+#~ msgstr ""
+#~ "Il est aussi possible d'offrir un abonnement en cadeau, que le "
+#~ "bénéficiaire sera libre de valider en tout temps. Voilà un excellent "
+#~ "moyen de soutenir cette revue!"
+
+#~ msgid "gifts.noSubscriptions"
+#~ msgstr "Pas d'abonnement en cadeau"
+
+#~ msgid "gifts.giftRedeemed"
+#~ msgstr "Le cadeau a été validé avec succès."
+
+#~ msgid "gifts.noGiftToRedeem"
+#~ msgstr "Ce cadeau ne peut être validé"
+
+#~ msgid "gifts.giftAlreadyRedeemed"
+#~ msgstr "Ce cadeau a déjà été validé."
+
+#~ msgid "gifts.giftNotValid"
+#~ msgstr "Ce cadeau n'est pas valide et ne peut être validé."
+
+#~ msgid "gifts.subscriptionTypeNotValid"
+#~ msgstr ""
+#~ "La formule cadeau sélectionnée ne permet pas ce type d'abonnement. "
+#~ "Veuillez contacter le responsable des abonnements."
+
+#~ msgid "gifts.subscriptionNonExpiring"
+#~ msgstr ""
+#~ "Le cadeau n'a pu être validé en raison de votre abonnement illimité à "
+#~ "cette revue."
+
+#~ msgid "payment.type.gift"
+#~ msgstr "Cadeau"
+
+#~ msgid "payment.type.gift.subscription"
+#~ msgstr "Abonnement"
+
+#~ msgid "user.role.guestEditor"
+#~ msgstr "Rédacteur invité"
+
+#~ msgid "user.role.guestEditors"
+#~ msgstr "Rédacteurs invités"
+
+#~ msgid "manager.setup.clockssDescription"
+#~ msgstr ""
+#~ "Open Journal Systems prend également en charge le système <a href="
+#~ "\"http://clockss.org/\" target=\"_blank\"> CLOCKSS </a> (Controlled Lots "
+#~ "of Copies Keep Stuff Safe) pour assurer un archivage sécurisé et "
+#~ "permanent pour le journal. CLOCKSS est basé sur le logiciel open source "
+#~ "LOCKSS, développé à la bibliothèque de l'Université de Stanford, qui "
+#~ "permet aux bibliothèques de préserver des revues Web en sondant "
+#~ "régulièrement les sites Web de revues enregistrées pour les contenus "
+#~ "nouvellement publiés, pour ensuite les archiver. Chaque archive est "
+#~ "continuellement validée par rapport à d'autres caches et si le contenu "
+#~ "est corrompu ou perdu, les autres caches ou le journal sont utilisés pour "
+#~ "la restaurer.\n"
+#~ "<br /> <br />\n"
+#~ "L'installation de CLOCKSS pour Open Journal Systems n'a pas besoin "
+#~ "d'avoir lieu avant que la publication soit en cours."
+
+#~ msgid "manager.setup.citations.enable"
+#~ msgstr ""
+#~ "Activer l'Assistant au balisage de référence (Citation Markup Assistant)"
+
+#~ msgid "manager.setup.porticoDescription"
+#~ msgstr ""
+#~ "Portico est un service sans but lucratif voué à la préservation des "
+#~ "publications numériques, y compris les revues électroniques, les livres "
+#~ "électroniques et les collections historiques numérisées. Si votre revue a "
+#~ "signé un contrat avec Portico, activez-le ici :"
+
+#~ msgid "category.category"
+#~ msgstr "Catégories"
+
+msgid "reader.purchasePrice"
+msgstr "({$price} {$currency})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Responsable des abonnements"
+
+msgid "payment.paid"
+msgstr "Payé"
+
+msgid "payment.unpaid"
+msgstr "Non payé"
+
+msgid "payment.waived"
+msgstr "Abandonné"
+
+msgid "payment.waive"
+msgstr "Déroger"
+
+msgid "payment.type.publication"
+msgstr "Frais de publication"
+
+msgid "payment.requestPublicationFee"
+msgstr "Prix de publication ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Merci de remplir les champs requis."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Une nouvelle annonce a été créée."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Directives pour les conflits d'intérêts"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Événement de soumission"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Accepter la soumission"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Révisions mineures requises"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Révisions majeures requises"
+
+#, fuzzy
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Soumission à proposer ailleurs"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Refuser la soumission"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Voir les commentaires"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"La recommandation pour le cycle {$round} d'évaluation de la soumission "
+"{$submissionId} a été établie par la rédaction, {$editorName}, au nom de l'é"
+"valuateur/ice {$reviewerName}."
+
+msgid "payment.payNow"
+msgstr "Payer maintenant"
+
+msgid "payment.paymentReceived"
+msgstr "Paiement reçu"

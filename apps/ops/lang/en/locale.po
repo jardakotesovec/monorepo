@@ -1,0 +1,2261 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "about.aboutContext"
+msgstr "About the Server"
+
+msgid "about.aboutSoftware"
+msgstr "About Open Preprint Systems"
+
+msgid "about.aboutThisPublishingSystem"
+msgstr "More information about this system, Platform and Workflow by OPS/PKP."
+
+msgid "about.aboutThisPublishingSystem.altText"
+msgstr "OPS Screening and Posting Process"
+
+msgid "about.authorGuidelines"
+msgstr "Author Guidelines"
+
+msgid "about.contact"
+msgstr "Contact"
+
+msgid "about.copyrightNotice"
+msgstr "Copyright Notice"
+
+msgid "about.editorialPolicies"
+msgstr "Editorial Policies"
+
+msgid "about.focusAndScope"
+msgstr "Focus and Scope"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Login"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Make a new submission"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Register"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} or {$register} to make a submission."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} or {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Make a new submission to the <a href=\"{$url}\">{$name}</a> section."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "view your pending submissions"
+
+msgid "about.openAccessPolicy"
+msgstr "Open Access Policy"
+
+msgid "about.privacyStatement"
+msgstr "Privacy Statement"
+
+msgid "about.publicationFrequency"
+msgstr "Publication Frequency"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Submission Preparation Checklist"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "As part of the submission process, authors are required to check off their submission's compliance with all of the following items, and submissions may be returned to authors that do not adhere to these guidelines."
+
+msgid "about.submissions"
+msgstr "Submissions"
+
+msgid "acceptInvitation.accountDetails.stepDescription"
+msgstr "To get started with OPS and accept the new role, you will need to create an account with us. For this purpose please enter a username and password."
+
+msgid "acceptInvitation.accountDetails.stepLabel"
+msgstr "{$step} - Create OPS account"
+
+msgid "acceptInvitation.accountDetails.stepName"
+msgstr "Create OPS account"
+
+msgid "acceptInvitation.detailsReview.nextButtonLabel"
+msgstr "Accept And Continue to OPS"
+
+msgid "acceptInvitation.modal.message"
+msgstr "Congratulations on your new role in OPS! You might now have access to new options. If you need any assistance in understanding the system, please click on the “Help” button throughout the system for guidance."
+
+msgid "acceptInvitation.modal.title"
+msgstr "You've been assigned a new role in OPS"
+
+msgid "acceptInvitation.verifyOrcid.stepDescription"
+msgstr "You can choose to verify your ORCID iD or skip it. If you choose to skip it now, you can verify your ORCID iD from your profile section in OPS later"
+
+msgid "account.invitedToRoles"
+msgstr "You are invited to work with {$journal} in these roles:"
+
+msgid "account.ownAccess"
+msgstr "This would take away your own access to the users and settings of the server. Ask another manager to do it."
+
+msgid "account.token.legacy"
+msgstr "Key from an earlier version of OPS"
+
+msgid "admin.contexts.contextDescription"
+msgstr "Server description"
+
+msgid "admin.contexts.create"
+msgstr "Create Server"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "The path can only include letters, numbers and the characters _ and -. It must begin and end with a letter or number."
+
+msgid "admin.contexts.form.pathExists"
+msgstr "The path you provided is already in use by another server."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "A path is required."
+
+msgid "admin.contexts.form.primaryLocaleNotSupported"
+msgstr "The primary locale must be one of the server's supported locales."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "A title is required."
+
+msgid "admin.contexts.isBeingDeleted"
+msgstr "This server is being deleted."
+
+msgid "admin.hostedContexts"
+msgstr "Hosted Servers"
+
+msgid "admin.languages.confirmDisable"
+msgstr "Are you sure you want to disable this locale? This may affect any hosted servers currently using the locale."
+
+msgid "admin.languages.confirmPrimary"
+msgstr "Are you sure you want to change the site primary locale? New servers start with it, and the pages of the site appear in it for visitors who have not chosen a language."
+
+msgid "admin.languages.confirmUninstall"
+msgstr "Are you sure you want to uninstall this locale? This may affect any hosted servers currently using the locale."
+
+msgid "admin.languages.inUse"
+msgstr "This is a main language of the site or of a server. Choose another main language there first."
+
+msgid "admin.languages.installNewLocalesInstructions"
+msgstr "Select any additional locales to install support for in this system. Locales must be installed before they can be used by hosted servers. See the OPS documentation for information on adding support for new languages."
+
+msgid "admin.languages.primaryLocaleInstructions"
+msgstr "This will be the default language for the site and any hosted servers."
+
+msgid "admin.languages.supportedLocalesInstructions"
+msgstr "Select all locales to support on the site. The selected locales will be available for use by all servers hosted on the site, and also appear in a language select menu to appear on each site page (which can be overridden on server-specific pages). If multiple locales are not selected, the language toggle menu will not appear and extended language settings will not be available to servers."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Marked locales may be incomplete."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>NOTE!</h4>\n<p>The system could not automatically overwrite the configuration file. To apply your configuration changes you must open <tt>config.inc.php</tt> in a suitable text editor and replace its contents with the contents of the text field below.</p>"
+
+msgid "admin.settings.disableBulkEmailRoles.contextDisabled"
+msgstr "The bulk email feature has been disabled for this server. Enable this feature in <a href=\"{$siteSettingsUrl}\">Admin > Site Settings</a>."
+
+msgid "admin.settings.disableBulkEmailRoles.description"
+msgstr "A server manager will be unable to send bulk emails to any of the roles selected below. Use this setting to limit abuse of the email notification feature. For example, it may be safer to disable bulk emails to readers, authors, or other large user groups that have not consented to receive such emails.<br><br>The bulk email feature can be disabled completely for this server in <a href=\"{$siteSettingsUrl}\">Admin > Site Settings</a>."
+
+msgid "admin.settings.enableBulkEmails.description"
+msgstr "Select the hosted servers that should be allowed to send bulk emails. When this feature is enabled, a server manager will be able to send an email to all users registered with their server.<br><br>Misuse of this feature to send unsolicited email may violate anti-spam laws in some jurisdictions and may result in your server's emails being blocked as spam. Seek technical advice before enabling this feature and consider consulting with server managers to ensure it is used appropriately.<br><br>Further restrictions on this feature can be enabled for each server by visiting its settings wizard in the list of <a href=\"{$hostedContextsUrl}\">Hosted Servers</a>."
+
+msgid "admin.settings.redirect"
+msgstr "Server redirect"
+
+msgid "admin.settings.redirectInstructions"
+msgstr "Requests to the main site will be redirected to this server. This may be useful if the site is hosting only a single server, for example."
+
+msgid "admin.settings.statistics.geo.description"
+msgstr "Select the type of geographical usage statistics that can be collected by servers on this site. More detailed geographical statistics may increase your database size considerably and, in some rare cases, may undermine the anonymity of your visitors. Each server may configure this setting differently, but a server can never collect more detailed records than what is configured here. For example, if the site only supports country and region, the server may select country and region or only country. The server will not be able to track country, region and city."
+
+msgid "admin.settings.statistics.institutions.description"
+msgstr "Enable institutional statistics if you would like servers on this site to be able to collect usage statistics by institution. Servers will need to add the institution and its IP ranges in order to use this feature. Enabling institutional statistics may increase your database size considerably."
+
+msgid "admin.settings.statistics.sushi.public.description"
+msgstr "Whether or not to make the SUSHI API endpoints publicly accessible for all servers on this site. If you enable the public API, each server may override this setting to make their statistics private. However, if you disable the public API, servers can not make their own API public."
+
+msgid "admin.settings.statistics.sushiPlatform.description"
+msgstr "According to the COUNTER SUSHI protocol, every statistics report must identify the \"platform\" providing the statistics. By default, the server will be designated as the platform for all statistics. However, if all of the servers on this site are published, owned or operated by the same provider, you may wish to designate the site as the platform."
+
+msgid "admin.settings.statistics.sushiPlatform.isSiteSushiPlatform"
+msgstr "Use the site as the platform for all servers."
+
+msgid "admin.siteManagement.description"
+msgstr "Add, edit or remove preprint servers from this site and manage site-wide settings."
+
+msgid "admin.systemConfiguration"
+msgstr "OPS Configuration"
+
+msgid "admin.systemVersion"
+msgstr "OPS Version"
+
+msgid "api.contributorRole.400.contextsNotMatched"
+msgstr "The contributor role you requested is not part of this server."
+
+msgid "api.emailTemplates.403.notAllowedChangeContext"
+msgstr "You do not have permission to move this email template to another server."
+
+msgid "api.emails.403.disabled"
+msgstr "The email notification feature has not been enabled for this server."
+
+msgid "api.publications.403.contextsDidNotMatch"
+msgstr "The publication that you requested is not part of this server."
+
+msgid "api.publications.403.submissionsDidNotMatch"
+msgstr "The version that you requested is not part of this submission."
+
+msgid "api.submission.400.inactiveSection"
+msgstr "This section is no longer receiving submissions."
+
+msgid "api.submissions.400.wrongContext"
+msgstr "The submission you requested is not in this server."
+
+msgid "api.submissions.403.cantChangeContext"
+msgstr "You can not change the server of a submission."
+
+msgid "archive.archivesPageNumber"
+msgstr "Archives - Page {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Abstract"
+
+msgid "article.articles"
+msgstr "Preprints"
+
+msgid "article.authors"
+msgstr "Authors"
+
+msgid "article.details"
+msgstr "Details"
+
+msgid "article.metadata"
+msgstr "Metadata"
+
+msgid "article.subject"
+msgstr "Keywords"
+
+msgid "author.submit"
+msgstr "New Submission"
+
+msgid "author.submit.journalSectionDescription"
+msgstr "Submissions must be made to one of the server's sections."
+
+msgid "author.submit.noFiles"
+msgstr "Please upload the preprint itself as a galley. Supplementary files alone are not enough."
+
+msgid "author.submit.notAccepting"
+msgstr "This server is not accepting submissions at this time."
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} Items"
+
+msgid "catalog.category.heading"
+msgstr "All Items"
+
+msgid "catalog.sortBy"
+msgstr "Order of preprints"
+
+msgid "catalog.sortBy.categoryDescription"
+msgstr "Choose how to order preprints in this category."
+
+msgid "common.captcha.needsScript"
+msgstr "This form is protected against spam. To send it, please switch on JavaScript in your browser, or write to the contact of the server."
+
+msgid "common.homePageHeader.altText"
+msgstr "Homepage Header"
+
+msgid "common.payment"
+msgstr "Payment"
+
+msgid "common.payments"
+msgstr "Payments"
+
+msgid "common.publication"
+msgstr "Preprint"
+
+msgid "common.publications"
+msgstr "Preprints"
+
+msgid "common.software"
+msgstr "Open Preprint Systems"
+
+msgid "context.context"
+msgstr "Server"
+
+msgid "context.contexts"
+msgstr "Servers"
+
+msgid "context.current"
+msgstr "Current Server:"
+
+msgid "context.select"
+msgstr "Switch to another server:"
+
+msgid "dashboard.noAccessBeingAuthor"
+msgstr "You cannot access this submission as a Server Manager since you are the author. To view it, go to \"My Submissions\""
+
+msgid "dashboard.noAccessBeingReviewer"
+msgstr "You cannot access this submission as a Server Manager since you are the reviewer. To view it, go to \"Review Assignments\""
+
+msgid "dashboard.ownSubmission"
+msgstr "You are an author of this submission. Another moderator has to handle it."
+
+msgid "default.contextSettings.authorGuidelines"
+msgstr "<p>Researchers are invited to submit a preprint to be posted on this server. All preprints will be moderated to determine whether they meet the aims and scope of this server. Those considered to be a good fit will be posted and the author will be notified.</p><p>Before submitting a preprint, authors are responsible for obtaining permission to share any material included with the preprint, such as photos, documents and datasets. All authors identified on the preprint must consent to be identified as an author. Where appropriate, research should be approved by an appropriate ethics committee in accordance with the legal requirements of the study's country.</p><p> When you're satisfied that your preprint meets this standard, please follow the checklist below to prepare your submission.</p>"
+
+msgid "default.contextSettings.checklist"
+msgstr "<p>All submissions must meet the following requirements.</p><ul><li>This submission meets the requirements outlined in the <a href=\"{$submissionGuidelinesUrl}\">Author Guidelines</a>.</li><li>This submission has not been previously posted.</li><li>All references have been checked for accuracy and completeness.</li><li>All tables and figures have been numbered and labeled.</li><li>Permission has been obtained to post all photos, datasets and other material provided with this preprint.</li></ul>"
+
+msgid "default.contextSettings.forAuthors"
+msgstr "Interested in submitting to this server? We recommend that you review the <a href=\"{$indexUrl}/{$contextPath}/about\">About</a> page for the policies, as well as the <a href=\"{$indexUrl}/{$contextPath}/about/submissions#authorGuidelines\">Author Guidelines</a>. Authors need to <a href=\"{$indexUrl}/{$contextPath}/user/register\">register</a> prior to submitting or, if already registered, can simply <a href=\"{$indexUrl}/index/login\">log in</a> and begin the process."
+
+msgid "default.contextSettings.forLibrarians"
+msgstr "We encourage research librarians to list this server among their library's holdings. As well, it may be worth noting that this server's open source system is suitable for libraries to host for their faculty members to use (see <a href=\"https://pkp.sfu.ca\">Public Knowledge Project</a>)."
+
+msgid "default.contextSettings.forReaders"
+msgstr "We encourage readers to sign up for the posting notification service for this server. Use the <a href=\"{$indexUrl}/{$contextPath}/user/register\">Register</a> link at the top of the home page. This list also allows the server to claim a certain level of support or readership. See the <a href=\"{$indexUrl}/{$contextPath}/about/submissions#privacyStatement\">Privacy Statement</a>, which assures readers that their name and email address will not be used for other purposes."
+
+msgid "default.contextSettings.openAccessPolicy"
+msgstr "This server provides immediate open access to its content on the principle that making research freely available to the public supports a greater global exchange of knowledge."
+
+msgid "default.contextSettings.privacyStatement"
+msgstr "<p>The names and email addresses entered in this server site will be used exclusively for the stated purposes of this server and will not be made available for any other purpose or to any other party.</p>"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Data Analysis"
+
+msgid "default.genres.dataSet"
+msgstr "Data Set"
+
+msgid "default.genres.preprint"
+msgstr "Preprint Text"
+
+msgid "default.genres.researchInstrument"
+msgstr "Research Instrument"
+
+msgid "default.genres.researchMaterials"
+msgstr "Research Materials"
+
+msgid "default.genres.researchResults"
+msgstr "Research Results"
+
+msgid "default.genres.sourceTexts"
+msgstr "Source Texts"
+
+msgid "default.genres.transcripts"
+msgstr "Transcripts"
+
+msgid "default.groups.abbrev.editor"
+msgstr "JE"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.manager"
+msgstr "PSM"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "MOD"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "SubM"
+
+msgid "default.groups.name.editor"
+msgstr "Server editor"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Reviewer"
+
+msgid "default.groups.name.manager"
+msgstr "Preprint Server manager"
+
+msgid "default.groups.name.sectionEditor"
+msgstr "Moderator"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Subscription Manager"
+
+msgid "default.groups.plural.editor"
+msgstr "Server editors"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Reviewers"
+
+msgid "default.groups.plural.manager"
+msgstr "Preprint Server managers"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "Moderators"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Subscription Managers"
+
+msgid "default.submission.step.beforeYouBegin"
+msgstr "<p>Thank you for posting your preprint at {$contextName}. You will be asked to upload files, identify co-authors, and provide information such as the title and abstract.</p><p>Please read our <a href=\"{$submissionGuidelinesUrl}\" target=\"_blank\">Submission Guidelines</a> if you have not done so already. When filling out the forms, provide as many details as possible in order to help our readers find your work.</p><p>Once you begin, you can save your submission and come back to it later. You will be able to review and correct any information before you submit.</p>"
+
+msgid "default.submission.step.contributors"
+msgstr "<p>Add details for all of the contributors to this submission. Contributors added here will be sent an email confirmation of the submission.</p><p> If a contributor can not be contacted by email, because they must remain anonymous or do not have an email account, please do not enter a fake email address. You can add information about this contributor in a message to the moderators at a later step in the submission process.</p>"
+
+msgid "default.submission.step.forTheEditors"
+msgstr "<p>Please provide the following details in order to help readers discover your preprint.</p><p>When entering metadata such as keywords, provide entries that you think would be most helpful to readers looking for research like yours.</p>"
+
+msgid "default.submission.step.review"
+msgstr "<p>Review the information you have entered before you complete your submission. You can change any of the details displayed here by clicking the edit button at the top of each section.</p>"
+
+msgid "default.submission.step.uploadFiles"
+msgstr "<p>Upload the preprint you would like to share. In addition to the main work, you may wish to upload data sets or other supplementary files that will help researchers understand and evaluate your work.</p>"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Assign the DOI {$pubId} to this {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "The DOI {$pubId} has been assigned. To edit the DOI, visit the <a href=\"{$doiManagementLink}\">DOI Management page</a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "The DOI cannot be assigned because the custom suffix is missing."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "The DOI {$pubId} cannot be assigned because it contains an unresolved pattern."
+
+msgid "doi.editor.assigned"
+msgstr "The DOI is assigned to this {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "What you see is a preview of the DOI. Select the checkbox and save the form to assign the DOI."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Clear"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Are you sure you wish to delete the existing DOI?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "The DOI cannot be assigned because the custom suffix is missing."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Assign"
+
+msgid "doi.editor.doi.description"
+msgstr "The DOI must begin with {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "galley"
+
+msgid "doi.editor.doiObjectTypeSubmission"
+msgstr "preprint"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "The given DOI suffix is already in use for another published item. Please enter a unique DOI suffix for each item."
+
+msgid "doi.editor.missingParts"
+msgstr "You can not generate a DOI because one or more parts of the DOI pattern are missing data."
+
+msgid "doi.editor.missingPrefix"
+msgstr "The DOI must begin with {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "The DOI cannot be assigned because it contains an unresolved pattern."
+
+msgid "doi.editor.preview.objects"
+msgstr "Item"
+
+msgid "doi.editor.preview.publication"
+msgstr "The DOI for this publication will be {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "A DOI has not been assigned to this publication."
+
+msgid "doi.manager.displayName"
+msgstr "DOIs"
+
+msgid "doi.manager.settings.description"
+msgstr "Please configure the DOI plugin to be able to manage and use DOIs in OPS:"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "Upon reaching the production stage"
+
+msgid "doi.manager.settings.doiObjectsRequired"
+msgstr "Select the types of work published on this server that should be assigned DOIs. Most preprint servers assign DOIs to preprints, but you may wish to assign DOIs to preprint galleys as well."
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Reassign DOIs"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Are you sure you wish to delete all existing DOIs?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "If you change your DOI configuration, DOIs that have already been assigned will not be affected. Once the DOI configuration is saved, use this button to clear all existing DOIs so that the new settings will take effect with existing objects."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Please enter the DOI suffix pattern for galleys."
+
+msgid "doi.manager.settings.doiSuffixPattern"
+msgstr "Enter a custom suffix pattern for each publication type. The custom suffix pattern may use the following symbols to generate a suffix:<br><br> <code>%j.%a</code> Preprints<br> <code>%j.%a.g%g</code> Galleys<br><br> Beware that custom suffix patterns often lead to problems generating and depositing DOIs. When using a custom suffix pattern, carefully test that editors can generate DOIs and deposit them to a registration agency like Crossref. "
+
+msgid "doi.manager.settings.doiSuffixPattern.example"
+msgstr "For example, %j.%a could create a DOI such as 10.1234/server_initials.12345"
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "for galleys"
+
+msgid "doi.manager.settings.doiSuffixPattern.submissions"
+msgstr "for preprints"
+
+msgid "doi.manager.settings.doiVersioning.description"
+msgstr "Assign a new DOI to each publication version? Most preprint servers will want to use the default option (yes) to ensure preprint versions are correctly assigned DOIs."
+
+msgid "doi.manager.settings.doiVersioning.no"
+msgstr "No, all versions of a preprint should have the same DOI."
+
+msgid "doi.manager.settings.doiVersioning.yes"
+msgstr "Yes, assign a unique DOI to every version of a preprint."
+
+msgid "doi.manager.settings.enableRepresentationDoi"
+msgstr "Preprint Galleys"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Please select the publishing objects that will have Digital Object Identifiers (DOI) assigned:"
+
+msgid "doi.manager.submissionDois"
+msgstr "Preprint DOIs"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "doi.submission.incorrectContext"
+msgstr "Could not create a DOI for the following submission: {$pubObjectTitle}. It does not exist in the current server context."
+
+msgid "editor.article.coverImage"
+msgstr "Cover Image"
+
+msgid "editor.issues.pages"
+msgstr "Pages"
+
+msgid "editor.publicIdentificationExistsForTheSameType"
+msgstr "The public identifier '{$publicIdentifier}' already exists for another object of the same type. Please choose unique identifiers for the objects of the same type within your server."
+
+msgid "editor.review.confirmReview.message.publiclyVisible"
+msgstr "This review will be made publicly visible alongside the preprint."
+
+msgid "editor.review.reviewerForm.description.default"
+msgstr "The questions this server asks reviewers to answer."
+
+msgid "editor.review.saveChanges.message"
+msgstr "This review is publicly visible. Saving your changes will update it immediately on the public preprint page. All modifications will be recorded in the activity log."
+
+msgid "editor.submission.addStageParticipant.userGroup"
+msgstr "Who is assigned to a submission can work on it as far as the role allows. This is commonly reserved for moderators and authors."
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "The submission, {$title}, has been declined and sent to the archives. The author has been notified, unless you chose to skip that email."
+
+msgid "editor.submission.decision.initialDecline.description"
+msgstr "This submission will be declined and archived. It will not be posted."
+
+msgid "editor.submission.decision.moveToDone.completed.description"
+msgstr "The submission, {$title}, was moved to the Done stage because it was posted."
+
+msgid "editor.submission.decision.revertDecline.completed.description"
+msgstr "The submission, {$title}, is active again. The author has been notified, unless you chose to skip that email."
+
+msgid "editor.submission.decision.revertDecline.notifyAuthorsDescription"
+msgstr "Send an email to the authors to let them know that a previous decision to decline this submission has been reverted, and why."
+
+msgid "editor.submission.decision.revertInitialDecline.completed.description"
+msgstr "The submission, {$title}, is active again. The author has been notified, unless you chose to skip that email."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Any files that have already been uploaded to any submission stage can be added to the Proofreading listing by checking the Include checkbox below and clicking Search: all available files will be listed and can be chosen for inclusion."
+
+msgid "editor.submission.schedulePublication"
+msgstr "Post the preprint"
+
+msgid "editor.submissionArchive"
+msgstr "Submission Archive"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Assigned to Moderator"
+
+msgid "emailTemplate.variable.context.contactEmail"
+msgstr "The email address of the server's primary contact"
+
+msgid "emailTemplate.variable.context.contactName"
+msgstr "The name of the server's primary contact"
+
+msgid "emailTemplate.variable.context.contextAcronym"
+msgstr "The server's initials"
+
+msgid "emailTemplate.variable.context.contextName"
+msgstr "The server's name"
+
+msgid "emailTemplate.variable.context.contextSignature"
+msgstr "The server's email signature for automated emails"
+
+msgid "emailTemplate.variable.context.contextUrl"
+msgstr "The URL to the server's homepage"
+
+msgid "emailTemplate.variable.context.mailingAddress"
+msgstr "The mailing address of the server"
+
+msgid "emailTemplate.variable.editorialReminder.numberOfSubmissions"
+msgstr "The number of submissions assigned to this moderator"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "The payment amount"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "The currency of the payment amount, such as USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "The name of the type of payment"
+
+msgid "emailTemplate.variable.reviewType.anonymous"
+msgstr "This server conducts “reviewer anonymous” peer review. Your name, and those of your coauthors, will be visible to the reviewers; however, the reviewers' identities will remain anonymous."
+
+msgid "emailTemplate.variable.reviewType.doubleAnonymous"
+msgstr "This server conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly."
+
+msgid "emailTemplate.variable.reviewType.open"
+msgstr "This server conducts open peer review. The reviewers will see your name and affiliation, as well as the names and affiliations of your co-authors. Similarly, you will see the names and affiliations of the reviewers."
+
+msgid "emailTemplate.variable.site.siteTitle"
+msgstr "Name of the website when more than one server is hosted"
+
+msgid "emailTemplate.variable.statisticsReportNotify.publicationStatsLink"
+msgstr "The link to the preprints statistics page"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nVisit our website to read the <a href=\"{$announcementUrl}\">full announcement</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.editorAssign.body"
+msgstr "<p>Dear {$recipientName},</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$authors}</p><p><b>Abstract</b></p>{$submissionAbstract}<p>Please login to <a href=\"{$submissionUrl}\">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p>{$contextSignature}"
+
+msgid "emails.editorAssign.subject"
+msgstr "You have been assigned as a moderator on a submission to {$contextName}"
+
+msgid "emails.editorDecisionInitialDecline.body"
+msgstr "<p>Dear {$recipientName},</p><p>I’m sorry to inform you that, after reviewing your submission, \"{$submissionTitle}\", a moderator has found that it does not meet our requirements for posting on {$contextName}.</p><p>I wish you success if you consider submitting your work elsewhere.</p><p>Kind regards,</p>{$signature}"
+
+msgid "emails.editorDecisionRevertInitialDecline.body"
+msgstr "<p>Dear {$recipientName},</p>\n<p>The decision to decline your submission, {$submissionTitle}, has been reversed. \nA moderator will look further at your submission before deciding whether to decline \nor post the submission.</p>\n<p>Occasionally, a decision to decline a submission will be recorded accidentally in \nour system and must be reverted. I apologize for any confusion this may have caused.</p>\n<p>We will contact you if we need any further assistance.</p>\n<p>If you have any questions, please contact me from your <a href=\"{$authorSubmissionUrl}\">submission dashboard</a>.</p>\n<p>Kind regards,</p>\n<p>{$signature}</p>\n"
+
+msgid "emails.emailLink.subject"
+msgstr "Preprint of Possible Interest"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Galleys Complete"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Submission {$submissionId} is ready for production at {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "We have received a request to reset your password for the {$siteTitle} web site.<br />\n<br />\nIf you did not make this request, please ignore this email and your password will not be changed. If you wish to reset your password, click on the below URL.<br />\n<br />\nReset my password: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Password Reset Confirmation"
+
+msgid "emails.statisticsReportNotification.body"
+msgstr "\n{$recipientName}, <br />\n<br />\nYour preprint health report for {$month}, {$year} is now available. Your key stats for this month are below.<br />\n<ul>\n\t<li>New submissions this month: {$newSubmissions}</li>\n\t<li>Declined submissions this month: {$declinedSubmissions}</li>\n\t<li>Preprints posted this month: {$acceptedSubmissions}</li>\n\t<li>Total submissions in the system: {$totalSubmissions}</li>\n</ul>\nLogin to the the preprint server to view more detailed <a href=\"{$editorialStatsLink}\">trends</a> and <a href=\"{$publicationStatsLink}\">posted preprint stats</a>. A full copy of this month's trends is attached.<br />\n<br />\nSincerely,<br />\n{$contextSignature}"
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "Preprint Server activity for {$month}, {$year}"
+
+msgid "emails.submissionAck.body"
+msgstr "<p>Dear {$recipientName},</p><p>Thank you for your submission to {$contextName}. We have received your preprint, {$submissionTitle}, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a></p><p>If you have been logged out, you can login again with the username {$recipientUsername}.</p><p>If you have any questions, please contact me from your <a href=\"{$authorSubmissionUrl}\">submission dashboard</a>.</p><p>Thank you for considering {$contextName} as a venue for your work.</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.body"
+msgstr "<p>Dear {$recipientName},</p><p>You have been named as a co-author on a preprint submitted to {$contextName}. The submitter, {$submitterName}, provided the following details:</p><p>{$submissionTitle}<br>{$authorsWithAffiliation}</p><p>If any of these details are incorrect, or you do not wish to be named on this preprint, please contact me.</p><p>Thank you for considering this server as a venue for your work.</p><p>Kind regards,</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Submission Acknowledgement"
+
+msgid "emails.userRegister.body"
+msgstr "{$recipientName}<br />\n<br />\nYou have now been registered as a user with {$contextName}. This email has your username and a link to choose a password, which are needed for all work with this server through its website. At any point, you can ask to be removed from the server's list of users by contacting me.<br />\n<br />\nUsername: {$recipientUsername}<br />\nPassword: {$password}<br />\n<br />\nThank you,<br />\n{$signature}"
+
+msgid "emails.userRegister.subject"
+msgstr "Server Registration"
+
+msgid "emails.userRoleMastheadUpdateNotify.body"
+msgstr "<div class='email-container'>    <div class='email-header'>        <h2>Updated role masthead visibility</h2>    </div>    <div class='email-content'>        <p>Dear {$recipientName},</p>        <p>Your server masthead visibility for the role {$roleNameAndDates} in {$contextName} has been updated.</p>        <p>New setting: {$appearOnMasthead}</p>        <p>If you have questions about this change, please contact the server manager.</p>        <p>Kind regards,</p>        <p>{$contextName}</p>    </div></div>"
+
+msgid "emails.userRoleMastheadUpdateNotify.subject"
+msgstr "Your server masthead visibility has been updated"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nYou have created an account with {$contextName}, but before you can start using it, you need to validate your email account. To do this, simply follow the link below:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nThank you,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Validate Your Account"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nYou have created an account with {$siteTitle}, but before you can start using it, you need to validate your email account. To do this, simply follow the link below:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nThank you,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Validate Your Account"
+
+msgid "grid.action.addGalley"
+msgstr "Add galley"
+
+msgid "grid.action.approveProof"
+msgstr "Approve this proof for inclusion in the galley."
+
+msgid "grid.action.createContext"
+msgstr "Create a New Server"
+
+msgid "grid.action.pageProofApproved"
+msgstr "This proof has been approved for inclusion in the galley."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Approve this galley for publication.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Remove approval of this galley.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Galley Approval"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Approved"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Awaiting Approval"
+
+msgid "grid.genres.title"
+msgstr "Preprint Components"
+
+msgid "grid.genres.title.short"
+msgstr "Components"
+
+msgid "help.goToEditPage"
+msgstr "Edit {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Return to Search Results"
+
+msgid "index.latestPreprints"
+msgstr "Latest preprints"
+
+msgid "installer.additionalLocalesInstructions"
+msgstr "Select any additional languages to support in this system. These languages will be available for use by servers hosted on the site. Additional languages can also be installed at any time from the site administration interface."
+
+msgid "invitation.role.masthead"
+msgstr "Server Masthead"
+
+msgid "invitation.unavailable.description"
+msgstr "This invitation is no longer available. It may have already been accepted, declined, or expired. Please contact the server manager for further assistance."
+
+msgid "invitation.wizard.pageTitleDescription"
+msgstr "You are inviting a user to take a role in OPS"
+
+msgid "log.editor.archived"
+msgstr "The submission {$submissionId} has been archived."
+
+msgid "log.editor.decision"
+msgstr "A moderator decision ({$decision}) for preprint {$submissionId} was recorded by {$editorName}."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} has been assigned as moderator to submission {$submissionId}."
+
+msgid "log.editor.recommendation"
+msgstr "A moderator recommendation ({$decision}) for preprint {$submissionId} was recorded by {$editorName}."
+
+msgid "log.editor.restored"
+msgstr "The submission {$submissionId} has been restored to the queue."
+
+msgid "log.imported"
+msgstr "{$userName} has imported preprint {$submissionId}."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} has assigned {$proofreaderName} to proofread submission {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} has submitted {$submissionId} for scheduling."
+
+msgid "log.review.reviewAccepted"
+msgstr "The round {$round} review assigned to {$reviewerName} for submission {$submissionId} has been accepted."
+
+msgid "log.review.reviewDeclined"
+msgstr "The round {$round} review assigned to {$reviewerName} for submission {$submissionId} has been declined."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "The due date for the round {$round} review of submission {$submissionId} by {$reviewerName} has been set to {$reviewDueDate}."
+
+msgid "mailable.decision.accept.notifyAuthor.description"
+msgstr "This email notifies the author that their preprint has been accepted for posting."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.description"
+msgstr "This email notifies the author that their preprint has been declined and will not be posted."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Submission Declined"
+
+msgid "mailable.decision.revertInitialDecline.notifyAuthor.description"
+msgstr "This email notifies the author that a previous decision to decline their preprint is being reverted."
+
+msgid "mailable.decision.revertInitialDecline.notifyAuthor.name"
+msgstr "Decline Reverted"
+
+msgid "mailable.editorAssigned.description"
+msgstr "This email is sent to a moderator when they are automatically assigned to a submission."
+
+msgid "mailable.editorAssigned.name"
+msgstr "Moderator Assigned (Auto)"
+
+msgid "mailable.editorAssignedManual.name"
+msgstr "Assign Moderator"
+
+msgid "mailable.editorialReminder.description"
+msgstr "An automated email sent to moderators with outstanding tasks"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Galleys Complete"
+
+msgid "mailable.publicationVersionNotify.description"
+msgstr "This email automatically notifies the assigned moderators when a new version of a preprint is created."
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "New Version Created"
+
+msgid "mailable.revisedVersionNotify.description"
+msgstr "This email is automatically sent to the assigned editor when author uploads a revised version of a preprint."
+
+msgid "mailable.statisticsReportNotify.description"
+msgstr "This email is automatically sent monthly to moderators and server managers to provide them a system health overview."
+
+msgid "mailable.submissionAck.description"
+msgstr "This email is automatically sent to an author when they make a submission and a moderator must approve it."
+
+msgid "mailable.submissionAck.name"
+msgstr "Submission Acknowledgement (Pending Moderation)"
+
+msgid "mailable.submissionNeedsEditor.description"
+msgstr "This email is sent to server managers when a new submission is made and no moderators are assigned."
+
+msgid "mailable.submissionNeedsEditor.name"
+msgstr "Submission Needs Moderator"
+
+msgid "mailable.validateEmailContext.description"
+msgstr "This email is automatically sent to a new user when they register with the server when the settings require the email address to be validated."
+
+msgid "mailable.validateEmailContext.name"
+msgstr "Validate Email (Server Registration)"
+
+msgid "manager.dois.filters.workflow"
+msgstr "Workflow"
+
+msgid "manager.editorialStatistics.description"
+msgstr "Whether or not to send a monthly email to moderators with the editorial statistics of the server, such as accept and decline rates. Moderators can unsubscribe from this email from their user profile."
+
+msgid "manager.editorialStatistics.off"
+msgstr "Do not send the email to moderators."
+
+msgid "manager.editorialStatistics.on"
+msgstr "Send a monthly email to moderators."
+
+msgid "manager.files.note"
+msgstr "Note: The Files Browser is an advanced feature that allows the files and directories associated with a server to be viewed and manipulated directly."
+
+msgid "manager.forEditors"
+msgstr "For Moderators"
+
+msgid "manager.forEditors.description"
+msgstr "Configure the email notifications to send to moderators."
+
+msgid "manager.institutions.noContext"
+msgstr "This institution's press could not be found."
+
+msgid "manager.language.confirmDefaultSettingsOverwrite"
+msgstr "This will replace any locale-specific server settings you had for this locale"
+
+msgid "manager.language.forms"
+msgstr "Forms"
+
+msgid "manager.language.submissions"
+msgstr "Submissions"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.languages.noneAvailable"
+msgstr "Sorry, no additional languages are available. Contact your site administrator if you wish to use additional languages with this server."
+
+msgid "manager.languages.primaryLocaleInstructions"
+msgstr "This will be the default language for the server site."
+
+msgid "manager.manageEmails.description"
+msgstr "Edit the messages sent in emails from this preprint server."
+
+msgid "manager.navigationMenus.about.description"
+msgstr "Link to a page displaying the About the Server content in Settings > Server"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "This link will only be displayed if you have filled out the Contact information under Settings > Server > Contact."
+
+msgid "manager.navigationMenus.form.submenuWarning"
+msgstr "When a menu item opens a submenu, it's link can not be followed on all devices. For example, if you have an \"About\" item which opens a submenu with \"Contact\" and \"Editorial Masthead\", the \"About\" link may not be reachable on all devices. In the default menu, this is handled by creating a second menu item, \"About the Server\", which appears in the submenu."
+
+msgid "manager.people.allEnrolledUsers"
+msgstr "Users Enrolled in this Server"
+
+msgid "manager.people.allSiteUsers"
+msgstr "Enroll a User from this Site in this Server"
+
+msgid "manager.people.allUsers"
+msgstr "All Enrolled Users"
+
+msgid "manager.people.confirmDisable"
+msgstr "Disable this user? This will prevent the user from logging into the system.\n\nYou may optionally provide the user with a reason for disabling their account."
+
+msgid "manager.people.confirmRemove"
+msgstr "Remove this user from this server? This action will unenroll the user from all roles within this server."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Enroll an Existing User"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Select a user (or several) to merge into another user account (e.g., when someone has two user accounts). The account(s) selected first will be deleted and any submissions, assignments, etc. will be attributed to the second account."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Select a user to whom to attribute the previous users' authorships, editing assignments, etc."
+
+msgid "manager.people.noAdministrativeRights"
+msgstr "Sorry, you do not have administrative rights over this user. This may be because:\t\t<ul>\t\t\t<li>The user is a site administrator</li>\t\t\t<li>The user is active in servers you do not manage</li>\t\t</ul>\tThis task must be performed by a site administrator."
+
+msgid "manager.people.syncUserDescription"
+msgstr "Enrollment synchronization will enroll all users enrolled in the specified role in the specified server into the same role in this server. This function allows a common set of users (e.g., Reviewers) to be synchronized between servers."
+
+msgid "manager.plugins.noneForSite"
+msgstr "No plugin works for the whole site. The plugins of a server are in its website settings."
+
+msgid "manager.posting.authorsCanPost"
+msgstr "Authors can post their preprints and new versions by themselves, without a moderator."
+
+msgid "manager.posting.title"
+msgstr "Posting"
+
+msgid "manager.publication.library"
+msgstr "Preprint Server Library"
+
+msgid "manager.reviewForms.list.description"
+msgstr "The peer review forms created here will be presented to reviewers to complete, instead of the default form which consists of two open text boxes, the first \"for author and editor,\" and the second \"for editor.\" Review forms can be designated for a specific server section, and editors will have the option to choose which form to use in assigning the review. In all cases, editors will have the option of including the reviews in corresponding with the author."
+
+msgid "manager.reviewerRecommendations"
+msgstr "Reviewer Recommendations"
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Do not require abstracts"
+
+msgid "manager.sections.alertDelete"
+msgstr "Before this section can be deleted, you must move preprints posted within it into other section."
+
+msgid "manager.sections.confirmDelete"
+msgstr "Are you sure you want to permanently delete this section?"
+
+msgid "manager.sections.create"
+msgstr "Create Section"
+
+msgid "manager.sections.editorRestriction"
+msgstr "Items can only be submitted by Managers and Moderators."
+
+msgid "manager.sections.policy"
+msgstr "Section Policy"
+
+msgid "manager.sections.wordCount"
+msgstr "Word Count"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "Limit abstract word counts for this section (0 for no limit)"
+
+msgid "manager.setup"
+msgstr "Server Settings"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Content"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Add About Item"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Add Checklist Item"
+
+msgid "manager.setup.addItem"
+msgstr "Add Item"
+
+msgid "manager.setup.addNavItem"
+msgstr "Add Item"
+
+msgid "manager.setup.addSponsor"
+msgstr "Add Sponsoring Organization"
+
+msgid "manager.setup.announcements"
+msgstr "Announcements"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Introduction"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Enter any information you would like to appear on your announcements page."
+
+msgid "manager.setup.categories.description"
+msgstr "Choose the most appropriate categories from the set listed above. Readers will be able to browse by category from the complete server set."
+
+msgid "manager.setup.contextAbout"
+msgstr "About the Server"
+
+msgid "manager.setup.contextAbout.description"
+msgstr "Include any information about your server which may be of interest to readers or authors. This could include your open access policy, the focus and scope of the server, policies on moderation and screening, copyright notice, sponsorship disclosure, history of the server and a privacy statement."
+
+msgid "manager.setup.contextInitials"
+msgstr "Server Initials"
+
+msgid "manager.setup.contextSummary"
+msgstr "Server Summary"
+
+msgid "manager.setup.contextSummary.description"
+msgstr "Offer a brief description of your server to provide insight into its content and purpose."
+
+msgid "manager.setup.contextTitle"
+msgstr "Server Title"
+
+msgid "manager.setup.copyrightNotice.sample"
+msgstr "<h3>Proposed Creative Commons Copyright Notices</h3>\n<h4>1. Proposed Policy for Servers That Offer Open Access</h4>\nAuthors who publish with this server agree to the following terms:\n<ol type=\"a\">\n\t<li>Authors retain copyright and grant the server right of first publication with the work simultaneously licensed under a <a target=\"_new\" href=\"https://creativecommons.org/licenses/by/3.0/\">Creative Commons Attribution License</a> that allows others to share the work with an acknowledgement of the work's authorship and initial publication in this server.</li>\n\t<li>Authors are able to enter into separate, additional contractual arrangements for the non-exclusive distribution of the server's published version of the work (e.g., post it to an institutional repository or publish it in a book), with an acknowledgement of its initial publication in this server.</li>\n\t<li>Authors are permitted and encouraged to post their work online (e.g., in institutional repositories or on their website) prior to and during the submission process, as it can lead to productive exchanges, as well as earlier and greater citation of published work (See <a target=\"_new\" href=\"https://web-archive.southampton.ac.uk/opcit.eprints.org/oacitation-biblio.html\">The Effect of Open Access</a>).</li>\n</ol>\n\n<h4>2. Proposed Policy for Servers That Offer Delayed Open Access</h4>\nAuthors who publish with this server agree to the following terms:\n<ol type=\"a\">\n\t<li>Authors retain copyright and grant the server right of first publication, with the work [SPECIFY PERIOD OF TIME] after publication simultaneously licensed under a <a target=\"_new\" href=\"https://creativecommons.org/licenses/by/3.0/\">Creative Commons Attribution License</a> that allows others to share the work with an acknowledgement of the work's authorship and initial publication in this server.</li>\n\t <li>Authors are able to enter into separate, additional contractual arrangements for the non-exclusive distribution of the server's published version of the work (e.g., post it to an institutional repository or publish it in a book), with an acknowledgement of its initial publication in this server.</li>\n\t <li>Authors are permitted and encouraged to post their work online (e.g., in institutional repositories or on their website) prior to and during the submission process, as it can lead to productive exchanges, as well as earlier and greater citation of published work (See <a target=\"_new\" href=\"https://web-archive.southampton.ac.uk/opcit.eprints.org/oacitation-biblio.html\"> The Effect of Open Access</a>).</li>\n</ol>"
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Step 5. Customizing the Look"
+
+msgid "manager.setup.details"
+msgstr "Details"
+
+msgid "manager.setup.details.description"
+msgstr "Name of server, ISSN, contacts, sponsors, and search engines."
+
+msgid "manager.setup.disableSubmissions.description"
+msgstr "Prevent users from submitting new preprints to the server. Submissions can be disabled for individual server sections on the <a href=\"{$url}\">server sections</a> settings page."
+
+msgid "manager.setup.disableSubmissions.notAccepting"
+msgstr "This server is not accepting submissions at this time. Visit the workflow settings to allow submissions."
+
+msgid "manager.setup.disableUserRegistration"
+msgstr "The Server Manager will register all user accounts."
+
+msgid "manager.setup.discipline"
+msgstr "Academic Discipline and Sub-Disciplines"
+
+msgid "manager.setup.disciplineDescription"
+msgstr "Useful when server crosses disciplinary boundaries and/or authors submit multidisciplinary items."
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(E.g., History; Education; Sociology; Psychology; Cultural Studies; Law)"
+
+msgid "manager.setup.disciplineProvideExamples"
+msgstr "Provide examples of relevant academic disciplines for this server"
+
+msgid "manager.setup.editorDecision"
+msgstr "Editor Decision"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Bounce Address"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Any undeliverable emails will result in an error message to this address."
+
+msgid "manager.setup.emailBounceAddress.disabled"
+msgstr "In order to send undeliverable emails to a bounce address, the site administrator must enable the <code>allow_envelope_sender</code> option in the site configuration file. Server configuration may be required, as indicated in the OPS documentation."
+
+msgid "manager.setup.emailSignature"
+msgstr "Signature"
+
+msgid "manager.setup.emailSignature.description"
+msgstr "Emails sent automatically on behalf of the preprint server will have the following signature added."
+
+msgid "manager.setup.emails"
+msgstr "Email Identification"
+
+msgid "manager.setup.enableAnnouncements.description"
+msgstr "Announcements may be published to inform readers of server news and events. Published announcements will appear on the Announcements page."
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Enable announcements"
+
+msgid "manager.setup.enableDois.description"
+msgstr "Allow Digital Object Identifiers (DOIs) to assigned to works published on this server."
+
+msgid "manager.setup.enableEnrollmentMasthead.description"
+msgstr "If desired, a masthead can be generated automatically based on user enrollments, including start and end dates. See also Settings > Server > Masthead."
+
+msgid "manager.setup.enableUserRegistration"
+msgstr "Visitors can register a user account with the server."
+
+msgid "manager.setup.focusAndScope"
+msgstr "Focus and scope"
+
+msgid "manager.setup.focusAndScope.description"
+msgstr "Describe to authors, readers, and librarians the range of preprints and other items the server will publish."
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "For Authors to Index Their Work"
+
+msgid "manager.setup.forAuthorsToIndexTheirWorkDescription"
+msgstr "OPS adheres to the <a href=\"https://www.openarchives.org/\" target=\"_blank\">Open Archives Initiative</a> Protocol for Metadata Harvesting, which is the emerging standard for providing well-indexed access to electronic research resources on a global scale. The authors will use a similar template to provide metadata for their submission. The Server Manager should select the categories for indexing and present authors with relevant examples to assist them in indexing their work."
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "The primary contact email is required."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "The primary contact name is required."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "The number of reviewers per submission is required."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "The support email is required."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "The support name is required."
+
+msgid "manager.setup.generalInformation"
+msgstr "General Information"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Step 1. Getting Down the Details"
+
+msgid "manager.setup.guidelines"
+msgstr "Guidelines"
+
+msgid "manager.setup.homepageContent"
+msgstr "Server Homepage Content"
+
+msgid "manager.setup.homepageContentDescription"
+msgstr "The server homepage consists of navigation links by default. Additional homepage content can be appended by using one or all of the following options, which will appear in the order shown."
+
+msgid "manager.setup.identity"
+msgstr "Preprint Server Identity"
+
+msgid "manager.setup.information"
+msgstr "Information"
+
+msgid "manager.setup.information.description"
+msgstr "Brief descriptions of the server for librarians and prospective authors and readers. These are made available in the site's sidebar when the Information block has been added."
+
+msgid "manager.setup.information.forAuthors"
+msgstr "For Authors"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "For Librarians"
+
+msgid "manager.setup.information.forReaders"
+msgstr "For Readers"
+
+msgid "manager.setup.institution"
+msgstr "Institution"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Items per page"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Limit the number of items (for example, submissions, users, or editing assignments) to show in a list before showing subsequent items in another page."
+
+msgid "manager.setup.journalAbbreviation"
+msgstr "Server Abbreviation"
+
+msgid "manager.setup.labelName"
+msgstr "Label name"
+
+msgid "manager.setup.lists"
+msgstr "Lists"
+
+msgid "manager.setup.look"
+msgstr "The Look"
+
+msgid "manager.setup.look.description"
+msgstr "Homepage header, content, server header, footer, navigation bar, and style sheet."
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Management of Basic Editorial Steps"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Management and Publishing Setup"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "No image file uploaded."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "No style sheet uploaded."
+
+msgid "manager.setup.note"
+msgstr "Note"
+
+msgid "manager.setup.notifications.copyPrimaryContact"
+msgstr "Send a copy to the primary contact, identified in the Server Settings."
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.description"
+msgstr "Send a copy of the submission acknowledgement email to this preprint server's primary contact."
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.disabled.description"
+msgstr "No primary contact has been defined for this preprint server. You can enter a primary contact in the <a href=\"{$url}\">preprint server settings</a>"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Display on Homepage"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "How many announcements to display on the homepage. Leave this empty to display none."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Page links"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Limit the number of links to display to subsequent pages in a list."
+
+msgid "manager.setup.onlineIssn"
+msgstr "Online ISSN"
+
+msgid "manager.setup.pageHeader"
+msgstr "Server Page Header"
+
+msgid "manager.setup.policies"
+msgstr "Policies"
+
+msgid "manager.setup.printIssn"
+msgstr "Print ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Proofing Instructions"
+
+msgid "manager.setup.proofingInstructionsDescription"
+msgstr "The Proofreading Instructions will be made available to Proofreaders, Authors, Layout Editors, and Section Editors in the Submission Editing stage. Below is a default set of instructions in HTML, which can be edited or replaced by the Server Manager at any point (in HTML or plain text)."
+
+msgid "manager.setup.publisher"
+msgstr "Publisher"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Reference Linking"
+
+msgid "manager.setup.referenceLinkingDescription"
+msgstr "<p>To enable readers to locate online versions of the work cited by an author, the following options are available.</p>\n\n<ol>\n\t<li><strong>Add a Reading Tool</strong><p>The Server Manager can add \"Find References\" to the Reading Tools that accompany published items, which enables readers to paste a reference's title and then search pre-selected scholarly databases for the cited work.</p></li>\n\t<li><strong>Embed Links in the References</strong><p>The Layout Editor can add a link to references that can be found online by using the following instructions (which can be edited).</p></li>\n</ol>"
+
+msgid "manager.setup.resetPermissions"
+msgstr "Reset Preprint Permissions"
+
+msgid "manager.setup.resetPermissions.confirm"
+msgstr "Are you sure you wish to reset permissions data for all preprints? This action can not be undone."
+
+msgid "manager.setup.resetPermissions.description"
+msgstr "Remove the copyright statement and license information for every posted preprint, reverting them to the server's current default settings. This will permanently remove all prior copyright and licensing information attached to preprints. In some cases, you may not be legally permitted to re-license work that has been posted under a different license. Please take caution when using this tool and consult legal expertise if you are unsure what rights you hold over the preprints posted in your server."
+
+msgid "manager.setup.resetPermissions.success"
+msgstr "Preprint permissions were successfully reset."
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Users must be registered and log in to view open access content."
+
+msgid "manager.setup.restrictSiteAccess"
+msgstr "Users must be registered and log in to view the server site."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Review Guidelines"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Automated Email Reminders"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Restrict File Access"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Reviewers will not be given access to the submission file until they have agreed to review it."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "One-click Reviewer Access"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Include a secure link in the email invitation to reviewers."
+
+msgid "manager.setup.searchDescription.description"
+msgstr "Provide a brief description (50-300 characters) of the server which search engines can display when listing the server in search results."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Search Indexing"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Help search engines like Google discover and display your site. You are encouraged to submit your <a href=\"{$sitemapUrl}\" target=\"_blank\">sitemap</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Sections and Section Editors"
+
+msgid "manager.setup.sectionsDefaultSectionDescription"
+msgstr "(If sections are not added, then items are submitted to the Preprints section by default.)"
+
+msgid "manager.setup.selectCountry"
+msgstr "Select the country where this server is located, or the country of the mailing address for the server or publisher."
+
+msgid "manager.setup.selectEditorDescription"
+msgstr "The server editor who will see it through the editorial process."
+
+msgid "manager.setup.selectSectionDescription"
+msgstr "The server section for which the item will be considered."
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Always show galley links and indicate restricted access."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Site Access"
+
+msgid "manager.setup.siteAccess.viewContent"
+msgstr "View Preprint Content"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(E.g., Photosynthesis; Black Holes; Four-Color Map Problem; Bayesian Theory)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Keywords"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Provide examples of keywords or topics as a guide for authors"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Submission guidelines"
+
+msgid "manager.setup.submissions.description"
+msgstr "Author guidelines, copyright, and indexing (including registration)."
+
+msgid "manager.setup.technicalSupportContactDescription"
+msgstr "A contact person who can assist moderators and authors with any problems they have submitting, editing or posting material."
+
+msgid "manager.setup.typeExamples"
+msgstr "(E.g., Historical Inquiry; Quasi-Experimental; Literary Analysis; Survey/Interview)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Type (Method/Approach)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Provide examples of relevant research types, methods, and approaches for this field"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Title image"
+
+msgid "manager.setup.useStyleSheet"
+msgstr "Server style sheet"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Title text"
+
+msgid "manager.setup.userRegistration"
+msgstr "User Registration"
+
+msgid "manager.setup.workflow.forTheEditorsHelp.description"
+msgstr "The following is shown to authors during the For Readers step, when they are asked to provide metadata such as keywords, licensing information, and other details to assist in discovery and moderation."
+
+msgid "metadata.property.displayName.article-title"
+msgstr "Preprint/Paper Title"
+
+msgid "metadata.property.validationMessage.article-title"
+msgstr "Please enter a valid preprint/paper title."
+
+msgid "metadata.property.validationMessage.publication-type"
+msgstr "Please make sure that you always set a publication type. Currently supported values are book (for books or book chapters) and server (for journal articles). Otherwise the citation output formatting will not work correctly."
+
+msgid "navigation.infoForAuthors"
+msgstr "For Authors"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Information For Authors"
+
+msgid "navigation.infoForLibrarians"
+msgstr "For Librarians"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Information For Librarians"
+
+msgid "navigation.skip.about"
+msgstr "Skip to about the server"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Awaiting approval."
+
+msgid "notification.type.assignProductionUser"
+msgstr "Assign a user to create galleys using the Assign link in the Participants list."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Awaiting Galleys."
+
+msgid "notification.type.editing"
+msgstr "Editing Events"
+
+msgid "notification.type.editorAssign"
+msgstr "You have been assigned as a moderator to the submission \"{$title}\"."
+
+msgid "notification.type.editorAssignmentTask"
+msgstr "A new preprint has been submitted to which a moderator needs to be assigned."
+
+msgid "notification.type.public"
+msgstr "Public Announcements"
+
+msgid "notification.type.reviewing"
+msgstr "Reviewing Events"
+
+msgid "notification.type.site"
+msgstr "Site Events"
+
+msgid "notification.type.submissionSubmitted"
+msgstr "A new preprint, \"{$title}\", has been submitted."
+
+msgid "notification.type.submissions"
+msgstr "Submission Events"
+
+msgid "notification.type.userComment"
+msgstr "A reader has made a comment on \"{$title}\""
+
+msgid "openReview.reviewersContributed"
+msgstr "reviewers contributed to this preprint"
+
+msgid "orcid.about.display"
+msgstr "To acknowledge that you have used your iD and that it has been authenticated, we display the ORCID iD icon <img src=\"https://info.orcid.org/wp-content/uploads/2020/12/ORCIDiD_icon16x16.png\" alt=\"iD icon\" width=\"16\" height=\"16\" border=\"0\"> alongside your name on the preprint page of your submission and on your public user profile.<br>\n\t\tLearn more in <a href=\"https://info.orcid.org/how-should-an-orcid-id-be-displayed/\">How should an ORCID iD be displayed.</a>"
+
+msgid "orcid.failure.contact"
+msgstr "Please contact the server manager with your name, ORCID iD, and details of your submission."
+
+msgid "orcid.manager.settings.sendMailToAuthorsOnPublication"
+msgstr "Send an e-mail to request ORCID authorization from authors when a preprint is accepted or its review is skipped, i.e. when it goes to copyediting"
+
+msgid "orcid.manager.status.configuration.journal"
+msgstr "Server-wise configured"
+
+msgid "orcid.verify.sendSubmissionToOrcid.soon"
+msgstr "Your preprint will be added to your ORCID record in a few minutes."
+
+msgid "plugins.importexport.common.error.unknownContext"
+msgstr "The specified server path, \"{$contextPath}\", does not exist."
+
+msgid "preprint.entry"
+msgstr "Preprint entry"
+
+msgid "publication.access.openAccess.description"
+msgstr "Everyone can read this preprint."
+
+msgid "publication.alreadyScheduled"
+msgstr "This version is scheduled to be posted already."
+
+msgid "publication.copyrightYearBasis.issueDescription"
+msgstr "The copyright year will be set automatically when this is posted."
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr "The copyright year will be set automatically based on the posted date."
+
+msgid "publication.datePublished"
+msgstr "Date Posted"
+
+msgid "publication.datePublished.description"
+msgstr "The posted date is set when the preprint is posted. If you enter a date to come, the preprint is scheduled and goes online on that day. Enter a date in the past only if you need to backdate it."
+
+msgid "publication.editDisabled"
+msgstr "This version has been posted and can not be edited."
+
+msgid "publication.editorEditWarning"
+msgstr "Warning: This version has been posted. Editing it changes what readers see."
+
+msgid "publication.event.published"
+msgstr "The submission was posted."
+
+msgid "publication.event.scheduled"
+msgstr "The submission was scheduled to be posted."
+
+msgid "publication.event.unpublished"
+msgstr "The submission was unposted."
+
+msgid "publication.event.versionPublished"
+msgstr "A new version was posted."
+
+msgid "publication.event.versionScheduled"
+msgstr "A new version was scheduled to be posted."
+
+msgid "publication.event.versionUnpublished"
+msgstr "This version was unposted and is no longer publicly available."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inactive)"
+
+msgid "publication.invalidSubmission"
+msgstr "The submission for this preprint could not be found."
+
+msgid "publication.jats.disableVisibilityMessage"
+msgstr "This will remove the JATS XML download option from the public preprint page. Are you sure you want to disable this?"
+
+msgid "publication.journalIdentity"
+msgstr "Server Identity"
+
+msgid "publication.pages.description"
+msgstr "Enter page numbers for this publication, if applicable."
+
+msgid "publication.publicationDate"
+msgstr "Publication Date"
+
+msgid "publication.publicationSettings"
+msgstr "Publication Settings"
+
+msgid "publication.publicationSettings.urlPath.description"
+msgstr "Set a custom URL for this publication, or leave blank to use the default."
+
+msgid "publication.publish"
+msgstr "Post"
+
+msgid "publication.publish.confirmation"
+msgstr "All requirements have been met. Are you sure you want to post this?"
+
+msgid "publication.publish.requirements"
+msgstr "The following requirements must be met before this can be posted."
+
+msgid "publication.publishedIn"
+msgstr "Published in <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.references.lookupDisabled"
+msgstr "The settings of the server do not allow to look up references."
+
+msgid "publication.relation.description"
+msgstr "Please indicate if this preprint has been published or submitted for publication elsewhere."
+
+msgid "publication.relation.label"
+msgstr "Relation status"
+
+msgid "publication.relation.none"
+msgstr "This preprint has not been published elsewhere."
+
+msgid "publication.relation.published"
+msgstr "This preprint has been published elsewhere."
+
+msgid "publication.relation.unknown"
+msgstr "This preprint's relations have not been entered."
+
+msgid "publication.relation.vorDoi"
+msgstr "DOI of the published preprint"
+
+msgid "publication.required.declined"
+msgstr "A declined submission can not be posted."
+
+msgid "publication.scheduledForPublication.versionStage.description"
+msgstr "A submission cannot be published if it's still an \"Unassigned Version\". You need to assign a preprint stage before publishing"
+
+msgid "publication.scheduledIn"
+msgstr "Scheduled for publication in <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.section.description"
+msgstr "Choose the section where this preprint will appear."
+
+msgid "publication.status.published"
+msgstr "Posted"
+
+msgid "publication.status.unscheduled"
+msgstr "Unposted"
+
+msgid "publication.unpublish"
+msgstr "Unpost"
+
+msgid "publication.unpublish.confirm"
+msgstr "Are you sure you don't want this to be posted?"
+
+msgid "publication.unschedule.confirm"
+msgstr "Are you sure you don't want this to be scheduled to be posted?"
+
+msgid "publication.version.details"
+msgstr "Details for version {$version}"
+
+msgid "review.anonymousPeerReview"
+msgstr "<p>To ensure the integrity of anonymous peer-review, every effort should be made to prevent the identities of the authors and reviewers from being known to each other. This involves the authors, editors, and reviewers (who upload documents as part of their review) checking to see if the following steps have been taken with regard to the text and the file properties:</p>\n<ul><li>The authors of the document have deleted their names from the text, with \"Author\" and year used in the references and footnotes, instead of the authors' name, preprint title, etc.</li>\n<li>The authors of the document have removed personal information from the file properties by taking the following steps:\n<ul><li>Microsoft Word for Windows:\n<ul><li>Go to File</li>\n<li>Select Info</li>\n<li>Click on Check for Issues</li>\n<li>Click on Inspect Document</li>\n<li>In the Document Inspector dialog box, select the check boxes to choose the type of hidden content that you want inspected.</li>\n<li>Click Remove All</li>\n<li>Click Close</li>\n<li>Save the document</li></ul></li>\n<li>Microsoft Word for MacOS:\n<ul><li>Go to Tools</li>\n<li>Click Protect Document</li>\n<li>Select Remove personal information for this file on save</li>\n<li>Click OK and save the file</li></ul></li>\n<li>Adobe Acrobat (PDF):\n<ul><li>Go to File</li>\n<li>Select Properties</li>\n<li>Remove any name in the author field</li>\n<li>Click OK</li>\n<li>Save the document</li></ul></li></ul></li></ul>\n"
+
+msgid "reviewer.article.recommendation"
+msgstr "Recommendation"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Review Steps"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Select a recommendation and submit the review to complete the process. You should enter a review or upload a file before selecting a recommendation."
+
+msgid "reviewer.submission.reviewRound.metadata"
+msgstr "Preprint Metadata"
+
+msgid "search.allJournals"
+msgstr "All Servers"
+
+msgid "search.authorDetails"
+msgstr "Author Details"
+
+msgid "search.cli.rebuildIndex.indexing"
+msgstr "Indexing \"{$serverName}\""
+
+msgid "search.cli.rebuildIndex.result"
+msgstr "{$numIndexed} preprints scheduled for indexation"
+
+msgid "search.journal"
+msgstr "By Server"
+
+msgid "search.results.orderBy"
+msgstr "Order results by"
+
+msgid "search.results.orderBy.article"
+msgstr "Preprint Title"
+
+msgid "search.results.orderBy.author"
+msgstr "Author"
+
+msgid "search.results.orderBy.date"
+msgstr "Posted Date"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Popularity (All Time)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Popularity (Last Month)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relevance"
+
+msgid "search.results.orderDir.asc"
+msgstr "Ascending"
+
+msgid "search.results.orderDir.desc"
+msgstr "Descending"
+
+msgid "search.searchFor"
+msgstr "Search preprints for"
+
+msgid "section.abbreviation"
+msgstr "Abbreviation"
+
+msgid "section.any"
+msgstr "Any Section"
+
+msgid "section.description"
+msgstr "Section archive Description"
+
+msgid "section.pathDescription"
+msgstr "Section URL Path. Use hyphens (-) instead of spaces."
+
+msgid "section.section"
+msgstr "Section"
+
+msgid "section.title"
+msgstr "Section title"
+
+msgid "settings.roles.gridDescription"
+msgstr "Roles are groups of users in the server who are given access to different permission levels and associated workflows within the server. There are five different permission levels: Server Managers have access to everything in the server (all content and settings); Moderators have access to all preprints that are assigned to them, and post or decline them; Authors work on their own submissions; Editorial Board Members and Readers have no access to submissions."
+
+msgid "settings.roles.removeText"
+msgstr "You are about to remove this role from this server. Nobody has had it so far. Do you want to continue?"
+
+msgid "site.contentNotOnline"
+msgstr "This server does not publish its preprints on this website."
+
+msgid "site.homeBlock.aboutContext"
+msgstr "About the Server with Homepage Menu"
+
+msgid "site.journalNotEnabled"
+msgstr "This server is not open to readers yet. Only people with a role in it can see its pages."
+
+msgid "site.noAccess"
+msgstr "Requires a subscription or purchase"
+
+msgid "site.noJournals"
+msgstr "There are no servers available."
+
+msgid "site.upgradeAvailable.admin"
+msgstr "There is a new version of OPS available! You are currently using OPS {$currentVersion}. The most recent version is OPS {$latestVersion}. Please visit <a href=\"https://pkp.sfu.ca/ops/ops_download/\" target=\"_new\">this page</a> to download the most recent version and find upgrade instructions."
+
+msgid "site.upgradeAvailable.manager"
+msgstr "There is a new version of OPS available! You are currently using OPS {$currentVersion}. The most recent version is OPS {$latestVersion}. Please contact your Site Administrator ({$siteAdminName}, <a href=\"mailto:{$siteAdminEmail}\">{$siteAdminEmail}</a>) to notify them of this new release. More information can be found <a href=\"https://pkp.sfu.ca/ops/ops_download/\" target=\"_new\">here</a>."
+
+msgid "stageParticipants.recommendOnly"
+msgstr "This participant is only allowed to recommend an editorial decision and will require an authorised moderator to record editorial decisions."
+
+msgid "stats.context.downloadReport.description"
+msgstr "Download a CSV/Excel spreadsheet with usage statistics for this server matching the following parameters."
+
+msgid "stats.context.downloadReport.downloadContext"
+msgstr "Download Server"
+
+msgid "stats.context.downloadReport.downloadContext.description"
+msgstr "The number of server's index page views."
+
+msgid "stats.context.tooltip.label"
+msgstr "About server statistics"
+
+msgid "stats.context.tooltip.text"
+msgstr "Number of visitors viewing the server's index page."
+
+msgid "stats.contextStats"
+msgstr "Server Stats"
+
+msgid "stats.description.daysToDecision"
+msgstr "The number of days it takes for most submissions to receive the first editorial decision, such as desk rejection or send for review.<br><br>These figures indicate that 80% of submissions reach the decision within the given number of days.<br><br>This statistic attempts to describe when the majority of authors submitting to your server can expect a decision."
+
+msgid "stats.name.submissionsPublished"
+msgstr "Submissions Posted"
+
+msgid "stats.publicationStats"
+msgstr "Preprint Stats"
+
+msgid "stats.publications.abstracts"
+msgstr "Abstracts"
+
+msgid "stats.publications.countOfTotal"
+msgstr "{$count} of {$total} preprints"
+
+msgid "stats.publications.details"
+msgstr "Preprint Details"
+
+msgid "stats.publications.downloadReport.description"
+msgstr "Download a CSV/Excel spreadsheet with usage statistics for preprints matching the following parameters."
+
+msgid "stats.publications.downloadReport.downloadSubmissions"
+msgstr "Download Preprints"
+
+msgid "stats.publications.downloadReport.downloadSubmissions.description"
+msgstr "The number of abstract views and file downloads for each preprint."
+
+msgid "stats.publications.none"
+msgstr "No preprints were found with usage statistics matching these parameters."
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Total abstract views by date"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Total file views by date"
+
+msgid "submission.articleNumber"
+msgstr "Preprint Number"
+
+msgid "submission.articleNumber.description"
+msgstr "The preprint number can be used in citations and other metadata instead of page numbers."
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "For author and editor"
+
+msgid "submission.comments.canShareWithAuthor.description"
+msgstr "These comments will be shared with the author and editor. If this is an open peer review, they will also appear publicly alongside the preprint."
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "For editor"
+
+msgid "submission.complete"
+msgstr "Approved"
+
+msgid "submission.copyediting"
+msgstr "Copyediting"
+
+msgid "submission.copyright.description"
+msgstr "Please read and understand the copyright terms for submissions to this preprint server."
+
+msgid "submission.copyrightHolder.description"
+msgstr "Copyright will be assigned automatically to {$copyright} when this is posted."
+
+msgid "submission.copyrightOther.description"
+msgstr "Assign copyright for posted submissions to the following party."
+
+msgid "submission.dashboard.view.needsEditor"
+msgstr "Needs moderator"
+
+msgid "submission.dashboard.view.published"
+msgstr "Posted"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "Scheduled for posting"
+
+msgid "submission.forTheEditors"
+msgstr "For Readers"
+
+msgid "submission.form.summaryOfChanges.description"
+msgstr "Describe the key changes made in this version - for example, corrected figures, updated data, or revised methodology. The moderator will review this before it appears publicly."
+
+msgid "submission.incomplete"
+msgstr "Awaiting Approval"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "URL of remotely-hosted content"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "This galley will be available at a separate website."
+
+msgid "submission.license.description"
+msgstr "The license will be set automatically to <a href='{$licenseUrl}' target='_blank'>{$licenseName}</a> when this is posted."
+
+msgid "submission.list.assignEditor"
+msgstr "Assign Moderator"
+
+msgid "submission.metadataDescription"
+msgstr "These specifications are based on the Dublin Core metadata set, an international standard used to describe content."
+
+msgid "submission.pageProofs"
+msgstr "Proofreading"
+
+msgid "submission.participant.notInRole"
+msgstr "This person does not have the role in this server any more."
+
+msgid "submission.preview"
+msgstr "This is a preview and has not been posted."
+
+msgid "submission.publication"
+msgstr "Preprint"
+
+msgid "submission.publications"
+msgstr "Preprints"
+
+msgid "submission.queries.production"
+msgstr "Production Tasks & Discussions"
+
+msgid "submission.reviewRound.authorResponse.delete.message.publiclyVisible"
+msgstr "This will delete the response, and it will not appear on the preprint page. It will also clear the request, so the editor will need to request a response again. This action cannot be undone."
+
+msgid "submission.reviewRound.authorResponse.saveChanges.message"
+msgstr "This author response is publicly visible. Saving your changes will update it immediately on the public preprint page. All modifications will be recorded in the activity log."
+
+msgid "submission.round"
+msgstr "Round&nbsp;{$round}"
+
+msgid "submission.search"
+msgstr "Preprint Search"
+
+msgid "submission.sectionNotFound"
+msgstr "The section for this submission could not be found."
+
+msgid "submission.sectionOptions"
+msgstr "Section Options"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Only editorial staff are allowed to submit to this section."
+
+msgid "submission.stage.published"
+msgstr "Posted"
+
+msgid "submission.status.published"
+msgstr "Posted"
+
+msgid "submission.status.scheduled"
+msgstr "Scheduled"
+
+msgid "submission.submit.complete.canPost"
+msgstr "Thank you for submitting your preprint. You can now <a href=\"{$workflowUrl}\">post your preprint</a> publicly."
+
+msgid "submission.submit.contributorRole"
+msgstr "Contributor's role"
+
+msgid "submission.submit.coverNote"
+msgstr "Comments for the Moderator"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Start a New Submission in"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "New Submission"
+
+msgid "submission.submit.noContext"
+msgstr "This submission's server could not be found."
+
+msgid "submission.submit.privacyStatement"
+msgstr "Privacy Statement"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Submission Checklist"
+
+msgid "submission.submit.userGroup"
+msgstr "Submit in my role as..."
+
+msgid "submission.submit.whatNext.description"
+msgstr "The server has been notified of your submission, and you've been emailed a confirmation for your records.  Once a moderator has looked at the submission, they will contact you."
+
+msgid "submission.submit.whatNext.descriptionWithoutEmail"
+msgstr "The server has been notified of your submission. Once a moderator has looked at the submission, they will contact you."
+
+msgid "submission.takenOffline"
+msgstr "A moderator has taken this preprint offline. Only a moderator can post it again."
+
+msgid "submission.title"
+msgstr "Preprint Title"
+
+msgid "submission.upload.fileContents"
+msgstr "Preprint Component"
+
+msgid "submission.upload.selectComponent"
+msgstr "Select preprint component"
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Add any information that you think our moderators should know before posting your preprint."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "Are you sure you want to submit <strong>{$title}</strong> to <strong>{$context}</strong>? Once you submit, a moderator will review the preprint before posting it online."
+
+msgid "submission.wizard.confirmSubmit.canPublish"
+msgstr "Are you sure you want to submit <strong>{$title}</strong> to <strong>{$context}</strong>? Once you submit, you will be able to review your submission and post it online."
+
+msgid "submission.wizard.noSectionAllowed.description"
+msgstr "You are not allowed to submit to this server because submissions to all sections of this server have been deactivated or restricted. If you believe this is an error, please contact <a href='mailto:{$email}'>{$name}</a>."
+
+msgid "submission.wizard.notAllowed.description"
+msgstr "You are not allowed to submit to this server because authors must be registered by the editorial staff. If you believe this is an error, please contact <a href='mailto:{$email}'>{$name}</a>."
+
+msgid "submission.wizard.sectionClosed.message"
+msgstr "{$contextName} is not accepting submissions to the {$section} section. If you need help recovering your submission, please contact <a href=\"mailto:{$email}\">{$name}</a>."
+
+msgid "submissions.browseByCategory.viewCategory"
+msgstr "View Category"
+
+msgid "submissions.published"
+msgstr "Posted"
+
+msgid "submissions.published.viewAllIn"
+msgstr "View all publications in {$name}"
+
+msgid "submissions.queuedReview"
+msgstr "In Review"
+
+msgid "submissions.search.searchBy"
+msgstr "Search by author, title or keyword"
+
+msgid "user.authorization.contextRequired"
+msgstr "You cannot call this operation without a context (press, server, conference, etc)."
+
+msgid "user.authorization.noContext"
+msgstr "No server in context!"
+
+msgid "user.authorization.representationNotFound"
+msgstr "The requested galley could not be found."
+
+msgid "user.masthead.update.message"
+msgstr "This will update whether this user appears on the server masthead for the selected role. The user will be notified of this change."
+
+msgid "user.noRoles.selectUsersWithoutRoles"
+msgstr "Include users with no roles in this server."
+
+msgid "user.profile.form.hideOtherContexts"
+msgstr "Hide other servers"
+
+msgid "user.profile.form.showOtherContexts"
+msgstr "Register with other servers"
+
+msgid "user.profile.profileImage"
+msgstr "Profile Image"
+
+msgid "user.register.authorDescription"
+msgstr "Able to submit items to the server."
+
+msgid "user.register.contextsPrompt"
+msgstr "Which servers on this site would you like to register with?"
+
+msgid "user.register.form.missingContextConsent"
+msgstr "You must consent to the privacy statement for any server with which you are registering."
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "You must consent to this site's privacy statement."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "The password you entered is not long enough."
+
+msgid "user.register.form.privacyConsentThisContext"
+msgstr "Yes, I agree to have my data collected and stored according to this server's <a href=\"{$privacyUrl}\" target=\"_blank\">privacy statement</a>."
+
+msgid "user.register.noContextReviewerInterests"
+msgstr "If you requested to be a reviewer, please enter your subject interests."
+
+msgid "user.register.otherContextRoles"
+msgstr "Request the following roles."
+
+msgid "user.register.privacyStatement"
+msgstr "Privacy Statement"
+
+msgid "user.register.registrationDisabled"
+msgstr "This server is currently not accepting user registrations."
+
+msgid "user.register.reviewerInterests"
+msgstr "Identify reviewing interests (substantive areas and research methods):"
+
+msgid "user.register.selectContext"
+msgstr "Select a server to register with:"
+
+msgid "user.reviewerPrompt"
+msgstr "Would you be willing to review submissions to this server?"
+
+msgid "user.reviewerPrompt.optin"
+msgstr "Yes, I would like to be contacted with requests to review submissions to this server."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Yes, request the {$userGroup} role."
+
+msgid "user.role.editor"
+msgstr "Moderator"
+
+msgid "user.role.editors"
+msgstr "Moderators"
+
+msgid "user.role.manager"
+msgstr "Manager"
+
+msgid "user.role.managers"
+msgstr "Server Managers"
+
+msgid "user.role.subEditor"
+msgstr "Moderator"
+
+msgid "user.role.subEditors"
+msgstr "Moderators"
+
+msgid "userAccess.search"
+msgstr "Enter a user's name, role (e.g. Moderator), or affiliation"
+
+msgid "userComment.previousVersion.desc"
+msgstr "The comments below respond to earlier versions of this preprint."
+
+msgid "userInvitation.enterDetails.stepDescription"
+msgstr "You can invite them to take up a role in OPS"
+
+msgid "userInvitation.modal.message"
+msgstr "{$email} has been invited to a new role in OPS. The invitation is listed under Invitations on the Users & Roles page while it awaits their answer."
+
+msgid "userInvitation.roleTable.journalMasthead"
+msgstr "Server Masthead"
+
+msgid "userInvitation.search.userFound"
+msgstr "The user already exists in the server"
+
+msgid "userInvitation.search.userNotFound"
+msgstr "The user does not have a role in this server"
+
+msgid "userInvitation.searchUser.stepDescription"
+msgstr "Search for the user by email address, username or ORCID iD. Enter at least one of these to get started. If the user does not exist, you can invite them to take on roles and become part of your server. If the user already exists in the system, you can view their information and invite them to take on additional roles."
+
+msgid "userInvitation.sendMail.stepDescription"
+msgstr "Send the user an email to let them know about the invitation, next steps, server GDPR policies and ORCID verification"
+
+msgid "notification.type.messageFromJournal"
+msgstr "A message from the server to everybody with your role."
+
+msgid "account.isDefaultRole"
+msgstr "This role comes with the server and cannot be removed."
+
+msgid "publication.scheduledOn"
+msgstr "To be posted on {$date}"
+
+msgid "submission.event.orcid.workFailed"
+msgstr "The preprint could not be sent to the ORCID record of {$contributorName}. {$reason}"
+
+msgid "submission.event.orcid.workSent"
+msgstr "The preprint was added to the ORCID record of {$contributorName}."
+
+msgid "section.default.title"
+msgstr "Preprints"
+
+msgid "section.default.abbrev"
+msgstr "PRE"
+
+msgid "section.default.policy"
+msgstr ""
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Initial submission completed."
+
+msgid "submission.citations.structured.citationsMetadataLookup.description"
+msgstr "Structuring and Metadata Lookup is enabled for this Server. The system will process your references and retrieve DOIs and other metadata from external sources. This may take some time, but you can continue working on your submission and return to this page later to view the updated structured citations. "
+
+msgid "editor.allSections"
+msgstr "All sections"
+
+msgid "emails.orcidRequestUpdateScope.body"
+msgstr "Dear {$recipientName},<br>\n<br>\nYou are listed as a contributor on the preprint \"{$submissionTitle}\" to {$contextName}.\n<br>\n<br>\nYou have previously authorized {$contextName} to list your ORCID id on the site, and we require updated permissions to add your contribution to your ORCID profile.<br>\nVisit the link to the official ORCID website, login with your profile and authorize the access by following the instructions.<br>\n<br>\n<a href=\"{$authorOrcidUrl}\" style=\"display: inline-flex; align-items: center; background-color: white; text-align: center; padding: 10px 20px; text-decoration: none; border-radius: 5px; border: 2px solid #d7d4d4;\"><img id=\"orcid-id-logo\" src=\"https://info.orcid.org/wp-content/uploads/2020/12/ORCIDiD_icon16x16.png\" width='16' height='16' alt=\"ORCID iD icon\" style=\"display: block; margin: 0 .5em 0 0; padding: 0; float: left;\"/>Register or Connect your ORCID iD</a><br/>\n<br>\n<br>\nClick here to update your account with ORCID: <a href=\"{$authorOrcidUrl}\">{$authorOrcidUrl}.</a>\n<br>\n<br>\n<a href=\"{$orcidAboutUrl}\">More about ORCID at {$contextName}</a><br/>\n<br>\n<br>\nIf you have any questions, please contact me.<br>\n<br>\n{$contextSignature}<br>\n"
+
+msgid "emails.postedAck.body"
+msgstr "{$recipientName}:<br />\n<br />\nYour preprint, &quot;{$submissionTitle}&quot; has been posted online on {$contextName}.<br />\n<br />\nPreprint URL: <a href=\"{$submissionUrl}\">{$submissionUrl}</a><br />\n<br />\nIf you have any questions, please contact me.<br />\n<br />\n{$contextSignature}"
+
+msgid "emails.postedAck.subject"
+msgstr "Preprint Posted Acknowledgement"
+
+msgid "emails.postedNewVersionAck.body"
+msgstr "<p>Dear {$recipientName},</p><p>Thank you for posting a new version of your preprint to {$contextName}. The new version is now <a href=\"{$submissionPublishedUrl}\">available</a>.</p><p>If you have any questions, please contact me.</p>{$contextSignature}"
+
+msgid "emails.postedNewVersionAck.subject"
+msgstr "New Version Posted Acknowledgement"
+
+msgid "emails.submissionAckCanPost.body"
+msgstr "<p>Dear {$recipientName},</p><p>Thank you for your submission to {$contextName}. This is an automated message to let you know that we have received your preprint, {$submissionTitle}. As a trusted author, no moderation is required, so we invite you to <a href=\"{$authorSubmissionUrl}\">post your preprint</a> as soon as you are ready.</p><p>If you have been logged out, you can login again with the username {$recipientUsername}.</p><p>Thank you for considering {$contextName} as a venue for your work.</p>{$contextSignature}"
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>Dear {$recipientName},</p><p>The following preprint has been submitted and there is no moderator assigned.</p><p><a href=\"{$submissionUrl}\">\"{$submissionTitle}\"</a><br />{$authors}</p><p><b>Abstract</b></p>{$submissionAbstract}<p>Please assign a moderator who will be responsible for the preprint by clicking the title above and assigning a moderator under the Participants section.</p><hr><p>This is an automated email from <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "A new submission needs a moderator to be assigned: \"{$submissionTitle}\""
+
+msgid "mailable.authorPublicationPublished.body"
+msgstr "<p>Dear {$recipientName},</p><p>Your preprint, {$publicationTitle}, has been posted on {$contextName}.</p><p>To view your preprint, please visit <a href=\"{$publicationPublishedUrl}\">{$publicationPublishedUrl}</a>.</p>"
+
+msgid "mailable.authorPublicationPublished.description"
+msgstr "An automated email sent to authors when a version of their preprint is posted, on servers that send no acknowledgement of it"
+
+msgid "mailable.authorPublicationPublished.name"
+msgstr "Preprint Posted"
+
+msgid "mailable.authorPublicationPublished.subject"
+msgstr "Preprint Posted"
+
+msgid "mailable.postedAck.description"
+msgstr "This email is automatically sent to an author when the preprint is posted online on the server."
+
+msgid "mailable.postedAck.name"
+msgstr "Posted Acknowledgement"
+
+msgid "mailable.postedNewVersionAck.description"
+msgstr "This email is sent to the author when a new version of their preprint is posted."
+
+msgid "mailable.postedNewVersionAck.name"
+msgstr "New Version Posted"
+
+msgid "mailable.submissionAckCanPost.description"
+msgstr "This email is automatically sent to an author when they make a submission and no moderation is required. The author can post their preprint immediately."
+
+msgid "mailable.submissionAckCanPost.name"
+msgstr "Submission Acknowledgement (No Moderation Required)"
+
+msgid "manager.posting.acknowledgement"
+msgstr "Emails to authors"
+
+msgid "manager.posting.noScreening"
+msgstr "No further conditions. Plugins can add some."
+
+msgid "manager.posting.postedAcknowledgement"
+msgstr "Send an email to all authors when a preprint or a new version of it is posted."
+
+msgid "manager.setup.authorScreening"
+msgstr "Author Screening"
+
+msgid "notification.type.publicationPublished"
+msgstr "A version of your preprint, \"{$title}\", was posted."
+
+msgid "publication.relation.missing"
+msgstr "Please indicate whether this preprint has been published elsewhere."
+
+msgid "publication.schedule.confirmation"
+msgstr "All requirements have been met. This will be posted on {$date}. Are you sure you want to schedule it?"
+
+msgid "submission.licenseUrl.missing"
+msgstr "No license selected."
+
+msgid "admin.contexts.enableContextInstructions"
+msgstr "Enable this preprint server to appear publicly on the site"
+
+msgid "manager.setup.contextThumbnail"
+msgstr "Server thumbnail"
+
+msgid "manager.setup.contextThumbnail.description"
+msgstr ""
+"A small logo or representation of the server that can be used in lists of "
+"servers."
+
+msgid "manager.payment.options.enablePayments"
+msgstr ""
+"Payments will be enabled for this server. Note that users will be required "
+"to log in to make payments."
+
+msgid "manager.distribution.publishingMode"
+msgstr "Posting Mode"
+
+msgid "manager.distribution.publishingMode.openAccess"
+msgstr "The server will provide open access to its contents."
+
+msgid "manager.distribution.publishingMode.none"
+msgstr "OPS will not be used to post the server's contents online."
+
+msgid "doi.manager.settings.galleysWithDescription"
+msgstr "Preprint galleys, such as a published PDF"
+
+msgid "manager.setup.serverAbbreviation"
+msgstr "Server Abbreviation"
+
+msgid "manager.setup.sponsoringOrganization"
+msgstr "Sponsoring organization"
+
+msgid "admin.contexts.createInstructions"
+msgstr "You will automatically be enrolled as the manager of this server. After creating a new server, you will be redirected to its settings wizard, to complete the initial server setup."
+
+msgid "admin.contexts.noneCreated"
+msgstr "No servers have been created."
+
+msgid "manager.setup.resetPermissions.started"
+msgstr "The permissions of all posted preprints are being reset. This can take some minutes."
+
+msgid "section.sections"
+msgstr "Sections"
+
+msgid "manager.statistics.counterR5Reports.about"
+msgstr "How often the preprints were opened, counted as libraries expect it (COUNTER, release 5)."
+
+msgid "manager.statistics.reports.users.description"
+msgstr "Everybody with a role in the server, with names, addresses and roles."
+
+msgid "manager.identifiers.error.notUsed"
+msgstr "The server does not use {$identifier} for this. See the settings of the plugin."
+
+msgid "manager.identifiers.error.inUse"
+msgstr "\"{$identifier}\" belongs to something else on this server already. Every item needs its own."
+
+msgid "api.dois.400.noRegistrationAgencyConfigured"
+msgstr "No DOI registration agency has been configured for this server."
+
+msgid "article.return"
+msgstr "Return to Preprint Details"
+
+msgid "site.journalView"
+msgstr "View Server"
+
+msgid "about.aboutOJSJournal"
+msgstr ""
+"This server uses Open Preprint Systems {$ojsVersion}, which is open source "
+"preprint server management software developed, supported, and freely "
+"distributed by the Public Knowledge Project under the GNU General Public "
+"License. Visit PKP's website to <a href=\"https://pkp.sfu.ca\">learn more "
+"about the software</a>. Please <a href=\"{$contactUrl}\">contact the server</"
+"a> directly with questions about the server and submission of preprints."
+
+msgid "about.aboutOJSSite"
+msgstr ""
+"This site uses Open Preprint Systems {$ojsVersion}, which is open source "
+"preprint server management software developed, supported, and freely "
+"distributed by the Public Knowledge Project under the GNU General Public "
+"License. Visit PKP's website to <a href=\"https://pkp.sfu.ca\">learn more "
+"about the software</a>. Please contact the site directly with questions "
+"about its servers and submissions of preprints."
+
+msgid "archive.archives"
+msgstr "Archives"
+
+msgid "archive.noSubmissions"
+msgstr "Nothing has been posted on this server yet."
+
+msgid "publication.galley.downloads"
+msgstr "Downloads: {$downloads}"
+
+msgid "section.emptySection"
+msgstr "Nothing has been posted in this section yet."
+
+msgid "submission.dates"
+msgstr "Submitted {$submitted} - Posted {$published}"
+
+msgid "submission.numberOfVersions"
+msgstr "Versions: {$numberOfVersions}"
+
+msgid "manager.navigationMenus.archives.description"
+msgstr "Link to the list of all preprints."
+
+msgid "account.leaveRoleInUse"
+msgstr "You are still working on submissions in these roles: {$roles}. Without the role you cannot open them any more. Do you want to give it up all the same?"
+
+msgid "settings.roles.recommendOnly"
+msgstr "This role is only allowed to recommend a decision and will require an authorised moderator to record a final decision."
+
+msgid "publication.scheduledForPublication.reviewDetails.description"
+msgstr "Before posting this preprint, please take a moment to review some of the entered important details. This is your opportunity to assign a version name and ensure all necessary information is correct."

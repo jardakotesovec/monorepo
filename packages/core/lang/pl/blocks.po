@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.browse"
+msgstr "Przeglądaj"
+
+msgid "plugins.block.browse.displayName"
+msgstr "Dział przeglądu"
+
+msgid "plugins.block.browse.category"
+msgstr "Kategorie"
+
+msgid "plugins.block.developedBy.displayName"
+msgstr "Blok \"Opracowane przez\""
+
+msgid "plugins.block.developedBy.blockTitle"
+msgstr "Opracowane przez"
+
+msgid "plugins.block.information.displayName"
+msgstr "Element blokowy Informacje"
+
+msgid "plugins.block.information.link"
+msgstr "Informacje"
+
+msgid "plugins.block.languageToggle.displayName"
+msgstr "Wyświetlany język"
+
+msgid "plugins.block.makeSubmission.displayName"
+msgstr "Blok \"Prześlij pracę\""
+
+msgid "plugins.block.makeSubmission.linkLabel"
+msgstr "Prześlij pracę"
+
+msgid "plugins.generic.customBlockManager.customBlocks"
+msgstr "Niestandardowy blok"
+
+msgid "plugins.generic.customBlockManager.blockName"
+msgstr "Nazwa bloku"
+
+msgid "plugins.generic.customBlockManager.addBlock"
+msgstr "Dodaj blok"
+
+msgid "plugins.generic.customBlockManager.noneCreated"
+msgstr "Nie utworzono żadnych niestandardowych bloków."
+
+msgid "plugins.generic.customBlock.content"
+msgstr "Zawartość"
+
+msgid "plugins.generic.customBlock.nameSuffix"
+msgstr "(Blok niestandardowy)"
+
+msgid "plugins.generic.customBlock.showName"
+msgstr "Pokaz nazwę"
+
+msgid "plugins.generic.customBlock.showName.description"
+msgstr "Wyświetla nazwę bloku nad jego zawartością."

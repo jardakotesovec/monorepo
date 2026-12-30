@@ -1,0 +1,99 @@
+msgid ""
+msgstr ""
+"Language: is\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "Hafa samband"
+
+msgid "article.abstract"
+msgstr "Útdráttur"
+
+msgid "article.authors"
+msgstr "Höfundar"
+
+msgid "article.details"
+msgstr "Nánar"
+
+msgid "article.metadata"
+msgstr "Lýsigögn"
+
+msgid "article.subject"
+msgstr "Lykilorð"
+
+msgid "common.payment"
+msgstr "Greiðsla"
+
+msgid "editor.article.coverImage"
+msgstr "Forsíðumynd"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Eyðublöð"
+
+msgid "manager.language.submissions"
+msgstr "Innsendingar"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Notendur verða að vera skráðir og innskáðir til að geta skoðað efni í opnum "
+"aðgangi."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Óvirk)"
+
+msgid "publication.publicationDate"
+msgstr "Útgáfudagur"
+
+msgid "reviewer.article.recommendation"
+msgstr "Ráðleggingar"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Skref ritrýni"
+
+msgid "search.authorDetails"
+msgstr "Nánar um höfund"
+
+msgid "search.results.orderBy"
+msgstr "Raða niðurstöðum eftir"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Fyrir höfund og ritstjóra"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Eingöngu fyrir ritstjóra"
+
+msgid "submission.copyediting"
+msgstr "Í yfirferð (copyediting)"
+
+msgid "submission.logType.review"
+msgstr "Ritrýni"
+
+msgid "submission.preview"
+msgstr "Forskoða"
+
+#, fuzzy
+msgid "submission.submit.submissionChecklist"
+msgstr "Gátilsti fyrir höfunda"
+
+msgid "submissions.published"
+msgstr "Útgefið"
+
+msgid "user.profile.profileImage"
+msgstr "Mynd af notanda"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Þú verður að samþykkja þessa yfirlýsingu um persónuvernd."
+
+msgid "editor.issues.pages"
+msgstr "Síður"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Þessi tengill er bara sýndur ef þú hefur skráð eitthvað í upplýsingar um tengilið undir Stillingar > Tengiliður."

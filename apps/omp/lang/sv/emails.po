@@ -1,0 +1,108 @@
+# Ramana Fragola <ramana.fragola@kb.se>, 2025.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-11-27 14:51+0000\n"
+"Last-Translator: Ramana Fragola <ramana.fragola@kb.se>\n"
+"Language-Team: Swedish <http://translate.pkp.sfu.ca/projects/omp/emails/sv/>"
+"\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Bekräftelse av återställning av lösenord"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr ""
+"Vi har mottagit en begäran om att återställa ditt lösenord för webbplatsen "
+"{$siteTitle}.<br />\n"
+"<br />\n"
+"Om du inte har begärt ett nytt lösenord kan du bortse från detta mejl — ditt "
+"lösenord kommer då inte att ändras. Om du vill återställa ditt lösenord, "
+"klicka på länken nedan.<br />\n"
+"<br />\n"
+"Återställ mitt lösenord: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n"
+"<br />\n"
+"{$siteContactName}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Bekräfta ditt användarkonto"
+
+msgid "emails.userValidateContext.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"Du har skapat ett användarkonto hos {$contextName}, men innan du kan börja "
+"använda det behöver du bekräfta din e-post. För att bekräfta din e-post, "
+"följ bara länken nedan:<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"Vänligen,<br />\n"
+"{$contextSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Verifiera ditt konto"
+
+msgid "emails.userValidateSite.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"Du har skapat ett konto hos {$siteTitle}, men du måste verifiera din e-"
+"postadress innan du kan börja använda det. Följ länken nedan:<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"Tack så mycket,<br />\n"
+"{$siteSignature}"
+
+msgid "emails.reviewerRegister.subject"
+msgstr "Registrering som granskare hos {$contextName}"
+
+msgid "emails.editorAssign.subject"
+msgstr "Du har blivit utsedd till redaktör för ett bidrag i {$contextName}"
+
+msgid "emails.reviewCancel.subject"
+msgstr "Förfrågan om granskning återkallad"
+
+msgid "emails.reviewReinstate.subject"
+msgstr "Har du fortfarande möjlighet att granska bidrag till {$contextName}?"
+
+msgid "emails.reviewDecline.subject"
+msgstr "Tackar nej till granskningsuppdrag"
+
+msgid "emails.reviewRemind.subject"
+msgstr "Påminnelse om granskning av bidrag"
+
+msgid "emails.editorDecisionAccept.subject"
+msgstr "Ditt bidrag har accepterats av {$contextName}"
+
+msgid "emails.editorDecisionSkipReview.subject"
+msgstr "Ditt bidrag har skickats till manusredigering"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Bidraget {$submissionId} är redo att redigeras hos {$contextAcronym}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Publiceringsversioner klara"
+
+msgid "emails.revisedVersionNotify.subject"
+msgstr "Reviderad version uppladdad"
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "Redaktionella aktiviteter för {$month}, {$year}"
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.announcement.body"
+msgstr ""
+"<b>{$announcementTitle}</b><br />\n"
+"<br />\n"
+"{$announcementSummary}<br />\n"
+"<br />\n"
+"Besök vår webbsida för att läsa <a href=\"{$announcementUrl}\">hela "
+"meddelandet</a>."

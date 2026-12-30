@@ -1,0 +1,101 @@
+msgid ""
+msgstr ""
+"Language: gd\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.settings"
+msgstr "Roghainnean"
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"A bheil thu airson an cleachdaiche seo a chur à comas? Ma nì thu seo, chan "
+"urrainn dhan chleachdaiche clàradh a-steach dhan t-siostam tuilleadh.\n"
+"\n"
+"’S urrainn dhut innse dhan chleachdaiche carson a chuir thu an cunntas aca à "
+"comas."
+
+msgid "manager.setup.announcements"
+msgstr "Fiosan-naidheachd"
+
+msgid "manager.setup.contextAbout"
+msgstr "Mun chlò"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "Stiùireadh grinn-deasachaidh"
+
+msgid "manager.setup.displayFeaturedBooks.label"
+msgstr "Leabhraichean brosnaichte"
+
+msgid "manager.setup.displayNewReleases.label"
+msgstr "Air ùr-fhoillseachadh"
+
+msgid "manager.setup.editorDecision"
+msgstr "Co-dhùnadh deasaiche"
+
+msgid "manager.setup.focusScope"
+msgstr "Fòcas is sgòp"
+
+msgid "manager.setup.generalInformation"
+msgstr "Fiosrachadh coitcheann"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Do dh’ùghdaran"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Do leabhar-lannaichean"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Dhan luchd-leughaidh"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Nithean air gach duilleag"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "Stiùireadh co-dhealbhachd"
+
+msgid "manager.setup.layoutTemplates.title"
+msgstr "Tiotal"
+
+msgid "manager.setup.settings"
+msgstr "Roghainnean"
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN air loidhne"
+
+msgid "manager.setup.aboutPress"
+msgstr "Mun chlò"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN clò-bhualaidh"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Stiùireadh dearbhaidh"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Ceangladh nan reifreansan"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Faclan-luirg"
+
+msgid "manager.setup.publicationFormat.code"
+msgstr "Fòrmat"
+
+msgid "manager.navigationMenus.form.navigationMenuItem.series"
+msgstr "Tagh sreath"
+
+msgid "manager.navigationMenus.form.navigationMenuItem.category"
+msgstr "Tagh roinn-seòrsa"
+
+msgid "stats.publications.countOfTotal"
+msgstr "{$count} dhe na monografaichean uile ({$total})"
+
+msgid "doi.manager.settings.enablePublicationDoi"
+msgstr "Monografaichean"
+
+msgid "doi.manager.settings.enableChapterDoi"
+msgstr "Caibideilean"
+
+msgid "doi.manager.settings.enableRepresentationDoi"
+msgstr "Fòrmatan foillseachaidh"

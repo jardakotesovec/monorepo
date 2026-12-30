@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.subscription.displayName"
+msgstr "Abonamente"
+
+msgid "plugins.block.subscription.blockTitle"
+msgstr "Abonament"
+
+msgid "plugins.block.subscription.providedBy"
+msgstr "Acces oferit de: {$institutionName}"
+
+msgid "plugins.block.subscription.comingFromIP"
+msgstr "De la {$ip}"
+
+msgid "plugins.block.subscription.loginToVerifySubscription"
+msgstr "Autentificați-vă pentru a accesa resursele numai pentru abonați."
+
+msgid "plugins.block.subscription.subscriptionRequired"
+msgstr "Pentru a accesa unele resurse este necesar un abonament."
+
+msgid "plugins.block.subscription.subscriptionRequired.learnMore"
+msgstr "Aflați mai multe"

@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Този плъгин дава възможност за присвояване на унифицирани имена на ресурси (URN, Uniform Resource Names) към изданията, статиите и типографиите в OJS."
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Броеве"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Статии"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Типографии"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Използвайте шаблона, въведен по -долу, за да генерирате URN суфикси. Използвайте %j за инициали на списанието, %v за номера на тома, %i за номера на броя, %Y за годината, %a за идентификатора на статията в OJS, %g за идентификатора на OJS типографията, %p за номера на страницата и %x за \"Персонализиран идентификатор\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "за броеве"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "за статии"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "за типографии"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Моля, въведете модела на суфикса на URN за броеве."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Моля, въведете модела на суфикса на URN за статии."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Моля, въведете модела на суфикса на URN за типографии."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%j.v%vi%i за броеве<br />%j.v%vi%i.%a за статии<br />%j.v%vi%i.%a.g%g за типографии."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr "Не можете да генерирате URN, докато тази публикация не бъде присвоена към конкретен брой на списанието."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Не можете да генерирате URN, защото в една или повече части от URN модела липсват данни. Може да се наложи да присвоите публикацията на брой, да зададете идентификатор на издател или да въведете номера на страници."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Изчистване на URN на обектите в броя"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Сигурни ли сте, че искате да изтриете URN на съществуващите обекти в броя?"

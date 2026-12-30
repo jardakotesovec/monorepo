@@ -1,0 +1,46 @@
+msgid ""
+msgstr ""
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail"
+msgstr "Gordailugilearen helbide elektronikoa"
+
+msgid "plugins.importexport.crossref.settings.form.depositorNameRequired"
+msgstr "Sartu gordailugilearen izena."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmailRequired"
+msgstr "Sartu gordailugilearen helbide elektronikoa."
+
+msgid "plugins.generic.crossref.registrationAgency.name"
+msgstr "Crossref"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName"
+msgstr "Gordailugilearen izena"
+
+msgid "plugins.generic.crossref.description"
+msgstr "Crossref-eko metadatuen bilketa eta esportazioa kudeatzen ditu"
+
+msgid "plugins.importexport.crossref.settings.form.username"
+msgstr "Erabiltzaile-izena"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName.description"
+msgstr ""
+"DOIak erregistratzen dituen erakundearen izena. Gordetako metadatuekin "
+"batera jasoko da, eta gordailua nork aurkeztu duen erregistratzeko erabiliko "
+"da."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail.description"
+msgstr ""
+"Edukiak Crossref-en erregistratzeko ardura duen pertsonaren helbide "
+"elektronikoa. Gordetako metadatuetan sartuko da, eta gordailua berresteko "
+"mezu elektronikoa bidaltzean erabiliko da."
+
+msgid "plugins.generic.crossref.successMessage"
+msgstr ""
+"Elementu honen metadatuak Crossref-en gordailutu dira. Xehetasun gehiago "
+"lortzeko, kontsultatu zure bidalketa <a href=\"https://doi.crossref.org/"
+"servlet/submissionAdmin?sf=detail&submissionID={$submissionId}\">Crossref-"
+"eko administrazio panelean</a>."

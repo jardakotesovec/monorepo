@@ -1,0 +1,116 @@
+msgid ""
+msgstr ""
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Abstrakti"
+
+msgid "article.authors"
+msgstr "Kirjoittajat"
+
+msgid "article.details"
+msgstr "Tiedot"
+
+msgid "article.metadata"
+msgstr "Metatiedot"
+
+msgid "article.subject"
+msgstr "Avainsanat"
+
+msgid "common.payment"
+msgstr "Maksu"
+
+msgid "editor.article.coverImage"
+msgstr "Kansikuva"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Lomakkeet"
+
+msgid "manager.language.submissions"
+msgstr "Käsikirjoitukset"
+
+msgid "manager.language.ui"
+msgstr "Käyttöliittymä"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Käyttäjien tulee olla rekisteröityneitä ja sisäänkirjautuneita katsellakseen "
+"avoimesti saatavilla olevaa sisältöä."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Passiivinen)"
+
+msgid "publication.journalIdentity"
+msgstr "Julkaisijan sivuston tiedot"
+
+msgid "publication.publicationSettings"
+msgstr "Luettelomerkintä"
+
+msgid "reviewer.article.recommendation"
+msgstr "Suositus"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Arvioinnin vaiheet"
+
+msgid "search.allJournals"
+msgstr "Kaikki julkaisijat"
+
+msgid "search.authorDetails"
+msgstr "Kirjoittajatiedot"
+
+msgid "search.results.orderBy"
+msgstr "Järjestä tulokset seuraavan ominaisuuden mukaan"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Kirjoittajalle ja toimittajalle"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Vain toimittajalle"
+
+msgid "submission.copyediting"
+msgstr "Tekninen toimittaminen"
+
+msgid "submission.logType.review"
+msgstr "Arviointi"
+
+msgid "submission.preview"
+msgstr "Esikatselu"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Käsikirjoituksen tarkistuslista"
+
+msgid "submissions.published"
+msgstr "Julkaistu"
+
+msgid "user.profile.profileImage"
+msgstr "Profiilikuva"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Sinun pitää hyväksyä sivuston tietosuojaselosteen ehdot."
+
+msgid "editor.issues.pages"
+msgstr "Sivut"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Tämä linkki näkyy vain, jos olet täyttänyt asetukset kohdasta Asetukset > Yhteystiedot."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Tässä luodut vertaisarviointilomakkeet annetaan arvioijien täytettäväksi, "
+"kahdesta avoimesta tekstikentästä (\"kirjoittajalle ja toimittajalle\" ja "
+"\"toimittajalle\") muodostuvan oletuslomakkeen sijaan. Arviointilomakkeita "
+"voidaan määrittää tiettyjä osastoja varten, ja toimittajilla on mahdollisuus "
+"valita käytettävä lomake arviointia osoitettaessa. Toimittajilla on kaikissa "
+"tapauksissa mahdollisuus sisällyttää arvioinnit kirjoittajan kanssa "
+"käytävään kirjeenvaihtoon."
+
+msgid "orcid.about.display"
+msgstr ""
+"Vahvistettujen ORCID-tunnisteiden yhteydessä näkyy ORCID-logo <img src=\"https://orcid.org/sites/default/files/images/orcid_16x16.png\" alt=\"iD icon\" width=\"16\" height=\"16\" border=\"0\">tekijän nimen vieressä ja julkisessa käyttäjäprofiilissa."
+"Lue lisää siitä <a href=\"https://orcid.org/blog/2013/02/22/how-should-orcid-id-be-displayed\">miten ORCID-tunniste tulisi esittää.</a>"

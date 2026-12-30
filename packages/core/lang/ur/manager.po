@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: ur\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "stats.file.type.suppFile"
+msgstr "اضافی فائل"
+
+msgid "stats.submissionsActive"
+msgstr "ارشال شدہ مقالات"
+
+msgid "manager.newSubmission"
+msgstr "نیا مقالہ ارسال کریں"

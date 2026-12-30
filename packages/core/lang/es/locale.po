@@ -1,0 +1,99 @@
+# Jordi LC <jordi.lacruz@uab.cat>, 2021, 2023, 2024, 2025.
+# Marc Bria <marc.bria@gmail.com>, 2023.
+# Guilherme Godoy <guilherme_godoy@sfu.ca>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-09-27T09:54:41-07:00\n"
+"PO-Revision-Date: 2025-04-09 13:12+0000\n"
+"Last-Translator: Jordi LC <jordi.lacruz@uab.cat>\n"
+"Language-Team: Spanish <http://translate.pkp.sfu.ca/projects/ojs/locale/es/>"
+"\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Pago Manual"
+
+msgid "payment.manual.instructions"
+msgstr "Opciones de Pago Manual"
+
+#~ msgid "manager.setup.porticoDescription"
+#~ msgstr ""
+#~ "Portico es un servicio sin ánimo de lucro comprometido con la "
+#~ "preservación de las publicaciones digitales, entre las que se incluyen "
+#~ "revistas y libros electrónicos y colecciones históricas digitalizadas. Si "
+#~ "su revista ha firmado un contrato con Portico actívelo aquí:"
+
+#~ msgid "category.category"
+#~ msgstr "Categorías"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Gestor/a de suscripciones"
+
+msgid "payment.paid"
+msgstr "Pagado"
+
+msgid "payment.unpaid"
+msgstr "No pagado"
+
+msgid "payment.waived"
+msgstr "No exigido"
+
+msgid "payment.waive"
+msgstr "Renunciar"
+
+msgid "payment.type.publication"
+msgstr "Cuota de publicación"
+
+msgid "payment.requestPublicationFee"
+msgstr "Solicitar tasa de publicación ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Rellene los campos obligatorios."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Se creó un nuevo aviso."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Directrices sobre conflictos de intereses"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Evento de envío"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Aceptar este envío"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Publicable con modificaciones"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Reenviar para revisión"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Reenviar a otra publicación"
+
+msgid "reviewer.article.decision.decline"
+msgstr "No publicable"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Ver comentarios"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"El editor/a {$editorName} fijó la recomendación para la ronda de revisión "
+"{$round} del envío {$submissionId} en nombre del revisor/a {$reviewerName}."
+
+msgid "payment.payNow"
+msgstr "Pagar ahora"
+
+msgid "payment.paymentReceived"
+msgstr "Pago recibido"

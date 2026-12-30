@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Tento plugin umožňuje přiřazení jednotných názvů zdrojů (Uniform Resource Names) k monografiím, kapitolám, publikačním formátům a souborům v OMP."
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Monografie"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Kapitoly"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Publikační formáty"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Soubory"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Pro generování URN suffixu použijte následující vzor. Použijte %p pro iniciály nakladatelsví, %m pro ID monografie, %c pro ID kapitoly, %f pro ID publikačního formátu, %s pro ID souboru a %x pro \"Vlastní identifikátor\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "pro monografie"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.chapters"
+msgstr "pro kapitoly"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "pro publikační formáty"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.files"
+msgstr "pro soubory"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Zadejte, prosím, vzor URN pro monografie."
+
+msgid "plugins.pubIds.urn.manager.settings.urnChapterSuffixPatternRequired"
+msgstr "Zadejte, prosím, vzor URN pro kapitoly."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Zadejte, prosím, vzor URN pro publikační formáty."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSubmissionFileSuffixPatternRequired"
+msgstr "Zadejte, prosím, vzor URN pro soubory."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%p.%m pro monografie<br />%p.%m.c%c pro kapitoly<br />%p.%m.%f pro publikační formáty<br />%p.%m.%s pro soubory."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Nelze vygenerovat URN, protože v jedné nebo více částech vzoru URN chybí data. Možná budete muset publikaci přiřadit problém, nastavit ID vydavatele nebo zadat čísla stránek."

@@ -1,0 +1,109 @@
+msgid ""
+msgstr ""
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Abstrak"
+
+msgid "article.authors"
+msgstr "Penulis"
+
+msgid "article.details"
+msgstr "Rincian"
+
+msgid "article.metadata"
+msgstr "Metadata"
+
+msgid "article.subject"
+msgstr "Kata Kunci"
+
+msgid "common.payment"
+msgstr "Pembayaran"
+
+msgid "editor.article.coverImage"
+msgstr "Gambar sampul"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Formulir"
+
+msgid "manager.language.submissions"
+msgstr "Naskah Masuk"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Pengguna harus terdaftar dan login untuk melihat konten Akses Terbuka."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Tidak aktif)"
+
+msgid "publication.journalIdentity"
+msgstr "Identitas Penerbit"
+
+msgid "publication.publicationSettings"
+msgstr "Entri Katalog"
+
+msgid "reviewer.article.recommendation"
+msgstr "Rekomendasi"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Langkah-langkah Review"
+
+msgid "search.allJournals"
+msgstr "Semua Penerbit"
+
+msgid "search.authorDetails"
+msgstr "Rincian Penulis"
+
+msgid "search.results.orderBy"
+msgstr "Atur berdasar"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Untuk penulis dan penyunting"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Hanya untuk penyunting"
+
+msgid "submission.copyediting"
+msgstr "Copyedit"
+
+msgid "submission.logType.review"
+msgstr "Reviewer"
+
+msgid "submission.preview"
+msgstr "Pratinjau"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Daftar Tilik Penyerahan Naskah"
+
+msgid "submissions.published"
+msgstr "Diterbitkan"
+
+msgid "user.profile.profileImage"
+msgstr "Foto Profil"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Anda harus menyetujui pernyataan privasi situs ini."
+
+msgid "editor.issues.pages"
+msgstr "Halaman"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Tautan ini hanya akan ditampilkan jika Anda telah mengisi informasi Kontak pada Pengaturan > Kontak."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Borang ulasan sejawat yang dibuat di sini akan disajikan kepada mitra "
+"bestari untuk dikerjakan, alih-alih formulir bawaan yang terdiri dari dua "
+"kotak teks terbuka, yang pertama \"untuk penulis dan editor,\" dan yang "
+"kedua \"untuk editor.\" Borang review dapat dibuat khusus bagian penerbitan, "
+"dan editor dapat memilih borang mana yang akan digunakan dalam menentukan "
+"review. Dalam semua kasus, editor bisa menyertakan review berdasarkan "
+"penulis."

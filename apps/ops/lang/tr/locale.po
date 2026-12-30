@@ -1,0 +1,1106 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+
+msgid "about.aboutContext"
+msgstr "Sunucu hakkında"
+
+msgid "about.aboutSoftware"
+msgstr "Ön Baskı Sistemi Hakkında"
+
+msgid "about.aboutThisPublishingSystem"
+msgstr "OPS/PKP sistemi, platformu ve işleyişi hakkında daha fazla bilgi."
+
+msgid "about.aboutThisPublishingSystem.altText"
+msgstr "OPS Tarama ve Gönderme Süreci"
+
+msgid "about.authorGuidelines"
+msgstr "Yazar Rehberi"
+
+msgid "about.contact"
+msgstr "İletişim"
+
+msgid "about.copyrightNotice"
+msgstr "Telif Hakkı Düzenlemesi"
+
+msgid "about.editorialPolicies"
+msgstr "Yayın Politikası"
+
+msgid "about.focusAndScope"
+msgstr "Odak ve Kapsam"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Girişe Gidiniz"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Yeni bir gönderi yap"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Kayıt"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Bir gönderi yapmak için {$login} veya {$register} yapın."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} veya {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "<a href=\"{$url}\">{$name}</a> bölümü için Makale Gönder ."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "bekleyen gönderilerinizi görüntüleyin"
+
+msgid "about.openAccessPolicy"
+msgstr "Açık Erişim Politikası"
+
+msgid "about.privacyStatement"
+msgstr "Gizlilik Beyanı"
+
+msgid "about.publicationFrequency"
+msgstr "Yayın Sıklığı"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Başvuru Kontrol Listesi"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Başvuru sürecünde yazarlar başvurularının aşağıdaki listedeki tüm maddelere uyduğunu kontrol etmelidirler, bu rehbere uymayan başvurular yazarlara geri döndürülecektir."
+
+msgid "about.submissions"
+msgstr "Gönderiler"
+
+msgid "admin.contexts.contextDescription"
+msgstr "Sunucu açıklaması"
+
+msgid "admin.contexts.create"
+msgstr "Sunucu Oluştur"
+
+msgid "admin.contexts.enableContextInstructions"
+msgstr ""
+"Bu ön baskı sunucusunun sitede herkese açık olarak görünmesini etkinleştir"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Yol, yalnızca harf, rakam ve alt çizgi (_) ile tire (-) karakterlerini içerebilir. Başında ve sonunda yalnızca harf veya rakam olabilir."
+
+msgid "admin.contexts.form.pathExists"
+msgstr "Girdiğiniz yol başka bir sunucu tarafından zaten kullanılıyor."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Bir yol girilmesi zorunludur."
+
+msgid "admin.contexts.form.primaryLocaleNotSupported"
+msgstr "Birincil dil, sunucunun desteklenen dillerinden biri olmalıdır."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Bir başlık girilmesi zorunludur."
+
+msgid "admin.hostedContexts"
+msgstr "Barındırılan Sunucular"
+
+msgid "admin.languages.confirmDisable"
+msgstr "Bu dili devre dışı bırakmak istediğinizden emin misiniz? Bu işlem, şu anda bu dili kullanan barındırılan sunucuları etkileyebilir."
+
+msgid "admin.languages.confirmUninstall"
+msgstr "Bu dili kaldırmak istediğinizden emin misiniz? Bu işlem, şu anda bu dili kullanan barındırılan sunucuları etkileyebilir."
+
+msgid "admin.languages.installNewLocalesInstructions"
+msgstr "Bu sistemde desteklenmesini istediğiniz ek dilleri seçin. Dillerin barındırılan sunucular tarafından kullanılabilmesi için önce kurulmaları gerekir. Yeni dil desteği ekleme hakkında bilgi için OPS belgelerine bakın."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "İşaretlenmiş diller tamamlanmamış olabilir."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>NOT!</h4>\n<p>Sistem otomatik olarak yapılanma dosyasının üzerine yazamaz. Yapılanma değişikliklerini uygulayabilmek için <tt>config.inc.php</tt> dosyasını uygun bir yazı düzenleyicide açmak ve içeriğini aşağıdaki yazı alanında belirtilen içerikle değiştirmeniz gerekir. </p>"
+
+msgid "admin.settings.disableBulkEmailRoles.contextDisabled"
+msgstr "Toplu e-posta özelliği bu sunucu için devre dışı bırakıldı. Bu özelliği <a href=\"{$siteSettingsUrl}\">Yönetim > Site Ayarları</a> bölümünden etkinleştirin."
+
+msgid "admin.settings.disableBulkEmailRoles.description"
+msgstr "Sunucu yöneticisi aşağıda seçilen rollerin hiçbirine toplu e-posta gönderemeyecektir. E-posta bildirim özelliğinin kötüye kullanımını sınırlamak için bu ayarı kullanın. Örneğin, okuyuculara, yazarlara veya bu tür e-postaları almaya onay vermemiş diğer büyük kullanıcı gruplarına toplu e-postaları devre dışı bırakmak daha güvenli olabilir.<br><br>Toplu e-posta özelliği bu sunucu için <a href=\"{$siteSettingsUrl}\">Yönetim > Site Ayarları</a> bölümünden tamamen devre dışı bırakılabilir."
+
+msgid "admin.settings.enableBulkEmails.description"
+msgstr "Toplu e-posta göndermesine izin verilecek barındırılan sunucuları seçin. Bu özellik etkinleştirildiğinde, sunucu yöneticisi sunucusuna kayıtlı tüm kullanıcılara e-posta gönderebilecektir.<br><br>Bu özelliğin istenmeyen e-posta göndermek için kötüye kullanılması bazı yargı bölgelerinde spam karşıtı yasaları ihlal edebilir ve sunucunuzun e-postalarının spam olarak engellenmesine yol açabilir. Bu özelliği etkinleştirmeden önce teknik destek alın ve uygun şekilde kullanılmasını sağlamak için sunucu yöneticilerine danışmayı düşünün.<br><br>Bu özellikle ilgili ek kısıtlamalar, <a href=\"{$hostedContextsUrl}\">Barındırılan Sunucular</a> listesinden her sunucunun ayar sihirbazına girilerek etkinleştirilebilir."
+
+msgid "admin.settings.redirect"
+msgstr "Sunucuya yönlendirme"
+
+msgid "admin.settings.redirectInstructions"
+msgstr "Ana siteye yapılan istekler bu sunucuya yönlendirilecektir. Örneğin site yalnızca tek bir sunucu barındırıyorsa bu yararlı olabilir."
+
+msgid "admin.settings.statistics.geo.description"
+msgstr "Bu sitedeki sunucuların toplayabileceği coğrafi kullanım istatistiklerinin türünü seçin. Daha ayrıntılı coğrafi istatistikler veritabanı boyutunu önemli ölçüde artırabilir ve bazı nadir durumlarda ziyaretçilerinizin anonimliğini zedeleyebilir. Her sunucu bu ayarı farklı yapılandırabilir, ancak bir sunucu hiçbir zaman burada yapılandırılandan daha ayrıntılı kayıt toplayamaz. Örneğin site yalnızca ülke ve bölgeyi destekliyorsa, sunucu ülke ve bölgeyi ya da yalnızca ülkeyi seçebilir. Sunucu ülke, bölge ve şehri izleyemez."
+
+msgid "admin.settings.statistics.institutions.description"
+msgstr "Bu sitedeki sunucuların kullanım istatistiklerini kuruma göre toplayabilmesini istiyorsanız kurumsal istatistikleri etkinleştirin. Bu özelliği kullanmak için sunucuların kurumu ve kurumun IP aralıklarını eklemesi gerekir. Kurumsal istatistikleri etkinleştirmek veritabanı boyutunu önemli ölçüde artırabilir."
+
+msgid "admin.settings.statistics.sushi.public.description"
+msgstr "SUSHI API uç noktalarının bu sitedeki tüm sunucular için herkese açık olup olmayacağı. Herkese açık API'yi etkinleştirirseniz, her sunucu bu ayarı geçersiz kılarak istatistiklerini gizli yapabilir. Ancak herkese açık API'yi devre dışı bırakırsanız, sunucular kendi API'lerini herkese açık yapamaz."
+
+msgid "admin.settings.statistics.sushiPlatform.isSiteSushiPlatform"
+msgstr "Siteyi tüm sunucular için platform olarak kullan."
+
+msgid "admin.siteManagement.description"
+msgstr "Bu sitedeki ön baskı sunucularını ekleyin, düzenleyin veya kaldırın ve site geneli ayarları yönetin."
+
+msgid "admin.systemConfiguration"
+msgstr "OPS Yapılandırması"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Bu bölüm için aday makale gönderilemiyor."
+
+msgid "archive.archives"
+msgstr "Arşiv"
+
+msgid "archive.archivesPageNumber"
+msgstr "Arşiv - Sayfa {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Öz"
+
+msgid "article.authors"
+msgstr "Yazarlar"
+
+msgid "article.details"
+msgstr "Ayrıntılar"
+
+msgid "article.metadata"
+msgstr "Üst Veri"
+
+msgid "article.subject"
+msgstr "Anahtar Kelimeler"
+
+msgid "author.submit"
+msgstr "Yeni Gönderi"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} Öge"
+
+msgid "catalog.category.heading"
+msgstr "Tüm Öğeler"
+
+msgid "catalog.sortBy"
+msgstr "Ön baskıların sıralaması"
+
+msgid "catalog.sortBy.categoryDescription"
+msgstr "Bu kategorideki ön baskıların nasıl sıralanacağını seçin."
+
+msgid "common.homePageHeader.altText"
+msgstr "Ana Sayfa Başlığı"
+
+msgid "common.payment"
+msgstr "Ödeme"
+
+msgid "common.payments"
+msgstr "Ödemeler"
+
+msgid "common.publication"
+msgstr "Ön Baskı"
+
+msgid "common.publications"
+msgstr "Ön Baskı"
+
+msgid "common.software"
+msgstr "Açık Ön Baskı Sistemleri"
+
+msgid "context.context"
+msgstr "Sunucu"
+
+msgid "context.contexts"
+msgstr "Sunucu"
+
+msgid "context.current"
+msgstr "Mevcut Sunucu:"
+
+msgid "context.select"
+msgstr "Başka bir sunucuya geçin:"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Veri Analizi"
+
+msgid "default.genres.dataSet"
+msgstr "Veri Seti"
+
+msgid "default.genres.researchInstrument"
+msgstr "Araştırma Enstürmanları"
+
+msgid "default.genres.researchMaterials"
+msgstr "Araştırma Materyalleri"
+
+msgid "default.genres.researchResults"
+msgstr "Araştırma Sonuçları"
+
+msgid "default.genres.sourceTexts"
+msgstr "Kaynak Metinleri"
+
+msgid "default.genres.transcripts"
+msgstr "Suret"
+
+msgid "default.groups.abbrev.editor"
+msgstr "DE"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "H"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "Abone Yöneticisi"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Hakem"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Abone Yöneticisi"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Hakemler"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Abone Yöneticileri"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Bu {$pubObjectType} için DOI {$pubId} atayın"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI {$pubId} atandı. DOI'yi düzenlemek için <a href=\"{$doiManagementLink}\">DOI Yönetimi sayfasını</a> ziyaret edin."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "Özel sonek eksik olduğundan DOI atanamaz."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI {$pubId}, çözümlenmemiş bir şablon içerdiğinden atanamaz."
+
+msgid "doi.editor.assigned"
+msgstr "DOI, {$pubObjectType} öğesine atanmıştır."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Gördüğünüz şey DOI'nin bir ön izlemesi. DOI'yi atamak için onay kutusunu seçin ve formu kaydedin."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "DOI Temizle"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Mevcut DOI'yi silmek istediğinizden emin misiniz?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "Özel sonek eksik olduğundan DOI atanamaz."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Ata"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI {$prefix} öneki ile başlamalıdır."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "dizgi tablası"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Verilen DOI son eki yayınlanmış başka bir öğe için zaten kullanılıyor. Her öğe için benzersiz bir DOI sonek giriniz."
+
+msgid "doi.editor.missingParts"
+msgstr ""
+"DOI modelinin bir veya daha fazla bölümünde veri eksik olduğundan bir DOI "
+"oluşturamazsınız."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI {$doiPrefix} öneki ile başlamalıdır."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "Çözümlenemeyen bir şablon içerdiğinden DOI atanamaz."
+
+msgid "doi.editor.preview.objects"
+msgstr "Öğe"
+
+msgid "doi.editor.preview.publication"
+msgstr "Bu yayının DOI numarası {$doi} olarak ayarlanacak."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Bu yayın için bir DOI numarası atanmadı."
+
+msgid "doi.manager.displayName"
+msgstr "DOI'ler"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "DOI'leri yeniden ata"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Mevcut tüm DOI'leri silmek istediğinizden emin misiniz?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "DOI yapılandırmanızı değiştirirseniz, önceden atanmış DOI'ler bundan etkilenmez. DOI yapılandırması kaydedildikten sonra, mevcut tüm DOI'leri temizlemek için bu düğmeyi kullanın, böylece yeni ayarlar mevcut nesnelerle etkinleşir."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Lütfen dizgi tablaları için örnek/şablon DOI son ekini gibiniz."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "dizgi tablaları için"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Lütfen Dijital Nesne Belirleyici (DOI) atanacak yayımlanmış nesneleri seçiniz:"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Kapak Görseli"
+
+msgid "editor.issues.pages"
+msgstr "Sayfalar"
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Zaten herhangi bir başvuru aşamasında yüklenmiş olan tüm dosyalar için aşağıdaki onay kutusunu ve tıklayarak Dahil kontrol ederek Redaksiyon liste eklenebilir. Arama: Tüm mevcut dosyalar listelenir ve dahil edilmesi için seçilebilir."
+
+msgid "editor.submissionArchive"
+msgstr "Gönderi Arşivi"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Ödeme tutarı"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Ödeme tutarının para birimi, örn; USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Ödeme türünün adı"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nWeb sitesini ziyaret et ve <a href=\"{$announcementUrl}\">tüm duyuruyu</a> oku."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Prova dizgi tamamlandı"
+
+msgid "emails.layoutRequest.subject"
+msgstr "{$submissionId} numaralı makale {$contextAcronym} için yayına hazır"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "{$siteTitle} web sitesi için şifrenizi sıfırlama talebi aldık.<br />\n<br />\nBu talebi siz yapmadıysanız, lütfen bu e-postayı dikkate almayın; şifreniz değiştirilmeyecektir. Şifrenizi sıfırlamak istiyorsanız, aşağıdaki bağlantıya tıklayın.<br />\n<br />\nŞifremi sıfırla: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Şifre Yenileme Onayı"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Gönderme onayı"
+
+msgid "emails.userValidateContext.body"
+msgstr "Sayın {$recipientName},<br />\n<br />\n{$contextName} adlı dergide bir hesap oluşturdunuz, ancak dergi sistemini kullanmaya başlamadan önce e-posta hesabınızı doğrulamanız gerekiyor. Bunu yapmak için aşağıdaki bağlantıyı takip etmeniz yeterlidir:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nTeşekkürler,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Hesabınızı Doğrulayın"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\n{$siteTitle} için yeni bir hesap oluşturdunuz, ancak bunu kullanmaya başlamadan önce e-posta hesabınızı doğrulamanız gerekiyor. E-posta hesabınızı doğrulamak için aşağıdaki bağlantıyı takip etmeniz yeterlidir:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nTeşekkürler,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Hesabınızı Doğrulayın"
+
+msgid "grid.action.addGalley"
+msgstr "Dizgiye Ekle"
+
+msgid "grid.action.approveProof"
+msgstr "Dizgiye dahil edilmek için bu düzenlemeyi onayla."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Bu düzenleme, dizgiye dahil edilmek üzere onaylandı."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Yayın için bu dizgiyi onaylayın</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Bu dizginin onayını kaldır.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Dizgi Onayı"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Onaylandı"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Onay Bekleniyor"
+
+msgid "grid.genres.title.short"
+msgstr "Bileşenler"
+
+msgid "help.goToEditPage"
+msgstr "{$sectionTitle} bölümünü düzelt"
+
+msgid "help.searchReturnResults"
+msgstr "Arama Sonuçlarına Dön"
+
+msgid "index.latestPreprints"
+msgstr "Son Ön Baskılar"
+
+msgid "installer.additionalLocalesInstructions"
+msgstr "Bu sistemde desteklenecek ek dilleri seçin. Bu diller sitede barındırılan sunucular tarafından kullanılabilecektir. Ek diller site yönetim arayüzünden istenildiği zaman da kurulabilir."
+
+msgid "log.editor.archived"
+msgstr "{$submissionId} numaralı gönderi arşivlendi."
+
+msgid "log.editor.decision"
+msgstr "{$submissionId} numaralı ön baskı için bir moderatör kararı ({$decision}) {$editorName} tarafından kaydedildi."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} {$submissionId} numaralı gönderi için editör olarak atanmıştır."
+
+msgid "log.editor.recommendation"
+msgstr "{$submissionId} numaralı ön baskı için bir moderatör önerisi ({$decision}) {$editorName} tarafından kaydedildi."
+
+msgid "log.editor.restored"
+msgstr "{$submissionId} numaralı gönderi kuyruğa alınmıştır."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} {$submissionId} numaralı gönderi için düzeltmen olarak {$proofreaderName} öneriyor."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} {$submissionId} numaralı gönderiyi yayın için gönderdi."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} {$submissionId} numaralı gönderinin {$round}. turdaki değerlendirmesinde makaleyi kabul etti."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} {$submissionId} numaralı gönderinin {$round}. turdaki değerlendirmesinde makaleyi reddetti."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "{$reviewerName} adlı hakeme {$submissionId} numaralı makalenin {$round}. turdaki değerlendirmesi için son tarih {$reviewDueDate} olarak belirlendi."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Başvuru reddedildi"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Dizgi Tamamlandı"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Yeni Sürüm Oluşturuldu"
+
+msgid "manager.dois.filters.workflow"
+msgstr "İş Akışı"
+
+msgid "manager.institutions.noContext"
+msgstr "Bu kurumun yayınevi bulunamadı."
+
+msgid "manager.language.forms"
+msgstr "Formlar"
+
+msgid "manager.language.submissions"
+msgstr "Gönderiler"
+
+msgid "manager.language.ui"
+msgstr "Kullanıcı Arayüzü"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Bu bağlantı sadece \"Ayarlar > İletişim\" altındaki Kişi bilgilerini doldurduysanız görüntülenir."
+
+msgid "manager.people.allUsers"
+msgstr "Kayıtlı Tüm Kullanıcılar"
+
+msgid "manager.people.confirmDisable"
+msgstr "Bu üyeyi pasifleştir. Sisteme giriş yapan üyeyi engelleyecektir.\n\nİsteğe bağlı hesapları devre dışı bırakmak için bir sebep ile kullanıcıyı pasifleştirebilir."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Mevcut Bir Kullanıcıyı Kaydet"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Başka bir kullanıcı hesabıyla birleştirmek için bir kullanıcı (veya kullanıcılar) seçin (ör. bir kişinin iki kullanıcı hesabı varsa). İlk seçilen kullanıcı(lar) silinecek ve gönderiler, atamalar vb. özellikler ikinci seçilen kullanıcı hesabına aktarılacaktır."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Önceki kullanıcının yazarlıkları, editörlük atamaları vb. özelliklerin ilişkilendirileceği bir kullanıcı seçin."
+
+msgid "manager.people.noAdministrativeRights"
+msgstr "Üzgünüz, bu kullanıcı üzerinde yönetici haklarınız yok. Bunun nedeni şunlar olabilir:<ul><li>Kullanıcı bir site yöneticisidir</li><li>Kullanıcı, sizin yönetmediğiniz sunucularda aktiftir</li></ul>Bu görev bir site yöneticisi tarafından gerçekleştirilmelidir."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Öz zorunlu değil"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Bu bölümü kalıcı olarak silmek istediğinizden emin misiniz?"
+
+msgid "manager.sections.create"
+msgstr "Bölüm Oluştur"
+
+msgid "manager.sections.policy"
+msgstr "Bölüm Politikası"
+
+msgid "manager.sections.wordCount"
+msgstr "Kelime Sayısı"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "Bu bölümde öz (abstract) için kelime sayısı (limitsiz: 0)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "İçerik"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Hakkında Öğesi Ekle"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Kontrol Listesi Öğesi Ekle"
+
+msgid "manager.setup.addItem"
+msgstr "Öge Ekle"
+
+msgid "manager.setup.addNavItem"
+msgstr "Öğe Ekle"
+
+msgid "manager.setup.addSponsor"
+msgstr "Sponsor Kurum Ekle"
+
+msgid "manager.setup.announcements"
+msgstr "Duyurular"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Giriş"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Duyuru sayfasında gösterilecek ek bilgi gir."
+
+msgid "manager.setup.contextAbout"
+msgstr "Sunucu hakkında"
+
+msgid "manager.setup.contextTitle"
+msgstr "Sunucu Adı"
+
+msgid "manager.setup.customizingTheLook"
+msgstr "5. Adım: Görünümü Özelleştir"
+
+msgid "manager.setup.details"
+msgstr "Detaylar"
+
+msgid "manager.setup.discipline"
+msgstr "Akademik Disiplinler ve Alt Disiplinler"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(Ör. Tarih; Eğitim; Sosyoloji; Psikoloji; Kültürel Çalışmalar; Hukuk)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Editör Kararı"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Yanıt vermeyen e-posta adresi"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Teslim edilemeyen e-postalar bu adrese bir hata mesajı olarak gönderir."
+
+msgid "manager.setup.emailSignature"
+msgstr "İmza"
+
+msgid "manager.setup.emails"
+msgstr "E-posta Tanımlama"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Duyuruları Etkinleştir"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Odak ve kapsam"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Çalışmalarını Dizinlemek İsteyen Yazarlar için"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Temel iletişim e-posta adresi gereklidir."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Temel iletişim ismi gereklidir."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Gönderi başına atanacak hakem sayısı gereklidir."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Destek e-posta adresi gereklidir."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Destek ismi gereklidir."
+
+msgid "manager.setup.generalInformation"
+msgstr "Genel Bilgi"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Adım 1: Ayrıntıları Düzenleme"
+
+msgid "manager.setup.guidelines"
+msgstr "Rehberler"
+
+msgid "manager.setup.information"
+msgstr "Bilgi"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Yazarlar İçin"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Kütüphaneler İçin"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Okuyucular İçin"
+
+msgid "manager.setup.institution"
+msgstr "Kurum"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Sayfa başına gösterilecek öğe"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Başka bir sayfada, sonraki öğeleri göstermeden önce listede görüntülenecek öğe sayısını (örneğin, gönderiler, kullanıcılar veya düzenleme atamaları) sınırlayın."
+
+msgid "manager.setup.labelName"
+msgstr "Etiket adı"
+
+msgid "manager.setup.lists"
+msgstr "Listeler"
+
+msgid "manager.setup.look"
+msgstr "Görünüm"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Temel Süreç Adımları Yönetimi"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Yönetim ve Yayınlama Yapılandırması"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Resim dosyası yüklenmedi."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Biçimlendirme sitili yüklenmedi."
+
+msgid "manager.setup.note"
+msgstr "Not"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Anasayfada Göster"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Anasayfada gösterilecek duyuru sayısı. Hiç göstermek istemiyorsanız boş bırakabilirsiniz."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Sayfa bağlantıları"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Görüntülenecek bağlantı sayısını bir listedeki sonraki sayfalarla sınırlandırın."
+
+msgid "manager.setup.onlineIssn"
+msgstr "e-ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Politikalar"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Okuma Yönergesi"
+
+msgid "manager.setup.publisher"
+msgstr "Yayıncı"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Referans Linkleme"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Kullanıcıların açık erişim içeriğini görüntüleyebilmeleri için kullanıcı kayıt olarak giriş yapmaları zorunludur."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Değerlendirme Rehberi"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Otomatik Hatırlatma e-Postaları"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Dosya Erişimini Kısıtla"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Hakemler değerlendirme talebini kabul edene kadar gönderi dosyasına erişim yapamazlar."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Tek Tıkla Hakem Erişimi"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Hakemlere gönderilen davet e-postasına güvenli bir erişim bağlantısı ekle."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Arama Motoru Dizinlemesi"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Google gibi arama motorlarının siteyi dizinlemesine yardımcı olun. Derginizin <a href=\"{$sitemapUrl}\" target=\"_blank\">site haritasını</a> arama dizinlerine yüklebilirsiniz."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Bölümler ve Bölüm Editörleri"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Daima dizgi bağantısını göster ve sınırlı erişimi belirt."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Site Erişimi"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(Ör. Fotosentez; Kara Delikler; Dört Renkli Harita Sorunu; Bayes Kuramı)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Anahtar Kelimeler"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Yazarlar için anahtar kelime veya konu başlığı örnekleri verin"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Gönderi Rehberi"
+
+msgid "manager.setup.submissions.description"
+msgstr "Yazar rehberleri, telif hakkı ve dizinleme (kayıt dahil)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(Ör. Tarihi İnceleme; Yarı Deneysel; Literatür Analizi; Anket/Mülakat)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Tür (Yöntem/Yaklaşım)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Bu alan için araştırma türleri, yöntemleri ve yaklaşımlarıyla ilgili örnekler verin"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Başlık görseli"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Başlık metni"
+
+msgid "manager.setup.userRegistration"
+msgstr "Kullanıcı Kayıdı"
+
+msgid "navigation.infoForAuthors"
+msgstr "Yazarlar İçin"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Yazarlar İçin Bilgi"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Kütüphaneciler İçin"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Kütüphaneciler İçin Bilgi"
+
+msgid "navigation.skip.about"
+msgstr "Sunucu hakkında bölümüne geç"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Bekleyen onay."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Katılımcılar listesindeki Atama bağlantısını kullanarak bir kullanıcı "
+"oluşturmak için bir kullanıcı atayın."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Yayın dosyaları bekleniyor."
+
+msgid "notification.type.editing"
+msgstr "Düzenleme durumları"
+
+msgid "notification.type.editorAssignmentTask"
+msgstr "Moderatör atanması gereken yeni bir ön baskı gönderildi."
+
+msgid "notification.type.public"
+msgstr "Genel Duyurular"
+
+msgid "notification.type.reviewing"
+msgstr "Değerlendirme Durumları"
+
+msgid "notification.type.site"
+msgstr "Site Durumları"
+
+msgid "notification.type.submissionSubmitted"
+msgstr "\"{$title}\" başlıklı yeni bir ön baskı gönderildi."
+
+msgid "notification.type.submissions"
+msgstr "Gönderi Durumları"
+
+msgid "notification.type.userComment"
+msgstr "\"{$title}\" başlıklı makale için bir okuyucu yorum yaptı."
+
+msgid "publication.editorEditWarning"
+msgstr "Uyarı: Bu sürüm yayınlanmıştır. Düzenleme yapmak yayınlanan içeriği etkileyebilir."
+
+msgid "publication.galley.downloads"
+msgstr "İndirme: {$downloads}"
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Pasif)"
+
+msgid "publication.publishedIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a> içinde yayınlandı."
+
+msgid "publication.scheduledIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a> içinde yayınlanmak üzere planlandı."
+
+msgid "reviewer.article.recommendation"
+msgstr "Öneri"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Değerlendirme Basamakları"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Alttaki karar seçeneklerinin aktif hale gelmesi için dördüncü adımdaki sürecin tamamlanması gerekir. Değerlendirmenin editöre iletilebilmesi için \"Hakem Kararı\" kutusundaki seçereklerden uygun olanının seçilmesi ve kaydedilmesi gerekir."
+
+msgid "search.authorDetails"
+msgstr "Yazar Detayları"
+
+msgid "search.cli.rebuildIndex.indexing"
+msgstr "\"{$serverName}\" dizinleniyor"
+
+msgid "search.results.orderBy"
+msgstr "Sonuçları şuna göre sırala"
+
+msgid "search.results.orderBy.article"
+msgstr "Ön Baskı Başlık"
+
+msgid "search.results.orderBy.author"
+msgstr "Yazar"
+
+msgid "search.results.orderBy.date"
+msgstr "Yayın Tarihi"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Popülerlik (Tüm Zamanlar)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Popülerlik (Geçen Ay)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "İlgi"
+
+msgid "search.results.orderDir.asc"
+msgstr "Azalan"
+
+msgid "search.results.orderDir.desc"
+msgstr "Azalan"
+
+msgid "search.searchFor"
+msgstr "Ön baskı ara"
+
+msgid "section.abbreviation"
+msgstr "Kısaltma"
+
+msgid "section.any"
+msgstr "Herhangi Bir Bölüm"
+
+msgid "section.description"
+msgstr "Bölüm arşivi açıklaması"
+
+msgid "section.pathDescription"
+msgstr "Bölüm URL Yolu. Boşluk yerine kısa çizgi (-) kullanın."
+
+msgid "section.emptySection"
+msgstr "Bu bölümde henüz bir şey yayınlanmadı."
+
+msgid "section.section"
+msgstr "Bölüm"
+
+msgid "section.title"
+msgstr "Bölüm başlığı"
+
+msgid "site.noJournals"
+msgstr "Kullanılabilir sunucu yok."
+
+msgid "site.upgradeAvailable.admin"
+msgstr "OPS'nin yeni bir sürümü mevcut! Şu anda OPS {$currentVersion} sürümünü kullanıyorsunuz. En güncel sürüm OPS {$latestVersion}. En güncel sürümü indirmek ve yükseltme talimatlarını bulmak için lütfen <a href=\"https://pkp.sfu.ca/ops/ops_download/\" target=\"_new\">bu sayfayı</a> ziyaret edin."
+
+msgid "site.upgradeAvailable.manager"
+msgstr "OPS'nin yeni bir sürümü mevcut! Şu anda OPS {$currentVersion} sürümünü kullanıyorsunuz. En güncel sürüm OPS {$latestVersion}. Bu yeni sürümü bildirmek için lütfen Site Yöneticinizle ({$siteAdminName}, <a href=\"mailto:{$siteAdminEmail}\">{$siteAdminEmail}</a>) iletişime geçin. Daha fazla bilgiyi <a href=\"https://pkp.sfu.ca/ops/ops_download/\" target=\"_new\">burada</a> bulabilirsiniz."
+
+msgid "stats.name.submissionsPublished"
+msgstr "Yayınlanan Gönderiler"
+
+msgid "stats.publications.abstracts"
+msgstr "Özetler"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Tarihe göre toplam özet görüntüleme"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Tarihe göre toplam dosya görüntüleme sayısı"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Editör ve yazar için"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Yalnızca editör için"
+
+msgid "submission.complete"
+msgstr "Onaylandı"
+
+msgid "submission.copyediting"
+msgstr "Kopya Düzenleme"
+
+msgid "submission.dashboard.view.published"
+msgstr "Yayınlananlar"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "Yayın için planlananlar"
+
+msgid "submission.forTheEditors"
+msgstr "Okuyucular İçin"
+
+msgid "submission.dates"
+msgstr "Gönderildi {$submitted} - Yayınladı {$published}"
+
+msgid "submission.incomplete"
+msgstr "Bekleyen Onay"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "Uzak erişim içeriğinin URL adresi"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Bu dizgi ayrı bir web sitesinde mevcut olacak."
+
+msgid "submission.numberOfVersions"
+msgstr "Sürümler: {$numberOfVersions}"
+
+msgid "submission.pageProofs"
+msgstr "Düzeltme"
+
+msgid "submission.queries.production"
+msgstr "Basım Tartışmaları"
+
+msgid "submission.round"
+msgstr "&nbsp;{$round}. Tur"
+
+msgid "submission.search"
+msgstr "Ön Baskı Arama"
+
+msgid "submission.sectionNotFound"
+msgstr "Bu aday makale için bölüm bulunamadı."
+
+msgid "submission.sectionOptions"
+msgstr "Bölüm Seçenekleri"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Bu bölüme sadece editörler gönderim yapabilir."
+
+msgid "submission.stage.published"
+msgstr "Yayımlananlar"
+
+msgid "submission.status.published"
+msgstr "Yayımlanan"
+
+msgid "submission.status.scheduled"
+msgstr "Programlanmış"
+
+msgid "submission.submit.contributorRole"
+msgstr "Katkı verenin rolü"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Yeni Makale Gönder"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Yeni Gönderi"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Gizlilik Beyanı"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Yazar Onay Butonları"
+
+msgid "submission.submit.userGroup"
+msgstr "... olarak gönder."
+
+msgid "submission.title"
+msgstr "Ön Baskı Başlık"
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Aday makalenizin değerlendirilmesi sırasında editör ekibimizin bilmesi gerektiğini düşündüğünüz noktaları açıklaınız."
+
+msgid "submissions.published"
+msgstr "Gönderildi"
+
+msgid "submissions.queuedReview"
+msgstr "Değerlendirmede"
+
+msgid "user.authorization.noContext"
+msgstr "Bağlamda sunucu yok!"
+
+msgid "user.authorization.representationNotFound"
+msgstr "İstenilen dizgi bulunamadı."
+
+msgid "user.noRoles.selectUsersWithoutRoles"
+msgstr "Rolleri olmayan kullanıcıları dahil edin."
+
+msgid "user.profile.form.hideOtherContexts"
+msgstr "Diğer sunucuları gizle"
+
+msgid "user.profile.form.showOtherContexts"
+msgstr "Diğer sunuculara kaydol"
+
+msgid "user.profile.profileImage"
+msgstr "Profil Resmi"
+
+msgid "user.register.contextsPrompt"
+msgstr "Bu sitedeki hangi sunuculara kaydolmak istiyorsunuz?"
+
+msgid "user.register.form.missingContextConsent"
+msgstr "Kaydolduğunuz herhangi bir sunucu için gizlilik bildirimini kabul etmelisiniz."
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Bu sitenin gizlilik bildirimini kabul etmelisiniz."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Girdiğiniz şifre yeterince uzun değildir."
+
+msgid "user.register.form.privacyConsentThisContext"
+msgstr "Evet, verilerimin bu sunucunun <a href=\"{$privacyUrl}\" target=\"_blank\">gizlilik bildirimine</a> göre toplanmasını ve saklanmasını kabul ediyorum."
+
+msgid "user.register.noContextReviewerInterests"
+msgstr "Hakem olmak için, lütfen ilgi alanlarınızı girin."
+
+msgid "user.register.otherContextRoles"
+msgstr "Aşağıdaki rolleri iste."
+
+msgid "user.register.privacyStatement"
+msgstr "Gizlilik Bildirimi"
+
+msgid "user.register.registrationDisabled"
+msgstr "Bu sunucu şu anda kullanıcı kaydı kabul etmiyor."
+
+msgid "user.register.reviewerInterests"
+msgstr "İlgi / uzmanlık alanlarınız (Uzmanlık alanı terimlerini açılır menüden seçiniz):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Evet, {$userGroup} rolü iste."
+
+msgid "user.role.manager"
+msgstr "Yönetici"
+
+msgid "user.role.subEditor"
+msgstr "Moderatör"
+
+msgid "user.role.subEditors"
+msgstr "Moderatörler"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "İlk gönderi tamamlandı."
+
+msgid "section.sections"
+msgstr "Dergi Bölümleri"
+
+msgid "site.journalView"
+msgstr "Sunucuyu Görüntüle"
+
+msgid "about.aboutOJSJournal"
+msgstr ""
+"Bu sunucu, GNU Genel Kamu Lisansı altında Public Knowledge Project "
+"tarafından geliştirilen, desteklenen ve ücretsiz olarak dağıtılan açık "
+"kaynaklı ön baskı sunucu yönetimi yazılımı olan Open Preprint Systems "
+"{$ojsVersion} sürümünü kullanır. Yazılım hakkında daha fazla bilgi edinmek "
+"için <a href=\"http://pkp.sfu.ca/\">PKP'nin web sitesini</a> ziyaret edin. "
+"Lütfen sunucu ve ön baskıların gönderilmesi ile ilgili sorularınız için "
+"doğrudan <a href=\"{$contactUrl}\">sunucuyla</a> iletişime geçin."
+
+msgid "about.aboutOJSSite"
+msgstr ""
+"Bu sunucu, GNU Genel Kamu Lisansı altında Public Knowledge Project "
+"tarafından geliştirilen, desteklenen ve ücretsiz olarak dağıtılan açık "
+"kaynaklı ön baskı sunucu yönetimi yazılımı olan Open Preprint Systems "
+"{$ojsVersion} sürümünü kullanır. Yazılım hakkında daha fazla bilgi edinmek "
+"için <a href=\"http://pkp.sfu.ca/\">PKP'nin web sitesini</a> ziyaret edin. "
+"Lütfen sunucu ve ön baskıların gönderilmesi ile ilgili sorularınız için "
+"doğrudan sunucuyla iletişime geçin."

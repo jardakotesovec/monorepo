@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: uz_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName"
+msgstr "Omonatchi nomi"
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail"
+msgstr "Omonatchining elektron pochtasi"
+
+msgid "plugins.importexport.crossref.settings.form.depositorNameRequired"
+msgstr "Iltimos, omonatchi nomini kiriting."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmailRequired"
+msgstr "Iltimos, omonatchining elektron pochta manzilini kiriting."
+
+msgid "plugins.importexport.crossref.settings.form.testMode.description"
+msgstr ""
+"DOI depoziti uchun Crossref test API (sinov muhiti) dan foydalaning. "
+"Iltimos, ishlab chiqarish uchun ushbu parametrni olib tashlashni unutmang."
+
+msgid "plugins.generic.crossref.description"
+msgstr ""
+"Crossref metama'lumotlarini saqlash va eksport qilish bilan shug'ullanadi"
+
+msgid "plugins.importexport.crossref.settings.form.username"
+msgstr "Foydalanuvchi nomi"
+
+msgid "plugins.generic.crossref.registrationAgency.name"
+msgstr "Crossref"

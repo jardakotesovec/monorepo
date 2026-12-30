@@ -1,0 +1,48 @@
+// Styles applying to the contact page.
+.page_contact {
+
+	.address,
+	.phone,
+	.email {
+		margin-top: @base;
+		margin-bottom: @base;
+		font-size: @font-sml;
+	}
+
+	.address {
+		margin-top: 0;
+
+		p {
+			margin: 0;
+		}
+	}
+
+	.label {
+		display: block;
+		font-weight: @bold;
+	}
+
+	.contact.support {
+		margin-top: @quadruple;
+	}
+
+	@media(min-width: @screen-tablet) {
+
+		.contact_section {
+			.pkp_helpers_clear();
+		}
+
+		.contact {
+			float: left;
+			width: 50%;
+
+			&.primary {
+				padding-right: @double;
+			}
+
+			&.support {
+				margin-top: 0;
+			}
+		}
+	}
+}

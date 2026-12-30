@@ -1,0 +1,360 @@
+msgid ""
+msgstr ""
+"Language: zh_Hant\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "請確認你已選取一個有效的評審方式。"
+
+msgid "manager.series.open"
+msgstr "接受投稿"
+
+msgid "manager.series.readingTools"
+msgstr "閱覽功具"
+
+msgid "manager.series.submissionReview"
+msgstr "不經同行評審"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "不需摘要"
+
+msgid "manager.settings"
+msgstr "設定"
+
+msgid "manager.people.allUsers"
+msgstr "所有登記用戶"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "登記一個已有用戶"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "請選擇一個用戶，以轉移上一個用戶的作者身份、編輯分配等等。"
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"限制此用戶？此會限制用戶登入系統。\n"
+"\n"
+"您也可選擇向用會提供限制帳戶的理由。"
+
+msgid "manager.system.readingTools"
+msgstr "閱覽功具"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "內容"
+
+msgid "manager.setup.addAboutItem"
+msgstr "增添關於項目"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "增添清單項目"
+
+msgid "manager.setup.addItem"
+msgstr "增添項目"
+
+msgid "manager.setup.addNavItem"
+msgstr "增添項目"
+
+msgid "manager.setup.addSponsor"
+msgstr "增添支持機構"
+
+msgid "manager.setup.announcements"
+msgstr "公告"
+
+msgid "manager.setup.details"
+msgstr "詳細說明"
+
+msgid "manager.setup.discipline"
+msgstr "學術領域及分支領域"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "（例如：歷史、教育、社會學、心理學、文化研究、法律學）"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "達至審稿階段"
+
+msgid "manager.setup.editorDecision"
+msgstr "編輯決定"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "彈回電郵地址"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "如有任何發送失敗的電郵，此電郵地址會收到一個相關錯誤的訊息。"
+
+msgid "manager.setup.emails"
+msgstr "電郵地址辨識"
+
+msgid "manager.setup.emailSignature"
+msgstr "簽署"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "允許公告"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "在首頁顯示"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "顯示在首頁公告的數目。如無公告需顯示，請留空。"
+
+msgid "manager.setup.focusScope"
+msgstr "重點及範圍"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "讓作者可以把其著作編入索引"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "必須輸入優先聯絡電郵。"
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "必須輸入優先聯絡人姓名。"
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "必須輸入每個投稿所需的評審員數目。"
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "必須輸入支援用聯絡電郵。"
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "必須輸入支援者姓名。"
+
+msgid "manager.setup.generalInformation"
+msgstr "一般資訊"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "步驟1：查看仔細資料"
+
+msgid "manager.setup.guidelines"
+msgstr "指引"
+
+msgid "manager.setup.information"
+msgstr "資訊"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "致作者"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "致圖書館管理員"
+
+msgid "manager.setup.information.forReaders"
+msgstr "致讀者"
+
+msgid "manager.setup.institution"
+msgstr "院校"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "每頁項目數量"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"在另一頁面羅列項目前，限制列表中顯示項目數量（例如：投稿、用戶或編輯配置）。"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "版面指引"
+
+msgid "manager.setup.layoutTemplates.title"
+msgstr "標題"
+
+msgid "manager.setup.lists"
+msgstr "列表"
+
+msgid "manager.setup.settings"
+msgstr "設定"
+
+msgid "manager.setup.management.description"
+msgstr "取用及保安、日程計劃、公告、審稿、版面設計及校對。"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "管理基本編輯步驟"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "管理及出版設定"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "無成功上載圖像。"
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "無成功上載樣式表。"
+
+msgid "manager.setup.note"
+msgstr "備註"
+
+msgid "manager.setup.numPageLinks"
+msgstr "頁面連結"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "限制另一頁面列表中顯示連結數量。"
+
+msgid "manager.setup.policies"
+msgstr "政策"
+
+msgid "manager.setup.policies.description"
+msgstr "重點、同行評審、私隱、保安及額外關於項目。"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "校對指引"
+
+msgid "manager.setup.publisher"
+msgstr "出版社"
+
+msgid "manager.setup.referenceLinking"
+msgstr "參考連結"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr "用戶必須先註冊及登入以閱覽開放取用內容。"
+
+msgid "manager.setup.reviewOptions"
+msgstr "評審選項"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "自動電郵提示"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr "編輯會在每次評審後，分五等評價評審員的評審質素。"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "限制檔案取用"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "評審員取用"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "一鍵式評審員取用"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "在發送予評審員的電邸包括一條安全連結。"
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "評審員評分"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "評審員提示"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "評審政策"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "搜尋索引"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"我們鼓勵提交<a href=\"{$sitemapUrl}\" target=\"_blank\">網站地圖(sitemap)</"
+"a>，此有助如Google的搜尋引擎發現和顯示您的網站。"
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "分類及分類編輯"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "必定顯示校對樣本連結及標明限制取用。"
+
+msgid "manager.setup.siteAccess.view"
+msgstr "網站存取"
+
+msgid "manager.setup.subjectExamples"
+msgstr "（例如：光合作用;黑洞;四色地圖定理;貝葉斯定理）"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "關鍵字詞"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "提供關鍵字詞的例子予作者作為指引"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "投稿指引"
+
+msgid "manager.setup.submissions.description"
+msgstr "作者指引、版權及索引（包括註冊）。"
+
+msgid "manager.setup.typeExamples"
+msgstr "（例如：歷史學探究、準實驗研究、文學分析、問卷調查／訪問）"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "類別（方法／方式）"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "提供此學術領域相關研究類別、方法及方式的例子"
+
+msgid "manager.setup.userRegistration"
+msgstr "用戶註冊"
+
+msgid "manager.setup.useTextTitle"
+msgstr "標題"
+
+msgid "manager.setup.publicationFormat.code"
+msgstr "格式"
+
+msgid "grid.genres.title.short"
+msgstr "組成部分"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "檔案閱覽總數（按日期）"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "付款種類"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "付款銀碼"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "付款銀碼貨幣，例如美金"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "請選擇將會配置數位物件識別碼(DOI)之出版物："
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "重置DOI"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "是否確認刪除所有現有DOI?"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI必須為{$prefix}起首。"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "配置"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "未能配置DOI，因為未有設定字尾。"
+
+msgid "doi.editor.patternNotResolved"
+msgstr "未能配置DOI，因為有未能識別的樣式。"
+
+msgid "doi.editor.canBeAssigned"
+msgstr "您所見的為DOI預覽。從勾選框選取及儲存配置DOI的方式。"
+
+msgid "doi.editor.assigned"
+msgstr "已配置DOI至 {$pubObjectType} 。"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "DOI字尾已應用在另一出版項目。請為每一項目輸入一個獨特的DOI字尾。"
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "清除"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "是否確認刪除已存在DOI？"
+
+msgid "doi.editor.assignDoi"
+msgstr "配置DOI {$pubId} 至此 {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "未能配置DOI，因為未有設定字尾。"
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "未能配置DOI {$pubId} ，因為有未能識別的樣式。"
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI必須為{$doiPrefix}起首。"
+
+msgid "doi.editor.preview.publication"
+msgstr "此出版項目的DOI將會是{$doi}。"
+
+msgid "doi.editor.preview.publication.none"
+msgstr "尚未配置DOI至此出項項目。"
+
+msgid "doi.editor.preview.objects"
+msgstr "項目"
+
+msgid "mailable.layoutComplete.name"
+msgstr "校對樣本完成"

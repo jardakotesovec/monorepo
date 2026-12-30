@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: mr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "editor.submissionArchive"
+msgstr "सादरीकरण संग्रह"
+
+msgid "editor.monograph.recommendation"
+msgstr "शिफारस"
+
+msgid "editor.monograph.copyediting.personalMessageToUser"
+msgstr "वापरकर्त्याला संदेश"
+
+msgid "editor.submissions.assignedTo"
+msgstr "संपादकाच्या कार्यवाहीसाठी पाठवले"

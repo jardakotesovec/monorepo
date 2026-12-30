@@ -1,0 +1,223 @@
+# Tormod Strømme <tormod.stromme@uib.no>, 2022.
+# Aysa Ekanger <aysa.ekanger@uit.no>, 2023, 2024.
+# Johanna Skaug <johanna.skaug@ub.uio.no>, 2024.
+# Eirik Hanssen <eirikh@oslomet.no>, 2026.
+# "FRITT, University of Oslo Library" <fritt-info@journals.uio.no>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:27+00:00\n"
+"PO-Revision-Date: 2026-04-21 10:35+0000\n"
+"Last-Translator: Eirik Hanssen <eirikh@oslomet.no>\n"
+"Language-Team: Norwegian Bokmål <http://translate.pkp.sfu.ca/projects/ojs/"
+"locale/nb_NO/>\n"
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Manuell betaling"
+
+msgid "payment.manual.instructions"
+msgstr "Instrukser for manuell betaling"
+
+#~ msgid "navigation.archives"
+#~ msgstr "Arkiv"
+
+#~ msgid "user.role.editor"
+#~ msgstr "Ansvarlig redaktør"
+
+#~ msgid "user.role.layoutEditor"
+#~ msgstr "Layoutredaktør"
+
+#~ msgid "user.role.copyeditor"
+#~ msgstr "Manusredaktør"
+
+#~ msgid "user.role.proofreader"
+#~ msgstr "Korrekturleser"
+
+#~ msgid "user.role.author"
+#~ msgstr "Forfatter"
+
+#~ msgid "user.role.editors"
+#~ msgstr "Redaktører"
+
+#~ msgid "user.role.layoutEditors"
+#~ msgstr "Layoutredaktører"
+
+#~ msgid "user.role.copyeditors"
+#~ msgstr "Manusredaktører"
+
+#~ msgid "user.role.proofreaders"
+#~ msgstr "Korrekturlesere"
+
+#~ msgid "user.role.authors"
+#~ msgstr "Forfattere"
+
+#~ msgid "manager.setup.registerJournalForIndexingDescription"
+#~ msgstr ""
+#~ "For å få innholdet i dette tidsskriftet indeksert i et verdensomspennende "
+#~ "system av forskningsdatabaser, les <a href=\"http://www.oclc.org/oaister/"
+#~ "contribute.en.html\" target=\"_blank\">the steps to becoming a data "
+#~ "contributor</a> og registrer ditt tidsskrift hos det offisielle <a href="
+#~ "\"http://www.openarchives.org/data/registerasprovider.html\" target="
+#~ "\"_blank\">Open Archives registeret</a>.  For å registrere tidsskriftet "
+#~ "trenger du base-URLen til ditt arkiv: <span class=\"highlight\">{$oaiUrl}"
+#~ "</span>.  Etterpå kan du registrere tidsskriftet i <a href=\"http://gita."
+#~ "grainger.uiuc.edu/registry/\" target=\"_blank\">UIUC OAI-registeret</a> "
+#~ "og <a href=\"http://www.oclc.org/oaister\" target=\"_blank\">OAIster</"
+#~ "a>.\n"
+#~ "<br /><br />\n"
+#~ "Merk at om nettstedsadministratoren allerede har registrert nettstedet i "
+#~ "disse tjenestene blir tidsskriftet automatisk indeksert og du trenger "
+#~ "ikke å registrere det.\n"
+#~ "<br /><br />\n"
+#~ "<a href=\"http://pkp.sfu.ca/harvester/add.php\" target=\"_blank\">Klikk "
+#~ "her</a> og skriv inn <span class=\"highlight\">{$siteUrl}</span> under "
+#~ "<b>Nettsted URL</b>, og <span class=\"highlight\">{$oaiUrl}</span> under "
+#~ "<b>Base URL for OAI-arkiv</b>."
+
+#~ msgid "user.login.registerNewAccount"
+#~ msgstr "Har du ikke brukernavn? Registrer deg hos dette nettstedet"
+
+#~ msgid "user.login.resetPasswordInstructions"
+#~ msgstr ""
+#~ "Av sikkerhetsgrunner sender systemet et nytt passord til registrerte "
+#~ "brukere, heller enn å gjenta det\n"
+#~ "nåværende passordet.<br /><br />Skriv inn e-postadressen din nedenfor for "
+#~ "å tilbakestille passordet ditt. En bekreftelse vil bli sendt til denne e-"
+#~ "postadressen."
+
+#~ msgid "user.register.selectJournal"
+#~ msgstr "Velg et tidsskrift du vil registrere deg hos"
+
+#~ msgid "user.register.alreadyRegisteredOtherContext"
+#~ msgstr ""
+#~ "<a href=\"{$registerUrl}\">Klikk her</a> hvis du er allerede registrert "
+#~ "hos dette eller et annet tidsskrift på dette nettstedet."
+
+#~ msgid "user.register.notAlreadyRegisteredOtherContext"
+#~ msgstr ""
+#~ "<a href=\"{$registerUrl}\">Klikk her</a> hvis du <b>ikke</b> allerede er "
+#~ "registrert hos dette eller et annet tidsskrift på dette nettstedet."
+
+#~ msgid "user.register.loginToRegister"
+#~ msgstr ""
+#~ "Skriv inn det registrerte brukernavnet og passordet ditt for å registrere "
+#~ "deg hos dette tidsskriftet også."
+
+#~ msgid "about.journalContact"
+#~ msgstr "Kontaktperson for tidsskriftet"
+
+#~ msgid "about.aboutTheJournal"
+#~ msgstr "Om tidsskriftet"
+
+#~ msgid "about.sponsors"
+#~ msgstr "Sponsorer"
+
+#~ msgid "about.contributors"
+#~ msgstr "Andre støttespillere"
+
+#~ msgid "about.onlineSubmissions"
+#~ msgstr "Online innsending av manuskript"
+
+#~ msgid "about.onlineSubmissions.haveAccount"
+#~ msgstr "Har du allerede brukernavn/passord til {$journalTitle}?"
+
+#~ msgid "about.onlineSubmissions.needAccount"
+#~ msgstr "Trenger du brukernavn/passord?"
+
+#~ msgid "about.onlineSubmissions.registration"
+#~ msgstr "Gå til registrering"
+
+#~ msgid "about.journalSponsorship"
+#~ msgstr "Tidsskriftets sponsorer"
+
+#~ msgid "manager.setup.reviewProcessEmailDescription"
+#~ msgstr ""
+#~ "Redaktørene sender fagfellevurderere forespørsel om å være "
+#~ "fagfellevurderer med det innsendte manuskriptet vedlagt e-posten. "
+#~ "Fagfellevurdererne sender sin aksept eller avslag til redaktørene på e-"
+#~ "post, og sine kommentarer og anbefalinger. Redaktørene legger inn "
+#~ "fagfellevurderernes aksept eller avslag på forespørselen, og deres "
+#~ "vurderinger og anbefalinger på innleveringens vurderingsside for å "
+#~ "dokumentere fagfellevurderingsprosessen."
+
+#~ msgid "notification.type.reviewerComment"
+#~ msgstr "En fagfellevurderer har kommentert \"{$title}\"."
+
+#~ msgid "issue.viewIssueDescription"
+#~ msgstr "Vis eller last ned hele nummeret"
+
+#~ msgid "category.category"
+#~ msgstr "Kategorier"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Abonnementskontakt"
+
+msgid "payment.paid"
+msgstr "Betalt"
+
+msgid "payment.unpaid"
+msgstr "Ubetalt"
+
+msgid "payment.waived"
+msgstr "Frafalt"
+
+msgid "payment.waive"
+msgstr "Frita"
+
+msgid "payment.type.publication"
+msgstr "Publiseringsavgift"
+
+msgid "payment.requestPublicationFee"
+msgstr "Be om publiseringsgebyr ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Legg inn de nødvendige feltene."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Nytt oppslag."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Retningslinjer angående interessekonflikter"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Aktivitet"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Aksepteres"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Omarbeiding kreves"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Sendes til enda en fagfellevurdering"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Send til et annet tidsskrift"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Avvises"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Se kommentarer"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Anbefalingen for runde {$round} i vurderingen av innleveringen "
+"{$submissionId} er lagt inn av redaktøren, {$editorName}, på vegne av "
+"fagfellen, {$reviewerName}."
+
+msgid "payment.payNow"
+msgstr "Betal nå"
+
+msgid "payment.paymentReceived"
+msgstr "Betalingen er mottatt"

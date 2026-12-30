@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.webfeed.atom.altText"
+msgstr "Atom logo"
+
+msgid "plugins.generic.webfeed.displayName"
+msgstr "Web Besleme Eklentisi"
+
+msgid "plugins.generic.webfeed.blockTitle"
+msgstr "Son yayınlar"
+
+msgid "plugins.generic.webfeed.rss1.altText"
+msgstr "RSS1 logo"
+
+msgid "plugins.generic.webfeed.rss2.altText"
+msgstr "RSS2 logo"
+
+msgid "plugins.generic.webfeed.settings.all"
+msgstr "Web besleme bağlantılarını tüm dergi sayfalarında göster."
+
+msgid "plugins.generic.webfeed.settings.homepage"
+msgstr "Web besleme bağlantılarını sadece anasayfa ve sayı sayfalarında göster."
+
+msgid "plugins.generic.webfeed.settings.recent"
+msgstr "En son yayınların sabit bir sayısını görüntüleyin."
+
+msgid "plugins.generic.webfeed.settings.recentArticles"
+msgstr "Gösterilecek öge sayısı"
+
+msgid "plugins.generic.webfeed.settings.includeIdentifiers"
+msgstr ""
+"Besleme özetine tanımlayıcılar (ISBN, anahtar kelimeler, kategoriler vb.) "
+"dahil edilsin mi?"

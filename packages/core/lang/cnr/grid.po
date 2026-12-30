@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: cnr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "grid.action.addNote"
+msgstr "Dodaj bilješku"
+
+msgid "grid.action.editorialHistory"
+msgstr "Urednička istorija"
+
+msgid "grid.action.remove"
+msgstr "Ukloni"
+
+msgid "grid.action.moreInformation"
+msgstr "Više informacija"
+
+msgid "grid.action.addAuthor"
+msgstr "Dodaj autora"
+
+msgid "grid.action.deleteAuthor"
+msgstr "Izbriši autora"
+
+msgid "grid.action.collapseAll"
+msgstr "Sažmi sve"
+
+msgid "grid.action.disable"
+msgstr "Onemogući"
+
+msgid "grid.action.enable"
+msgstr "Omogući"
+
+msgid "contributor.listPanel.preview.format"
+msgstr "Format"
+
+msgid "grid.user.mustChangePassword"
+msgstr "Promjena lozinke"
+
+msgid "grid.user.selectUser"
+msgstr "Odaberi korisnika"
+
+msgid "grid.user.mergeUsers"
+msgstr "Spoji korisnike"
+
+msgid "grid.user.mergeUsers.mergeUser"
+msgstr "Spoji korisnika"
+
+msgid "author.users.contributor.name"
+msgstr "Ime"

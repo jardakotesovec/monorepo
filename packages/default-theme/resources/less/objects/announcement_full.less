@@ -1,0 +1,31 @@
+// Styles applying to the full view of an announcement.
+.obj_announcement_full {
+
+	h1 {
+		margin: 0;
+	}
+
+	.date {
+		margin: 16px 0;
+		color: @text-light;
+
+		&:before {
+			.fa();
+			content: @icon-calendar;
+			margin-right: 0.5em;
+			color: @bg-shade;
+		}
+	}
+
+	.description {
+		margin-top: @quadruple;
+
+		p:first-child {
+			margin-top: 0;
+		}
+
+		p:last-child {
+			margin-bottom: 0;
+		}
+	}
+}

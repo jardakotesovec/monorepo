@@ -1,0 +1,12 @@
+{
+    "name": "google-analytics",
+    "apps": ["ojs", "omp", "ops"],
+    "title": "plugins.generic.googleAnalytics.displayName",
+    "description": "plugins.generic.googleAnalytics.about",
+    "version": "2.0.0",
+    "namespace": "GoogleAnalytics\\",
+    "provider": "GoogleAnalyticsPlugin",
+    "settingsName": "googleanalyticsplugin",
+    "siteScripts": ["dist/site.js"],
+    "siteStyles": ["dist/site.css"]
+}

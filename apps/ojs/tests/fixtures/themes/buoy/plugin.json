@@ -1,0 +1,8 @@
+{
+    "name": "buoy",
+    "apps": ["ojs"],
+    "title": "Buoy",
+    "version": "1.0.0",
+    "namespace": "Buoy\\",
+    "provider": "BuoyPlugin"
+}

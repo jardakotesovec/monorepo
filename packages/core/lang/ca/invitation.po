@@ -1,0 +1,39 @@
+msgid ""
+msgstr ""
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "invitation.role.dateStart"
+msgstr "Data d’inici"
+
+msgid "userInvitation.roleTable.role"
+msgstr "Rol"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "Data d’inici"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "Data de finalització"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "Desa i continua"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "Desa i continua"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "Desa i continua"
+
+msgid "acceptInvitation.privacyStatement.btn"
+msgstr "Declaració de privacitat"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "Detalls de l'usuari/ària"
+
+msgid "invitation.tableHeader.name"
+msgstr "Nom"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "Torna enrere"

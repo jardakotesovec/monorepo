@@ -1,0 +1,11 @@
+{
+    "name": "users-xml",
+    "apps": ["ojs", "omp"],
+    "title": "plugins.importexport.users.displayName",
+    "description": "plugins.importexport.users.description",
+    "version": "2.0.0",
+    "namespace": "UsersXml\\",
+    "provider": "UsersPlugin",
+    "settingsName": "userimportexportplugin",
+    "enabledByDefault": true
+}

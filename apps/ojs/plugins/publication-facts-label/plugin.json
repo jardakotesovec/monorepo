@@ -1,0 +1,11 @@
+{
+    "name": "publication-facts-label",
+    "apps": ["ojs"],
+    "title": "plugins.generic.pfl.displayName",
+    "description": "plugins.generic.pfl.about",
+    "version": "2.0.0",
+    "namespace": "PublicationFacts\\",
+    "provider": "PublicationFactsPlugin",
+    "settingsName": "pflplugin",
+    "siteStyles": ["dist/site.css"]
+}

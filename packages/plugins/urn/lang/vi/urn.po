@@ -1,0 +1,74 @@
+msgid ""
+msgstr ""
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Vui lòng chọn các đối tượng URN nên được chỉ định."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Vui lòng chọn các đối tượng xuất bản sẽ được gán Uniform Resource Names "
+"(URN):"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "Tiền tố URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"Tiền tố URN là bản sửa lỗi, không bao giờ thay đổi một phần của URN (ví dụ: "
+"\"urn:nbn:de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "Hậu tố URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Sử dụng các mẫu mặc định."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Nhập một hậu tố URN riêng cho mỗi mục được xuất bản. Bạn sẽ tìm thấy một "
+"trường đầu vào URN bổ sung trên trang siêu dữ liệu của từng mục."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Số kiểm tra"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Số kiểm tra sẽ được tự động tính toán và thêm vào cuối, là chữ số cuối cùng "
+"của URN."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "URL giải quyết"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(e.g. http://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Tái chỉ định URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Nếu bạn thay đổi cấu hình URN, URN đã được chỉ định sẽ không bị ảnh hưởng. "
+"Khi cấu hình URN được lưu, sử dụng nút này để xóa tất cả các URN hiện có để "
+"các cài đặt mới sẽ có hiệu lực với các đối tượng hiện có."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Bạn có chắc chắn muốn xóa tất cả các URN hiện có?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "Không thể gán URN vì hậu tố tùy chỉnh bị thiếu."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Thêm số kiểm tra"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "URN phải bắt đầu bằng {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "Mẫu tiền tố URN phải ở dạng \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;."

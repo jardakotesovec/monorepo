@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Este módulo activa la asignación de URN (Uniform Resource Names) de los números, artículos y galeradas en OJS."
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Números"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Artículos"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Galeradas"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Indique el patrón que desea emplear para generar sufijos URN. Utilice %j para las iniciales de la revista, %v para el número de volúmen, %i para el número de número, %Y para el año, %a para el ID de artículo, %g para el ID de galerada, %p para el número de página y %x para el \"Identificador personalizado\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "para números"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "para artículos"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "para galeradas"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Introduzca el patrón de sufijo URN para los números."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Introduzca el patrón de sufijo URN para artículos."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Introduzca el patrón de sufijo URN para las galeradas."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%j.v%vi%i para números<br />%j.v%vi%i.%a para artículos<br />%j.v%vi%i.%a.g%g para galeradas."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr "No puede generar un URN hasta que esta publicación haya sido asignada a un número."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "No puede generar un URN porque una o más partes del patrón URN no se encuentran. Sería necesario asignar la publicación a un número, establecer un identificador editorial o añadir los números de página."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Limpiar los URN de los objetos del número"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "¿Seguro que quiere eliminar los URN de los objetos del número existentes?"

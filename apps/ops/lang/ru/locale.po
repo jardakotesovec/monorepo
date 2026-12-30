@@ -1,0 +1,891 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+
+msgid "about.authorGuidelines"
+msgstr "Руководство для авторов"
+
+msgid "about.contact"
+msgstr "Контакты"
+
+msgid "about.copyrightNotice"
+msgstr "Условия передачи авторских прав"
+
+msgid "about.editorialPolicies"
+msgstr "Редакционная политика"
+
+msgid "about.focusAndScope"
+msgstr "Концепция журнала"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Войти в систему"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Отправить новый материал"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Зарегистрироваться"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Для отправки материала вам нужно {$login} или {$register}."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} или {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Отправить новый материал в раздел <a href=\"{$url}\">«{$name}»</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "просмотреть ранее отправленные материалы"
+
+msgid "about.openAccessPolicy"
+msgstr "Политика открытого доступа"
+
+msgid "about.privacyStatement"
+msgstr "Заявление о конфиденциальности"
+
+msgid "about.publicationFrequency"
+msgstr "Периодичность издания"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Контрольный список подготовки материала к отправке"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "В качестве одного из этапов процесса отправки авторы должны проверить соответствие их материала всем следующим пунктам, материалы могут быть возвращены авторам, если они не соответствуют этим требованиям."
+
+msgid "about.submissions"
+msgstr "Отправка материалов"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Путь может содержать только буквы, цифры и символы _ и -. Путь должен начинаться и заканчиваться буквой или цифрой."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Путь обязателен."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Название обязательно."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Поддержка отмеченных языков может быть неполной."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>ВНИМАНИЕ!</h4>\n<p>Система не сможет автоматически перезаписать файл конфигурации. Чтобы применить ваши измененные настройки конфигурации, вам нужно открыть <tt>config.inc.php</tt> в подходящем текстовом редакторе и заменить его содержимое содержимым текстового поля ниже.</p>"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Этот раздел больше не принимает материалы."
+
+msgid "archive.archivesPageNumber"
+msgstr "Архивы - Страница {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Аннотация"
+
+msgid "article.authors"
+msgstr "Авторы"
+
+msgid "article.details"
+msgstr "Подробности"
+
+msgid "article.metadata"
+msgstr "Метаданные"
+
+msgid "article.subject"
+msgstr "Ключевые слова"
+
+msgid "author.submit"
+msgstr "Новый материал"
+
+msgid "catalog.browseTitles"
+msgstr "Число категорий: {$numTitles}"
+
+msgid "catalog.category.heading"
+msgstr "Все категории"
+
+msgid "common.homePageHeader.altText"
+msgstr "Заголовок главной страницы"
+
+msgid "common.payment"
+msgstr "Платеж"
+
+msgid "common.payments"
+msgstr "Платежи"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Анализ данных"
+
+msgid "default.genres.dataSet"
+msgstr "Набор данных"
+
+msgid "default.genres.researchInstrument"
+msgstr "Инструмент исследования"
+
+msgid "default.genres.researchMaterials"
+msgstr "Материалы исследования"
+
+msgid "default.genres.researchResults"
+msgstr "Результаты исследования"
+
+msgid "default.genres.sourceTexts"
+msgstr "Исходные тексты"
+
+msgid "default.genres.transcripts"
+msgstr "Транскрипты"
+
+msgid "default.groups.abbrev.editor"
+msgstr "РедЖ"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "Рец"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "МПодп"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Рецензент"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Менеджер по подписке"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Рецензенты"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Менеджеры по подписке"
+
+msgid "doi.displayName"
+msgstr "Модуль «DOI»"
+
+msgid "doi.editor.assignDoi"
+msgstr "Присвоить DOI {$pubId} {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI {$pubId} был присвоен. Для редактирования DOI перейдите на страницу <a href=\"{$doiManagementLink}\">«Управление DOI</a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI не может быть присвоен, так как отсутствует пользовательский суффикс."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI {$pubId} не может быть присвоен, так как он содержит не замененный шаблон."
+
+msgid "doi.editor.assigned"
+msgstr "DOI присвоен {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Вы видите как будет выглядеть DOI. Поставьте галочку и сохраните форму для присвоения DOI."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Удалить"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Вы уверены, что хотите удалить существующий DOI?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI не может быть присвоен, так как отсутствует пользовательский суффикс."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Назначить"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI должен начинаться с {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "гранке"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Заданный суффикс DOI уже используется для другого опубликованного элемента. Пожалуйста, введите уникальный суффикс DOI для каждого элемента."
+
+msgid "doi.editor.missingParts"
+msgstr ""
+"Сгенерировать DOI нельзя, потому что данные для одной или нескольких частей "
+"шаблона DOI отсутствуют."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI должен начинаться с {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI не может быть присвоен, так как он содержит не замененный шаблон."
+
+msgid "doi.editor.preview.objects"
+msgstr "Элемент"
+
+msgid "doi.editor.preview.publication"
+msgstr "DOI для этой публикации будет {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "DOI не был присвоен этой публикации."
+
+msgid "doi.manager.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Переприсвоить DOI"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Вы уверены, что хотите удалить все существующие DOI?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Если вы измените вашу конфигурацию DOI, то она не затронет DOI, которые уже были присвоены. После сохранения конфигурации DOI используйте эту кнопку, чтобы удалить все существующие DOI для того, чтобы новые настройки повлияли на существующие объекты."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Пожалуйста, введите шаблон суффикса DOI для гранок."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "для гранок"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Пожалуйста выберите публикуемые объекты, которые будут иметь присвоенные идентификаторы цифровых объектов (Digital Object Identifier, DOI):"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Изображение обложки"
+
+msgid "editor.issues.pages"
+msgstr "Страницы"
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "Материал «{$title}» был отклонён от публикации и отправлен в архив. Все уведомления были отправлены, за исключением тех, которые вы решили пропустить."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Все файлы, которые уже были загружены на любом этапе отправки материала, могут быть добавлены в список «Корректура», для этого нужно поставить галочку «Включить» ниже и щелкнуть на кнопке «Поиск»: все доступные файлы будут показаны в списке и могут быть выбраны для включения."
+
+msgid "editor.submissionArchive"
+msgstr "Архив материалов"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Сумма платежа"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Валюта суммы платежа, например, USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Название типа платежа"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nПосетите наш веб-сайт, чтобы прочитать <a href=\"{$announcementUrl}\">объявление полностью</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Гранки сделаны"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Материал «{$submissionId}» готов к верстке в «{$contextAcronym}»"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Мы получили запрос на сброс Вашего пароля на сайте «{$siteTitle}».<br />\n<br />\nЕсли Вы не отправляли этот запрос, пожалуйста, проигнорируйте это письмо и Ваш пароль не будет изменен. Если Вы хотите сбросить свой пароль, то щелкните по ссылке ниже.<br />\n<br />\nСбросить мой пароль: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Подтверждение сброса пароля"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Подтверждение отправки"
+
+msgid "emails.userValidateContext.body"
+msgstr "Здравствуйте, {$recipientName}!<br />\n<br />\nВы создали учетную запись в журнале «{$contextName}», но перед тем как начать ее использовать, Вам нужно подтвердить свой адрес электронной почты. Чтобы сделать это, просто пройдите по ссылке ниже:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nС уважением,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Подтвердите свою учетную запись"
+
+msgid "emails.userValidateSite.body"
+msgstr "Здравствуйте, {$recipientName}!<br />\n<br />\nВы создали учетную запись на сайте «{$siteTitle}», но перед тем как начать её использовать, Вам нужно подтвердить адрес электронной почты. Чтобы сделать это, просто пройдите по ссылке ниже:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nС уважением,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Подтвердите свою учетную запись"
+
+msgid "grid.action.addGalley"
+msgstr "Добавить гранку"
+
+msgid "grid.action.approveProof"
+msgstr "Одобрить этот черновик для включения в гранку."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Этот черновик был одобрен для включения в гранку."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Одобрить эту гранку для публикации.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Отменить одобрение этой гранки.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Одобрение гранок"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Одобрен"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Ожидает одобрения"
+
+msgid "grid.genres.title.short"
+msgstr "Компоненты"
+
+msgid "help.goToEditPage"
+msgstr "Редактировать {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Вернуться к результатам поиска"
+
+msgid "log.editor.archived"
+msgstr "Материал {$submissionId} был перемещен в архив."
+
+msgid "log.editor.editorAssigned"
+msgstr "Редактор {$editorName} был назначен редактором материала {$submissionId}."
+
+msgid "log.editor.restored"
+msgstr "Материал {$submissionId} был восстановлен из архива в очередь."
+
+msgid "log.proofread.assign"
+msgstr "Пользователь {$assignerName} назначил пользователя {$proofreaderName} корректором материала {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "Корректор {$proofreaderName} отправил материала {$submissionId} для размещения в выпуске."
+
+msgid "log.review.reviewAccepted"
+msgstr "Рецензент {$reviewerName} согласился дать рецензию на {$round}-м раунде рецензирования для материала {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "Рецензент {$reviewerName} отказался дать рецензию на {$round}-м раунде рецензирования для материала {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "Срок выполнения рецензии в рамках {$round}-го раунда рецензирования материала {$submissionId} рецензентом {$reviewerName} был установлен равным {$reviewDueDate}."
+
+msgid "mailable.layoutComplete.name"
+msgstr "Гранки готовы"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Создана новая версия"
+
+msgid "manager.dois.filters.workflow"
+msgstr "Рабочий поток"
+
+msgid "manager.institutions.noContext"
+msgstr "Издательство этого учреждения не найдено."
+
+msgid "manager.language.forms"
+msgstr "Формы"
+
+msgid "manager.language.submissions"
+msgstr "Отправленные материалы"
+
+msgid "manager.language.ui"
+msgstr "Интерфейс пользователя"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Эта ссылка будет показываться только в случае, если вы заполнили раздел «Контактная информация» в Настройки > Контакт."
+
+msgid "manager.people.allUsers"
+msgstr "Все записанные пользователи"
+
+msgid "manager.people.confirmDisable"
+msgstr "Отключить этого пользователя? Это запретит пользователю входить в систему под его учетной записью.\n\nВы также (при необходимости) можете указать пользователю причину отключения его учетной записи."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Записать существующего пользователя"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Выберите пользователя (или нескольких) для слияния в другую учетную запись пользователя (например, когда кто-то завел себе две учетные записи). Учетная запись (записи), выбранная первой, будет удалена, а все связанные с ней материалы, редакционные задания и т. д. будут присоединены к второй учетной записи."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Выберите пользователя, которому будет передано авторство предыдущих пользователей, их редакционные задания и т. д."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Не требовать аннотации"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Вы уверены, что хотите навсегда удалить этот раздел?"
+
+msgid "manager.sections.create"
+msgstr "Создать раздел"
+
+msgid "manager.sections.policy"
+msgstr "Правила раздела"
+
+msgid "manager.sections.wordCount"
+msgstr "Количество слов"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr ""
+"Ограничить количество слов в аннотации для этого раздела (0 — без "
+"ограничений)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Контент"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Добавить информацию о журнале"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Добавить элемент в контрольный список"
+
+msgid "manager.setup.addItem"
+msgstr "Добавить элемент"
+
+msgid "manager.setup.addNavItem"
+msgstr "Добавить элемент"
+
+msgid "manager.setup.addSponsor"
+msgstr "Добавить организацию-спонсора"
+
+msgid "manager.setup.announcements"
+msgstr "Объявления"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Описание"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Введите любую информацию, которая будет показана на странице «Объявления»."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Шаг 5. Настройка внешнего вида"
+
+msgid "manager.setup.details"
+msgstr "Детали"
+
+msgid "manager.setup.discipline"
+msgstr "Академические дисциплины и разделы дисциплин"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(Например: История; Образование; Социология; Психология; Культурология; Право)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Решение редакции"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Адрес для ошибок"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "В случае возникновения проблем с доставкой письма электронной почты сообщение об ошибке будет направлено на этот адрес."
+
+msgid "manager.setup.emailSignature"
+msgstr "Подпись"
+
+msgid "manager.setup.emails"
+msgstr "Идентификация в письме электронной почты"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Включить объявления"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Концепция журнала"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Для авторов, чтобы проиндексировать их работу"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Адрес электронной почты контактного лица обязателен."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Имя контактного лица обязательно."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Количество рецензентов для одного материала обязательно."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Адрес электронной почты лица, обеспечивающего техническую поддержку, обязателен."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Имя лица, обеспечивающего техническую поддержку, обязательно."
+
+msgid "manager.setup.generalInformation"
+msgstr "Общая информация"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Шаг 1. Подробности о журнале"
+
+msgid "manager.setup.guidelines"
+msgstr "Руководство"
+
+msgid "manager.setup.information"
+msgstr "Информация"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Для авторов"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Для библиотек"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Для читателей"
+
+msgid "manager.setup.institution"
+msgstr "Организация"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Элементов на странице"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Ограничение количества элементов (например, материалов, пользователей или заданий на редактирование), показываемых в списке. Идущие далее элементы будут показаны на следующей странице."
+
+msgid "manager.setup.labelName"
+msgstr "Название метки"
+
+msgid "manager.setup.lists"
+msgstr "Списки"
+
+msgid "manager.setup.look"
+msgstr "Внешний вид журнала"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Управление основными шагами редакционного процесса"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Управление и настройка процесса публикации"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Файл изображения не загружен."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Таблица стилей не загружена."
+
+msgid "manager.setup.note"
+msgstr "Примечание"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Показывать на главной странице"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Сколько объявлений показывать на главной странице. Оставьте поле пустым, если вы не хотите показывать объявления на главной странице."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Ссылки на страницы"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Ограничение числа ссылок, показываемых на последующих страницах в списке."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN онлайн-версии"
+
+msgid "manager.setup.policies"
+msgstr "Правила"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN печатной версии"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Руководство по корректуре"
+
+msgid "manager.setup.publisher"
+msgstr "Издатель"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Вставка гиперссылок на источники"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Пользователи должны быть зарегистрированы и войти в систему под своей учетной записью, чтобы просмотреть находящийся в открытом доступе контент."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Руководство для рецензентов"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Автоматические напоминания по электронной почте"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Ограничить доступ к файлам"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Рецензенты не получат доступ к файлам материала до тех пор, пока не согласятся его рецензировать."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Прямой доступ для рецензента"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Добавить безопасную ссылку в письмо-приглашение для рецензентов."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Индексация для поиска"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Помогите поисковым машинам вроде Google находить и показывать ваш сайт. Рекомендуется отправить <a href=\"{$sitemapUrl}\" target=\"_blank\">карту вашего сайта</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Разделы и редакторы разделов"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Всегда показывать ссылки на гранки и уведомлять об ограниченном доступе."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Доступ к сайту"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(Например, Фотосинтез; Черные дыры; Проблема четырех красок; Теория Байеса)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Ключевые слова"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Введите примеры ключевых слов или тем, на которые могут ориентироваться авторы"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Руководство по подаче материалов"
+
+msgid "manager.setup.submissions.description"
+msgstr "Руководство для авторов, авторские права и индексирование (включая регистрацию)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(Например, Историческая справка; Квазиэкспериментальный; Литературный анализ; Исследование/Опрос)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Тип (метод/подход)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Введите примеры соответствующих типов исследования, методов и подходов для данной области"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Изображение заголовка"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Текст заголовка"
+
+msgid "manager.setup.userRegistration"
+msgstr "Регистрация пользователей"
+
+msgid "navigation.infoForAuthors"
+msgstr "Для авторов"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Информация для авторов"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Для библиотек"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Информация для библиотек"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Ожидает одобрения."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Назначить пользователя для создания гранок с помощью ссылки «Назначить» в "
+"списке «Участники»."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Ожидающие гранок."
+
+msgid "notification.type.editing"
+msgstr "События редактирования"
+
+msgid "notification.type.public"
+msgstr "Публичные объявления"
+
+msgid "notification.type.reviewing"
+msgstr "События рецензирования"
+
+msgid "notification.type.site"
+msgstr "События сайта"
+
+msgid "notification.type.submissions"
+msgstr "События процесса отправки"
+
+msgid "notification.type.userComment"
+msgstr "Читатель добавил комментарий к «{$title}»"
+
+msgid "orcid.about.display"
+msgstr ""
+"Чтобы подтвердить, что Вы воспользовались своим iD и Вы были авторизованы, "
+"мы показываем значок ORCID iD <img src=\"https://info.orcid.org/wp-content/"
+"uploads/2020/12/ORCIDiD_icon16x16.png\" alt=\"iD icon\" width=\"16\" height="
+"\"16\" border=\"0\"> рядом с Вашим именем на странице с Вашим опубликованным "
+"материалом и на странице Вашего профиля пользователя.<br>\n"
+"\t\tПодробности описаны в <a href=\"https://info.orcid.org/"
+"how-should-an-orcid-id-be-displayed/\">«How should an ORCID iD be "
+"displayed».</a>"
+
+msgid "publication.editorEditWarning"
+msgstr "Предупреждение: Эта версия была опубликована. Редактирование может повлиять на опубликованный контент."
+
+msgid "publication.inactiveSection"
+msgstr "«{$section}» (Отправка отключена)"
+
+msgid "publication.publishedIn"
+msgstr "Опубликовано в <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Запланировано к публикации в <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "Рекомендация"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Шаги рецензирования"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Выберите рекомендацию и отправьте рецензию для завершения процесса редактирования. Вы должны ввести рецензию или загрузить файл до выбора рекомендации."
+
+msgid "search.authorDetails"
+msgstr "Информация об авторе"
+
+msgid "search.results.orderBy"
+msgstr "Сортировать результаты по"
+
+msgid "search.results.orderBy.author"
+msgstr "автору"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "популярности (за все время)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "популярности (за последний месяц)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "релевантности"
+
+msgid "search.results.orderDir.asc"
+msgstr "по возрастанию"
+
+msgid "search.results.orderDir.desc"
+msgstr "по убыванию"
+
+msgid "section.abbreviation"
+msgstr "Аббревиатура"
+
+msgid "section.any"
+msgstr "Любой раздел"
+
+msgid "section.section"
+msgstr "Раздел"
+
+msgid "section.title"
+msgstr "Название раздела"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Опубликовано материалов"
+
+msgid "stats.publications.abstracts"
+msgstr "Аннотации"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Общее число просмотров аннотации по датам"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Общее число просмотров файлов по датам"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Для автора и редактора"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Только для редактора"
+
+msgid "submission.complete"
+msgstr "Одобрен"
+
+msgid "submission.copyediting"
+msgstr "В процессе литературного редактирования"
+
+msgid "submission.dashboard.view.published"
+msgstr "Опубликовано"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "Запланировано к публикации"
+
+msgid "submission.forTheEditors"
+msgstr "Для читателей"
+
+msgid "submission.incomplete"
+msgstr "Ждет одобрения"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "URL контента, размещаемого на внешнем ресурсе"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Эта гранка будет доступна на отдельном веб-сайте."
+
+msgid "submission.pageProofs"
+msgstr "Корректура"
+
+msgid "submission.queries.production"
+msgstr "Обсуждения публикации"
+
+msgid "submission.round"
+msgstr "Раунд&nbsp;{$round}"
+
+msgid "submission.sectionNotFound"
+msgstr "Не удалось найти раздел для этого материала."
+
+msgid "submission.sectionOptions"
+msgstr "Параметры раздела"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "В этот раздел могут отправлять материалы только члены редакции."
+
+msgid "submission.stage.published"
+msgstr "Опубликовано"
+
+msgid "submission.status.published"
+msgstr "Опубликован"
+
+msgid "submission.status.scheduled"
+msgstr "Запланирован"
+
+msgid "submission.submit.contributorRole"
+msgstr "Роль отправителя"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Начать отправку нового материала в"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Новый материал"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Заявление о конфиденциальности"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Контрольный список подготовки материала к отправке"
+
+msgid "submission.submit.userGroup"
+msgstr "Отправить, используя мою роль ..."
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Добавьте любую информацию, которую, по вашему мнению, должна знать наша редакция при оценке вашего материала."
+
+msgid "submissions.queuedReview"
+msgstr "На рецензии"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Не удалось найти запрошенную гранку."
+
+msgid "user.profile.profileImage"
+msgstr "Изображение профиля"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Вы должны согласиться с политикой конфиденциальности этого сайта."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Введенный Вами пароль слишком короткий."
+
+msgid "user.register.otherContextRoles"
+msgstr "Запросить следующие роли."
+
+msgid "user.register.privacyStatement"
+msgstr "Заявление о конфиденциальности"
+
+msgid "user.register.reviewerInterests"
+msgstr "Укажите Ваши интересы как рецензента (основная тематика, методы исследования):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Да, запросить роль «{$userGroup}»."
+
+msgid "userInvitation.searchUser.stepDescription"
+msgstr ""
+"Если пользователь не существует, вы можете пригласить его на роли. Если "
+"пользователь уже есть в системе, вы можете просмотреть его данные и "
+"пригласить его на дополнительные роли."
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Первоначальная отправка материала завершена."
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "Новому материалу необходимо назначить редактора: «{$submissionTitle}»"
+
+msgid "section.sections"
+msgstr "Разделы журнала"
+
+msgid "archive.archives"
+msgstr "Архивы"

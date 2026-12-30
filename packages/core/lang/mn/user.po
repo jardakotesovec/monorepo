@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Language: mn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "user.affiliations.institution"
+msgstr "Байгууллага"
+
+msgid "user.name"
+msgstr "Нэр"
+
+msgid "user.profile.form.profileImage"
+msgstr "Профайл зураг"
+
+msgid "user.login.registerNewAccount"
+msgstr "Бүртгүүлэх"
+
+msgid "user.register"
+msgstr "Бүртгүүлэх"
+
+msgid "user.role.author"
+msgstr "Зохиогч"
+
+msgid "user.role.editors"
+msgstr "Редакторууд"
+
+msgid "user.role.reviewers"
+msgstr "Хянагч нар"
+
+msgid "user.role.copyeditor"
+msgstr "Хянан тохиолдуулагч"
+
+msgid "user.role.copyeditors"
+msgstr "Хянан тохиолдуулагчид"
+
+msgid "user.role.proofreader"
+msgstr "Үсгийн алдаа шалгагч"
+
+msgid "user.role.proofreaders"
+msgstr "Үсгийн алдаа шалгагчид"
+
+msgid "user.role.layoutEditors"
+msgstr "Эх бэлтгэлийн редакторууд"
+
+msgid "user.title"
+msgstr "Гарчиг"
+
+msgid "user.profile.contact"
+msgstr "Холбоо барих"
+
+msgid "user.apiKey.remove"
+msgstr "Устгах"
+
+msgid "orcid.manager.settings.orcidClientId"
+msgstr "Хэрэглэгчийн ID"

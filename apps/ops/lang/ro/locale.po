@@ -1,0 +1,850 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ro\n"
+
+msgid "about.authorGuidelines"
+msgstr "Ghid pentru autori"
+
+msgid "about.contact"
+msgstr "Date de contact"
+
+msgid "about.copyrightNotice"
+msgstr "Notificare privind drepturile de autor"
+
+msgid "about.editorialPolicies"
+msgstr "Politici editoriale"
+
+msgid "about.focusAndScope"
+msgstr "Scop"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Autentificare"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Înregistrare manuscris nou"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Înregistrare"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} sau {$register} pentru a depune un manuscris."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} sau {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Înregistrează manuscrisul la secțiunea <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "Vizualizare manuscrise aflate în așteptare"
+
+msgid "about.openAccessPolicy"
+msgstr "Politica de acces liber"
+
+msgid "about.privacyStatement"
+msgstr "Declarație de confidențialitate"
+
+msgid "about.publicationFrequency"
+msgstr "Frecvența publicării"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Lista de verificare a pregătirii depunerii manuscrisului"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Ca parte a procesului de depunere de manuscrise, autorii sunt obligați să verifice respectarea regulilor de înregistrare manuscrise, ținând cont de elementele următoare, în caz contrar trimiterile putând fi returnate autorilor care nu respectă aceste reguli."
+
+msgid "about.submissions"
+msgstr "Înregistrare manuscrise"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Calea poate include doar litere, numere și caracterele _ și -. Trebuie să înceapă și să se încheie cu o literă sau un număr."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Este necesară o cale."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Este necesar un titlu."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Limba selectată poate fi incompletă."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>NOTĂ!</h4>\n<p>Sistemul nu a putut suprascrie automat fișierul de configurare. Pentru a aplica modificările de configurare, trebuie să deschideți <tt>config.inc.php</tt> într-un editor de text adecvat și înlocuiți conținutul său cu conținutul câmpului de text de mai jos.</p>"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Această secțiune nu mai acceptă cereri."
+
+msgid "archive.archivesPageNumber"
+msgstr "Arhivă - Page {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Rezumat"
+
+msgid "article.authors"
+msgstr "Autori"
+
+msgid "article.details"
+msgstr "Detalii"
+
+msgid "article.metadata"
+msgstr "Metadate"
+
+msgid "article.subject"
+msgstr "Cuvinte cheie"
+
+msgid "author.submit"
+msgstr "Înregistrare nouă de manuscris"
+
+msgid "catalog.browseTitles"
+msgstr "Elemente {$numTitles} |"
+
+msgid "catalog.category.heading"
+msgstr "Toate elementele"
+
+msgid "common.homePageHeader.altText"
+msgstr "Antetul Paginii Home"
+
+msgid "common.payment"
+msgstr "Plată"
+
+msgid "common.payments"
+msgstr "Plăți"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Analiză de date"
+
+msgid "default.genres.dataSet"
+msgstr "Set de date"
+
+msgid "default.genres.researchInstrument"
+msgstr "Instrumente folosite pentru Cercetare"
+
+msgid "default.genres.researchMaterials"
+msgstr "Materiale folosite pentru Cercetare"
+
+msgid "default.genres.researchResults"
+msgstr "Rezultatele Cercetărilor"
+
+msgid "default.genres.sourceTexts"
+msgstr "Texte Sursă"
+
+msgid "default.genres.transcripts"
+msgstr "Transcrieri"
+
+msgid "default.groups.abbrev.editor"
+msgstr "JE"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "SubM"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Evaluator"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Manager abonamente"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Evaluatori"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Manageri abonamente"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Alocați DOI {$pubId} pentru {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI pentru {$pubId} a fost alocat."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI nu poate fi atribuit deoarece lipsește sufixul personalizat."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI pentru {$pubId} nu poate fi atribuit deoarece conține un model nerezolvat."
+
+msgid "doi.editor.assigned"
+msgstr "DOI este atribuit acestui pentru {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Ceea ce vedeți este o previzualizare a DOI. Bifați caseta de selectare și salvați formularul pentru a atribui DOI."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Curăță"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Sigur doriți să ștergeți DOI-ul existent?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI nu poate fi atribuit deoarece lipsește sufixul personalizat."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Atribuie"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI trebuie să înceapă cu {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "Galerie"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Sufixul DOI dat este deja utilizat pentru un alt articol publicat. Vă rugăm să introduceți un sufix DOI unic pentru fiecare articol."
+
+msgid "doi.editor.missingParts"
+msgstr ""
+"Nu poți genera un DOI deoarece uneia sau mai multor părți ale șablonului DOI "
+"le lipsesc date."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI trebuie să înceapă cu {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI nu poate fi atribuit deoarece conține un model nerezolvat."
+
+msgid "doi.editor.preview.objects"
+msgstr "Element"
+
+msgid "doi.editor.preview.publication"
+msgstr "DOI pentru această publicație va fi {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Acestei publicații nu i s-a atribuit un DOI."
+
+msgid "doi.manager.displayName"
+msgstr "Numere DOI"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Realocați DOI-urile"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Sigur doriți să ștergeți toate DOI-urile existente?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Dacă modificați configurația DOI, acele coduri DOI care au fost deja atribuite nu vor fi afectate. Odată ce configurația DOI este salvată, utilizați acest buton pentru a șterge toate DOI-urile existente, astfel încât noile setări să aibă efect cu obiectele existente."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Vă rugăm să introduceți modelul de sufix DOI pentru galerii."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "pentru galerii"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Vă rugăm să selectați elementele de publicare cărora li se vor DOI:"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Imaginea de copertă"
+
+msgid "editor.issues.pages"
+msgstr "Pagini"
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Toate fișierele care au fost deja încărcate în orice etapă de trimitere pot fi adăugate în lista de corectare, bifând caseta de validare Include și făcând clic pe Căutare: toate fișierele disponibile vor fi listate și ulterior pot fi alese pentru a fi incluse."
+
+msgid "editor.submissionArchive"
+msgstr "Arhiva manuscrisului trimis"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Suma de plată"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Moneda sumei de plată, precum USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Numele tipului de plată"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nVizitați situl nostru pentru a citi anunțul <a href=\"{$announcementUrl}\"></a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Galerie completă"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Contribuția  {$submissionId} este gata la {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Am primit o solicitare de resetare a parolei pentru {$siteTitle} web site.<br />\n<br />\nDacă nu ați făcut această solicitare, ignorați acest e-mail și parola dvs. nu va fi modificată. Dacă doriți să vă resetați parola, faceți clic pe adresa URL de mai jos.<br />\n<br />\nResetează parola: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Confirmare resetare parolă"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Confirmarea înregistrării manuscrisului"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nAți creat un cont cu {$contextName},dar înainte de a putea începe să-l utilizați, trebuie să vă validați contul de e-mail. Pentru a face acest lucru, pur și simplu urmați linkul de mai jos:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nMulțumesc,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Validați-vă contul"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nAți creat un cont cu {$siteTitle}, dar înainte de a putea începe să-l utilizați, trebuie să vă validați contul de e-mail. Pentru a face acest lucru, pur și simplu urmați linkul de mai jos:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nVă mulțumesc,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Validați-vă contul"
+
+msgid "grid.action.addGalley"
+msgstr "Adaugă conținut"
+
+msgid "grid.action.approveProof"
+msgstr "Aprobați această corectură pentru includerea în conținut."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Această corectură a fost aprobată pentru a fi inclusă în conținut."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Aprobați acest conținut pentru publicare.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Eliminați aprobarea pentru acest conținut.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Conținut aprobat"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Aprobat"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Aprobare în așteptare"
+
+msgid "grid.genres.title.short"
+msgstr "Componente"
+
+msgid "help.goToEditPage"
+msgstr "Editare {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Întoarce rezultatele căutării"
+
+msgid "log.editor.archived"
+msgstr "Manuscrisul depus {$submissionId} a fost arhivat."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} a fost atribuit ca editor pentru manuscrisul depus {$submissionId}."
+
+msgid "log.editor.restored"
+msgstr "Manuscrisul depus {$submissionId} a fost restaurat la coadă."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} a fost atribuit {$proofreaderName} pentru depunerea corecturii {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} a depus {$submissionId} pentru programare."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} a acceptat runda {$round} de revizuire a manuscrisului {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} a refuzat runda {$round} de revizie pentru manuscrisul {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "Data scadenței pentru runda {$round} de revizuire a manuscrisului {$submissionId} ce va fi făcută de {$reviewerName} a fost fixată la {$reviewDueDate}."
+
+msgid "mailable.layoutComplete.name"
+msgstr "Schițe complete"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Versiune nouă creată"
+
+msgid "manager.dois.filters.workflow"
+msgstr "Flux de lucru"
+
+msgid "manager.institutions.noContext"
+msgstr "Editura acestei instituției nu poate fi găsită."
+
+msgid "manager.language.forms"
+msgstr "Formulare"
+
+msgid "manager.language.submissions"
+msgstr "Înregistrare manuscrise"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Acest link va fi afișat numai dacă ați completat informațiile de contact din Setări> Contact."
+
+msgid "manager.people.allUsers"
+msgstr "Toți utilizatorii înscriși"
+
+msgid "manager.people.confirmDisable"
+msgstr "Dezactivați acest utilizator? Acest lucru va împiedica utilizatorul să se autentifice în sistem.\n\nOpțional, puteți oferi utilizatorului un motiv pentru dezactivarea contului său."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Înrolați un utilizator existent"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Selectați un utilizator (sau mai mulți) pentru a se contopi într-un alt cont de utilizator (de exemplu, când cineva are două conturi de utilizator). Contul (conturile) selectat(e) primul va fi șters și toate manuscrisele înregistrate, sarcinile etc. vor fi atribuite celui de-al doilea cont."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Selectați un utilizator căruia să i se atribuie authorship-ul utilizatorului anterior, sarcinile de editare etc."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Nu necesită rezumat"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Sigur doriți să ștergeți definitiv această secțiune?"
+
+msgid "manager.sections.create"
+msgstr "Creare secțiune"
+
+msgid "manager.sections.policy"
+msgstr "Politica secțiunii"
+
+msgid "manager.sections.wordCount"
+msgstr "Număr de cuvinte"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr ""
+"Numărul de cuvinte din rezumat este limitat în cazul acestei secțiuni (0 "
+"fără limită)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Conținut"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Adăugați Despre element"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Adăugați lista de verificare"
+
+msgid "manager.setup.addItem"
+msgstr "Adăugare element"
+
+msgid "manager.setup.addNavItem"
+msgstr "Adăugați element"
+
+msgid "manager.setup.addSponsor"
+msgstr "Adăugați un sponsor"
+
+msgid "manager.setup.announcements"
+msgstr "Anunțuri"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Introducere"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Introduceți orice informație doriți să se afișeze pe pagina de anunțuri."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Pasul 5. Personalizarea aspectului"
+
+msgid "manager.setup.details"
+msgstr "Detalii"
+
+msgid "manager.setup.discipline"
+msgstr "Discipline și subdiscipline academice"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(De exemplu, istorie; educație; sociologie; psihologie; studii culturale; drept)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Decizia editorului"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Adresă de respingere emailuri"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Orice e-mailuri care nu sunt livrate vor duce la un mesaj de eroare la această adresă."
+
+msgid "manager.setup.emailSignature"
+msgstr "Semnătură"
+
+msgid "manager.setup.emails"
+msgstr "Identificare prin e-mail"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Activați anunțurile"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Scop"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Pentru autorii, în vederea indexării activității acestora"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "E-mailul principal de contact este necesar."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Este necesar numele principal de contact."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Este necesar de a completa numărul minim de revizori alocați unui manuscris."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Este necesar un email de asistență."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Este necesar un nume de persoană pentru asistență."
+
+msgid "manager.setup.generalInformation"
+msgstr "Informații generale"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Pasul 1. Înregistrarea detaliilor"
+
+msgid "manager.setup.guidelines"
+msgstr "Instrucțiuni"
+
+msgid "manager.setup.information"
+msgstr "Informații"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Pentru autori"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Pentru bibliotecari"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Pentru cititori"
+
+msgid "manager.setup.institution"
+msgstr "Instituție"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Elemente pe pagină"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Limitați numărul de elemenre (de exemplu, manuscrise, utilizatori sau misiuni de editare) la afișare într-o listă înainte de a afișa elemente ulterioare într-o altă pagină."
+
+msgid "manager.setup.labelName"
+msgstr "Numele etichetei"
+
+msgid "manager.setup.lists"
+msgstr "Liste"
+
+msgid "manager.setup.look"
+msgstr "Aspectul"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Managementul etapelor editoriale de bază"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Configurare management și publicare"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Nu s-a încărcat niciun fișier imagine."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Nu a fost încărcată o foaie de stil."
+
+msgid "manager.setup.note"
+msgstr "Notă"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Afișare pe pagina de pornire"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Câte anunțuri pot fi afișate pe pagina principală. Lăsați această casetă goală pentru a nu afișa anunțuri."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Linkuri de pagină"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Limită pentru numărul de documente afișate în listă de paginile ulterioare."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN Online"
+
+msgid "manager.setup.policies"
+msgstr "Politici"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN tipar"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Instrucțiuni de corectură"
+
+msgid "manager.setup.publisher"
+msgstr "Editor de publicare"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Link referință"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Utilizatorii trebuie să fie înregistrați și să se autentifice pentru a vizualiza conținutul de acces deschis."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Ghidul de revizuire"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Email automat de reamintire"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Acces restricționat la fișiere"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Revizorii nu vor avea acces la fișierul de trimitere până nu vor fi de acord să-l revizuiască."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Acces cu un singur clic"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Includeți un link securizat în invitația de e-mail către recenzori."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Căutare indexare"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Ajutați motoarele de căutare precum Google să vă descopere și să afișeze site-ul dvs. Sunteți încurajat să vă trimiteți <a href=\"{$sitemapUrl}\" target=\"_blank\">sitemap</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Secțiuni și editori de secțiuni"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Afișați întotdeauna linkurile la galerie și indicați acces restricționat."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Acces site"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(De exemplu, fotosinteză; găuri negre; problema hărții în patru culori; teoria Bayesiană)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Cuvinte cheie"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Oferiți exemple de cuvinte cheie sau subiecte ca ghidul pentru autori"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Ghidul de înregistrare manuscrise"
+
+msgid "manager.setup.submissions.description"
+msgstr "Ghidul autorului, drepturile de autor și indexarea (inclusiv înregistrarea)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(De exemplu, anchetă istorică; cvasi-experimentală; analiză literară; sondaj / interviu)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Tip (metodă/abordare)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Oferiți exemple de tipuri de cercetare, metode și abordări relevante pentru acest domeniu"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Titlul imagine"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Text titlu"
+
+msgid "manager.setup.userRegistration"
+msgstr "Înregistrare utilizator"
+
+msgid "navigation.infoForAuthors"
+msgstr "Pentru autori"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Informații pentru Autori"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Pentru bibliotecari"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Informații pentru bibliotecari"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Aprobare în așteptare."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Alocați unui utilizator să creeze conținut cu ajutorul linkului Alocare din "
+"lista Participanți."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Așteaptă activarea conținutului."
+
+msgid "notification.type.editing"
+msgstr "Editare evenimente"
+
+msgid "notification.type.public"
+msgstr "Anunțuri publice"
+
+msgid "notification.type.reviewing"
+msgstr "Revizuirea evenimentelor"
+
+msgid "notification.type.site"
+msgstr "Sit Evenimente"
+
+msgid "notification.type.submissions"
+msgstr "Înregistrare evenimente"
+
+msgid "notification.type.userComment"
+msgstr "Un cititor a făcut un comentariu la \"{$title}\""
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (inactiv)"
+
+msgid "publication.publicationDate"
+msgstr "Data publicării"
+
+msgid "publication.publishedIn"
+msgstr "Publicat în <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Programat spre publicare în <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "Recomandare"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Pași pentru revizie"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Selectați o recomandare și trimiteți recenzia pentru a finaliza procesul. Trebuie să introduceți o recenzie sau să încărcați un fișier înainte de a selecta o recomandare."
+
+msgid "search.authorDetails"
+msgstr "Detalii autor"
+
+msgid "search.results.orderBy"
+msgstr "Ordonează rezultatele după"
+
+msgid "search.results.orderBy.author"
+msgstr "Autor"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Popularitate (Tot timpul)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Popularitate (În ultima lună)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relevanţă"
+
+msgid "search.results.orderDir.asc"
+msgstr "Ascendent"
+
+msgid "search.results.orderDir.desc"
+msgstr "Descendent"
+
+msgid "section.abbreviation"
+msgstr "Abreviere"
+
+msgid "section.any"
+msgstr "Orice secțiune"
+
+msgid "section.section"
+msgstr "Secțiune"
+
+msgid "section.title"
+msgstr "Titlul secțiunii"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Manuscrise publicate"
+
+msgid "stats.publications.abstracts"
+msgstr "Rezumate"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Rezumate vizualizate după dată"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Fișiere vizualizate după dată"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Pentru autor și editor"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Numai pentru editor"
+
+msgid "submission.complete"
+msgstr "Aprobat"
+
+msgid "submission.copyediting"
+msgstr "editare conținut"
+
+msgid "submission.forTheEditors"
+msgstr "Pentru cititori"
+
+msgid "submission.incomplete"
+msgstr "Așteptați decizia"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "Adresa URL a conținutului găzduit de la distanță"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Galeria va fi disponibilă pe un site separat."
+
+msgid "submission.pageProofs"
+msgstr "Corectare"
+
+msgid "submission.queries.production"
+msgstr "Discuții producție"
+
+msgid "submission.round"
+msgstr "Runda&nbsp;{$round}"
+
+msgid "submission.sectionOptions"
+msgstr "Opțiuni secțiune"
+
+msgid "submission.status.published"
+msgstr "Publicat"
+
+msgid "submission.status.scheduled"
+msgstr "Planificat"
+
+msgid "submission.submit.contributorRole"
+msgstr "Rolul contributorului"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Demarați o nouă înregistrare de manuscris în"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Înregistrare nouă"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Declarație de confidențialitate"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Lista de verificare pentru înregistrarea manuscrisului"
+
+msgid "submission.submit.userGroup"
+msgstr "Trimit manuscrisul în calitate de ..."
+
+msgid "submissions.queuedReview"
+msgstr "În revizie"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Conținutul solicitat nu poate fi găsit."
+
+msgid "user.profile.profileImage"
+msgstr "Imagine de profil"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Trebuie să consimțiți declarația de confidențialitate a acestui site."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Parola introdusă nu este suficient de lungă."
+
+msgid "user.register.otherContextRoles"
+msgstr "Solicitați următoarele roluri."
+
+msgid "user.register.privacyStatement"
+msgstr "Declarație de confidențialitate"
+
+msgid "user.register.reviewerInterests"
+msgstr "Identificați interesele revizorilor (domenii de expertiză și metode de cercetare):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Da, solicitați rolul {$userGroup}."
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Înregistrarea inițială de manuscris a fost încheiată."
+
+msgid "section.sections"
+msgstr "Secțiuni"
+
+msgid "archive.archives"
+msgstr "Arhivă"

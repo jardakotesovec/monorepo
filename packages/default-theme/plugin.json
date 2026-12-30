@@ -1,0 +1,10 @@
+{
+    "name": "default",
+    "apps": ["ojs", "omp", "ops"],
+    "title": "plugins.themes.default.name",
+    "description": "plugins.themes.default.description",
+    "version": "1.0.0",
+    "namespace": "DefaultTheme\\",
+    "provider": {"ojs": "Ojs\\JournalTheme", "omp": "Omp\\PressTheme", "ops": "Ops\\ServerTheme"},
+    "settingsName": "defaultthemeplugin"
+}

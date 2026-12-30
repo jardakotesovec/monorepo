@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.csv.displayName"
+msgstr "Plugin d’importation de contenu délimité par des tabulations"
+
+msgid "plugins.importexport.csv.description"
+msgstr ""
+"Importer les soumissions à partir de données délimitées par des tabulations."
+
+msgid "plugins.importexport.csv.noSeries"
+msgstr ""
+"Le chemin de la collection {$seriesPath} n’existe pas.  Impossible de l’"
+"ajouter à cette soumission."
+
+msgid "plugins.importexport.csv.invalidAuthor"
+msgstr "L'auteur « {$author} » a un format non valide et a été ignoré."

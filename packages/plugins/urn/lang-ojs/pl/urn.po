@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Wtyczka umożliwia przypisanie Uniform Resource Names (ujednoliconego formatu nazw zasobów) do numerów, tekstów i plików w OJS."
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Numery"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Artykuły"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Pliki"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Użyj poniższego wzoru aby wygenerować sufiksy URN. Wykorzystaj %j dla inicjału czasopisma, %v dla oznaczenia tomu, %i dla oznaczenia numeru, %Y dla roku, %a dla identyfikatora artykułu w OJS, %g dla identyfikatora pliku z artykułem w OJS, %p dla numeru strony oraz %x dla \"dostosowanego identyfikatora\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "dla numerów"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "dla artykułów"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "dla plików z artykułami"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Wprowadź wzór sufiksu URN dla numerów."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Proszę wprowadź wzór sufiksu URN dla artykułów."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Wprowadź wzór sufiksu URN dla plików z artykułami."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%j.v%vi%i dla numerów <br />%j.v%vi%i.%a dla artykułów<br />%j.v%vi%i.%a.g%g dla plików z artykułami."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr "Nie możesz wygenerować URN dopóki publikacja nie zostanie przypisana do numeru."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Nie możesz wygenerować URN, ponieważ przynajmniej jedna część wzoru URN ma brakujące dane. Spróbuj przypisać publikację do numery, ustalić ID wydawcy lub wprowadzić numery stron."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Wyczyść URN numeru"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Czy na pewno wyczyścić istniejące URN numeru?"

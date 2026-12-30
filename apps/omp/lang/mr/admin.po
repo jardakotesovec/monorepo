@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: mr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "शीर्षक आवश्यक आहे."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "स्थानमार्गाची नोंद (path) आवश्यक आहे."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"स्थानमार्ग (path) लिहिताना फक्त अक्षरे, संख्या आणि फक्त '_' तसेच '-' याच "
+"चिन्हांचा समावेश केला जाऊ शकतो. शिवाय त्याची सुरुवात आणि शेवट अक्षर किंवा "
+"आकड्यानेच झाली पाहिजे."

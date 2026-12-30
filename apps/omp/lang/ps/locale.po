@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: ps\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "تادیات"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "خلاص لاسرسی"
+
+msgid "common.homePageHeader.altText"
+msgstr "د کور پاڼې سرلیک"
+
+msgid "navigation.infoForAuthors"
+msgstr "د لیکوال لپاره"
+
+msgid "navigation.infoForLibrarians"
+msgstr "د کتابتونونو لپاره"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "د لیکوالانو لپاره معلومات"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "د کتابتونونو لپاره معلومات"
+
+msgid "payment.directSales.openAccess"
+msgstr "خلاص لاسرسی"

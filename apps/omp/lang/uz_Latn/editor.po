@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: uz_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "editor.submissionArchive"
+msgstr "Arxiv"
+
+msgid "editor.monograph.copyediting.personalMessageToUser"
+msgstr "Foydalanuvchiga xabar"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Muharrirga tayinlangan"

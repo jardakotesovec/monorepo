@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "reviewer.submission.reviewerGuidelines"
+msgstr "Inštrukcie pre recenzenta"
+
+msgid "reviewer.submission.competingInterests"
+msgstr "Konflikt záujmov"
+
+msgid "reviewer.submission.guidelines"
+msgstr "Inštrukcie pre recenzovanie"
+
+msgid "reviewer.submission.reviewRound.metadata.type"
+msgstr "Typ"
+
+msgid "reviewer.submission.reviewRound.metadata.abstract"
+msgstr "Abstrakt"
+
+msgid "reviewer.submission.reviewRound.metadata.keywords"
+msgstr "Kľúčové slová"
+
+msgid "reviewer.submission.reviewRound.general"
+msgstr "Všeobecné informácie"
+
+msgid "reviewer.complete"
+msgstr "Recenzia odoslaná"
+
+msgid "openReview.sortByReviewRound"
+msgstr "Kolo recenzie"
+
+msgid "reviewer.submission.abstract"
+msgstr "Abstrakt"

@@ -1,0 +1,123 @@
+msgid ""
+msgstr ""
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.description"
+msgstr "Kirjeldus"
+
+msgid "common.startDate"
+msgstr "Alguskuupäev"
+
+msgid "common.abstract"
+msgstr "Sisukokkuvõte"
+
+msgid "common.action"
+msgstr "Tegevus"
+
+msgid "common.add"
+msgstr "Lisa"
+
+msgid "common.assign"
+msgstr "Määra"
+
+msgid "common.create"
+msgstr "Loo"
+
+msgid "common.default"
+msgstr "Vaikimisi"
+
+msgid "common.delete"
+msgstr "Kustuta"
+
+msgid "common.description"
+msgstr "Kirjeldus"
+
+msgid "common.details"
+msgstr "Üksikasjad"
+
+msgid "common.edit"
+msgstr "Muuda"
+
+msgid "common.enable"
+msgstr "Luba"
+
+msgid "common.itemsPerPage"
+msgstr "Üksusi leheküljel"
+
+msgid "common.keywords"
+msgstr "Märksõnad"
+
+msgid "common.notes"
+msgstr "Märkused"
+
+msgid "common.options"
+msgstr "Valikud"
+
+msgid "common.preview"
+msgstr "Eelvaade"
+
+msgid "common.remove"
+msgstr "Eemalda"
+
+msgid "common.slide.next"
+msgstr "Järgmine slaid"
+
+msgid "common.slide.prev"
+msgstr "Eelmine slaid"
+
+msgid "common.status"
+msgstr "Staatus"
+
+msgid "common.title"
+msgstr "Pealkiri"
+
+msgid "common.user"
+msgstr "Kasutaja"
+
+msgid "help.toc"
+msgstr "Sisukord"
+
+msgid "icon.delete.alt"
+msgstr "Kustuta"
+
+msgid "icon.edit.alt"
+msgstr "Muuda"
+
+msgid "navigation.archives"
+msgstr "Arhiiv"
+
+msgid "navigation.infoForReaders"
+msgstr "Lugejatele"
+
+msgid "navigation.settings"
+msgstr "Seaded"
+
+msgid "navigation.user"
+msgstr "Kasutaja"
+
+msgid "search.author"
+msgstr "Autori järgi"
+
+msgid "search.abstract"
+msgstr "Sisukokkuvõte"
+
+msgid "search.date"
+msgstr "Avaldamiskuupäev"
+
+msgid "search.deleteFilter"
+msgstr "Kustuta"
+
+msgid "search.title"
+msgstr "Pealkiri"
+
+msgid "context.path"
+msgstr "Tee"
+
+msgid "reviewer.submission.reviewSchedule"
+msgstr "Retsensiooni ajakava"
+
+msgid "reviewer.submission.reviewRequestDate"
+msgstr "Toimetaja taotlus"

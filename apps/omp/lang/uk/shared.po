@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Анотація"
+
+msgid "article.authors"
+msgstr "Автор(и)"
+
+msgid "article.details"
+msgstr "Подробиці"
+
+msgid "article.metadata"
+msgstr "Метадані"
+
+msgid "article.subject"
+msgstr "Ключові слова"
+
+msgid "common.payment"
+msgstr "Платіж"
+
+msgid "editor.article.coverImage"
+msgstr "Зображення обкладинки"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Форми"
+
+msgid "manager.language.submissions"
+msgstr "Подання"
+
+msgid "manager.language.ui"
+msgstr "Інтерфейс користувача"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Користувачі мають бути зареєстровані для перегляду змісту у відкритому "
+"доступі."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Неактивний)"
+
+msgid "publication.journalIdentity"
+msgstr "Свідоцтво е-видавництва"
+
+msgid "publication.publicationSettings"
+msgstr "Запис каталогу"
+
+msgid "reviewer.article.recommendation"
+msgstr "Рекомендація"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Кроки рецензування"
+
+msgid "search.allJournals"
+msgstr "Усі е-видавництва"
+
+msgid "search.authorDetails"
+msgstr "Детальна інформація про автора"
+
+msgid "search.results.orderBy"
+msgstr "Сортувати результати за"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Для автора та редактора"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Лише для редактора"
+
+msgid "submission.copyediting"
+msgstr "В процесі літературного редагування"
+
+msgid "submission.logType.review"
+msgstr "Рецензія"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Вимоги до подання"
+
+msgid "submissions.published"
+msgstr "Опубліковано"
+
+msgid "user.profile.profileImage"
+msgstr "Зображення профілю"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Ви повинні погодитися з політикою конфіденційності цього вебсайту."
+
+msgid "editor.issues.pages"
+msgstr "Сторінки"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Це покликання відображатиметься, лише якщо ви заповнили розділ \"Контактна інформація\" в \"Налаштування\" > \"Контактна інформація\"."

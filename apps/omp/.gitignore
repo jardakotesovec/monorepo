@@ -1,0 +1,11 @@
+/.env
+/vendor
+/files
+/public/build
+/public/build-site
+/public/hot
+/bootstrap/cache/*.php
+/storage/logs/*.log
+/public/presses
+/public/site
+/.phpunit.result.cache

@@ -1,0 +1,87 @@
+# Helena Rita Gonçalves Marinho Moreira <bragatec@fceer.org>, 2025.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-05-28 15:02+0000\n"
+"Last-Translator: Helena Rita Gonçalves Marinho Moreira <bragatec@fceer.org>\n"
+"Language-Team: Galician <http://translate.pkp.sfu.ca/projects/ojs/locale/gl/>"
+"\n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Pagamento manual"
+
+msgid "payment.manual.instructions"
+msgstr "Configuración do pagamento manual"
+
+#~ msgid "category.category"
+#~ msgstr "Categorías"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Administrador/a de subscricións"
+
+msgid "payment.paid"
+msgstr "Pagado"
+
+msgid "payment.unpaid"
+msgstr "Non pagado"
+
+msgid "payment.waived"
+msgstr "Non esixido"
+
+msgid "payment.waive"
+msgstr "Exención"
+
+msgid "payment.type.publication"
+msgstr "Cota de publicación"
+
+msgid "payment.requestPublicationFee"
+msgstr "Solicitar a taxa de publicación ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Cubra os campos obrigatorios."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Creouse un novo anuncio."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Directrices sobre conflitos de intereses"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Evento de envío"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Aceptar o envío"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Publicable con modificacións"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Modificar para volver avaliar"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Volver enviar a outra publicación"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Rexeitar o envío"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Ver os comentarios"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"En nome do revisor/a, {$reviewerName}, o editor/a {$editorName} determinou a "
+"recomendación para a rolda {$round} de revisión do envío {$submissionId}."
+
+msgid "payment.payNow"
+msgstr "Pagar agora"
+
+msgid "payment.paymentReceived"
+msgstr "Pagamento recibido"

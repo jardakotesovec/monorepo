@@ -1,0 +1,100 @@
+# Hamid Reza Khoddami <dr_hrkhoddami@yahoo.com>, 2022.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:22+00:00\n"
+"PO-Revision-Date: 2022-05-19 14:02+0000\n"
+"Last-Translator: Hamid Reza Khoddami <dr_hrkhoddami@yahoo.com>\n"
+"Language-Team: Persian <http://translate.pkp.sfu.ca/projects/ojs/locale/"
+"fa_IR/>\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 3.9.1\n"
+
+msgid "search.cli.rebuildIndex.indexingByJournalNotSupported"
+msgstr ""
+"در سامانه جستجو این وب‌سایت نمایه‌سازی دوباره به ازای هر مجله امکانپدیر نمیباشد"
+
+msgid "payment.manual"
+msgstr "پرداخت بصورت دستی"
+
+msgid "payment.manual.instructions"
+msgstr "تنظیمات پرداخت دستی"
+
+#~ msgid "user.role.sectionEditor"
+#~ msgstr "دبیر مقاله"
+
+#~ msgid "user.role.assistant"
+#~ msgstr "دستیار"
+
+#~ msgid "manager.setup.citations.enable"
+#~ msgstr "فعال‌سازی دستیار نشانه‌گذاری ارجاعات"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "مدیر اشتراک"
+
+msgid "payment.paid"
+msgstr "پرداخت شده"
+
+msgid "payment.unpaid"
+msgstr "پرداخت نشده"
+
+msgid "payment.waived"
+msgstr "تخفیف داده شده"
+
+msgid "payment.waive"
+msgstr "چشم‌پوشی"
+
+msgid "payment.type.publication"
+msgstr "هزینه چاپ"
+
+msgid "payment.requestPublicationFee"
+msgstr "درخواست هزینه چاپ ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "لطفاً فیلدهای ضروری را پر کنید."
+
+msgid "notification.type.newAnnouncement"
+msgstr "یک اطلاعیه جدید ایجاد شده است"
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "دستورالعمل‌های مربوط به تضاد منافع."
+
+msgid "submission.event.general.defaultEvent"
+msgstr "رخدادهای ارسال مقاله"
+
+msgid "reviewer.article.decision.accept"
+msgstr "پذیرش مقاله ارسالی"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "اصلاحات لازم است"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "ارسال برای داوری مجدد"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "ارسال به مجله دیگر"
+
+msgid "reviewer.article.decision.decline"
+msgstr "رد مقاله ارسالی"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "نظراتم را ببینید"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"توصیه داوری دور  {$round} مقاله  {$submissionId} توسط دبیر مقاله, "
+"{$editorName} ، از طرف  {$reviewerName} وارد شد."
+
+msgid "payment.payNow"
+msgstr "اکنون پرداخت کن"
+
+msgid "payment.paymentReceived"
+msgstr "هزینه پرداختی واصل کردید"

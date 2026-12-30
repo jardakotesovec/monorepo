@@ -1,0 +1,207 @@
+msgid ""
+msgstr ""
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.artwork.permissions"
+msgstr "წვდომის უფლებები"
+
+msgid "submission.copyedit"
+msgstr "ლიტერატურული რედაქტირება"
+
+msgid "submission.download"
+msgstr "ჩამოტვირთვა"
+
+msgid "submission.round"
+msgstr "რაუნდი&nbsp;{$round}"
+
+msgid "submissions.queuedReview"
+msgstr "რეცენზიაზე"
+
+msgid "submission.metadata"
+msgstr "მეტა-მონაცემები"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "ახალი მასალის გაგზავნა"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "ახალი მასალა"
+
+msgid "submission.submit.upload"
+msgstr "მასალის ატვირთვა"
+
+msgid "submission.submit.privacyStatement"
+msgstr "კონფიდენციალურობის განაცხადი"
+
+msgid "submission.submit.contributorRole"
+msgstr "კონტრიბუტორის როლი"
+
+msgid "submission.submit.submissionFile"
+msgstr "გასაგზავნი ფაილი"
+
+msgid "submission.submit.metadata"
+msgstr "მეტა-მონაცემები"
+
+msgid "submission.submit.confirmation"
+msgstr "დადასტურება"
+
+msgid "submission.submit.nextSteps"
+msgstr "შემდეგი ბიჯები"
+
+msgid "submission.submit.generalInformation"
+msgstr "ზოგადი ინფორმაცია"
+
+msgid "submission.submit.userGroup"
+msgstr "გაგზავნა, ჩემი როლის გამოყენებით …"
+
+msgid "submission.complete"
+msgstr "მიღებულია"
+
+msgid "submission.incomplete"
+msgstr "დაელოდეთ მიღებას"
+
+msgid "submission.catalogEntry.viewSubmission"
+msgstr "მასალის ნახვა"
+
+msgid "submission.dependentFiles"
+msgstr "დაკავშირებული ფაილები"
+
+msgid "submission.list.saveFeatureOrder"
+msgstr "შეკვეთის შენახვა"
+
+msgid "publication.required.issue"
+msgstr "პუბლიკაცია უნდა მიენიჭოს გამოცემაში მის გამოქვეყნებამდე."
+
+msgid "publication.publishedIn"
+msgstr "გამოქვეყნებულია: <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "დაგეგმილია გამოსაქვეყნებლად: <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "submission.publication"
+msgstr "გამოქვეყნება"
+
+msgid "publication.status.published"
+msgstr "გამოქვეყნებულია"
+
+msgid "submission.status.scheduled"
+msgstr "დაგეგმილია"
+
+msgid "publication.status.unscheduled"
+msgstr "მოხსნილია გეგმიდან"
+
+msgid "submission.publications"
+msgstr "პუბლიკაციები"
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr ""
+"კოპირაიტის წელი მითითებული იქნება ავტომატურად, გამოქვეყნების თარიღის "
+"მიხედვით."
+
+msgid "publication.datePublished"
+msgstr "გამოქვეყნების თარიღი"
+
+msgid "publication.editDisabled"
+msgstr "ეს ვერსია გამოქვეყნდა, მისი ჩასწორება შეუძლებელია."
+
+msgid "publication.event.published"
+msgstr "მასალა გამოქვეყნდა."
+
+msgid "publication.event.scheduled"
+msgstr "მასალა დაგეგმილია გამოსაქვეყნებლად."
+
+msgid "publication.event.unpublished"
+msgstr "მასალა მოხსნილია გამოქვეყნებიდან."
+
+msgid "publication.event.versionPublished"
+msgstr "გამოქვეყნდა ახალი ვერსია."
+
+msgid "publication.event.versionScheduled"
+msgstr "ახალი ვერსია დაგეგმილია გამოქვეყნებისათვის."
+
+msgid "publication.event.versionUnpublished"
+msgstr "ვერსია მოხსნილია გამოქვეყნებიდან."
+
+msgid "publication.invalidSubmission"
+msgstr "მასალა ამ პუბლიკაციისათვის ვერ მოიძებნა."
+
+msgid "publication.publish"
+msgstr "გამოქვეყნება"
+
+msgid "publication.publish.requirements"
+msgstr "გამოქვეყნების წინ აუცილებელია შემდეგი მოთხოვნების შესრულება."
+
+msgid "publication.required.declined"
+msgstr "დაწუნებული მასალის გამოქვეყენება არ შეიძლება."
+
+msgid "submission.license.description"
+msgstr ""
+"გამოქვეყნებისას ავტომატურად მიენიჭება ლიცენზია <a href='{$licenseUrl}' "
+"target='_blank'>{$licenseName}</a>."
+
+msgid "submission.copyrightHolder.description"
+msgstr "ავტომატურად პუბლიკაციისას მიენიჭება საავტორო უფლება {$copyright}."
+
+msgid "submission.copyrightOther.description"
+msgstr ""
+"საავტორო უფლების მინიჭება გამოქვეყნებულ მასალებზე შემდეგი ფორმულირების "
+"მითითებით."
+
+msgid "publication.unpublish"
+msgstr "გამოქვეყნებიდან მოხსნა"
+
+msgid "publication.unpublish.confirm"
+msgstr "დარწმუნებული ხართ, რომ გსურთ ამ მასალის გამოქვეყნება?"
+
+msgid "publication.unschedule.confirm"
+msgstr ""
+"დარწმუნებული ხართ, რომ არ გსურთ ამ მასალის დაგეგმვა გამოქვეყნებისათვის?"
+
+msgid "publication.version.details"
+msgstr "ინფორმაცია პუბლიკაციის შესახებ ვერსიისათვის: {$version}"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "პუბლიკაციის განხილვა"
+
+msgid "chapter.volume"
+msgstr "ტომი"
+
+msgid "editor.submission.decision.backToReview"
+msgstr "მიმოხილვაში დაბრუნება"
+
+msgid "editor.submission.decision.backToReview.description"
+msgstr ""
+"დააბრუნეთ გადაწყვეტილება ამ წარდგენის მიღების შესახებ და გააგზავნეთ იგი "
+"განხილვის ეტაპზე."
+
+msgid "editor.submission.decision.backToReview.log"
+msgstr ""
+"{$editorName}-მა დააბრუნა გადაწყვეტილება ამ წარდგენის მიღების შესახებ და "
+"დააბრუნა განხილვის ეტაპზე."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "გაიგზავნა უკან მიმოხილვაზე"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed.description"
+msgstr "გაგზავნა, {$title}, დაბრუნდა განხილვის ეტაპზე."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.notifyAuthorsDescription"
+msgstr ""
+"გაუგზავნეთ ელფოსტა ავტორებს, რათა აცნობონ, რომ მათი წარდგენა იგზავნება "
+"განხილვის ეტაპზე. ახსენით, რატომ იქნა მიღებული ეს გადაწყვეტილება და აცნობეთ "
+"ავტორს შემდგომი განხილვის შესახებ."
+
+msgid "publication.chapter.licenseUrl"
+msgstr "ლიცენზიის URL"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "პირველადი გაგზავნა დასრულდა."
+
+msgid "reviewer.submission.abstract"
+msgstr "აღწერა"

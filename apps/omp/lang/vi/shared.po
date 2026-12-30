@@ -1,0 +1,114 @@
+msgid ""
+msgstr ""
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Tóm tắt"
+
+msgid "article.authors"
+msgstr "Các tác giả"
+
+msgid "article.details"
+msgstr "Chi tiết"
+
+msgid "article.metadata"
+msgstr "Siêu dữ liệu"
+
+msgid "article.subject"
+msgstr "Từ khóa"
+
+msgid "common.payment"
+msgstr "Thanh toán"
+
+msgid "editor.article.coverImage"
+msgstr "Ảnh bìa"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Biểu mẫu"
+
+msgid "manager.language.submissions"
+msgstr "Nộp bài"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Người dùng phải được đăng ký và đăng nhập để xem nội dung truy cập mở."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (không hoạt động)"
+
+msgid "publication.publicationDate"
+msgstr "Ngày xuất bản"
+
+msgid "reviewer.article.recommendation"
+msgstr "Khuyến nghị"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Các bước đánh giá"
+
+msgid "search.authorDetails"
+msgstr "Chi tiết về tác giả"
+
+msgid "search.results.orderBy"
+msgstr "Kết quả sắp xếp theo"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Cho tác giả và biên tập viên"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Chỉ dành cho biên tập viên"
+
+msgid "submission.copyediting"
+msgstr "Chỉnh sửa"
+
+msgid "submission.logType.review"
+msgstr "Phản biện"
+
+msgid "submission.preview"
+msgstr "Xem trước"
+
+#, fuzzy
+msgid "submission.submit.submissionChecklist"
+msgstr "Danh sách yêu cầu trước gửi bài"
+
+msgid "submissions.published"
+msgstr "Đã Xuất bản"
+
+msgid "user.profile.profileImage"
+msgstr "Ảnh Hồ sơ"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Bạn phải đồng ý với việc cam kết bảo mật của trang web này."
+
+msgid "editor.issues.pages"
+msgstr "Số trang"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Liên kết này sẽ chỉ hiển thị nếu bạn đã điền thông tin Liên hệ trong Cài đặt > Liên hệ."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Các biểu mẫu bình duyệt được tạo tại đây sẽ được trình bày cho người đánh "
+"giá hoàn thành, thay vì biểu mẫu mặc định bao gồm hai hộp văn bản mở, hộp "
+"đầu tiên \"cho tác giả và biên tập viên\", và hộp thứ hai \"cho biên tập "
+"viên\". Các biểu mẫu đánh giá có thể được chỉ định cho một phần cụ thể của "
+"nhà xuất bản, và biên tập viên sẽ có tùy chọn chọn biểu mẫu nào để sử dụng "
+"khi chỉ định đánh giá. Trong mọi trường hợp, biên tập viên sẽ có tùy chọn "
+"bao gồm các đánh giá trong việc liên lạc với tác giả."
+
+msgid "orcid.about.display"
+msgstr ""
+"Để xác nhận rằng bạn đã sử dụng iD của mình và nó đã được xác thực, chúng "
+"tôi hiển thị biểu tượng ORCID iD <img src=\"https://orcid.org/sites/default/"
+"files/images/orcid_16x16(1).gif\" alt=\"iD icon\" width=\"16\" height=\"16\" "
+"border=\"0\"> cùng với tên của bạn trên trang bài viết của bạn và trên hồ sơ "
+"người dùng công khai của bạn.<br>\n"
+"\t\tTìm hiểu thêm trong <a href=\"https://orcid.org/blog/2013/02/22/how-"
+"should-orcid-id-be-displayed\">Làm thế nào một ORCID iD sẽ được hiển thị.</a>"

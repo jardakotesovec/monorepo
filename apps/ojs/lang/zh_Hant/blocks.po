@@ -1,0 +1,24 @@
+msgid ""
+msgstr ""
+"Language: zh_Hant\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.subscription.displayName"
+msgstr "訂閱欄"
+
+msgid "plugins.block.subscription.blockTitle"
+msgstr "訂閱"
+
+msgid "plugins.block.subscription.comingFromIP"
+msgstr "從{$ip}取用內容"
+
+msgid "plugins.block.subscription.loginToVerifySubscription"
+msgstr "登入以讀取僅限訂閱讀者的內容。"
+
+msgid "plugins.block.subscription.subscriptionRequired"
+msgstr "需要訂閱以讀取部分內容。"
+
+msgid "plugins.block.subscription.subscriptionRequired.learnMore"
+msgstr "更多資訊"

@@ -1,0 +1,306 @@
+msgid ""
+msgstr ""
+"Language: is\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "Vinsamlega athugaðu hvort þú hafir valið gilt ritrýnieyðublað."
+
+msgid "manager.series.open"
+msgstr "Opnar innsendingar"
+
+msgid "manager.series.submissionReview"
+msgstr "Verður ekki ritrýnt"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "Krefst ekki útdráttar"
+
+msgid "manager.users.currentRoles"
+msgstr "Núverandi hlutverk"
+
+msgid "manager.people.allUsers"
+msgstr "Allir skráðir notendur"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Skrá notanda sem er til"
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"Afvirkja þennan notanda?  Það mun koma í veg fyrir að viðkomandi geti skráð "
+"sig inn í kerfið.\n"
+"\n"
+"Þú getur valið að greina notanda frá ástæðu þess að notendareikningur er "
+"afvirkjaður."
+
+msgid "manager.system.archiving"
+msgstr "Útgefið efni"
+
+msgid "manager.system.payments"
+msgstr "Greiðslur"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Innihald"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Bæta við atriði á gátlista"
+
+msgid "manager.setup.addItem"
+msgstr "Bæta við atriði"
+
+msgid "manager.setup.addNavItem"
+msgstr "Bæta við atriði"
+
+msgid "manager.setup.addSponsor"
+msgstr "Bæta við styrktarfélagi"
+
+msgid "manager.setup.announcements"
+msgstr "Tilkynningar"
+
+msgid "manager.setup.copyediting"
+msgstr "Textatæknar"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "Leiðbeiningar um yfirferð"
+
+msgid "manager.setup.details"
+msgstr "Nánar"
+
+msgid "manager.setup.discipline"
+msgstr "Fræðasvið og undirsvið"
+
+msgid "manager.setup.disciplineExamples"
+msgstr ""
+"(T.d. Ferðamálafræði,  Hagfræði, Félagvísindi, Náttúruvísindi, Mannfræði)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Ákvörðun ritstjóra"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Óskilapóstur - netfang"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Allur óskilapóstur mun skila villuboðum á þetta netfang."
+
+msgid "manager.setup.emails"
+msgstr "Netfang - auðkenni"
+
+msgid "manager.setup.emailSignature"
+msgstr "Undirskrift"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Virkja tilkynningar"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Sýna á forsíðu"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"Fjöldi tilkynninga sem á að birta á forsíðu. Ef þetta er skilið eftir tómt "
+"birtast engar tilkynningar á forsíðunni."
+
+msgid "manager.setup.focusScope"
+msgstr "Áherslur og svið"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Fyrir höfunda til að lykla verk sín"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Netfang aðaltengiliðar er áskilið."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Nafn aðaltengiliðar er áskilið."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Fjöldi ritrýna per innsendingu er áskilinn."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Netfang fyrir aðstoð er áskilið."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Nafn aðstoðaraðila er áskilið."
+
+msgid "manager.setup.generalInformation"
+msgstr "Almennar upplýsingar"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Skref 1.  Fara yfir smáatriðin"
+
+msgid "manager.setup.guidelines"
+msgstr "Leiðbeiningar"
+
+msgid "manager.setup.information"
+msgstr "Upplýsingar"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Fyrir höfunda"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Fyrir bókasafnsfræðinga"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Til lesenda"
+
+msgid "manager.setup.institution"
+msgstr "Stofnun"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Atriði per síðu"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"Takmarka fjölda atriða (t.d. innsendingar, notendur eða "
+"ritstjórnarúthlutanir) sem sjást á lista áður en eftirfarandi atriði eru "
+"sýnd á annari blaðsíðu."
+
+msgid "manager.setup.layoutAndGalleys"
+msgstr "Setjarar"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "Umbrotsleiðbeiningar"
+
+msgid "manager.setup.layoutTemplates.title"
+msgstr "Titill"
+
+msgid "manager.setup.lists"
+msgstr "Listar"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"Aðgangur og öryggi, verkraðir, tilkynningar, yfirferð á texta, umbrot og "
+"prófarkalestur."
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Umsjón með grunnskrefum ristjórnar"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Umsjón og uppsetning útgáfu"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Engri mynd hefur verið hlaðið upp."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Engu stílsniði hefur verið hlaðið upp."
+
+msgid "manager.setup.note"
+msgstr "Til minnis"
+
+msgid "manager.setup.onlineIssn"
+msgstr "eISSN"
+
+msgid "manager.setup.policies"
+msgstr "Stefnur"
+
+msgid "manager.setup.printIssn"
+msgstr "Prent ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Leiðbeiningar um prófarkalestur"
+
+msgid "manager.setup.proofreading"
+msgstr "Prófarkalesarar"
+
+msgid "manager.setup.publisher"
+msgstr "Útgefandi"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Tenglar á heimildir"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr ""
+"Notendur verða að vera skráðir og innskáðir til að geta skoðað efni í opnum "
+"aðgangi."
+
+msgid "manager.setup.reviewOptions"
+msgstr "Valkostir ritrýni"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Sjálfvirkar áminningar í tölvupósti"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"Ritstjórar gefa ritrýnum einkunn á fimm punkta skala eftir hverja ritrýni."
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Takmarka aðgang að skrám"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "Aðgangur ritrýna"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Flýtiaðgangur fyrir ritrýna"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Bæta öruggum tengli við tölvupóst til ritrýna."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "Einkunnargjöf fyrir ritrýni"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "Áminningar til ritrýna"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "Ritrýnistefna"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Lyklun fyrir leit"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"Hjálpaðu leitarvélum eins og Google að finna og sýna síðuna þína. Við "
+"hvetjum þig til að senda inn <a href=\"{$sitemapUrl}\" target=\"_blank"
+"\">vefsíðutré</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Kaflar og kaflaritstjórar"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Sýna alltaf galleytengla og gefa til kynna takmarkaðan aðgang."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Aðgangur síðu"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(T.d., Ferðamál, Áfangastaðir, Markaðssetning, Sjálfbær ferðamennska)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Lykilorð"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr ""
+"Gefðu dæmi um lykilorð eða umfjöllunarefni til leiðbeininga fyrir höfunda"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Leiðbeiningar um innsendingu á efni"
+
+msgid "manager.setup.submissions.description"
+msgstr ""
+"Leiðbeiningar fyrir höfunda, höfundaréttur og lyklun (þ.m.t. skráning)."
+
+msgid "manager.setup.userRegistration"
+msgstr "Skráning notenda"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Titill - texti"
+
+msgid "manager.setup.currentRoles"
+msgstr "Núverandi hlutverk"
+
+msgid "manager.setup.files"
+msgstr "Skrár"
+
+msgid "grid.genres.title.short"
+msgstr "Hlutar"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Heildar skráaskoðun eftir dagsetningu"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.enableSubmissionFileDoi"
+msgstr "Skrár"
+
+msgid "doi.editor.doi"
+msgstr "DOI"

@@ -1,0 +1,36 @@
+{
+    "name": "pkp/core",
+    "version": "4.0.x-dev",
+    "type": "library",
+    "description": "Submissions, review, files, people and publications: what the applications of PKP have in common.",
+    "license": "GPL-3.0-or-later",
+    "require": {
+        "php": "^8.4",
+        "ext-curl": "*",
+        "ext-dom": "*",
+        "ext-fileinfo": "*",
+        "ext-gd": "*",
+        "ext-intl": "*",
+        "ext-mbstring": "*",
+        "ext-pdo": "*",
+        "ext-simplexml": "*",
+        "ext-zip": "*",
+        "geoip2/geoip2": "^3.0",
+        "gettext/gettext": "^5.7",
+        "laravel/framework": "^13.17",
+        "laravel/sanctum": "^4.3",
+        "seboettg/citeproc-php": "^2.7.1",
+        "symfony/html-sanitizer": "^7.4 || ^8.0",
+        "symfony/intl": "^8.2"
+    },
+    "replace": {
+        "citation-style-language/styles": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Pkp\\Core\\": "src/",
+            "Pkp\\Core\\Database\\Factories\\": "database/factories/",
+            "Pkp\\Core\\PHPStan\\": "phpstan/"
+        }
+    }
+}

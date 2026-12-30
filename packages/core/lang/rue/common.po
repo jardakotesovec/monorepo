@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: rue\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.abstract"
+msgstr "Резуме"
+
+msgid "common.slide.next"
+msgstr "Слідуючый сляйд"
+
+msgid "common.slide.prev"
+msgstr "Попередній сляйд"
+
+msgid "common.title"
+msgstr "Наголовок"
+
+msgid "help.toc"
+msgstr "Зміст"
+
+msgid "navigation.register"
+msgstr "Зареґіструй"
+
+msgid "search.author"
+msgstr "Подля автора"
+
+msgid "search.abstract"
+msgstr "Резуме"
+
+msgid "search.date"
+msgstr "Даты публикациі"
+
+msgid "search.title"
+msgstr "Наголовок"
+
+msgid "reviewer.submission.reviewSchedule"
+msgstr "Гармоноґрам рецензуваня"
+
+msgid "reviewer.submission.reviewRequestDate"
+msgstr "Просьба редактора"

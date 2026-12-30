@@ -1,0 +1,10 @@
+msgid ""
+msgstr ""
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# localization file for fr_CA. Last revision 2019-10-22T10:41:52 by Marie-Hélène Vézina, Bibliothèques, Université de Montréal.
+msgid "author.submit"
+msgstr "Nouvelle soumission"

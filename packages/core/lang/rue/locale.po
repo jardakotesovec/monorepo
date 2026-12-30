@@ -1,0 +1,77 @@
+# rl <biuro@fimagis.pl>, 2026.
+# Monika Tylawska <monika.tylawska@gmail.com>, 2026.
+# Kamil Federyga <kamilfederyga@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-12-02 09:40+0000\n"
+"Last-Translator: Monika Tylawska <monika.tylawska@gmail.com>\n"
+"Language-Team: Rusyn <http://translate.pkp.sfu.ca/projects/ojs/locale/rue/>\n"
+"Language: rue\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Адміністратор субскрибциі"
+
+msgid "payment.requestPublicationFee"
+msgstr "Просьба о заплату за публикацию ({$feeAmount})"
+
+msgid "payment.waive"
+msgstr "Знесено оплату"
+
+msgid "payment.paid"
+msgstr "Заплачене"
+
+msgid "payment.unpaid"
+msgstr "Незаплачене"
+
+msgid "payment.waived"
+msgstr "Знесено"
+
+msgid "payment.type.publication"
+msgstr "Заплата за публикацию"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Прошу выполнити вымаганы поля."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Принципы односячы ся до конфлікту інтересів"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Акция"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Заакцептуй текст"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Вымагат ся поправок"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Вымагат ся поправок і новой рецензиі"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "До зголошыня в інчым часописі"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Одмшмар текст"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Рекомендациі в коментари"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Рекомендация стосовні до {$round} рунды рецензиі зголошыня {$submissionId} "
+"была сформувана през редактора {$editorName} в імени рецензента "
+"{$reviewerName}."
+
+msgid "payment.payNow"
+msgstr "Заплат тепер"
+
+msgid "payment.paymentReceived"
+msgstr "Отримано заплату"

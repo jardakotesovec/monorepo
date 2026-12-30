@@ -1,0 +1,33 @@
+# Jan Mohammad Rasa <eng.omid.rasa@gmail.com>, 2025.
+msgid ""
+msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+
+msgid "manager.people.mergeUser"
+msgstr "د کاروونکي يوځای کول"
+
+msgid "manager.people.mergeUsers.confirm"
+msgstr ""
+"آيا غواړئ چې ټاکل شوي پخواني اکاونټونه {$oldAccountCount} د \"{$newUsername}\""
+" اکاونټونو سره یوځای کړئ؟ ټاکل شوي ټول اکاونټونه مو له منځه ځي او بېرته "
+"سمېدلای هم نه شي."
+
+msgid "manager.people.mergeUsers"
+msgstr "د کاروونکو يوځای کول"
+
+msgid "manager.people.noneEnrolled"
+msgstr "هېڅ ثبت شوی کاروونکی نشته."
+
+msgid "manager.people.remove"
+msgstr "لیرې کول"
+
+msgid "stats.submissionsActive"
+msgstr "استول شوې مقالې"
+
+msgid "mailable.reviewRemind.name"
+msgstr "د بيا کتنې یادونه"
+
+msgid "manager.newSubmission"
+msgstr "د نوې مقالې لېږل"
+
+msgid "manager.importExport.runs"
+msgstr "پایلې"

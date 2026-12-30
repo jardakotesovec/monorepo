@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.crossref.error.publisherNotConfigured"
+msgstr "En utgivare för tidskriften saknas! Lägg till en utgivare i <a href=\"{$journalSettingsUrl}\" target=\"_blank\">Inställningar för tidskriften</a>."
+
+msgid "plugins.importexport.crossref.error.issnNotConfigured"
+msgstr "Ett ISSN saknas för tidskriften! Lägg till ett ISSN i <a href=\"{$journalSettingsUrl}\" target=\"_blank\">Inställningar för tidskriften</a>."
+
+msgid "plugins.importexport.crossref.registrationIntro"
+msgstr "Om du vill använda det här pluginet för att registrera Digital Object Identifiers (DOIs) direkt hos Crossref behöver du användarnamn och lösenord (finns att få på <a href=\"https://www.crossref.org\" target=\"_blank\">Crossref</a>). Om du inte har ett eget användarnamn och lösenord kan du ändå exportera i XML format, men du kan inte registrera dina DOI:er hos Crossref via OJS."

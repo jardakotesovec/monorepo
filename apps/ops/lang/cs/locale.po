@@ -1,0 +1,1677 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+
+msgid "about.aboutContext"
+msgstr "Podrobnosti o tomto serveru"
+
+msgid "about.aboutSoftware"
+msgstr "O Open Preprint Systems"
+
+msgid "about.aboutThisPublishingSystem"
+msgstr "Více informací o publikačním systému, platformě a redakčním procesu OPS/PKP."
+
+msgid "about.aboutThisPublishingSystem.altText"
+msgstr "Proces prověřování a zveřejňování OPS"
+
+msgid "about.authorGuidelines"
+msgstr "Pokyny pro autory"
+
+msgid "about.contact"
+msgstr "Kontakt"
+
+msgid "about.copyrightNotice"
+msgstr "Oznámení o copyrightu"
+
+msgid "about.editorialPolicies"
+msgstr "Ediční pravidla"
+
+msgid "about.focusAndScope"
+msgstr "Zaměření a záběr"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Jít na přihlášení"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Zaslat nový příspěvek"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Registrovat"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "K podání příspěvku je třeba {$login} nebo {$register}."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} nebo {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Odešlete nový příspěvek do sekce <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "zobrazit vaše rozpracované příspěvky"
+
+msgid "about.openAccessPolicy"
+msgstr "Pravidla otevřeného přístupu"
+
+msgid "about.privacyStatement"
+msgstr "Prohlášení o ochraně osobních údajů"
+
+msgid "about.publicationFrequency"
+msgstr "Frekvence publikování"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Kontrolní seznam pro přípravu příspěvku"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Jako součást procesu odesílání příspěvku je požadováno, aby autoři zaškrnutím potvrdili, že jejich příspěvek je v souladu se všemi následujícími položkami. Příspěvky, které nebudou v souladu s těmito pravidly, mohou být autorům vráceny."
+
+msgid "about.submissions"
+msgstr "Příspěvky"
+
+msgid "admin.contexts.contextDescription"
+msgstr "Popis serveru"
+
+msgid "admin.contexts.create"
+msgstr "Vytvořit server"
+
+msgid "admin.contexts.enableContextInstructions"
+msgstr "Povolení veřejného zobrazení tohoto preprintového serveru na webu"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Cesta může obsahovat pouze alfanumerické znaky, podtržítka a pomlčky a musí začínat a končit alfanumerickým znakem."
+
+msgid "admin.contexts.form.pathExists"
+msgstr "Vámi zadaná cesta je již používána jiným serverem."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Je vyžadována cesta."
+
+msgid "admin.contexts.form.primaryLocaleNotSupported"
+msgstr "Primární jazyk musí být jedním z jazyků podporovaných serverem."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Je třeba zadat název."
+
+msgid "admin.hostedContexts"
+msgstr "Hostované servery"
+
+msgid "admin.languages.confirmDisable"
+msgstr "Jste si jisti, že chcete tuto lokalizaci zakázat? Může to mít vliv na všechny hostované servery, které v současné době používají tuto lokalizaci."
+
+msgid "admin.languages.confirmUninstall"
+msgstr "Jste si jisti, že chcete tuto lokalizaci odinstalovat? Může to mít vliv na všechny hostované servery, které v současné době používají tuto lokalizaci."
+
+msgid "admin.languages.installNewLocalesInstructions"
+msgstr "Vyberte další jazyky, jejichž podporu chcete v tomto systému nainstalovat. Jazyky musí být nainstalovány, aby je hostované servery mohly používat. Informace o přidávání podpory nových jazyků naleznete v dokumentaci OPS."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Označené soubory lokalizace mohou být nekompletní."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>POZNÁMKA!</h4>\n<p>Systém nemohl automaticky přepsat konfigurační soubor. K provedení změn konfigurace musíte otevřít <tt>config.inc.php</tt> ve vhodném textovém editoru a nahradit jeho obsah obsahem textového pole níže.</p>"
+
+msgid "admin.settings.disableBulkEmailRoles.contextDisabled"
+msgstr "Funkce hromadného e-mailu byla pro tento server zakázána. Tuto funkci povolte v části <a href=\"{$siteSettingsUrl}\"> Správce > Nastavení webu</a>."
+
+msgid "admin.settings.disableBulkEmailRoles.description"
+msgstr "Správce serveru nebude moci posílat hromadné e-maily na žádnou z níže vybraných rolí. Toto nastavení použijte k omezení zneužití funkce e-mailových oznámení. Může být například bezpečnější deaktivovat hromadné e-maily čtenářům, autorům nebo jiným velkým skupinám uživatelů, kteří nesouhlasili s přijímáním těchto e-mailů.<br><br> Funkci hromadného e-mailu lze pro tento server úplně deaktivovat v <a href = \"{$siteSettingsUrl}\"> Správce> Nastavení webu </a>."
+
+msgid "admin.settings.enableBulkEmails.description"
+msgstr "Vyberte hostované servery, kterým by mělo být povoleno odesílat hromadné e-maily. Pokud je tato funkce povolena, správce bude moci posílat e-maily všem uživatelům registrovaným na jejich serveru. <br><br> Zneužití této funkce k odesílání nevyžádaných e-mailů může v některých jurisdikcích porušovat zákony proti spamu a může vést k tomu, že e-maily vašeho serveru budou blokovány jako spam. Než povolíte tuto funkci, vyhledejte technickou radu a zvažte konzultaci s manažery, abyste se ujistili, že je správně používána. <br><br> Další omezení této funkce lze povolit pro každý server jednotlivě nastavením v seznamu <a href = \"{$hostedContextsUrl}\"> hostovaných serverů</a>."
+
+msgid "admin.settings.redirect"
+msgstr "Přesměrování serveru"
+
+msgid "admin.settings.redirectInstructions"
+msgstr "Požadavky na hlavní web budou přesměrovány na tento server. To může být užitečné například v případě, že web hostuje pouze jeden server."
+
+msgid "admin.settings.statistics.geo.description"
+msgstr "Zvolte typ statistiky geografického využití, kterou lze shromažďovat podle serverů na tomto webu. Podrobnější geografické statistiky mohou značně zvětšit velikost databáze a v některých vzácných případech mohou narušit anonymitu návštěvníků. Každý server může toto nastavení nakonfigurovat jinak, ale server nikdy nemůže shromažďovat podrobnější záznamy, než jaké jsou zde nakonfigurovány. Pokud například web podporuje pouze zemi a region, může server vybrat zemi a region nebo pouze zemi. Tisk nebude moci sledovat zemi, region a město."
+
+msgid "admin.settings.statistics.institutions.description"
+msgstr "Povolte institucionální statistiky, pokud chcete, aby servery na tomto webu mohly shromažďovat statistiky o používání podle institucí. Servery budou muset přidat instituci a její IP rozsahy, aby mohly tuto funkci používat. Povolení institucionálních statistik může značně zvýšit velikost databáze."
+
+msgid "admin.settings.statistics.sushi.public.description"
+msgstr "Zda mají být koncové body rozhraní SUSHI API veřejně přístupné pro všechny servery na tomto webu. Pokud povolíte veřejné rozhraní API, každý server může toto nastavení přepsat, aby byly jeho statistiky soukromé. Pokud však veřejné rozhraní API zakážete, servery nemohou zveřejnit své vlastní rozhraní API."
+
+msgid "admin.settings.statistics.sushiPlatform.isSiteSushiPlatform"
+msgstr "Použijte tento web jako platformu pro všechny servery."
+
+msgid "admin.siteManagement.description"
+msgstr "Přidávejte, upravujte nebo odstraňujte servery s preprinty z tohoto webu a spravujte nastavení celého webu."
+
+msgid "admin.systemConfiguration"
+msgstr "Konfigurace OPS"
+
+msgid "api.emailTemplates.403.notAllowedChangeContext"
+msgstr "Nemáte oprávnění přesunout tuto e-mailovou šablonu na jiný server."
+
+msgid "api.emails.403.disabled"
+msgstr "Pro tento server nebyla zapnuta e-mailová upozornění."
+
+msgid "api.publications.403.submissionsDidNotMatch"
+msgstr "Požadované verze není součástí tohoto příspěvku."
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Tato sekce již nepřijímá příspěvky."
+
+msgid "api.submissions.403.cantChangeContext"
+msgstr "Server příspěvku nelze změnit."
+
+msgid "archive.archives"
+msgstr "Archivy"
+
+msgid "archive.archivesPageNumber"
+msgstr "Archivy - strana {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Abstrakt"
+
+msgid "article.articles"
+msgstr "Preprinty"
+
+msgid "article.authors"
+msgstr "Autoři"
+
+msgid "article.details"
+msgstr "Podrobnosti"
+
+msgid "article.metadata"
+msgstr "Metadata"
+
+msgid "article.subject"
+msgstr "Klíčová slova"
+
+msgid "author.submit"
+msgstr "Nový příspěvek"
+
+msgid "author.submit.notAccepting"
+msgstr "Tento server aktuálně nepřijímá příspěvky."
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} položek"
+
+msgid "catalog.category.heading"
+msgstr "Všechny položky"
+
+msgid "catalog.sortBy"
+msgstr "Pořadí preprintů"
+
+msgid "catalog.sortBy.categoryDescription"
+msgstr "Vyberte způsob řazení preprintů v této kategorii."
+
+msgid "common.homePageHeader.altText"
+msgstr "Záhlaví domácí stránky"
+
+msgid "common.payment"
+msgstr "Platba"
+
+msgid "common.payments"
+msgstr "Platby"
+
+msgid "common.publication"
+msgstr "Preprint"
+
+msgid "common.publications"
+msgstr "Preprinty"
+
+msgid "common.software"
+msgstr "Open Preprint Systems"
+
+msgid "context.context"
+msgstr "Server"
+
+msgid "context.contexts"
+msgstr "Servery"
+
+msgid "context.current"
+msgstr "Současný server:"
+
+msgid "context.select"
+msgstr "Přepnutí na jiný server:"
+
+msgid "default.contextSettings.authorGuidelines"
+msgstr "<p>Výzkumníci jsou vyzváni k zaslání preprintu, který bude zveřejněn na tomto serveru. Všechny preprinty budou moderovány, aby se zjistilo, zda splňují cíle a rozsah tohoto serveru. Ty, které budou považovány za vhodné, budou zveřejněny a autor bude vyrozuměn.</p><p>Před odesláním preprintu jsou autoři zodpovědní za získání povolení ke sdílení veškerého materiálu, který je součástí preprintu, jako jsou fotografie, dokumenty a datové sady. Všichni autoři uvedení v preprintu musí souhlasit s tím, aby byli uvedeni jako autoři. V případě potřeby by měl být výzkum schválen příslušnou etickou komisí v souladu s právními požadavky země, kde se studie provádí.</p><p> Když jste přesvědčeni, že váš preprint splňuje tyto standardy, postupujte při přípravě předložení podle níže uvedeného kontrolního seznamu.</p>"
+
+msgid "default.contextSettings.checklist"
+msgstr "<p>Všechny příspěvky musí splňovat následující požadavky.</p><ul><li>Tento příspěvek splňuje požadavky uvedené v <a href=\"{$submissionGuidelinesUrl}\">pokynech pro autory</a>.</li><li>Tento příspěvek nebyl dříve zveřejněno.</li><li>Všechny refernce byly zkontrolovány z hlediska správnosti a úplnosti.</li><li>Všechny tabulky a obrázky byly očíslovány a označeny.</li><li>Bylo získáno povolení ke zveřejnění všech fotografií, datových sad a dalších materiálů poskytnutých s tímto preprintem.</li></ul>"
+
+msgid "default.contextSettings.forAuthors"
+msgstr "Máte zájem publikovat na tomto serveru? Doporučujeme vám, abyste si přečetli <a href=\"{$indexUrl}/{$contextPath}/about\">Stránku o serveru</a> pro politiky, jakož i <a href=\"{$indexUrl}/{$contextPath}/about/submissions#authorGuidelines\">pokyny pro autory</a>.Autoři se musí <a href=\"{$indexUrl}/{$contextPath}/user/register\">registrovat</a> před odesláním příspěvku, nebo, pokud jste se již zaregistrovali, mohou se jednoduše <a href=\"{$indexUrl}/index/login\">přihlásit</a> a zahájit proces."
+
+msgid "default.contextSettings.forLibrarians"
+msgstr "Doporučujeme vědeckým knihovníkům, aby tento server zařadili do svých knihovních fondů. Stejně tak může stát za zmínku, že systém tohoto serveru s otevřeným zdrojovým kódem je vhodný pro knihovny, které jej mohou hostovat pro své zaměstnance na fakultách (viz <a href=\"https://pkp.sfu.ca\">projekt Public Knowledge Project</a>)."
+
+msgid "default.contextSettings.forReaders"
+msgstr "Doporučujeme čtenářům, aby se přihlásili k odběru služby oznamování příspěvků na tomto serveru. Použijte odkaz <a href=\"{$indexUrl}/{$contextPath}/user/register\">Registrovat</a> v horní části domovské stránky. Tento seznam také umožňuje serveru nárokovat si určitou úroveň podpory nebo čtenářskou obec. Viz <a href=\"{$indexUrl}/{$contextPath}/about/submissions#privacyStatement\">Prohlášení o ochraně osobních údajů</a>, které čtenáře ujišťuje, že jejich jméno a e-mailová adresa nebudou použity k jiným účelům."
+
+msgid "default.contextSettings.openAccessPolicy"
+msgstr "Tento server poskytuje okamžitý otevřený přístup ke svým materiálům na základě principu, že volné zpřístupnění výzkumu veřejnosti globálně podporuje širší výměnu vědomostí."
+
+msgid "default.contextSettings.privacyStatement"
+msgstr "<p>Jména a e-mailové adresy zadané na stránkách tohoto serveru budou použity výhradně pro uvedené účely tohoto serveru a nebudou poskytnuty k žádnému jinému účelu ani žádné jiné straně.</p>"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Analýza dat"
+
+msgid "default.genres.dataSet"
+msgstr "Datový soubor"
+
+msgid "default.genres.preprint"
+msgstr "Text preprintu"
+
+msgid "default.genres.researchInstrument"
+msgstr "Výzkumný nástroj"
+
+msgid "default.genres.researchMaterials"
+msgstr "Výzkumné materiály"
+
+msgid "default.genres.researchResults"
+msgstr "Výsledky výzkumu"
+
+msgid "default.genres.sourceTexts"
+msgstr "Zdrojové texty"
+
+msgid "default.genres.transcripts"
+msgstr "Přepisy"
+
+msgid "default.groups.abbrev.editor"
+msgstr "Ed"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "Rec"
+
+msgid "default.groups.abbrev.manager"
+msgstr "PSM"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "MOD"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "PředMan"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Recenzent"
+
+msgid "default.groups.name.manager"
+msgstr "Manažer preprintového serveru"
+
+msgid "default.groups.name.sectionEditor"
+msgstr "Moderátor"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Manažer předplatného"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Recenzenti"
+
+msgid "default.groups.plural.manager"
+msgstr "Manažeři preprintového serveru"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "Moderátoři"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Manažeři předplatného"
+
+msgid "default.submission.step.beforeYouBegin"
+msgstr "<p>Děkujeme za zveřejnění preprintu na {$contextName}. Budete požádáni o nahrání souborů, určení spoluautorů a poskytnutí informací, jako je název a abstrakt.</p><p>Přečtěte si, prosím, <a href=\"{$submissionGuidelinesUrl}\" target=\"_blank\">pokyny pro odeslání příspěvku</a> pokud jste tak ještě neučinili. Při vyplňování formulářů uveďte co nejvíce údajů, abyste našim čtenářům pomohli najít vaši práci.</p><p>Jakmile začnete, můžete svůj příspěvek uložit a vrátit se k němu později. Před odesláním budete moci zkontrolovat a opravit všechny informace.</p>"
+
+msgid "default.submission.step.contributors"
+msgstr "<p>Přidejte údaje o všech přispěvatelích k tomuto příspěvku. Zde přidaným přispěvatelům bude zasláno e-mailové potvrzení o příspěvku.</p><p> Pokud přispěvatele nelze kontaktovat e-mailem, protože musí zůstat v anonymitě nebo nemá e-mailový účet, nezadávejte falešnou e-mailovou adresu. Informace o tomto přispěvateli můžete doplnit ve zprávě pro moderátory v pozdější fázi procesu odesílání příspěvků.</p>"
+
+msgid "default.submission.step.forTheEditors"
+msgstr "<p>Prosím, uveďte následující údaje, které čtenářům pomohou objevit váš preprint.</p><p>Při zadávání metadat, jako jsou klíčová slova, uveďte položky, o kterých si myslíte, že by čtenářům, kteří hledají výzkum, jako je ten váš, nejvíce pomohly.</p>"
+
+msgid "default.submission.step.review"
+msgstr "<p>Před dokončením odeslání si zkontrolujte zadané informace. Klepnutím na tlačítko pro úpravu v horní části každé sekce můžete změnit kterýkoli ze zde zobrazených údajů.</p>"
+
+msgid "default.submission.step.uploadFiles"
+msgstr "<p>Nahrajte preprint, který chcete sdílet. Kromě hlavní práce můžete nahrát soubory dat nebo jiné doplňkové soubory, které pomohou vědcům pochopit a vyhodnotit vaši práci.</p>"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Přiřadit {$pubId} tomuto {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI {$pubId} bylo přiřazeno. Pro editaci DOI použijte <a href=\"{$doiManagementLink}\">stránku pro správu DOI</a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI nemůže být přiděleno, protože vlastní suffix je prázdný."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI {$pubId} nelze přiřadit, protože obsahuje neplatný vzor."
+
+msgid "doi.editor.assigned"
+msgstr "Tomuto {$pubObjectType} bylo přiděleno DOI."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "To co vidíte, je náhled DOI. Vyberte zaškrtávací políčko a uložte formulář pro přiřazení DOI."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Vymazat DOI"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Jste si jisti, že chcete smazat existující DOI?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI nelze přiřadit, protože chybí vlastní suffix."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Přiřadit"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI musí začínat {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "sazebnice"
+
+msgid "doi.editor.doiObjectTypeSubmission"
+msgstr "preprint"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Uvedený suffix DOI se již používá pro další publikovanou položku. Pro každou položku zadejte jedinečný suffix DOI."
+
+msgid "doi.editor.missingParts"
+msgstr "Není možné vygenerovat DOI, protože jedné nebo více součástem ze vzoru pro sufix DOI chybí data."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI musí začínat {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI nemůže být přiděleno, protože obsahuje neplatný vzorec."
+
+msgid "doi.editor.preview.objects"
+msgstr "Položka"
+
+msgid "doi.editor.preview.publication"
+msgstr "DOI pro tuto publikaci bude {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Do této publikace nebyl přiřazen DOI."
+
+msgid "doi.manager.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.description"
+msgstr "Nakonfigurujte, prosím, plugin DOI, abyste mohli spravovat a používat DOI v OPS:"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "Po dosažení produkční fáze"
+
+msgid "doi.manager.settings.doiObjectsRequired"
+msgstr "Vyberte typy prací publikovaných na tomto serveru, kterým mají být přiřazeny DOI. Většina preprintových serverů přiděluje DOI preprintům, ale můžete chtít přidělit DOI i sazebnicím preprintů."
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Znovu přidělit DOI"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Jste si jisti, že chcete smazat všechny existující identifikátory DOI?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Změníte-li konfiguraci DOI, ty DOI, které již byly přiřazeny, nebudou ovlivněny. Jakmile je konfigurace DOI uložena, použijte toto tlačítko pro vymazání všech stávajících DOI tak, aby se nová nastavení projevila i u stávajících objektů."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Zadejte, prosím, vzor DOI suffixu pro sazebnice."
+
+msgid "doi.manager.settings.doiSuffixPattern"
+msgstr "Zadejte vlastní vzor přípony pro každý typ publikace. Vlastní vzor přípony může pro generování přípony používat následující symboly:<br><br> <code>%j.%a</code> Preprinty<br> <code>%j.%a.g%g</code> Sazebnice<br><br> Dejte pozor na to, že vlastní vzory přípon často vedou k problémům při generování a ukládání DOI. Při použití vlastního vzoru přípony pečlivě otestujte, zda editoři mohou generovat DOI a ukládat je u registrační agentury, jako je Crossref. "
+
+msgid "doi.manager.settings.doiSuffixPattern.example"
+msgstr "Například %j.%a může vytvořit DOI ve tvaru 10.1234/iniciály_serveru.12345"
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "pro sazebnice"
+
+msgid "doi.manager.settings.doiSuffixPattern.submissions"
+msgstr "pro preprinty"
+
+msgid "doi.manager.settings.doiVersioning.description"
+msgstr ""
+"Přiřadit každé verzi publikace nový DOI? Většina preprintových serverů bude "
+"chtít použít výchozí možnost (ano), aby se zajistilo, že verzím preprintů "
+"budou správně přiřazeny DOI."
+
+msgid "doi.manager.settings.doiVersioning.no"
+msgstr "Ne, všechny verze preprintu by měly mít stejný DOI."
+
+msgid "doi.manager.settings.doiVersioning.yes"
+msgstr "Ano, každé verzi preprintu přiřaďte jedinečný DOI."
+
+msgid "doi.manager.settings.enableRepresentationDoi"
+msgstr "Sazebnice preprintů"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Zvolte, prosím, publikační objekty, které mají mít přiděleny Digital Object Identifiers (DOI):"
+
+msgid "doi.manager.settings.galleysWithDescription"
+msgstr "Sazebnice preprintu, jako publikovaná PDF"
+
+msgid "doi.manager.submissionDois"
+msgstr "DOI preprintů"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "doi.submission.incorrectContext"
+msgstr "Nepodařilo se vytvořit DOI pro následující příspěvek: {$pubObjectTitle}. V aktuálním kontextu serveru neexistuje."
+
+msgid "editor.article.coverImage"
+msgstr "Titulní obrázek"
+
+msgid "editor.issues.pages"
+msgstr "Stránky"
+
+msgid "editor.publicIdentificationExistsForTheSameType"
+msgstr "Veřejný identifikátor '{$publicIdentifier}' již existuje pro jiný objekt stejného typu. Vyberte prosím jedinečné identifikátory pro objekty stejného typu v rámci vašeho serveru."
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "Příspěvek {$title} byl odmítnut a odeslán do archivu. Všechna oznámení byla odeslána, kromě těch, která jste se rozhodli přeskočit."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Jakékoli soubory, které již byly nahrány do libovolné etapy podání článku, mohou být přidány do seznamu Korektury zaškrtnutím políčka Zahrnout a klepnutím na tlačítko Hledat: budou uvedeny všechny dostupné soubory a mohou být vybrány k zařazení."
+
+msgid "editor.submission.schedulePublication"
+msgstr "Zveřejnění preprintu"
+
+msgid "editor.submissionArchive"
+msgstr "Archiv příspěvků"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Přiděleno moderátorovi"
+
+msgid "emailTemplate.variable.context.contactEmail"
+msgstr "E-mailová adresa hlavní kontaktní osoby serveru"
+
+msgid "emailTemplate.variable.context.contactName"
+msgstr "Jméno primárního kontaktu serveru"
+
+msgid "emailTemplate.variable.context.contextName"
+msgstr "Jméno serveru"
+
+msgid "emailTemplate.variable.context.contextSignature"
+msgstr "E- mailový podpis serveru pro automatizované e-maily"
+
+msgid "emailTemplate.variable.context.contextUrl"
+msgstr "URL domovské stránky serveru"
+
+msgid "emailTemplate.variable.context.mailingAddress"
+msgstr "Poštovní adresa serveru"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Výše platby"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Měna částky platby, například USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Název typu platby"
+
+msgid "emailTemplate.variable.site.siteTitle"
+msgstr "Název webové stránky, pokud je hostován více než jeden server"
+
+msgid "emailTemplate.variable.statisticsReportNotify.publicationStatsLink"
+msgstr "Odkaz na stránku se statistikami preprintů"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nNavštivte naši webovou stránku, pokud si chcete přečíst <a href=\"{$announcementUrl}\">plný text</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.editorAssign.body"
+msgstr "<p>Vážený/á {$recipientName},</p><p>Následující preprint vám byl přidělen, abyste v roli moderátora prošli procesem prověřování.</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$authors}</p><p><b>Abstrakt</b></p>{$submissionAbstract}<p>Přihlaste se, prosím, <a href=\"{$submissionUrl}\">k zobrazení preprintu</a>. V případě dotazů můžete autora kontaktovat v sekci Diskuze. Jakmile se přesvědčíte, že preprint splňuje všechny požadavky, zveřejněte jej.</p><p>Předem děkujeme.</p><p>S pozdravem,</p>{$contextSignature}"
+
+msgid "emails.editorAssign.subject"
+msgstr "Byl/a jste přidělen/a jako moderátor k příspěvku pro {$contextName}"
+
+msgid "emails.editorDecisionRevertInitialDecline.body"
+msgstr "<p>Vážený/á{$recipientName},</p>\n<p>Rozhodnutí o zamítnutí vašeho příspěvku, {$submissionTitle}, bylo vráceno. \nModerátor se bude vaším příspěvkem dále zabývat, než rozhodne, \nzda jej odmítne nebo zveřejní.</p>\n<p>Někdy se stane, že rozhodnutí o zamítnutí příspěvku je v našem systému zaznamenáno omylem\n a musí být vráceno zpět. Omlouvám se za případné zmatky, které to mohlo způsobit.</p>\n<p>V případě potřeby další pomoci vás budeme kontaktovat.</p>\n<p>Pokud máte jakékoli dotazy, kontaktujte mě prosím z vašeho <a href=\"{$authorSubmissionUrl}\">ovládací panel pro podávání příspěvků</a>.</p>\n<p>S pozdravem,</p>\n<p>{$signature}</p>\n"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Sazebnice dokončeny"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Příspěvek {$submissionId} je připraven do produkční fáze v periodiku {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Obdrželi jsme požadavek na obnovu Vašeho hesla pro vstup na stránku {$siteTitle}.<br />\n<br />\nPokud jste o obnovu nepožádal/a, prosím, tuto zprávu ignorujte a Vaše heslo se nezmění. Pokud si heslo přejete obnovit, klikněte, prosím, na odkaz níže.<br />\n<br />\nObnovit mé heslo: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n {$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Potvrzení obnovení hesla"
+
+msgid "emails.postedAck.body"
+msgstr "{$recipientName}:<br />\n<br />\nVáš preprint, &quot;{$submissionTitle}&quot; byla zveřejněn online na {$contextName}.<br />\n<br />\nURL preprintu: <a href=\"{$submissionUrl}\">{$submissionUrl}</a><br />\n<br />\nV případě jakýchkoli dotazů mě, prosím, kontaktujte.<br />\n<br />\n{$contextSignature}"
+
+msgid "emails.postedAck.subject"
+msgstr "Poděkování za zveřejnění preprintu"
+
+msgid "emails.postedNewVersionAck.body"
+msgstr "<p>Vážený/á{$recipientName},</p><p>Děkujeme vám za zveřejnění nové verze vašeho preprintu na {$contextName}. Nová verze je nyní <a href=\"{$submissionPublishedUrl}\">k dispozici</a>.</p><p>Pokud máte jakékoli dotazy, kontaktujte mě, prosím.</p>{$contextSignature}"
+
+msgid "emails.postedNewVersionAck.subject"
+msgstr "Poděkování za zaslání nové verze"
+
+msgid "emails.statisticsReportNotification.body"
+msgstr "\n{$recipientName}, <br />\n<br />\nZpráva o využití vašeho preprintu pro {$month}, {$year} je nyní k dispozici. Vaše klíčové statistiky za tento měsíc jsou uvedeny níže.<br />\n<ul>\n\t<li>Nové příspěvky tento měsíc: {$newSubmissions}</li>\n\t<li>Odmítnuté příspěvky v tomto měsíci: {$declinedSubmissions}</li>\n\t<li>Přijaté příspěvky v tomto měsíci: {$acceptedSubmissions}</li>\n\t<li>Celkem příspěvků v měsíci: {$totalSubmissions}</li>\n</ul>\nPřihlaste se na preprintový server a zobrazte si podrobnější informace. <a href=\"{$editorialStatsLink}\">trendy</a> a <a href=\"{$publicationStatsLink}\">statistiky zveřejněných preprintů</a>. Úplná kopie trendů tohoto měsíce je přiložena.<br />\n<br />\nS pozdravem,<br />\n{$contextSignature}"
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "Aktivity preprint serveru pro {$month}, {$year}"
+
+msgid "emails.submissionAck.body"
+msgstr "<p>Vážený/á {$recipientName},</p><p>Děkujeme vám za váš příspěvek pro {$contextName}. Obdrželi jsme váš preprint, {$submissionTitle}, a moderátor se na něj brzy podívá. Jakmile moderátor váš příspěvek posoudí, zveřejní váš preprint nebo vás bude kontaktovat.</p><p>Svůj příspěvek si můžete prohlédnout a sledovat jeho průběh v redakčním procesu na následujícím místě:</p><p>URL příspěvku: <a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a></p><p>Pokud jste byli odhlášeni, můžete se znovu přihlásit pod uživatelským jménem {$recipientUsername}.</p><p>Pokud máte jakékoli dotazy, kontaktujte mě, prosím, z vašeho <a href=\"{$authorSubmissionUrl}\">ovládací panel pro podávání příspěvku</a>.</p><p>Děkujeme, že jste použili {$contextName} jako místo pro vaši práci.</p>{$contextSignature}"
+
+msgid "emails.submissionAckCanPost.body"
+msgstr "<p>Vážený/á {$recipientName},</p><p>Děkujeme vám za váš příspěvek {$contextName}. Toto je automatická zpráva, která vás informuje, že jsme obdrželi váš preprint., {$submissionTitle}. Jako důvěryhodný autor nemusíte provádět žádné moderování, takže vás zveme, abyste <a href=\"{$authorSubmissionUrl}\">zveřejnili váš preprint</a> jakmile budete připraveni.</p><p>Pokud jste byli odhlášeni, můžete se znovu přihlásit pod uživatelským jménem. {$recipientUsername}.</p><p>Děkujeme, že jste si vybrali {$contextName} jako místo pro vaši práci.</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.body"
+msgstr "<p>Vážený/á {$recipientName},</p><p>Jste uveden/a jako spoluautor v preprintu zaslaném do {$contextName}. Přispěvatel, {$submitterName}, poskytl následující údaje:</p><p>{$submissionTitle}<br>{$authorsWithAffiliation}</p><p>Pokud jsou některé z těchto údajů nesprávné nebo si nepřejete být uvedeni v tomto preprintu, kontaktujte mě prosím.</p><p>Děkujeme, že jste si vybrali tento server jako místo pro svou práci..</p><p>S pozdravem,</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Poděkování za příspěvek"
+
+msgid "emails.userRegister.body"
+msgstr "{$recipientName}<br />\n<br />\nNyní jste zaregistrováni jako uživatel s {$contextName}. V tomto e-mailu jsme uvedli vaše uživatelské jméno a heslo, které jsou potřebné pro veškerou práci s tímto serverem prostřednictvím jeho webových stránek. Kdykoli můžete požádat o vyřazení ze seznamu uživatelů serveru tak, že mě kontaktujete.<br />\n<br />\nUživatelské jméno: {$recipientUsername}<br />\nHeslo: {$password}<br />\n<br />\nDěkujeme,<br />\n{$signature}"
+
+msgid "emails.userRegister.subject"
+msgstr "Registrace serverů"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nVytvořil jste si účet pro {$contextName}, ale před tím, než ho budete moci začít používat, musí být ověřen Váš e-mailový účet. Pro jeho ověření jednoduše následujte odkaz uvedený níže:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nDěkujeme,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Ověřte svůj účet"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nVytvořili jste si účet pro periodikum {$siteTitle} , ale než jej začnete používat, musíte ověřit svou e-mailovou adresu. To provedete jednoduše pomocí níže uvedeného odkazu:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nDěkujeme,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Ověřte svůj účet"
+
+msgid "grid.action.addGalley"
+msgstr "Přidat sazebnici"
+
+msgid "grid.action.approveProof"
+msgstr "Schválit tuto korekturu k vložení do sazebnice."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Korektura byla schválena k vložení do sazebnice."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Schválení této sazebnice pro publikování.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Odebrání schválení této sazebnice.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Schválení sazebnice"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Schváleno"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Čeká se na schválení"
+
+msgid "grid.genres.title"
+msgstr "Komponenty preprintu"
+
+msgid "grid.genres.title.short"
+msgstr "Komponenty"
+
+msgid "help.goToEditPage"
+msgstr "Editovat {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Zpět k výsledkům vyhledávání"
+
+msgid "index.latestPreprints"
+msgstr "Nejnovější preprinty"
+
+msgid "installer.additionalLocalesInstructions"
+msgstr "Vyberte další jazyky, které chcete v tomto systému podporovat. Tyto jazyky budou k dispozici pro použití na serverech hostovaných na webu. Další jazyky lze také kdykoli nainstalovat z rozhraní pro správu webu."
+
+msgid "log.editor.archived"
+msgstr "Příspěvek {$submissionId} byl archivován."
+
+msgid "log.editor.decision"
+msgstr "Rozhodnutí moderátora ({$decision}) pro preprint {$submissionId} nahrál/a {$editorName}."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} byl přidělen jako editor příspěvku {$submissionId}."
+
+msgid "log.editor.recommendation"
+msgstr "Doporučení moderátora ({$decision}) pro preprint {$submissionId} nahrál/a {$editorName}."
+
+msgid "log.editor.restored"
+msgstr "Příspěvek {$submissionId} byl obnoven do fronty."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} přidělil {$proofreaderName} pro zpracování korektur příspěvku {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} odeslal {$submissionId} do plánování."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} přijal recenzní kolo {$round} pro příspěvek {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} odmítl recenzní kolo {$round} pro příspěvek {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "Termín splnění recenzního kola {$round} příspěvku {$submissionId} recenzenta {$reviewerName} byl nastaven na {$reviewDueDate}."
+
+msgid "mailable.decision.accept.notifyAuthor.description"
+msgstr "Tento e-mail oznamuje autorovi, že jeho preprint byl přijat k publikaci."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.description"
+msgstr "Tento e-mail oznamuje autorovi, že jeho preprint byl odmítnut a nebude zveřejněn."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Příspěvek odmítnut"
+
+msgid "mailable.editorAssigned.description"
+msgstr "Tento e-mail je zaslán moderátorovi, když je mu automaticky přiřazen příspěvek."
+
+msgid "mailable.editorAssigned.name"
+msgstr "Moderátor přiřazen (automaticky)"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Dokončené sazebnice"
+
+msgid "mailable.postedAck.description"
+msgstr "Tento e-mail je automaticky zaslán autorovi, když je preprint zveřejněn online na serveru."
+
+msgid "mailable.postedAck.name"
+msgstr "Poděkování za publikování"
+
+msgid "mailable.postedNewVersionAck.description"
+msgstr "Tento e-mail je zaslán autorovi, když je zveřejněna nová verze jeho preprintu."
+
+msgid "mailable.postedNewVersionAck.name"
+msgstr "Byla zveřejněna nová verze"
+
+msgid "mailable.publicationVersionNotify.description"
+msgstr "Tento e-mail automaticky upozorní přiřazené moderátory na vytvoření nové verze preprintu."
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Byla vytvořena nová verze"
+
+msgid "mailable.statisticsReportNotify.description"
+msgstr "Tento e-mail je každý měsíc automaticky zasílán moderátorům a manažerům serveru, aby jim poskytl přehled o stavu systému."
+
+msgid "mailable.submissionAck.description"
+msgstr "Tento e-mail je automaticky odeslán autorovi při odeslání příspěvku, který musí schválit moderátor."
+
+msgid "mailable.submissionAck.name"
+msgstr "Potvrzení o příspěvku (čeká se na moderaci)"
+
+msgid "mailable.submissionAckCanPost.description"
+msgstr "Tento e-mail je automaticky odeslán autorovi při odeslání příspěvku, který není nutné moderovat. Autor může svůj preprint zveřejnit okamžitě."
+
+msgid "mailable.submissionAckCanPost.name"
+msgstr "Potvrzení o příspěvku (bez nutnosti moderování)"
+
+msgid "mailable.validateEmailContext.description"
+msgstr "Tento e-mail je automaticky odeslán novému uživateli při registraci na serveru, pokud nastavení vyžaduje ověření e-mailové adresy."
+
+msgid "mailable.validateEmailContext.name"
+msgstr "Validace e-mailu (Registrace serveru)"
+
+msgid "manager.dois.filters.workflow"
+msgstr "Redakční proces"
+
+msgid "manager.distribution.publishingMode"
+msgstr "Mód odesílání"
+
+msgid "manager.distribution.publishingMode.none"
+msgstr "OPS se nebude nepoužívat ke zveřejňování obsahu serveru na internetu."
+
+msgid "manager.distribution.publishingMode.openAccess"
+msgstr "Server bude poskytovat otevřený přístup ke svému obsahu."
+
+msgid "manager.institutions.noContext"
+msgstr "Vydavatelství této instituce se nepodařilo najít."
+
+msgid "manager.language.confirmDefaultSettingsOverwrite"
+msgstr "Toto nahradí všechna nastavení specifická pro danou lokalizaci serveru"
+
+msgid "manager.language.forms"
+msgstr "Formuláře"
+
+msgid "manager.language.submissions"
+msgstr "Příspěvky"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.manageEmails.description"
+msgstr "Úprava zpráv odeslaných v e-mailech z tohoto preprintového serveru."
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Tento odkaz se zobrazí pouze v případě, že jste vyplnili informaci v rubrice Kontakt v Nastavení > Kontakt."
+
+msgid "manager.payment.options.enablePayments"
+msgstr ""
+"Pro tento server budou povoleny platby. Všimněte si, že uživatelé se budou "
+"muset přihlásit, aby mohli provádět platby."
+
+msgid "manager.people.allUsers"
+msgstr "Všichni zaregistrovaní uživatelé"
+
+msgid "manager.people.confirmDisable"
+msgstr "Zablokovat tohoto uživatele? Tato akce zabrání uživateli, aby se přihlásil do systému.\n\nVolitelně můžete uživateli poskytnout zdůvodnění, proč byl jeho účet zablokován."
+
+msgid "manager.people.confirmRemove"
+msgstr "Odebrat tohoto uživatele z tohoto serveru? Tato akce odhlásí uživatele ze všech rolí v rámci tohoto serveru."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Zapsat existujícího uživatele"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Vyberte uživatele, který má být sloučen s jiným uživatelským účtem (např. pokud někdo má dva uživatelské účty). Účet, který byl vybrán jako první, bude smazán a všechny jeho příspěvky, úkoly atd. budou přiřazeny ke druhému účtu."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Vyberte uživatele, ke kterému mají být přiřazena autorství, redakční úlohy atd. předchozího uživatele."
+
+msgid "manager.people.noAdministrativeRights"
+msgstr "Omlouváme se, ale k tomuto uživateli nemáte práva správce. Důvodem může být:\t\t<ul>\t\t\t<li>Uživatel je správce webu</li>\t\t\t<li>Uživatel je aktivní na serverech, které nespravujete.</li>\t\t</ul>\tTento úkol musí provést správce webu."
+
+msgid "manager.publication.library"
+msgstr "Knihovna preprint serveru"
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Nevyžadovat abstrakty"
+
+msgid "manager.sections.alertDelete"
+msgstr "Než budete moci smazat tuto sekci, musíte přesunout všechny preprinty z této sekce do jiných sekcí."
+
+msgid "manager.sections.confirmDelete"
+msgstr "Jste si jisti, že chcete natrvalo vymazat tuto sekci?"
+
+msgid "manager.sections.create"
+msgstr "Vytvořit sekci"
+
+msgid "manager.sections.editorRestriction"
+msgstr "Položky mohou zadávat pouze manažeři a moderátoři."
+
+msgid "manager.sections.policy"
+msgstr "Pravidla sekce"
+
+msgid "manager.sections.wordCount"
+msgstr "Počet slov"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "Omezit počet slov abstraktu pro tuto sekci na (0 pro žádný limit)"
+
+msgid "manager.setup"
+msgstr "Nastavení serveru"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Obsah"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Přidat položku"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Přidat položku zaškrtávacího seznamu"
+
+msgid "manager.setup.addItem"
+msgstr "Přidat položku"
+
+msgid "manager.setup.addNavItem"
+msgstr "Přidat položku"
+
+msgid "manager.setup.addSponsor"
+msgstr "Přidat sponzorující organizaci"
+
+msgid "manager.setup.announcements"
+msgstr "Oznámení"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Úvod"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Vložte jakékoliv doplňující informace, které by měly být zobrazeny čtenářům na stránce Oznámení."
+
+msgid "manager.setup.contextAbout"
+msgstr "Podrobnosti o tomto serveru"
+
+msgid "manager.setup.contextAbout.description"
+msgstr "Uveďte veškeré informace o svém serveru, které by mohly čtenáře nebo autory zajímat. Mohlo by se jednat o politiku otevřeného přístupu, zaměření a rozsah serveru, zásady moderování a kontroly, upozornění na autorská práva, informace o sponzorování, historii serveru a prohlášení o ochraně osobních údajů."
+
+msgid "manager.setup.contextInitials"
+msgstr "Iniciály serveru"
+
+msgid "manager.setup.contextSummary"
+msgstr "Souhrn informací o serveru"
+
+msgid "manager.setup.contextSummary.description"
+msgstr "Nabídněte stručný popis vašeho serveru, abyste se seznámili s jeho obsahem a účelem."
+
+msgid "manager.setup.contextThumbnail"
+msgstr "Miniatura serveru"
+
+msgid "manager.setup.contextThumbnail.description"
+msgstr ""
+"Malé logo nebo vyobrazení serveru, které lze použít v seznamech serverů."
+
+msgid "manager.setup.contextTitle"
+msgstr "Název serveru"
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Krok 5. Úprava vzhledu"
+
+msgid "manager.setup.details"
+msgstr "Podrobnosti"
+
+msgid "manager.setup.disableSubmissions.description"
+msgstr "Zamezte uživatelům zasílání nových preprintů na tento server. Na stránce nastavení <a href=\"{$url}\">sekce serveru</a> lze zakázat odesílání příspěvků do jednotlivých sekcí serveru."
+
+msgid "manager.setup.disableSubmissions.notAccepting"
+msgstr "Toto server v současné době nepřijímá příspěvky. Navštivte nastavení redakčního procesu a povolte zasílání příspěvků."
+
+msgid "manager.setup.disableUserRegistration"
+msgstr "Správce serveru zaregistruje všechny uživatelské účty."
+
+msgid "manager.setup.discipline"
+msgstr "Akademický obor a podobory"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(Např. Historie; Pedagogika; Sociologie; Psychologie; Právo)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Rozhodnutí redaktora"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Adresa pro nedoručitelné zprávy"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Jakékoliv nedoručitelné e-maily povedou k zaslání chybové zprávy na tuto adresu."
+
+msgid "manager.setup.emailBounceAddress.disabled"
+msgstr "Aby bylo možné odesílat nedoručitelné e-maily na kontrolní adresu, musí správce webu povolit v konfiguračním souboru webu možnost <code>allow_envelope_sender</code>. Může být vyžadována konfigurace serveru, jak je uvedeno v dokumentaci OPS."
+
+msgid "manager.setup.emailSignature"
+msgstr "Podpis"
+
+msgid "manager.setup.emailSignature.description"
+msgstr "E-maily odesílané automaticky jménem preprintového serveru budou opatřeny následujícím podpisem."
+
+msgid "manager.setup.emails"
+msgstr "E-mailová identifikace"
+
+msgid "manager.setup.enableAnnouncements.description"
+msgstr "Mohou být zveřejňována oznámení, která čtenáře informují o novinkách a událostech na serveru. Zveřejněná oznámení se objeví na stránce Oznámení."
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Povolit oznámení"
+
+msgid "manager.setup.enableDois.description"
+msgstr "Povolit přidělování identifikátorů digitálních objektů (DOI) pracím vydanýmna tomto serveru."
+
+msgid "manager.setup.enableEnrollmentMasthead.description"
+msgstr "V případě potřeby lze automaticky vygenerovat záhlaví na základě registrací uživatelů, včetně dat zahájení a ukončení. Viz také Nastavení > Server > Záhlaví."
+
+msgid "manager.setup.enableUserRegistration"
+msgstr "Návštěvníci si mohou na serveru zaregistrovat uživatelský účet."
+
+msgid "manager.setup.focusAndScope"
+msgstr "Zaměření a záběr"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Autorům pro indexaci jejich práce"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Je vyžadován e-mail hlavního kontaktu."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Je vyžadováno jméno hlavního kontaktu."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Je vyžadován počet recenzentů na příspěvek."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Je vyžadován e-mail technické podpory."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Je vyžadováno jméno technické podpory."
+
+msgid "manager.setup.generalInformation"
+msgstr "Obecné informace"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Krok 1. Zaznamenání detailů"
+
+msgid "manager.setup.guidelines"
+msgstr "Instrukce"
+
+msgid "manager.setup.identity"
+msgstr "Identita Preprint serveru"
+
+msgid "manager.setup.information"
+msgstr "Informace"
+
+msgid "manager.setup.information.description"
+msgstr "Stručný popis serveru pro knihovníky a budoucí autory a čtenáře. Ty jsou k dispozici v postranním panelu webu po přidání bloku Informace."
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Pro autory"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Pro knihovníky"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Pro čtenáře"
+
+msgid "manager.setup.institution"
+msgstr "Instituce"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Položek na stránku"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Omezit počet položek (například příspěvků, uživatelů nebo redakčních úkolů), které se mají zobrazit v seznamu před zobrazením dalších položek na jiné stránce."
+
+msgid "manager.setup.journalAbbreviation"
+msgstr "Zkratka serveru"
+
+msgid "manager.setup.labelName"
+msgstr "Název popisku"
+
+msgid "manager.setup.lists"
+msgstr "Seznamy"
+
+msgid "manager.setup.look"
+msgstr "Vzhled"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Správa Základních redakčních kroků"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Nastavení správy a publikování"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Nebyl nahrán žádný soubor s obrázkem."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Nebyl nahrán žádný stylopis."
+
+msgid "manager.setup.note"
+msgstr "Poznámka"
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.description"
+msgstr "Zašlete kopii e-mailu s potvrzením o příspěvku na hlavní kontaktní osobu tohoto serveru."
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.disabled.description"
+msgstr "Pro tento server nebyl definován žádný primární kontakt. Primární kontakt můžete zadat <a href=\"{$url}\">v nastavení preprintového serveru</a>"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Zobrazit na úvodní stránce"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Kolik oznámení se má zobrazit na domovské stránce. Pokud nechcete zobrazovat žádná, nechte tuto položku prázdnou."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Odkazů na stránky"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Omezte počet odkazů, které se mají zobrazit na následujících stránkách v seznamu."
+
+msgid "manager.setup.onlineIssn"
+msgstr "Online ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Pravidla"
+
+msgid "manager.setup.printIssn"
+msgstr "Tiskové ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Instrukce pro korektury"
+
+msgid "manager.setup.publisher"
+msgstr "Vydavatel"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Odkazování na reference"
+
+msgid "manager.setup.resetPermissions"
+msgstr "Obnovit oprávnění k preprintům"
+
+msgid "manager.setup.resetPermissions.confirm"
+msgstr "Jste si jisti, že si přejete obnovit údaje o oprávněních pro všechny preprinty? Tuto akci nelze vrátit zpět."
+
+msgid "manager.setup.resetPermissions.description"
+msgstr "Odstraňte prohlášení o autorských právech a informace o licenci u každého publikovaného preprintu a vraťte je zpět na aktuální výchozí nastavení serveru. Tím se trvale odstraní všechny předchozí informace o autorských právech a licencích připojené k preprintům. V některých případech nemusí být legálně povoleno opětovné licencování díla, které bylo publikováno pod jinou licencí. Při používání tohoto nástroje buďte opatrní a pokud si nejste jisti, jaká máte práva k preprintům zveřejněným ve vašem serveru, obraťte se na právníka."
+
+msgid "manager.setup.resetPermissions.success"
+msgstr "Oprávnění k preprintům byla úspěšně resetována."
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Uživatelé musí být registrovaní a přihlášení, aby mohli prohlížet obsah s otevřeným přístupem."
+
+msgid "manager.setup.restrictSiteAccess"
+msgstr "Pro zobrazení stránek serveru musí být uživatelé zaregistrováni a přihlášeni."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Instrukce pro recenzování"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Automatická e-mailová připomenutí (dostupná ve výchozích e-mailech OJS) mohou být posílána recenzentům ve dvou bodech (redaktor přitom vždy také může zaslat e-mail přímo recenzentovi)"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Omezte přístup k souborům"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Recenzenti budou mít přístup k souboru s příspěvkem pouze poté, co odsouhlasí, že zpracují jeho recenzi."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Umožnit přístup recenzentovi na-jedno-kliknutí"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Zahrnout zabezpečený odkaz do e-mailové pozvánky recenzentům."
+
+msgid "manager.setup.searchDescription.description"
+msgstr "Uveďte stručný popis serveru (50-300 znaků), který mohou vyhledávače zobrazit při výpisu serveru ve výsledcích vyhledávání."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Indexace vyhledávacími nástroji"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Pomozte vyhledávačům, jako je například Google, objevit a zobrazit vaše stránky. Doporučujeme vám odeslat soubor <a href=\"{$sitemapUrl}\" target=\"_blank\">sitemap</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Sekce a editoři sekcí"
+
+msgid "manager.setup.selectCountry"
+msgstr "Vyberte zemi, ve které se tento server nachází, nebo zemi poštovní adresy serveru či vydavatele."
+
+msgid "manager.setup.serverAbbreviation"
+msgstr "Zkratka serveru"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Vždy zobrazovat odkazy sazebnice a indikovat omezený přístup."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Přístup na stránky"
+
+msgid "manager.setup.siteAccess.viewContent"
+msgstr "Zobrazit obsah preprintu"
+
+msgid "manager.setup.sponsoringOrganization"
+msgstr "Sponzor"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(např. fotosyntéza; černé díry; bayesova teorie; atd.)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Klíčová slova"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Poskytněte příklady klíčových slov jako vodítko pro autory"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Instrukce pro příspěvky"
+
+msgid "manager.setup.submissions.description"
+msgstr "Instrukce pro autory, copyright a indexace (včetně registrace)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(např. historické dotazování; kvaziexperiment; literární analýza; interview)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Typ (Metoda/Přístup)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Poskytněte příklady relevantních typů výzkumu, metod a přístupů pro tento obor"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Obrázek názvu"
+
+msgid "manager.setup.useStyleSheet"
+msgstr "Stylopis serveru"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Text názvu"
+
+msgid "manager.setup.userRegistration"
+msgstr "Registrace uživatelů"
+
+msgid "manager.setup.workflow.forTheEditorsHelp.description"
+msgstr "Následující informace se autorům zobrazí v kroku Pro čtenáře, kdy jsou požádáni o poskytnutí metadat, jako jsou klíčová slova, licenční informace a další podrobnosti, které pomohou při vyhledávání a moderování."
+
+msgid "navigation.infoForAuthors"
+msgstr "Pro autory"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Informace pro autory"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Pro knihovníky"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Informace pro knihovníky"
+
+msgid "navigation.skip.about"
+msgstr "Přeskočit na stránku o serveru"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Čeká na schválení."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Přiřaďte uživatele pro tvorbu sazebnic pomocí \"Přidat odkaz\" v seznamu "
+"uživatelů."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Jsou očekávány sazebnice."
+
+msgid "notification.type.editing"
+msgstr "Editace událostí"
+
+msgid "notification.type.editorAssignmentTask"
+msgstr "Byl předložen nový preprint, kterému je třeba přidělit moderátora."
+
+msgid "notification.type.public"
+msgstr "Veřejná oznámení"
+
+msgid "notification.type.reviewing"
+msgstr "Události týkající se recenzního řízení"
+
+msgid "notification.type.site"
+msgstr "Události stránek"
+
+msgid "notification.type.submissionSubmitted"
+msgstr "Nový preprint s názvem \"{$title}\" byl vložen."
+
+msgid "notification.type.submissions"
+msgstr "Události týkající se příspěvku"
+
+msgid "notification.type.userComment"
+msgstr "Čtenář vložil poznámku k článku \"{$title}.\""
+
+msgid "preprint.entry"
+msgstr "Vstup preprintu"
+
+msgid "publication.copyrightYearBasis.issueDescription"
+msgstr "Rok autorských práv se nastaví automaticky při publikování."
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr "Rok autorských práv se nastaví automaticky na základě data publikování."
+
+msgid "publication.datePublished"
+msgstr "Datum publikování"
+
+msgid "publication.editDisabled"
+msgstr "Tato verze byla publikována a nelze ji upravovat."
+
+msgid "publication.editorEditWarning"
+msgstr "Varování: Tato verze byla publikována. Její úpravy mohou mít vliv na zveřejněný obsah."
+
+msgid "publication.event.published"
+msgstr "Příspěvek byl publikován."
+
+msgid "publication.event.scheduled"
+msgstr "Bylo naplánováno publikování tohoto příspěvku."
+
+msgid "publication.event.unpublished"
+msgstr "Publikování tohoto příspěvku bylo ukončeno."
+
+msgid "publication.event.versionPublished"
+msgstr "Byla publikována nová verze."
+
+msgid "publication.event.versionScheduled"
+msgstr "Nová verze byla naplánována k publikování."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Publikování této verze bylo ukončeno a není již veřejně dostupná."
+
+msgid "publication.galley.downloads"
+msgstr "Stažení: {$downloads}"
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Neaktivní)"
+
+msgid "publication.invalidSubmission"
+msgstr "Příspěvek s tímto preprintem nebyl nalezen."
+
+msgid "publication.publish"
+msgstr "Zveřejnění"
+
+msgid "publication.publish.confirmation"
+msgstr "Všechny požadavky byly splněny. Jste si jisti, že to chcete zveřejnit?"
+
+msgid "publication.publish.requirements"
+msgstr "Před zveřejněním musí být splněny následující požadavky."
+
+msgid "publication.publishedIn"
+msgstr "Publikováno v <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.relation.description"
+msgstr "Uveďte, zda byl tento preprint publikován nebo předložen k publikování jinde."
+
+msgid "publication.relation.label"
+msgstr "Stav vztahu"
+
+msgid "publication.relation.none"
+msgstr "Tento preprint nebyl nikde jinde publikován."
+
+msgid "publication.relation.published"
+msgstr "Tento preprint byl publikován jinde."
+
+msgid "publication.relation.vorDoi"
+msgstr "DOI zveřejněného preprintu"
+
+msgid "publication.required.declined"
+msgstr "Odmítnutý příspěvek nelze zveřejnit."
+
+msgid "publication.scheduledIn"
+msgstr "Naplánováno vydání v <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.status.published"
+msgstr "Publikováno"
+
+msgid "publication.status.unscheduled"
+msgstr "Publikování bylo zrušeno"
+
+msgid "publication.unpublish"
+msgstr "Zrušit publikování"
+
+msgid "publication.unpublish.confirm"
+msgstr "Opravdu chcete ukončit zveřejnění tohoto?"
+
+msgid "publication.unschedule.confirm"
+msgstr "Jste si jistí, že nechcete, aby se toto naplánovalo ke zveřejnění?"
+
+msgid "publication.version.details"
+msgstr "Podrobnosti verze {$version}"
+
+msgid "reviewer.article.recommendation"
+msgstr "Doporučení"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Kroky recenze"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Pro dovršení celého procesu vyberte doporučení a odešlete recenzi. Než vyberete doporučení, musíte vložit recenzi nebo nahrát soubor."
+
+msgid "search.authorDetails"
+msgstr "Podrobnosti o autorovi"
+
+msgid "search.cli.rebuildIndex.indexing"
+msgstr "Indexování \"{$serverName}\""
+
+msgid "search.results.orderBy"
+msgstr "Řadit výsledky podle"
+
+msgid "search.results.orderBy.article"
+msgstr "Název preprintu"
+
+msgid "search.results.orderBy.author"
+msgstr "Autor"
+
+msgid "search.results.orderBy.date"
+msgstr "Datum zveřejnění"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Popularita (za celou dobu)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Popularita (Poslední měsíc)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relevance"
+
+msgid "search.results.orderDir.asc"
+msgstr "Vzestupně"
+
+msgid "search.results.orderDir.desc"
+msgstr "Sestupně"
+
+msgid "search.searchFor"
+msgstr "Hledání preprintů pro"
+
+msgid "section.abbreviation"
+msgstr "Zkratka"
+
+msgid "section.any"
+msgstr "Libovolná sekce"
+
+msgid "section.description"
+msgstr "Popis archivu sekce"
+
+msgid "section.pathDescription"
+msgstr "Cesta URL sekce. Místo mezer použijte pomlčky (-)."
+
+msgid "section.emptySection"
+msgstr "Do této sekce nebylo zatím nic zasláno."
+
+msgid "section.section"
+msgstr "Sekce"
+
+msgid "section.title"
+msgstr "Název sekce"
+
+msgid "site.noJournals"
+msgstr "Nejsou k dispozici žádné servery."
+
+msgid "site.upgradeAvailable.admin"
+msgstr "Nová verze OPS je dostupná! V současné době používáte verzi OPS {$currentVersion}. Nejnovější verze OPS je {$latestVersion}. Navštivte, prosím, <a href=\"https://pkp.sfu.ca/ojs_download\" target=\"_new\">tuto stránku</a> a stáhněte si nejnovější verzi OPS a přečtěte si pokyny pro upgrade."
+
+msgid "site.upgradeAvailable.manager"
+msgstr "Je dostupná nová verze OPS! Vy používáte následující verzi OPS: {$currentVersion}. Nejnovější verze OPS je: {$latestVersion}. Kontaktujte, prosím, administrátora webu ({$siteAdminName}, <a href=\"mailto:{$siteAdminEmail}\">{$siteAdminEmail}</a>) a upozorněte ho na novou verzi OJS. Více informací lze nalézt <a href=\"https://pkp.sfu.ca/ojs/ojs_download/\" target=\"_new\">zde</a>."
+
+msgid "stats.context.downloadReport.description"
+msgstr "Stáhněte si tabulku CSV/Excel se statistikami použití stránek tohoto serveru, které odpovídají následujícím parametrům."
+
+msgid "stats.context.downloadReport.downloadContext"
+msgstr "Stažení ze serveru"
+
+msgid "stats.context.downloadReport.downloadContext.description"
+msgstr "Počet zobrazení titulní stránky serveru."
+
+msgid "stats.context.tooltip.label"
+msgstr "O statistikách serveru"
+
+msgid "stats.context.tooltip.text"
+msgstr "Počet návštěvníků kteří si zobrazili titulní stránku serveru."
+
+msgid "stats.contextStats"
+msgstr "Statistiky serveru"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Publikované příspěvky"
+
+msgid "stats.publicationStats"
+msgstr "Statistiky preprintů"
+
+msgid "stats.publications.abstracts"
+msgstr "Abstrakty"
+
+msgid "stats.publications.countOfTotal"
+msgstr "{$count} z {$total} preprintů"
+
+msgid "stats.publications.details"
+msgstr "Podrobnosti preprintu"
+
+msgid "stats.publications.downloadReport.description"
+msgstr "Stáhněte si tabulku CSV/Excel se statistikami používání preprintů, které odpovídají následujícím parametrům."
+
+msgid "stats.publications.downloadReport.downloadSubmissions"
+msgstr "Stažené preprinty"
+
+msgid "stats.publications.downloadReport.downloadSubmissions.description"
+msgstr "Počet zobrazení abstraktů a stažení souborů pro každý preprint."
+
+msgid "stats.publications.none"
+msgstr "Nebyly nalezeny žádné preprinty odpovídající těmto parametrům."
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Celkový počet zobrazení abstraktů podle data"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Celkový počet zobrazení souborů podle data"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Pro autora a redaktora"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Pouze pro redaktora"
+
+msgid "submission.complete"
+msgstr "Schváleno"
+
+msgid "submission.copyediting"
+msgstr "Jazyková redakce"
+
+msgid "submission.copyright.description"
+msgstr "Přečtěte si prosím podmínky autorských práv pro zasílání příspěvků na tento preprintový server a seznamte se s nimi."
+
+msgid "submission.copyrightHolder.description"
+msgstr "Po jeho zveřejnění bude autorské právo automaticky nastaveno na {$copyright}."
+
+msgid "submission.copyrightOther.description"
+msgstr "Přiřaďte autorská práva k publikovaným příspěvkům následující straně."
+
+msgid "submission.dashboard.view.published"
+msgstr "Zveřejněno"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "Plánované zveřejnění"
+
+msgid "submission.dates"
+msgstr "Podáno {$submitted} - Zveřejněno {$published}"
+
+msgid "submission.forTheEditors"
+msgstr "Pro čtenáře"
+
+msgid "submission.incomplete"
+msgstr "Čeká se na schválení"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "URL adresa vzdáleně hostovaného obsahu"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Tato sazebnice bude dostupná na nové webové stránce."
+
+msgid "submission.license.description"
+msgstr "Jakmile bude tento příspěvek zveřejněn, bude licence automaticky nastavena na <a href='{$licenseUrl}' target='_blank'> {$licenseName} </a>."
+
+msgid "submission.licenseUrl.missing"
+msgstr "Nebyla vybrána licence."
+
+msgid "submission.metadataDescription"
+msgstr "Tyto specifikace jsou založeny na mezinárodním metadatovém standardu Dublin Core, který je využíván k popisu obsahu."
+
+msgid "submission.numberOfVersions"
+msgstr "Verze: {$numberOfVersions}"
+
+msgid "submission.pageProofs"
+msgstr "Korektury"
+
+msgid "submission.publication"
+msgstr "Preprint"
+
+msgid "submission.publications"
+msgstr "Preprinty"
+
+msgid "submission.queries.production"
+msgstr "Diskuse během produkčního procesu"
+
+msgid "submission.round"
+msgstr "Kolo&nbsp;{$round}"
+
+msgid "submission.search"
+msgstr "Hledání preprintu"
+
+msgid "submission.sectionNotFound"
+msgstr "Sekci pro tento příspěvek se nepodařilo najít."
+
+msgid "submission.sectionOptions"
+msgstr "Možnosti sekce"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Do této sekce mohou přispívat pouze redaktoři."
+
+msgid "submission.stage.published"
+msgstr "Publikováno"
+
+msgid "submission.status.published"
+msgstr "Publikováno"
+
+msgid "submission.status.scheduled"
+msgstr "Naplánováno"
+
+msgid "submission.submit.complete.canPost"
+msgstr ""
+"Děkujeme za zaslání preprintu. Nyní můžete <a href=\"{$workflowUrl}\""
+">preprint publikovat</a> veřejně."
+
+msgid "submission.submit.contributorRole"
+msgstr "Role přispěvatele"
+
+msgid "submission.submit.coverNote"
+msgstr "Komentáře pro moderátora"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Začít nový příspěvek v"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Nový příspěvek"
+
+msgid "submission.submit.noContext"
+msgstr "Není možné nalézt server tohoto příspěvku."
+
+msgid "submission.submit.privacyStatement"
+msgstr "Prohlášení o ochraně osobních údajů"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Kontrolní seznam pro příspěvek"
+
+msgid "submission.submit.userGroup"
+msgstr "Vložit v rámci mé následující role..."
+
+msgid "submission.title"
+msgstr "Název preprintu"
+
+msgid "submission.upload.fileContents"
+msgstr "Komponenta preprintu"
+
+msgid "submission.upload.selectComponent"
+msgstr "Vybrat komponentu preprintu"
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Přidejte jakékoli informace, které by podle vás měli naši moderátoři vědět před zveřejněním vašeho preprintu."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "Jste si jisti, že chcete odeslat <strong>{$title}</strong> do <strong>{$context}</strong>? Po odeslání preprint zkontroluje moderátor a poté jej zveřejní online."
+
+msgid "submission.wizard.confirmSubmit.canPublish"
+msgstr ""
+"Jste si jisti, že chcete odeslat <strong>{$title}</strong> do "
+"<strong>{$context}</strong>? Po odeslání si budete moci svůj příspěvek "
+"zkontrolovat a zveřejnit jej online."
+
+msgid "submission.wizard.sectionClosed.message"
+msgstr "{$contextName} nepřijímá příspěvky do sekce {$section}. Pokud potřebujete pomoc s obnovou svého příspěvku, obraťte se na <a href=\"mailto:{$email}\">{$name}</a>."
+
+msgid "submissions.published"
+msgstr "Publikováno"
+
+msgid "submissions.queuedReview"
+msgstr "Ve frontě k recenzi"
+
+msgid "user.authorization.noContext"
+msgstr "Žádný server v kontextu!"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Nelze nalézt požadovanou sazebnici."
+
+msgid "user.noRoles.selectUsersWithoutRoles"
+msgstr "Zahrnout i uživatele bez rolí na tomto serveru."
+
+msgid "user.profile.form.hideOtherContexts"
+msgstr "Skrýt další servery"
+
+msgid "user.profile.form.showOtherContexts"
+msgstr "Zaregistrovat se do dalších serverů"
+
+msgid "user.profile.profileImage"
+msgstr "Profilový obrázek"
+
+msgid "user.register.contextsPrompt"
+msgstr "Které servery na tomto webu byste si chtěli zaregistrovat?"
+
+msgid "user.register.form.missingContextConsent"
+msgstr "Musíte souhlasit s prohlášením o ochraně osobních údajů každého serveru, do kterého se registrujete."
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Musíte souhlasit s prohlášením o ochraně osobních údajů na tomto webu."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Heslo, které jste vložil není dostatečně dlouhé."
+
+msgid "user.register.form.privacyConsentThisContext"
+msgstr "Ano, souhlasím s tím, aby moje údaje byly shromažďovány a ukládány podle <a href=\"{$privacyUrl}\" target=\"_blank\">prohlášení o ochraně osobních údajů </a> tohoto serveru."
+
+msgid "user.register.noContextReviewerInterests"
+msgstr "Pokud jste uvedli zájem o roli recenzenta, zadejte své zájmy."
+
+msgid "user.register.otherContextRoles"
+msgstr "Požádat o následující role."
+
+msgid "user.register.privacyStatement"
+msgstr "Prohlášení o ochraně osobních údajů"
+
+msgid "user.register.registrationDisabled"
+msgstr "Tento server v současnosti nepřijímá registrace uživatelů."
+
+msgid "user.register.reviewerInterests"
+msgstr "Napište vaše oblasti zájmu pro recenze (předměty zájmu a výzkumné metody):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Ano, požadovat roli {$userGroup}."
+
+msgid "user.role.manager"
+msgstr "Manažer"
+
+msgid "user.role.subEditor"
+msgstr "Moderátor"
+
+msgid "user.role.subEditors"
+msgstr "Moderátoři"
+
+msgid "section.default.title"
+msgstr "Preprinty"
+
+msgid "section.default.abbrev"
+msgstr "PRE"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Úvodní odeslání zakončeno."
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>Vážený/á {$recipientName},</p><p>Následující příspěvek byl zaslán a nebyl mu přidělen žádný redaktor.</p><p><a href=\"{$submissionUrl}\">„{$submissionTitle}“</a><br />{$authors}</p><p><b>Abstrakt</b></p>{$submissionAbstract}<p>Kliknutím na název výše a přiřazením redaktora v sekci Účastníci určete redaktora, který bude za příspěvek zodpovědný.</p><hr><p>Toto je automatický e-mail zaslaný periodikem <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "Nový příspěvek potřebuje přidělit redaktora: „{$submissionTitle}“"
+
+msgid "mailable.authorPublicationPublished.name"
+msgstr "Preprint byl zveřejněn"
+
+msgid "mailable.authorPublicationPublished.subject"
+msgstr "Preprint byl zveřejněn"
+
+msgid "section.sections"
+msgstr "Sekce časopisu"
+
+msgid "api.dois.400.noRegistrationAgencyConfigured"
+msgstr "Pro tento server nebyla nakonfigurována žádná registrační agentura DOI."
+
+msgid "site.journalView"
+msgstr "Zobrazit server"
+
+msgid "about.aboutOJSJournal"
+msgstr ""
+"Tento server používá Open Preprint Systems {$ojsVersion}, což je open source "
+"preprintový server pro správu a publikování preprintů vyvinutý, podporovaný "
+"a volně šířený v rámci projektu Public Knowledge Project pod GNU General "
+"Public licencí. Navštivte webové stránky <a href=\"https://pkp.sfu.ca/\""
+">pokud se chcete dozvědět více o tomto software</a>. <a href=\"{$contactUrl}"
+"\">Kontaktujte přímo server</a> pokud máte jakékoliv otázky k serveru a k "
+"možnostem do něj přispívat."
+
+msgid "about.aboutOJSSite"
+msgstr ""
+"Tento web používá Open Preprint Systems {$ojsVersion}, což je open source "
+"preprintový server pro správu a publikování preprintů vyvinutý, podporovaný "
+"a volně šířený v rámci projektu Public Knowledge Project pod GNU General "
+"Public licencí. Navštivte webové stránky <a href=\"https://pkp.sfu.ca/\""
+">pokud se chcete dozvědět více o tomto software</a>. Kontaktujte přímo web, "
+"pokud máte jakékoliv otázky k serverům a k možnostem do nich přispívat."

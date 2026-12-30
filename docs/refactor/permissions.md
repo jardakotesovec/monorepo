@@ -2,7 +2,7 @@
 
 ## The model
 
-A **role** (`App\Enums\Role`) is one of eight fixed kinds: site administrator,
+A **role** (`Pkp\Core\Enums\Role`) is one of eight fixed kinds: site administrator,
 manager, section editor, assistant, author, reviewer, reader, subscription
 manager.
 
@@ -19,7 +19,7 @@ they are asked about two different things:
 | `JournalPermission` | a journal | the user's active roles in it |
 | `SubmissionPermission` | a submission, optionally one stage of it | assignments and reviews |
 
-`App\Access\PermissionMatrix` lists the permissions of every role. It is the one
+`Pkp\Core\Access\PermissionMatrix` lists the permissions of every role. It is the one
 file to read to learn who may do what.
 
 ## Working out the answer

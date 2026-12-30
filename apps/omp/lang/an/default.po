@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: an\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Chestor/a de subscripción"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Chestors/as de subscripción"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "ChSubs"

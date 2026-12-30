@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Je potrebné zadať názov."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Je vyžadovaná cesta."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"Cesta môže obsahovať len alfanumerické znaky, podčiarknutia a pomlčky a musí "
+"začínať a končiť alfanumerickým znakom."

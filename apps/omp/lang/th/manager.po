@@ -1,0 +1,413 @@
+msgid ""
+msgstr ""
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "โปรดตรวจสอบให้แน่ใจว่าท่านได้เลือกฟอร์มรีวิวที่ถูกต้องแล้ว"
+
+msgid "manager.series.open"
+msgstr "เปิดรับการส่ง"
+
+msgid "manager.series.readingTools"
+msgstr "เครื่องมือการอ่าน"
+
+msgid "manager.series.submissionReview"
+msgstr "จะไม่ผ่านการตรวจสอบโดยผู้เชี่ยวชาญ"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "ไม่ต้องการบทคัดย่อ"
+
+msgid "manager.settings"
+msgstr "การตั้งค่า"
+
+msgid "manager.users.currentRoles"
+msgstr "บทบาทปัจจุบัน"
+
+msgid "manager.people.allUsers"
+msgstr "ผู้ใช้ที่ลงทะเบียนทั้งหมด"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "ลงทะเบียนผู้ใช้ที่มีอยู่แล้ว"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"เลือกผู้ใช้ที่จะรับข้อมูลผลงาน การมอบหมายงานบรรณาธิการ และข้อมูลอื่น ๆ "
+"ของผู้ใช้เดิม"
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"ปิดใช้งานผู้ใช้นี้หรือไม่? ผู้ใช้จะไม่สามารถเข้าสู่ระบบได้\n"
+"\n"
+"คุณสามารถระบุเหตุผลในการปิดใช้งานบัญชีให้ผู้ใช้ทราบได้ หากต้องการ"
+
+msgid "manager.system.readingTools"
+msgstr "เครื่องมือการอ่าน"
+
+msgid "manager.system.payments"
+msgstr "การชำระเงิน"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "เนื้อหา"
+
+msgid "manager.setup.addAboutItem"
+msgstr "เพิ่มรายการเกี่ยวกับ"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "เพิ่มรายการตรวจสอบ"
+
+msgid "manager.setup.addItem"
+msgstr "เพิ่มรายการ"
+
+msgid "manager.setup.addNavItem"
+msgstr "เพิ่มรายการ"
+
+msgid "manager.setup.addSponsor"
+msgstr "เพิ่มองค์กรผู้สนับสนุน"
+
+msgid "manager.setup.announcements"
+msgstr "ประกาศ"
+
+msgid "manager.setup.copyediting"
+msgstr "บรรณาธิการตรวจสำเนา"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "คำแนะนำการตรวจแก้ต้นฉบับ"
+
+msgid "manager.setup.details"
+msgstr "รายละเอียด"
+
+msgid "manager.setup.discipline"
+msgstr "สาขาวิชาการและสาขาย่อย"
+
+msgid "manager.setup.disciplineExamples"
+msgstr ""
+"(เช่น ประวัติศาสตร์; การศึกษา; สังคมวิทยา; จิตวิทยา; การศึกษาวัฒนธรรม; "
+"กฎหมาย)"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "เมื่อถึงขั้นตอนการแก้ไขคำ"
+
+msgid "manager.setup.editorDecision"
+msgstr "การตัดสินใจของบรรณาธิการ"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "ที่อยู่อีเมลที่ไม่ได้ส่ง"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "อีเมลที่ไม่สามารถส่งได้จะส่งผลให้มีข้อความแสดงข้อผิดพลาดไปยังที่อยู่นี้"
+
+msgid "manager.setup.emails"
+msgstr "การระบุอีเมล"
+
+msgid "manager.setup.emailSignature"
+msgstr "ลายเซ็น"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "เปิดใช้งานประกาศ"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "แสดงบนหน้าแรก"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "จำนวนประกาศที่จะแสดงบนหน้าแรก เว้นว่างเพื่อไม่แสดงประกาศ"
+
+msgid "manager.setup.focusScope"
+msgstr "วัตถุประสงค์และขอบเขต"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "สำหรับผู้แต่งเพื่อจัดทำดัชนีงานของพวกเขา"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "ต้องระบุอีเมลติดต่อหลัก"
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "ต้องระบุชื่อติดต่อหลัก"
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "ต้องระบุจำนวนผู้รีวิวต่อการส่งแต่ละครั้ง"
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "ต้องระบุอีเมลสำหรับการสนับสนุน"
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "ต้องระบุชื่อสำหรับการสนับสนุน"
+
+msgid "manager.setup.generalInformation"
+msgstr "ข้อมูลทั่วไป"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "ขั้นตอนที่ 1 การระบุรายละเอียด"
+
+msgid "manager.setup.guidelines"
+msgstr "แนวทางปฏิบัติ"
+
+msgid "manager.setup.information"
+msgstr "ข้อมูล"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "สำหรับผู้แต่ง"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "สำหรับบรรณารักษ์"
+
+msgid "manager.setup.information.forReaders"
+msgstr "สำหรับผู้อ่าน"
+
+msgid "manager.setup.institution"
+msgstr "สถาบัน"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "รายการต่อหน้า"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"จำกัดจำนวนรายการ (เช่น การส่ง ผู้ใช้ หรือการมอบหมายงานแก้ไข) "
+"ที่จะแสดงในรายการก่อนแสดงรายการถัดไปในหน้าอื่น"
+
+msgid "manager.setup.layoutAndGalleys"
+msgstr "บรรณาธิการรูปแบบ"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "คำแนะนำการจัดรูปแบบ"
+
+msgid "manager.setup.lists"
+msgstr "รายการ"
+
+msgid "manager.setup.settings"
+msgstr "การตั้งค่า"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"การเข้าถึงและความปลอดภัย การจัดตารางเวลา การประกาศ การแก้ไขสำเนา การจัดรู"
+"ปแบบ และการพิสูจน์อักษร"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "การจัดการขั้นตอนการบรรณาธิการขั้นพื้นฐาน"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "การจัดการและการตั้งค่าการเผยแพร่"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "ไม่มีการอัปโหลดไฟล์รูปภาพ"
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "ไม่มีการอัปโหลดสไตล์ชีท"
+
+msgid "manager.setup.note"
+msgstr "หมายเหตุ"
+
+msgid "manager.setup.numPageLinks"
+msgstr "ลิงก์หน้า"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "จำกัดจำนวนลิงก์ที่จะแสดงไปยังหน้าถัดไปในรายการ"
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN ออนไลน์"
+
+msgid "manager.setup.policies"
+msgstr "นโยบาย"
+
+msgid "manager.setup.policies.description"
+msgstr ""
+"เป้าหมาย, การตรวจสอบโดยผู้ทรงคุณวุฒิ, ส่วนต่าง ๆ, ความเป็นส่วนตัว, ความปลอดภั"
+"ย, และรายการอื่น ๆ เกี่ยวกับ"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN ฉบับพิมพ์"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "คำแนะนำการพิสูจน์อักษร"
+
+msgid "manager.setup.proofreading"
+msgstr "ผู้พิสูจน์อักษร"
+
+msgid "manager.setup.publisher"
+msgstr "ผู้จัดพิมพ์"
+
+msgid "manager.setup.referenceLinking"
+msgstr "การเชื่อมโยงอ้างอิง"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr "ผู้ใช้ต้องลงทะเบียนและเข้าสู่ระบบเพื่อดูเนื้อหาที่เข้าถึงแบบเปิด"
+
+msgid "manager.setup.reviewOptions"
+msgstr "ตัวเลือกการทบทวน"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "การเตือนทางอีเมลอัตโนมัติ"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"บรรณาธิการจะให้คะแนนผู้ทบทวนตามระดับคุณภาพห้าจุดหลังจากการทบทวนแต่ละครั้ง"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "จำกัดการเข้าถึงไฟล์"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "การเข้าถึงของผู้ทบทวน"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "การเข้าถึงของผู้ทบทวนแบบคลิกเดียว"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "ใส่ลิงก์ที่ปลอดภัยในคำเชิญทางอีเมลถึงผู้ทบทวน"
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "การให้คะแนนผู้ทบทวน"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "การเตือนผู้ทบทวน"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "นโยบายการทบทวน"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "การทำดัชนีการค้นหา"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"ช่วยให้เครื่องมือค้นหาอย่าง Google ค้นพบและแสดงเว็บไซต์ของคุณ คุณควรที่จะส่ง "
+"<a href=\"{$sitemapUrl}\" target=\"_blank\">แผนผังเว็บไซต์</a> ของคุณ"
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "ส่วนและบรรณาธิการส่วนต่างๆ"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "แสดงลิงก์กัลลีย์เสมอและระบุการเข้าถึงที่ถูกจำกัด"
+
+msgid "manager.setup.siteAccess.view"
+msgstr "การเข้าถึงเว็บไซต์"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(เช่น การสังเคราะห์แสง; หลุมดำ; ปัญหาแผนที่สี่สี; ทฤษฎีแบบเบย์)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "คำสำคัญ"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "ให้ตัวอย่างคำสำคัญหรือหัวข้อเพื่อเป็นแนวทางให้กับผู้เขียน"
+
+msgid "manager.setup.typeExamples"
+msgstr ""
+"(เช่น การสืบสวนทางประวัติศาสตร์; การทดลองกึ่งเชิง; การวิเคราะห์วรรณกรรม; "
+"แบบสอบถาม/สัมภาษณ์)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "ประเภท (วิธีการ/แนวทาง)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "ให้ตัวอย่างประเภทการวิจัย วิธีการ และแนวทางที่เกี่ยวข้องสำหรับสาขานี้"
+
+msgid "manager.setup.userRegistration"
+msgstr "การลงทะเบียนผู้ใช้"
+
+msgid "manager.setup.useTextTitle"
+msgstr "ข้อความหัวเรื่อง"
+
+msgid "manager.setup.publicationFormat.code"
+msgstr "รูปแบบ"
+
+msgid "manager.setup.currentRoles"
+msgstr "บทบาทปัจจุบัน"
+
+msgid "manager.setup.files"
+msgstr "ไฟล์"
+
+msgid "grid.genres.title.short"
+msgstr "องค์ประกอบ"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "จำนวนครั้งที่ดูไฟล์ทั้งหมดตามวันที่"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "ชื่อประเภทการชำระเงิน"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "จำนวนเงินที่ต้องชำระ"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "สกุลเงินของจำนวนเงินที่ต้องชำระ เช่น USD"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.displayName"
+msgstr "DOIs"
+
+msgid "doi.manager.settings.explainDois"
+msgstr ""
+"โปรดเลือกวัตถุที่เผยแพร่ที่จะมีการกำหนด Digital Object Identifiers (DOI):"
+
+msgid "doi.manager.settings.enableSubmissionFileDoi"
+msgstr "ไฟล์"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "กำหนด DOI ใหม่"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "คุณแน่ใจหรือว่าต้องการลบ DOI ที่มีอยู่ทั้งหมด?"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI ต้องเริ่มต้นด้วย {$prefix}"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "กำหนด"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "ไม่สามารถกำหนด DOI ได้เนื่องจากไม่มีส่วนต่อท้ายแบบกำหนดเอง"
+
+msgid "doi.editor.patternNotResolved"
+msgstr "ไม่สามารถกำหนด DOI ได้เนื่องจากมีรูปแบบที่ยังไม่ได้รับการแก้ไข"
+
+msgid "doi.editor.canBeAssigned"
+msgstr ""
+"สิ่งที่คุณเห็นนี้เป็นการแสดงตัวอย่างของ DOI "
+"เลือกช่องทำเครื่องหมายแล้วบันทึกฟอร์มเพื่อกำหนด DOI"
+
+msgid "doi.editor.assigned"
+msgstr "DOI ถูกกำหนดให้กับ {$pubObjectType} นี้แล้ว"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr ""
+"ส่วนต่อท้าย DOI ที่ให้ไว้ถูกใช้กับรายการที่เผยแพร่อื่นแล้ว กรุณาใส่ส่วนต่อท้"
+"าย DOI ที่ไม่ซ้ำกันสำหรับแต่ละรายการ"
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "ล้างข้อมูล"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "คุณแน่ใจหรือว่าต้องการลบ DOI ที่มีอยู่?"
+
+msgid "doi.editor.assignDoi"
+msgstr "กำหนด DOI {$pubId} ให้กับ {$pubObjectType} นี้"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "ไม่สามารถกำหนด DOI ได้เนื่องจากไม่มีส่วนต่อท้ายแบบกำหนดเอง"
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "ไม่สามารถกำหนด DOI {$pubId} ได้เนื่องจากมีรูปแบบที่ยังไม่ได้รับการแก้ไข"
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI ต้องเริ่มต้นด้วย {$doiPrefix}"
+
+msgid "doi.editor.preview.publication"
+msgstr "DOI สำหรับการเผยแพร่นี้จะเป็น {$doi}"
+
+msgid "doi.editor.preview.publication.none"
+msgstr "DOI ยังไม่ได้รับการกำหนดให้กับการเผยแพร่นี้"
+
+msgid "doi.editor.preview.objects"
+msgstr "รายการ"
+
+msgid "mailable.layoutComplete.name"
+msgstr "กัลเลย์เสร็จสมบูรณ์"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "สร้างเวอร์ชันใหม่"

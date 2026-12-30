@@ -1,0 +1,168 @@
+// Components that only a press has, and how its buttons and fields differ.
+@button: {
+	padding: 0 (@triple / 2);
+	border: 1px solid #aaa;
+	text-shadow: 0px 1px #fff;
+};
+@button-hover: {
+	background: @primary;
+	color: #fff;
+	box-shadow: inset 0 -1em 1em rgba(0, 0, 0, 0.1);
+	border-color: @primary;
+	text-shadow: none;
+};
+@field-border:           1px solid #aaa;
+
+// Links to a file
+.cmp_download_link {
+	&:extend(.cmp_button all);
+}
+
+.page_login .buttons button,
+.page_lost_password .buttons button {
+
+	&:hover,
+	&:focus {
+		&:extend(.cmp_button:hover);
+	}
+}
+
+.has_site_logo .pkp_head_wrapper {
+	padding-left: @base;
+
+	@media(min-width: @screen-tablet) {
+		padding-left: 0;
+	}
+}
+
+// Only here a heading in the sidebar keeps the space that browsers put above it. "Browse" was no heading.
+.pkp_block:not(.block_browse) .title {
+	margin-top: revert;
+}
+
+.obj_announcement_full h1,
+.obj_announcement_summary h2,
+.obj_announcement_summary h3,
+.obj_announcement_summary h4 {
+	font-family: @font-heading;
+}
+
+// List of monographs
+.cmp_monographs_list {
+	position: relative;
+	margin: (@triple * 2) -@base;
+	border-top: @bg-border;
+
+	> .title {
+		padding: 0 @base;
+		position: absolute;
+		top: -15px;
+		left: @base;
+		margin: 0;
+		padding: 0 @base;
+		background: @bg;
+		font-size: @font-bump;
+		font-weight: @normal;
+		line-height: @triple;
+		color: @text-light;
+	}
+
+	.obj_monograph_summary {
+		padding: @triple @base;
+		border-bottom: @bg-border;
+	}
+
+	.row:last-child .obj_monograph_summary:last-child,
+	> .obj_monograph_summary:last-child { // if last is a featured monograph
+		border-bottom: none;
+	}
+
+	@media(min-width: @screen-phone) {
+		margin-left: -@double;
+		margin-right: -@double;
+
+		.obj_monograph_summary {
+			padding-left: @double;
+			padding-right: @double;
+		}
+	}
+
+	@media(min-width: @screen-tablet) {
+
+		> .title {
+			left: @double;
+		}
+
+		.obj_monograph_summary {
+			padding: @triple;
+		}
+	}
+
+	@media(min-width: @screen-desktop) {
+		margin-left: -@triple;
+		margin-right: -@triple;
+
+		.obj_monograph_summary {
+			padding: @triple;
+		}
+	}
+
+	@media(min-width: @screen-lg-desktop) {
+		border-top: @bg-border;
+
+		.row {
+			.pkp_helpers_clear();
+			border-bottom: @bg-border;
+		}
+
+		.obj_monograph_summary {
+			position: relative;
+			float: left;
+			width: 50%;
+			border-bottom: none;
+
+			&:first-child {
+				padding-right: @triple;
+				border-top: none;
+				border-right: @bg-border;
+			}
+		}
+
+		.obj_monograph_summary + .obj_monograph_summary {
+			padding-left: @triple;
+			margin-left: -1px; // ensure right/left borders overlap
+			border-left: @bg-border;
+		}
+
+		.obj_monograph_summary.is_featured {
+			float: none;
+			width: 100%;
+			border-right: none;
+			border-left: none;
+			border-bottom: @bg-border;
+
+			&:last-child {
+				border-bottom: none;
+			}
+		}
+	}
+}
+
+// What a reader has to pay
+.page_payment .data {
+	width: 100%;
+
+	.label {
+		width: 20%;
+		font-weight: @normal;
+		text-align: left;
+	}
+
+	.value {
+		font-weight: @bold;
+	}
+}
+
+body[dir="rtl"] .page_payment .data .label {
+	text-align: right;
+}

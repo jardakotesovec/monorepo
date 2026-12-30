@@ -1,0 +1,19 @@
+@import (reference) "../components.less";
+
+.PkpButton {
+	&:extend(.cmp_button_wire all);
+	cursor: pointer;
+	&:disabled {
+		cursor: not-allowed;
+		background-color: @bg-shade;
+		color: @text-light;
+		border-color: #aaa;
+	}
+}
+
+// A link that looks like the buttons beside it, which have the font of the browser.
+a.PkpButton {
+	font-family: sans-serif;
+	text-align: center;
+	outline-offset: 0;
+}

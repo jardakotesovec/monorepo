@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: be\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Назва ўказваецца абавязкова."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Шлях ўказваецца абавязкова."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"Шлях можа ўтрымліваць толькі літары і лічбы англійскага алфавіта, "
+"падкрэсліванні і дэфісы; шлях павінен пачынацца і заканчвацца літарай або "
+"лічбай."

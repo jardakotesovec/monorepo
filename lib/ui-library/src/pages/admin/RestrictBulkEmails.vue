@@ -1,6 +1,6 @@
 <template>
 	<SettingsForm
-		v-if="session.journal.features.bulkEmails"
+		v-if="session.context.features.bulkEmails"
 		id="restrictBulkEmails"
 		group="emails"
 		:add-fields="addFields"
@@ -27,7 +27,7 @@ import {useSessionStore} from '@/stores/sessionStore';
 import {escapeHtml} from '@/utils/html';
 import SettingsForm from '../settings/SettingsForm.vue';
 
-/** The roles to which the managers of the journal cannot write all at once. */
+/** The roles to which the managers of the context cannot write all at once. */
 const {t, localize} = useLocalize();
 const session = useSessionStore();
 const siteSettingsUrl = `${pkp.site.baseUrl}/index/admin/settings#setup/bulkEmails`;

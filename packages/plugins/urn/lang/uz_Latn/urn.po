@@ -1,0 +1,76 @@
+msgid ""
+msgstr ""
+"Language: uz_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Iltimos, URNlar tayinlanishi kerak bo'lgan ob'ektlarni tanlang."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Iltimos, yagona resurs nomlari (URN) tayinlanadigan nashr ob'ektlarini "
+"tanlang:"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "URN prefiksi"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"URN prefiksi-bu URNning hech qachon o'zgarmaydigan qismi (masalan, \"urn: "
+"nbn: de: 0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "URN qo'shimchasi"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Standart naqshlardan foydalaning."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Har bir e'lon qilingan element uchun individual URN qo'shimchasini kiriting. "
+"Har bir elementning metadata sahifasida qo'shimcha URN kiritish maydonini "
+"topasiz."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Tekshirish raqami"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Chek raqami avtomatik ravishda hisoblab chiqiladi va oxirida URNning oxirgi "
+"raqami sifatida qo'shiladi."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "Ruxsat beruvchi URL"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(masalan, http://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "URN -larni qayta tayinlash"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Agar siz URN konfiguratsiyasini o'zgartirsangiz, allaqachon tayinlangan "
+"URNlar ta'sir qilmaydi. URN konfiguratsiyasi saqlanganidan so'ng, ushbu "
+"tugma yordamida barcha mavjud URN -lar o'chiriladi, shunda yangi sozlamalar "
+"mavjud ob'ektlar bilan kuchga kiradi."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Haqiqatan ham barcha mavjud URN -larni o'chirmoqchimisiz?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "URN tayinlanmaydi, chunki maxsus qo'shimchasi yo'q."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Tekshirish raqamini qo'shing"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "URN {$urnPrefix} bilan boshlanishi kerak."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "URN prefiksi namunasi \"urn:\" & lt; NID & gt; \":\" & lt; NSS & gt; shaklida bo'lishi kerak."

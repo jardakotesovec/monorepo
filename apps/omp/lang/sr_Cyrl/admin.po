@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: sr_Cyrl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Наслов је обавезан."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Путања је обавезна."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"Путања може да садржи само алфанумеричке карактере, подвлаке и цртице и мора "
+"почињати и завршавати са алфанумеричким карактером"

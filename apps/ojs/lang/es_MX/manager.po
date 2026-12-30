@@ -1,0 +1,49 @@
+msgid ""
+msgstr ""
+"Language: es_MX\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.people.allUsers"
+msgstr "Todos los usuarios/as registrados"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr ""
+"Seleccione un usuario (o varios) para fusionarlos con otra cuenta de usuario "
+"(p. ej., cuando alguien tiene dos cuentas de usuario distintas). La(s) "
+"cuenta(s) seleccionada(s) en primer lugar se eliminarán y todos los envíos, "
+"asignaciones, etc. se atribuirán a la segunda cuenta."
+
+msgid "manager.sections.editors"
+msgstr "Editores/as de sección"
+
+msgid "manager.sections.policy"
+msgstr "Política de sección"
+
+msgid "manager.setup"
+msgstr "Configuración de la revista"
+
+msgid "manager.setup.editorDecision"
+msgstr "Decisión del editor/a"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Para autores/as"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Para bibliotecarios/as"
+
+msgid "manager.setup.contextTitle"
+msgstr "Título de la revista"
+
+msgid "manager.individualSubscriptions"
+msgstr "Suscripciones individuales"
+
+msgid "manager.institutionalSubscriptions"
+msgstr "Suscripciones institucionales"
+
+msgid "manager.subscriptionTypes"
+msgstr "Tipos de suscripción"
+
+msgid "plugins.importexport.common.export.articles"
+msgstr "Artículos"

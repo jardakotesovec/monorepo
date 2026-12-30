@@ -1,0 +1,426 @@
+msgid ""
+msgstr ""
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "Խնդրում ենք համոզվել, որ դուք ընտրել եք վերանայման վավեր ձև:"
+
+msgid "manager.series.open"
+msgstr "Բացեք հայտերը"
+
+msgid "manager.series.readingTools"
+msgstr "Ընթերցանության գործիքներ"
+
+msgid "manager.series.submissionReview"
+msgstr "Չի ենթարկվի գործընկերային գրախոսության"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "Չեն պահանջում համառոտագրություններ"
+
+msgid "manager.users.currentRoles"
+msgstr "Ընթացիկ դերեր"
+
+msgid "manager.people.allUsers"
+msgstr "Բոլոր գրանցված օգտվողները"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Գրանցեք գոյություն ունեցող օգտվողին"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"Ընտրել օգտատեր, որին կփոխանցվեն նախորդ օգտատիրոջ իրավունքները, "
+"առաջադրանքները և այլն։"
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"Անջատե՞լ այս օգտվողին: Սա թույլ չի տա օգտվողին մուտք գործել համակարգ:\n"
+"\n"
+"Դուք կարող եք կամայականորեն օգտվողին բացատրել իր հաշիվն անջատելու պատճառը:"
+
+msgid "manager.system.archiving"
+msgstr "Արխիվացում"
+
+msgid "manager.system.readingTools"
+msgstr "Ընթերցանության գործիքներ"
+
+msgid "manager.system.payments"
+msgstr "Վճարումներ"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Բովանդակություն"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Ավելացնել ստուգաթերթի կետ"
+
+msgid "manager.setup.addItem"
+msgstr "Ավելացնել տարր"
+
+msgid "manager.setup.addNavItem"
+msgstr "Ավելացրեք տարր"
+
+msgid "manager.setup.addSponsor"
+msgstr "Ավելացնել հովանավոր կազմակերպություն"
+
+msgid "manager.setup.announcements"
+msgstr "Հայտարարություններ"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "Գրական խմբագրման հրահանգներ"
+
+msgid "manager.setup.details"
+msgstr "Մանրամասներ"
+
+msgid "manager.setup.discipline"
+msgstr "Ակադեմիական գիտաճյուղ և ենթաճյուղեր"
+
+msgid "manager.setup.disciplineExamples"
+msgstr ""
+"(Օրինակ՝ պատմություն, կրթություն, սոցիոլոգիա, հոգեբանություն, "
+"մշակութաբանություն, իրավունք)"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "Գրական խմբագրման փուլին հասնելուն պես"
+
+msgid "manager.setup.editorDecision"
+msgstr "Խմբագրի որոշումը"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Վերադարձի հասցե"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr ""
+"Ցանկացած չառաքվող նամակներ կհանգեցնեն այս հասցեի համար սխալի հաղորդագրության:"
+
+msgid "manager.setup.emails"
+msgstr "Էլ․ փոստի նույնականացում"
+
+msgid "manager.setup.emailSignature"
+msgstr "Ստորագրություն"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Միացնել հայտարարությունները"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Արտածել տնային էջում"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"Քանի՞ հայտարարություն պետք է ցուցադրվի գլխավոր էջում: Թողեք սա դատարկ՝ "
+"չցուցադրելու ոչ մեկը:"
+
+msgid "manager.setup.focusScope"
+msgstr "Ուղղվածություն և շրջանակ"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Հեղինակներին՝ իրենց աշխատանքը ինդեքսավորելու համար"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Հիմնական կոնտակտային էլ.փոստը պարտադիր է:"
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Հիմնական կոնտակտային անունը պարտադիր է:"
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Պահանջվում է գրախոսների թիվը յուրաքանչյուր ներկայացման համար:"
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Պահանջվում է աջակցության էլ․ փոստի հասցե."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Աջակցության անունը պարտադիր է:"
+
+msgid "manager.setup.generalInformation"
+msgstr "Ընդհանուր տեղեկություն"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Քայլ 1. Ստանալով մանրամասները"
+
+msgid "manager.setup.guidelines"
+msgstr "Ուղեցույցներ"
+
+msgid "manager.setup.information"
+msgstr "Տեղեկատվություն"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Հեղինակների համար"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Գրադարանավարների համար"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Ընթերցողների համար"
+
+msgid "manager.setup.institution"
+msgstr "Հաստատություն"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Նյութեր ըստ մեկ էջի"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"Սահմանափակեք տարրերի քանակը (օրինակ՝ ներկայացումներ, օգտատերեր կամ "
+"խմբագրական առաջադրանքներ) ցուցակում ցուցադրելու համար՝ նախքան հաջորդ տարրերը "
+"մեկ այլ էջում ցուցադրելը:"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "Դասավորության հրահանգներ"
+
+msgid "manager.setup.lists"
+msgstr "Ցուցակներ"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"Մուտք և անվտանգություն, ժամանակացույց, հայտարարություններ, գրական խմբագրում, "
+"դասավորություն և սրբագրում:"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Հիմնական խմբագրական քայլերի կառավարում"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Կառավարման և հրատարակման կարգավորումներ"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Պատկերի նիշքը չի վերբեռնվել:"
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Ոճային թերթիկ չի վերբեռնվել:"
+
+msgid "manager.setup.note"
+msgstr "Նշում"
+
+msgid "manager.setup.numPageLinks"
+msgstr "Էջի հղումներ"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Սահմանափակեք ցանկի հաջորդ էջերին ցուցադրվող հղումների քանակը:"
+
+msgid "manager.setup.onlineIssn"
+msgstr "Առցանց ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Քաղաքականություն"
+
+msgid "manager.setup.policies.description"
+msgstr ""
+"Ուղղվածություն, գործընկերային գրախոսում, բաժիններ, գաղտնիություն, "
+"անվտանգություն և լրացուցիչ տարրեր:"
+
+msgid "manager.setup.printIssn"
+msgstr "Տպագիր ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Սրբագրման հրահանգներ"
+
+msgid "manager.setup.publisher"
+msgstr "Հրատարակիչ"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Հղման կապակցում"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr ""
+"Բաց հասանելիության բովանդակությունը դիտելու համար օգտատերերը պետք է գրանցված "
+"լինեն և մուտք գործեն:"
+
+msgid "manager.setup.reviewOptions"
+msgstr "Գրախոսման ընտրանքներ"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Ավտոմատացված էլ․ փոստի հիշեցումներ"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"Խմբագիրները յուրաքանչյուր գրախոսությունից հետո կգնահատեն գրախոսներին որակի "
+"հինգ բալանոց սանդղակով:"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Սահմանափակել նիշքի մուտքը"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "Գրախոսների հասանելիություն"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Մեկ սեղմումով գրախոսների հասանելիություն"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Գրախոսողներին ուղարկված էլ․ փոստի հրավերի մեջ ներառեք անվտանգ հղում:"
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "Գրախոսների գնահատականներ"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "Գրախոսի հիշեցումներ"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "Գրախոսման քաղաքականություն"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Որոնման ինդեքսավորում"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"Օգնեք Google-ի նման որոնման համակարգերին հայտնաբերել և ցուցադրել ձեր կայքը: "
+"Ձեզ խորհուրդ է տրվում ներկայացնել ձեր <a href=\"{$sitemapUrl}\" target="
+"\"_blank\">կայքի քարտեզը</a>:"
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Բաժիններ և բաժինների խմբագիրներ"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr ""
+"Միշտ ցույց տվեք շարվածքի հղումները և տեղեկացրեք սահմանափակ մուտքի մասին:"
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Կայքի հասանելիություն"
+
+msgid "manager.setup.subjectExamples"
+msgstr ""
+"(Օրինակ, ֆոտոսինթեզ; Սև խոռոչեր; Չորս գույնի քարտեզի խնդիր; Բայեսյան "
+"տեսություն)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Բանալի բառեր"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr ""
+"Տրամադրեք բանալի բառերի կամ թեմաների օրինակներ՝ որպես ուղեցույց հեղինակների "
+"համար"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Ներկայացման ուղեցույցներ"
+
+msgid "manager.setup.submissions.description"
+msgstr ""
+"Հեղինակների համար ուղեցույցներ, հեղինակային իրավունք և ինդեքսավորում "
+"(ներառյալ գրանցումը):"
+
+msgid "manager.setup.typeExamples"
+msgstr ""
+"(Օրինակ՝ Պատմական Հետազոտություն; Քվազի-Փորձարարական; Գրական վերլուծություն; "
+"Հարցում/Հարցազրույց)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Տեսակ (մեթոդ/մոտեցում)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr ""
+"Այս ոլորտի համար տրամադրել համապատասխան հետազոտության տեսակների, մեթոդների և "
+"մոտեցումների օրինակներ"
+
+msgid "manager.setup.userRegistration"
+msgstr "Օգտվողի գրանցում"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Վերնագրի տեքստ"
+
+msgid "manager.setup.publicationFormat.code"
+msgstr "Ձևաչափ"
+
+msgid "manager.setup.currentRoles"
+msgstr "Ընթացիկ դերեր"
+
+msgid "manager.setup.files"
+msgstr "Նիշքեր"
+
+msgid "grid.genres.title.short"
+msgstr "Բաղադրիչներ"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Նիշքի ընդհանուր դիտումները ըստ ամսաթվի"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Վճարման տեսակի անվանումը"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Վճարման գումարը"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Վճարման գումարի արժույթը, օրինակ՝ ԱՄՆ դոլարը"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.displayName"
+msgstr "DOI-ներ"
+
+msgid "doi.manager.settings.explainDois"
+msgstr ""
+"Խնդրում ենք ընտրել հրատարակչական օբյեկտները, որոնց հատկացվելու են թվային "
+"օբյեկտների նույնացուցիչներ (DOI)."
+
+msgid "doi.manager.settings.enableSubmissionFileDoi"
+msgstr "Նիշքեր"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Վերանշանակել DOI-ները"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Վստա՞հ եք, որ ցանկանում եք ջնջել բոլոր առկա DOI-ները:"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI-ն պետք է սկսվի {$prefix} -ով:"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Նշանակել"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr ""
+"DOI-ն չի կարող նշանակվել, քանի որ անհատականացված վերջածանցը բացակայում է:"
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI-ն չի կարող նշանակվել, քանի որ այն պարունակում է չլուծված կաղապար:"
+
+msgid "doi.editor.canBeAssigned"
+msgstr ""
+"Այն, ինչ տեսնում եք, DOI-ի նախադիտումն է: Ընտրեք վանդակը և պահեք ձևը՝ DOI "
+"նշանակելու համար:"
+
+msgid "doi.editor.assigned"
+msgstr "DOI-ն նշանակված է սրան {$pubObjectType}:"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr ""
+"Տրված DOI վերջածանցն արդեն օգտագործվում է մեկ այլ հրապարակված նյութի համար: "
+"Խնդրում ենք մուտքագրել եզակի DOI վերջածանց յուրաքանչյուր տարրի համար:"
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Մաքրել"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Վստա՞հ եք, որ ցանկանում եք ջնջել առկա DOI-ն:"
+
+msgid "doi.editor.assignDoi"
+msgstr "Նշեք {$pubId} DOI-ն սրան {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr ""
+"DOI-ն չի կարող նշանակվել, քանի որ անհատականացված վերջածանցը բացակայում է:"
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr ""
+"{$pubId} DOI-ն չի կարող նշանակվել, քանի որ այն պարունակում է չլուծված "
+"կաղապար:"
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI-ն պետք է սկսվի {$doiPrefix} -ով:"
+
+msgid "doi.editor.preview.publication"
+msgstr "Այս հրապարակման DOI-ն կլինի {$doi}:"
+
+msgid "doi.editor.preview.publication.none"
+msgstr "DOI չի նշանակվել այս հրապարակմանը:"
+
+msgid "doi.editor.preview.objects"
+msgstr "Տարր"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Շարվածքները ամբողջական են"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Ստեղծվել է նոր տարբերակը"

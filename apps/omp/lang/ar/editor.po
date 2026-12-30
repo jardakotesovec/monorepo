@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "editor.submissionArchive"
+msgstr "أرشيف طلبات النشر"
+
+msgid "editor.monograph.copyediting.personalMessageToUser"
+msgstr "رسالة إلى المستخدم"
+
+msgid "editor.submissions.assignedTo"
+msgstr "مُعين إلى المحرر"

@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: be\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "navigation.infoForAuthors"
+msgstr "Для аўтараў"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Для бібліятэк"
+
+msgid "section.policy"
+msgstr "Правілы раздзела"
+
+msgid "article.journalSection"
+msgstr "Раздзел часопіса"
+
+msgid "article.suppFile"
+msgstr "Дадатковы файл"
+
+msgid "article.details"
+msgstr "Дэталі"
+
+msgid "submission.editorDecision"
+msgstr "Рашэнне рэдакцыі"
+
+msgid "submissions.editorDecision"
+msgstr "Рашэнне рэдакцыі"
+
+msgid "user.role.subscriptionManagers"
+msgstr "Менеджары па падпісцы"
+
+msgid "search.results.orderBy.article"
+msgstr "Загаловак артыкула"
+
+msgid "search.results.orderBy.journal"
+msgstr "Назва часопіса"
+
+msgid "layoutEditor.galley.uploadSuppFile"
+msgstr "Загрузіць дадатковы файл"
+
+msgid "submission.layout.referenceLinking"
+msgstr "Устаўка гіперспасылак на крыніцы"
+
+msgid "submission.proofread.corrections"
+msgstr "Выпраўленні пры карэктуры"
+
+msgid "submission.proofread.instructions"
+msgstr "Інструкцыя па карэктуры"
+
+msgid "user.register.privacyStatement"
+msgstr "Заява аб канфідэнцыяльнасці"
+
+msgid "search.allJournals"
+msgstr "Усе часопісы"
+
+msgid "about.aboutContext"
+msgstr "Пра часопіс"
+
+msgid "about.history"
+msgstr "Гісторыя часопіса"
+
+msgid "about.privacyStatement"
+msgstr "Заява аб канфідэнцыяльнасці"
+
+msgid "about.authorFees"
+msgstr "Плацяжы аўтара"
+
+msgid "payment.authorFees"
+msgstr "Плацяжы аўтара"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Чакае адабрэння"

@@ -14,7 +14,7 @@ Editorial decisions, participants, tasks and discussions, the lists of editors. 
 | 5 | An editor who can only recommend is not part of the discussion about the recommendation (U34 A4) | They are | Others may ask what they meant | choice, please review | `SendDecisionLetters` |
 | 6 | An editor who can only recommend can send a submission to review | The same, nothing else in the first stage | Kept | choice | `DecisionOptions::allowed()` |
 | 9 | The request for revisions stays among the notifications | The next decision ends it | It is not true any more | fix | `RecordDecision::notifyAuthors()` |
-| 10 | The request for the fee goes to the authors, the payment belongs to the first one. "Waive" asks them all the same (U34 OJS1) | Every author can pay it. Asking again replaces the earlier request. `requestFee: false` records the fee as waived, so that the article can be published | | fix | `RecordDecision`, `RequestPublicationFee`, `OpenPaymentPolicy::pay()` |
+| 10 | The request for the fee goes to the authors, the payment belongs to the first one. "Waive" asks them all the same (U34 OJS1) | Every author can pay it. Asking again replaces the earlier request. `requestFee: false` records the fee as waived, so that the article can be published | | fix | `SettlePublicationFee`, `RequestPublicationFee`, `OpenPaymentPolicy::pay()` |
 | 13 | The copy of a letter for the other contributors calls all assigned authors "the submitting author" (U34 A14) | It names the first of those who got the letter, who usually has submitted | The placeholder of the template means one person | fix | `OtherAuthorsInformed` |
 | 75 | A submission that goes back from Copyediting without ever having been in review: the button says "Move to Submission", the text of the email speaks of the review (U32 A1) | It has an email of its own, `EDITOR_DECISION_BACK_TO_SUBMISSION`, which journals can change | | fix, please review | `BackToSubmission`, `BackFromCopyediting` |
 | 14 | After a decision about which nobody could be told, the closing text still says that the author was notified (U34 A2) | It says that nobody was | | fix | `DecisionStepsResource` |
@@ -54,7 +54,6 @@ Editorial decisions, participants, tasks and discussions, the lists of editors. 
 |---|---|---|---|---|---|
 | 60 | A review is overdue already on the day it is due | From the next day on, in lists, workflow and reminders | The reviewer has that day | fix | `ReviewAssignment::overdue()` |
 | 61 | The list of submitted reviews has also those that were declined or cancelled later | Without them | | fix | `EditorialSubmissions` |
-| 62 | "Assigned to me" counts also what one wrote or reviews, in some places | Only what one is assigned to in an editorial role that one still has | | fix | `EditorialSubmissions::assignedTo()` |
 | 64 | The words of a search are looked for in all states and stages in a list of its own | The same without `view`; with `view` in that list | | choice | `EditorialSubmissionController` |
 | 65 | Newest submission first | The same, by number | Drafts have no date | choice | `ListEditorialSubmissionsRequest` |
 | 67 | The interface works out what to do next, from numbers of states | The server says it, for the reader: `notices` | Other clients need it too | choice | `EditorialNotices` |

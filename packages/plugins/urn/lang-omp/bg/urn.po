@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Този плъгин позволява присвояването на унифицирани имена на ресурси (URN) към монографии, глави, формати на публикации и файлове в OMP."
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Монографии"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Раздели"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Публикационни формати"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Файлове"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Използвайте шаблона, въведен по-долу, за да генерирате УИР суфикси. Използвайте %p за инициали на пресата, %m за идентификатор на монографията, %c за идентификатор на глава/раздел, %f за идентификатор на формата на публикацията, %s за идентификатор на файл и %x за „Персонализиран идентификатор”."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "за монографии"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.chapters"
+msgstr "за глави / раздели"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "за публикационни формати"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.files"
+msgstr "за файлове"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Моля, въведете модела на суфикс на УИР за монографии."
+
+msgid "plugins.pubIds.urn.manager.settings.urnChapterSuffixPatternRequired"
+msgstr "Моля, въведете модела на УИР суфикса за глави/раздели."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Моля, въведете модела на суфикс на УИР за формати на публикация."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSubmissionFileSuffixPatternRequired"
+msgstr "Моля, въведете модела на суфикс на УИР за файлове."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%p.%m за монографии<br />%p.%m.c%c за глави или раздели<br />%p.%m.%f за формати на публикации<br />%p.%m.%s за файлове."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Не можете да генерирате УИР, тъй като в една или повече части от модела на УИР липсват данни. Може да се наложи да добавите публикацията към конкретно издание, да зададете идентификатор на издател или да въведете номера на страници."

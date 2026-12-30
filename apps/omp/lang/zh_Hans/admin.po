@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "标题为必填项。"
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "路径是必填项。"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"这个路径只能含有英文字母、数字符号、下划线（_）和连字号（-），而且必须以英文"
+"字母或数字符号做为开头和结尾。"

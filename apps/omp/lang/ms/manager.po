@@ -1,0 +1,445 @@
+msgid ""
+msgstr ""
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "Pastikan anda telah memilih borang ulasan yang sah."
+
+msgid "manager.series.open"
+msgstr "Buka Penyerahan"
+
+msgid "manager.series.readingTools"
+msgstr "Alat Membaca"
+
+msgid "manager.series.submissionReview"
+msgstr "Tidak akan diulas oleh rakan sejawat"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "Tidak memerlukan abstrak"
+
+msgid "manager.users.currentRoles"
+msgstr "Peranan Semasa"
+
+msgid "manager.people.allUsers"
+msgstr "Semua Pengguna Yang Terdaftar"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Daftarkan Pengguna Sedia Ada"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"Pilih pengguna yang akan mempunyai hak penulisan pengguna sebelumnya, "
+"seperti penyuntingan tugasan, dll."
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"Nyahdayakan pengguna ini? Ini akan mengelakkan pengguna log masuk ke dalam "
+"sistem.\n"
+"\n"
+"Anda mempunyai pilihan untuk memberi alasan kepada pengguna untuk "
+"menyahdayakan akaun mereka."
+
+msgid "manager.system.archiving"
+msgstr "Pengarkiban"
+
+msgid "manager.system.reviewForms"
+msgstr "Borang Ulasan"
+
+msgid "manager.system.readingTools"
+msgstr "Alat Membaca"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Kandungan"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Tambah Mengenai Item"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Tambah Item Senarai Semak"
+
+msgid "manager.setup.addItem"
+msgstr "Tambah Item"
+
+msgid "manager.setup.addNavItem"
+msgstr "Tambah Item"
+
+msgid "manager.setup.addSponsor"
+msgstr "Tambah Organisasi Penaja"
+
+msgid "manager.setup.announcements"
+msgstr "Pengumuman"
+
+msgid "manager.setup.copyediting"
+msgstr "Copyeditor"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "Arahan Copyedit"
+
+msgid "manager.setup.coverage"
+msgstr "Liputan"
+
+msgid "manager.setup.details"
+msgstr "Perincian"
+
+msgid "manager.setup.discipline"
+msgstr "Disiplin Akademik dan Sub-Disiplin"
+
+msgid "manager.setup.disciplineExamples"
+msgstr ""
+"(Cth, Sejarah; Pendidikan; Sosiologi; Psikologi; Pengajian Budaya; Undang-"
+"undang)"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "Apabila sampai ke peringkat copyediting"
+
+msgid "manager.setup.editorDecision"
+msgstr "Keputusan Editor"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Alamat e-mel untuk mesej yang tidak dihantar"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr ""
+"Sebarang e-mel yang tidak dihantar akan menghasilkan mesej ralat ke alamat "
+"ini."
+
+msgid "manager.setup.emails"
+msgstr "Pengenalpastian E-mel"
+
+msgid "manager.setup.emailSignature"
+msgstr "Tandatangan"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Dayakan pengumuman"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Paparan di Laman Utama"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"Berapa banyak pengumuman untuk dipaparkan di laman utama. Biarkan kosong ini "
+"untuk memaparkan tiada."
+
+msgid "manager.setup.focusScope"
+msgstr "Fokus dan Skop"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Bagi Pengarang Mengindeks Hasil Kerja mereka"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "E-mel hubungan utama diperlukan."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Nama kenalan utama diperlukan."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Jumlah pengulas setiap penyerahan diperlukan."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "E-mel sokongan diperlukan."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Nama sokongan diperlukan."
+
+msgid "manager.setup.generalInformation"
+msgstr "Maklumat Am"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Langkah 1. Melengkapkan Perincian"
+
+msgid "manager.setup.guidelines"
+msgstr "Garis Panduan"
+
+msgid "manager.setup.information"
+msgstr "Maklumat"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Untuk Pengarang"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Untuk Pustakawan"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Untuk Pembaca"
+
+msgid "manager.setup.institution"
+msgstr "Institusi"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Item setiap halaman"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"Hadkan jumlah item (misalnya, penyerahan, pengguna, atau tugas penyuntingan) "
+"untuk ditunjukkan dalam senarai sebelum menunjukkan item berikutnya di "
+"halaman lain."
+
+msgid "manager.setup.layoutAndGalleys"
+msgstr "Editor Susun Atur"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "Arahan Susun atur"
+
+msgid "manager.setup.layoutTemplates.title"
+msgstr "Tajuk"
+
+msgid "manager.setup.lists"
+msgstr "Senarai"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"Akses dan keselamatan, penjadualan, pengumuman, copyediting, susun atur, dan "
+"proofreading."
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Pengurusan Langkah-langkah Editorial Asas"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Penetapan Pengurusan dan Penerbitan"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Tidak ada fail gambar yang dimuat naik."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Tidak ada lembaran gaya yang dimuat naik."
+
+msgid "manager.setup.note"
+msgstr "Catatan"
+
+msgid "manager.setup.numPageLinks"
+msgstr "Pautan halaman"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr ""
+"Hadkan jumlah pautan untuk dipaparkan ke halaman berikutnya dalam senarai."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN dalam talian"
+
+msgid "manager.setup.policies"
+msgstr "Polisi"
+
+msgid "manager.setup.policies.description"
+msgstr ""
+"Fokus, ulasan sejawat, bahagian, privasi, keselamatan, dan tambahan mengenai "
+"item."
+
+msgid "manager.setup.printIssn"
+msgstr "Cetak ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Arahan Pembuktian"
+
+msgid "manager.setup.proofreading"
+msgstr "Proofreader"
+
+msgid "manager.setup.publisher"
+msgstr "Penerbit"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Pautan Rujukan"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr ""
+"Pengguna mesti didaftarkan dan log masuk untuk melihat kandungan akses "
+"terbuka."
+
+msgid "manager.setup.reviewOptions"
+msgstr "Pilihan Ulasan"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Peringatan E-mel Automatik"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"Editor akan menilai pengulas pada skala kualiti lima mata selepas setiap "
+"ulasan."
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Hadkan Akses Fail"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "Akses Pengulas"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Akses Pengulas satu klik"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Sertakan pautan selamat dalam jemputan e-mel kepada pengulas."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "Penilaian Pengulas"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "Peringatan Pengulas"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "Polisi Ulasan"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Carian Pengindeksan"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"Bantu enjin carian seperti Google menemui dan memaparkan laman web anda. "
+"Anda digalakkan untuk menghantar <a href=\"{$sitemapUrl}\" target=\"_blank"
+"\">sitemap</a> anda."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Bahagian dan Editor Bahagian"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Sentiasa tunjukkan pautan galley dan tunjukkan akses terhad."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Akses Laman"
+
+msgid "manager.setup.subjectExamples"
+msgstr ""
+"(Cth. Fotosintesis; Lubang Hitam; Masalah Peta Empat Warna; Teori Bayesian)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Kata kunci"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Berikan contoh kata kunci atau topik sebagai panduan bagi pengarang"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Garis panduan penyerahan"
+
+msgid "manager.setup.submissions.description"
+msgstr ""
+"Garis panduan pengarang, hak cipta, dan pengindeksan (termasuk pendaftaran)."
+
+msgid "manager.setup.typeExamples"
+msgstr ""
+"(Cth, Pertanyaan Sejarah; Kuasi-Eksperimental; Analisis Sastera; Tinjauan / "
+"Temu ramah)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Jenis (Kaedah/Pendekatan)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr ""
+"Berikan contoh jenis, kaedah, dan pendekatan penyelidikan yang relevan untuk "
+"bidang ini"
+
+msgid "manager.setup.userRegistration"
+msgstr "Pendaftaran Pengguna"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Teks tajuk"
+
+msgid "manager.setup.publicationFormat.code"
+msgstr "Format"
+
+msgid "manager.setup.reviewForms"
+msgstr "Borang Ulasan"
+
+msgid "manager.setup.currentRoles"
+msgstr "Peranan Semasa"
+
+msgid "manager.setup.files"
+msgstr "Fail"
+
+msgid "grid.genres.title.short"
+msgstr "Komponen"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Jumlah paparan fail mengikut tarikh"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Nama jenis pembayaran"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Jumlah bayaran"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Mata wang amaun pembayaran, seperti USD"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.explainDois"
+msgstr ""
+"Sila pilih objek penerbitan yang akan diberikan Pengecam Objek Digital (DOI):"
+
+msgid "doi.manager.settings.enableSubmissionFileDoi"
+msgstr "Fail"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "menugaskan semula DOI"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Adakah anda pasti mahu memadamkan semua DOI sedia ada?"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI mesti bermula dengan {$prefix}."
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Tugaskan"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI tidak boleh diberikan kerana akhiran tersuai tiada."
+
+msgid "doi.editor.patternNotResolved"
+msgstr ""
+"DOI tidak boleh diberikan kerana ia mengandungi corak yang tidak dapat "
+"diselesaikan."
+
+msgid "doi.editor.canBeAssigned"
+msgstr ""
+"Apa yang anda lihat ialah pratonton DOI. Pilih kotak semak dan simpan borang "
+"untuk menetapkan DOI."
+
+msgid "doi.editor.assigned"
+msgstr "DOI diberikan kepada {$pubObjectType} ini."
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr ""
+"Akhiran DOI yang diberikan sudah digunakan untuk item lain yang diterbitkan. "
+"Sila masukkan akhiran DOI unik untuk setiap item."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Kosong"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Adakah anda pasti mahu memadamkan DOI sedia ada?"
+
+msgid "doi.editor.assignDoi"
+msgstr "Tetapkan DOI {$pubId} kepada {$pubObjectType} ini"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI tidak boleh diberikan kerana akhiran tersuai tiada."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr ""
+"DOI {$pubId} tidak boleh diberikan kerana ia mengandungi corak yang tidak "
+"dapat diselesaikan."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI mesti bermula dengan {$doiPrefix}."
+
+msgid "doi.editor.preview.publication"
+msgstr "DOI untuk penerbitan ini ialah {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "DOI belum diberikan kepada penerbitan ini."
+
+msgid "doi.editor.preview.objects"
+msgstr "Item"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Galleys Lengkap"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Versi Baharu Dibuat"

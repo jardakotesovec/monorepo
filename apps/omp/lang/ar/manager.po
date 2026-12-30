@@ -1,0 +1,405 @@
+msgid ""
+msgstr ""
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "لطفاً، تأكد من كونك قد اخترت نموذج تحكيم صحيح."
+
+msgid "manager.series.open"
+msgstr "إفتح طلبات التقديم"
+
+msgid "manager.series.readingTools"
+msgstr "أدوات القراءة"
+
+msgid "manager.series.submissionReview"
+msgstr "لن يتم تحكيمها"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "لا تشترط وجود الملخصات"
+
+msgid "manager.settings"
+msgstr "الإعدادات"
+
+msgid "manager.users.currentRoles"
+msgstr "الأدوار الحالية"
+
+msgid "manager.people.allUsers"
+msgstr "جميع المستخدمين ذوي الأدوار"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "إمنح دوراً لمستخدم موجود"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"إختر مستخدماً لمنحه سمات المستخدم السابق من صلاحيات ومهام التحرير... إلخ."
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"أتريد تعطيل هذا المستخدم؟ هذا سيحرمه من دخول الموقع.\n"
+"\n"
+"ستقوم إختيارياً بتبرير تعطيلك لحساب مستخدم معين."
+
+msgid "manager.system.readingTools"
+msgstr "أدوات القراءة"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "المحتوى"
+
+msgid "manager.setup.addAboutItem"
+msgstr "أضف فقرة (عن)"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "أضف فقرة (قائمة خيارات)"
+
+msgid "manager.setup.addItem"
+msgstr "أضف فقرة"
+
+msgid "manager.setup.addNavItem"
+msgstr "أضف فقرة"
+
+msgid "manager.setup.addSponsor"
+msgstr "أضف منظمة راعية"
+
+msgid "manager.setup.announcements"
+msgstr "الإعلانات"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "تعليمات التدقيق"
+
+msgid "manager.setup.coverage"
+msgstr "التغطية"
+
+msgid "manager.setup.details"
+msgstr "التفاصيل"
+
+msgid "manager.setup.discipline"
+msgstr "التخصصات الأكاديمية وتفرعاتها"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(مثلاً: التأريخ، التعليم، علم الاجتماع، علم النفس، القانون)"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "قبيل الوصول إلى مرحلة التدقيق الإملائي"
+
+msgid "manager.setup.editorDecision"
+msgstr "قرار المحرر"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "عنوان الرسائل المردودة"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr ""
+"أي رسالة لا تصل إلى هدفها سيعتبرها الموقع خطأً يُبلغ عنه إلى هذا العنوان "
+"البريدي."
+
+msgid "manager.setup.emails"
+msgstr "تحديد هوية البريد الالكتروني"
+
+msgid "manager.setup.emailSignature"
+msgstr "التوقيع"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "تمكين الإعلانات"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "العرض على الصفحة الرئيسية"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"عدد الإعلانات التي تظهر على الصفحة الرئيسية. أترك الحقل فارغاً لحجب الإعلانات."
+
+msgid "manager.setup.focusScope"
+msgstr "التركيز ومجال العمل"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "للمؤلفين لغرض فهرسة أعمالهم"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "عنوان الاتصال الرئيسي مطلوب حتماً."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "اسم صاحب الاتصال الرئيسي مطلوب حتماً."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "عدد المحكمين المعتمد لكل طلب نشر مطلوب حتماً."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "العنوان البريدي لجهة الدعم الفني مطلوب حتماً."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "اسم المعني بالدعم الفني مطلوب حتماً."
+
+msgid "manager.setup.generalInformation"
+msgstr "معلومات عامة"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "الخطوة 1. الدخول في التفاصيل"
+
+msgid "manager.setup.guidelines"
+msgstr "الإرشادات"
+
+msgid "manager.setup.information"
+msgstr "المعلومات"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "للمؤلفين"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "لأمناء المكتبات"
+
+msgid "manager.setup.information.forReaders"
+msgstr "للقراء"
+
+msgid "manager.setup.institution"
+msgstr "المؤسسة"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "عدد فقرات الصفحة"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"تحديد عدد الفقرات (على سبيل المثال، طلبات النشر، المستخدمون، مهام التحرير) "
+"التي ستظهر ضمن قائمة واحدة، قبل متابعة باقي فقرات القائمة في صفحة أخرى."
+
+msgid "manager.setup.layoutInstructions"
+msgstr "تعليمات التصميم الطباعي"
+
+msgid "manager.setup.layoutTemplates.title"
+msgstr "العنوان"
+
+msgid "manager.setup.lists"
+msgstr "القوائم"
+
+msgid "manager.setup.settings"
+msgstr "الإعدادات"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"الوصول والأمان، الجدولة، الإعلانات، تدقيق التحرير، التصميم الطباعي، والقراءة "
+"التصحيحية."
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "إدارة خطوات التحرير الأساسية"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "تهيئة الإدارة والنشر"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "لم يُرفع ملف صورة إلى الموقع."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "لم يُرفع ملف أنماط إلى الموقع."
+
+msgid "manager.setup.note"
+msgstr "ملاحظة"
+
+msgid "manager.setup.numPageLinks"
+msgstr "روابط الصفحة"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr ""
+"تحديد عدد الروابط التي تظهر للصفحات القادمة من القوائم المجزأة على عدة صفحات."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN في الإنترنت"
+
+msgid "manager.setup.policies"
+msgstr "السياسات"
+
+msgid "manager.setup.policies.description"
+msgstr ""
+"التركيز، التحكيم المناظر، الأقسام، الخصوصية، الأمان، وفقرات أخرى إضافية."
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN الطباعي"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "إرشادات القراءة التصحيحية"
+
+msgid "manager.setup.publisher"
+msgstr "الناشر"
+
+msgid "manager.setup.referenceLinking"
+msgstr "ربط المراجع"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr ""
+"على المستخدمين التسجيل في الموقع والدخول فيه لمعاينة المحتوى المتاح للوصول "
+"المفتوح."
+
+msgid "manager.setup.reviewOptions"
+msgstr "خيارات التحكيم"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"سيقوم المحررون بتقييم المحكمين عبر سلم تقييم من خمس نقاط بعد كل عملية تحكيم."
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "تقييد الوصول إلى الملف"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "صلاحية وصول المحكم"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "وصول المحكم بنقرة واحدة"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "تضمين رسائل التماس التحكيم لرابط الوصول المؤمن."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "تقييم المحكم"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "تذكيرات المحكم"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "سياسة التحكيم"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "فهرسة محركات البحث"
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "الأقسام ومحرروها"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "دائماً أظهر روابط لوح الطباعة وقيّد الوصول إلى المحتوى."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "الوصول إلى الموقع"
+
+msgid "manager.setup.subjectExamples"
+msgstr ""
+"(مثل: التركيب الضوئي، الثقوب السوداء، مشكلة الخرائط رباعية الألوان، نظرية "
+"الكم)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "الكلمات المفتاحية"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "أدرج أمثلة من الكلمات المفتاحية أو موضوعاتها كدليل للمؤلفين"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "إرشادات طلب النشر"
+
+msgid "manager.setup.submissions.description"
+msgstr "إرشادات المؤلفين، الحقوق الفكرية والفهرسة (بضمنها عملية التسجيل)."
+
+msgid "manager.setup.typeExamples"
+msgstr ""
+"(مثل: الاستبيان التأريخي، البحث شبه التجريبي، التحليل الأدبي، المسح/المقابلة)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "النوع (الأسلوب/المنهج)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "أدرج أمثلة عن طرق بحث مماثلة، وأساليب ومناهج تتعلق بهذا الحقل العلمي"
+
+msgid "manager.setup.userRegistration"
+msgstr "تسجيل المستخدم"
+
+msgid "manager.setup.useTextTitle"
+msgstr "نص العنوان"
+
+msgid "manager.setup.currentRoles"
+msgstr "الأدوار الحالية"
+
+msgid "manager.setup.files"
+msgstr "الملفات"
+
+msgid "grid.genres.title.short"
+msgstr "المكونات"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "إجمالي معاينات الملف حسب التاريخ"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "اسم نوع الدفع المالي"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "المبلغ المدفوع"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "عملة المبلغ المدفوع، الدولار الأمريكي مثلاً"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.displayName"
+msgstr "معرفات المكونات الرقمية"
+
+msgid "doi.manager.settings.explainDois"
+msgstr ""
+"لطفاً، إختر مكونات النشر التي ستكون لها معرفات للمكونات الرقمية (DOI) معينة "
+"لها:"
+
+msgid "doi.manager.settings.enableSubmissionFileDoi"
+msgstr "الملفات"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "أعد تعيين DOI"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "هل أنت متأكد من رغبتك في إزالة كل ما موجود من DOI؟"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.description"
+msgstr "معرف المكون الرقمي لا بد أن يبدأ بـ {$prefix}."
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "تعيين"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "تعذر تعيين DOI لأن اللاحقة المخصصة مفقودة."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "تعذر تعيين DOI لأنها تتضمن نمطاً غير متوافق."
+
+msgid "doi.editor.canBeAssigned"
+msgstr ""
+"ما تشاهده هو معاينة أولية لـ DOI. أشر خانة التأشير واحفظ النموذج لتعيين DOI."
+
+msgid "doi.editor.assigned"
+msgstr "لقد تم تعيين DOI لهذا المكون {$pubObjectType}."
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr ""
+"لاحقة DOI المعطاة قيد الاستعمال حالياً لمكون منشور آخر. لطفاً، أدخل لاحقة DOI "
+"فريدة لكل فقرة."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "إزالة DOI"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "هل أنت متأكد من رغبتك في حذف DOI الموجود حالياً؟"
+
+msgid "doi.editor.assignDoi"
+msgstr "عيِّن DOI {$pubId} لهذا {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "تعذر تعيين DOI لأن اللاحقة المخصصة مفقودة."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "تعذر تعيين DOI {$pubId} لأنها تتضمن نمطاً غير متوافق."
+
+msgid "doi.editor.missingPrefix"
+msgstr "معرف المكون الرقمي لا بد له أن يبدأ بـ {$doiPrefix}."
+
+msgid "doi.editor.preview.publication"
+msgstr "معرف المكون الرقمي لهذا المؤلَّف سيكون {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "لم يتم تعيين معرف المكون الرقمي لهذا المنشور بعد."
+
+msgid "doi.editor.preview.objects"
+msgstr "العنصر"
+
+msgid "mailable.layoutComplete.name"
+msgstr "الألواح الطباعية مكتملة"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "إصدار جديد تم إنشاؤه"

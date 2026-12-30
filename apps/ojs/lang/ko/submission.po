@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.title"
+msgstr "논문 제목"
+
+msgid "submission.submit.privacyStatement"
+msgstr "개인정보보호정책"
+
+msgid "publication.publicationDate"
+msgstr "게재일"

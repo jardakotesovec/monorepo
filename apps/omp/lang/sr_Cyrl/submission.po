@@ -1,0 +1,80 @@
+msgid ""
+msgstr ""
+"Language: sr_Cyrl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.copyedit"
+msgstr "Коректура"
+
+msgid "submission.round"
+msgstr "Круг {$round}"
+
+msgid "submissions.queuedReview"
+msgstr "У рецензији"
+
+msgid "submission.metadata"
+msgstr "Метаподаци"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Започните предају новог рада у"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Предаја новог рада"
+
+msgid "submission.submit.upload"
+msgstr "Додавање рада"
+
+#, fuzzy
+msgid "submission.submit.privacyStatement"
+msgstr "Изјава о приватности"
+
+msgid "submission.submit.contributorRole"
+msgstr "Улога сарадника"
+
+msgid "submission.submit.submissionFile"
+msgstr "Фајл предаје"
+
+msgid "submission.submit.metadata"
+msgstr "Метаподаци"
+
+msgid "submission.submit.confirmation"
+msgstr "Потврда"
+
+msgid "submission.submit.nextSteps"
+msgstr "Следећи кораци"
+
+msgid "submission.submit.generalInformation"
+msgstr "Опште информације"
+
+msgid "submission.submit.userGroup"
+msgstr "Предај у мојој улози као..."
+
+msgid "submission.complete"
+msgstr "Одобрено"
+
+msgid "submission.incomplete"
+msgstr "Чекам одобрење"
+
+msgid "submission.dependentFiles"
+msgstr "Зависни документи"
+
+msgid "submission.publication"
+msgstr "Публикације"
+
+msgid "publication.status.published"
+msgstr "Објављено"
+
+msgid "publication.datePublished"
+msgstr "Датум објављивања"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "Продукционе дискусије"
+
+msgid "publication.chapter.licenseUrl"
+msgstr "URL лиценци"
+
+msgid "reviewer.submission.abstract"
+msgstr "Опис"

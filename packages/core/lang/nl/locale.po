@@ -1,0 +1,94 @@
+# Hans Spijker <hans.spijker@huygens.knaw.nl>, 2021.
+# Kay Pepping <openjournalsnl@gmail.com>, 2023, 2024.
+# Pia Spriensma <p.j.huizinga@rug.nl>, 2024.
+# Dorien van Rheenen <d.van.rheenen@rug.nl>, 2024.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:28+00:00\n"
+"PO-Revision-Date: 2024-11-04 16:32+0000\n"
+"Last-Translator: Dorien van Rheenen <d.van.rheenen@rug.nl>\n"
+"Language-Team: Dutch <http://translate.pkp.sfu.ca/projects/ojs/locale/nl/>\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "search.cli.rebuildIndex.indexingByJournalNotSupported"
+msgstr ""
+"Deze zoekmachine ondersteunt geen herindexering per afzonderlijk tijdschrift."
+
+msgid "payment.manual"
+msgstr "Handmatige betalingsverwerking"
+
+msgid "payment.manual.instructions"
+msgstr "Handmatige betalingsverwerking instellingen"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Abonnementenbeheerder"
+
+msgid "payment.paid"
+msgstr "Betaald"
+
+msgid "payment.unpaid"
+msgstr "Onbetaald"
+
+msgid "payment.waived"
+msgstr "Kwijtgescholden"
+
+msgid "payment.waive"
+msgstr "Kwijtschelden"
+
+msgid "payment.type.publication"
+msgstr "Publicatiekosten"
+
+msgid "payment.requestPublicationFee"
+msgstr "Publicatiekosten aan ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Vul alle verplichte velden in."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Er is een nieuw nieuwsbericht gemaakt."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Richtlijnen voor belangenconflicten"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Inzending"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Accepteer inzending"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Revisies benodigd"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Opnieuw indienen voor review"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Elders opnieuw insturen"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Weiger inzending"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Bekijk commentaar"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"De aanbeveling voor de review voor ronde {$round} van inzending "
+"{$submissionId} is vastgelegd door redacteur, {$editorName} namens reviewer "
+"{$reviewerName}."
+
+msgid "payment.payNow"
+msgstr "Betaal nu"
+
+msgid "payment.paymentReceived"
+msgstr "Betaling ontvangen"

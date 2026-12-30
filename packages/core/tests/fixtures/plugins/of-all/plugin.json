@@ -1,0 +1,8 @@
+{
+    "name": "of-all",
+    "apps": ["ojs", "omp", "ops"],
+    "title": "Of all",
+    "version": "1.0.0",
+    "namespace": "OfAll\\",
+    "provider": "OfAllPlugin"
+}

@@ -1,0 +1,194 @@
+msgid ""
+msgstr ""
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.workflowType.change"
+msgstr "Pakeisti"
+
+msgid "submission.artwork.permissions"
+msgstr "Leidimai"
+
+msgid "submission.copyedit"
+msgstr "Redaguoti"
+
+msgid "submission.download"
+msgstr "Atsiųsti"
+
+msgid "submission.round"
+msgstr "Recenzavimo etapas Nr. {$round}"
+
+msgid "submissions.queuedReview"
+msgstr "Recenzuojama"
+
+msgid "submission.metadata"
+msgstr "Metaduomenys"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Pradėti naują pateikimą"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Naujas pateikimas"
+
+msgid "submission.submit.upload"
+msgstr "Įkelti paraišką"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Privatumo deklaracija"
+
+msgid "submission.submit.contributorRole"
+msgstr "Autoriaus funkcija"
+
+msgid "submission.submit.metadata"
+msgstr "Metaduomenys"
+
+msgid "submission.submit.confirmation"
+msgstr "Patvirtinimas"
+
+msgid "submission.submit.nextSteps"
+msgstr "Tolesni veiksmai"
+
+msgid "submission.submit.userGroup"
+msgstr "Pateikti kaip..."
+
+msgid "submission.complete"
+msgstr "Patvirtinta"
+
+msgid "submission.incomplete"
+msgstr "Laukiama patvirtinimo"
+
+msgid "submission.catalogEntry.viewSubmission"
+msgstr "Peržiūrėti straipsnį"
+
+msgid "submission.dependentFiles"
+msgstr "Priklausomieji failai"
+
+msgid "submission.list.saveFeatureOrder"
+msgstr "Išsaugoti užsakymą"
+
+msgid "publication.publishedIn"
+msgstr "Paskelbta <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Numatyta paskelbti <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "submission.publication"
+msgstr "Leidinys"
+
+msgid "publication.status.published"
+msgstr "Paskelbta"
+
+msgid "submission.status.scheduled"
+msgstr "Suplanuota"
+
+msgid "publication.status.unscheduled"
+msgstr "Nepriskirta numeriui"
+
+msgid "submission.publications"
+msgstr "Leidiniai"
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr "Autorių teisių metai bus nustatyti automatiškai pagal išleidimo datą."
+
+msgid "publication.datePublished"
+msgstr "Paskelbimo data"
+
+msgid "publication.editDisabled"
+msgstr "Ši versija buvo paskelbta ir jos negalima redaguoti."
+
+msgid "publication.event.published"
+msgstr "Pateikimas buvo paskelbtas."
+
+msgid "publication.event.scheduled"
+msgstr "Pateikimas buvo suplanuotas publikavimui."
+
+msgid "publication.event.unpublished"
+msgstr "Pateikimas nebuvo paskelbtas."
+
+msgid "publication.event.versionPublished"
+msgstr "Buvo paskelbta nauja versija."
+
+msgid "publication.event.versionScheduled"
+msgstr "Nauja versija suplanuota publikuoti."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Versija buvo pašalinta iš leidinio."
+
+msgid "publication.invalidSubmission"
+msgstr "Nepavyko rasti šiai publikacijai priskirto pateikimo."
+
+msgid "publication.publish"
+msgstr "Publikuoti"
+
+msgid "publication.publish.requirements"
+msgstr "Prieš publikuojant, turi būti įvykdyti šie reikalavimai."
+
+msgid "publication.required.declined"
+msgstr "Atmestas pateikimas negali būti publikuojamas."
+
+msgid "submission.license.description"
+msgstr ""
+"Licencija bus automatiškai nustatyta į <a href='{$licenseUrl}' "
+"target='_blank'>{$licenseName}</a>, kai tai bus paskelbta."
+
+msgid "submission.copyrightHolder.description"
+msgstr ""
+"Autorių teisės bus automatiškai priskirtos {$copyright}, kai šis kūrinys bus "
+"paskelbtas."
+
+msgid "submission.copyrightOther.description"
+msgstr "Priskirti publikuotų darbų autorių teises šiai šaliai."
+
+msgid "publication.unpublish"
+msgstr "Atšaukti publikavimą"
+
+msgid "publication.unpublish.confirm"
+msgstr "Ar tikrai nenorite, kad tai būtų publikuojama?"
+
+msgid "publication.unschedule.confirm"
+msgstr "Ar tikrai nenorite, kad tai būtų suplanuota publikuoti?"
+
+msgid "publication.version.details"
+msgstr "Leidinio {$version} versijos informacija"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "Gamybos diskusijos"
+
+msgid "chapter.volume"
+msgstr "Tomas"
+
+msgid "editor.submission.decision.backToReview"
+msgstr "Grįžti į recenzavimą"
+
+msgid "editor.submission.decision.backToReview.description"
+msgstr ""
+"Atšaukti sprendimą publikuoti šį pateikimą ir grąžinti jį į recenzavimą."
+
+msgid "editor.submission.decision.backToReview.log"
+msgstr ""
+"{$editorName} atšaukė sprendimą priimti šį pateikimą ir grąžino jį į "
+"recenzavimą."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "Grąžinti į recenzavimą"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed.description"
+msgstr "Pateiktas darbas, {$title}, buvo grąžintas į recenzavimą."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.notifyAuthorsDescription"
+msgstr ""
+"Išsiųskite autoriams el. laišką apie rankraščio grąžinimą į recenzavimo "
+"etapą. Paaiškinkite sprendimo priežastis ir nurodykite, koks tolesnis "
+"vertinimas bus atliekamas."
+
+msgid "publication.chapter.licenseUrl"
+msgstr "Licenzijos nuoroda (URL)"
+
+msgid "reviewer.submission.abstract"
+msgstr "Aprašymas"

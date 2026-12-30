@@ -1,0 +1,108 @@
+msgid ""
+msgstr ""
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Absztrakt"
+
+msgid "article.authors"
+msgstr "Szerzők"
+
+msgid "article.details"
+msgstr "Részletek"
+
+msgid "article.metadata"
+msgstr "Metaadat"
+
+msgid "article.subject"
+msgstr "Kulcsszavak"
+
+msgid "common.payment"
+msgstr "Fizetés"
+
+msgid "editor.article.coverImage"
+msgstr "Borítókép"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Űrlapok"
+
+msgid "manager.language.submissions"
+msgstr "Beküldések"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"A felhasználóknak regisztrálniuk kell és be kell jelentkezniük a szabad "
+"hozzáférésű tartalmak megtekintéséhez."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inaktív)"
+
+msgid "publication.journalIdentity"
+msgstr "Kiadó azonosítása"
+
+msgid "publication.publicationSettings"
+msgstr "Katalógustétel"
+
+msgid "reviewer.article.recommendation"
+msgstr "Javaslat"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Lektorálási lépések"
+
+msgid "search.allJournals"
+msgstr "Minden kiadó"
+
+msgid "search.authorDetails"
+msgstr "Szerző részletek"
+
+msgid "search.results.orderBy"
+msgstr "Az eredmények rendezése az alábbi szerint"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Szerzőnek és szerkesztőnek"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Csak a szerkesztőnek"
+
+msgid "submission.copyediting"
+msgstr "Technikai szerkesztés"
+
+msgid "submission.logType.review"
+msgstr "Szakmai lektor"
+
+msgid "submission.preview"
+msgstr "Előnézet"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Beküldési ellenőrzőlista"
+
+msgid "submissions.published"
+msgstr "Megjelent"
+
+msgid "user.profile.profileImage"
+msgstr "Profil kép"
+
+msgid "editor.issues.pages"
+msgstr "Oldalak"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Ez a link csak akkor jelenik meg, ha kitöltötte az elérhetőségeket a Beállítások> Kapcsolat pontban."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Az itt elkészült lektorálási űrlapokat kapják meg a szakmai lektorok az "
+"alapértelmezett űrlapok helyett, amelyek két szövegdobozt tartalmaznak, "
+"egyet a szerzőnek és a szerkesztőnek, a másikat a szerkesztőnek. A "
+"lektorálási űrlapokat ki lehet jelölni egy speciális szerkesztési szakaszhoz "
+"is, és a szerkesztők kiválaszthatják, hogy melyik űrlapot használják a "
+"lektoráláshoz. Minden esetben a szerkesztők beállíthatják, hogy a lektori "
+"vélemányeket megosztják-e a szerzőkkel."

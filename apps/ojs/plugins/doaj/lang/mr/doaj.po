@@ -1,0 +1,39 @@
+msgid ""
+msgstr ""
+"Language: mr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.doaj.displayName"
+msgstr "DOAJ स्थलांतरासाठी (एक्स्पोर्ट) प्लगइन"
+
+#, fuzzy
+msgid "plugins.importexport.doaj.description"
+msgstr "नियतकालिक DOAJ साठी स्थलांतरीत (एक्स्पोर्ट) करा."
+
+#, fuzzy
+msgid "plugins.importexport.doaj.registrationIntro"
+msgstr ""
+"जर तुम्हाला OJS मधून लेखांची नोंदणी करायची असेल, तर कृपया तुमची DOAJ API key "
+"ची नोंद करा. अन्यथा, तुम्ही अजूनही DOAJ XML फॉरमॅटमध्ये स्थलांतरीत "
+"(एक्स्पोर्ट) करू शकाल परंतु तुम्ही OJS मधून DOAJ मध्ये तुमच्या लेखांची नोंदणी"
+" करू शकणार नाही."
+
+msgid "plugins.importexport.doaj.settings.form.apiKey"
+msgstr "DOAJ API Key"
+
+msgid "plugins.importexport.doaj.settings.form.automaticRegistration.description"
+msgstr ""
+"DOAJ मध्ये लेख आपोआप जमा करण्याची सोय OJS मध्ये आहे. अर्थात प्रकाशनानंतर "
+"प्रक्रियेसाठी थोडा वेळ लागू शकतो (उदा. तुमच्या क्रोनजॉब कॉन्फिगरेशनवर "
+"अवलंबून). तुम्ही नोंदणी न झालेले सगळे लेख तपासू शकता."
+
+msgid "plugins.importexport.doaj.register.error.mdsError"
+msgstr "नोंदणी अयशस्वी! DOAJ API ने एक त्रुटी पाठवली : '{$param}'."
+
+msgid "plugins.importexport.doaj.export.contact"
+msgstr "DOAJ मध्ये समावेश करण्यासाठी संपर्क साधा"
+
+msgid "plugins.importexport.doaj.export.articles"
+msgstr "लेख स्थलांतरीत (एक्स्पोर्ट) करा"

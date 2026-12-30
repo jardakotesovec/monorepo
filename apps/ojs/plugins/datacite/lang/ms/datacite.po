@@ -1,0 +1,44 @@
+msgid ""
+msgstr ""
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#, fuzzy
+msgid "plugins.importexport.datacite.intro"
+msgstr ""
+"\n"
+"\t\tSekiranya anda ingin mendaftarkan DOI dengan DataCite, sila hubungi "
+"pihak Urusan Ejen melalui <a href=\"https://datacite.org/contact\" "
+"target=\"_blank\"> DataCite laman utama </a>, yang akan merujuk anda kepada "
+"Ahli DataCite tempatan anda. Sebaik sahaja anda mempunyai\n"
+"menjalin hubungan dengan Ahli organisasi, anda akan diberikan\n"
+"dengan akses ke perkhidmatan DataCite untuk mencetak pengecam berterusan "
+"(DOI)\n"
+"dan mendaftarkan metadata yang berkaitan. Sekiranya anda tidak mempunyai "
+"nama pengguna anda sendiri dan\n"
+"kata laluan anda masih boleh mengeksport ke format DataCite XML tetapi anda\n"
+"tidak dapat mendaftarkan DOI anda dengan DataCite dari dalam OJS.\n"
+"Harap maklum bahawa kata laluan akan disimpan sebagai teks biasa, kerana "
+"tidak disulitkan\n"
+"kepada keperluan perkhidmatan pendaftaran DataCite.\n"
+"\t"
+
+msgid "plugins.importexport.datacite.settings.form.username"
+msgstr "Nama pengguna (simbol)"
+
+#, fuzzy
+msgid "plugins.importexport.datacite.settings.form.testMode.description"
+msgstr ""
+"Gunakan awalan ujian DataCite untuk pendaftaran DOI. Jangan lupa untuk "
+"membuang pilihan ini untuk produksi."
+
+msgid "plugins.importexport.datacite.settings.form.testUsername"
+msgstr "Uji Nama Pengguna"
+
+msgid "plugins.importexport.datacite.settings.form.testPassword"
+msgstr "Uji Kata Laluan"
+
+msgid "plugins.importexport.datacite.settings.form.testDOIPrefix"
+msgstr "Uji Awalan DOI"

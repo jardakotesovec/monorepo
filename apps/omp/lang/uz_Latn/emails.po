@@ -1,0 +1,112 @@
+msgid ""
+msgstr ""
+"Language: uz_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Parolni tiklashni tasdiqlash"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr ""
+"Bizga {$siteTitle} veb -saytining parolini tiklash talabi yuborildi. <br />\n"
+"<br/>\n"
+"Agar siz bu talabni qilmagan bo'lsangiz, iltimos, bu elektron pochtani "
+"e'tiborsiz qoldiring va parolingiz o'zgarmaydi. Agar siz parolni qayta "
+"tiklamoqchi bo'lsangiz, pastdagi URL manzilini bosing. <br />\n"
+"<br/>\n"
+"Parolni tiklash: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a> <br />\n"
+"<br/>\n"
+"{$siteContactName}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Hisobingizni tasdiqlang"
+
+msgid "emails.userValidateContext.body"
+msgstr ""
+"{$recipientName} <br />\n"
+"<br/>\n"
+"Siz {$contextName} bilan hisob yaratdingiz, lekin uni ishlatishni "
+"boshlashdan oldin elektron pochta qayd yozuvingizni tasdiqlashingiz kerak. "
+"Buning uchun quyidagi havolaga o'ting: <br />\n"
+"<br/>\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a> <br />\n"
+"<br/>\n"
+"Rahmat, <br />\n"
+"{$contextSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Hisobingizni tasdiqlang"
+
+msgid "emails.userValidateSite.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"Siz {$siteTitle} bilan hisob yaratdingiz, lekin undan foydalanishni "
+"boshlashdan oldin elektron pochta qayd yozuvingizni tasdiqlashingiz kerak. "
+"Buning uchun quyidagi havolaga o'ting:<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"Thank you,<br />\n"
+"{$siteSignature}"
+
+msgid "emails.reviewerRegister.subject"
+msgstr "{$contextName} bilan sharhlovchi sifatida ro'yxatdan o'tish"
+
+#, fuzzy
+msgid "emails.editorAssign.subject"
+msgstr "Siz {$contextName} ga yuborilgan muharrir sifatida tayinlangansiz"
+
+msgid "emails.reviewRequestSubsequent.subject"
+msgstr "Qayta ko'rib chiqilgan arizani ko'rib chiqishni so'rash"
+
+msgid "emails.reviewCancel.subject"
+msgstr "Tekshirish so'rovi bekor qilindi"
+
+msgid "emails.reviewReinstate.subject"
+msgstr "{$contextName} uchun biror narsani koʻrib chiqa olasizmi?"
+
+msgid "emails.reviewDecline.subject"
+msgstr "Tekshirib bo'lmadi"
+
+msgid "emails.reviewRemind.subject"
+msgstr "Tekshiruvni yakunlash uchun eslatma"
+
+msgid "emails.editorDecisionAccept.subject"
+msgstr "Sizning arizangiz {$contextName} uchun qabul qilindi"
+
+msgid "emails.editorDecisionSkipReview.subject"
+msgstr "Taqdimotingiz nusxa ko'chirish uchun yuborildi"
+
+msgid "emails.layoutRequest.subject"
+msgstr ""
+"{$submissionId} taqdimoti {$contextAcronym} orqali ishlab chiqarishga tayyor"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Galleylar tugadi"
+
+msgid "emails.emailLink.body"
+msgstr ""
+"Sizni & quot; {$submissionTitle} & quot; Muallif: {$authors}, jildda nashr "
+"etilgan, {$volume}, {$contextName} ning {$number} ({$year}) raqami yo'q, & "
+"quot; {$submissionUrl} & quot;."
+
+msgid "emails.revisedVersionNotify.subject"
+msgstr "Yangilangan versiya yuklandi"
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "{$month}, {$year} uchun tahririyat faoliyati"
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.announcement.body"
+msgstr ""
+"<b> {$announcementTitle} </b> <br />\n"
+"<br/>\n"
+"{$announcementSummary} <br />\n"
+"<br/>\n"
+"<a href=\"{$announcementUrl}\"> to'liq e'lonni </a> o'qish uchun veb -"
+"saytimizga tashrif buyuring."

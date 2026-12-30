@@ -1,0 +1,32 @@
+msgid ""
+msgstr ""
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName"
+msgstr "Nome del depositor"
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail"
+msgstr "Email del depositor"
+
+msgid "plugins.importexport.crossref.settings.form.username"
+msgstr "Nome utente"
+
+msgid "plugins.importexport.crossref.settings.form.depositorNameRequired"
+msgstr "Per favore inserisci il nome del depositante."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmailRequired"
+msgstr "Per favore inserisci la mail del depositante."
+
+msgid "plugins.importexport.crossref.settings.form.testMode.description"
+msgstr ""
+"Usa l'API di test di Crossref per il deposito. Non ti dimenticare di "
+"togliere questa opzione quando passi in produzione."
+
+msgid "plugins.generic.crossref.registrationAgency.name"
+msgstr "Crossref"
+
+msgid "plugins.generic.crossref.description"
+msgstr "Gestione del deposito e dell'esportazione dei metadati di Crossref"

@@ -1,0 +1,10 @@
+# New lines that pages.sh may find after an upgrade, as regular expressions of grep -E, each after its reason. Nothing may
+# be missing: what has another form now is in pages-changed.sed.
+#
+# Business 83: in a section with reviews, also if the name of its articles was emptied.
+^> oai [^ ]+ type: Peer-reviewed Article$
+# The page tells search engines the abstract since 3.4, books also the institution and the first PDF.
+^> page .* citation_(abstract|abstract_html_url|author_institution|pdf_url): 
+^> file /[a-z]+/catalog/book/
+# The version before this one, since 3.6.
+^> oai [^ ]+ relation: /[a-z]+/(preprint|article|catalog/book)/(view/)?[^/]+/version/[0-9]+$

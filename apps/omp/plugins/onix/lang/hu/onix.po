@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.onix30.displayName"
+msgstr "ONIX 3.0 kiadvány exportáló bővítmény"
+
+msgid "plugins.importexport.onix30.description"
+msgstr "Kiadvány metaadatainak exportálása ONIX 3.0 formátumban"
+
+msgid "plugins.importexport.onix30.pressMissingFields"
+msgstr ""
+"Hiányzik néhány szükséges információ.  Kérjük, menjen a <a href="
+"\"{$url}\">Kiadó beállítások</a> oldalra, és töltse ki a hiányzó adatokat."
+
+msgid "plugins.importexport.onix30.exportSubmissions"
+msgstr "Bküldések exportálása"

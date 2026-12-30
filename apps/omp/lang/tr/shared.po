@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Öz"
+
+msgid "article.authors"
+msgstr "Yazarlar"
+
+msgid "article.details"
+msgstr "Ayrıntılar"
+
+msgid "article.metadata"
+msgstr "Üst Veri"
+
+msgid "article.subject"
+msgstr "Anahtar Kelimeler"
+
+msgid "common.payment"
+msgstr "Ödeme"
+
+msgid "editor.article.coverImage"
+msgstr "Kapak Görseli"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Formlar"
+
+msgid "manager.language.submissions"
+msgstr "Gönderiler"
+
+msgid "manager.language.ui"
+msgstr "KA"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Kullanıcıların açık erişim içeriğini görüntüleyebilmeleri için kullanıcı "
+"kayıt olarak giriş yapmaları zorunludur."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Pasif)"
+
+msgid "publication.journalIdentity"
+msgstr "Yayınevi Kimliği"
+
+msgid "publication.publicationSettings"
+msgstr "Fihrist Girişi"
+
+msgid "reviewer.article.recommendation"
+msgstr "Öneri"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Değerlendirme Basamakları"
+
+msgid "search.allJournals"
+msgstr "Tüm Yayınevleri"
+
+msgid "search.authorDetails"
+msgstr "Yazar Detayları"
+
+msgid "search.results.orderBy"
+msgstr "Sonuçları şuna göre sırala"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Editör ve yazar için"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Yalnızca editör için"
+
+msgid "submission.copyediting"
+msgstr "Kopya Düzenleme"
+
+msgid "submission.logType.review"
+msgstr "Görüşlerinizi yazmak için simgeye tıklayınız"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Yazar Onay Butonları"
+
+msgid "submissions.published"
+msgstr "Yayınlanmış"
+
+msgid "user.profile.profileImage"
+msgstr "Profil Resmi"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Bu sitenin gizlilik bildirimini kabul etmelisiniz."
+
+msgid "editor.issues.pages"
+msgstr "Sayfalar"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Bu bağlantı sadece \"Ayarlar > İletişim\" altındaki Kişi bilgilerini doldurduysanız görüntülenir."

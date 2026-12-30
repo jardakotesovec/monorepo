@@ -20,7 +20,7 @@ They exist for the site (`/index/login`) and for every journal (`/{journal}/logi
 | Old | New |
 |---|---|
 | | `GET …/me`: `context.usualDateFormats`, the formats of dates by language that count where the journal has none |
-| | `GET …/me`: `site.minPasswordLength`, and `journal.privacyUrl`, null without a privacy statement |
+| | `GET …/me`: `site.minPasswordLength`, and `context.privacyUrl`, null without a privacy statement |
 | Profile: identity, contact, public | `GET`, `PATCH …/me/profile` |
 | Preferred initials of the avatar | `preferredAvatarInitials` in `GET`, `PATCH …/me/profile`, two letters at most |
 | Profile picture | `PUT …/me/profile/image` `{"uploadId"}`, `DELETE …/me/profile/image` |

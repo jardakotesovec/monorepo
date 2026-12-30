@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.csv.displayName"
+msgstr "Programtillegg for å importere tabulatorseparert innhold"
+
+msgid "plugins.importexport.csv.description"
+msgstr "Importer innleveringer til utgivere fra tabulatorseparert data."
+
+msgid "plugins.importexport.csv.noSeries"
+msgstr ""
+"Seriestien {$seriesPath} eksisterer ikke. Kan ikke legge den til denne "
+"innleveringen."

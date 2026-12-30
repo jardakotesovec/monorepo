@@ -1,0 +1,170 @@
+msgid ""
+msgstr ""
+"Language: zh_Hant\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.copyedit"
+msgstr "審稿"
+
+msgid "submissions.queuedReview"
+msgstr "評審中"
+
+msgid "submission.metadata"
+msgstr "元資料"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "開始投稿"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "新投稿"
+
+msgid "submission.submit.upload"
+msgstr "上傳稿件"
+
+msgid "submission.submit.privacyStatement"
+msgstr "隱私聲明"
+
+msgid "submission.submit.contributorRole"
+msgstr "投稿人身份"
+
+msgid "submission.submit.submissionFile"
+msgstr "投稿檔案"
+
+msgid "submission.submit.metadata"
+msgstr "元資料"
+
+msgid "submission.submit.nextSteps"
+msgstr "下一步"
+
+msgid "submission.submit.generalInformation"
+msgstr "一般資訊"
+
+msgid "submission.submit.userGroup"
+msgstr "以……身份提交"
+
+msgid "submission.complete"
+msgstr "已批准"
+
+msgid "submission.incomplete"
+msgstr "等待批准"
+
+msgid "publication.required.issue"
+msgstr "必須在出版前分配出版項目至其中一期。"
+
+msgid "publication.publishedIn"
+msgstr "在<a href=\"{$issueUrl}\">{$issueName}</a>出版。"
+
+msgid "publication.scheduledIn"
+msgstr "安排在 <a href=\"{$issueUrl}\">{$issueName}</a>出版。"
+
+msgid "submission.publication"
+msgstr "出版項目"
+
+msgid "publication.status.published"
+msgstr "已出版"
+
+msgid "submission.status.scheduled"
+msgstr "已安排"
+
+msgid "publication.status.unscheduled"
+msgstr "取消安排"
+
+msgid "submission.publications"
+msgstr "出版項目"
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr "版權年份將自動按出版日期設定。"
+
+msgid "publication.datePublished"
+msgstr "出版日期"
+
+msgid "publication.editDisabled"
+msgstr "此版本已出版及不能修改。"
+
+msgid "publication.event.published"
+msgstr "投稿已出版。"
+
+msgid "publication.event.scheduled"
+msgstr "投稿已安排出版。"
+
+msgid "publication.event.unpublished"
+msgstr "投稿出版狀態已取消。"
+
+msgid "publication.event.versionPublished"
+msgstr "已出版一個更新版本。"
+
+msgid "publication.event.versionScheduled"
+msgstr "已安排出版一個更新版本。"
+
+msgid "publication.event.versionUnpublished"
+msgstr "已從出版項目移除一個版本。"
+
+msgid "publication.invalidSubmission"
+msgstr "未能找到此出版項目的投稿。"
+
+msgid "publication.publish"
+msgstr "出版"
+
+msgid "publication.publish.requirements"
+msgstr "出版前必須完成以下要求。"
+
+msgid "publication.required.declined"
+msgstr "未能出版被拒的投稿。"
+
+msgid "submission.license.description"
+msgstr ""
+"此項目出版時，將自動設定為<a href='{$licenseUrl}' "
+"target='_blank'>{$licenseName}</a>。"
+
+msgid "submission.copyrightHolder.description"
+msgstr "此項目出版時，版權將自動設定為{$copyright}。"
+
+msgid "submission.copyrightOther.description"
+msgstr "設定出版項目的版權屬以下單位。"
+
+msgid "publication.unpublish"
+msgstr "取消已出版狀態"
+
+msgid "publication.unpublish.confirm"
+msgstr "是否確認取消此出版狀態？"
+
+msgid "publication.unschedule.confirm"
+msgstr "是否取消安排出版此項目？"
+
+msgid "publication.version.details"
+msgstr "{$version}版本出版細節"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "製作討論"
+
+msgid "chapter.volume"
+msgstr "卷號"
+
+msgid "editor.submission.decision.backToReview"
+msgstr "返回評審"
+
+msgid "editor.submission.decision.backToReview.description"
+msgstr "更改接受此投稿的決定及還原至評審階段。"
+
+msgid "editor.submission.decision.backToReview.log"
+msgstr "{$editorName}更改了接受此投稿的決定及還原至評審階段。"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "還原至評審階段"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed.description"
+msgstr "投稿{$title}已還原至評審階段。"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.notifyAuthorsDescription"
+msgstr ""
+"發送電郵給作者通知其投稿已回到評審階段。解釋為何有此決定及向作者說明會如何再"
+"度評審。"
+
+msgid "publication.chapter.licenseUrl"
+msgstr "授權條款網址"

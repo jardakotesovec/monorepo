@@ -1,0 +1,92 @@
+# Gintautas <gintautas@charivari.lt>, 2021, 2024.
+# Povilas Bialoglovis <bialoglovis@gmail.com>, 2023.
+# Darius Zviedris <darius.zviedris@lki.lt>, 2025.
+# Vincas Grigas <vincas.grigas@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-09-29 12:59+0000\n"
+"Last-Translator: Vincas Grigas <vincas.grigas@gmail.com>\n"
+"Language-Team: Lithuanian <http://translate.pkp.sfu.ca/projects/ojs/locale/"
+"lt/>\n"
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && (n % 100 < 11 || n % 100 > "
+"19)) ? 0 : ((n % 10 >= 2 && n % 10 <= 9 && (n % 100 < 11 || n % 100 > 19)) ? "
+"1 : 2);\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Rankinis apmokėjimas"
+
+msgid "payment.manual.instructions"
+msgstr "Rankinio apmokėjimo instrukcijos"
+
+#~ msgid "category.category"
+#~ msgstr "Kategorijos"
+
+msgid "reader.purchasePrice"
+msgstr "({$price} {$currency})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Prenumeratos tvarkytojas (-a)"
+
+msgid "payment.paid"
+msgstr "Sumokėta"
+
+msgid "payment.unpaid"
+msgstr "Nesumokėta"
+
+msgid "payment.waived"
+msgstr "Atleista nuo mokesčio"
+
+msgid "payment.waive"
+msgstr "Atidėti"
+
+msgid "payment.type.publication"
+msgstr "Publikavimo mokestis"
+
+msgid "payment.requestPublicationFee"
+msgstr "Prašyti sumokėti publikavimo mokestį ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Užpildykite privalomus laukelius."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Parengtas naujas pranešimas."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Interesų konfliktų gairės"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Paraiškos įvykis"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Priimti straipsnį"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Reikalingos pataisos"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Teikti recenzuoti dar kartą"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Pateikti kitam leidiniui"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Atmesti straipsnį"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Žiūrėti komentarus"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Paraiškos {$submissionId} {$round} recenzavimo etapo rekomendaciją "
+"recenzento {$reviewerName} vardu nustatė redaktorius {$editorName}."
+
+msgid "payment.payNow"
+msgstr "Mokėti dabar"
+
+msgid "payment.paymentReceived"
+msgstr "Įmoka gauta"

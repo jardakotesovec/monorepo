@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.onix30.displayName"
+msgstr "Mòdul d'exportació de monografies ONIX 3.0"
+
+msgid "plugins.importexport.onix30.description"
+msgstr "Exportar metadades de monografies en format ONIX 3.0"
+
+msgid "plugins.importexport.onix30.pressMissingFields"
+msgstr ""
+"A aquesta editorial li manca alguna informació necessària. Aneu a <a href="
+"\"{$url}\">Configuració editorial</a> i completeu les dades que hi falten."
+
+msgid "plugins.importexport.onix30.exportSubmissions"
+msgstr "Exportar trameses"

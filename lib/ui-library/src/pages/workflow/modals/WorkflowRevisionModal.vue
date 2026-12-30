@@ -29,6 +29,7 @@ const {t} = useLocalize();
 const {form, set, initEmptyForm, addPage, addGroup, addFieldOptions} =
 	useForm();
 
+/** By `like`: a press has a decision of its own for each of its two reviews. */
 const labels = {
 	requestRevisions: t('editor.review.NotifyAuthorRevisions'),
 	requestResubmission: t('editor.review.NotifyAuthorResubmit'),
@@ -42,9 +43,9 @@ addGroup('default', {pageId: 'default'});
 addFieldOptions('decision', 'radio', {
 	groupId: 'default',
 	label: t('editor.review.newReviewRound'),
-	options: props.decisions.map(({type}) => ({
+	options: props.decisions.map(({type, like}) => ({
 		value: type,
-		label: labels[type],
+		label: labels[like],
 	})),
 	value: props.decisions[0].type,
 });

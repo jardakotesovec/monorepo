@@ -1,0 +1,301 @@
+msgid ""
+msgstr ""
+"Language: rue\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.authorGuidelines"
+msgstr "Вказівкы для авторів"
+
+msgid "about.contact"
+msgstr "Контакт"
+
+msgid "about.copyrightNotice"
+msgstr "Авторскы права"
+
+msgid "about.editorialPolicies"
+msgstr "Принципы"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Лоґуваня"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Зголос новый текст"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Зареґіструй"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} або {$register} жебы зголосити текст."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} або {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Додай новый впис в секциі <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "вкаж зголошыня якы ждут"
+
+msgid "about.openAccessPolicy"
+msgstr "Політыка отвертого доступу"
+
+msgid "about.privacyStatement"
+msgstr "Політыка приватности"
+
+msgid "about.publicationFrequency"
+msgstr "Гармоноґрам публикациі"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Провіріня тексту перед высланьом"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Просит ся авторів о провіріня ци текст сполнят вымогы окрислены долов. "
+"Тексты, якы не сполняют редакцийных вымогів можут быти одшмарены."
+
+msgid "about.submissions"
+msgstr "Пересыланя текстів"
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr ""
+"<h4>УВАГА!</h4>\n"
+"<p>Система не могла автоматычні надписати файля конфіґурациі. Жебы "
+"схоснувати зміны в конфіґурациі, мусиш отворити файль <tt>onfig.inc.php</tt> "
+"в едиторі тексту і змінити його зміст на тот поміщеный долов.</p>"
+
+msgid "archive.archivesPageNumber"
+msgstr "Архівы-сторона {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Резуме"
+
+msgid "article.authors"
+msgstr "Авторе"
+
+msgid "article.details"
+msgstr "Деталі"
+
+msgid "article.metadata"
+msgstr "Метаданы"
+
+msgid "article.subject"
+msgstr "Ключовы слова"
+
+msgid "author.submit"
+msgstr "Нове зголошыня"
+
+msgid "common.homePageHeader.altText"
+msgstr "Наголовок головной стороны"
+
+msgid "common.payment"
+msgstr "Оплата"
+
+msgid "common.payments"
+msgstr "Оплаты"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Аналіза даных"
+
+msgid "default.genres.dataSet"
+msgstr "Зобраны даны"
+
+msgid "default.genres.researchInstrument"
+msgstr "Дослідниче нарядя"
+
+msgid "default.genres.researchMaterials"
+msgstr "Дослідничы материялы"
+
+msgid "default.genres.researchResults"
+msgstr "Результаты досліджынь"
+
+msgid "default.genres.sourceTexts"
+msgstr "Джерельны коды"
+
+msgid "default.genres.transcripts"
+msgstr "Транскрипциі"
+
+msgid "default.groups.abbrev.editor"
+msgstr "Ред"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "Рец"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "МенС"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Рецензент"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Менаджер субскрибциі"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Рецнезенты"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Менаджеры субскрибциі"
+
+msgid "editor.article.coverImage"
+msgstr "Образ окладинкы"
+
+msgid "help.goToEditPage"
+msgstr "Едитуй {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Верний до результатів выглядуваня"
+
+msgid "log.editor.archived"
+msgstr "Допис {$submissionId} остал зархівізуваный."
+
+msgid "log.editor.restored"
+msgstr "Допис{$submissionId} остал приверненый до чергы."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} затвердил рецензию {$round} зголошыня {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr ""
+"{$reviewerName} одгварил выконаня рецензиі {$round} стосовні до зголошыня "
+"{$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"Термін завершыня перегляду зголошыня {$submissionId} в рамах рунды {$round}, "
+"проведеного през {$reviewerName}, был усталеный на {$reviewDueDate}."
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"Вылучыти того хоснувателя? Не дозволит тото лоґувати ся тому хоснувательови "
+"до системы.\n"
+"\n"
+"Можеш опцийональні пояснити тому хоснувательови, чом його конто остало "
+"вылучене."
+
+msgid "manager.sections.policy"
+msgstr "Принципы ділу"
+
+msgid "manager.setup.editorDecision"
+msgstr "Рішыня редактора"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Для авторів"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Для бібліотекарів"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Інструкциі односячы ся до авторской коректы"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Лінкуваня однесінь"
+
+msgid "navigation.infoForAuthors"
+msgstr "Для авторів"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Інформациі для авторів"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Для бібліотекарів"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Інформациі для бібліотекарів"
+
+msgid "publication.publicationDate"
+msgstr "Даты публикациі"
+
+msgid "reviewer.article.recommendation"
+msgstr "Рекомендациі"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Етапы рецензуваня"
+
+msgid "search.authorDetails"
+msgstr "Автор - дрібниці"
+
+msgid "search.results.orderBy"
+msgstr "Порядкуй результаты подля"
+
+msgid "search.results.orderBy.author"
+msgstr "Автора"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Популярности (фурт)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Популярности (остатній місяц)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Допасуваня"
+
+msgid "search.results.orderDir.asc"
+msgstr "Збільшаючо"
+
+msgid "search.results.orderDir.desc"
+msgstr "Поменшаючо"
+
+msgid "section.abbreviation"
+msgstr "Скорочыня"
+
+msgid "section.section"
+msgstr "Діл"
+
+msgid "section.title"
+msgstr "Назва ділу"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Для редактора"
+
+msgid "submission.copyediting"
+msgstr "Коректа тексту"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "Адрес URL опубликуваного змісту на зовнішній стороні"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Файлі до публикациі будут доступны на зовнішнім сайті."
+
+msgid "submission.round"
+msgstr "Етап&nbsp;{$round}"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Нове зголошыня"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Політыка приватности"
+
+msgid "submissions.queuedReview"
+msgstr "В рецензиі"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Не найдено жаданой коректы."
+
+msgid "user.profile.profileImage"
+msgstr "Профільова знимка"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Мусиш згодити ся на принципы політыкы приватности для той стороны."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Госло, котре єс подал є за короткє."
+
+msgid "user.register.otherContextRoles"
+msgstr "Вышлий звіданя о наданя ролі."
+
+msgid "user.register.privacyStatement"
+msgstr "Політыка приватности"
+
+msgid "user.register.reviewerInterests"
+msgstr ""
+"Оприділь дослідничы заінтересуваня (тематычны обшырі і дослідничы методы):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Гей, вышлий просьбу о наданя {$userGroup} ролі."
+
+msgid "section.sections"
+msgstr "Ділы"
+
+msgid "archive.archives"
+msgstr "Архів"

@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: ps\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "سرليک مو وټاکئ."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "برخه مو وټاکئ."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"د برخې د نوم لپاره یواځې حروف، اعداد او دا دوه نښې (–، _) کارولای شئ. د برخې "
+"نوم باید پیل او پای دواړه په حروفو او عددونو وي."

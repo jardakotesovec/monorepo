@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Harpidetzen arduraduna"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Harpidetzen arduradunak"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "BKUD"

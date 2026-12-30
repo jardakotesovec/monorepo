@@ -1,0 +1,83 @@
+msgid "submission.copyedit"
+msgstr "نوسخەی دەستکاریکردن"
+
+msgid "submission.round"
+msgstr "خولی &nbsp;{$round}"
+
+msgid "submissions.queuedReview"
+msgstr "لە هەڵسەنگاندن دایە"
+
+msgid "submission.metadata"
+msgstr "زانیاریی ناسێنەر"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "داواکاری بڵاوکردنەوەی نوێ"
+
+msgid "submission.submit.upload"
+msgstr "فایلە داواکراوەکان بار بکە"
+
+msgid "submission.submit.privacyStatement"
+msgstr "دەستەواژەی تایبەتێتی"
+
+msgid "submission.submit.contributorRole"
+msgstr "ڕۆڵی هاوبەشکار"
+
+msgid "submission.submit.submissionFile"
+msgstr "فایلی پێشکەشکردن"
+
+msgid "submission.submit.metadata"
+msgstr "زانیاریی ناسێنەر"
+
+msgid "submission.submit.nextSteps"
+msgstr "هەنگاوی دواتر"
+
+msgid "submission.complete"
+msgstr "پەسەند کرا"
+
+msgid "submission.incomplete"
+msgstr "لە چاوەڕوانیی پەسەندکردن دایە"
+
+msgid "submission.dependentFiles"
+msgstr "فایلە پاشکۆکان"
+
+msgid "publication.pressIdentity"
+msgstr "ناسنامەی بڵاوکراوە"
+
+msgid "publication.publishedIn"
+msgstr "بڵاو کرایەوە لە <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "بڵاو دەکرێتەوە لە <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "submission.publication"
+msgstr "بڵاوکراوە"
+
+msgid "publication.status.published"
+msgstr "بڵاوکراوەتەوە"
+
+msgid "submission.status.scheduled"
+msgstr "لە خشتەی کار دانراوە"
+
+msgid "publication.status.unscheduled"
+msgstr "لە خشتەی کار دانەنراوە"
+
+msgid "submission.publications"
+msgstr "بڵاوکراوەکان"
+
+msgid "publication.datePublished"
+msgstr "ڕێکەوتی بڵاوکردنەوە"
+
+msgid "publication.editDisabled"
+msgstr "ئەم وەشانە بڵاوکراوەتەوە و ناتوانرێت دەستکاری بکرێت."
+
+msgid "chapter.volume"
+msgstr "بەرگ"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "پێشکەشکردنی سەرەتایی تەواو کرا."
+
+msgid "about.contact"
+msgstr "پەیوەندیکردن"
+
+msgid "reviewer.submission.abstract"
+msgstr "ناساندن"

@@ -1,0 +1,130 @@
+# Manolis Saldaris <omanos@gmail.com>, 2022.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el_GR\n"
+"Language-Team: Greek <http://translate.pkp.sfu.ca/projects/pkp-lib/default/el_GR/>\n"
+"Last-Translator: Manolis Saldaris <omanos@gmail.com>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2022-05-26 09:59+0000\n"
+"POT-Creation-Date: 2019-11-19T10:49:43+00:00\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: Weblate 3.9.1\n"
+
+msgid "section.default.title"
+msgstr "Άρθρα"
+
+msgid "section.default.abbrev"
+msgstr "ΑΡΘ"
+
+msgid "section.default.policy"
+msgstr "Προεπιλεγμένη πολιτική της ενότητας"
+
+msgid "default.genres.article"
+msgstr "Κείμενο άρθρου"
+
+msgid "default.contextSettings.authorGuidelines"
+msgstr ""
+
+msgid "default.contextSettings.checklist"
+msgstr "<p>Όλες οι υποβολές πρέπει να πληρούν τις ακόλουθες προϋποθέσεις.</p><ul><li>Η παρούσα υποβολή πληροί τις προϋποθέσεις που περιγράφονται στις <a href=\"{$submissionGuidelinesUrl}\">Οδηγίες για τους Συγγραφείς</a>.</li><li>Η παρούσα υποβολή δεν έχει δημοσιευτεί προηγουμένως, ούτε έχει υποβληθεί προς εξέταση σε άλλο περιοδικό.</li><li>Όλες οι αναφορές έχουν ελεγχθεί ως προς την ακρίβεια και την πληρότητά τους.</li><li>Όλοι οι πίνακες και τα σχήματα έχουν αριθμηθεί και επισημανθεί.</li><li>Έχει ληφθεί άδεια για τη δημοσίευση όλων των φωτογραφιών, των συνόλων δεδομένων και του λοιπού υλικού που παρέχεται μαζί με την παρούσα υποβολή.</li></ul>"
+
+msgid "default.contextSettings.privacyStatement"
+msgstr "<p>Τα ονόματα και οι διευθύνσεις email που καταχωρούνται στις ιστοσελίδες του περιοδικού θα χρησιμοποιούνται αποκλειστικά για τους καθορισμένους σκοπούς του περιοδικού και δεν θα διατίθενται για κανένα άλλο σκοπό ή σε κανένα τρίτο μέρος.</p>"
+
+msgid "default.contextSettings.openAccessPolicy"
+msgstr "Το συγκεκριμένο περιοδικό παρέχει άμεση ανοικτή πρόσβαση στο περιεχόμενό του υποστηρίζοντας την αρχή της υποστήριξης της παγκόσμιας ανταλλαγής γνώσεων καθιστώντας διαθέσιμη ελεύθερα στο κοινό τα αποτελέσματα της επιστημονικής έρευνας."
+
+msgid "default.contextSettings.forReaders"
+msgstr "Ενθαρρύνουμε τους τακτικούς χρήστες - αναγνώστες των περιοδικών της συλλογής να εγγραφούν στη υπηρεσία ειδοποιήσεων για αυτό ή και άλλα περιοδικά. Χρησιμοποιώντας τον σύνδεσμο <a href=\"{$indexUrl}/{$contextPath}/user/register\">Εγγραφείτε</a> στην κορυφή της αρχικής σελίδας του περιοδικού. Κάθε εγγεγραμμένος χρήστης θα λαμβάνει με e-mail τους πίνακες περιεχομένων κάθε νέου τεύχους που δημοσιεύεται στην συλλογή. Επίσης η λίστα των καταχωρημένων χρηστών-αναγνωστών επιτρέπει στον περιοδικό να διαπιστώσει το πραγματικό επίπεδο ανταπόκρισης και χρήσης του. Ενημερωθείτε για την <a href=\"{$indexUrl}/{$contextPath}/about/privacy\">Πολιτική Προστασίας Προσωπικών Δεδομένων</a> της συλλογής, που διαβεβαιώνει ότι τα στοιχεία και τα e-mail των καταχωρημένων χρηστών-αναγνωστών δεν θα χρησιμοποιηθούν για άλλους λόγους."
+
+msgid "default.contextSettings.forAuthors"
+msgstr "Ενδιαφέρεστε να πραγματοποιήσετε υποβολή στο συγκεκριμένο περιοδικό; Συνίσταται η αναθεώρηση της σελίδας <a href=\"{$indexUrl}/{$contextPath}/about\">Σχετικά με το περιοδικό</a> για τις πολιτικές της ενότητας του περιοδικού, καθώς και της σελίδας <a href=\"{$indexUrl}/{$contextPath}/about/submissions#authorGuidelines\">Κατευθυντήριες γραμμές συγγραφέα</a>. Οι συγγραφείς πρέπει να <a href=\"{$indexUrl}/{$contextPath}/user/register\">εγγραφούν</a> στο περιοδικό πριν από την υποβολή, ή σε περίπτωση που έχουν ήδη εγγραφεί μπορούν απλά <a href=\"{$indexUrl}/{$contextPath}/login\">να συνδεθούν</a> και να ξεκινήσουν τη διαδικασία με τα 5 βήματα."
+
+msgid "default.contextSettings.forLibrarians"
+msgstr "Ενθαρρύνουμε τους βιβλιοθηκονόμους ερευνητικών ιδρυμάτων να περιλαμβάνουν το περιοδικό αυτό στις συλλογές ηλεκτρονικών περιοδικών και πηγών πληροφόρησης των βιβλιοθηκών τους. Επίσης, είναι πιθανόν χρήσιμο να τονιστεί ότι το σύστημα ηλεκτρονικής δημοσίευσης (OJS) που χρησιμοποιεί το περιοδικό, είναι ανοικτού κώδικα και μπορεί να χρησιμοποιηθεί από τις βιβλιοθήκες για την φιλοξενία περιοδικών ή/και την εξυπηρέτηση των μελών της ακαδημαϊκής κοινότητας που είναι μέλη της συντακτικής ομάδας κάποιου περιοδικού. (Διαβάστε περισσότερα για το <a href=\"http://pkp.sfu.ca/ojs\">Open Journal Systems</a>)."
+
+msgid "default.contextSettings.lockssLicense"
+msgstr "Το συγκεκριμένο περιοδικό χρησιμοποιεί το σύστημα LOCKSS για τη δημιουργία διανεμόμενου συστήματος αρχειοθέτησης μεταξύ των βιβλιοθηκών που συμμετέχουν και να τους δώσει τη δυνατότητα να δημιουργήσουν μόνιμα αρχεία του περιοδικού με στόχο τη συντήρηση και την αποκατάσταση. <a href=\"http://www.lockss.org/\">Περισσότερα...</a>"
+
+msgid "default.contextSettings.clockssLicense"
+msgstr "Αυτό το περιοδικό χρησιμοποιεί το σύστημα CLOCKSS για να δημιουργήσει ένα κατανεμημένο σύστημα αρχειοθέτησης μεταξύ των συμμετεχουσών βιβλιοθηκών και επιτρέπει στις βιβλιοθήκες αυτές να δημιουργούν μόνιμα αρχεία του περιοδικού για σκοπούς συντήρησης και αποκατάστασης. <a href=\"http://clockss.org/\">Περισσότερα...</a>"
+
+msgid "default.groups.name.manager"
+msgstr "Διαχειριστής Περιοδικού"
+
+msgid "default.groups.plural.manager"
+msgstr "Διαχειριστές Περιοδικού"
+
+msgid "default.groups.abbrev.manager"
+msgstr "ΔΠ"
+
+msgid "default.groups.name.editor"
+msgstr "Επιμελητής Περιοδικού"
+
+msgid "default.groups.plural.editor"
+msgstr "Επιμελητές Περιοδικού"
+
+msgid "default.groups.abbrev.editor"
+msgstr "ΕΠ"
+
+msgid "default.groups.name.guestEditor"
+msgstr "Προσκεκλημένος Επιμελητής"
+
+msgid "default.groups.plural.guestEditor"
+msgstr "Προσκεκλημένοι Επιμελητές"
+
+msgid "default.groups.abbrev.guestEditor"
+msgstr "ΠΕΠ"
+
+msgid "default.groups.name.sectionEditor"
+msgstr "Επιμελητής Ενότητας"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "Επιμελητές Ενότητας"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "ΕΕ"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Διαχειριστής Συνδρομής"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Διαχειριστές Συνδρομής"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "ΔΣΠ"
+
+msgid "default.genres.researchInstrument"
+msgstr "Ερευνητικό όργανο"
+
+msgid "default.genres.researchMaterials"
+msgstr "Ερευνητικά υλικά"
+
+msgid "default.genres.researchResults"
+msgstr "Ερευνητικά αποτελέσματα"
+
+msgid "default.genres.transcripts"
+msgstr "Μεταγραφές"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Ανάλυση δεδομένων"
+
+msgid "default.genres.dataSet"
+msgstr "Σύνολο δεδομένων"
+
+msgid "default.genres.sourceTexts"
+msgstr "Κείμενα πηγής"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Αξιολογητής"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Αξιολογητές"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "ΑΞ"

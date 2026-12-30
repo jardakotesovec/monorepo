@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "grid.action.addNote"
+msgstr "הוסף הערה"
+
+msgid "grid.action.addAuthor"
+msgstr "הוסף מחבר"
+
+msgid "grid.action.deleteAuthor"
+msgstr "מחק מחבר"
+
+msgid "grid.action.collapseAll"
+msgstr "כווץ הכול"
+
+msgid "grid.action.disable"
+msgstr "בטל"
+
+msgid "grid.action.search"
+msgstr "חיפוש"
+
+msgid "grid.action.preview"
+msgstr "תצוגה מקדימה"
+
+msgid "contributor.listPanel.preview"
+msgstr "תצוגה מקדימה"
+
+msgid "contributor.listPanel.preview.format"
+msgstr "תבנית"
+
+msgid "grid.user.mustChangePassword"
+msgstr "שינוי סיסמה"
+
+msgid "grid.user.mergeUsers"
+msgstr "מיזוג משתמשים"
+
+msgid "grid.user.mergeUsers.mergeUser"
+msgstr "מיזוג משתמש"
+
+msgid "grid.user.mergeUsers.allUsers"
+msgstr "כל המשתמשים הרשומים"
+
+msgid "grid.publication.itemSubmissionId"
+msgstr "מזהה הגשה"
+
+msgid "author.users.contributor.name"
+msgstr "שם"

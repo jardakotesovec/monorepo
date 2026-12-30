@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.browse"
+msgstr "Browse"
+
+msgid "plugins.block.browse.displayName"
+msgstr "Browse-block"
+
+msgid "plugins.block.browse.category"
+msgstr "Kategorier"
+
+msgid "plugins.block.developedBy.displayName"
+msgstr "\"Utvecklat av\"-block"
+
+msgid "plugins.block.developedBy.blockTitle"
+msgstr "Utvecklat av"
+
+msgid "plugins.block.information.displayName"
+msgstr "Informationsblock"
+
+msgid "plugins.block.information.link"
+msgstr "Information"
+
+msgid "plugins.block.languageToggle.displayName"
+msgstr "Språkväljarblock"
+
+msgid "plugins.block.makeSubmission.displayName"
+msgstr "\"Skicka in bidrag\"-block"
+
+msgid "plugins.block.makeSubmission.linkLabel"
+msgstr "Skicka in bidrag"
+
+msgid "plugins.generic.customBlockManager.customBlocks"
+msgstr "Anpassade block"
+
+msgid "plugins.generic.customBlockManager.blockName"
+msgstr "Blocknamn"
+
+msgid "plugins.generic.customBlockManager.addBlock"
+msgstr "Lägg till block"
+
+msgid "plugins.generic.customBlockManager.noneCreated"
+msgstr "Inga anpassade block har skapats."
+
+msgid "plugins.generic.customBlock.content"
+msgstr "Innehåll"
+
+msgid "plugins.generic.customBlock.nameSuffix"
+msgstr "(Anpassat block)"
+
+msgid "plugins.generic.customBlock.showName"
+msgstr "Visa namn"
+
+msgid "plugins.generic.customBlock.showName.description"
+msgstr "Visa detta blocks namn ovanför blockinnehållet."

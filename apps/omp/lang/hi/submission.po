@@ -1,0 +1,101 @@
+msgid ""
+msgstr ""
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "submission.copyedit"
+msgstr "प्रतिलिपि संपादन करना"
+
+# (pofilter) brackets: Added '{', '}'
+# (pofilter) pythonbraceformat: Unknown named placeholders in translation: {$round}
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "submission.round"
+msgstr "दौर&nbsp;{$round}"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "submissions.queuedReview"
+msgstr "समीक्षा में"
+
+msgid "submission.metadata"
+msgstr "मेटाडाटा"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "में एक नया सबमिशन शुरू करें"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "नई सबमिशन"
+
+msgid "submission.submit.upload"
+msgstr "सबमिशन अपलोड करें"
+
+# (pofilter) endpunc: Different punctuation at the end
+#, fuzzy
+msgid "submission.submit.privacyStatement"
+msgstr "गोपनीयता वाले कथन"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "submission.submit.contributorRole"
+msgstr "योगदानकर्ता की भूमिका"
+
+msgid "submission.submit.submissionFile"
+msgstr "सबमिशन फ़ाइल"
+
+msgid "submission.submit.metadata"
+msgstr "मेटाडाटा"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "submission.submit.nextSteps"
+msgstr "अगला कदम"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "submission.submit.generalInformation"
+msgstr "सामान्य जानकारी"
+
+# (pofilter) endpunc: Different punctuation at the end
+# (pofilter) simplecaps: Different capitalization
+msgid "submission.submit.userGroup"
+msgstr "मेरी भूमिका में प्रस्तुत करें..."
+
+msgid "submission.complete"
+msgstr "स्वीकृत"
+
+msgid "submission.incomplete"
+msgstr "स्वीकृति का इंतजार"
+
+msgid "submission.list.saveFeatureOrder"
+msgstr "क्रम सहेजें"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "publication.required.issue"
+msgstr "प्रकाशन को प्रकाशित करने से पहले उसे किसी अंक को सौंपा जाना चाहिए।"
+
+# (pofilter) brackets: Added '{', '}'
+# (pofilter) endpunc: Different punctuation at the end
+# (pofilter) pythonbraceformat: Unknown named placeholders in translation: {$issueName}, {$issueUrl}
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) xmltags: Added XML tags
+msgid "publication.publishedIn"
+msgstr "में प्रकाशित <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+# (pofilter) brackets: Added '{', '}'
+# (pofilter) endpunc: Different punctuation at the end
+# (pofilter) pythonbraceformat: Unknown named placeholders in translation: {$issueName}, {$issueUrl}
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) xmltags: Added XML tags
+msgid "publication.scheduledIn"
+msgstr "में प्रकाशन के लिए निर्धारित <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.status.published"
+msgstr "प्रकाशित"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "publication.datePublished"
+msgstr "प्रकाशित तिथि"
+
+msgid "reviewer.submission.abstract"
+msgstr "विवरण"

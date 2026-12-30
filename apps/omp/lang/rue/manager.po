@@ -1,0 +1,41 @@
+msgid ""
+msgstr ""
+"Language: rue\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"Вылучыти того хоснувателя? Не дозволит тото лоґувати ся тому хоснувательови "
+"до системы.\n"
+"\n"
+"Можеш опцийональні пояснити тому хоснувательови, чом його конто остало "
+"вылучене."
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "Інструкциі до коректы"
+
+msgid "manager.setup.editorDecision"
+msgstr "Рішыня редактора"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Для авторів"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Для бібліотекарів"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "Інструкциі для складача"
+
+msgid "manager.setup.layoutTemplates.title"
+msgstr "Наголовок"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Інструкциі односячы ся до авторской коректы"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Лінкуваня однесінь"
+
+msgid "manager.setup.publicationFormat.code"
+msgstr "Формат"

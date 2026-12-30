@@ -1,0 +1,456 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: gd\n"
+
+msgid "about.authorGuidelines"
+msgstr "Riaghailtean dha na h-ùghdaran"
+
+msgid "about.contact"
+msgstr "Fiosrachadh conaltraidh"
+
+msgid "about.copyrightNotice"
+msgstr "Brath na còrach-lethbhreac"
+
+msgid "about.editorialPolicies"
+msgstr "Poileasaidhean deasachaidh"
+
+msgid "about.focusAndScope"
+msgstr "Fòcas is sgòp"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Clàraich a-steach"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Dèan tagradh ùr"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Clàraich"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} no {$register} a dhèanamh tagradh."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} no {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Dèan tagradh ùr dhan earrann <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "coimhead air na tagraidhean agad a tha ri dhèiligeadh"
+
+msgid "about.openAccessPolicy"
+msgstr "Poileasaidh an inntrigidh fhosgailte"
+
+msgid "about.privacyStatement"
+msgstr "An aithris prìobhaideachd"
+
+msgid "about.publicationFrequency"
+msgstr "Tricead an fhoillseachaidh"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Liosta-chromagan ullachadh an tagraidh"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Mar phàirt dhen phròiseas tagraidh, bidh aig na h-ùghdaran cromag a chur ris na nithean a leanas air fad a dh’innse gu bheil an tagradh aca a’ gèilleadh ri gach aon dhiubh agus mur eil tagradh a’ gèilleadh ris na riaghailtean seo, dh’fhaoidte gun tèid a thilleadh dha na h-ùghdaran."
+
+msgid "about.submissions"
+msgstr "Tagraidhean"
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>AN AIRE!</h4>\n<p>Cha b’ urrainn dhan t-siostam sgrìobhadh thairis air an fhaidhle rèiteachaidh. Airson na h-atharraichean agad air an rèiteachadh a chur an sàs, feumaidh tu <tt>config.inc.php</tt> fhosgladh ann an deasaiche teacsa iomchaidh agus na tha san raon teacsa gu h-ìosal a chur an àite na susbaint ann.</p>"
+
+msgid "archive.archivesPageNumber"
+msgstr "Na tasg-lannan – Duilleag {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Geàrr-chunntas"
+
+msgid "article.authors"
+msgstr "Ùghdaran"
+
+msgid "article.details"
+msgstr "Mion-fhiosrachadh"
+
+msgid "article.metadata"
+msgstr "Meata-dàta"
+
+msgid "article.subject"
+msgstr "Faclan-luirg"
+
+msgid "author.submit"
+msgstr "Tagradh ùr"
+
+msgid "catalog.browseTitles"
+msgstr "Nithean ({$numTitles})"
+
+msgid "catalog.category.heading"
+msgstr "A h-uile nì"
+
+msgid "common.homePageHeader.altText"
+msgstr "Bann-cinn na duilleige-dachaigh"
+
+msgid "common.payment"
+msgstr "Pàigheadh"
+
+msgid "common.payments"
+msgstr "Pàighidhean"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Anailis dàta"
+
+msgid "default.genres.dataSet"
+msgstr "Seata dàta"
+
+msgid "default.genres.researchInstrument"
+msgstr "Ionnsramaid rannsachaidh"
+
+msgid "default.genres.researchMaterials"
+msgstr "Stuthan rannsachaidh"
+
+msgid "default.genres.researchResults"
+msgstr "Toraidhean rannsachaidh"
+
+msgid "default.genres.sourceTexts"
+msgstr "Teacsaichean tùsail"
+
+msgid "default.genres.transcripts"
+msgstr "Tar-sgrìobhaidhean"
+
+msgid "default.groups.abbrev.editor"
+msgstr "JE"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "SubM"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Lèirmheasaiche"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Manaidsear an fho-sgrìobhaidh"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Lèirmheasaichean"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Manaidsearan an fho-sgrìobhaidh"
+
+msgid "editor.article.coverImage"
+msgstr "Dealbh a’ chòmhdachaidh"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nTadhail air an làrach-lìn againn is leugh <a href=\"{$announcementUrl}\">am fios-naidheachd slàn</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Tha na mòr-dhuilleagan deiseil"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Iarr na mòr-dhuilleagan"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Fhuair sinn iarrtas am facal-faire agad airson na làraich-lìn {$siteTitle} ath-shuidheachadh.<br />\n<br />\nMur an do dh’iarr thusa seo, leig seachad am post-d agus agus cha tèid am facal-faire agad atharrachadh. Ma tha thu airson am facal-faire agad ath-shuidheachadh, briog air an URL gu h-ìosal.<br />\n<br />\nAth-shuidhich am facal-faire agam: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Dearbhadh ath-shuidheachadh an fhacail-fhaire"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Dearbhadh air tagradh"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nChruthaich thu cunntas aig {$contextName} ach feumaidh sinn an cunntas puist-d agad a dhearbhadh mus urrainn dhut a chleachdadh. Cha leig thu leas ach an ceangal gu h-ìosal a leantainn airson a dhearbhadh:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nMòran taing,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Dearbhadh a’ chunntais agad"
+
+msgid "grid.action.approveProof"
+msgstr "Thoir aonta dhan tionndadh dearbhaidh seo airson a ghabhail a-staigh sa mhòr-dhuilleag."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Fhuair an tionndadh dearbhaidh seo aonta agus thèid a ghabhail a-staigh sa mhòr-dhuilleag."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Thoir aonta foillseachaidh dhan ghailearaidh seo.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Thoir an t-aonta air falbh on ghailearaidh seo.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Aonta a’ ghailearaidh"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Air aontachadh"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "A’ feitheamh ri aonta"
+
+msgid "help.goToEditPage"
+msgstr "Deasaich {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Till gu toraidhean an luirg"
+
+msgid "log.editor.archived"
+msgstr "Chaidh an tagradh {$submissionId} a chur dhan tasg-lann."
+
+msgid "log.editor.editorAssigned"
+msgstr "Chaidh {$editorName} iomruineadh dhan tagradh {$submissionId} mar dheasaiche."
+
+msgid "log.editor.restored"
+msgstr "Chaidh an tagradh {$submissionId} aiseag dhan chiutha."
+
+msgid "log.proofread.assign"
+msgstr "Dh’iomruin {$assignerName} {$proofreaderName} airson dearbh-leughadh a dhèanamh air an tagradh {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "Chuir {$proofreaderName} {$submissionId} airson sgeidealachadh."
+
+msgid "log.review.reviewAccepted"
+msgstr "Ghabh {$reviewerName} ri lèirmheas cuairt {$round} mu choinneamh tagraidh {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "Dhiùlt {$reviewerName} lèirmheas cuairt {$round} mu choinneamh tagradh {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "Chaidh {$reviewDueDate} a shuidheachadh le {$reviewerName} mar cheann-là lìbhrigidh airson lèirmheas cuairt {$round} dhen tagradh {$submissionId}."
+
+msgid "manager.language.submissions"
+msgstr "Tagraidhean"
+
+msgid "manager.people.confirmDisable"
+msgstr "A bheil thu airson an cleachdaiche seo a chur à comas? Ma nì thu seo, chan urrainn dhan chleachdaiche clàradh a-steach dhan t-siostam tuilleadh.\n\n’S urrainn dhut innse dhan chleachdaiche carson a chuir thu an cunntas aca à comas."
+
+msgid "manager.sections.policy"
+msgstr "Poileasaidh na h-earrainn"
+
+msgid "manager.setup.announcements"
+msgstr "Fiosan-naidheachd"
+
+msgid "manager.setup.editorDecision"
+msgstr "Co-dhùnadh deasaiche"
+
+msgid "manager.setup.generalInformation"
+msgstr "Fiosrachadh coitcheann"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Do dh’ùghdaran"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Do leabhar-lannaichean"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Dhan luchd-leughaidh"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Nithean air gach duilleag"
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN air loidhne"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN clò-bhualaidh"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Stiùireadh dearbhaidh"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Ceangladh nan reifreansan"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Faclan-luirg"
+
+msgid "navigation.infoForAuthors"
+msgstr "Do dh’ùghdaran"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Fiosrachadh do dh’ùghdaran"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Do leabhar-lannaichean"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Fiosrachadh do leabhar-lannaichean"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "A’ feitheamh ri aonta."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Tagh cleachdaiche airson mòr-dhuilleagan a chruthachadh leis a’ cheangal "
+"“Iomruin” ann an liosta nan com-pàirtichean."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "A’ feitheamh ris na mòr-dhuilleagan."
+
+msgid "notification.type.editing"
+msgstr "Tachartasan deasachaidh"
+
+msgid "notification.type.public"
+msgstr "Fiosan-naidheachd poblach"
+
+msgid "notification.type.reviewing"
+msgstr "Lèirmheasadh thachartasan"
+
+msgid "notification.type.site"
+msgstr "Tachartasan na làraich"
+
+msgid "notification.type.submissions"
+msgstr "Tachartas tagraidh"
+
+msgid "notification.type.userComment"
+msgstr "Thug leughadair seachad beachd air “{$title}”"
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Neo-ghnìomhach)"
+
+msgid "publication.publicationDate"
+msgstr "Ceann-là an fhoillseachaidh"
+
+msgid "publication.publishedIn"
+msgstr "Air fhoillseachadh ann an <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Gu bhith fhoillseachadh ann an <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "Moladh"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Ceuman lèirmheis"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Tagh moladh agus cuir an lèirmheas airson am pròiseas a choileanadh. Feumaidh tu lèirmheas a chur a-steach no faidhle a luchdadh suas mus tagh thu moladh."
+
+msgid "search.authorDetails"
+msgstr "Mion-fhiosrachadh mun ùghdar"
+
+msgid "search.results.orderBy"
+msgstr "Cuir na toraidhean air dòigh a rèir"
+
+msgid "search.results.orderBy.author"
+msgstr "Ùghdar"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Fèillmhorachd (a-riamh)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Fèillmhorachd (am mìos seo chaidh)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Buntainneas"
+
+msgid "search.results.orderDir.asc"
+msgstr "A’ dìreadh"
+
+msgid "search.results.orderDir.desc"
+msgstr "A’ teàrnadh"
+
+msgid "section.abbreviation"
+msgstr "Giorrachadh"
+
+msgid "section.any"
+msgstr "Earrann sam bith"
+
+msgid "section.section"
+msgstr "Earrann"
+
+msgid "section.title"
+msgstr "Tiotal na h-earrainn"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Airson an ùghdair is an deasaiche"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Airson an deasaiche"
+
+msgid "submission.complete"
+msgstr "Air aontachadh"
+
+msgid "submission.copyediting"
+msgstr "Grinn-deasachadh"
+
+msgid "submission.dashboard.view.published"
+msgstr "Foillsichte"
+
+msgid "submission.forTheEditors"
+msgstr "Dhan luchd-leughaidh"
+
+msgid "submission.incomplete"
+msgstr "A’ feitheamh ri aonta"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "URL de shusbaint air òstair cèin"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Bidh a’ mhòr-dhuilleag seo ri làimh air làrach-lìn fa leth."
+
+msgid "submission.pageProofs"
+msgstr "Dearbh-leughadh"
+
+msgid "submission.round"
+msgstr "Cuairt&nbsp;{$round}"
+
+msgid "submission.sectionOptions"
+msgstr "Roghainnean na h-earrainn"
+
+msgid "submission.stage.published"
+msgstr "Foillsichte"
+
+msgid "submission.status.published"
+msgstr "Foillsichte"
+
+msgid "submission.submit.contributorRole"
+msgstr "Dreuchd neach-pàirteachaidh"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Tòisich air tagradh ùr ann an"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Tagradh ùr"
+
+msgid "submission.submit.privacyStatement"
+msgstr "An aithris prìobhaideachd"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Liosta-chromagan an tagraidh"
+
+msgid "submission.submit.userGroup"
+msgstr "Cuir e ’s mi nam dhreuchd a leanas…"
+
+msgid "submissions.queuedReview"
+msgstr "Fo lèirmheas"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Cha b’ urrainn dhuinn a’ mhòr-dhuilleag a dh’iarr thu a lorg."
+
+msgid "user.profile.profileImage"
+msgstr "Dealbh na pròifil"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Feumaidh tu gabhail ri aithris prìobhaideachd na làraich seo."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Chan eil am facal-faire a chuir thu a-steach fada gu leòr."
+
+msgid "user.register.otherContextRoles"
+msgstr "Iarr na dreuchdan a leanas."
+
+msgid "user.register.privacyStatement"
+msgstr "An aithris prìobhaideachd"
+
+msgid "user.register.reviewerInterests"
+msgstr "Aithneachadh de dh’ùidhean lèirmheis (raointean chuspairean agus dòighean rannsachaidh):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Tha, iarr dreuchd {$userGroup}."
+
+msgid "section.sections"
+msgstr "Earrannan"
+
+msgid "archive.archives"
+msgstr "Na tasg-lannan"

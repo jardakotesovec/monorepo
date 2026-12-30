@@ -1,0 +1,52 @@
+# Renat Gaysin <renat@astrin.uz>, 2022.
+# OBIDJON ABDULLOYEV <obidjon1987@mail.ru>, 2024.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-03-03 02:39+0000\n"
+"Last-Translator: OBIDJON ABDULLOYEV <obidjon1987@mail.ru>\n"
+"Language-Team: Uzbek (latin) <http://translate.pkp.sfu.ca/projects/ojs/admin/"
+"uz_Latn/>\n"
+"Language: uz@latin\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "admin.settings"
+msgstr "Sozlamalar"
+
+msgid "admin.settings.security.rateLimit.enable"
+msgstr "Yoqish"
+
+msgid "admin.cli.tool.jobs.pagination.current"
+msgstr "Hozirgi"
+
+msgid ""
+"admin.scheduledTask.usageStatsLoader.invalidLogEntry.issueAssocTypeNoMatch"
+msgstr "Raqam ID raqami ro'yxatga olish jurnalidagi ID raqamiga mos kelmaydi."
+
+#, fuzzy
+#~ msgid "admin.settings.info.success"
+#~ msgstr "Sayt ma'lumotlari muvaffaqiyatli yangilandi."
+
+#, fuzzy
+#~ msgid "admin.settings.config.success"
+#~ msgstr "Sayt konfiguratsiyasi sozlamalari muvaffaqiyatli yangilandi."
+
+#, fuzzy
+#~ msgid "admin.settings.appearance.success"
+#~ msgstr "Sayt dizayni sozlamalari muvaffaqiyatli yangilandi."
+
+#~ msgid "admin.languages.downloadUnavailable"
+#~ msgstr ""
+#~ "<p> Public Knowledge Project  veb-serveridan tillar paketini yuklashning "
+#~ "hozir imkoniyati mavjud emas, chunki :</p>\n"
+#~ "\t<ul>\n"
+#~ "\t\t<li>Sizning serveringizda GNU «tar» utiliti o'rnatilmagan yoki uning "
+#~ "bajarilishiga server tomonidan ruxsat berilmagan.</li>\n"
+#~ "\t\t<li>OJS  odatda «registry/locales.xml» da joylashgan tillar "
+#~ "ro'yxatini o'zgartira olmaydi </li>\n"
+#~ "\t</ul>\n"
+#~ "<p> Tillar paketini PKP</a> ning <a href=\"http://pkp.sfu.ca\"> veb-"
+#~ "saytidan alohida yuklab olish mumkin </p>.  "

@@ -1,0 +1,89 @@
+// "How to Cite". In 3.6 a press has these styles from the plugin, a journal from the theme.
+
+// The styles of the plugin put the text and its button side by side.
+.obj_monograph_full .item.citation {
+	display: block;
+}
+
+.citation_display {
+
+	.csl-left-margin,
+	[aria-hidden="true"] {
+		display: none;
+	}
+
+	.citation_formats {
+		margin-top: 1em;
+		border: @form-border;
+		border-radius: 2px;
+	}
+
+	.citation_formats_button {
+		position: relative;
+		background: transparent;
+		border: none;
+		border-bottom-left-radius: 0;
+		border-bottom-right-radius: 0;
+		box-shadow: none;
+		padding: 0 1em;
+		width: 100%;
+		min-height: 2.5em;
+		text-align: left;
+
+		&:after {
+			.fa();
+			content: @icon-caret-down;
+			position: absolute;
+			top: 50%;
+			right: 1em;
+			transform: translate(0, -50%);
+		}
+
+		&[aria-expanded="true"]:after {
+			content: @icon-caret-up;
+		}
+
+		&:focus {
+			outline: 0;
+		}
+	}
+
+	.citation_formats_styles {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+
+		a {
+			display: block;
+			padding: 0.5em 1em;
+			border-bottom: 1px solid #bbb;
+			font-size: 0.75rem;
+			text-decoration: none;
+
+			&:focus {
+				outline: 0;
+			}
+		}
+
+		li:last-child a {
+			border-bottom: none;
+		}
+	}
+
+	.citation_formats_list .label {
+		padding: 1em 1em 0.25em 1em;
+	}
+
+	.citation_formats_styles + .label {
+		border-top: 1px solid #bbb;
+	}
+
+	span {
+		margin-right: 0.5em;
+	}
+
+	// Another style has taken the place of the one before.
+	.fade-in {
+		transition: opacity 0.5s ease;
+	}
+}

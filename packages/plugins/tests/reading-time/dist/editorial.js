@@ -1,0 +1,1 @@
+(function(){var{registry:e,modules:t}=pkp,{t:n}=t.useLocalize.useLocalize();e.extendForm(`publicationTitleAbstract`,(e,{publication:t})=>e.addFieldText(`readingTime`,{label:n(`plugins.readingTime.readingTime`),description:n(`plugins.readingTime.readingTime.description`),value:t.readingTime??``}))})();

@@ -1,0 +1,16 @@
+msgid ""
+msgstr ""
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.crossref.error.publisherNotConfigured"
+msgstr "ناشر مجله مشخص نشده است! شما باید در <a href=\"{$journalSettingsUrl}\" target=\"_blank\">صفحه تنظیمات مجله</a> ناشر آن را اضافه کنید"
+
+msgid "plugins.importexport.crossref.error.issnNotConfigured"
+msgstr "شاپای مجله مشخص نشده است! شما باید در <a href=\"{$journalSettingsUrl}\" target=\"_blank\">صفحه تنظیمات مجله</a> شاپای آن را اضافه کنید"
+
+#,fuzzy
+msgid "plugins.importexport.crossref.registrationIntro"
+msgstr "اگر می خواهید از این افزونه برای ثبت مستقیم DOI با Crossref استفاده کنید، به نام کاربری و رمز عبور (از <a href=\"http://www.crossref.org\" target=\"_blank\">Crossref</a>) نیاز خواهید داشت. اگر شما نام کاربری و رمز عبور خود را ندارید، همچنان می توانید اطلاعات مجله را به فرمت XML Crossref برون دهی کنید، اما نمی توانیدشناسه DOI خود از طریق Crossref ثبت کنید."

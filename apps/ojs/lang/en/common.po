@@ -1,0 +1,28 @@
+# Dorien van Rheenen <d.van.rheenen@rug.nl>, 2023.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-09-27T09:47:20-07:00\n"
+"PO-Revision-Date: 2023-04-28 14:09+0000\n"
+"Last-Translator: Dorien van Rheenen <d.van.rheenen@rug.nl>\n"
+"Language-Team: English <http://translate.pkp.sfu.ca/projects/pkp-lib/common/"
+"en/>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.13.1\n"
+
+msgid "about.contact"
+msgstr "Contact"
+
+msgid "common.captcha.needsScript"
+msgstr "This form is protected against spam. To send it, please switch on JavaScript in your browser, or write to the contact of the journal."
+
+msgid "common.queue.long.active"
+msgstr "All Active"
+
+msgid "navigation.browseByAuthor"
+msgstr "By Author"

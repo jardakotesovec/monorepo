@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# (pofilter) endpunc: Different punctuation at the end
+# (pofilter) simplecaps: Different capitalization
+msgid "admin.contexts.form.titleRequired"
+msgstr "शीर्षक आवश्यक है।"
+
+# (pofilter) endpunc: Different punctuation at the end
+# (pofilter) simplecaps: Different capitalization
+msgid "admin.contexts.form.pathRequired"
+msgstr "एक पथ की आवश्यकता है।"
+
+# (pofilter) endpunc: Different punctuation at the end
+# (pofilter) sentencecount: Different number of sentences: 1 ≠ 2
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"पथ में केवल अक्षर, संख्या और अक्षर _ और - शामिल हो सकते हैं। यह एक पत्र या संख्या के साथ "
+"शुरू और समाप्त होना चाहिए।"

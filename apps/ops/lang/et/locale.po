@@ -1,0 +1,837 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: et\n"
+
+msgid "about.authorGuidelines"
+msgstr "Juhised autoritele"
+
+msgid "about.contact"
+msgstr "Kontakt"
+
+msgid "about.copyrightNotice"
+msgstr "Autoriõiguse teatis"
+
+msgid "about.editorialPolicies"
+msgstr "Toimetuspoliitika"
+
+msgid "about.focusAndScope"
+msgstr "Fookus ja ulatus"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Logi sisse"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Sisesta uus kaastöö"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Registreeru"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Kaastöö esitamiseks on vajalik {$login} või {$register}."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} või {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Sisesta uus kaastöö rubriiki <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "vaata oma pooleliolevaid kaastöid"
+
+msgid "about.openAccessPolicy"
+msgstr "Avatud juurdepääsu poliitika"
+
+msgid "about.privacyStatement"
+msgstr "Privaatsusavaldus"
+
+msgid "about.publicationFrequency"
+msgstr "Ilmumissagedus"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Kaastöö esitamise kontrollnimekiri"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Kaastöö esitamise protsessi osana peavad autorid kinnitama, et nende kaastöö vastab kõigile järgnevatele nõuetele, ning tekstid, mis neid juhiseid ei järgi, võidakse autoritele tagastada."
+
+msgid "about.submissions"
+msgstr "Kaastööd"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Tee võib sisaldada ainult tähti, numbreid ja märke _ ja -. See peab algama ja lõppema tähe või numbriga."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Tee on kohustuslik."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Pealkiri on kohustuslik."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Märgitud lokaadid võivad olla mittetäielikud."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>TÄHELEPANU!</h4>\n<p>Süsteem ei saanud automaatselt konfiguratsiooni faili üle kirjutada. Konfiguratsiooni muudatuste rakendamiseks peate avama faili <tt>config.inc.php</tt> sobivas tekstiredaktoris ja asendama selle sisu allolevast tekstiväljast pärit sisuga.</p>"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "See rubriik ei võta enam kaastöid vastu."
+
+msgid "archive.archivesPageNumber"
+msgstr "Arhiiv - lehekülg {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Sisukokkuvõte"
+
+msgid "article.authors"
+msgstr "Autorid"
+
+msgid "article.details"
+msgstr "Üksikasjad"
+
+msgid "article.metadata"
+msgstr "Metaandmed"
+
+msgid "article.subject"
+msgstr "Märksõnad"
+
+msgid "author.submit"
+msgstr "Uus kaastöö"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} onjekti"
+
+msgid "catalog.category.heading"
+msgstr "Kõik objektid"
+
+msgid "common.homePageHeader.altText"
+msgstr "Kodulehe päis"
+
+msgid "common.payment"
+msgstr "Makse"
+
+msgid "common.payments"
+msgstr "Maksed"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Andmeanalüüs"
+
+msgid "default.genres.dataSet"
+msgstr "Andmestik"
+
+msgid "default.genres.researchInstrument"
+msgstr "Uurimisinstrument"
+
+msgid "default.genres.researchMaterials"
+msgstr "Uurimismaterjalid"
+
+msgid "default.genres.researchResults"
+msgstr "Uurimistulemused"
+
+msgid "default.genres.sourceTexts"
+msgstr "Lähtetekstid"
+
+msgid "default.genres.transcripts"
+msgstr "Transkriptsioonid"
+
+msgid "default.groups.abbrev.editor"
+msgstr "AT"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "Ret"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "TelH"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Retsensent"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Tellimuste haldur"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Retsensendid"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Tellimuste haldurid"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Määra DOI {$pubId} sellele {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI {$pubId} on määratud. DOI redigeerimiseks külastage<a href=\"{$doiManagementLink}\">DOI haldamise lehte</a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI-d ei saa määrata, kuna kohandatud järelliide puudub."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI-d {$pubId} ei saa määrata, kuna see sisaldab lahendamata mustrit."
+
+msgid "doi.editor.assigned"
+msgstr "DOI on määratud sellele {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Näed DOI eelvaadet. Vali märkeruut ja salvesta vorm DOI määramiseks."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Kustuta"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Kas oled kindel, et soovid kustutada olemasoleva DOI?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI-d ei saa määrata, kuna kohandatud järelliide puudub."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Määra"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI peab algama {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "lõppfail"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Antud DOI järelliide on juba kasutusel teise avaldatud elemendi jaoks. Palun sisesta igale elemendile unikaalne DOI järelliide."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI peab algama eesliitega {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI-d ei saa määrata, kuna see sisaldab lahendamata mustrit."
+
+msgid "doi.editor.preview.objects"
+msgstr "Object"
+
+msgid "doi.editor.preview.publication"
+msgstr "Selle väljaande DOI on {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Sellele väljaandele ei ole DOI-d määratud."
+
+msgid "doi.manager.displayName"
+msgstr "DOI-d"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Määra DOI-d uuesti"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Kas oled kindel, et soovid kustutada kõik olemasolevad DOI-d?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Kui muudad oma DOI konfiguratsiooni, siis juba määratud DOI-sid see ei mõjuta. Kui DOI konfiguratsioon on salvestatud, kasuta seda nuppu olemasolevate DOI-de kustutamiseks, et uued seadistused hakkaksid kehtima ka olemasolevate objektide puhul."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Palun sisesta DOI järelliite muster lõppfailide jaoks."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "küljendatud lõppfailide jaoks"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Palun vali avaldamisobjektid, millele määratakse digitaalobjekti identifikaatorid (DOI):"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Kaanepilt"
+
+msgid "editor.issues.pages"
+msgstr "Leheküljed"
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Kõik failid, mis on juba üles laaditud mis tahes esitamise etapis, saab lisada korrektuuride loendisse, märkides alloleva märkeruudu \"Kaasa\" ja klõpsates \"Otsi\": kõik saadaolevad failid loetletakse ja neid saab valida kaasamiseks."
+
+msgid "editor.submissionArchive"
+msgstr "Kaastööde arhiiv"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Makse summa"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Makse summa valuuta, näiteks USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Makse tüübi nimi"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nKülastage meie veebilehte, et lugeda <a href=\"{$announcementUrl}\">täielikku teadet</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Küljendatud lõppfailid on valmis"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Esitatud kaastöö {$submissionId} on tootmiseks valmis ajakirjas {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Oleme saanud taotluse teie parooli lähtestamiseks veebisaidil {$siteTitle}.<br />\n<br />\nKui te ei esitanud seda taotlust, palun ignoreerige seda e-kirja ja teie parooli ei muudeta. Kui soovite oma parooli lähtestada, klõpsake alloleval lingil.<br />\n<br />\nLähtesta minu parool: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Parooli lähtestamise kinnitus"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nOlete loonud kasutajakonto ajakirjas {$contextName}, kuid enne selle kasutamist peate kinnitama oma e-posti aadressi. Selleks klikkige lihtsalt allpool olevale lingile:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nParimate soovidega<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Kinnitage oma kasutajakonto"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nOlete loonud kasutajakonto ajakirjas {$siteTitle}, kuid enne selle kasutamist peate kinnitama oma e-posti aadressi. Selleks klikkige lihtsalt allpool olevale lingile:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nParimate soovidega<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Kinnitage oma kasutajakonto"
+
+msgid "grid.action.addGalley"
+msgstr "Lisa lõppfail"
+
+msgid "grid.action.approveProof"
+msgstr "Kinnita see korrektuur küljenduses kasutamiseks."
+
+msgid "grid.action.pageProofApproved"
+msgstr "See korrektuur on kinnitatud küljenduses kasutamiseks."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Kiida avaldamiseks lõppfail heaks</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Eemalda selle lõppfaili heakskiit.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Lõppfaili heakskiitmine"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Heakskiidetud"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Ootab heakskiitu"
+
+msgid "grid.genres.title.short"
+msgstr "Komponendid"
+
+msgid "help.goToEditPage"
+msgstr "Muuda {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Tagasi otsingutulemuste juurde"
+
+msgid "log.editor.archived"
+msgstr "Kaastöö{$submissionId} on arhiveeritud."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} on määratud kaastöö {$submissionId} toimetajaks."
+
+msgid "log.editor.restored"
+msgstr "Kaastöö{$submissionId} on uuesti järjekorda pandud."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} on määranud {$proofreaderName} kaastöö{$submissionId} korrektoriks."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} on esitanud kaastöö {$submissionId} ajatamiseks."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} on aktsepteerinud kaastöö ringi {$round} retsensiooni{$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} on keeldunud kaastöö ringi {$round} retsensioonist{$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "Kaastöö ringi {$round} retsensioon {$submissionId} {$reviewerName} poolt on määratud {$reviewDueDate}."
+
+msgid "mailable.layoutComplete.name"
+msgstr "Küljendatud lõppfailid on valmis"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Uus versioon on loodud"
+
+msgid "manager.language.forms"
+msgstr "Vormid"
+
+msgid "manager.language.submissions"
+msgstr "Esitatud kaastööd"
+
+msgid "manager.language.ui"
+msgstr "Kasutajaliides"
+
+msgid "manager.people.allUsers"
+msgstr "Kõik registreeritud kasutajad"
+
+msgid "manager.people.confirmDisable"
+msgstr "Kas blokeerida see kasutaja? See takistab kasutajal süsteemi sisselogimist.\n\nSoovi korral võite kasutajale selgitada nende konto blokeerimise põhjust."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Registreeri olemasolev kasutaja"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Valige kasutaja (või mitu), keda soovite liita teise kasutajakontoga (nt kui kellelgi on kaks kasutajakontot). Esimesena valitud konto(d) kustutatakse ja nende esitatud artiklid, ülesanded jne omistatakse teisele kontole."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Valige kasutaja, kellele omistatakse eelmiste kasutajate autorlus, toimetamisülesanded jne."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Ärge nõudke sisukokkuvõtet"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Kas oled kindel, et soovid selle rubriigi püsivalt kustutada?"
+
+msgid "manager.sections.create"
+msgstr "Loo rubriik"
+
+msgid "manager.sections.policy"
+msgstr "Rubriigi poliitika"
+
+msgid "manager.sections.wordCount"
+msgstr "Sõnade arv"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "Piira kokkuvõtte sõnade arvu selles rubriigis (0 ilma piiranguta)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Sisu"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Lisa teabe üksus"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Lisa kontrollnimekirja üksus"
+
+msgid "manager.setup.addItem"
+msgstr "Lisa üksus"
+
+msgid "manager.setup.addNavItem"
+msgstr "Lisa üksus"
+
+msgid "manager.setup.addSponsor"
+msgstr "Lisa sponsoreeriv organisatsioon"
+
+msgid "manager.setup.announcements"
+msgstr "Teadaanded"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Sissejuhatus"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Sisestage teave, mis peaks ilmuma teie teadaannete lehel."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Samm 5. Välimuse kohandamine"
+
+msgid "manager.setup.details"
+msgstr "Üksikasjad"
+
+msgid "manager.setup.discipline"
+msgstr "Akadeemiline valdkond ja alamvaldkonnad"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(Nt ajalugu; haridus; sotsioloogia; psühholoogia; kultuuriuuringud; õigus)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Toimetaja otsus"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Tagasipõrkamise aadress"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Iga kohaletoimetamata e-kiri tekitab veateate sellel aadressil."
+
+msgid "manager.setup.emailSignature"
+msgstr "Allkiri"
+
+msgid "manager.setup.emails"
+msgstr "E-posti identifitseerimine"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Luba teadaanded"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Fookus ja käsitlusala"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Autoritele oma töö indekseerimiseks"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Põhikontakti e-postiaadress on nõutav."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Põhikontakti nimi on nõutav."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Retsenseerijate arv kaastöö kohta on nõutav."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Toe e-postiaadress on nõutav."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Toe nimi on nõutav."
+
+msgid "manager.setup.generalInformation"
+msgstr "Üldine teave"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Samm 1. Üksikasjad"
+
+msgid "manager.setup.guidelines"
+msgstr "Juhised"
+
+msgid "manager.setup.information"
+msgstr "Teave"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Autoritele"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Raamatukoguhoidjatele"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Lugejatele"
+
+msgid "manager.setup.institution"
+msgstr "Asutus"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Üksusi leheküljel"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Piirake üksuste arvu (näiteks kaastööd, kasutajad või toimetamisülesanded) loendis enne järgmiste üksuste kuvamist järgmisel lehel."
+
+msgid "manager.setup.labelName"
+msgstr "Sildi nimi"
+
+msgid "manager.setup.lists"
+msgstr "Loendid"
+
+msgid "manager.setup.look"
+msgstr "Välimus"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Põhiliste toimetamisetappide haldamine"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Haldamise ja avaldamise seadistamine"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Pildifaili ei ole üles laetud."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Stiililehte ei ole üles laetud."
+
+msgid "manager.setup.note"
+msgstr "Märkus"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Kuva avalehel"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Mitu teadaannet kuvada avalehel. Jätke see tühjaks, et mitte midagi kuvada."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Lehelingid"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Piira kuvatavate linkide arvu järgnevatele lehtedele loendis."
+
+msgid "manager.setup.onlineIssn"
+msgstr "Online ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Põhimõtted"
+
+msgid "manager.setup.printIssn"
+msgstr "Trükiversiooni ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Korrektuurijuhised"
+
+msgid "manager.setup.publisher"
+msgstr "Kirjastaja"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Viidete linkimine"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Kasutajad peavad registreeruma ja sisse logima, et vaadata vaba juurdepääsuga sisu."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Retsenseerimise juhised"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Automaatsed e-kirjaga meeldetuletused"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Piira ligipääs failile"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Retsensendid ei saa esituse faili juurde enne, kui nad on nõustunud seda retsenseerima."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Retsensendi ühe-klikiga juurdepääs"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Lisa retsensentidele saadetavatesse e-posti kutsetesse turvaline link."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Otsingumootorite indekseerimine"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Aidake otsingumootorite, nagu Google, avastada ja kuvada teie saiti. Soovitame esitada oma <a href=\"{$sitemapUrl}\" target=\"_blank\">saidikaart</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Rubriigid ja rubriigitoimetajad"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Näita alati lõppversiooni linke ja märgi piiratud juurdepääs."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Saidile juurdepääs"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(Nt fotosüntees; mustad augud; nelja värvi kaardi probleem; Bayesi teooria)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Märksõnad"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Pakkuge autorile näidisena märksõnu või teemasid"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Kaastöö esitamise juhised"
+
+msgid "manager.setup.submissions.description"
+msgstr "Autorite juhised, autoriõigus ja indekseerimine (sh registreerimine)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(Nt ajalooline uurimus; kvaasieksperiment; kirjandusanalüüs; küsitlus/intervjuu)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Tüüp (meetod/lähenemine)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Pakkuge näiteid asjakohastest uurimistüüpidest, meetoditest ja lähenemisviisidest selles valdkonnas"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Pealkirja pilt"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Pealkirja tekst"
+
+msgid "manager.setup.userRegistration"
+msgstr "Kasutaja registreerimine"
+
+msgid "navigation.infoForAuthors"
+msgstr "Autoritele"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Informatsioon autoritele"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Raamatukoguhoidjatele"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Informatsioon raamatukoguhoidjatele"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Ootab heakskiitu."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Määra kasutaja lõppfaili loomiseks, kasutades osalejate nimekirjas olevat "
+"määramise linki."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Ootel olevad lõppfailid."
+
+msgid "notification.type.editing"
+msgstr "Toimetamise sündmused"
+
+msgid "notification.type.public"
+msgstr "Avalikud teadaanded"
+
+msgid "notification.type.reviewing"
+msgstr "Retsenseerimise sündmused"
+
+msgid "notification.type.site"
+msgstr "Saidi sündmused"
+
+msgid "notification.type.submissions"
+msgstr "Esitamise sündmused"
+
+msgid "notification.type.userComment"
+msgstr "Lugeja on jätnud kommentaari artikli \"{$title}\" kohta"
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Mitteaktiivne)"
+
+msgid "publication.publicationDate"
+msgstr "Avaldamiskuupäev"
+
+msgid "publication.publishedIn"
+msgstr "Avaldatud numbris<a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Ajatatud avaldamiseks väljaandes <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "Soovitus"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Retsensiooni etapid"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Valige soovitus ja esitage retsensioon protsessi lõpetamiseks. Soovituse valimisel peate sisestama retsensiooni või laadima üles faili."
+
+msgid "search.authorDetails"
+msgstr "Autori üksikasjad"
+
+msgid "search.results.orderBy"
+msgstr "Tulemuste järjestamine"
+
+msgid "search.results.orderBy.author"
+msgstr "Autor"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Populaarsus (läbi aegade)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Populaarsus (viimane kuu)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Asjakohasus"
+
+msgid "search.results.orderDir.asc"
+msgstr "Kasvav"
+
+msgid "search.results.orderDir.desc"
+msgstr "Kahanev"
+
+msgid "section.abbreviation"
+msgstr "Lühend"
+
+msgid "section.any"
+msgstr "Mistahes rubriik"
+
+msgid "section.section"
+msgstr "Rubriik"
+
+msgid "section.title"
+msgstr "Rubriigi pealkiri"
+
+msgid "stats.publications.abstracts"
+msgstr "Kokkuvõtted"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Kokkuvõtete vaatamiste koguarv kuupäeva järgi"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Failide vaatamiste koguarv kuupäeva järgi"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Autorile ja toimetajale"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Toimetajale"
+
+msgid "submission.complete"
+msgstr "Kinnitatud"
+
+msgid "submission.copyediting"
+msgstr "Toimetamine"
+
+msgid "submission.dashboard.view.published"
+msgstr "Avaldatud"
+
+msgid "submission.forTheEditors"
+msgstr "Lugejatele"
+
+msgid "submission.incomplete"
+msgstr "Ootab kinnitamist"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "Kaugmajutatud sisu URL"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "See lõppfail on saadaval eraldi veebisaidil."
+
+msgid "submission.pageProofs"
+msgstr "Korrektuuri lugemine"
+
+msgid "submission.queries.production"
+msgstr "Tootmise arutelud"
+
+msgid "submission.round"
+msgstr "Ring&nbsp;{$round}"
+
+msgid "submission.sectionNotFound"
+msgstr "Selle kaastöö rubriiki ei leitud."
+
+msgid "submission.sectionOptions"
+msgstr "Rubriigi valikud"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Ainult toimetuse liikmetel on lubatud sellesse rubriiki kaastöid esitada."
+
+msgid "submission.stage.published"
+msgstr "Avaldatud"
+
+msgid "submission.status.published"
+msgstr "Avaldatud"
+
+msgid "submission.status.scheduled"
+msgstr "Ajatatud"
+
+msgid "submission.submit.contributorRole"
+msgstr "Kaasautori roll"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Alusta uut kaastööd väljaandes"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Uus kaastöö"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Privaatsuspoliitika"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Esitamise kontrollnimekiri"
+
+msgid "submission.submit.userGroup"
+msgstr "Esita oma rollis kui..."
+
+msgid "submissions.queuedReview"
+msgstr "Retsenseerimisel"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Soovitud lõplikku versiooni ei leitud."
+
+msgid "user.profile.profileImage"
+msgstr "Profiilipilt"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Peate nõustuma selle saidi privaatsusavaldusega."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Sisestatud parool ei ole piisavalt pikk."
+
+msgid "user.register.otherContextRoles"
+msgstr "Soovi järgmisi rolle."
+
+msgid "user.register.privacyStatement"
+msgstr "Privaatsusavaldus"
+
+msgid "user.register.reviewerInterests"
+msgstr "Määratlege oma retsenseerimise huvid (sisulised valdkonnad ja uurimismeetodid):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Jah, soovi {$userGroup} rolli."
+
+msgid "section.sections"
+msgstr "Rubriigid"
+
+msgid "archive.archives"
+msgstr "Arhiiv"

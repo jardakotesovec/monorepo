@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart"
+msgstr "Дата начала"
+
+msgid "plugins.generic.pfl.label.daysToPublication"
+msgstr "Дней на публикацию"
+
+msgid "plugins.generic.pfl.label.publisher"
+msgstr "Издатель"
+
+msgid "plugins.generic.pfl.label.yes"
+msgstr "Да"

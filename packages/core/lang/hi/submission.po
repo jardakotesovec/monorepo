@@ -1,0 +1,215 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi_IN\n"
+"Language-Team: Hindi <http://translate.pkp.sfu.ca/projects/ojs/author/hi/>\n"
+"Last-Translator: Dr. Tina Porwal <editor@granthaalayah.com>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2020-04-25 18:16+0000\n"
+"POT-Creation-Date: 2020-04-15 09:20-0700\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: Weblate 3.9.1\n"
+
+msgid "metadata.property.displayName.issue"
+msgstr "अंक"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "metadata.property.displayName.issn"
+msgstr "ISSN प्रिंट करें"
+
+msgid "metadata.property.displayName.title"
+msgstr "शीर्षक"
+
+msgid "metadata.property.displayName.abstract"
+msgstr "सार"
+
+msgid "submission.addFile"
+msgstr "फ़ाइल अपलोड करें"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "submission.changeComments"
+msgstr "में बदलो"
+
+msgid "submission.changeFile"
+msgstr "फ़ाइल बदलें"
+
+msgid "submission.citations.structured.label.title"
+msgstr "शीर्षक"
+
+msgid "submission.citations.structured.label.issue"
+msgstr "अंक"
+
+msgid "submission.dataCitations.title"
+msgstr "शीर्षक"
+
+msgid "submission.dataCitations.label.title"
+msgstr "शीर्षक"
+
+msgid "submission.dataCitations.label.year"
+msgstr "वर्ष"
+
+msgid "submission.comments.noComments"
+msgstr "कोई टिप्पणी नहीं"
+
+msgid "submission.comments.review"
+msgstr "समीक्षा"
+
+msgid "submission.comments.subject"
+msgstr "विषय"
+
+msgid "submission.dueDate"
+msgstr "नियत तारीख"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "submission.history.submissionEventLog"
+msgstr "इवेंट लोग"
+
+msgid "submission.informationCenter.metadata"
+msgstr "मेटाडाटा"
+
+msgid "submission.review"
+msgstr "समीक्षा"
+
+msgid "submissions.active"
+msgstr "सक्रिय"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "submissions.noSubmissions"
+msgstr "कोई सबमिशन नहीं"
+
+msgid "submissions.queuedEditing"
+msgstr "संपादन में"
+
+msgid "submission.start"
+msgstr "शुरू"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "submission.indexingInformation"
+msgstr "अनुक्रमण जानकारी"
+
+msgid "submission.titleAndAbstract"
+msgstr "शीर्षक और सार"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "submission.submit.form.subjectsRequired"
+msgstr "कृपया एक विषय दर्ज करें।"
+
+msgid "workflow.attachUploadedFiles"
+msgstr "सबमिशन वर्कफ़्लो के दौरान अपलोड की गई फ़ाइलें संलग्न करें, जैसे संशोधन या समीक्षा की जाने वाली फ़ाइलें।"
+
+msgid "submission.status.review"
+msgstr "समीक्षा में"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "submission.status.unassigned"
+msgstr "सौंपे नहीं गए"
+
+msgid "submission.status.published"
+msgstr "प्रकाशित"
+
+msgid "submission.upload.finalDraft"
+msgstr "फ़ाइल अपलोड करें"
+
+msgid "submission.upload.uploadFiles"
+msgstr "फ़ाइलें अपलोड करें"
+
+msgid "editor.submission.decision.accept"
+msgstr "सबमिशन स्वीकार करें"
+
+msgid "editor.submission.decision.decline"
+msgstr "सबमिशन घटाना"
+
+msgid "editor.submission.decision.resubmit"
+msgstr "समीक्षा के लिए पुनः सबमिट करें"
+
+msgid "submission.description"
+msgstr "विवरण"
+
+# (pofilter) brackets: Added '(', ')'
+msgid "submission.supplementary.creator"
+msgstr "फ़ाइल का निर्माता (या स्वामी)"
+
+msgid "submission.supplementary.subject"
+msgstr "विषय"
+
+msgid "submission.supplementary.publisher"
+msgstr "प्रकाशक"
+
+msgid "submission.query.subject"
+msgstr "विषय"
+
+msgid "submission.task.dueInterval.1week"
+msgstr "1 सप्ताह"
+
+msgid "submission.task.dueInterval.1month"
+msgstr "1 महीना"
+
+msgid "submission.list.reviewComplete"
+msgstr "सबमिशन की समीक्षा करें"
+
+msgid "grid.category.categories"
+msgstr "श्रेणियाँ"
+
+msgid "category.category"
+msgstr "श्रेणियाँ"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "category.coverImage"
+msgstr "आवरण छवि"
+
+msgid "submission.submit.placement.categories"
+msgstr "श्रेणियाँ"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "submission.submit.selectPrincipalContact"
+msgstr "संपादकीय पत्राचार के लिए प्रमुख संपर्क ।"
+
+msgid "submission.submissionFile"
+msgstr "सबमिशन फ़ाइल"
+
+msgid "submission.dashboard.view.published"
+msgstr "प्रकाशित"
+
+msgid "submission.dashboard.view.reviewAssignments.published"
+msgstr "प्रकाशित"
+
+msgid "submission.stage.published"
+msgstr "प्रकाशित"
+
+
+msgid "author.competingInterests"
+msgstr "प्रतिस्पर्धी रुचियां"
+
+msgid "reviewer.competingInterests"
+msgstr "प्रतिस्पर्धी रुचियां"
+
+msgid "publication.required.reviewStage"
+msgstr ""
+
+msgid "fileManager.upload.file"
+msgstr "फ़ाइल अपलोड करें"
+
+msgid "fileManager.upload.confirm"
+msgstr "पुष्टि करें"
+
+msgid "publication.reviewRound.optionNoDate"
+msgstr "राउंड {$round}"
+
+# (pofilter) endpunc: Different punctuation at the end
+#~ msgid "publication.issue.success"
+#~ msgstr "प्रकाशन की अंक का विवरण अद्यतन किया गया है ।"
+
+#~ msgid "editor.submission.decision.sendExternalReview"
+#~ msgstr "समीक्षा के लिए भेजें"
+
+# (pofilter) endpunc: Different punctuation at the end
+# (pofilter) simplecaps: Different capitalization
+msgid "workflow.review.externalReview"
+msgstr "समीक्षा"
+
+msgid "editor.submission.decision.promoteFiles.externalReview"
+msgstr ""

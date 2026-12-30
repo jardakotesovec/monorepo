@@ -1,0 +1,42 @@
+// Icons of Font Awesome 4, for :before and :after.
+.fa() {
+	display: inline-block;
+	font: normal normal normal 14px/1 FontAwesome; // shortening font declaration
+	font-size: inherit; // can't have font-size inherit on line above, so need to override
+	text-rendering: auto;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	transform: translate(0, 0); // ensures no half-pixel rendering in firefox
+}
+
+// Variables for specific icons when extending .fa
+@icon-arrow-left: "\f060";
+@icon-calendar: "\f073";
+@icon-caret-down: "\f0d7";
+@icon-caret-up: "\f0d8";
+@icon-chevron-right: "\f054";
+@icon-download: "\f019";
+@icon-external-link: "\f08e";
+@icon-file-pdf-o: "\f1c1";
+@icon-file-text-o: "\f0f6";
+@icon-lock: "\f023";
+@icon-long-arrow-left: "\f177";
+@icon-long-arrow-right: "\f178";
+@icon-pencil: "\f040";
+@icon-search: "\f002";
+
+.fa {
+	.fa();
+}
+
+.fa-search:before {
+	content: @icon-search;
+}
+
+.fa-download:before {
+	content: "\f019";
+}
+
+.fa-times:before {
+	content: "\f00d";
+}

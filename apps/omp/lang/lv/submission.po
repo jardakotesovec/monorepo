@@ -1,0 +1,200 @@
+msgid ""
+msgstr ""
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.artwork.permissions"
+msgstr "Atļaujas"
+
+msgid "submission.copyedit"
+msgstr "Literārā rediģēšana"
+
+msgid "submission.download"
+msgstr "Lejupielādēt"
+
+msgid "submission.round"
+msgstr "Kārta&nbsp;{$round}"
+
+msgid "submissions.queuedReview"
+msgstr "Tiek recenzēts"
+
+msgid "submission.metadata"
+msgstr "Metadati"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Sākt jaunu materiāla iesniegšanu"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Jauna materiāla iesniegšana"
+
+msgid "submission.submit.upload"
+msgstr "Materiāla augšupielāde"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Privātuma atruna"
+
+msgid "submission.submit.contributorRole"
+msgstr "Līdzautora loma"
+
+msgid "submission.submit.submissionFile"
+msgstr "Iesniedzamā materiāla datne"
+
+msgid "submission.submit.metadata"
+msgstr "Metadati"
+
+msgid "submission.submit.nextSteps"
+msgstr "Turpmākie soļi"
+
+msgid "submission.submit.generalInformation"
+msgstr "Pamatinformācija"
+
+msgid "submission.submit.userGroup"
+msgstr "Iesniegt, izmantojot manu lomu..."
+
+msgid "submission.complete"
+msgstr "Apstiprināts"
+
+msgid "submission.incomplete"
+msgstr "Gaida apstiprināšanu"
+
+msgid "submission.catalogEntry.viewSubmission"
+msgstr "Skatīt iesniegto materiālu"
+
+msgid "submission.dependentFiles"
+msgstr "Saistītās datnes"
+
+msgid "submission.list.saveFeatureOrder"
+msgstr "Saglabāt kārtību"
+
+msgid "publication.publishedIn"
+msgstr "Publicēts <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Plānots publicēt <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "submission.publication"
+msgstr "Publicēšana"
+
+msgid "publication.status.published"
+msgstr "Publicēts"
+
+msgid "submission.status.scheduled"
+msgstr "Ieplānots"
+
+msgid "publication.status.unscheduled"
+msgstr "Nav plānots"
+
+msgid "submission.publications"
+msgstr "Publikācijas"
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr ""
+"Autortiesību gads tiks iestatīts automātiski, pamatojoties uz publicēšanas "
+"datumu."
+
+msgid "publication.datePublished"
+msgstr "Publicēšanas datums"
+
+msgid "publication.editDisabled"
+msgstr "Šī versija ir publicēta, un to nevar rediģēt."
+
+msgid "publication.event.published"
+msgstr "Materiāls tika publicēts."
+
+msgid "publication.event.scheduled"
+msgstr "Materiāls ieplānots publicēšanai."
+
+msgid "publication.event.unpublished"
+msgstr "Materiāls ir nepublicēts."
+
+msgid "publication.event.versionPublished"
+msgstr "Publicēta jauna versija."
+
+msgid "publication.event.versionScheduled"
+msgstr "Plānots publicēt jaunu versiju."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Versija tika izņemta no publicēšanas."
+
+msgid "publication.invalidSubmission"
+msgstr "Šīs publikācijas iesniegto materiālu neizdevās atrast."
+
+msgid "publication.publish"
+msgstr "Publicēt"
+
+msgid "publication.publish.requirements"
+msgstr "Pirms publicēšanas ir jāizpilda šādas prasības."
+
+msgid "publication.required.declined"
+msgstr "Noraidītu iesniegto materiālu nevar publicēt."
+
+msgid "submission.license.description"
+msgstr ""
+"Pēc publicēšanas licence tiks automātiski iestatīta uz <a href='{$licenseUrl}"
+"' target='_blank'>{$licenseName}</a>."
+
+msgid "submission.copyrightHolder.description"
+msgstr ""
+"Pēc publicēšanas autortiesības tiks automātiski piešķirtas {$copyright}."
+
+msgid "submission.copyrightOther.description"
+msgstr "Piešķirt autortiesības par publicētajiem materiāliem šādai pusei."
+
+msgid "publication.unpublish"
+msgstr "Atcelt publicēšanu"
+
+msgid "publication.unpublish.confirm"
+msgstr "Vai tiešām nevēlaties, lai tas tiktu publicēts?"
+
+msgid "publication.unschedule.confirm"
+msgstr "Vai tiešām nevēlaties, lai tas tiek plānots publicēšanai?"
+
+msgid "publication.version.details"
+msgstr "Publicēšanas informācija versijai {$version}"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "Izstrādes apspriedes"
+
+msgid "chapter.volume"
+msgstr "Sējums"
+
+msgid "editor.submission.decision.backToReview"
+msgstr "Atgriezties pie recenzijas"
+
+msgid "editor.submission.decision.backToReview.description"
+msgstr ""
+"Atcelt lēmumu par šī materiāla pieņemšanu un nosūtīt to atpakaļ uz "
+"recenzēšanas posmu."
+
+msgid "editor.submission.decision.backToReview.log"
+msgstr ""
+"{$editorName} atcēla lēmumu pieņemt šo materiālu un nosūtīja to atpakaļ uz "
+"recenzēšanas posmu."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "Nosūtīts atpakaļ recenzēšanai"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed.description"
+msgstr "Materiāls {$title} tika nosūtīts atpakaļ uz recenzēšanas posmu."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.notifyAuthorsDescription"
+msgstr ""
+"Nosūtīt autoriem e-pastu, lai informētu, ka viņu iesniegtais materiāls "
+"nosūtīts atpakaļ uz recenzēšanas posmu. Paskaidrojiet, kāpēc tika pieņemts "
+"šāds lēmums, un informējiet autoru par to, kāda recenzēšana turpmāk tiks "
+"veikta."
+
+msgid "publication.chapter.licenseUrl"
+msgstr "Licences URL"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Sākotnējā iesniegšana pabeigta."
+
+msgid "reviewer.submission.abstract"
+msgstr "Apraksts"

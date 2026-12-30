@@ -1,0 +1,13 @@
+msgid ""
+msgstr ""
+"Language: ckb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "api.publications.403.submissionsDidNotMatch"
+msgstr "ئەو بڵاوکراوەی کە تۆ داوات کردووە بەشێک نییە لەم پێشکەشکردنە."
+
+#, fuzzy
+msgid "api.submission.400.inactiveSection"
+msgstr "ئەم بەشە چیتر پێشکەشکردن وەرناگرێت."

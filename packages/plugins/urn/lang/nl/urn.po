@@ -1,0 +1,77 @@
+msgid ""
+msgstr ""
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Kies de objecten waar de URN's aan toegekend moeten worden."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Selecteer de objecten waaraan Uniform Resource Names (URN) zullen worden "
+"toegekend:"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "URN voorvoegsel"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"Het URN voorvoegsel is het onveranderlijke deel van de URN (bv. \"urn:nbn:"
+"de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "URN achtervoegsel"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Gebruik standaardpatronen."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Vul een indificueel URN achtervoegsel in voor elk gepubliceerd item. U vindt "
+"een bijkomend URN invoerveld bij de metadata voor elk item."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Controlegetal"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Het controlegetal wordt automatisch berekend en toegevoegd aan het eind als "
+"het laatste cijfer van de URN."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "Resolver-URL"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(bv. http://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Wis URN's"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Als u de URN configuratie verandert heeft dat geen gevolgen voor reeds "
+"toegekende URN's. Nadat de gewijzigde URN configuratie is opgeslagen kunt u "
+"deze knop gebruiken om alle bestaande URN's te wissen om de nieuwe "
+"instellingen ook toe te passen op bestaande objecten."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Weet u zeker dat u allle bestaande URN's wilt verwijderen?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr ""
+"De URN kan niet worden toegekend omdat het aangepaste achtervoegsel "
+"ontbreekt."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Voeg controlegetal toe"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "De URN moet beginnen met {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "Het URN voorvoegsel heeft de volgende vorm \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;."

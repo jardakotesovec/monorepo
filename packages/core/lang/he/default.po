@@ -1,0 +1,38 @@
+# 全名 <ytissona@bgu.ac.il>, 2025.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"MIME-Version: 1.0\n"
+"X-Generator: Weblate\n"
+
+msgid "default.groups.name.layoutEditor"
+msgstr "מעמד"
+
+msgid "default.groups.plural.layoutEditor"
+msgstr "מעמדים"
+
+msgid "default.groups.name.author"
+msgstr "מחבר"
+
+msgid "default.groups.plural.author"
+msgstr "מחברים"
+
+msgid "default.genres.other"
+msgstr "אחר"
+
+#~ msgid "default.contextSettings.checklist.bibliographicRequirements"
+#~ msgstr "הטקסט עומד בדרישות הסגנוניות והביבליוגרפיות המפורטות בהנחיות למחבר."
+
+#~ msgid "default.contextSettings.checklist.submissionAppearance"
+#~ msgstr "הטקסט ברווחים של שורה בלבד; משתמש בגופן בן 12 נקודות; הדגשות בנטוי, ולא בקו מדגיש (למעט לכתובות URL); וכל האיורים, הדמויות והטבלאות ממוקמים בטקסט בנקודות המתאימות, ולא בסוף."
+
+#~ msgid "default.contextSettings.checklist.addressesLinked"
+#~ msgstr "במידת האפשר, סופקו כתובות אתרים להפניות."
+
+#~ msgid "default.contextSettings.checklist.fileFormat"
+#~ msgstr "קובץ ההגשה הוא בתבנית OpenOffice, Microsoft Word או RTF."
+
+#~ msgid "default.contextSettings.checklist.notPreviouslyPublished"
+#~ msgstr "ההגשה לא פורסמה עד כה, והיא גם לא הוגשה לכתב עת אחר  (או שנמסר הסבר בתגובות לעורך)."

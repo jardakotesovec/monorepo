@@ -1,0 +1,51 @@
+# Huang Feilong <hfl@nominsang.org>, 2021.
+# Thierry Liu <tra@kreega.com>, 2022.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-04T08:59:12-08:00\n"
+"PO-Revision-Date: 2022-11-02 22:02+0000\n"
+"Last-Translator: Thierry Liu <tra@kreega.com>\n"
+"Language-Team: Chinese (Simplified) <http://translate.pkp.sfu.ca/projects/"
+"ojs/author/zh_CN/>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 4.13.1\n"
+
+#~ msgid "author.submit.confirmation"
+#~ msgstr "确认"
+
+#~ msgid "submission.submit.cancelSubmission"
+#~ msgstr "您可以以后通过在作者首页中选择待处理稿件来完成投稿."
+
+#~ msgid "author.submit.howToSubmit"
+#~ msgstr ""
+#~ "遇到困难? 联系<a href=\"mailto:{$supportEmail}\">{$supportName}</a> 获得帮"
+#~ "助({$supportPhone})."
+
+#~ msgid "author.submit.howToSubmitNoPhone"
+#~ msgstr ""
+#~ "遇到困难? 联系<a href=\"mailto:{$supportEmail}\">{$supportName}</a> 活得帮"
+#~ "助."
+
+#~ msgid "submission.submit.selectSection"
+#~ msgstr "请选择一个栏目..."
+
+#~ msgid "author.submit.submissionChecklist"
+#~ msgstr "投稿清单"
+
+#~ msgid "author.submit.form.sectionRequired"
+#~ msgstr "请为稿件选择一个合适的期刊栏目。"
+
+#~ msgid "author.submit.confirmationDescription"
+#~ msgstr ""
+#~ "点击「完成投稿」以将您的稿件投给{$journalTitle} 。投稿主要联系人将会收到一"
+#~ "封电子邮件确认信，并且在登录期刊网站后能够查看您的稿件正经历哪些编辑流程。"
+#~ "感谢您向 {$journalTitle} 投稿。"
+
+#~ msgid "author.submit.noFiles"
+#~ msgstr "本投稿没有包含附件。"

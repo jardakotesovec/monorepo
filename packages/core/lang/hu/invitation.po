@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "Végdátum"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "Mentés és folytatás"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "Mentés és folytatás"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "Mentés és folytatás"
+
+msgid "acceptInvitation.privacyStatement.btn"
+msgstr "Adatvédelmi nyilatkozat"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "Részletek a felhasználókról"
+
+msgid "acceptInvitation.modal.button"
+msgstr "Összes kézirat megtekintése"
+
+msgid "invitation.tableHeader.name"
+msgstr "Név"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "Vissza"
+
+msgid "acceptInvitation.privacyConsent"
+msgstr "Adatvédelmi hozzájárulás"

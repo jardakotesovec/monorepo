@@ -1,8 +1,8 @@
 <template>
 	<div>
 		<PkpButton
-			:is-primary="PrimaryDecisions.includes(decision.type)"
-			:is-warnable="WarnableDecisions.includes(decision.type)"
+			:is-primary="PrimaryDecisions.includes(decision.like)"
+			:is-warnable="WarnableDecisions.includes(decision.like)"
 			:is-disabled="!!obstacle"
 			:aria-describedby="obstacle ? obstacleId : undefined"
 			@click="store.takeDecision(possible)"
@@ -21,7 +21,7 @@ import PkpButton from '@/components/Button/Button.vue';
 import {useLocalize} from '@/composables/useLocalize';
 import {useWorkflowStore} from '../workflowStore';
 
-/** The usual way on. */
+/** Compared with `like`. The usual way on */
 const PrimaryDecisions = ['sendToReview', 'accept', 'sendToProduction'];
 
 /** They end the work or take it back. */
@@ -44,7 +44,7 @@ const obstacleId = useId();
 const decision = computed(() => props.decisions[0]);
 /** The decision is called "New Review Round", what the button does is to create it. */
 const label = computed(() =>
-	decision.value.type === 'newReviewRound'
+	decision.value.like === 'newReviewRound'
 		? t('editor.submission.createNewRound')
 		: decision.value.label,
 );

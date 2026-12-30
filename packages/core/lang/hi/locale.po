@@ -1,0 +1,89 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2020-04-15 09:20-0700\n"
+"PO-Revision-Date: 2020-12-17 17:52+0000\n"
+"Last-Translator: Dr. Tina Porwal <editor@granthaalayah.com>\n"
+"Language-Team: Hindi <http://translate.pkp.sfu.ca/projects/ojs/locale/hi/>\n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 3.9.1\n"
+
+#~ msgid "category.category"
+#~ msgstr "श्रेणियाँ"
+
+# (pofilter) brackets: Added '{', '}', '(', ')'
+# (pofilter) pythonbraceformat: Unknown named placeholders in translation: {$price}, {$currency}
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startpunc: Different punctuation at the start
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "user.role.subscriptionManager"
+msgstr "सदस्यता प्रबंधक"
+
+msgid "payment.paid"
+msgstr "भुगतान किया है"
+
+msgid "payment.unpaid"
+msgstr ""
+
+msgid "payment.waived"
+msgstr ""
+
+msgid "payment.waive"
+msgstr "माफ"
+
+msgid "payment.type.publication"
+msgstr "प्रकाशन शुल्क"
+
+msgid "payment.requestPublicationFee"
+msgstr "अनुरोध प्रकाशन शुल्क ({$feeAmount})"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "कृपया आवश्यक क्षेत्र भरें।"
+
+msgid "notification.type.newAnnouncement"
+msgstr "एक नई घोषणा की गई है।"
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "प्रतिस्पर्धा संबंधी दिशानिर्देश"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "submission.event.general.defaultEvent"
+msgstr "सबमिशन इवेंट"
+
+msgid "reviewer.article.decision.accept"
+msgstr "सबमिशन स्वीकार करें"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "संशोधन आवश्यक है"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "समीक्षा के लिए पुनः सबमिट करें"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "कहीं और फिर से जमा करें"
+
+msgid "reviewer.article.decision.decline"
+msgstr "सबमिशन घटाना"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "टिप्पणी देखो"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"राउंड {$round} समीक्षा प्रस्तुत करने की सिफारिश {$submissionId} को एडिटर, "
+"{$editorName}, समीक्षक की ओर से, {$reviewerName} सेट किया गया है।"
+
+msgid "payment.payNow"
+msgstr "अब भुगतान करें"
+
+msgid "payment.paymentReceived"
+msgstr "भुगतान प्राप्त"

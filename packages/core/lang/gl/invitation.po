@@ -1,0 +1,39 @@
+msgid ""
+msgstr ""
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "invitation.role.dateStart"
+msgstr "Data de inicio"
+
+msgid "userInvitation.roleTable.role"
+msgstr "Rol"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "Data de inicio"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "Data de fin"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "Gardar e continuar"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "Gardar e continuar"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "Gardar e continuar"
+
+msgid "acceptInvitation.privacyStatement.btn"
+msgstr "Declaración de privacidade"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "Detalles do usuario/a"
+
+msgid "invitation.tableHeader.name"
+msgstr "Nome"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "Voltar"

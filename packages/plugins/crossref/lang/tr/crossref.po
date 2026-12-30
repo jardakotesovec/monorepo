@@ -1,0 +1,50 @@
+msgid ""
+msgstr ""
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName"
+msgstr "Arşivleyenin adı"
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail"
+msgstr "Arşivleyenin e-postası"
+
+msgid "plugins.importexport.crossref.settings.form.depositorNameRequired"
+msgstr "Lütfen arşivleyenin adını giriniz."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmailRequired"
+msgstr "Lütfen arşivleyenin e-posta adresini giriniz."
+
+msgid "plugins.importexport.crossref.settings.form.username"
+msgstr "Kullanıcı adı"
+
+msgid "plugins.importexport.crossref.settings.form.testMode.description"
+msgstr ""
+"DOI arşivlemesi için Crossref test API'sini (test ortamı) kullanın. Lütfen "
+"yayın için bu seçeneği kaldırmayı unutmayın."
+
+msgid "plugins.generic.crossref.registrationAgency.name"
+msgstr "Crossref"
+
+msgid "plugins.generic.crossref.description"
+msgstr ""
+"Crossref için üst verilerin gönderilmesini ve dışa aktarılmasını yönetir"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName.description"
+msgstr ""
+"DOI'leri kaydeden kuruluşun adı. Depolanan meta verilere dahil edilir ve "
+"depozitoyu kimin gönderdiğini kaydetmek için kullanılır."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail.description"
+msgstr ""
+"İçeriği Crossref'e kaydetmekten sorumlu kişinin e-posta adresi. Depolanan "
+"meta verilere ve gönderim onayı e-postası için kullanılır."
+
+msgid "plugins.generic.crossref.successMessage"
+msgstr ""
+"Bu ögenin üstverileri Crossref ile depolanmıştır. Daha fazla ayrıntı görmek "
+"için <a href=\"https://doi.crossref.org/servlet/"
+"submissionAdmin?sf=detail&submissionID={$submissionId}\">Crossref yönetici "
+"panelindeki</a> gönderiye bakın."

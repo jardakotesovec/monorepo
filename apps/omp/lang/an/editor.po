@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: an\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "editor.submissionArchive"
+msgstr "Archiu de ninvios"
+
+msgid "editor.monograph.recommendation"
+msgstr "Recomendación"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Asignau a un editor/a"

@@ -1,0 +1,11 @@
+{
+    "name": "crossref",
+    "apps": ["ojs", "ops"],
+    "title": "plugins.generic.crossref.registrationAgency.name",
+    "description": "plugins.generic.crossref.description",
+    "version": "4.0.0",
+    "namespace": "Crossref\\",
+    "provider": {"ojs": "Ojs\\CrossrefPlugin", "ops": "Ops\\CrossrefPlugin"},
+    "settingsName": "crossrefplugin",
+    "siteStyles": ["dist/site.css"]
+}

@@ -1,0 +1,24 @@
+# Diego José Macêdo <diegojmacedo@gmail.com>, 2025.
+# Pedro Calheno Pinto <ppinto@keep.pt>, 2026.
+# Carla Marques <carla.marques@usdb.uminho.pt>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:59+00:00\n"
+"PO-Revision-Date: 2026-10-30 17:23+0000\n"
+"Last-Translator: Carla Marques <carla.marques@usdb.uminho.pt>\n"
+"Language-Team: Portuguese <http://translate.pkp.sfu.ca/projects/pkp-lib/"
+"reviewer/pt/>\n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Para o autor e Editor"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Apenas para o Editor"

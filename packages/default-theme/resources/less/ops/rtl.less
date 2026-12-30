@@ -1,0 +1,35 @@
+// What only a server has, from right to left.
+body[dir="rtl"] {
+
+	// Preprint summary
+	.obj_preprint_summary {
+
+		@media(min-width: @screen-tablet) {
+			padding-right: 0;
+			padding-left: 5em;
+		}
+	}
+
+	@media(min-width: @screen-tablet) {
+
+		.galleys h2,
+		.section h2 {
+			left: auto;
+			right: (@triple / 2);
+		}
+
+		.cover {
+			float: right;
+			margin-right: inherit;
+			margin-left: @double;
+		}
+	}
+
+	@media(min-width: @screen-desktop) {
+
+		.cover {
+			margin-right: inherit;
+			margin-left: @triple;
+		}
+	}
+}

@@ -1,0 +1,11 @@
+msgid ""
+msgstr ""
+
+msgid "about.contact"
+msgstr "संपर्क"
+
+msgid "common.queue.long.active"
+msgstr "सभी सक्रिय"
+
+msgid "navigation.browseByAuthor"
+msgstr "लेखक के अनुसार"

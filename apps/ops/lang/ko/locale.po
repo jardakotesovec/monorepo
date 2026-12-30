@@ -1,0 +1,243 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.authorGuidelines"
+msgstr "저자 지침"
+
+msgid "about.contact"
+msgstr "연락"
+
+msgid "about.copyrightNotice"
+msgstr "저작권 안내"
+
+msgid "about.editorialPolicies"
+msgstr "편집 규정"
+
+msgid "about.onlineSubmissions.login"
+msgstr "로그인"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "새로 투고하기"
+
+msgid "about.onlineSubmissions.register"
+msgstr "등록"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "계류 중인 투고"
+
+msgid "about.openAccessPolicy"
+msgstr "오픈 액세스 정책"
+
+msgid "about.privacyStatement"
+msgstr "개인정보보호정책"
+
+msgid "about.publicationFrequency"
+msgstr "발간 주기"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "투고 준비 체크리스트"
+
+msgid "about.submissions"
+msgstr "투고"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"경로는 문자, 숫자, 특수기호(_, -)만 포함 할 수 있습니다. 문자나 숫자로 시작하"
+"고 끝나야 합니다."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "경로가 필요합니다."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "제목이 필요합니다."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "표시한 언어는 아직 완성되지 않았습니다."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr ""
+"<h4>안내!</h4>\n"
+"<p>시스템이 구성 파일을 자동으로 덮어 쓸 수 없습니다. 구성 변경 사항을 적용하"
+"려면 적합한 텍스트 편집기에서 <tt>config.inc.php</tt> 를 열고 해당 내용을 아"
+"래 텍스트 필드의 내용으로 바꿔야합니다.</p>"
+
+msgid "archive.archivesPageNumber"
+msgstr "아카이브 - 페이지 {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "초록"
+
+msgid "article.authors"
+msgstr "저자(들)"
+
+msgid "article.details"
+msgstr "세부정보"
+
+msgid "article.metadata"
+msgstr "메타데이터"
+
+msgid "article.subject"
+msgstr "키워드"
+
+msgid "common.homePageHeader.altText"
+msgstr "홈페이지 상단"
+
+msgid "common.payment"
+msgstr "결제"
+
+msgid "common.payments"
+msgstr "결제"
+
+msgid "default.genres.dataAnalysis"
+msgstr "자료 분석"
+
+msgid "default.genres.dataSet"
+msgstr "데이터셋"
+
+msgid "default.genres.researchInstrument"
+msgstr "연구 도구"
+
+msgid "default.genres.researchMaterials"
+msgstr "연구 재료"
+
+msgid "default.genres.researchResults"
+msgstr "연구 결과"
+
+msgid "default.genres.sourceTexts"
+msgstr "원본 텍스트"
+
+msgid "default.groups.abbrev.editor"
+msgstr "JE"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "SubM"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "심사자"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "구독 관리자"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "심사자"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "구독 관리자"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "커버 이미지"
+
+msgid "manager.people.allUsers"
+msgstr "등록된 모든 사용자"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr ""
+"다른 사용자 계정에 병합할 사용자(또는 여러 명)를 선택하십시오 (예 : 누군가 "
+"두 개의 사용자 계정이있는 경우). 먼저 선택한 계정이 삭제되고 모든 제출, 할당 "
+"등이 두 번째 계정에 귀속됩니다."
+
+msgid "manager.sections.policy"
+msgstr "세션 규정"
+
+msgid "manager.setup.editorDecision"
+msgstr "편집자 결정"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "저자를 위해"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "도서관 사서를 위해"
+
+msgid "navigation.infoForAuthors"
+msgstr "저자를 위해"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "저자(들)을 위한 정보"
+
+msgid "navigation.infoForLibrarians"
+msgstr "도서관 사서를 위해"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "도서관 사서(들)을 위한 정보"
+
+msgid "publication.publicationDate"
+msgstr "게재일"
+
+msgid "reviewer.article.recommendation"
+msgstr "추천"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "심사 단계"
+
+msgid "search.results.orderBy"
+msgstr "정렬 기준"
+
+msgid "search.results.orderBy.author"
+msgstr "저자"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "인기 (전체)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "인기 (지난달)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "관련성"
+
+msgid "search.results.orderDir.asc"
+msgstr "오름차순"
+
+msgid "search.results.orderDir.desc"
+msgstr "내림차순"
+
+msgid "section.abbreviation"
+msgstr "약어"
+
+msgid "section.section"
+msgstr "세션"
+
+msgid "section.title"
+msgstr "세션 제목"
+
+msgid "submission.copyediting"
+msgstr "편집 내용 복사"
+
+msgid "submission.round"
+msgstr "라운드&nbsp;{$round}"
+
+msgid "submission.submit.privacyStatement"
+msgstr "개인정보보호정책"
+
+msgid "submissions.queuedReview"
+msgstr "심사 중"
+
+msgid "user.authorization.representationNotFound"
+msgstr "요청한 갤러리를 찾을 수 없습니다."
+
+msgid "user.profile.profileImage"
+msgstr "프로파일 이미지"
+
+msgid "user.register.otherContextRoles"
+msgstr "다음 역할에 대해 요청하기."
+
+msgid "user.register.privacyStatement"
+msgstr "개인정보보호정책"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "네, {$userGroup} 역할을 요청합니다."
+
+msgid "section.sections"
+msgstr "세션들"
+
+msgid "archive.archives"
+msgstr "아카이브"

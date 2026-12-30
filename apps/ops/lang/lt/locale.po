@@ -1,0 +1,870 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: lt\n"
+
+msgid "about.authorGuidelines"
+msgstr "Nurodymai autoriams"
+
+msgid "about.contact"
+msgstr "Kontaktai"
+
+msgid "about.copyrightNotice"
+msgstr "Autorių teisių sąlygos"
+
+msgid "about.editorialPolicies"
+msgstr "Redakcinė politika"
+
+msgid "about.focusAndScope"
+msgstr "Tematika ir aprėptis"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Prisijungti"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Teikti naują straipsnį"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Registruotis"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Norint pateikti straipsnį, reikia {$login} arba {$register}."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} arba {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Pateikite naują straipsnį į <a href=\"{$url}\">{$name}</a> skyrių."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "Peržiūrėti laukiančias paraiškas"
+
+msgid "about.openAccessPolicy"
+msgstr "Atvirosios prieigos nuostatos"
+
+msgid "about.privacyStatement"
+msgstr "Privatumo nuostatos"
+
+msgid "about.publicationFrequency"
+msgstr "Leidybos periodiškumas"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Paraiškos pateikimo kontrolinis sąrašas"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Prieš teikdamas straipsnį autorius turi pavirtinti, kad straipsnis atitinka čia nurodomus reikalavimus. Jei šių reikalavimų nesilaikoma, straipsnis gali būti atmestas."
+
+msgid "about.submissions"
+msgstr "Paraiškos"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Kelias gali būti sudarytas tik iš raidžių, skaitmenų, apatinių brūkšnių ir brūkšnelių, taip pat turi prasidėti ir baigtis raide arba skaitmeniu."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Reikia nurodyti kelią."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Reikia nurodyti antraštę."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Pažymėtos lokalės gali būti nebaigtos."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>PASTABA!</h4>\n<p>Sistemai nepavyko automatiškai atnaujinti konfigūracijos failo. Norėdami pritaikyti konfigūracijos pakeitimus, atidarykite <tt>config.inc.php</tt> failą tekstų redaktoriumi ir pakeiskite jo turinį žemiau pateiktu tekstu.</p>"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Į šį skyrių paraiškos nebepriimamos."
+
+msgid "archive.archivesPageNumber"
+msgstr "Archyvas – puslapis {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Santrauka"
+
+msgid "article.authors"
+msgstr "Autoriai"
+
+msgid "article.details"
+msgstr "Išsami informacija"
+
+msgid "article.metadata"
+msgstr "Metaduomenys"
+
+msgid "article.subject"
+msgstr "Reikšminiai žodžiai"
+
+msgid "author.submit"
+msgstr "Naujas straipsnis"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} elementai"
+
+msgid "catalog.category.heading"
+msgstr "Visi elementai"
+
+msgid "common.homePageHeader.altText"
+msgstr "Pradinio puslapio antraštė"
+
+msgid "common.payment"
+msgstr "Mokestis"
+
+msgid "common.payments"
+msgstr "Mokesčiai"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Duomenų analizė"
+
+msgid "default.genres.dataSet"
+msgstr "Duomenų rinkinys"
+
+msgid "default.genres.researchInstrument"
+msgstr "Tyrimo instrumentas"
+
+msgid "default.genres.researchMaterials"
+msgstr "Tyrimo medžiaga"
+
+msgid "default.genres.researchResults"
+msgstr "Tyrimo rezultatai"
+
+msgid "default.genres.sourceTexts"
+msgstr "Pirminiai tekstai"
+
+msgid "default.genres.transcripts"
+msgstr "Transkripcijos"
+
+msgid "default.groups.abbrev.editor"
+msgstr "Red."
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "Rec."
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "Prenum."
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Recenzentas (-ė)"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Prenumeratos redaktorius (-ė)"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Recenzentai (-ės)"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Prenumeratos redaktoriai (-ės)"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Priskirkite DOI {$pubId} šiam {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI {$pubId} buvo priskirtas. Norėdami redaguoti DOI, apsilankykite <a href=\"{$doiManagementLink}\">DOI valdymo puslapyje</a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI priskirti negalima, nes trūksta pasirinktinės priesagos."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI {$pubId} negalima priskirti, nes jame yra neišspręstas šablonas."
+
+msgid "doi.editor.assigned"
+msgstr "DOI priskirtas šiam {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Matote DOI peržiūrą. Pažymėkite žymimąjį langelį ir išsaugokite formą, kad priskirtumėte DOI."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Išvalyti"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Ar tikrai norite ištrinti esamą DOI?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI priskirti negalima, nes trūksta pasirinktinės priesagos."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Priskirti"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI turi prasidėti {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "virtuvė"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Nurodytas DOI priesaga jau naudojama kitam publikuotam elementui. Įveskite unikalią DOI priesagą kiekvienam elementui."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI turi prasidėti {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI priskirti negalima, nes jame yra neišspręstas šablonas."
+
+msgid "doi.editor.preview.objects"
+msgstr "Prekė"
+
+msgid "doi.editor.preview.publication"
+msgstr "Šios publikacijos DOI bus {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Šiam leidiniui DOI nepriskirtas."
+
+msgid "doi.manager.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Priskirti DOI iš naujo"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Ar tikrai norite ištrinti visus esamus DOI?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Jei pakeisite DOI konfigūraciją, jau priskirti DOI nebus paveikti. Išsaugojus DOI konfigūraciją, naudokite šį mygtuką, kad išvalytumėte visus esamus DOI, jog nauji nustatymai įsigaliotų esamiems objektams."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Įveskite virtuvės DOI priesagos šabloną."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "virtuvėms"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Pasirinkite publikuojamus objektus, kuriems bus priskirti skaitmeniniai objektų identifikatoriai (DOI):"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Viršelio atvaizdas"
+
+msgid "editor.issues.pages"
+msgstr "Puslapiai"
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "Pateikta medžiaga „{$title}“ buvo atmesta ir išsiųsta į archyvą. Visi pranešimai išsiųsti, išskyrus tuos, kuriuos pasirinkote praleisti."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Failai, jau įkelti bet kuriame pateikties etape, gali būti pridėti prie korektūros failų sąrašo. Pažymėkite „Įtraukti“ ir spustelėkite „Ieškoti“. Bus parodyti visi galimi failai, kuriuos galėsite pasirinkti įtraukimui."
+
+msgid "editor.submissionArchive"
+msgstr "Paraiškų archyvas"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Mokėjimo suma"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Mokėjimo sumos valiuta, pvz., USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Mokėjimo tipo pavadinimas"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nNorėdami perskaityti <a href=\"{$announcementUrl}\">visą pranešimą</a>, apsilankykite mūsų svetainėje."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Maketas parengtas"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Prašymas maketuoti"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Gautas prašymas svetainėje „{$siteTitle}“ atkurti Jūsų slaptažodį.<br />\n<br />\nJei tokio prašymo nepateikėte, nekreipkite į laišką dėmesio, ir Jūsų slaptažodis nebus keičiamas. Jei slaptažodį norite atkurti, spustelėkite ant žemiau pateikiamo universaliojo adreso (URL).<br />\n<br />\nAtkurkite mano slaptažodį: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Slaptažodžio atstatymo patvirtinimas"
+
+msgid "emails.submissionAck.body"
+msgstr "<p>Gerb. {$recipientName},</p><p>Dėkojame už pateikimą į {$contextName}. Gavome jūsų pateikimą „{$submissionTitle}“ ir mūsų redakcijos narys netrukus jį peržiūrės. Kai bus priimtas pradinis sprendimas, jums bus išsiųstas el. laiškas, ir gali būti, kad susisieksime dėl papildomos informacijos.</p><p>Jūs galite peržiūrėti savo pateikimą ir stebėti jo eigą redakciniame procese šiuo adresu:</p><p>Pateikimo nuoroda: <a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a></p><p>Jei buvote atsijungę, galite prisijungti vėl naudodami vartotojo vardą {$recipientUsername}.</p><p>Jeigu turite klausimų, susisiekite su manimi per savo <a href=\"{$authorSubmissionUrl}\">pateikimų skydelį</a>.</p><p>Ačiū, kad svarstote {$contextName} kaip vietą jūsų darbui paskelbti.</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.body"
+msgstr "<p>Gerb. {$recipientName},</p><p>Jūs buvote įvardytas kaip bendraautoris pateiktame darbe {$contextName}. Pateikėjas, {$submitterName}, pateikė šią informaciją:</p><p>\"{$submissionTitle}\"<br>{$authorsWithAffiliation}</p><p>Jei kuri nors iš šių duomenų yra neteisinga arba nenorite būti įvardytas šiame darbe, susisiekite su manimi.</p><p>Dėkojame, kad svarstote apie {$contextName} kaip savo darbo vietą.</p><p>Pagarbiai,</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Pateikimo patvirtinimas"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nSukūrėte paskyrą svetainėje {$contextName}, bet prieš pradėdami ja naudotis, turite patvirtinti savo el. pašto paskyrą. Norėdami tai padaryti, tiesiog spustelėkite toliau pateiktą nuorodą:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nAčiū,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Paskyros patvirtinimas"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nSukūrėte paskyrą svetainėje {$siteTitle}, bet prieš pradėdami ja naudotis, turite patvirtinti savo el. pašto paskyrą. Norėdami tai padaryti, tiesiog spustelėkite toliau pateiktą nuorodą:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nAčiū,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Paskyros patvirtinimas"
+
+msgid "grid.action.addGalley"
+msgstr "Pridėti publikavimo failą"
+
+msgid "grid.action.approveProof"
+msgstr "Patvirtinti šią korektūrą įtraukimui į publikavimo formatą."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Ši korektūra patvirtinta įtraukti į publikavimo formatą."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Patvirtinti šį rinkinį publikavimui.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Atšaukti šio rinkinio patvirtinimą.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Rinkmenos patvirtinimas"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Patvirtinta"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Laukiama patvirtinimo"
+
+msgid "grid.genres.title.short"
+msgstr "Elementai"
+
+msgid "help.goToEditPage"
+msgstr "Taisyti {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Grįžti prie paieškos rezultatų"
+
+msgid "log.editor.archived"
+msgstr "Straipsnis {$submissionId} archyvuotas."
+
+msgid "log.editor.editorAssigned"
+msgstr "Straipsnio {$submissionId} redaktoriumi paskiriamas {$editorName}."
+
+msgid "log.editor.restored"
+msgstr "Straipsnis {$submissionId} grąžintas į laukiančių eilėje straipsnių sąrašą."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} skiria {$proofreaderName} skaityti straipsnio {$submissionId} korektūrą."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} pateikė straipsnio {$submissionId} korektūrą."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} priėmė kvietimą recenzuoti paraišką {$submissionId} {$round}-ajame recenzavimo etape."
+
+msgid "log.review.reviewDeclined"
+msgstr "Recenzentas {$reviewerName} atsisakė recenzuoti paraišką {$submissionId} {$round} recenzavimo etape."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "Recenzentas {$reviewerName} turi pateikti straipsnio „{$submissionId}“ recenziją iki {$reviewDueDate}."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Pateikimas atmestas"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Publikacijos versijos užbaigtos"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Sukurta nauja versija"
+
+msgid "manager.language.forms"
+msgstr "Formos"
+
+msgid "manager.language.submissions"
+msgstr "Straipsniai"
+
+msgid "manager.language.ui"
+msgstr "Universalusis identifikatorius"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Ši nuoroda bus pateikta tik užpildžius skyrių „Kontaktinė informacija“ puslapyje Nustatymai > Kontaktai."
+
+msgid "manager.people.allUsers"
+msgstr "Visi užsiregistravę vartotojai"
+
+msgid "manager.people.confirmDisable"
+msgstr "Ar tikrai norite išjungti šį naudotoją? Išjungus paskyrą, naudotojas nebegalės prisijungti prie sistemos.\n\nPasirinktinai galite nurodyti paskyros išjungimo priežastį."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Įtraukti esamą vartotoją"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Susieti vartotojo (ar kelių vartotojų) paskyrą su kita (jei yra dvi vartojojo paskyros). Ankstesnioji paskyra (-os) bus panaikinta ir visi straipsniai, pavestos užduotys ir kt. pateks į naująją paskyrą."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Pasirinkti vartotoją, kuriam norima suteikti ankstesniojo vartotojo teises, pavesti užduotis ir pan."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Nereikalauti santraukų"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Ar tikrai norite visam laikui ištrinti šį skyrių?"
+
+msgid "manager.sections.create"
+msgstr "Sukurti skyrių"
+
+msgid "manager.sections.policy"
+msgstr "Skyriaus nuostatos"
+
+msgid "manager.sections.wordCount"
+msgstr "Ženklų skaičius"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Turinys"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Pridėti „Apie žurnalą“"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Pridėti katalogą"
+
+msgid "manager.setup.addItem"
+msgstr "Pridėti elementą"
+
+msgid "manager.setup.addNavItem"
+msgstr "Pidėti elementą"
+
+msgid "manager.setup.addSponsor"
+msgstr "Nurodyti paramą teikiančią organizaciją"
+
+msgid "manager.setup.announcements"
+msgstr "Naujienos"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Papildoma informacija"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Įveskite bet kokią informaciją, kurią norėtumėte matyti savo pranešimų puslapyje."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "5 etapas. Parinkti individualų vaizdą"
+
+msgid "manager.setup.details"
+msgstr "Išsamiau"
+
+msgid "manager.setup.discipline"
+msgstr "Mokslinių tyrimų kryptis ir sritys"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(pvz., istorija, edukologija, sociologija, psichologija, kultūra, teisė)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Redaktoriaus sprendimas"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Peradresavimas"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Dėl bet kokių nepristatomų el. laiškų šiuo adresu bus išsiųstas klaidos pranešimas."
+
+msgid "manager.setup.emailSignature"
+msgstr "Parašas"
+
+msgid "manager.setup.emails"
+msgstr "E. laiško identifikavimas"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Įjungti pranešimus"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Sritis ir tikslas"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Autoriams – kad jų tekstas indeksuojamas"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Reikalingas pagrindinio kontakto el. pašto adresas."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Reikalingas pagrindinio kontakto vardas ir pavardė."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Reikia nurodyti, kiek recenzentų recenzuoja kiekvieną straipsnį."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Reikalingas pagalbos el. pašto adresas."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Nurodykite kitą asmenį, su kuriuo būtų galima susisiekti."
+
+msgid "manager.setup.generalInformation"
+msgstr "Pagrindinė informacija"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "1 etapas. Parsisiųsti išsamią informaciją"
+
+msgid "manager.setup.guidelines"
+msgstr "Nurodymai"
+
+msgid "manager.setup.information"
+msgstr "Informacija"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Autoriams"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Bibliotekininkams"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Skaitytojams"
+
+msgid "manager.setup.institution"
+msgstr "Institucija"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Rodyti puslapyje"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Apribokite elementų (pvz., pateiktų darbų, vartotojų ar redagavimo užduočių) rodymą sąraše prieš rodant kitus elementus kitame puslapyje."
+
+msgid "manager.setup.labelName"
+msgstr "Žymės pavadinimas"
+
+msgid "manager.setup.lists"
+msgstr "Sąrašas"
+
+msgid "manager.setup.look"
+msgstr "Vaizdas"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Pagrindinių leidybos etapų reguliavimas"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Rengimo ir spausdinimo diegimas"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Neišsiųsta jokių paveikslų."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Neišsiųsta jokių stiliaus lentelių."
+
+msgid "manager.setup.note"
+msgstr "Pastaba"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Rodyti pagrindiniame puslapyje"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Kiek pranešimų rodyti pagrindiniame puslapyje. Palikite šį lauką tuščią, jei nenorite rodyti nė vieno."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Puslapio nuorodos"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Apriboti nuorodų, kurios bus rodomos į tolesnius sąrašo puslapius, skaičių."
+
+msgid "manager.setup.onlineIssn"
+msgstr "Internetinio leidinio ISNN"
+
+msgid "manager.setup.policies"
+msgstr "Nuostatos"
+
+msgid "manager.setup.printIssn"
+msgstr "Spausdinto leidinio ISNN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Nuorodos dėl korektūros"
+
+msgid "manager.setup.publisher"
+msgstr "Leidėjas"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Literatūros tvarkymas"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Vartotojas, norintis matyti atvirosios prieigos turinį, turi užsiregistruoti arba prisijungti."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Nurodymai recenzentams"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Automatinis priminimas e. paštu"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Riboti failų prieigą"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Recenzentams prieiga prie pateikto failo nebus suteikta, kol jie nesutiks jo peržiūrėti."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Vieno paspaudimo recenzento prieiga"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Į recenzentams skirtą el. pašto kvietimą įtraukite saugią nuorodą."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Paieškos vykdyklės indeksavimas"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Padėkite paieškos sistemoms, tokioms kaip „Google“, atrasti ir rodyti jūsų svetainę. Raginame pateikti savo <a href=\"{$sitemapUrl}\" target=\"_blank\">svetainės schemą</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Skyriai ir skyrių redaktoriai"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Visada rodyti skilčių nuorodas ir nuorodą apie ribojamąją prieigą."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Prieiga prie svetainės"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(Pvz., nurodyti „Fotosintezė“, „Juodosios skylės“, „Keturspalvių žemėlapių problema“, „Bayso teorija“.)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Pagrindiniai žodžiai"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Skaitytojui pateikti pagrindinių žodžių ar temų pavyzdžius"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Kaip teikti straipsnį"
+
+msgid "manager.setup.submissions.description"
+msgstr "Nurodymai autoriams, autorių teisės, indeksavimas (įskaitant registraciją)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(Pvz., Istorinė analizė; kvazieksperimentinis; literatūrinė analizė; apklausa/interviu)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Rūšis (metodas ar modelis)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Pateikite pavyzdžių, rodančių, kokie gali būi taikomi tyrimai, modeliai ar metodai"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Pavadinimo vaizdas"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Pavadinimo tekstas"
+
+msgid "manager.setup.userRegistration"
+msgstr "Vartotojo registracija"
+
+msgid "navigation.infoForAuthors"
+msgstr "Autoriams"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Informacija autoriams"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Bibliotekininkams"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Informacija bibliotekininkams"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Laukiama patvirtinimo."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Naudodami dalyvių sąraše esančią nuorodą „Priskirti“, paskirkite naudotoją "
+"rinkmenoms parengti."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Laukiama rinkmenų."
+
+msgid "notification.type.editing"
+msgstr "Redagavimo istorija"
+
+msgid "notification.type.public"
+msgstr "Vieši pranešimai"
+
+msgid "notification.type.reviewing"
+msgstr "Recenzavimo istorija"
+
+msgid "notification.type.site"
+msgstr "Žiniatinklio įvykiai"
+
+msgid "notification.type.submissions"
+msgstr "Paraiškos istorija"
+
+msgid "notification.type.userComment"
+msgstr "Gautas skaitytojo komentaras apie „{$title}“."
+
+msgid "publication.editorEditWarning"
+msgstr "Įspėjimas: ši versija jau paskelbta. Jos redagavimas gali paveikti paskelbtą turinį."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Neaktyvus)"
+
+msgid "publication.publishedIn"
+msgstr "Paskelbta <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Numatyta paskelbti <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "Rekomendacija"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Recenzavimo eiga"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Norėdami užbaigti procesą, pasirinkite rekomendaciją ir pateikite recenziją. Prieš pasirinkdami rekomendaciją turite pateikti recenziją arba įkelti failą."
+
+msgid "search.authorDetails"
+msgstr "Apie autorių"
+
+msgid "search.results.orderBy"
+msgstr "Rikiuoti rezultatus pagal"
+
+msgid "search.results.orderBy.author"
+msgstr "Autorių"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Populiarumas (per visą laikotarpį)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Skaitomumas (paskutinio mėnesio)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Aktualumas"
+
+msgid "search.results.orderDir.asc"
+msgstr "Didėjimo tvarka"
+
+msgid "search.results.orderDir.desc"
+msgstr "Mažėjimo tvarka"
+
+msgid "section.abbreviation"
+msgstr "Santrumpa"
+
+msgid "section.any"
+msgstr "Bet kuri sekcija"
+
+msgid "section.section"
+msgstr "Skyrius"
+
+msgid "section.title"
+msgstr "Skyriaus antraštė"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Paskelbti pateikti darbai"
+
+msgid "stats.publications.abstracts"
+msgstr "Santraukos"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Bendras santraukų peržiūrų skaičius pagal datą"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Bendras failų peržiūrų skaičius pagal datą"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Autoriui ir redaktoriui"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Tik redaktoriui"
+
+msgid "submission.complete"
+msgstr "Patvirtinta"
+
+msgid "submission.copyediting"
+msgstr "Redaguojami"
+
+msgid "submission.dashboard.view.published"
+msgstr "Paskelbta"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "Suplanuota publikuoti"
+
+msgid "submission.forTheEditors"
+msgstr "Skaitytojams"
+
+msgid "submission.incomplete"
+msgstr "Laukiama patvirtinimo"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "Nuotoliniu būdu talpinamo turinio URL adresas"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Šis publikavimo failas bus pasiekiamas atskiroje interneto svetainėje."
+
+msgid "submission.pageProofs"
+msgstr "Korektūra"
+
+msgid "submission.queries.production"
+msgstr "Gamybos diskusijos"
+
+msgid "submission.round"
+msgstr "Recenzavimo etapas Nr. {$round}"
+
+msgid "submission.sectionNotFound"
+msgstr "Nepavyko rasti šiam pateikimui priskirtos sekcijos."
+
+msgid "submission.sectionOptions"
+msgstr "Sekcijos parinktys"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Straipsnius į šią sekciją gali teikti tik redakcinės komandos nariai."
+
+msgid "submission.stage.published"
+msgstr "Paskelbta"
+
+msgid "submission.status.published"
+msgstr "Publikuota"
+
+msgid "submission.status.scheduled"
+msgstr "Suplanuota"
+
+msgid "submission.submit.contributorRole"
+msgstr "Dalyvio vaidmuo"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Pradėti naują pateikimą"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Naujas straipsnis"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Privatumo deklaracija"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Pateikimo kontrolinis sąrašas"
+
+msgid "submission.submit.userGroup"
+msgstr "Pateikti kaip..."
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Pridėkite bet kokią informaciją, kurią, jūsų manymu, mūsų redakcija turėtų žinoti vertindama jūsų pateiktą darbą."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "Pateiktas darbas, <strong>{$title}</strong>, bus pateiktas <strong>{$context}</strong> redakcinei peržiūrai. Ar tikrai norite užbaigti šį pateikimą?"
+
+msgid "submissions.queuedReview"
+msgstr "Recenzuojama"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Nepavyko rasti prašomo publikavimo failo."
+
+msgid "user.profile.profileImage"
+msgstr "Profilio atvaizdas"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Turite sutikti su šios svetainės privatumo nuostatomis."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Įvedėte per trumpą slaptažodį."
+
+msgid "user.register.otherContextRoles"
+msgstr "Prašyti priskirti šiuos vaidmenis."
+
+msgid "user.register.privacyStatement"
+msgstr "Privatumo politika"
+
+msgid "user.register.reviewerInterests"
+msgstr "Nurodykite, kokius straipsnius galėtumėte recenzuoti (temos, straipsniuose taikomi tyrimo metodai):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Taip, norėčiau būti {$userGroup}."
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>Gerb. {$recipientName},</p><p>Šis darbas pateiktas ir jam nėra priskirtas redaktorius.</p><p><a href=\"{$submissionUrl}\">\"{$submissionTitle}\"</a><br />{$authors}</p><p><b>Santrauka</b></p>{$submissionAbstract}<p>Prašome paskirti redaktorių, kuris bus atsakingas už darbą, spustelėdami aukščiau esantį pavadinimą ir priskirdami redaktorių skiltyje Dalyviai.</p><hr><p>Tai automatinis el. laiškas iš <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "Naujam pateikimui reikia priskirti redaktorių: \"{$submissionTitle}\""
+
+msgid "section.sections"
+msgstr "Pagal skyrių"
+
+msgid "archive.archives"
+msgstr "Archyvas"

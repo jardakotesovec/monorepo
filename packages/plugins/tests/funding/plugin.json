@@ -1,0 +1,10 @@
+{
+    "name": "funding",
+    "apps": ["ojs", "omp", "ops"],
+    "title": "plugins.funding.title",
+    "description": "plugins.funding.description",
+    "version": "1.0.0",
+    "namespace": "Funding\\",
+    "provider": {"ojs": "Ojs\\FundingPlugin", "omp": "FundingPlugin", "ops": "FundingPlugin"},
+    "scripts": ["dist/editorial.js"]
+}

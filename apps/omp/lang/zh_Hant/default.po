@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: zh_Hant\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "訂閱管理員"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "訂閱管理員們"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "訂閱管"

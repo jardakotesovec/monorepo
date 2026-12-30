@@ -1,0 +1,1454 @@
+# Matevž Rudolf <matevz.rudolf@uni-lj.si>, 2025, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-28T15:10:10-08:00\n"
+"PO-Revision-Date: 2026-07-10 17:19+0000\n"
+"Last-Translator: Matevž Rudolf <matevz.rudolf@uni-lj.si>\n"
+"Language-Team: Slovenian <http://translate.pkp.sfu.ca/projects/omp/locale/sl/"
+">\n"
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
+"n%100==4 ? 2 : 3;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "common.payments"
+msgstr "Plačila"
+
+msgid "monograph.audience"
+msgstr "Ciljna skupina"
+
+msgid "monograph.audience.success"
+msgstr "Podrobnosti ciljnega občinstva so bile posodobljene."
+
+msgid "monograph.coverImage"
+msgstr "Naslovna slika"
+
+msgid "monograph.audience.rangeQualifier"
+msgstr "Kvalifikator razpona ciljnega občinstva"
+
+msgid "monograph.audience.rangeFrom"
+msgstr "Razpon ciljnega občinstva (od)"
+
+msgid "monograph.audience.rangeTo"
+msgstr "Razpon ciljnega občinstva (do)"
+
+msgid "monograph.audience.rangeExact"
+msgstr "Razpon ciljnega občinstva (točno)"
+
+msgid "monograph.languages"
+msgstr "Jeziki (angleščina, francoščina, španščina)"
+
+msgid "monograph.publicationFormats"
+msgstr "Formati publikacije"
+
+msgid "monograph.publicationFormat"
+msgstr "Format"
+
+msgid "monograph.publicationFormatDetails"
+msgstr "Podrobnosti o formatu publikacije na voljo: {$format}"
+
+msgid "monograph.miscellaneousDetails"
+msgstr "Podrobnosti o monografski publikaciji"
+
+msgid "monograph.carousel.publicationFormats"
+msgstr "Formati:"
+
+msgid "monograph.type"
+msgstr "Tip prispevka"
+
+msgid "submission.pageProofs"
+msgstr "Vzorci"
+
+msgid "monograph.proofReadingDescription"
+msgstr ""
+"Grafični urednik naloži pripravljene datoteke, ki so bile tu pripravljene na "
+"objavo. Uporabite <em>+Assign</em>, da avtorjem in ostalim dodelite "
+"korekturo vzorcev, popravljene datoteke morajo biti naložene pred objavo."
+
+msgid "monograph.task.addNote"
+msgstr "Dodaj v nalogo"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "Odprt dostop"
+
+msgid "monograph.publicationFormat.imprint"
+msgstr "Vtisk (Blagovna znamka)"
+
+msgid "monograph.publicationFormat.pageCounts"
+msgstr "Število strani"
+
+msgid "monograph.publicationFormat.frontMatterCount"
+msgstr "Naslovna pola"
+
+msgid "monograph.publicationFormat.backMatterCount"
+msgstr "Zaključna pola"
+
+msgid "monograph.publicationFormat.discountAmount"
+msgstr "Odstotek popusta, če obstaja"
+
+msgid "monograph.publicationFormat.digitalInformation"
+msgstr "Digitalne informacije"
+
+msgid "monograph.publicationFormat.taxRate"
+msgstr "Stopnja obdavčitve"
+
+msgid "monograph.publicationFormat.taxType"
+msgstr "Tip obdavčitve"
+
+msgid "monograph.publicationFormat.isApproved"
+msgstr ""
+"Vključi metapodatke tega formata publikacije v vnos te knjige v katalog."
+
+msgid "monograph.publicationFormat.noMarketsAssigned"
+msgstr "Manjkajoča trg in cena."
+
+msgid "monograph.publicationFormat.noCodesAssigned"
+msgstr "Manjkajoča identifikacijska številka."
+
+msgid "monograph.publicationFormat.missingONIXFields"
+msgstr "Manjkajoča polja metapodatkov."
+
+msgid "monograph.publicationFormat.formatDoesNotExist"
+msgstr ""
+"<p>Izbran format publikacije za to monografsko publikacijo ne obstaja več.</"
+"p>"
+
+msgid "monograph.publicationFormat.openTab"
+msgstr "Odpri zavihek formata publikacije."
+
+msgid "grid.catalogEntry.publicationFormatType"
+msgstr "Format publikacije"
+
+msgid "grid.catalogEntry.nameRequired"
+msgstr "Ime je obvezno."
+
+msgid "grid.catalogEntry.validPriceRequired"
+msgstr "Veljavna cena je obvezna."
+
+msgid "grid.catalogEntry.publicationFormatDetails"
+msgstr "Podrobnosti formata"
+
+msgid "grid.catalogEntry.physicalFormat"
+msgstr "Materialna oblika"
+
+msgid "grid.catalogEntry.remotelyHostedContent"
+msgstr "Ta oblika bo na voljo na ločenem spletišču"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "URL do vsebine na daljavo"
+
+msgid "grid.catalogEntry.isbn"
+msgstr "ISBN"
+
+msgid "grid.catalogEntry.isbn13.description"
+msgstr "13-mestna ISBN številka, kot je 978-951-98548-9-2."
+
+msgid "grid.catalogEntry.isbn10.description"
+msgstr "10-mestna ISBN koda, kot je 951-98548-9-4."
+
+msgid "grid.catalogEntry.monographRequired"
+msgstr "ID monografske publikacije je obvezen."
+
+msgid "grid.catalogEntry.publicationFormatRequired"
+msgstr "Izbrati morate format publikacije."
+
+msgid "grid.catalogEntry.availability"
+msgstr "Razpoložljivost"
+
+msgid "grid.catalogEntry.isAvailable"
+msgstr "Na voljo"
+
+msgid "grid.catalogEntry.isNotAvailable"
+msgstr "Ni na voljo"
+
+msgid "grid.catalogEntry.proof"
+msgstr "Korektura"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Odobritev formata"
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr ""
+"<p>Odobrite metapodatke za ta format. Metapodatke lahko preverite v razdelku "
+"za urejanje vsakega formata.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Označite, da metapodatki za ta format niso bili odobreni.</p>"
+
+msgid "grid.catalogEntry.availableRepresentation.title"
+msgstr "Razpoložljivost formata"
+
+msgid "grid.catalogEntry.availableRepresentation.message"
+msgstr ""
+"<p>Ta format <em>omogoči za bralce</em>. Prenosljive datoteke in vse ostale "
+"oblike se bodo pojavile v vnosu knjige v katalog.</p>"
+
+msgid "grid.catalogEntry.availableRepresentation.removeMessage"
+msgstr ""
+"<p>Ta format <em> bralcem ni na voljo </em>. Prenosljive datoteke in vse "
+"ostale oblike se ne bodo pojavile v vnosu knjige v katalog.</p>"
+
+msgid "grid.catalogEntry.availableRepresentation.catalogNotApprovedWarning"
+msgstr "Vnos v katalog ni odobren."
+
+msgid "grid.catalogEntry.availableRepresentation.notApprovedWarning"
+msgstr "Formata ni v vnosu v katalog."
+
+msgid "grid.catalogEntry.availableRepresentation.proofNotApproved"
+msgstr "Vzorec ni odobren."
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Odobreno"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Čaka na odobritev"
+
+msgid "grid.catalogEntry.fileSizeRequired"
+msgstr "Velikost datoteke je za digitalne formate obvezna."
+
+msgid "grid.catalogEntry.productAvailabilityRequired"
+msgstr "Oznaka razpoložljivosti izdelka je obvezna."
+
+msgid "grid.catalogEntry.productCompositionRequired"
+msgstr "Izbrati morate oznako sestave izdelka."
+
+msgid "grid.catalogEntry.identificationCodeValue"
+msgstr "Vrednost oznake"
+
+msgid "grid.catalogEntry.identificationCodeType"
+msgstr "Tip oznake ONIX"
+
+msgid "grid.catalogEntry.codeRequired"
+msgstr "Identifikacijska oznaka je obvezna."
+
+msgid "grid.catalogEntry.valueRequired"
+msgstr "Vrednost je obvezna."
+
+msgid "grid.catalogEntry.salesRights"
+msgstr "Prodajne pravice"
+
+msgid "grid.catalogEntry.salesRightsValue"
+msgstr "Vrednost oznake"
+
+msgid "grid.catalogEntry.salesRightsType"
+msgstr "Tip prodajnih pravic"
+
+msgid "grid.catalogEntry.salesRightsROW"
+msgstr "Tujina?"
+
+msgid "grid.catalogEntry.salesRightsROW.tip"
+msgstr ""
+"Obkljukajte to polje, da uporabite ta vnos Prodajne pravice kot privzet za "
+"vaš format. V tem primeru vam ni treba izbrati držav in regij."
+
+msgid "grid.catalogEntry.oneROWPerFormat"
+msgstr "VRSTICA tip prodajnih pravic je za ta format že opredeljena."
+
+msgid "grid.catalogEntry.countries"
+msgstr "Države"
+
+msgid "grid.catalogEntry.regions"
+msgstr "Regije"
+
+msgid "grid.catalogEntry.included"
+msgstr "Vključeno"
+
+msgid "grid.catalogEntry.excluded"
+msgstr "Izvzeto"
+
+msgid "grid.catalogEntry.markets"
+msgstr "Trgi"
+
+msgid "grid.catalogEntry.marketTerritory"
+msgstr "Prodajno področje"
+
+msgid "grid.catalogEntry.publicationDates"
+msgstr "Datum objave"
+
+msgid "grid.catalogEntry.roleRequired"
+msgstr "Vrsta zastopnika je obvezna."
+
+msgid "grid.catalogEntry.dateFormatRequired"
+msgstr "Oblika datuma je obvezna."
+
+msgid "grid.catalogEntry.dateValue"
+msgstr "Datum"
+
+msgid "grid.catalogEntry.dateRole"
+msgstr "Vrsta"
+
+msgid "grid.catalogEntry.dateFormat"
+msgstr "Oblika datuma"
+
+msgid "grid.catalogEntry.dateRequired"
+msgstr ""
+"Datum je obvezen in vrednost datuma se mora ujemati z izbrano obliko datuma."
+
+msgid "grid.catalogEntry.representatives"
+msgstr "Zastopniki"
+
+msgid "grid.catalogEntry.representativeType"
+msgstr "Tip zastopnika"
+
+msgid "grid.catalogEntry.agentsCategory"
+msgstr "Agenti"
+
+msgid "grid.catalogEntry.suppliersCategory"
+msgstr "Dobavitelji"
+
+msgid "grid.catalogEntry.agent"
+msgstr "Agent"
+
+msgid "grid.catalogEntry.agentTip"
+msgstr ""
+"Na opredeljenem prodajnem področju lahko dodelite agenta, da vas zastopa. Ni "
+"obvezno."
+
+msgid "grid.catalogEntry.supplier"
+msgstr "Dobavitelj"
+
+msgid "grid.catalogEntry.representativeRoleChoice"
+msgstr "Izbor vrste:"
+
+msgid "grid.catalogEntry.representativeRole"
+msgstr "Vrsta"
+
+msgid "grid.catalogEntry.representativeName"
+msgstr "Ime"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "Telefon"
+
+msgid "grid.catalogEntry.representativeEmail"
+msgstr "E-poštni naslov"
+
+msgid "grid.catalogEntry.representativeWebsite"
+msgstr "Spletna stran"
+
+msgid "grid.catalogEntry.representativeIdValue"
+msgstr "ID zastopnika"
+
+msgid "grid.catalogEntry.representativeIdType"
+msgstr "Tip ID zastopnika (priporočen je GLN)"
+
+msgid "grid.catalogEntry.representativesDescription"
+msgstr ""
+"Ta razdelek lahko pustite prazen, če sami nudite storitve svojim strankam."
+
+msgid "grid.action.addRepresentative"
+msgstr "Dodaj zastopnika"
+
+msgid "grid.action.editRepresentative"
+msgstr "Uredi tega zastopnika"
+
+msgid "grid.action.deleteRepresentative"
+msgstr "Izbriši tega zastopnika"
+
+msgid "manager.series.open"
+msgstr "Odprti prispevki"
+
+msgid "manager.series.indexed"
+msgstr "Indeksirano"
+
+msgid "grid.action.catalogEntry"
+msgstr "Poglej obrazec za vnos v katalog"
+
+msgid "grid.action.formatInCatalogEntry"
+msgstr "Format se pojavi v vnosu v katalog"
+
+msgid "grid.action.editFormat"
+msgstr "Uredi ta format"
+
+msgid "grid.action.deleteFormat"
+msgstr "Izbriši ta format"
+
+msgid "grid.action.addFormat"
+msgstr "Dodaj format publikacije"
+
+msgid "grid.action.approveProof"
+msgstr "Odobri vzorec za indeksiranje in vključitev v katalog"
+
+msgid "grid.action.pageProofApproved"
+msgstr "Datoteka vzorca je pripravljena na objavo"
+
+msgid "grid.action.newCatalogEntry"
+msgstr "Nov vnos v katalog"
+
+msgid "grid.action.publicCatalog"
+msgstr "Poglej ta element v katalogu"
+
+msgid "grid.action.feature"
+msgstr "Preklopi na prikaz funkcij"
+
+msgid "grid.action.featureMonograph"
+msgstr "Prikaži v prikazovalniku kataloga"
+
+msgid "grid.action.releaseMonograph"
+msgstr "Označi prispevek kot ‘novo izdajo'"
+
+msgid "grid.action.manageCategories"
+msgstr "Nastavi kategorije za to založbo"
+
+msgid "grid.action.manageSeries"
+msgstr "Nastavi zbirke za to založbo"
+
+msgid "grid.action.addCode"
+msgstr "Dodaj oznako"
+
+msgid "grid.action.editCode"
+msgstr "Uredi oznako"
+
+msgid "grid.action.deleteCode"
+msgstr "Izbriši oznako"
+
+msgid "grid.action.addRights"
+msgstr "Dodaj prodajne pravice"
+
+msgid "grid.action.editRights"
+msgstr "Uredi pravice"
+
+msgid "grid.action.deleteRights"
+msgstr "Izbriši pravice"
+
+msgid "grid.action.addMarket"
+msgstr "Dodaj trg"
+
+msgid "grid.action.editMarket"
+msgstr "Uredi trg"
+
+msgid "grid.action.deleteMarket"
+msgstr "Izbriši trg"
+
+msgid "grid.action.addDate"
+msgstr "Dodaj datum objave"
+
+msgid "grid.action.editDate"
+msgstr "Uredi datum"
+
+msgid "grid.action.deleteDate"
+msgstr "Izbriši datum"
+
+msgid "grid.action.createContext"
+msgstr "Ustvari novo založbo"
+
+msgid "grid.action.publicationFormatTab"
+msgstr "Prikaži zavihek formata publikacije"
+
+msgid "grid.action.moreAnnouncements"
+msgstr "Pojdi na stran obvestil založbe"
+
+msgid "grid.action.submissionEmail"
+msgstr "Klikni za ogled e-poštnega sporočila"
+
+msgid "grid.action.approveProofs"
+msgstr "Oglej si mrežo vzorcev"
+
+msgid "grid.action.proofApproved"
+msgstr "Format je popravljen"
+
+msgid "grid.action.availableRepresentation"
+msgstr "Odobri/zavrni format"
+
+msgid "grid.action.formatAvailable"
+msgstr "Preklopi med vključeno in izključeno razpoložljivostjo formata"
+
+msgid "grid.reviewAttachments.add"
+msgstr "Dodaj priponko recenziji"
+
+msgid "grid.reviewAttachments.availableFiles"
+msgstr "Razpoložljive datoteke"
+
+msgid "series.series"
+msgstr "Zbirka"
+
+msgid "series.featured.description"
+msgstr "Zbirka bo prikazana v glavni navigaciji"
+
+msgid "series.path"
+msgstr "Pot publikacije"
+
+msgid "catalog.manage"
+msgstr "Upravljanje kataloga"
+
+msgid "catalog.manage.newReleases"
+msgstr "Nove izdaje"
+
+msgid "catalog.manage.category"
+msgstr "Kategorija"
+
+msgid "catalog.manage.series"
+msgstr "Zbirka"
+
+msgid "catalog.manage.series.issn"
+msgstr "ISSN"
+
+msgid "catalog.manage.series.issn.validation"
+msgstr "Vnesite veljavno številko ISSN."
+
+msgid "catalog.manage.series.issn.equalValidation"
+msgstr "Številki ISSN tiskane in spletne izdaje ne smeta biti enaki."
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "E-ISSN"
+
+msgid "catalog.manage.series.printIssn"
+msgstr "Tiskane izdaje ISSN"
+
+msgid "catalog.selectSeries"
+msgstr "Izberi zbirko"
+
+msgid "catalog.selectCategory"
+msgstr "Izberi kategorijo"
+
+msgid "catalog.manage.homepageDescription"
+msgstr ""
+"Naslovnica izbranih knjig se pojavi na vrhu domače strani kot drsni meni. "
+"Kliknite ‚Prikaži‘ in nato zvezdico, da dodate knjigo v vrtilni meni; "
+"kliknite klicaj, da se prikaže v kategoriji nove izdaje; povlecite in "
+"spustite za razvrščanje."
+
+msgid "catalog.manage.categoryDescription"
+msgstr ""
+"Kliknite ‚Prikaži‘ in nato zvezdico, da izberete knjigo za to kategorijo; "
+"povlecite in spustite za razvrščanje."
+
+msgid "catalog.manage.seriesDescription"
+msgstr ""
+"Kliknite ‚Prikaži‘ in nato zvezdico, da izberete knjigo za to zbirko; "
+"povlecite in spustite za razvrščanje. Zbirke so označene z imenom urednika "
+"(urednikov) in naslovom zbirke znotraj kategorije ali samostojno."
+
+msgid "catalog.manage.placeIntoCarousel"
+msgstr "Vrtilni meni"
+
+msgid "catalog.manage.newRelease"
+msgstr "Izdaja"
+
+msgid "catalog.manage.manageSeries"
+msgstr "Upravljanje zbirk"
+
+msgid "catalog.manage.manageCategories"
+msgstr "Upravljanje kategorij"
+
+msgid "catalog.manage.noMonographs"
+msgstr "Ni dodeljenih monografskih publikacij."
+
+msgid "catalog.manage.featured"
+msgstr "Izbrano"
+
+msgid "catalog.manage.categoryFeatured"
+msgstr "Izbrano v kategoriji"
+
+msgid "catalog.manage.seriesFeatured"
+msgstr "Izbrano v zbirki"
+
+msgid "catalog.manage.featuredSuccess"
+msgstr "Monografska publikacija je izpostavljena."
+
+msgid "catalog.manage.notFeaturedSuccess"
+msgstr "Monografska publikacija ni izpostavljena."
+
+msgid "catalog.manage.newReleaseSuccess"
+msgstr "Monografska publikacija je označena kot nova izdaja."
+
+msgid "catalog.manage.notNewReleaseSuccess"
+msgstr "Monografska publikacija ni več označena kot nova izdaja."
+
+msgid "catalog.manage.feature.newRelease"
+msgstr "Nova izdaja"
+
+msgid "catalog.manage.feature.categoryNewRelease"
+msgstr "Nova izdaja v kategoriji"
+
+msgid "catalog.manage.feature.seriesNewRelease"
+msgstr "Nova izdaja v zbirki"
+
+msgid "catalog.manage.nonOrderable"
+msgstr ""
+"Te monografske publikacije ni mogoče naročiti, dokler ni izpostavljena."
+
+msgid "catalog.manage.filter.searchByAuthorOrTitle"
+msgstr "Iskanje po naslovu ali avtorju"
+
+msgid "catalog.manage.isFeatured"
+msgstr ""
+"Ta monografija je izpostavljena. Odznačite to monografijo kot izpostavljeno."
+
+msgid "catalog.manage.isNotFeatured"
+msgstr "Ta monografija ni izpostavljena. Naredite to monografijo izpostavljeno."
+
+msgid "catalog.manage.isNewRelease"
+msgstr ""
+"Ta monografija je označena za novo izdaja. Odznačite to monografijo kot novo "
+"izdajo."
+
+msgid "catalog.manage.isNotNewRelease"
+msgstr "Ta monografija ni nova izdaja. Označite to monografijo kot novo izdajo."
+
+msgid "catalog.manage.noSubmissionsSelected"
+msgstr "Noben prispevek ni bil izbran za dodajanje v katalog."
+
+msgid "catalog.manage.submissionsNotFound"
+msgstr "Enega ali več prispevkov ni bilo mogoče najti."
+
+msgid "catalog.manage.findSubmissions"
+msgstr "Poiščite monografije, ki jih želite dodati v katalog"
+
+msgid "catalog.noTitles"
+msgstr "Zaenkrat še ni objavljenih naslovov."
+
+msgid "catalog.noTitlesNew"
+msgstr "Trenutno ni na voljo nobene nove izdaje."
+
+msgid "catalog.noTitlesSearch"
+msgstr "Za vašo iskalno zahtevo \"{$searchQuery}\"ni bilo najdenih naslovov."
+
+msgid "catalog.feature"
+msgstr "Lastnosti"
+
+msgid "catalog.featured"
+msgstr "Izbrano"
+
+msgid "catalog.featuredBooks"
+msgstr "Izbrane knjige"
+
+msgid "catalog.foundTitleSearch"
+msgstr "Za vašo iskalno zahtevo \"{$searchQuery}\" je bil najden en naslov."
+
+msgid "catalog.foundTitlesSearch"
+msgstr ""
+"{$number} število najdenih naslovov se je ujemalo z vašo iskalno zahtevo "
+"\"{$searchQuery}\"."
+
+msgid "catalog.category.heading"
+msgstr "Vse knjige"
+
+msgid "catalog.newReleases"
+msgstr "Nove izdaje"
+
+msgid "catalog.dateAdded"
+msgstr "Dodano"
+
+msgid "catalog.publicationInfo"
+msgstr "Podrobnosti o publikaciji"
+
+msgid "catalog.published"
+msgstr "Izdano"
+
+msgid "catalog.forthcoming"
+msgstr "Napovedujemo"
+
+msgid "catalog.categories"
+msgstr "Kategorije"
+
+msgid "catalog.parentCategory"
+msgstr "Nadrejena kategorija"
+
+msgid "catalog.aboutTheAuthor"
+msgstr "O {$roleName}"
+
+msgid "catalog.loginRequiredForPayment"
+msgstr ""
+"Pomembno: Za nakup se boste morali najprej prijaviti. Izbor predmeta za "
+"nakup vas bo preusmeril na stran za prijavo. Katero koli knjigo, označena z "
+"ikono Prost dostop, lahko prenesete brez plačila in brez prijave."
+
+msgid "catalog.sortBy"
+msgstr "Razvrščanje monografskih publikacij"
+
+msgid "catalog.sortBy.seriesDescription"
+msgstr "Izberite, kako želite razvrstiti knjige v zbirki."
+
+msgid "catalog.sortBy.categoryDescription"
+msgstr "Izberite, kako želite razvrstiti knjige v kategoriji."
+
+msgid "catalog.sortBy.catalogDescription"
+msgstr "Izberite, kako želite razvrstiti knjige v katalogu."
+
+msgid "catalog.sortBy.seriesPositionAsc"
+msgstr "Po položaju v zbirku (najprej najnižji)"
+
+msgid "catalog.sortBy.seriesPositionDesc"
+msgstr "Po položaju v zbirki (najprej najvišji)"
+
+msgid "catalog.viewableFile.title"
+msgstr "{$type} poglej datoteko {$title}"
+
+msgid "catalog.viewableFile.return"
+msgstr "Vrni se na pregled podrobnosti o {$monographTitle}"
+
+msgid "submission.search"
+msgstr "Iskanje knjig"
+
+msgid "common.publication"
+msgstr "Monografija"
+
+msgid "common.publications"
+msgstr "Monografije"
+
+msgid "common.prefix"
+msgstr "Predpona"
+
+msgid "common.feature"
+msgstr "Lastnosti"
+
+msgid "common.searchCatalog"
+msgstr "Poišči v katalogu"
+
+msgid "common.moreInfo"
+msgstr "Več informacij"
+
+msgid "common.listbuilder.completeForm"
+msgstr "Izpolnite celoten obrazec."
+
+msgid "common.listbuilder.selectValidOption"
+msgstr "Iz seznama izberite veljavno možnost."
+
+msgid "common.listbuilder.itemExists"
+msgstr "Istega elementa ne morete dvakrat dodati."
+
+msgid "common.software"
+msgstr "Open Monograph Press"
+
+msgid "common.omp"
+msgstr "OMP"
+
+msgid "common.homePageHeader.altText"
+msgstr "Glava domače strani"
+
+msgid "navigation.catalog"
+msgstr "Katalog"
+
+msgid "navigation.competingInterestPolicy"
+msgstr "Politika konflikta interesov"
+
+msgid "navigation.catalog.allMonographs"
+msgstr "Vse monografije"
+
+msgid "navigation.catalog.manage"
+msgstr "Upravljaj"
+
+msgid "navigation.catalog.administration.short"
+msgstr "Administracija"
+
+msgid "navigation.catalog.administration"
+msgstr "Administracija kataloga"
+
+msgid "navigation.catalog.administration.categories"
+msgstr "Kategorije"
+
+msgid "navigation.catalog.administration.series"
+msgstr "Zbirka"
+
+msgid "navigation.infoForAuthors"
+msgstr "Za avtorje"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Za knjižničarje"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Informacije za avtorje"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Informacije za knjižničarje"
+
+msgid "navigation.newReleases"
+msgstr "Nove izdaje"
+
+msgid "navigation.published"
+msgstr "Izdano"
+
+msgid "navigation.wizard"
+msgstr "Pomočnik"
+
+msgid "navigation.linksAndMedia"
+msgstr "Povezave in družabna omrežja"
+
+msgid "navigation.navigationMenus.catalog.description"
+msgstr "Povezava do vašega kataloga."
+
+msgid "navigation.navigationMenus.series.generic"
+msgstr "Zbirke"
+
+msgid "navigation.navigationMenus.series.description"
+msgstr "Povezava do zbirk."
+
+msgid "navigation.navigationMenus.category.generic"
+msgstr "Kategorija"
+
+msgid "navigation.navigationMenus.category.description"
+msgstr "Povezava do kategorije."
+
+msgid "navigation.navigationMenus.newRelease"
+msgstr "Nove izdaje"
+
+msgid "navigation.navigationMenus.newRelease.description"
+msgstr "Povezava do vaših novih izdaj."
+
+msgid "context.contexts"
+msgstr "Založbe"
+
+msgid "context.context"
+msgstr "Založba"
+
+msgid "context.current"
+msgstr "Trenutna založba:"
+
+msgid "context.select"
+msgstr "Preklopite na drugo založbo:"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Zahtevani format za publikacije ni bil najden."
+
+msgid "user.noRoles.selectUsersWithoutRoles"
+msgstr "V založbo vključi uporabnike brez vloge."
+
+msgid "user.noRoles.submitMonograph"
+msgstr "Oddaj prispevek"
+
+msgid "user.noRoles.submitMonographRegClosed"
+msgstr ""
+"Oddaj monografsko publikacijo: Registracija avtorja je trenutno onemogočena."
+
+msgid "user.noRoles.regReviewer"
+msgstr "Registriraj se kot recenzent"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr ""
+"Registriraj se kot recenzent: Registracija recenzenta je trenutno "
+"onemogočena."
+
+msgid "user.reviewerPrompt"
+msgstr "Ali bi bili pripravljeni recenzirati prispevke za to založbo?"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Da, zahtevaj vlogo {$userGroup}."
+
+msgid "user.reviewerPrompt.optin"
+msgstr ""
+"Da, želim biti obveščen z zahtevami za recenziranje publikacij za to založbo."
+
+msgid "user.register.contextsPrompt"
+msgstr "Pri katerih založbah na spletišču bi se radi registrirali?"
+
+msgid "user.register.otherContextRoles"
+msgstr "Zahtevaj naslednje vloge."
+
+msgid "user.register.noContextReviewerInterests"
+msgstr ""
+"Če ste zahtevali vlogo revizorja pri kateri koli založbi, vnesite predmetne "
+"interese."
+
+msgid "user.role.manager"
+msgstr "Upravitelj publikacije"
+
+msgid "user.role.pressEditor"
+msgstr "Uredik publikacije"
+
+msgid "user.role.subEditor"
+msgstr "Urednik zbirke"
+
+msgid "user.role.productionEditor"
+msgstr "Tehnični urednik"
+
+msgid "user.role.managers"
+msgstr "Upravitelji publikacije"
+
+msgid "user.role.subEditors"
+msgstr "Uredniki zbirke"
+
+msgid "user.role.productionEditors"
+msgstr "Tehnični uredniki"
+
+msgid "user.register.selectContext"
+msgstr "Izberite založbo za registracijo:"
+
+msgid "user.register.noContexts"
+msgstr "Na tem spletišču ni založb za registracijo."
+
+msgid "user.register.privacyStatement"
+msgstr "Izjava o zasebnosti"
+
+msgid "user.register.registrationDisabled"
+msgstr "Ta založba trenutno ne sprejema registracij uporabnikov."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Vnešeno geslo ni dovolj dolgo."
+
+msgid "user.register.readerDescription"
+msgstr "Obveščeni preko e-pošte o izidu monografske publikacije."
+
+msgid "user.register.authorDescription"
+msgstr "Omogočeno dodajanje elementov k publikaciji."
+
+msgid "user.register.reviewerDescriptionNoInterests"
+msgstr "Pripravljeni za opravljanje recenzij prispevkov v tej publikaciji."
+
+msgid "user.register.reviewerDescription"
+msgstr "Pripravljen za opravljanje recenzij prispevkov na tem spletišču."
+
+msgid "user.register.reviewerInterests"
+msgstr ""
+"Preverite zanimanje za recenzijo (vsebinska področja in raziskovalne metode):"
+
+msgid "user.register.form.userGroupRequired"
+msgstr "Izbrati morate vsaj eno vlogo"
+
+msgid "user.register.form.privacyConsentThisContext"
+msgstr ""
+"Da, soglašam, da se moji podatki zbirajo in shranijo v skladu s <a href=\""
+"{$privacyUrl}\" target=\"_blank\">izjavo o zasebnosti</a> te založbe."
+
+msgid "site.noJournals"
+msgstr "Na voljo ni nobene založbe."
+
+msgid "site.journalView"
+msgstr "Poglej spletišče založbe"
+
+msgid "about.pressContact"
+msgstr "Kontakt založbe"
+
+msgid "about.aboutContext"
+msgstr "O založbi"
+
+msgid "about.editorialPolicies"
+msgstr "Uredniška politika"
+
+msgid "about.focusAndScope"
+msgstr "Fokus in obseg"
+
+msgid "about.seriesPolicies"
+msgstr "Smernice o zbirkah in kategorijah"
+
+msgid "about.submissions"
+msgstr "Prispevki"
+
+msgid "about.onlineSubmissions"
+msgstr "Spletni prispevki"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Prijava"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Registracija"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} ali {$register} za oddajo prispevka."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} ali {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Začni oddajo novega prispevka"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "Poglej svoje čakajoče prispevke"
+
+msgid "about.authorGuidelines"
+msgstr "Navodila avtorjem"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Kontrolni seznam za oddajo prispevka"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Avtorji morajo med procesom oddaje preveriti, če njihovi prispevki ustrezajo "
+"spodnjim zahtevam. V primeru, da ne ustrezajo, so prispevki lahko zavrnjeni."
+
+msgid "about.copyrightNotice"
+msgstr "Obvestilo o avtorskih pravicah"
+
+msgid "about.privacyStatement"
+msgstr "Izjava o zasebnosti"
+
+msgid "about.reviewPolicy"
+msgstr "Recenzijski postopek"
+
+msgid "about.publicationFrequency"
+msgstr "Pogostost publikacije"
+
+msgid "about.openAccessPolicy"
+msgstr "Politika odprtega dostopa"
+
+msgid "about.pressSponsorship"
+msgstr "Sponzorstvo založbe"
+
+msgid "about.aboutThisPublishingSystem"
+msgstr ""
+"Več informacij o tej spletnem portalu, platformi in delovnem procesu OMP/PKP."
+
+msgid "about.aboutThisPublishingSystem.altText"
+msgstr "Uredniški postopek in postopek objave OMP"
+
+msgid "about.aboutSoftware"
+msgstr "O sistemu Open Monograph Press"
+
+msgid "about.aboutOJSJournal"
+msgstr ""
+"Ta založba uporablja Open Monograph Press {$ojsVersion}, odprtokodno "
+"programsko opremo za upravljanje založbe in založniško dejavnost, ki jo "
+"razvija, podpira in brezplačno distribuira Public Knowledge Project pod "
+"licenco GNU General Public License. Obiščite spletišče PKP, kjer lahko <a "
+"href=\"https://pkp.sfu.ca/\">izvedete več o tej programski opremi</a>. Za "
+"vprašanja o založbi ali oddaji prispevkov se obrnite neposredno na <a href=\""
+"{$contactUrl}\">založbo</a>."
+
+msgid "about.aboutOJSSite"
+msgstr ""
+"Ta založba uporablja Open Monograph Press {$ojsVersion}, odprtokodno "
+"programsko opremo za upravljanje založbe in založniško dejavnost, ki jo "
+"razvija, podpira in brezplačno distribuira Public Knowledge Project pod "
+"licenco GNU General Public License. Obiščite spletišče PKP, kjer lahko <a "
+"href=\"https://pkp.sfu.ca/\">izvedete več o tej programski opremi</a>. Če "
+"imate vprašanja o založbah ali oddaji prispevkov, se obrnite neposredno na "
+"to spletišče."
+
+msgid "help.searchReturnResults"
+msgstr "Nazaj na iskalne rezultate"
+
+msgid "help.goToEditPage"
+msgstr "Odpri novo stran za urejanje informacij"
+
+msgid "log.review.reviewUnconsidered"
+msgstr ""
+"{$editorName} je označil recenzijo {$round} kroga za prispevek "
+"{$submissionId} kot neupoštevan."
+
+msgid "log.editor.decision"
+msgstr ""
+"Uredniško odločitev ({$decision}) za monografsko publikacijo {$submissionId} "
+"je zabeležil {$editorName}."
+
+msgid "log.editor.recommendation"
+msgstr ""
+"Uredniško priporočilo ({$decision}) za monografijo {$submissionId} je "
+"zabeležil {$editorName}."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} je dodeljen kot urednik prispevka {$submissionId}."
+
+msgid "log.proofread.assign"
+msgstr ""
+"{$assignerName} je določil {$proofreaderName} za korektorja prispevka "
+"{$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr ""
+"{$proofreaderName} je poslal prispevek {$submissionId} v razpored za objavo."
+
+msgid "log.imported"
+msgstr "{$userName} je vnesel monografsko publikacijo {$submissionId}."
+
+msgid "notification.addedIdentificationCode"
+msgstr "Identifikacijska oznaka dodana."
+
+msgid "notification.editedIdentificationCode"
+msgstr "Identifikacijska oznaka urejena."
+
+msgid "notification.removedIdentificationCode"
+msgstr "Identifikacijska oznaka odstranjena."
+
+msgid "notification.addedPublicationDate"
+msgstr "Datum objave dodan."
+
+msgid "notification.editedPublicationDate"
+msgstr "Datum objave urejen."
+
+msgid "notification.removedPublicationDate"
+msgstr "Datum objave odstranjen."
+
+msgid "notification.addedPublicationFormat"
+msgstr "Format publikacije dodan."
+
+msgid "notification.editedPublicationFormat"
+msgstr "Format publikacije urejen."
+
+msgid "notification.removedPublicationFormat"
+msgstr "Format publikacije odstranjen."
+
+msgid "notification.addedSalesRights"
+msgstr "Tip prodajnih pravic dodan."
+
+msgid "notification.editedSalesRights"
+msgstr "Tip prodajnih pravic urejen."
+
+msgid "notification.removedSalesRights"
+msgstr "Tip prodajnih pravic odstranjen."
+
+msgid "notification.addedRepresentative"
+msgstr "Zastopnik dodan."
+
+msgid "notification.editedRepresentative"
+msgstr "Zastopnik urejen."
+
+msgid "notification.removedRepresentative"
+msgstr "Zastopnik odstranjen."
+
+msgid "notification.addedMarket"
+msgstr "Trg dodan."
+
+msgid "notification.editedMarket"
+msgstr "Trg urejen."
+
+msgid "notification.removedMarket"
+msgstr "Trg odstranjen."
+
+msgid "notification.savedCatalogMetadata"
+msgstr "Metapodatki kataloga shranjeni."
+
+msgid "notification.savedPublicationFormatMetadata"
+msgstr "Metapodatki formata publikacije shranjeni."
+
+msgid "notification.proofsApproved"
+msgstr "Vzorci odobreni."
+
+msgid "notification.removedSubmission"
+msgstr "Prispevek izbrisan."
+
+msgid "notification.type.submissionSubmitted"
+msgstr "Nova monografska publikacija, \"{$title}\", je bila dodana."
+
+msgid "notification.type.editing"
+msgstr "Uredniški dogodki"
+
+msgid "notification.type.reviewing"
+msgstr "Recenzentski dogodki"
+
+msgid "notification.type.site"
+msgstr "Dogodki spletišča"
+
+msgid "notification.type.submissions"
+msgstr "Dogodki prispevkov"
+
+msgid "notification.type.userComment"
+msgstr "Bralec je dodal komentar na prispevek \"{$title}\"."
+
+msgid "notification.type.public"
+msgstr "Javna obvestila"
+
+msgid "notification.type.editorAssignmentTask"
+msgstr ""
+"Nova monografska publikacija je bila dodana, ki ji je treba dodeliti "
+"urednika."
+
+msgid "notification.type.layouteditorRequest"
+msgstr "Prosili so vas za pregled postavitev za \"{$title}\"."
+
+msgid "notification.type.indexRequest"
+msgstr "Prosili so vas za ustvarjanje kazala za \"{$title}\"."
+
+msgid "notification.type.editorDecisionInternalReview"
+msgstr "Postopek notranjega pregleda začet."
+
+msgid "notification.type.approveSubmission"
+msgstr ""
+"Ta prispevek trenutno čaka na odobritev v orodju Vnos v katalog, preden se "
+"bo pojavil v javnem katalogu."
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Čaka na odobritev."
+
+msgid "notification.type.formatNeedsApprovedSubmission"
+msgstr ""
+"Monografija ne bo navedena v katalogu, dokler ne bo objavljena. Če želite "
+"dodati to knjigo v katalog, kliknite zavihek Publikacije."
+
+msgid "notification.type.configurePaymentMethod.title"
+msgstr "Ni konfiguriranih načinov plačila."
+
+msgid "notification.type.configurePaymentMethod"
+msgstr ""
+"Konfiguriran način plačila je obvezen, preden lahko opredelite nastavitve e-"
+"poslovanja."
+
+msgid "notification.type.visitCatalogTitle"
+msgstr "Upravljanje kataloga"
+
+msgid "notification.type.visitCatalog"
+msgstr ""
+"Monografija je bila odobrena. Za urejanje podatkov o njeni uvrstitvi v "
+"katalog obiščite razdelka »Marketin« in »Objava« prek zgornjih povezav."
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr ""
+"Dostop vam je bil preprečen, ker niste veljaven recenzent te monografske "
+"publikacije."
+
+msgid "user.authorization.monographAuthor"
+msgstr ""
+"Dostop vam je bil preprečen, ker niste avtor te monografske publikacije."
+
+msgid "user.authorization.monographReviewer"
+msgstr ""
+"Dostop vam je bil preprečen, ker niste dodeljen recenzent te monografske "
+"publikacije."
+
+msgid "user.authorization.monographFile"
+msgstr "Dostop do določene datoteke monografa vam je bil preprečen."
+
+msgid "user.authorization.invalidMonograph"
+msgstr ""
+"Neveljavna monografska publikacija ali zahtevana monografska publikacija ne "
+"obstaja!"
+
+msgid "user.authorization.noContext"
+msgstr "Ni bilo mogoče najti založbe, ki bi ustrezala vaši zahtevi."
+
+msgid "user.authorization.seriesAssignment"
+msgstr "Dostopati želite do monografske publikacije, ki ni del vaše zbirke."
+
+msgid "user.authorization.workflowStageAssignmentMissing"
+msgstr "Dostop zavrnjen! Niste bili dodani v to fazo dela."
+
+msgid "user.authorization.workflowStageSettingMissing"
+msgstr ""
+"Dostop zavrnjen! Uporabniška skupina, v kateri trenutno delujete, ni bila "
+"dodeljena v to fazo dela. Preverite nastavitve vaše založbe."
+
+msgid "payment.directSales"
+msgstr "Prenesi s spletišča založbe"
+
+msgid "payment.directSales.price"
+msgstr "Cena"
+
+msgid "payment.directSales.availability"
+msgstr "Razpoložljivost"
+
+msgid "payment.directSales.catalog"
+msgstr "Katalog"
+
+msgid "payment.directSales.approved"
+msgstr "Odobreno"
+
+msgid "payment.directSales.priceCurrency"
+msgstr "Cena ({$currency})"
+
+msgid "payment.directSales.numericOnly"
+msgstr "Cena mora biti obvezno numerična. Ne vključujte simbolov valut."
+
+msgid "payment.directSales.directSales"
+msgstr "Neposredna prodaja"
+
+msgid "payment.directSales.amount"
+msgstr "{$amount} ({$currency})"
+
+msgid "payment.directSales.notAvailable"
+msgstr "Ni na voljo"
+
+msgid "payment.directSales.notSet"
+msgstr "Ni nastavljeno"
+
+msgid "payment.directSales.openAccess"
+msgstr "Odprt dostop"
+
+msgid "payment.directSales.price.description"
+msgstr ""
+"Datotečni format je na voljo za prenos na spletišču založbe na podlagi "
+"odprtega dostopa in brez stroškov za bralce ali direktne prodaje (z uporabo "
+"spletnega plačilnega servisa, kot nastavljeno v Distribuciji). Natavite "
+"podlago dostopa za to datoteko."
+
+msgid "payment.directSales.validPriceRequired"
+msgstr "Veljavna numerična cena je obvezna."
+
+msgid "payment.directSales.purchase"
+msgstr "Nakup {$format} ({$amount} {$currency})"
+
+msgid "payment.directSales.download"
+msgstr "Prenesi {$format}"
+
+msgid "payment.directSales.monograph.name"
+msgstr "Nakup monografske publikacije ali prenos poglavja"
+
+msgid "payment.directSales.monograph.description"
+msgstr ""
+"Prenos sredstev je za nakup direktnega prenosa ene monografske publikacije "
+"ali njenega poglavja."
+
+msgid "debug.notes.helpMappingLoad"
+msgstr ""
+"XML datoteka preslikav pomoči {$filename} za iskanje {$id} je bila ponovno "
+"naložena."
+
+msgid "rt.metadata.pkp.dctype"
+msgstr "Knjiga"
+
+msgid "submission.pdf.download"
+msgstr "Prenesi to datoteko PDF"
+
+msgid "user.profile.form.showOtherContexts"
+msgstr "Registriraj se pri ostali založbah"
+
+msgid "user.profile.form.hideOtherContexts"
+msgstr "Skrij ostale založbe"
+
+msgid "submission.round"
+msgstr "Krog &nbsp;{$round}"
+
+msgid "user.authorization.invalidPublishedSubmission"
+msgstr "Določena je bila neveljavna objavljena oddaja."
+
+msgid "catalog.coverImageTitle"
+msgstr "Slika naslovnice"
+
+msgid "grid.catalogEntry.chapters"
+msgstr "Poglavja"
+
+msgid "search.results.orderBy.article"
+msgstr "Naslov članka"
+
+msgid "search.results.orderBy.author"
+msgstr "Avtor"
+
+msgid "search.results.orderBy.date"
+msgstr "Datum objave"
+
+msgid "search.results.orderBy.monograph"
+msgstr "Naslov monografije"
+
+msgid "search.results.orderBy.press"
+msgstr "Ime založbe"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Priljubljenost (od začetka)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Priljubljenost (zadnji mesec)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Ustreznost"
+
+msgid "search.results.orderDir.asc"
+msgstr "Naraščajoče"
+
+msgid "search.results.orderDir.desc"
+msgstr "Padajoče"
+
+msgid "section.section"
+msgstr "Zbirka"
+
+msgid "monograph.publicationFormat.onixDeprecated"
+msgstr " (Prekinjeno)"
+
+msgid "monograph.publicationFormat.productComposition"
+msgstr "Sestava"
+
+msgid "monograph.publicationFormat.productFormDetailCode"
+msgstr "Podrobnosti o izdelku (ni obvezno)"
+
+msgid "monograph.publicationFormat.productIdentifierType"
+msgstr "Identifikacija izdelka"
+
+msgid "monograph.publicationFormat.productAvailability"
+msgstr "Razpoložljivost izdelka"
+
+msgid "monograph.publicationFormat.returnInformation"
+msgstr "Pokazatelj vračila"
+
+msgid "monograph.publicationFormat.productDimensions"
+msgstr "Dimenzije"
+
+msgid "monograph.publicationFormat.productDimensionsSeparator"
+msgstr " x "
+
+msgid "monograph.publicationFormat.productHeight"
+msgstr "Višina"
+
+msgid "monograph.publicationFormat.productWidth"
+msgstr "Širina"
+
+msgid "monograph.publicationFormat.productThickness"
+msgstr "Debelina"
+
+msgid "monograph.publicationFormat.productWeight"
+msgstr "Teža"
+
+msgid "monograph.publicationFormat.countryOfManufacture"
+msgstr "Država izdelave"
+
+msgid "monograph.publicationFormat.productFileSize"
+msgstr "Velikost datoteke v MB"
+
+msgid "monograph.publicationFormat.technicalProtection"
+msgstr "Digitalna tehnična zaščita"
+
+msgid "monograph.publicationFormat.price"
+msgstr "Cena"
+
+msgid "monograph.publicationFormat.priceType"
+msgstr "Tip cene"
+
+msgid "catalog.manage.viewEntry"
+msgstr "Prikaži vnos"
+
+msgid "navigation.skip.about"
+msgstr "Preskoči na informacije o založbi"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"Končni datum za {$round} krog recenzije prispevka {$submissionId} recenzenta "
+"{$reviewerName} je bil postavljen na {$reviewDueDate}."
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"{$reviewerName} je zavrnil {$round} recenzijo za prispevek {$submissionId}."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"{$reviewerName} je sprejel {$round}. krog recenzije za prispevek "
+"{$submissionId}."
+
+msgid "log.editor.archived"
+msgstr "Prispevek {$submissionId} je arhiviran."
+
+msgid "log.editor.restored"
+msgstr "Prispevek {$submissionId} je vrnjen v uredniški postopek."
+
+msgid "search.cli.rebuildIndex.indexing"
+msgstr "Indeksiranje »{$pressName}«"
+
+msgid "search.cli.rebuildIndex.indexingByPressNotSupported"
+msgstr ""
+"Ta iskalni mehanizem ne omogoča ponovnega indeksiranja posameznih založb."
+
+msgid "search.cli.rebuildIndex.unknownPress"
+msgstr ""
+"Podane poti založbe »{$pressPath}« ni bilo mogoče povezati z nobeno založbo."
+
+msgid "site.upgradeAvailable.admin"
+msgstr ""
+"Na voljo je nova različica OMP! Trenutno uporabljate OMP {$currentVersion}. "
+"Najnovejša različica je OMP {$latestVersion}. Obiščite <a href=\"https://pkp."
+"sfu.ca/omp_download\" target=\"_new\">spletišče PKP</a>, kjer lahko "
+"prenesete najnovejšo različico in najdete navodila za nadgradnjo."
+
+msgid "site.upgradeAvailable.manager"
+msgstr ""
+"Na voljo je nova različica OMP! Trenutno uporabljate OMP {$currentVersion}. "
+"Najnovejša različica je OMP {$latestVersion}. Obrnite se na skrbnika "
+"spletišča ({$siteAdminName}, <a href=\"mailto:{$siteAdminEmail}\""
+">{$siteAdminEmail}</a>) in ga obvestite o novi različici. Več informacij je "
+"na voljo <a href=\"https://pkp.sfu.ca/omp_download/\" target=\"_new\">na "
+"spletišču PKP</a>."
+
+msgid "section.sections"
+msgstr "Zbirka"
+
+msgid "about.contact"
+msgstr "Kontakt"
+
+msgid "plugins.block.browse.newReleases"
+msgstr "Nove objave"
+
+msgid "plugins.block.browse.series"
+msgstr "Zbirke"
+
+msgid "plugins.block.browse.settings.title"
+msgstr "Možnosti brskanja"

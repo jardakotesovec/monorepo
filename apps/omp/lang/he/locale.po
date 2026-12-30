@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "תשלומים"
+
+msgid "monograph.publicationFormat"
+msgstr "תבנית"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "גישה פתוחה"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "כתובת URL של תוכן המתארח מרחוק"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "מאושר"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "ממתין לאישור"
+
+msgid "grid.catalogEntry.representativeName"
+msgstr "שם"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "טלפון"
+
+msgid "series.path"
+msgstr "נתיב"
+
+msgid "catalog.published"
+msgstr "פורסם"
+
+msgid "common.homePageHeader.altText"
+msgstr "כותרת עמוד הבית"
+
+msgid "navigation.infoForAuthors"
+msgstr "למחברים"
+
+msgid "navigation.infoForLibrarians"
+msgstr "לספרנים"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "מידע למחברים"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "מידע לספרנים"
+
+msgid "navigation.published"
+msgstr "פורסם"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "הגש הצעה"
+
+msgid "user.noRoles.regReviewer"
+msgstr "הירשם כסוקר"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr "הירשם כסוקר: רישום הסוקר אינו זמין כעת."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "כן, בקש את התפקיד {$userGroup}."
+
+msgid "user.register.otherContextRoles"
+msgstr "בקש את התפקידים הבאים."
+
+msgid "user.register.privacyStatement"
+msgstr "הצהרת פרטיות"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "הסיסמה שהזנת אינה ארוכה מספיק."
+
+msgid "user.register.reviewerDescription"
+msgstr "מוכן לערוך סקירת עמיתים על הגשות לאתר."
+
+msgid "user.register.reviewerInterests"
+msgstr "זיהוי תחומי עניין (תחומים מהותיים ושיטות מחקר):"
+
+msgid "user.register.form.userGroupRequired"
+msgstr "יש לבחור תפקיד אחד לפחות."
+
+msgid "about.editorialPolicies"
+msgstr "מדיניות המערכת"
+
+msgid "about.focusAndScope"
+msgstr "מיקוד והיקף"
+
+msgid "about.submissions"
+msgstr "הגשות"
+
+msgid "about.onlineSubmissions.login"
+msgstr "כניסה"
+
+msgid "about.onlineSubmissions.register"
+msgstr "הירשם"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} או {$register} כדי לבצע הגשה."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} או {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "בצע הגשה חדשה"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "הצגת ההגשות הממתינות שלך"
+
+msgid "about.authorGuidelines"
+msgstr "הנחיות למחבר"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "רשימת פעולות לביצוע כהכנה להגשה"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"כחלק מתהליך ההגשה, המחברים נדרשים לבדוק את עמידת ההגשה שלהם בכל הפריטים "
+"הבאים, וייתכן שההגשות יוחזרו למחברים שאינם מצייתים להנחיות אלה."
+
+msgid "about.copyrightNotice"
+msgstr "הודעת זכויות יוצרים"
+
+msgid "about.privacyStatement"
+msgstr "הצהרת פרטיות"
+
+msgid "about.reviewPolicy"
+msgstr "תהליך סקירת עמיתים"
+
+msgid "about.publicationFrequency"
+msgstr "תדירות פרסום"
+
+msgid "about.openAccessPolicy"
+msgstr "מדיניות גישה פתוחה"
+
+msgid "help.searchReturnResults"
+msgstr "חזרה לתוצאות החיפוש"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"תאריך היעד לסבב הסקירה {$round} של הגשת {$submissionId} על ידי "
+"{$reviewerName} נקבע ל-{$reviewDueDate}."
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} דחה את סבב הסקירה {$round} להגשה {$submissionId}."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} קיבל את הסקירה של {$round} להגשה {$submissionId}."
+
+msgid "log.editor.archived"
+msgstr "ההגשה {$submissionId} הועברה לארכיון."
+
+msgid "log.editor.restored"
+msgstr "ההגשה {$submissionId} הוחזרה לתור."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} הוקצה כעורך להגשת {$submissionId}."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} הקצה את {$proofreaderName} להגהה של {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} שלח {$submissionId} לתזמון."
+
+msgid "notification.removedSubmission"
+msgstr "הגשה שהוסרה"
+
+msgid "notification.type.editing"
+msgstr "אירועי עריכה"
+
+msgid "notification.type.reviewing"
+msgstr "סקירת אירועים"
+
+msgid "notification.type.site"
+msgstr "אירועי אתר"
+
+msgid "notification.type.submissions"
+msgstr "אירועי הגשה"
+
+msgid "notification.type.public"
+msgstr "הודעות לציבור"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "ממתין לאישור."
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr "אין לך הרשאה לגשת למשימת סקירה זו."
+
+msgid "payment.directSales.openAccess"
+msgstr "גישה פתוחה"
+
+msgid "submission.pdf.download"
+msgstr "הורד קובץ PDF"
+
+msgid "search.results.orderBy.article"
+msgstr "כותרת המאמר"
+
+msgid "search.results.orderBy.author"
+msgstr "מחבר"
+
+msgid "search.results.orderBy.date"
+msgstr "תאריך פרסום"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "פופולריות (כל הזמנים)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "פופולריות (בחודש שעבר)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "רלוונטיות"
+
+msgid "search.results.orderDir.asc"
+msgstr "בסדר עולה"
+
+msgid "search.results.orderDir.desc"
+msgstr "בסדר יורד"

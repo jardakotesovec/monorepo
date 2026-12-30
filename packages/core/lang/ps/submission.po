@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: ps\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.changeComments"
+msgstr "ته بدل کړئ"
+
+msgid "submissions.noSubmissions"
+msgstr "هیڅ سپارنه نشته"
+
+msgid "submission.indexingInformation"
+msgstr "د لیست کولو معلومات"
+
+msgid "submission.submit.form.subjectsRequired"
+msgstr "مهرباني وکړئ موضوع ېې وليکئ."
+
+msgid "submission.supplementary.creator"
+msgstr "د فايل د ليکونکي نوم"
+
+msgid "submission.submit.selectPrincipalContact"
+msgstr "د اداري ليکنو لپاره د اصلي اړيکې شمېره."
+
+msgid "submission.submissionFile"
+msgstr "د مقالې فایل لېږل"

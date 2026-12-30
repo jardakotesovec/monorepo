@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Bestanden"
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr ""
+"U kunt geen URN genereren omdat er in een of meer delen van het URN-patroon "
+"gegevens ontbreken. Mogelijk moet u de publicatie aan een nummer toewijzen, "
+"een uitgever-ID instellen of paginanummers invoeren."

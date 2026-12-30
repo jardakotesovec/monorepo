@@ -1,0 +1,32 @@
+
+.categoryHeader{
+	border-radius: @radius;
+	background: @bg-shade;
+	padding: @double;
+	margin-bottom: @triple;
+}
+
+.categoryHeader_categories{
+	.categories_listing {
+		&:extend(.pkp_unstyled_list);
+		display: flex;
+		justify-content: center;
+		flex-wrap: wrap;
+		row-gap: 0.5em;
+		font-size: @font-bump;
+
+		li {
+			display: list-item;
+			margin-right: 0.5em;
+			padding: 8px;
+			background: @bg;
+			border-radius: @radius;
+			line-height: @double;
+		}
+
+		a {
+			text-decoration: none;
+			overflow-wrap: anywhere;
+		}
+	}
+}

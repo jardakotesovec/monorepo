@@ -1,0 +1,109 @@
+msgid ""
+msgstr ""
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Resum"
+
+msgid "article.authors"
+msgstr "Autors/ores"
+
+msgid "article.details"
+msgstr "Detalls"
+
+msgid "article.metadata"
+msgstr "Metadades"
+
+msgid "article.subject"
+msgstr "Paraules clau"
+
+msgid "common.payment"
+msgstr "Pagament"
+
+msgid "editor.article.coverImage"
+msgstr "Imatge per a la portada"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Formularis"
+
+msgid "manager.language.submissions"
+msgstr "Trameses"
+
+msgid "manager.language.ui"
+msgstr "Interfície d’usuari"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Els usuaris/àries han d’estar registrats i han d’haver iniciat la sessió per "
+"poder visualitzar els continguts d’accés lliure."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inactiu)"
+
+msgid "publication.journalIdentity"
+msgstr "Identitat de la publicació"
+
+msgid "publication.publicationSettings"
+msgstr "Catàleg"
+
+msgid "reviewer.article.recommendation"
+msgstr "Recomanació"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Passos per a la revisió"
+
+msgid "search.allJournals"
+msgstr "Totes les publicacions"
+
+msgid "search.authorDetails"
+msgstr "Detalls de l’autor/a"
+
+msgid "search.results.orderBy"
+msgstr "Ordenar resultats per"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Per a l'autor i l'editor"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Només per a l'editor"
+
+msgid "submission.copyediting"
+msgstr "Edició"
+
+msgid "submission.logType.review"
+msgstr "Revisió"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Llista de comprovació de la tramesa"
+
+msgid "submissions.published"
+msgstr "Publicat"
+
+msgid "user.profile.profileImage"
+msgstr "Imatge del perfil"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Heu d'acceptar la declaració de privacitat d'aquest lloc."
+
+msgid "editor.issues.pages"
+msgstr "Pàgines"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Aquest enllaç només es mostrarà si heu completat la informació de contacte que hi ha a Configuració > Contacte."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Els formularis d'avaluació per experts que s'hagin creat aquí es presentaran "
+"als revisors/es perquè els completin en lloc del formulari predeterminat, "
+"que consisteix en dos quadres de text lliure, el primer per a \"autor/a i "
+"editor/a\" i el segon per a l'\"editor\". Els formularis de revisió poden "
+"assignar-se a una secció editorial concreta i els editors/es podran triar "
+"quin formulari utilitzar quan assignin la revisió. En tots els casos, els "
+"editors/es tindran l'opció d'incloure les revisions en la correspondència "
+"amb l'autor/a."

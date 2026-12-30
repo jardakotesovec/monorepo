@@ -1,0 +1,84 @@
+msgid ""
+msgstr ""
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "პაროლის ჩამოყრის დასტური"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr ""
+"ჩვენ მივიღეთ თქვენი პაროლის ჩამოყრის მოთხოვნა საიტზე {$siteTitle}.<br />\n"
+"<br />\n"
+"თუ თქვენ არ გამომიგზავნიათ ეს მოთხოვნა, გთხოვთ ნუ მიაქცევთ ყურადღებას ამ "
+"წერილს და პაროლი არ შეიცვლება. თუ გსურთ პაროლის ჩამოყრა, დააწკაპუნეთ ქვემოთ "
+"მოცემულ ბმულზე.<br />\n"
+"<br />\n"
+"ჩემი პაროლის ჩამოყრა: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n"
+"<br />\n"
+"{$siteContactName}"
+
+#, fuzzy
+msgid "emails.userValidateContext.subject"
+msgstr "დაადასტურეთ მომხმარებლის ანგარიში"
+
+msgid "emails.userValidateSite.subject"
+msgstr "დაადასტურეთ მომხმარებლის ანგარიში"
+
+msgid "emails.userValidateSite.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"თქვენ შექმენით ანგარიში {$siteTitle}-თან, მაგრამ სანამ დაიწყებთ მის "
+"გამოყენებას, უნდა დაადასტუროთ თქვენი ელფოსტის ანგარიში. ამისათვის უბრალოდ "
+"მიჰყევით ქვემოთ მოცემულ ბმულს:<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"გმადლობთ,<br />\n"
+"{$siteSignature}"
+
+#, fuzzy
+msgid "emails.editorAssign.subject"
+msgstr "რედაქტორის მიერ დანიშნული {$contextName}"
+
+msgid "emails.reviewRequestSubsequent.subject"
+msgstr "შესწორებული წარდგენის განხილვის მოთხოვნა"
+
+msgid "emails.reviewReinstate.subject"
+msgstr "რეცენზირების განახლების მოთხოვნა {$contextName}?"
+
+msgid "emails.reviewDecline.subject"
+msgstr "რეცენზიის მიცემა შეუძლებელია"
+
+msgid "emails.reviewRemind.subject"
+msgstr "მასალის რეცენზირების შეხსენება"
+
+msgid "emails.editorDecisionAccept.subject"
+msgstr "რედაქციის გადაწყვეტილება {$contextName}"
+
+msgid "emails.editorDecisionSkipReview.subject"
+msgstr "თქვენი წარდგენა გაიგზავნა ასლის რედაქტირებისთვის"
+
+msgid "emails.layoutRequest.subject"
+msgstr "გალერეების მოთხოვნა"
+
+msgid "emails.layoutComplete.subject"
+msgstr "გალერეები შექმნილია"
+
+msgid "emails.revisedVersionNotify.subject"
+msgstr "ატვირთულია ჩასწორებული ვერსია"
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.announcement.body"
+msgstr ""
+"<b>{$announcementTitle}</b><br />\n"
+"<br />\n"
+"{$announcementSummary}<br />\n"
+"<br />\n"
+"Visit our website to read the  <a href=\"{$announcementUrl}\">full "
+"announcement</a>."

@@ -1,0 +1,16 @@
+{
+    "name": "pkp/galleys",
+    "version": "4.0.x-dev",
+    "type": "library",
+    "description": "The forms in which readers get an article or a preprint, e.g. PDF: for OJS and OPS. A press has publication formats.",
+    "license": "GPL-3.0-or-later",
+    "require": {
+        "pkp/core": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Pkp\\Galleys\\": "src/",
+            "Pkp\\Galleys\\Database\\Factories\\": "database/factories/"
+        }
+    }
+}

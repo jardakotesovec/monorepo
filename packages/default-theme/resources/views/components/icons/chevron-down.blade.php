@@ -1,0 +1,3 @@
+<svg {{ $attributes->class('PkpIcon') }} width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+    <path d="M7.41 8.59L12 13.17L16.59 8.59L18 10L12 16L6 10L7.41 8.59Z" fill="currentColor" />
+</svg>

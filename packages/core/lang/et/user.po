@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "user.affiliations.institution"
+msgstr "Asutus"
+
+msgid "user.profile.form.profileImage"
+msgstr "Profiilipilt"
+
+msgid "user.role.author"
+msgstr "Autor"
+
+msgid "user.role.reviewers"
+msgstr "Retsensendid"
+
+msgid "user.title"
+msgstr "Pealkiri"
+
+msgid "user.profile.contact"
+msgstr "Kontakt"
+
+msgid "user.apiKey.remove"
+msgstr "Kustuta"
+
+msgid "orcid.manager.settings.orcidClientId"
+msgstr "Kliendi ID"

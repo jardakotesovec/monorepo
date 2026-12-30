@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: mr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.reports.reviews.submissionId"
+msgstr "सादरीकरणाचा ID"
+
+msgid "plugins.reports.reviews.reviewer"
+msgstr "समीक्षक"
+
+msgid "plugins.reports.reviews.recommendation"
+msgstr "शिफारस"

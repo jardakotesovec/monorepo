@@ -1,0 +1,64 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "אישור איפוס סיסמה"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr ""
+"קיבלנו בקשתך לשנות סיסמה לאתר  {$siteTitle} \n"
+"<br />\n"
+"<br />\n"
+"אם לא הגשת בקשה זו, אנא התעלם מאימייל זה והסיסמה שלך לא תשתנה. אם ברצונך "
+"לאפס את הסיסמה שלך, לחץ על כתובת האתר הבאה.<br />\n"
+"<br />\n"
+"איפוס סיסמה: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a>\n"
+"<br />\n"
+"{$siteContactName}"
+
+#, fuzzy
+msgid "emails.userValidateContext.subject"
+msgstr "אמת את חשבונך"
+
+#, fuzzy
+msgid "emails.userValidateContext.body"
+msgstr ""
+"{$recipientName}\n"
+"<br />\n"
+"<br />\n"
+"יצרת חשבון עם {$contextName}, אך לפני שתוכל להתחיל להשתמש בו, עליך לאמת את "
+"חשבון הדוא\"ל שלך. לשם כך, פשוט לחץ על הקישור שלהלן:<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"תודה,<br />\n"
+"{$contextSignature}"
+
+msgid "emails.reviewerRegister.subject"
+msgstr "הרשמה כסוקר עם {$contextName}"
+
+#, fuzzy
+msgid "emails.editorAssign.subject"
+msgstr "הקצאת עריכה"
+
+msgid "emails.reviewCancel.subject"
+msgstr "ביטול בקשה לסקירה"
+
+#, fuzzy
+msgid "emails.reviewReinstate.subject"
+msgstr "בקשה לבדיקה חודשה"
+
+msgid "emails.reviewDecline.subject"
+msgstr "אינו יכול לבדוק"
+
+#, fuzzy
+msgid "emails.reviewRemind.subject"
+msgstr "תזכורת שליחת חוות דעת"
+
+#, fuzzy
+msgid "emails.editorDecisionAccept.subject"
+msgstr "החלטת העורך"

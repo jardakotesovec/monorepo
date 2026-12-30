@@ -1,6 +1,6 @@
 {
-  "name": "ojs",
-  "description": "Open Journal Systems: journal management and publishing.",
+  "name": "pkp-applications",
+  "description": "The scripts of OJS, OMP and OPS: journals, books and preprints.",
   "version": "4.0.0-dev",
   "author": "Public Knowledge Project",
   "license": "GPL-3.0-or-later",
@@ -12,15 +12,19 @@
     "node": "^20.19.0 || >=22.12.0"
   },
   "scripts": {
-    "dev": "vite build --watch --mode development --config vite.config.editorial.js",
-    "dev:site": "vite build --watch --mode development --config vite.config.site.js",
-    "build": "npm run build:editorial && npm run build:site",
-    "build:editorial": "vite build --config vite.config.editorial.js",
-    "build:site": "vite build --config vite.config.site.js",
-    "build:plugin": "node --no-warnings resources/js/build/buildPlugin.mjs",
+    "dev:ojs": "vite build --watch --mode development --config apps/ojs/vite.config.editorial.js",
+    "dev:ojs:site": "vite build --watch --mode development --config apps/ojs/vite.config.site.js",
+    "dev:omp": "vite build --watch --mode development --config apps/omp/vite.config.editorial.js",
+    "dev:omp:site": "vite build --watch --mode development --config apps/omp/vite.config.site.js",
+    "dev:ops": "vite build --watch --mode development --config apps/ops/vite.config.editorial.js",
+    "dev:ops:site": "vite build --watch --mode development --config apps/ops/vite.config.site.js",
+    "build:ojs": "vite build --config apps/ojs/vite.config.editorial.js && vite build --config apps/ojs/vite.config.site.js",
+    "build:omp": "vite build --config apps/omp/vite.config.editorial.js && vite build --config apps/omp/vite.config.site.js",
+    "build:ops": "vite build --config apps/ops/vite.config.editorial.js && vite build --config apps/ops/vite.config.site.js",
+    "build:plugin": "node --no-warnings packages/core/resources/js/build/buildPlugin.mjs",
     "test": "vitest run && npm test --workspace ui-library -- run",
-    "lint": "eslint --max-warnings 0 resources/js \"plugins/*/resources/js/**/*.{js,mjs,vue}\" lib/ui-library/src --ext .js,.mjs,.vue",
-    "format": "prettier --write resources/js \"plugins/*/resources/js\"",
+    "lint": "eslint --max-warnings 0 --no-error-on-unmatched-pattern \"{apps/*,apps/*/plugins/*,packages/**}/resources/js/**/*.{js,mjs,vue}\" lib/ui-library/src --ext .js,.mjs,.vue",
+    "format": "prettier --write \"{apps/*,apps/*/plugins/*,packages/**}/resources/js/**/*.{js,mjs,vue}\"",
     "prepare": "husky install",
     "storybook-messages": "node --no-warnings lib/ui-library/tools/storybookMessages.mjs",
     "sync-lock": "node lib/ui-library/tools/syncAppLock.cjs && npm install --package-lock-only --ignore-scripts"
@@ -45,10 +49,10 @@
     }
   },
   "lint-staged": {
-    "{app,bootstrap,config,database,plugins,routes,tests}/**/*.php": [
-      "vendor/bin/pint"
+    "{apps,packages}/**/*.php": [
+      "sh packages/core/bin/pint.sh"
     ],
-    "{resources/js,plugins/*/resources/js}/**/*.{js,mjs,vue}": [
+    "{packages/**,apps/*,apps/*/plugins/*}/resources/js/**/*.{js,mjs,vue}": [
       "prettier --write"
     ]
   },
@@ -56,6 +60,10 @@
     "prosemirror-view": "1.42.4"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.2.4"
+    "@tailwindcss/postcss": "^4.2.4",
+    "axe-core": "^4.10.3",
+    "less": "^4.3.0",
+    "playwright-core": "^1.62.1",
+    "pngjs": "^7.0.0"
   }
 }

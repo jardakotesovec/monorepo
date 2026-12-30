@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Журнал басылымдары, мақалалар мен мақала жазбалары үшін бірыңғай ресурс атауларын (URN) тағайындау мүмкіндігін орнатады."
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Басылымдар"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Мақалалар"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Электрондық жазба"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "URN жұрнақтарын құрастыру үшін төменде берілген үлгіні пайдаланыңыз. Журнал аббревиатурасы үшін %j, шығарылым нөмірі үшін %v, шығарылым нөмірі үшін %i, жылдық %Y, OJS -те мақала идентификаторы үшін %a, OJS -те галерея идентификаторы үшін %g, бет нөмірі үшін %p және «реттелетін жұрнақ» үшін %x."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "басылымдар үшін"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "мақалалар үшін"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "электрондық жазба үшін"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Басылымдар үшін URN жұрнақ үлгісін енгізіңіз."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Мақалаларға URN жұрнақ үлгісін енгізіңіз."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Мақалалардың электрондық жазбасы үшін URN жұрнақ үлгісін енгізіңіз."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "журнал басылымдары бойынша% j.v%vi%i <br />%j.v%vi%i.%a мақалалар үшін <br />%j.v%vi%i.% a.g%g мақалалардың электрондық жазбасы үшін."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr "Бұл мақала белгілі бір журнал басылымына тағайындалмайынша URN тіркесін мақалаға тағайындай алмайсыз."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "URN тіркесін тағайындау мүмкін емес, себебі URN тіркесі үлгісінің деректері жеткіліксіз. Мақаланы белгілі бір журнал басылымына тағайындау, баспаның идентификаторын орнату немесе мақала беттерінің нөмірлерін енгізу қажет болуы мүмкін."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "URN-ді журнал басылымының нысандарынан алып тастаңыз"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Журнал басылымындағы нысандардың URN тіркесін жойғыңыз келетініне сенімдісіз бе?"

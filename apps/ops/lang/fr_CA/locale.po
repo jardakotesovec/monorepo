@@ -1,0 +1,1244 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr_CA\n"
+
+msgid "about.aboutContext"
+msgstr "À propos du serveur"
+
+#, fuzzy
+msgid "about.aboutThisPublishingSystem"
+msgstr "À propos de ce système de publication"
+
+#, fuzzy
+msgid "about.aboutThisPublishingSystem.altText"
+msgstr "Processus d'édition et de publication d'OPS"
+
+msgid "about.authorGuidelines"
+msgstr "Directives aux auteurs-es"
+
+msgid "about.contact"
+msgstr "Personne-ressource"
+
+msgid "about.copyrightNotice"
+msgstr "Mention de droit d'auteur"
+
+msgid "about.editorialPolicies"
+msgstr "Politiques éditoriales"
+
+msgid "about.focusAndScope"
+msgstr "Énoncé de mission"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Ouvrir une session"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Faire une nouvelle soumission"
+
+msgid "about.onlineSubmissions.register"
+msgstr "S'inscrire"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} ou {$register} pour pouvoir faire une soumission."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} ou {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Faire une nouvelle soumission à la rubrique <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "Voir vos soumissions en attente"
+
+msgid "about.openAccessPolicy"
+msgstr "Politique de libre accès"
+
+msgid "about.privacyStatement"
+msgstr "Déclaration de confidentialité"
+
+msgid "about.publicationFrequency"
+msgstr "Périodicité"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Liste de vérification de la soumission"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Les auteurs-es doivent s'assurer de la conformité de leur soumission avec l'ensemble des éléments suivants. Les soumissions non conformes pourraient être retournées aux auteurs-es."
+
+msgid "about.submissions"
+msgstr "Soumissions"
+
+msgid "admin.contexts.contextDescription"
+msgstr "Description du serveur"
+
+msgid "admin.contexts.create"
+msgstr "Créer un serveur"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Le chemin d'accès ne peut contenir que des caractères alphanumériques, des caractères de soulignement, ou des tirets, et doit commencer et finir par un caractère alphanumérique."
+
+msgid "admin.contexts.form.pathExists"
+msgstr "Le chemin d'accès sélectionné est déjà utilisé par un autre serveur."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Le chemin d'accès est obligatoire."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Un titre est requis."
+
+msgid "admin.hostedContexts"
+msgstr "Serveurs hébergés"
+
+msgid "admin.languages.confirmDisable"
+msgstr "Êtes-vous certain-e de vouloir désactiver cette langue ? Ceci affectera tout serveur hébergé utilisant actuellement cette langue."
+
+msgid "admin.languages.confirmUninstall"
+msgstr "Êtes-vous sûr de vouloir désinstaller cette langue ? Ceci affectera tout serveur hébergé utilisant actuellement cette langue."
+
+msgid "admin.languages.installNewLocalesInstructions"
+msgstr "Sélectionner toute langue supplémentaire pour la prise en charge sur ce système. Les langues doivent être installées avant qu'elles ne puissent être utilisées par les serveurs hébergés. Voir la documentation d'OPS pour plus de renseignements sur la prise en charge de nouvelles langues."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Les langues sélectionnées peuvent être incomplètes."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>NOTE !</h4>\n<p>Le système n'a pu modifier automatiquement le fichier de configuration. Pour appliquer les changements à votre fichier de configuration, vous devez ouvrir <tt>config.inc.php</tt> dans un éditeur de texte approprié et remplacer son contenu par le contenu de la zone de texte ci-dessous.</p>"
+
+msgid "admin.settings.redirect"
+msgstr "Réacheminement vers le serveur"
+
+msgid "admin.settings.redirectInstructions"
+msgstr "Les demandes faites au site principal seront réacheminées vers ce serveur. Cela peut être utile si le site n'héberge, par exemple, qu'un seul serveur."
+
+msgid "admin.systemConfiguration"
+msgstr "Configuration d'OPS"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Cette rubrique ne reçoit plus de soumission."
+
+msgid "archive.archives"
+msgstr "Archives"
+
+msgid "archive.archivesPageNumber"
+msgstr "Archives - Page {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Résumé"
+
+msgid "article.articles"
+msgstr "Prépublications"
+
+msgid "article.authors"
+msgstr "Auteurs-es"
+
+msgid "article.details"
+msgstr "Renseignements"
+
+msgid "article.metadata"
+msgstr "Métadonnées"
+
+msgid "article.subject"
+msgstr "Mots-clés"
+
+msgid "author.submit"
+msgstr "Nouvelle soumission"
+
+msgid "author.submit.notAccepting"
+msgstr "Ce serveur n'accepte pas de soumissions pour le moment."
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} titre(s)"
+
+msgid "catalog.category.heading"
+msgstr "Tous les titres"
+
+msgid "common.homePageHeader.altText"
+msgstr "En-tête de la page d'accueil"
+
+msgid "common.payment"
+msgstr "Paiement"
+
+msgid "common.payments"
+msgstr "Paiements"
+
+msgid "common.publication"
+msgstr "Prépublication"
+
+msgid "common.publications"
+msgstr "Prépublications"
+
+msgid "common.software"
+msgstr "Open Preprint Systems"
+
+msgid "context.context"
+msgstr "Serveur"
+
+msgid "context.contexts"
+msgstr "Serveurs"
+
+msgid "context.current"
+msgstr "Serveur actuel :"
+
+msgid "context.select"
+msgstr "Passer à un autre serveur :"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Analyse de données"
+
+msgid "default.genres.dataSet"
+msgstr "Ensemble de données"
+
+msgid "default.genres.preprint"
+msgstr "Texte de la prépublication"
+
+msgid "default.genres.researchInstrument"
+msgstr "Instruments de recherche"
+
+msgid "default.genres.researchMaterials"
+msgstr "Documents de recherche"
+
+msgid "default.genres.researchResults"
+msgstr "Résultats de recherche"
+
+msgid "default.genres.sourceTexts"
+msgstr "Textes source"
+
+msgid "default.genres.transcripts"
+msgstr "Transcriptions"
+
+msgid "default.groups.abbrev.editor"
+msgstr "RÉD"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "ÉVAL"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "RespAB"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Évaluateur-trice"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Responsable des abonnements"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Évaluateurs-trices"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Responsables des abonnements"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Attribuer ce DOI {$pubId} à ce,cette {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "Le DOI {$pubId} a été attribué. Pour modifier le DOI, veuillez visiter la page de <a href=\"{$doiManagementLink}\">gestion des DOI</a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "Le DOI ne peut pas être attribué car le suffixe est manquant."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "Le DOI {$pubId} ne peut pas être attribué car il contient un modèle ne pouvant être résolu."
+
+msgid "doi.editor.assigned"
+msgstr "Le DOI est attribué à ce,cette {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Ce que vous voyez est un aperçu du DOI. Cocher la case et enregistrer le formulaire pour attribuer le DOI."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Supprimer"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Êtes-vous certain-e de vouloir supprimer ce DOI ?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "Le DOI ne peut pas être attribué car le suffixe personnalisé est manquant."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Attribuer"
+
+msgid "doi.editor.doi.description"
+msgstr "Le DOI doit débuter par {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "épreuves"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Le suffixe DOI attribué est déjà utilisé pour un autre élément publié. Veuillez entrer un suffixe DOI unique pour chaque élément."
+
+msgid "doi.editor.missingPrefix"
+msgstr "Le DOI doit débuter par {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "Le DOI ne peut pas être attribué car il contient un modèle qui ne peut être résolu."
+
+msgid "doi.editor.preview.objects"
+msgstr "Élément"
+
+msgid "doi.editor.preview.publication"
+msgstr "Le DOI pour cette publication sera {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Un DOI n'a pas été assigné à cette publication."
+
+msgid "doi.manager.displayName"
+msgstr "DOIs"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Réassignation de DOIs"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Êtes-vous certain-e de vouloir supprimer tous les DOIs existants ?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Si vous modifiez la configuration pour les DOIs, les DOIs déjà assignés ne seront pas affectés. Une fois que la configuration pour les DOIs est enregistrée, utiliser ce bouton pour effacer tous les DOIs existants et ainsi régénérer les DOIs avec la nouvelle configuration."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Inscrivez le modèle de suffixe pour les épreuves."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "pour les épreuves"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Veuillez choisir les objets publiés auxquels seront attribués des DOI :"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Image de la page couverture"
+
+msgid "editor.issues.pages"
+msgstr "Pages"
+
+msgid "editor.publicIdentificationExistsForTheSameType"
+msgstr "L'identifiant public « {$publicIdentifier} » existe déjà pour un autre objet de même type. Veuillez choisir des identifiants uniques pour les objets de même type au sein de votre serveur."
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "La soumission {$title} a été refusée et archivée. Toutes les notifications seront envoyées, à l'exception de celles que vous avez choisi d'ignorer."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Tous les fichiers qui ont déjà été téléversés à n'importe quelle étape de soumission peuvent être ajoutés à la liste de vérification des épreuves en cochant la case « Inclure » ci-dessous et en cliquant sur « Rechercher » : tous les fichiers disponibles seront répertoriés et pourront être sélectionnés pour inclusion."
+
+msgid "editor.submissionArchive"
+msgstr "Archives des soumissions"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Assigné au modérateur"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Montant dû"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Devise du montant dû (CAD, par exemple)"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Le nom du mode de paiement"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nVisiter notre site Web pour consulter <a href=\"{$announcementUrl}\">l'annonce complète</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.editorDecisionRevertInitialDecline.body"
+msgstr "<p>{$recipientName},</p>\n<p>La décision de rejeter votre soumission, {$submissionTitle}, a été renversée. Un-e modérateur-trice évaluera votre soumission dans les détails afin de décider si votre soumission sera rejetée ou pourra être envoyée en évaluation.</p>\n<p>Si vous avez des questions, vous pouvez nous contacter sur votre <a href=\"{$authorSubmissionUrl}\">tableau de bord de soumissions</a>.</p>\n<p>Cordialement,</p>\n<p>{$signature}</p>\n"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Mise en page des épreuves terminée"
+
+msgid "emails.layoutRequest.subject"
+msgstr "La soumission {$submissionId} est prête pour production à la revue {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Nous avons reçu une demande concernant la réinitialisation de votre mot de passe pour le site Web {$siteTitle}.<br />\n<br />\nSi vous n'avez pas fait cette demande, veuillez ne pas tenir compte du présent message, votre mot de passe restera le même. Si vous souhaitez réinitialiser votre mot de passe, cliquer sur l'URL ci-dessous.<br />\n<br />\nRéinitialisation de mon mot de passe : <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Confirmation de la réinitialisation du mot de passe"
+
+#, fuzzy
+msgid "emails.submissionAck.body"
+msgstr ""
+"<p>{$recipientName},</p><p>Nous vous remercions d'avoir soumis le manuscrit intitulé « {$submissionTitle} » à {$contextName}. Nous l'avons bien reçu et un membre de notre équipe éditorial le prendre en charge sous peu. Grâce à notre système de gestion en ligne, vous pourrez suivre votre soumission tout au long du processus d'édition en accédant au site Web :</p>\n"
+"<br />\n"
+"URL de la soumission : <a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a><br />\n"
+"Nom d'utilisateur-trice : {$recipientUsername}<br />\n"
+"<br />\n"
+"Si vous avez des questions, n'hésitez pas à communiquer avec nous. Nous vous remercions d'avoir pensé à nous pour la publication de vos travaux.<br />\n"
+"<br />\n"
+"{$contextSignature}"
+
+#, fuzzy
+msgid "emails.submissionAckNotAuthor.body"
+msgstr ""
+"Bonjour,<br />\n"
+"<br />\n"
+"Le manuscrit intitulé , « {$submissionTitle} » , a été soumis par "
+"{$submitterName} à {$contextName}.<br />\n"
+"<br />\n"
+"Si vous avez des questions, n'hésitez pas à communiquer avec nous. Nous vous "
+"remercions d'avoir pensé à {$contextName} pour la publication de vos travaux."
+"<br />\n"
+"<br />\n"
+"{$contextSignature}"
+
+#, fuzzy
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Accusé de réception de la soumission"
+
+msgid "emails.userRegister.body"
+msgstr "{$recipientName},<br />\n<br />\nVous êtes désormais inscrit-e en tant qu'utilisateur-trice pour {$contextName}. Votre nom d'utilisateur-trice et votre mot de passe figurent dans ce courriel, lesquels sont requis pour toute interaction avec le serveur via son site Web. À n'importe quel moment, vous pouvez demander à être retiré-e de la liste des utilisateurs-trices du serveur en nous contactant.<br />\n<br />\nNom d'utilisateur-trice : {$recipientUsername}<br />\nMot de passe : {$password}<br />\n<br />\nMerci,<br />\n{$signature}"
+
+msgid "emails.userRegister.subject"
+msgstr "Inscription au serveur"
+
+#, fuzzy
+msgid "emails.userValidateContext.body"
+msgstr ""
+"{$recipientName},<br />\n"
+"<br />\n"
+"Vous avez créé un compte avec {$contextName}. Pour pouvoir commencer à l'utiliser il nous faut d'abord valider votre adresse de courriel. Pour ce faire, vous n'avez qu'à suivre le lien ci-dessous :<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"Merci,<br />\n"
+"{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Valider votre compte"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName},<br />\n<br />\nVous avez créé un compte dans {$siteTitle}. Avant de pouvoir commencer à l'utiliser, il nous faut d'abord valider votre adresse de courriel. Pour ce faire, vous n'avez qu'à suivre le lien ci-dessous :<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nMerci,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Valider votre compte"
+
+msgid "grid.action.addGalley"
+msgstr "Ajouter des épreuves"
+
+msgid "grid.action.approveProof"
+msgstr "Approuver cette version pour inclusion dans les épreuves."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Cette version a été approuvée pour inclusion dans les épreuves."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Approuver ces épreuves pour publication.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Retirer l'approbation de ces épreuves.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Approbation des épreuves"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Approuvé-e"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "En attente d'approbation"
+
+msgid "grid.genres.title.short"
+msgstr "Éléments"
+
+msgid "help.goToEditPage"
+msgstr "Éditer {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Retourner aux résultats de recherche"
+
+msgid "index.latestPreprints"
+msgstr "Dernière(s) prépublication(s)"
+
+msgid "log.editor.archived"
+msgstr "La soumission {$submissionId} a été archivée."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} a été assigné-e comme rédacteur-trice de la soumission {$submissionId}."
+
+msgid "log.editor.restored"
+msgstr "La soumission {$submissionId} a été replacée en file d'attente."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} a assigné {$proofreaderName} à la correction d'épreuves de la soumission {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} a soumis {$submissionId} pour sa planification au calendrier."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} a accepté le cycle {$round} d'évaluation de la soumission {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} a refusé le cycle {$round} d'évaluation de la soumission {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "La date d'échéance pour le cycle {$round} d'évaluation de la soumission {$submissionId} par {$reviewerName} a été établie au {$reviewDueDate}."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Soumission refusée"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Épreuves complétées"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Nouvelle version créée"
+
+msgid "manager.dois.filters.workflow"
+msgstr "Flux des travaux"
+
+msgid "manager.distribution.publishingMode"
+msgstr "Mode de publication"
+
+msgid "manager.distribution.publishingMode.none"
+msgstr "OPS ne sera pas utilisé pour publier en ligne le contenu du serveur."
+
+msgid "manager.distribution.publishingMode.openAccess"
+msgstr "Le serveur offrira son contenu en libre accès."
+
+msgid "manager.language.confirmDefaultSettingsOverwrite"
+msgstr "Ceci remplacera n'importe quel paramètre de langue spécifique à un serveur que vous aviez pour cette langue"
+
+msgid "manager.language.forms"
+msgstr "Formulaires"
+
+msgid "manager.language.submissions"
+msgstr "Soumissions"
+
+msgid "manager.language.ui"
+msgstr "Interface utilisateur"
+
+msgid "manager.people.allUsers"
+msgstr "Tous (Toutes) les utilisateurs-trices inscrits-es"
+
+msgid "manager.people.confirmDisable"
+msgstr "Désactiver cet utilisateur-trice ? Ceci empêchera l'utilisateur-trice de se connecter au système. Vous pouvez optionnellement fournir à l'utilisateur-trice une raison expliquant la désactivation de son compte."
+
+#, fuzzy
+msgid "manager.people.confirmRemove"
+msgstr ""
+"Supprimer cet ou cette utilisateur-trice de ce serveur ? Cette action "
+"désinscrira l'utilisateur-trice de tous les rôles dans ce serveur."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Inscrire à un rôle un-e utilisateur-trice actuel-elle"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Choisir un-e ou plusieurs utilisateurs-trices à fusionner dans un autre compte (par exemple quand quelqu'un a deux comptes utilisateur). Le(s) compte(s) que vous choisissez en premier seront supprimés, et toutes les soumissions, assignations, etc. seront attribuées au second compte."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Sélectionner un-e utilisateur-trice à qui attribuer les privilèges et assignations de l'utilisateur-trice précédent-e."
+
+msgid "manager.people.noAdministrativeRights"
+msgstr "Malheureusement, vous ne pouvez gérer les droits de cet utilisateur-trice. Ça peut être à cause des raisons suivantes :\n\t\t<ul>\n\t\t\t<li>L'utilisateur-trice est un-e administrateur-trice de site</li>\n\t\t\t<li>L'utilisateur-trice est actif-ve dans des serveurs que vous ne gérez pas</li>\n\t\t</ul>\n\tCette tâche doit être effectuée par un-e administrateur-trice de site."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Ne pas exiger de résumé"
+
+#, fuzzy
+msgid "manager.sections.alertDelete"
+msgstr ""
+"Pour pouvoir supprimer cette série, vous devez d'abord déplacer les "
+"prépublications qui y sont publiées dans d'autres séries."
+
+#, fuzzy
+msgid "manager.sections.confirmDelete"
+msgstr ""
+"Êtes-vous certain-e de vouloir supprimer cette série de façon permanente ?"
+
+#, fuzzy
+msgid "manager.sections.create"
+msgstr "Créer une série"
+
+#, fuzzy
+msgid "manager.sections.editorRestriction"
+msgstr ""
+"Les prépublications ne peuvent être soumises que par les rédacteurs-trices "
+"et les rédacteurs-trices de séries."
+
+#, fuzzy
+msgid "manager.sections.policy"
+msgstr "Politique de la série"
+
+msgid "manager.sections.wordCount"
+msgstr "Décompte de mots"
+
+#, fuzzy
+msgid "manager.sections.wordCountInstructions"
+msgstr ""
+"Limiter le nombre de mots du résumé pour cette série (0 pour aucune limite)"
+
+msgid "manager.setup"
+msgstr "Paramètres du serveur"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Contenu"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Ajouter un élément « À propos »"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Ajouter un élément à la liste de vérification"
+
+msgid "manager.setup.addItem"
+msgstr "Ajouter un élément"
+
+msgid "manager.setup.addNavItem"
+msgstr "Ajouter un élément"
+
+msgid "manager.setup.addSponsor"
+msgstr "Ajouter un organisme commanditaire"
+
+msgid "manager.setup.announcements"
+msgstr "Annonces"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Introduction"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Ajouter toute information additionnelle qui devrait être affichée aux lecteurs-trices sur la page des Annonces."
+
+msgid "manager.setup.contextAbout"
+msgstr "À propos du serveur"
+
+#, fuzzy
+msgid "manager.setup.contextAbout.description"
+msgstr ""
+"Inclure tout renseignement sur votre serveur qui serait d'intérêt pour les "
+"lecteurs-trices et auteurs-es. Cela peut comprendre votre politique de libre "
+"accès, l'énoncé de mission du serveur, l'avis de droit d'auteur, la "
+"divulgation de commandites, l'historique du serveur, ainsi qu'une "
+"déclaration de confidentialité."
+
+msgid "manager.setup.contextInitials"
+msgstr "Initiales du serveur"
+
+msgid "manager.setup.contextSummary"
+msgstr "Résumé du serveur"
+
+msgid "manager.setup.contextThumbnail"
+msgstr "Vignette du serveur"
+
+msgid "manager.setup.contextThumbnail.description"
+msgstr ""
+"Un logo ou une petite image du serveur, laquelle peut être utilisée dans des "
+"listes de serveurs."
+
+msgid "manager.setup.contextTitle"
+msgstr "Titre du serveur"
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Étape 5. Personnalisation de l'apparence"
+
+msgid "manager.setup.details"
+msgstr "Renseignements"
+
+msgid "manager.setup.disableUserRegistration"
+msgstr "L'administrateur-trice se chargera d'inscrire tous et toutes les utilisateurs-trices."
+
+msgid "manager.setup.discipline"
+msgstr "Discipline et sous-disciplines académiques"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(par exemple : Histoire ; Éducation ; Sociologie ; Psychologie ; Études culturelles ; Droit)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Décision du,de la rédacteur-trice"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Adresse de courriel pour les messages non remis"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Tout courriel non remis entraînera un message d'erreur envoyé à cette adresse."
+
+msgid "manager.setup.emailBounceAddress.disabled"
+msgstr "Afin d'envoyer des courriels non livrés à une adresse de rebond, l'administrateur-trice du site Web doit activer l'option <code>allow_envelope_sender</code> dans le fichier de configuration. Une configuration particulière du serveur pourrait être requise, tel qu'indiqué dans la documentation d'OPS."
+
+msgid "manager.setup.emailSignature"
+msgstr "Signature"
+
+#, fuzzy
+msgid "manager.setup.emailSignature.description"
+msgstr ""
+"La signature suivante sera ajoutée à la fin de chaque courriel prédéfini "
+"envoyé par le système au nom du serveur."
+
+msgid "manager.setup.emails"
+msgstr "Identification par courriel"
+
+msgid "manager.setup.enableAnnouncements.description"
+msgstr "Des annonces peuvent être publiées pour informer les lecteurs-trices au sujet des activités et événements du serveur. Les annonces publiées s'afficheront sur la page « Annonces »."
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Activer les annonces"
+
+msgid "manager.setup.enableUserRegistration"
+msgstr "Les utilisateurs-trices peuvent s'inscrire eux-mêmes et elles-mêmes au serveur."
+
+msgid "manager.setup.focusAndScope"
+msgstr "Énoncé de mission"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Aide aux auteurs-es pour l'indexation de leur travaux"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "L'adresse de courriel de la personne-ressource principale est obligatoire."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Le nom de la personne-ressource principale est obligatoire."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Le nombre d'évaluateurs-trices par soumission est obligatoire."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Le courriel du,de la responsable du soutien technique est obligatoire."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Le nom du,de la responsable du soutien technique est obligatoire."
+
+msgid "manager.setup.generalInformation"
+msgstr "Information générale"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Étape 1. Consignation des renseignements"
+
+msgid "manager.setup.guidelines"
+msgstr "Directives"
+
+#, fuzzy
+msgid "manager.setup.identity"
+msgstr "Identité du serveur"
+
+msgid "manager.setup.information"
+msgstr "Information"
+
+msgid "manager.setup.information.description"
+msgstr "Une brève description du serveur pour les bibliothécaires, les auteurs-es et lecteurs-trices potentiels-elles est disponible dans la section « Renseignements », lorsqu'ajoutée au menu latéral."
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Pour les auteurs-es"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Pour les bibliothécaires"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Pour les lecteurs-trices"
+
+msgid "manager.setup.institution"
+msgstr "Établissement"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Éléments par page"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Vous pouvez limiter le nombre d'éléments (par exemple : soumissions, utilisateurs-trices, ou assignations) à afficher dans une liste avant d'afficher, dans une autre page, les éléments subséquents."
+
+msgid "manager.setup.journalAbbreviation"
+msgstr "Titre court du serveur"
+
+msgid "manager.setup.labelName"
+msgstr "Nom du libellé"
+
+msgid "manager.setup.lists"
+msgstr "Listes"
+
+msgid "manager.setup.look"
+msgstr "L'apparence"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Gestion des étapes éditoriales de base"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Configuration de la gestion et de la publication"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Aucun fichier d'image téléversé."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Aucune feuille de style téléversée."
+
+msgid "manager.setup.note"
+msgstr "Note"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Afficher sur la page d'accueil"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Préciser combien d'annonces doivent être affichées sur la page d'accueil. Laissez ce champ vide pour n'en afficher aucune."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Page de liens"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Limiter le nombre de liens à afficher sur les pages subséquentes de la liste."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN numérique"
+
+msgid "manager.setup.policies"
+msgstr "Politiques"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN imprimé"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Directives pour la correction d'épreuves"
+
+msgid "manager.setup.publisher"
+msgstr "Éditeur"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Lien de référence"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Les utilisateurs-trices doivent être inscrits-es et se connecter pour afficher le contenu en libre accès."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Directives pour l'évaluation"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Rappels automatiques par courriel"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Restreindre l'accès aux fichiers"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Les évaluateurs-trices auront accès au fichier de soumission seulement après avoir accepté de l'évaluer."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Activer l'accès en un clic pour l'évaluateur-trice"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Insérer un lien sécurisé dans l'invitation par courriel aux évaluateurs-trices."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Indexation par les moteurs de recherche"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Aider les moteurs de recherche comme Google à découvrir et à afficher votre site. Nous vous encourageons à envoyer votre <a href=\"{$sitemapUrl}\" target=\"_blank\">plan de site</a> (sitemap)."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Rubriques et rédacteurs-trices de rubrique"
+
+msgid "manager.setup.serverAbbreviation"
+msgstr "Titre court du serveur"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Toujours afficher les liens vers les épreuves et indiquer l'accès restreint."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Accès au site"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(par exemple : Photosynthèse ; Trous noirs ; Cartes en quadrichromie ; Théorème de Bayes)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Mots-clés"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Donner des exemples de mots-clés ou de sujets pour guider les auteurs-es"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Directives pour la soumission"
+
+msgid "manager.setup.submissions.description"
+msgstr "Directives aux auteurs-es, droit d'auteur et indexation (comprenant l'inscription)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(par exemple : Enquête historique ; Quasi-expérimental ; Analyse littéraire ; Sondage/Entrevue)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Type (méthode/approche)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Proposer des exemples pertinents de types de recherche, méthodes, et approches pour ce domaine"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Image du titre"
+
+#, fuzzy
+msgid "manager.setup.useStyleSheet"
+msgstr "Feuille de styles de la série"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Texte du titre"
+
+msgid "manager.setup.userRegistration"
+msgstr "Inscription des utilisateurs-trices"
+
+msgid "navigation.infoForAuthors"
+msgstr "Pour les auteurs-es"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Informations à l'attention des auteurs-es"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Pour les bibliothécaires"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Informations à l'attention des bibliothécaires"
+
+msgid "navigation.skip.about"
+msgstr "Passer à « À propos du serveur »"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "En attente d'approbation."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Assigner un-e utilisateur-trice à la création des épreuves en utilisant le "
+"lien « Assigner » dans la liste des participants."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Épreuves en attente."
+
+msgid "notification.type.editing"
+msgstr "Événements des rédacteurs"
+
+msgid "notification.type.public"
+msgstr "Annonces publiques"
+
+msgid "notification.type.reviewing"
+msgstr "Événements d'évaluation"
+
+msgid "notification.type.site"
+msgstr "Événements du site"
+
+msgid "notification.type.submissions"
+msgstr "Événements de soumission"
+
+msgid "notification.type.userComment"
+msgstr "Un-e lecteur-trice a fait un commentaire sur « {$title} »"
+
+msgid "preprint.entry"
+msgstr "Entrée de la prépublication"
+
+msgid "publication.editorEditWarning"
+msgstr "Attention: cette version a été publiée. Tout modification pourrait se répercuter sur le contenu publié."
+
+msgid "publication.galley.downloads"
+msgstr "Téléchargement(s) {$downloads}"
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inactive)"
+
+msgid "publication.publicationDate"
+msgstr "Date de publication"
+
+msgid "publication.publishedIn"
+msgstr "Publié-e dans le <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+#, fuzzy
+msgid "publication.relation.label"
+msgstr "Soumis-e pour publication"
+
+msgid "publication.scheduledIn"
+msgstr "Publication programmée dans le <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "Recommandation"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Étapes d'évaluation"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Choisir une recommandation et soumettre l'évaluation pour finaliser le processus. Vous devez saisir une évaluation ou encore téléverser un fichier avant de pouvoir choisir une recommandation."
+
+msgid "search.authorDetails"
+msgstr "Renseignements sur l'auteur-e"
+
+msgid "search.results.orderBy"
+msgstr "Trier les résultats par"
+
+msgid "search.results.orderBy.article"
+msgstr "Titre de la prépublication"
+
+msgid "search.results.orderBy.author"
+msgstr "Auteur-e"
+
+#, fuzzy
+msgid "search.results.orderBy.date"
+msgstr "Date de publication"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Popularité (au total)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Popularité (dernier mois)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Pertinence"
+
+msgid "search.results.orderDir.asc"
+msgstr "Croissant"
+
+msgid "search.results.orderDir.desc"
+msgstr "Décroissant"
+
+msgid "search.searchFor"
+msgstr "Rechercher des prépublications sur"
+
+#, fuzzy
+msgid "section.abbreviation"
+msgstr "Abréviation"
+
+msgid "section.any"
+msgstr "Toute rubrique"
+
+#, fuzzy
+msgid "section.description"
+msgstr "Description de l'archive de la série"
+
+#, fuzzy
+msgid "section.pathDescription"
+msgstr ""
+"Chemin d'accès URL de la série. Utiliser des tirets (-) au lieu d'espaces. "
+"Exemple : histoire-culturelle."
+
+msgid "section.section"
+msgstr "Rubrique"
+
+#, fuzzy
+msgid "section.title"
+msgstr "Titre de la série"
+
+msgid "site.noJournals"
+msgstr "Aucun serveur n'est disponible."
+
+msgid "stats.name.submissionsPublished"
+msgstr "Soumissions publiées"
+
+msgid "stats.publications.abstracts"
+msgstr "Résumés"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Total des consultations de résumés par date"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Total des consultations de fichiers par date"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Ce texte sera transmis à l'auteur-e et au,à la rédacteur-trice"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Ce texte sera transmis uniquement au,à la rédacteur-trice"
+
+msgid "submission.complete"
+msgstr "Approuvé-e"
+
+msgid "submission.copyediting"
+msgstr "Révision"
+
+msgid "submission.dashboard.view.published"
+msgstr "Publiées"
+
+#, fuzzy
+msgid "submission.dashboard.view.scheduled"
+msgstr "Publication programmée"
+
+msgid "submission.dates"
+msgstr "Soumis-e {$submitted} - Diffusé-e {$published}"
+
+msgid "submission.incomplete"
+msgstr "En attente d'approbation"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "URL du contenu hébergé à distance"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Cette épreuve sera disponible sur un site web distinct."
+
+msgid "submission.metadataDescription"
+msgstr "Ces spécifications sont basées sur le schéma de métadonnées du Dublin Core, une norme internationale utilisée pour décrire les contenus d'un serveur."
+
+msgid "submission.numberOfVersions"
+msgstr "Il existe {$numberOfVersions} version(s) de cette prépublication"
+
+msgid "submission.pageProofs"
+msgstr "Correction d'épreuve"
+
+msgid "submission.publications"
+msgstr "Prépublications"
+
+msgid "submission.queries.production"
+msgstr "Discussions sur la production"
+
+msgid "submission.round"
+msgstr "Cycle {$round}"
+
+msgid "submission.search"
+msgstr "Recherche de prépublications"
+
+msgid "submission.sectionNotFound"
+msgstr "Impossible de trouver la rubrique de cette soumission."
+
+#, fuzzy
+msgid "submission.sectionOptions"
+msgstr "Options de la série"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Seul le personnel de la revue est autorisé à soumettre dans cette rubrique."
+
+msgid "submission.stage.published"
+msgstr "Publiées"
+
+msgid "submission.status.published"
+msgstr "Publiée"
+
+msgid "submission.status.scheduled"
+msgstr "Prévu(e)"
+
+msgid "submission.submit.contributorRole"
+msgstr "Rôle du,de la contributeur-trice"
+
+#, fuzzy
+msgid "submission.submit.coverNote"
+msgstr "Commentaires pour le,la rédacteur-trice"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Commencer une nouvelle soumission dans"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Nouvelle soumission"
+
+msgid "submission.submit.noContext"
+msgstr "Le serveur de cette soumission est introuvable."
+
+msgid "submission.submit.privacyStatement"
+msgstr "Déclaration de confidentialité"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Liste de vérification de la soumission"
+
+msgid "submission.submit.userGroup"
+msgstr "Soumettre en tant que (rôle)..."
+
+msgid "submission.title"
+msgstr "Titre de la prépublication"
+
+msgid "submission.upload.fileContents"
+msgstr "Élément de la prépublication"
+
+msgid "submission.upload.selectComponent"
+msgstr "Sélectionner l'élément de la prépublication"
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Ajoutez toute information pertinente pour l'évaluation de votre soumission."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "La soumission, <strong>{$title}</strong>, sera soumise à <strong>{$context}</strong> pour évaluation. Êtes-vous certain-e de vouloir terminer cette soumission?"
+
+msgid "submissions.published"
+msgstr "Diffusé-e"
+
+msgid "submissions.queuedReview"
+msgstr "En évaluation"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Les épreuves demandées n'ont pas pu être trouvées."
+
+msgid "user.masthead.update.message"
+msgstr ""
+"Ceci modifiera l’affichage de l’utilisateur ou de l'utilisatrice sur "
+"l'entête pour le rôle sélectionné. La modification sera signalée à "
+"l'utilisateur ou à l'utilisatrice."
+
+msgid "user.noRoles.selectUsersWithoutRoles"
+msgstr "Inclure les utilisateurs-trices sans rôle sur ce serveur."
+
+msgid "user.profile.profileImage"
+msgstr "Image du profil"
+
+msgid "user.register.contextsPrompt"
+msgstr "Avec quel(s) serveur(s) de ce site souhaitez-vous vous inscrire ?"
+
+msgid "user.register.form.missingContextConsent"
+msgstr "Vous devez accepter la déclaration de confidentialité de tout serveur auquel vous vous inscrivez."
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Vous devez accepter la déclaration de confidentialité de ce site."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Le mot de passe que vous avez saisi n'est pas assez long."
+
+msgid "user.register.form.privacyConsentThisContext"
+msgstr "Oui, j'accepte que mes données soient collectées et stockées conformément à la <a href=\"{$privacyUrl}\" target=\"_blank\">déclaration de confidentialité</a> de ce serveur."
+
+msgid "user.register.noContextReviewerInterests"
+msgstr "Si vous avez demandé d'être évaluateur-trice, veuillez indiquer vos champs d'intérêts."
+
+msgid "user.register.otherContextRoles"
+msgstr "Demander les rôles suivants."
+
+msgid "user.register.privacyStatement"
+msgstr "Déclaration de confidentialité"
+
+msgid "user.register.registrationDisabled"
+msgstr "Ce serveur n'accepte pas les inscriptions d'utilisateurs-trices pour le moment."
+
+msgid "user.register.reviewerInterests"
+msgstr "Identifier les champs d'intérêts pour l'évaluation (questions de fond et méthodes de recherche) :"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Oui, demander le rôle {$userGroup}."
+
+#, fuzzy
+msgid "user.role.manager"
+msgstr "Administrateur-trice du serveur"
+
+#, fuzzy
+msgid "user.role.subEditor"
+msgstr "Éditeur-trice de série"
+
+#, fuzzy
+msgid "user.role.subEditors"
+msgstr "Éditeurs-trices de série"
+
+msgid "userAccess.search"
+msgstr "Entrez le nom d’un utilisateur ou d'une utilisatrice, son rôle, etc."
+
+msgid "section.default.title"
+msgstr "Prépublications"
+
+msgid "section.default.abbrev"
+msgstr "PRE"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Soumission initiale complétée."
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>{$recipientName},</p><p>La soumission suivante a été soumise et aucun-e rédacteur-trice ne lui est assigné-e.</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$authors}</p><p><b>Abstract</b></p>{$submissionAbstract}<p>S'il vous plait, assignez un-e rédacteur-trice qui sera responsable de la soumission. </p><hr><p>Ceci est un courriel automatique de <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "Un-e rédacteur-trice doit être assigné-e à la nouvelle soumission : {$submissionTitle}"
+
+#, fuzzy
+msgid "section.sections"
+msgstr "Rubriques"
+
+msgid "site.journalView"
+msgstr "Afficher le serveur"
+
+#, fuzzy
+msgid "about.aboutOJSJournal"
+msgstr ""
+"Ce serveur utilise Open Preprint Systems {$ojsVersion}, un logiciel de "
+"gestion et d'édition de serveurs à code source libre développé, pris en "
+"charge et distribué librement par le <a href=\"http://pkp.sfu.ca/\">Public "
+"Knowledge Project</a> sous la license publique générale GNU."
+
+#, fuzzy
+msgid "about.aboutOJSSite"
+msgstr ""
+"Ce site utilise Open Preprint Systems {$ojsVersion}, un logiciel de gestion "
+"et d'édition de serveurs à code source libre développé, pris en charge et "
+"distribué librement par le <a href=\"http://pkp.sfu.ca/\">Public Knowledge "
+"Project</a> sous la license publique générale GNU."
+
+#, fuzzy
+msgid "section.emptySection"
+msgstr "Rien n'a encore été publié dans cette série."

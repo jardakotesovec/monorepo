@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.csv.displayName"
+msgstr "Плъгин за импортиране на съдържание с разделители табулатори"
+
+msgid "plugins.importexport.csv.description"
+msgstr ""
+"Импортиране на подадени материали в издателство, разделени с табулатори."
+
+msgid "plugins.importexport.csv.noSeries"
+msgstr ""
+"Пътят посочен за серията/колекцията {$seriesPath} не съществува. Не може да "
+"се добави към това изпращане."
+
+msgid "plugins.importexport.csv.invalidAuthor"
+msgstr "Авторът „{$author}“ е в невалиден формат и беше пропуснат."

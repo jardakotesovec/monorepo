@@ -1,0 +1,58 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#, fuzzy
+msgid "plugins.importexport.datacite.intro"
+msgstr ""
+"\n"
+"\t\tWenn Sie DOI bei DataCite registrieren möchten, kontaktieren Sie bitte "
+"die/den\n"
+"\t\tBevollmächtigte/n über die <a href=\"https://datacite.org/contact\" "
+"target=\"_blank\">\n"
+"\t\tDataCite-Homepage</a>, die/der Sie an Ihr lokales DataCite-Mitglied "
+"verweisen wird.\n"
+"\t\tNachdem Sie Kontakt zu der Mitgliedsorganisation hergestellt haben, wird "
+"Ihnen ein\n"
+"\t\tZugang zum DataCite-Dienst zum Ausstellen persistenter Kennungen (DOI) "
+"und zur\n"
+"\t\tRegistrierung zugehöriger Metadaten ermöglicht. Wenn Sie über keinen "
+"eigenen Benutzer/innennamen und\n"
+"\t\tkein eigenes Passwort verfügen, können Sie immerhin in das DataCite-XML-"
+"Format exportieren, aber Sie\n"
+"\t\tkönnen Ihre DOI nicht aus OJS heraus bei DataCite registrieren.\n"
+"\t\tBitte beachten Sie, dass das Passwort im Klartext, d.h. unverschlüsselt, "
+"gespeichert werden\n"
+"\t\twird, da der DataCite-Registrierungsdienst dies erfordert.\n"
+"\t"
+
+msgid "plugins.importexport.datacite.settings.form.username"
+msgstr "Benutzer/innenname (symbol)"
+
+msgid "plugins.importexport.datacite.settings.form.testMode.description"
+msgstr ""
+"Das DataCite-Test-System für die DOI-Registrierung benutzen. Bitte vergessen "
+"Sie nicht, diese Option vor dem Produktivbetrieb abzuwählen."
+
+msgid "plugins.importexport.datacite.settings.form.testUsername"
+msgstr "Test-Benutzer/innen-Name"
+
+msgid "plugins.importexport.datacite.settings.form.testPassword"
+msgstr "Test-Passwort"
+
+msgid "plugins.importexport.datacite.settings.form.testDOIPrefix"
+msgstr "Test-DOI-Prefix"
+
+msgid "plugins.importexport.datacite.settings.form.testDOIPrefixRequired"
+msgstr ""
+"Ein DOI-Test-Präfix ist erforderlich, wenn Sie das Datacite-Testsystem für "
+"die DOI-Registrierung verwenden."
+
+msgid "plugins.generic.datacite.description"
+msgstr "Verwaltet die Ablieferung und den Export von DataCite-Metadaten"
+
+msgid "plugins.generic.datacite.registrationAgency.name"
+msgstr "DataCite"

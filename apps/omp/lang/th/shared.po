@@ -1,0 +1,100 @@
+msgid ""
+msgstr ""
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "ติดต่อ"
+
+msgid "article.abstract"
+msgstr "บทคัดย่อ"
+
+msgid "article.authors"
+msgstr "ผู้เขียน"
+
+msgid "article.details"
+msgstr "รายละเอียด"
+
+msgid "article.metadata"
+msgstr "ข้อมูลเมตา"
+
+msgid "article.subject"
+msgstr "คำสำคัญ"
+
+msgid "common.payment"
+msgstr "การชำระเงิน"
+
+msgid "editor.article.coverImage"
+msgstr "ภาพปก"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "แบบฟอร์ม"
+
+msgid "manager.language.submissions"
+msgstr "การส่งงาน"
+
+msgid "manager.language.ui"
+msgstr "ส่วนติดต่อผู้ใช้ (UI)"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "ผู้ใช้ต้องลงทะเบียนและเข้าสู่ระบบเพื่อดูเนื้อหาที่เข้าถึงแบบเปิด"
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (ปิดใช้งาน)"
+
+msgid "reviewer.article.recommendation"
+msgstr "ข้อเสนอแนะ"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "ขั้นตอนการประเมิน"
+
+msgid "search.authorDetails"
+msgstr "รายละเอียดผู้เขียน"
+
+msgid "search.results.orderBy"
+msgstr "เรียงผลลัพธ์ตาม"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "สำหรับผู้เขียนและบรรณาธิการ"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "สำหรับบรรณาธิการเท่านั้น"
+
+msgid "submission.copyediting"
+msgstr "การตรวจสำเนา"
+
+msgid "submission.logType.review"
+msgstr "การประเมิน"
+
+msgid "submission.preview"
+msgstr "ดูตัวอย่าง"
+
+msgid "submissions.published"
+msgstr "เผยแพร่แล้ว"
+
+msgid "user.profile.profileImage"
+msgstr "รูปโปรไฟล์"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "คุณต้องยอมรับคำชี้แจงสิทธิส่วนบุคคลของเว็บไซต์นี้"
+
+msgid "editor.issues.pages"
+msgstr "หน้า"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "ลิงก์นี้จะแสดงเฉพาะเมื่อคุณกรอกข้อมูลติดต่อใน การตั้งค่า > ติดต่อ"
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"แบบฟอร์มทบทวนโดยเพื่อนที่สร้างที่นี่จะถูกนำเสนอให้กับผู้ทบทวนเพื่อกรอก "
+"แทนแบบฟอร์มเริ่มต้นซึ่งประกอบด้วยกล่องข้อความเปิดสองกล่อง กล่องแรกสำหรับ \"ผ"
+"ู้แต่งและบรรณาธิการ\" และกล่องที่สองสำหรับ \"บรรณาธิการ\" "
+"แบบฟอร์มทบทวนสามารถกำหนดไว้สำหรับส่วนเฉพาะของสิ่งพิมพ์ "
+"และบรรณาธิการจะมีตัวเลือกในการเลือกแบบฟอร์มที่จะใช้ในการมอบหมายการทบทวน "
+"ในทุกกรณี "
+"บรรณาธิการจะมีตัวเลือกในการรวมความคิดเห็นจากการทบทวนในการสื่อสารกับผู้แต่ง"

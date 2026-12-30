@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: sq\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.setup.announcements"
+msgstr "Njoftime"
+
+msgid "manager.setup.focusScope"
+msgstr "Fokusi dhe Qëllimi"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Për Autorët"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Për Bibliotekanët"

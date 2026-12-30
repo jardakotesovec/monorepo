@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Aquest mòdul permet a OMP fer l'assignació d'URN (Uniform Resource Names) a monografies, capítols, formats de publicació i arxius."
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Monografies"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Capítols"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Formats de publicació"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Arxius"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Feu servir el patró introduït a continuació per generar sufixos URN. Utilitzeu %p per a les inicials de l'editorial, %m per a l'identificador de la monografia, %c per a l'identificador del capítol, %f per a l'identificador del format de publicació, %s per a l'identificador de l'arxiu %x per a \"identificador personalitzat\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "per a monografies"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.chapters"
+msgstr "per a capítols"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "per a formats de publicació"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.files"
+msgstr "per a arxius"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Introduïu el patró de sufix URN per a monografies."
+
+msgid "plugins.pubIds.urn.manager.settings.urnChapterSuffixPatternRequired"
+msgstr "Introduïu el patró de sufix URN per a capítols."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Introduïu el patró de sufix URN per a formats de publicació."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSubmissionFileSuffixPatternRequired"
+msgstr "Introduïu el patró de sufix URN per a arxius."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%p.%m per a monografies<br />%p.%m.c%c per a capítols<br />%p.%m.%f per a formats de publicació<br />%p.%m.%s per a arxius."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "No podeu generar un URN perquè manquen una o més parts del patró de l'URN. Hauríeu d'assignar la publicació a un número, establir un identificador editorial o introduir els números de pàgina."

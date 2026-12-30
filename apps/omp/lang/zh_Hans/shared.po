@@ -1,0 +1,87 @@
+msgid ""
+msgstr ""
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "联系方式"
+
+msgid "article.abstract"
+msgstr "摘要"
+
+msgid "article.authors"
+msgstr "作者"
+
+msgid "article.details"
+msgstr "细节"
+
+msgid "article.metadata"
+msgstr "元数据"
+
+msgid "article.subject"
+msgstr "关键词"
+
+msgid "common.payment"
+msgstr "支付"
+
+msgid "editor.article.coverImage"
+msgstr "封面图片"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "表单"
+
+msgid "manager.language.submissions"
+msgstr "提交"
+
+msgid "manager.language.ui"
+msgstr "用户界面"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "用户必须登录才可以浏览已经出版论文的全文。"
+
+msgid "publication.inactiveSection"
+msgstr "{$section}（不活跃）"
+
+msgid "reviewer.article.recommendation"
+msgstr "建议"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "审稿步骤"
+
+msgid "search.authorDetails"
+msgstr "作者的详细信息"
+
+msgid "search.results.orderBy"
+msgstr "将结果排序"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "与作者和编辑"
+
+msgid "submission.copyediting"
+msgstr "文本编辑中"
+
+msgid "submission.logType.review"
+msgstr "审阅"
+
+msgid "submission.preview"
+msgstr "预览"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "提交清单"
+
+msgid "submissions.published"
+msgstr "已出版"
+
+msgid "user.profile.profileImage"
+msgstr "个人照片"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "您必须同意本网站的隐私声明。"
+
+msgid "editor.issues.pages"
+msgstr "页"

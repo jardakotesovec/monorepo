@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Een titel is verplicht."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Een pad is verplicht."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"Het pad mag alleen alfanumerieke tekens, liggende streepjes en koppeltekens "
+"bevatten en moet beginnen en eindigen met een alfanumeriek teken."

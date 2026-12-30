@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: sr_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Fajlovi"
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr ""
+"Ne možete generisati URN jer nedostaju podaci za jedan ili više delova "
+"obrasca URN-a. Možda je potrebno dodeliti publikaciju broju, postaviti ID "
+"izdavača ili uneti brojeve stranica."

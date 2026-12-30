@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Тақырып қажет."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Жол қажет."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"Жолға тек әріптер, сандар, \"_\" және \"-\" таңбалары кіруі мүмкін. Ол "
+"әріппен немесе цифрмен басталып, аяқталуы керек."

@@ -89,6 +89,7 @@ import {useUrl} from '@/composables/useUrl';
 import {useSessionStore} from '@/stores/sessionStore';
 import {escapeHtml} from '@/utils/html';
 import {loadData} from '@/utils/loadData.js';
+import {getStageNames, isReviewStage} from '@/utils/stages';
 import {getFileList} from './fileLists.js';
 import {findSimilar} from './fileNames.js';
 import {buildFileMetadataForm} from './fileMetadataForm.js';
@@ -112,7 +113,7 @@ const props = defineProps({
 const {t, localize} = useLocalize();
 const {openDialog} = useModal();
 const closeModal = inject('closeModal');
-const {journal} = useSessionStore();
+const {context: journal} = useSessionStore();
 
 // A window for dependent files is opened over one for others.
 const formId =
@@ -283,7 +284,9 @@ function restart() {
 // Only what reviewers and authors get to see of each other.
 const hasGuidelines =
 	journal?.features.anonymityGuidelines &&
-	['submission', 'review'].includes(getFileList(props.fileStage)?.stage);
+	['submission', ...getStageNames().filter(isReviewStage)].includes(
+		getFileList(props.fileStage)?.stage,
+	);
 function openGuidelines() {
 	openDialog({
 		title: t('review.anonymousPeerReview.title'),

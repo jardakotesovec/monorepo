@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: uz_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Obuna menejeri"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Obuna menejerlari"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "SubM"

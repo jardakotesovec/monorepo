@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: be\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Адабрэнне фармату"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Чакае адабрэння"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "ISSN анлайн-версіі"
+
+msgid "catalog.manage.series.printIssn"
+msgstr "ISSN друкаванай версіі"
+
+msgid "navigation.infoForAuthors"
+msgstr "Для аўтараў"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Для бібліятэк"
+
+msgid "user.register.privacyStatement"
+msgstr "Заява аб канфідэнцыяльнасці"
+
+msgid "about.privacyStatement"
+msgstr "Заява аб канфідэнцыяльнасці"
+
+msgid "search.results.orderBy.article"
+msgstr "Загаловак артыкула"

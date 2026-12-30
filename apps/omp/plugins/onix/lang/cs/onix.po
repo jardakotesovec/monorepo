@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.onix30.displayName"
+msgstr "Plugin pro export monografií ve standardu ONIX 3.0"
+
+msgid "plugins.importexport.onix30.description"
+msgstr "Exportovat metadata monografie ve formátu ONIX 3.0"
+
+msgid "plugins.importexport.onix30.pressMissingFields"
+msgstr ""
+"V nakladatelství je potřeba vyplnit nějaké chybějící informace. Prosím, "
+"jděte do  <a href=\"{$url}\">Nastavení nakladatelství</a> a vyplňte "
+"chybějící detaily."
+
+msgid "plugins.importexport.onix30.exportSubmissions"
+msgstr "Export příspěvků"

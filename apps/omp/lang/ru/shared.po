@@ -1,0 +1,119 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Аннотация"
+
+msgid "article.authors"
+msgstr "Авторы"
+
+msgid "article.details"
+msgstr "Подробности"
+
+msgid "article.metadata"
+msgstr "Метаданные"
+
+msgid "article.subject"
+msgstr "Ключевые слова"
+
+msgid "common.payment"
+msgstr "Платеж"
+
+msgid "editor.article.coverImage"
+msgstr "Изображение обложки"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Формы"
+
+msgid "manager.language.submissions"
+msgstr "Отправленные материалы"
+
+msgid "manager.language.ui"
+msgstr "Интерфейс пользователя"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Пользователи должны быть зарегистрированы и войти в систему под своей "
+"учетной записью, чтобы просмотреть находящийся в открытом доступе контент."
+
+msgid "publication.inactiveSection"
+msgstr "«{$section}» (Отправка отключена)"
+
+msgid "publication.journalIdentity"
+msgstr "Идентификация издательства"
+
+msgid "publication.publicationSettings"
+msgstr "Пункт каталога"
+
+msgid "reviewer.article.recommendation"
+msgstr "Рекомендация"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Шаги рецензирования"
+
+msgid "search.allJournals"
+msgstr "Все издательства"
+
+msgid "search.authorDetails"
+msgstr "Информация об авторе"
+
+msgid "search.results.orderBy"
+msgstr "Сортировать результаты по"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Для автора и редактора"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Только для редактора"
+
+msgid "submission.copyediting"
+msgstr "В процессе литературного редактирования"
+
+msgid "submission.logType.review"
+msgstr "Рецензирование"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Контрольный список подготовки материала к отправке"
+
+msgid "submissions.published"
+msgstr "Опубликован"
+
+msgid "user.profile.profileImage"
+msgstr "Изображение профиля"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Вы должны согласиться с политикой конфиденциальности этого сайта."
+
+msgid "editor.issues.pages"
+msgstr "Страницы"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Эта ссылка будет показываться только в случае, если вы заполнили раздел «Контактная информация» в Настройки > Контакт."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Созданные здесь формы рецензии будут показываться рецензентам для заполнения "
+"вместо формы, отображаемой по умолчанию. Форма по умолчанию состоит из двух "
+"текстовых полей: первое — «Для автора и редактора» и второе — «Для редактора»"
+". Формы рецензии могут быть присвоены конкретному разделу издания, и "
+"редакторы имеют возможность выбрать конкретную форму при назначении "
+"рецензии. Во всех случаях редакторы имеют возможность добавить полученные "
+"рецензии в переписку с автором."
+
+msgid "orcid.about.display"
+msgstr ""
+"Чтобы подтвердить, что Вы воспользовались своим iD и Вы были авторизованы, "
+"мы показываем значок ORCID iD <img src=\"https://info.orcid.org/wp-content/"
+"uploads/2020/12/ORCIDiD_icon16x16.png\" alt=\"iD icon\" width=\"16\" height="
+"\"16\" border=\"0\"> рядом с Вашим именем на странице с Вашим опубликованным "
+"материалом и на странице Вашего профиля пользователя.<br>\n"
+"\t\tПодробности описаны в <a href=\"https://info.orcid.org/"
+"how-should-an-orcid-id-be-displayed/\">«How should an ORCID iD be "
+"displayed».</a>"

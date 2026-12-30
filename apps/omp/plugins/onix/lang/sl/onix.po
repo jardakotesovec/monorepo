@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.onix30.displayName"
+msgstr "Izvozni vtičnik Monograph ONIX 3.0"
+
+msgid "plugins.importexport.onix30.description"
+msgstr "Izvozi metapodatke monografske publikacije v formatu ONIX 3.0"
+
+msgid "plugins.importexport.onix30.pressMissingFields"
+msgstr ""
+"Tej tiskovini manjka nekaj zahtevanih podatkov. Pojdite v Nastavitve > Potek "
+"dela > Produkcija in izpolnite manjkajoče podrobnosti."
+
+msgid "plugins.importexport.onix30.exportSubmissions"
+msgstr "Izvozi prispevke"

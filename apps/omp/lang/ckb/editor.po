@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: ckb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "editor.submissionArchive"
+msgstr "ئەرشیفی نێردراوان"
+
+msgid "editor.monograph.recommendation"
+msgstr "پێشنیاز"
+
+msgid "editor.monograph.copyediting.personalMessageToUser"
+msgstr "نامە بۆ بەکارهێنەر"
+
+msgid "editor.submissions.assignedTo"
+msgstr "ئەرکدار کراوە بۆ"

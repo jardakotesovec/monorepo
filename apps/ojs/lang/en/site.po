@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "site.journalNotEnabled"
+msgstr "This journal is not open to readers yet. Only people with a role in it can see its pages."
+
+msgid "site.contentNotOnline"
+msgstr "This journal does not publish its issues and articles on this website."
+
+msgid "site.noAccess"
+msgstr "Requires a subscription or purchase"

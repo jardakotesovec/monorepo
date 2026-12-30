@@ -1,0 +1,45 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-09-30T06:56:45-07:00\n"
+"PO-Revision-Date: 2019-09-30T06:56:45-07:00\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.native.displayName"
+msgstr "Native XML"
+
+msgid "plugins.importexport.native.description"
+msgstr "Takes books out as a file with everything about them, and brings such files in."
+
+msgid "plugins.importexport.native.exportSubmissions"
+msgstr "Export Books"
+
+msgid "plugins.importexport.native.import.description"
+msgstr "Reads a file with books that was exported from OMP 3.3 or later. They are added to what the press has. If there is an error in the file, nothing of it is imported."
+
+msgid "plugins.importexport.native.work"
+msgstr "Book \"{$title}\""
+
+msgid "plugins.importexport.native.import.error.empty"
+msgstr "There are no books in the file."
+
+msgid "plugins.importexport.native.import.warning.chapterAuthorMissing"
+msgstr "The chapter \"{$title}\" names an author who is not among those of the book, and is without this author now."
+
+msgid "plugins.importexport.native.import.warning.dateHasPassed"
+msgstr "The day for which it was scheduled has passed. It waits for an editor."
+
+msgid "plugins.importexport.native.import.warning.seriesAdded"
+msgstr "The press had no series with the address \"{$path}\". \"{$title}\" was added."
+
+msgid "plugins.importexport.native.onix30.pressMissingFields"
+msgstr ""
+"This press is missing some required information for ONIX metadata used in "
+"this export. Please go to <a href=\"{$url}\">Press Settings</a> and fill in "
+"the missing details."

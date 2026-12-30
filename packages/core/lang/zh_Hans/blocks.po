@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.browse"
+msgstr "浏览"
+
+msgid "plugins.block.browse.displayName"
+msgstr "浏览区块"
+
+msgid "plugins.block.browse.category"
+msgstr "分类"
+
+msgid "plugins.block.information.displayName"
+msgstr "消息单元"
+
+msgid "plugins.block.information.link"
+msgstr "消息"
+
+msgid "plugins.block.languageToggle.displayName"
+msgstr "语言切换单元"
+
+msgid "plugins.generic.customBlockManager.customBlocks"
+msgstr "自定义块"
+
+msgid "plugins.generic.customBlockManager.blockName"
+msgstr "区块名称(Block Name)"
+
+msgid "plugins.generic.customBlockManager.addBlock"
+msgstr "添加(Add Block)"
+
+msgid "plugins.generic.customBlockManager.noneCreated"
+msgstr "尚未创建自定义块。"
+
+msgid "plugins.generic.customBlock.content"
+msgstr "内容(Content)"
+
+msgid "plugins.generic.customBlock.nameSuffix"
+msgstr "(自定义块插件)(Custom Block Plugin)"
+
+msgid "plugins.generic.customBlock.showName"
+msgstr "展示名称"
+
+msgid "plugins.generic.customBlock.showName.description"
+msgstr "在区块内容上方显示该区块名称。"

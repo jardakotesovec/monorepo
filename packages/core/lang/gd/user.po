@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: gd\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "user.login"
+msgstr "Clàraich a-steach"
+
+msgid "user.mailingAddress"
+msgstr "Seòladh puist"
+
+msgid "user.name"
+msgstr "Ainm"
+
+msgid "user.phone"
+msgstr "Fòn"
+
+msgid "user.profile.form.profileImage"
+msgstr "Dealbh na pròifil"
+
+msgid "user.login.registerNewAccount"
+msgstr "Clàraich"
+
+msgid "user.register"
+msgstr "Clàraich"
+
+msgid "user.role.author"
+msgstr "Ùghdar"
+
+msgid "user.role.editors"
+msgstr "Deasaichean"
+
+msgid "user.role.copyeditor"
+msgstr "Grinn-deasaiche"
+
+msgid "user.role.copyeditors"
+msgstr "Grinn-deasaichean"
+
+msgid "user.role.proofreader"
+msgstr "Dearbh-leughadair"
+
+msgid "user.role.proofreaders"
+msgstr "Dearbh-leughadairean"
+
+msgid "user.title"
+msgstr "Tiotal"
+
+msgid "user.apiKey.remove"
+msgstr "Sguab às"

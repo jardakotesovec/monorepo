@@ -1,6 +1,6 @@
 # Models
 
-All in `app/Models`, enums in `app/Enums`. `*` marks a relation to many.
+In `packages/core/src/Models` and `app/Models`, enums in `Enums` beside them. `*` marks a relation to many.
 Relations follow the foreign keys; `journal()` is `context_id` or `journal_id`.
 `SchemaCoverageTest` checks that every table, column and relation is covered.
 
@@ -9,10 +9,10 @@ Relations follow the foreign keys; `journal()` is `context_id` or `journal_id`.
 - Settings are fields (`Model::fields()`) and read like columns. Localized ones are `Localized`: `->in($locale)`, `->best($locale)`, `->all()`.
 - Filter by a field with `whereField('name', $value, ?$locale)`.
 - `->value('column')` fails on models with fields. Use `->toBase()->value()` or load the model.
-- `assoc_type` is a number (`App\Support\AssocType::MODELS`), written by the relation. The relation is mostly called `owner`.
+- `assoc_type` is a number (`Pkp\Core\Support\AssocType::MODELS`), written by the relation. The relation is mostly called `owner`.
 - Rows of the site have `context_id` null (announcements: `assoc_id` null).
 - Creation and change dates are set by Eloquent, also where the column is `date_posted`, `date_logged`, `last_modified` …
-- Casts in `app/Casts`: `CleanHtml` (rich text in a column), `KnownEnum` (numbers not in use read as null), `AsPaymentData`.
+- Casts in `packages/core/src/Casts`: `CleanHtml` (rich text in a column), `KnownEnum` (numbers not in use read as null), `AsPaymentData`.
 - No foreign key deletes notes, notifications, logs, attached files and vocabularies (`assoc_type`/`assoc_id`). The action that deletes their owner has to.
 - Every model has a factory, except those that are made through their parent.
 
@@ -34,7 +34,7 @@ Relations follow the foreign keys; `journal()` is `context_id` or `journal_id`.
 | `VocabularyEntry` | controlled_vocab_entries | vocabulary, interestedUsers\* | |
 | `Doi` | dois | journal, publications\*, galleys\*, issue, reviewAssignment | scope `depositable`; `url()` |
 
-- Keywords and the like are lists of `App\Support\Term` by language. Load `termRows` for a list of publications or of users with `interests`. Filter with `whereHas('vocabularies.entries', …)` or `whereHas('interestEntries', …)`.
+- Keywords and the like are lists of `Pkp\Core\Support\Term` by language. Load `termRows` for a list of publications or of users with `interests`. Filter with `whereHas('vocabularies.entries', …)` or `whereHas('interestEntries', …)`.
 - Contributor roles and CRediT roles share a pivot table. Change them only through `roles()` and `creditRoles()`.
 - `seq` can be left out on contributors, funders, citations and data citations: they go to the end. For citations it is unique per publication.
 - `dois.doi` has no unique index. Check for duplicates.
@@ -48,7 +48,7 @@ Relations follow the foreign keys; `journal()` is `context_id` or `journal_id`.
 | `StoredFile` | files | submissionFiles\*, revisions\* | |
 | `VariantGroup` | variant_groups | submissionFiles\* | |
 | `Genre` | genres | journal, submissionFiles\* | scope `enabled` |
-| `Galley` | publication_galleys | publication, submissionFile, doi | `isRemote()`, `urlId()`, scope `whereUrlId` |
+| `Galley`, in `packages/galleys` | publication_galleys | publication, submissionFile, doi | `isRemote()`, `urlId()`, scope `whereUrlId` |
 | `LibraryFile` | library_files | journal, submission | `path()`. `Journal::libraryFiles()` leaves out those of submissions |
 | `TemporaryFile` | temporary_files | user | `path()` |
 
@@ -74,7 +74,7 @@ Relations follow the foreign keys; `journal()` is `context_id` or `journal_id`.
 | `EditorialTaskParticipant` | edit_task_participants | task, user | |
 | `EditorialTaskTemplate` | edit_task_templates | journal, userGroups\*, tasks\* | scope `usableBy($groupIds)` |
 | `Note` | notes | owner, files\*, user | |
-| `EventLogEntry` | event_log | owner, user, impersonatedUser | `event_type` is a `TaskLogEvent` for tasks, else a `SubmissionLogEvent`. Fields name reviewers: hide them |
+| `EventLogEntry` | event_log | owner, user, impersonatedUser | `event_type` is a `TaskLogEvent` for tasks, else a `SubmissionLogEvent` or an event of the application, see `LogEvent`. Fields name reviewers: hide them |
 | `EmailLogEntry` | email_log | owner, sender, recipientUsers\* | bodies can contain sign-in links: hide them; `date_failed`: it was not sent |
 
 ## Journal and website
@@ -91,7 +91,7 @@ Relations follow the foreign keys; `journal()` is `context_id` or `journal_id`.
 | `AnnouncementType` | announcement_types | journal, announcements\* | |
 | `Highlight` | highlights | journal | |
 | `NavigationMenu` | navigation_menus | journal, assignments\*, items\* | `entries(?$below)`: one level |
-| `NavigationMenuItem` | navigation_menu_items | journal, assignments\*, childAssignments\* | `builtInType()`, `displayTitle()`; `type` is a string, plugins add some |
+| `NavigationMenuItem` | navigation_menu_items | journal, assignments\*, childAssignments\* | `builtInType()`, `displayTitle()`; `type` is a string, applications and plugins add some |
 | `NavigationMenuItemAssignment` | navigation_menu_item_assignments | menu, item, parentItem | `parent_id` is an item |
 | `EmailTemplate` | email_templates | journal, defaults\*, userGroups\* | `inUse($key, $journal)`, `text('subject')`, `bestLocale()`, `isAdditional()` |
 | `DefaultEmailTemplate` | email_templates_default_data | | |
@@ -119,7 +119,7 @@ Relations follow the foreign keys; `journal()` is `context_id` or `journal_id`.
 | `Institution`, `InstitutionIpRange` | institutions, institution_ip | journal, ipRanges\*; institution | scopes `withIp($ip)`, `containing($ip)`; `InstitutionIpRange::fromText()` |
 | `OpenPayment` | queued_payments | journal, user, notifications\* | scope `open`; `price()`, `isOpen()`. `payment_data` is `PaymentData` or null and has everything, the columns are there to find it |
 | `CompletedPayment` | completed_payments | journal, user, item | `isWaiver()`; amounts are strings, `'12.50'` |
-| `JournalMetric`, `IssueMetric`, `SubmissionMetric` | metrics_context, metrics_issue, metrics_submission | journal, issue, submission, galley, file | scope `during($from, $to)` by day |
+| `ContextMetric`, `IssueMetric`, `SubmissionMetric` | metrics_context, metrics_issue, metrics_submission | context, issue, submission, representation, file | scope `during($from, $to)` by day |
 | `SubmissionGeoMetric`, `SubmissionCounterMetric`, `InstitutionCounterMetric` | metrics_submission_geo_monthly, metrics_counter_submission_monthly, metrics_counter_submission_institution_monthly | journal, submission, institution | scope `during($from, $to)` by month |
 | `SubmissionFulltext` | submissions_fulltext | submission, publication | |
 | `Tombstone`, `TombstoneSetObject` | data_object_tombstones, data_object_tombstone_oai_set_objects | submission, setObjects\*; tombstone, source | scope `inSet($journalOrSection)` |
@@ -137,10 +137,10 @@ Relations follow the foreign keys; `journal()` is `context_id` or `journal_id`.
 
 ## Enums
 
-- **Submission:** `SubmissionStatus`, `PublicationStatus`, `PublicationAccess`, `VersionStage`, `UpdateType`, `WorkflowStage`, `DoiStatus`, `VocabularyType`, `ContributorType`, `ContributorRoleType`, `CreditDegree`, `CitationType`, `CitationSourceType`, `CitationProcessingStatus`, `DataRelationship`, `DataIdentifierType`, `DoiType`, `DoiCreationTime`, `IssueAssignment`, `WizardStep`
+- **Submission:** `SubmissionStatus`, `PublicationStatus`, `PublicationAccess`, `VersionStage`, `UpdateType`, `WorkflowStage`, `DoiStatus`, `VocabularyType`, `ContributorType`, `ContributorRoleType`, `CreditDegree`, `CitationType`, `CitationSourceType`, `CitationProcessingStatus`, `DataRelationship`, `DataIdentifierType`, `DoiCreationTime`, `IssueAssignment`, `WizardStep`
 - **Files:** `FileStage` (`workflowStage()`), `GenreCategory`, `LibraryFileType`, `MediaVariant`, `ToolRunStatus`
 - **Review and decisions:** `DecisionType` (`isRecommendation()`), `ReviewMethod`, `ReviewRoundStatus`, `ReviewConsideration`, `ReviewFormElementType` (`hasOptions()`), `RecommendationType`; worked out, not stored: `ReviewAssignmentStatus`
 - **Tasks, logs, messages:** `EditorialTaskType`, `TaskDueInterval`, `TaskLogEvent`, `SubmissionLogEvent`, `EmailLogEvent`, `NotificationType`, `NotificationCategory`, `NotificationLevel`, `NotificationChannel`, `NotificationDelivery`; worked out: `EditorialTaskStatus`
-- **Journal and people:** `Role`, `MetadataRequirement`, `PublishingMode`, `IssueAccess`, `NavigationMenuItemType`, `InvitationType`, `InvitationStatus`, `PreservationNetwork`, `JournalSettingsGroup`
-- **Business and usage:** `SubscriptionStatus`, `SubscriptionFormat`, `PaymentType` (`itemClass()`, `forItem()`), `UsageType` (`isCounterRequest()`), `UsageFileType`; worked out: `AccessReason`, `PublicationFeeStatus`
-- **What lists can be asked for:** `EditorialView`, `AuthorView`, `OwnReviewView`, `DoiFilter`, `DoiAction`, `CommentStatus`, `IdentifiedKind`
+- **Journal and people:** `Role`, `MetadataRequirement`, `PublishingMode`, `IssueAccess`, `NavigationMenuItemType`, `InvitationType`, `InvitationStatus`, `PreservationNetwork`
+- **Business and usage:** `SubscriptionStatus`, `SubscriptionFormat`, `PaymentType` (`itemClass()`, `forItem()`), `UsageType` (in the application, what it counts says its `UsageTables`), `UsageFileType`; worked out: `AccessReason`, `PublicationFeeStatus`
+- **What lists can be asked for:** `EditorialView`, `AuthorView`, `OwnReviewView`, `DoiFilter`, `DoiAction`, `CommentStatus`

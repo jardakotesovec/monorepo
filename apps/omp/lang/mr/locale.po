@@ -1,0 +1,212 @@
+msgid ""
+msgstr ""
+"Language: mr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "शुल्कांचा भरणा"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "इतरत्र असलेल्या मजकूराचा URL"
+
+msgid "grid.catalogEntry.isNotAvailable"
+msgstr "अनुपलब्ध"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "स्वरूपाला अनुमोदन"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "अनुमती दिली"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "अनुमतीच्या प्रतीक्षेत"
+
+msgid "grid.catalogEntry.representativeName"
+msgstr "नाव"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "ऑनलाइन आवृत्तीचा ISSN"
+
+msgid "catalog.manage.series.printIssn"
+msgstr "छापील आवृत्तीचा ISSN"
+
+msgid "catalog.parentCategory"
+msgstr "मूळ प्रवर्ग (Parent Category)"
+
+msgid "common.moreInfo"
+msgstr "अधिक माहिती"
+
+msgid "common.homePageHeader.altText"
+msgstr "मुख्यपृष्ठ शीर्ष (हेडर)"
+
+msgid "navigation.infoForLibrarians"
+msgstr "ग्रंथपालांकरता"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "ग्रंथपालांसाठी सूचना"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "प्रस्ताव सादर करा"
+
+msgid "user.noRoles.regReviewer"
+msgstr "समीक्षक म्हणून नोंदणी करा"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr ""
+"समीक्षक म्हणून नोंदणी करा : समीक्षक नोंदणी सध्या अकार्यान्वित (disable) केली "
+"आहे."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "होय, {$userGroup} ही भूमिका चालेल."
+
+msgid "user.register.otherContextRoles"
+msgstr "खालील भूमिका वठवण्याची इच्छा."
+
+msgid "user.register.privacyStatement"
+msgstr "गोपनीयता विधान"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "तुम्ही नोंद केलेला पासवर्ड पुरेशा लांबीचा नाही."
+
+msgid "user.register.reviewerDescription"
+msgstr "संकेतस्थळावरील सादरीकरणांचे तज्ज्ञ समीक्षण करण्यास इच्छुक."
+
+msgid "user.register.reviewerInterests"
+msgstr "समीक्षणाकरता विषयांची निवड करा (मुख्य विषय आणि संशोधन पद्धती) :"
+
+msgid "user.register.form.userGroupRequired"
+msgstr "किमान एक भूमिका निवडणे आवश्यक आहे."
+
+msgid "about.editorialPolicies"
+msgstr "संपादकीय धोरणे"
+
+msgid "about.focusAndScope"
+msgstr "लक्ष्य आणि व्याप्ती"
+
+msgid "about.submissions"
+msgstr "सादरीकरणे"
+
+msgid "about.onlineSubmissions.login"
+msgstr "लॉग-इन"
+
+msgid "about.onlineSubmissions.register"
+msgstr "नोंदणी करा"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "सादरीकरणासाठी {$login} किंवा {$register} करा."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} किंवा {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "नवीन सादरीकरण करा"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "तुमची अनिर्णित सादरीकरणे पहा"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "सादरीकरणापूर्वीच्या तयारीची यादी"
+
+msgid "about.copyrightNotice"
+msgstr "स्वामित्वाधिकारासंबंधी (कॉपीराईट) सूचना"
+
+msgid "about.privacyStatement"
+msgstr "गोपनीयता विधान"
+
+msgid "about.reviewPolicy"
+msgstr "तज्ज्ञ समीक्षण प्रक्रिया"
+
+msgid "about.publicationFrequency"
+msgstr "प्रकाशनाची वारंवारता/ कालचक्र"
+
+msgid "about.openAccessPolicy"
+msgstr "मुक्त उपलब्धतेसंबंधी धोरण"
+
+msgid "help.searchReturnResults"
+msgstr "शोधलेल्या यादीवर परत जा"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"{$reviewerName} द्वारे होणार्‍या {$submissionId} सादरीकरणाच्या {$round} या "
+"फेरीच्या समीक्षणासाठीची अंतिम तारीख {$reviewDueDate} वर सेट केली गेली आहे."
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"{$reviewerName} ने सादरीकरण {$submissionId} साठीचे {$round} या फेरीत समीक्षण "
+"करण्याचे नाकारले आहे."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"{$reviewerName} ने {$submissionId} च्या सादरीकरणासाठी {$round} या फेरीत समीक्"
+"षण करण्याचे स्वीकारले आहे."
+
+msgid "log.editor.archived"
+msgstr "{$submissionId} हे सादरीकरण संग्रहित केले गेले आहे."
+
+msgid "log.editor.restored"
+msgstr "{$submissionId} हे सादरीकरण प्रतीक्षाक्रमात पुनर्स्थापित केले गेले आहे."
+
+msgid "log.editor.editorAssigned"
+msgstr ""
+"{$editorName} यांना {$submissionId} या सादरीकरणासाठी संपादक म्हणून नियुक्त "
+"केले आहे."
+
+msgid "log.proofread.complete"
+msgstr ""
+"{$proofreaderName} ने प्रकाशन क्रम लावण्यासाठी (शेड्युलिंग) {$submissionId} "
+"हे सादरीकरण सादर केले आहे."
+
+msgid "notification.removedSubmission"
+msgstr "सादरीकरण काढून टाकले."
+
+msgid "notification.type.editing"
+msgstr "संपादन उपक्रम"
+
+msgid "notification.type.reviewing"
+msgstr "उपक्रमांचा आढावा"
+
+msgid "notification.type.site"
+msgstr "संकेतस्थळावरील उपक्रम"
+
+msgid "notification.type.submissions"
+msgstr "सादरीकरण उपक्रम"
+
+msgid "notification.type.public"
+msgstr "जाहीर निवेदने"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "अनुमतीच्या प्रतीक्षेत."
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr "ही समीक्षा पाहायला तुम्हाला परवानगी नाही."
+
+msgid "payment.directSales.notAvailable"
+msgstr "अनुपलब्ध"
+
+msgid "submission.pdf.download"
+msgstr "ही PDF फाईल उतरवून घ्या (डाउनलोड करा)"
+
+msgid "search.results.orderBy.article"
+msgstr "लेखाच्या शिर्षकानुसार"
+
+msgid "search.results.orderBy.date"
+msgstr "प्रकाशन वर्षानुसार"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "लोकप्रियतेनुसार (एकूण)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "लोकप्रियतेनुसार (गेल्या महिन्यातल्या)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "समर्पकतेनुसार"
+
+msgid "search.results.orderDir.asc"
+msgstr "चढत्या क्रमाने"
+
+msgid "search.results.orderDir.desc"
+msgstr "उतरत्या क्रमाने"

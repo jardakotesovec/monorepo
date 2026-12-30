@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Бул плагин OMPте монографияларга, бөлүмдөргө, жарыялоо форматтарына жана файлдарга бирдиктүү ресурс аталыштарын (URN) ыйгарууга мүмкүндүк берет."
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Монографиялар"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Бөлүмдөр"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Жарыялоо форматтары"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Файлдар"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "URN суффикстерин түзүү үчүн төмөндө киргизилген үлгүнү колдонуңуз. Басманын кыскартылган аталышы үчүн %p, монографиянын ID'си үчүн %m, бөлүмдүн ID'си үчүн %c, жарыялоо форматынын ID'си үчүн %f, файлдын ID'си үчүн %s жана \"Ыңгайлаштырылган идентификатор\" үчүн %x колдонуңуз."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "монографиялар үчүн"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.chapters"
+msgstr "бөлүмдөр үчүн"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "жарыялоо форматтары үчүн"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.files"
+msgstr "файлдар үчүн"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Монографиялар үчүн URN суффикс үлгүсүн киргизиңиз."
+
+msgid "plugins.pubIds.urn.manager.settings.urnChapterSuffixPatternRequired"
+msgstr "Бөлүмдөр үчүн URN суффикс үлгүсүн киргизиңиз."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Жарыялоо форматтары үчүн URN суффикс үлгүсүн киргизиңиз."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSubmissionFileSuffixPatternRequired"
+msgstr "Файлдар үчүн URN суффикс үлгүсүн киргизиңиз."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "Монографиялар үчүн %p.%m<br />Бөлүмдөр үчүн %p.%m.c%c<br />Жарыялоо форматтары үчүн %p.%m.%f<br />Файлдар үчүн %p.%m.%s."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "URN үлгүсүнүн бир же бир нече бөлүгүндө маалымат жок болгондуктан, URN түзө албайсыз. Басылманы санга ыйгаруу, басмакананын ID'син коюу же беттердин номерлерин киргизүү керек болушу мүмкүн."

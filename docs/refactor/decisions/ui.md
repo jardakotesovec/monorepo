@@ -15,7 +15,7 @@ The pages for editors, managers and authors in `lib/ui-library/src`, by group of
 | 7 | Escape does not close the menu of the user (U08 A25) | It does |  | fix | `Dropdown` |
 | 8 | Some lists show dates in the time zone of the browser, a day off for part of the day (U36 A32) | All in the time zone of the site, as in emails and on the pages of the journal | | fix | `dateUtils.js` |
 | 9 | In an Arabic interface an English title in a table or window runs from the right, and so does a message that is not translated yet. Arrows and indents are on the wrong side | They run as their language does and stay on the side of the others. The interface is mirrored as a whole | | fix | `dir="auto"`, `Translator`, `_global.less` |
-| 10 | An address of the editorial interface that leads nowhere has the status 404 | The page "not found" comes with the status 200. Only the browser knows the pages. The API answers 404 | | choice | `routes/web/editorial.php` |
+| 10 | An address of the editorial interface that leads nowhere has the status 404 | The page "not found" comes with the status 200. Only the browser knows the pages. The API answers 404 | | choice | `packages/core/routes/web/editorial.php` |
 | 11 | A form that is refused says that required fields are missing, whatever the mistake is | It says how many errors there are, with a way from one to the next. What is wrong stands at each field | | choice | `FormErrors.vue` |
 | 12 | The number of overdue reviews in the menu is always coloured | Only above zero | Colour says that there is something to do | choice | `menu.js` |
 | 13 | A list of submissions is loaded again after any window over it was closed | Only after something was changed there, or the submission itself was open | | choice | `dashboardPageStore` |
@@ -48,7 +48,6 @@ The pages for editors, managers and authors in `lib/ui-library/src`, by group of
 | # | Before | Now | Why | Status | Where |
 |---|---|---|---|---|---|
 | 1 | The tab for the theme is there also without a theme to choose from | The same. The options of a theme are a form of its own below the choice, made like that of any plugin | Each theme has other options | choice | `ThemeSettings` |
-| 2 | The website settings have a plugin gallery | It is not there. A plugin can add tabs to `settingsPage_website` | Plugins are installed on the server | choice, please review | `WebsiteSettingsPage` |
 | 3 | Plugins are listed by category, with upload, upgrade and delete | One list with a search. Installing is a matter of the server | Plugins have no categories any more | choice | `PluginManager` |
 | 5 | Site-wide plugins are in the list of every journal | Only for site administrators, who see them there but change them on the site | Nobody else can do anything with them | choice | `PluginPolicy` |
 | 6 | The masthead tab saves the order of the roles only after they were moved | It always sends all roles in the order shown | What is seen is what is saved | choice | `websiteForms.js` |
@@ -89,11 +88,11 @@ Users & Roles, invitations, the own profile, notifications.
 | # | Before | Now | Why | Status | Where |
 |---|---|---|---|---|---|
 | 1 | The administration opens after the password was typed on a page of its own | The same, in the page. If the password is needed later, `useFetch()` asks for it in a dialog and sends the request again. Requests that need it at the same time share one question, and "Cancel" leaves everything as it was. The old address `admin/confirmAccess` leads to the administration | Holds for every screen, and nothing that was typed gets lost | choice | `usePasswordConfirmation.js`, `ConfirmAccessPage` |
-| 2 | The settings wizard is a page of the site | It is a page of the journal, `/{journal}/management/settings/wizard`. The old address leads there | Everything in it belongs to the journal | choice | `JournalWizardPage` |
-| 3 | The path of a journal can be changed in the wizard, which then works with the old one | The page is loaded again at the new address | | fix | `JournalTab` |
-| 4 | The list of journals has no search | All journals are in one list with a search in the browser. While searching the order cannot be changed | The order needs all of them | choice | `HostedJournalManager` |
-| 5 | Deleting a journal can end at the time limit of the server | It is done in the background. Until then the journal is offline and marked, and has no actions | | fix | `HostedJournalManager` |
-| 6 | The form for a journal does not mark the country as required, the masthead does | Both do, and the API wants it | | fix | `journalForm.js` |
+| 2 | The settings wizard is a page of the site | It is a page of the journal, `/{journal}/management/settings/wizard`. The old address leads there | Everything in it belongs to the journal | choice | `ContextWizardPage` |
+| 3 | The path of a journal can be changed in the wizard, which then works with the old one | The page is loaded again at the new address | | fix | `ContextTab` |
+| 4 | The list of journals has no search | All journals are in one list with a search in the browser. While searching the order cannot be changed | The order needs all of them | choice | `HostedContextManager` |
+| 5 | Deleting a journal can end at the time limit of the server | It is done in the background. Until then the journal is offline and marked, and has no actions | | fix | `HostedContextManager` |
+| 6 | The form for a journal does not mark the country as required, the masthead does | Both do, and the API wants it | | fix | `contextForm.js` |
 | 7 | With a single journal, the site settings have only the tabs that are not about pages of the site | The same: security, languages, bulk emails, statistics, ORCID and plugins | Kept | choice | `siteTabs.js` |
 | 8 | "Clear Data Caches" and "Clear Template Cache" | One button "Delete Caches" | The API clears both, and nobody knew which one was needed | choice | `AdminPage` |
 | 9 | "Clear Scheduled Task Execution Logs", and files with the logs to download | System Information shows when each task ran last, when it runs next and its last error | There are no such files any more | choice | `SystemInformationPage` |
@@ -103,7 +102,7 @@ Users & Roles, invitations, the own profile, notifications.
 | 15 | An announcement of the site offers to tell the readers | Only in a journal | The site has no readers who could have agreed to it | choice, please review | `announcementForm.js` |
 | 16 | The language of the administration is chosen by an address that then is that of the page | The address is only used to choose it, and the page goes on without it | Links stay the same for everybody | choice | `EditorialController::site()` |
 | 17 | With one journal the site settings hide the tabs about pages of the site, also if that journal is not open to readers and the home page of the site is (U60 A10) | They are hidden only if the address of the site leads to that one journal. With several journals all tabs are there | An administrator prepares the site before its journals are open | choice, please review | `siteTabs.js` |
-| 18 | The form of a new journal wants its name in the main language of the site, also if another is chosen for the journal (U59 A14) | In the language that is chosen. The form changes to it | | fix | `journalForm.js` |
+| 18 | The form of a new journal wants its name in the main language of the site, also if another is chosen for the journal (U59 A14) | In the language that is chosen. The form changes to it | | fix | `contextForm.js` |
 | 19 | "Jump to next error" always goes to the first error (U59 A6) | It goes through all of them in the order of the form | | fix | `FormErrors.vue` |
 
 ## Dashboards and workflow page

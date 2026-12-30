@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Language: uz_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "reviewer.submission.reviewerGuidelines"
+msgstr "Tekshiruvchi ko'rsatmalari"
+
+
+msgid "reviewer.submission.competingInterests"
+msgstr "Raqobat manfaatlari"
+
+msgid "reviewer.submission.guidelines"
+msgstr "Ko'rib chiqish ko'rsatmalari"
+
+msgid "reviewer.submission.reviewRound.comments"
+msgstr "Taqrizchi sharhlari"
+
+msgid "reviewer.submission.reviewRound.metadata.type"
+msgstr "Turi"
+
+msgid "reviewer.submission.reviewRound.general"
+msgstr "Umumiy ma'lumot"
+
+msgid "openReview.sortByReviewRound"
+msgstr "Ko'rib chiqish davri"

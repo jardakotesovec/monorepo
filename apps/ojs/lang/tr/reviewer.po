@@ -1,0 +1,24 @@
+# Osman Durmaz <osmandurmaz@hotmail.de>, 2022.
+# Hüseyin Körpeoğlu <yoruyenturk@hotmail.com>, 2025.
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:50:07+00:00\n"
+"PO-Revision-Date: 2026-07-12 16:32+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Turkish <http://translate.pkp.sfu.ca/projects/pkp-lib/"
+"reviewer/tr/>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Editör ve yazar için"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Yalnızca editör için"

@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: is\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.subscription.displayName"
+msgstr "Áskriftarblokk"
+
+msgid "plugins.block.subscription.blockTitle"
+msgstr "Áskrift"
+
+msgid "plugins.block.subscription.providedBy"
+msgstr "Aðgangur í boði: {$institutionName}"
+
+msgid "plugins.block.subscription.comingFromIP"
+msgstr "Aðgangur frá: {$ip}"
+
+msgid "plugins.block.subscription.loginToVerifySubscription"
+msgstr "Innskráning til að fara í efni bara fyrir áskrifendur."
+
+msgid "plugins.block.subscription.subscriptionRequired"
+msgstr "Það þarf að vera í áskrift til að fá aðgang að ákveðnu efni."
+
+msgid "plugins.block.subscription.subscriptionRequired.learnMore"
+msgstr "Frekari upplýsingar"

@@ -1,0 +1,19 @@
+msgid ""
+msgstr ""
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Κεφάλαια"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Αρχεία"
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr ""
+"Δεν μπορείτε να δημιουργήσετε ένα URN επειδή λείπουν δεδομένα σε ένα ή "
+"περισσότερα μέρη του μοτίβου URN. Ίσως χρειαστεί να αντιστοιχίσετε τη "
+"δημοσίευση σε ένα τεύχος, να ορίσετε ένα αναγνωριστικό εκδότη ή να "
+"εισαγάγετε αριθμούς σελίδων."

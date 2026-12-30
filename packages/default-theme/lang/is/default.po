@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: is\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.paymethod.manual.purchase.title"
+msgstr "Titill"
+
+msgid "plugins.themes.default.displayStats.lastYear"
+msgstr "Síðustu 12 mánuðir"

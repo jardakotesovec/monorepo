@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: hsb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.announcements"
+msgstr "Zdźělenja"
+
+msgid "manager.setup.authorGuidelines"
+msgstr "Směrnicy za awtorow/awtorki"
+
+msgid "manager.setup.principalContact"
+msgstr "Hłowny kontakt"

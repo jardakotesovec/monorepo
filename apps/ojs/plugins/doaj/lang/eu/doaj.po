@@ -1,0 +1,43 @@
+msgid ""
+msgstr ""
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.doaj.displayName"
+msgstr "DOAJ esportatzeko plugina"
+
+#, fuzzy
+msgid "plugins.importexport.doaj.description"
+msgstr ""
+"Aldizkaria esportatu DOAJerako eta DOAJen ordezkariei aldizkariari buruzko "
+"informazioa bidali posta elektronikoz."
+
+#, fuzzy
+msgid "plugins.importexport.doaj.registrationIntro"
+msgstr ""
+"OJS barrutik artikuluak erregistratu nahi badituzu, sartu zure DOAJ API "
+"gakoa. Bestela, DOAJ XML formatura esportatu ahal izango duzu oraindik, "
+"baina ezin izango dituzu zure artikuluak DOAJ-ekin erregistratu OJS barrutik."
+
+msgid "plugins.importexport.doaj.settings.form.apiKey"
+msgstr "DOAJ API Gakoa"
+
+msgid "plugins.importexport.doaj.settings.form.automaticRegistration.description"
+msgstr ""
+"OJS-k artikuluak automatikoki gordailutuko ditu DOAJ-en. Kontuan izan horrek "
+"denbora-tarte labur bat har dezakeela argitaratu ondoren prozesatzeko ("
+"adibidez, zure cronjob konfigurazioaren arabera). Erregistratu gabeko "
+"artikulu guztiak egiaztatu ditzakezu."
+
+msgid "plugins.importexport.doaj.register.error.mdsError"
+msgstr ""
+"Gordailua ez da arrakastatsua izan! DOAJ APIak errore hau itzuli du: "
+"'{$param}'."
+
+msgid "plugins.importexport.doaj.export.contact"
+msgstr "Sartzeko, jarri harremanetan DOAJ-ekin"
+
+msgid "plugins.importexport.doaj.export.articles"
+msgstr "Esportatu artikuluak"

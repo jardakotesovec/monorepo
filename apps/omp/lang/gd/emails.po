@@ -1,0 +1,100 @@
+msgid ""
+msgstr ""
+"Language: gd\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Dearbhadh ath-shuidheachadh an fhacail-fhaire"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr ""
+"Fhuair sinn iarrtas am facal-faire agad airson na làraich-lìn {$siteTitle} "
+"ath-shuidheachadh.<br />\n"
+"<br />\n"
+"Mur an do dh’iarr thusa seo, leig seachad am post-d agus agus cha tèid am "
+"facal-faire agad atharrachadh. Ma tha thu airson am facal-faire agad ath-"
+"shuidheachadh, briog air an URL gu h-ìosal.<br />\n"
+"<br />\n"
+"Ath-shuidhich am facal-faire agam: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n"
+"<br />\n"
+"{$siteContactName}"
+
+#, fuzzy
+msgid "emails.userValidateContext.subject"
+msgstr "Dearbhadh a’ chunntais agad"
+
+#, fuzzy
+msgid "emails.userValidateContext.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"Chruthaich thu cunntas aig {$contextName} ach feumaidh sinn an cunntas puist-"
+"d agad a dhearbhadh mus urrainn dhut a chleachdadh. Cha leig thu leas ach an "
+"ceangal gu h-ìosal a leantainn airson a dhearbhadh:<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"Mòran taing,<br />\n"
+"{$contextSignature}"
+
+msgid "emails.reviewerRegister.subject"
+msgstr "Clàradh mar lèirmheasaiche aig {$contextName}"
+
+#, fuzzy
+msgid "emails.editorAssign.subject"
+msgstr "Iomruineadh deasachaidh"
+
+#, fuzzy
+msgid "emails.reviewRequestSubsequent.subject"
+msgstr "Iarrtas airson lèirmheas artaigil"
+
+msgid "emails.reviewCancel.subject"
+msgstr "Iarrtas airson lèirmheas air a chur gu neoini"
+
+msgid "emails.reviewReinstate.subject"
+msgstr "Iarrtas airson lèirmheas air a chur beò às ùr"
+
+msgid "emails.reviewDecline.subject"
+msgstr "Cha bhi e comasach lèirmheas a dhèanamh air"
+
+#, fuzzy
+msgid "emails.reviewRemind.subject"
+msgstr "Cuimhneachan mu lèirmheas tagraidh"
+
+#, fuzzy
+msgid "emails.editorDecisionAccept.subject"
+msgstr "Co-dhùnadh deasaiche"
+
+#, fuzzy
+msgid "emails.layoutRequest.subject"
+msgstr "Iarr na mòr-dhuilleagan"
+
+#, fuzzy
+msgid "emails.layoutComplete.subject"
+msgstr "Tha na mòr-dhuilleagan deiseil"
+
+msgid "emails.emailLink.body"
+msgstr ""
+"Shaoil leam gum biodh ùigh agad ann an “{$submissionTitle}” le {$authors} a "
+"chaidh fhoillseachadh ann an leabhar {$volume}, àireamh {$number} ({$year}) "
+"de {$contextName} aig “{$submissionUrl}”."
+
+msgid "emails.revisedVersionNotify.subject"
+msgstr "Chaidh tionndadh lèirmheaste a luchdadh suas"
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "Gnìomhachd deasachaidh sa mhìos seo: {$month} {$year}"
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.announcement.body"
+msgstr ""
+"<b>{$announcementTitle}</b><br />\n"
+"<br />\n"
+"{$announcementSummary}<br />\n"
+"<br />\n"
+"Tadhail air an làrach-lìn againn is leugh <a href=\"{$announcementUrl}\">am "
+"fios-naidheachd slàn</a>."

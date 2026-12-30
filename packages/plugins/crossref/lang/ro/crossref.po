@@ -1,0 +1,26 @@
+msgid ""
+msgstr ""
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.crossref.settings.form.testMode.description"
+msgstr ""
+"Utilizați API-ul de testare Crossref (mediu de testare) pentru depunerea "
+"DOI. Vă rugăm să nu uitați să eliminați această opțiune pentru producție."
+
+msgid "plugins.importexport.crossref.settings.form.username"
+msgstr "Nume de utilizator"
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmailRequired"
+msgstr "Vă rog să introduceți emailul depozitarului."
+
+msgid "plugins.importexport.crossref.settings.form.depositorNameRequired"
+msgstr "Vă rog să introduceți numele depozitarului."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail"
+msgstr "Emailul depozitarului"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName"
+msgstr "Numele depozitarului"

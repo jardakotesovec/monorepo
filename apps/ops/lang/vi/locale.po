@@ -1,0 +1,884 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgid "about.authorGuidelines"
+msgstr "Hướng dẫn tác giả"
+
+msgid "about.contact"
+msgstr "Liên hệ"
+
+msgid "about.copyrightNotice"
+msgstr "Thông báo bản quyền"
+
+msgid "about.editorialPolicies"
+msgstr "Chính sách biên tập"
+
+msgid "about.focusAndScope"
+msgstr "Phạm vi và mục đích"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Đăng nhập"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Nộp bài mới"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Đăng ký"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} hoặc {$register} để gửi bài."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} hoặc {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Tạo 1 bài gửi mới tới chuyên mục <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "xem các bài nộp đang chờ của bạn"
+
+msgid "about.openAccessPolicy"
+msgstr "Chính sách truy cập mở"
+
+msgid "about.privacyStatement"
+msgstr "Cam kết bảo mật"
+
+msgid "about.publicationFrequency"
+msgstr "Tần suất xuất bản"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Checklist cho các bài chuẩn bị gửi"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Là một phần của quy trình gửi, các tác giả được yêu cầu kiểm tra sự tuân thủ của họ đối với tất cả các mục sau đây và các bài gửi có thể được trả lại cho các tác giả không tuân thủ các mục này."
+
+msgid "about.submissions"
+msgstr "Các bài gửi"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Đường dẫn chỉ có thể bao gồm chữ cái, số và ký tự _ và -. Nó phải bắt đầu và kết thúc bằng một chữ cái hoặc số."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Bắt buộc phải có đường dẫn."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Bắt buộc phải có tiêu đề."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Ngôn ngữ được đánh dấu có thể không đầy đủ."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>NOTE!</h4>\n<p>Hệ thống không thể tự động ghi đè tập tin cấu hình. Để áp dụng thay đổi cấu hình của bạn, bạn phải mở <tt>config.inc.php</tt> trong một trình soạn thảo văn bản phù hợp và thay thế nội dung của nó bằng nội dung của trường văn bản bên dưới.</p>"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Phần này không còn nhận được bài gửi nữa."
+
+msgid "archive.archivesPageNumber"
+msgstr "Lưu trữ - Trang {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Tóm tắt"
+
+msgid "article.authors"
+msgstr "Các tác giả"
+
+msgid "article.details"
+msgstr "Chi tiết"
+
+msgid "article.metadata"
+msgstr "Siêu dữ liệu"
+
+msgid "article.subject"
+msgstr "Từ khóa"
+
+msgid "author.submit"
+msgstr "Gửi bài mới"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} mục"
+
+msgid "catalog.category.heading"
+msgstr "Tất cả mục"
+
+msgid "common.homePageHeader.altText"
+msgstr "Tiêu đề trang chủ"
+
+msgid "common.payment"
+msgstr "Thanh toán"
+
+msgid "common.payments"
+msgstr "Thanh toán"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Phân tích dữ liệu"
+
+msgid "default.genres.dataSet"
+msgstr "Tập dữ liệu"
+
+msgid "default.genres.researchInstrument"
+msgstr "Công cụ nghiên cứu"
+
+msgid "default.genres.researchMaterials"
+msgstr "Vật liệu nghiên cứu"
+
+msgid "default.genres.researchResults"
+msgstr "Kết quả nghiên cứu"
+
+msgid "default.genres.sourceTexts"
+msgstr "Các văn bản nguồn"
+
+msgid "default.genres.transcripts"
+msgstr "Bản dịch lại"
+
+msgid "default.groups.abbrev.editor"
+msgstr "JE"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "Sub-M"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Người phản biện"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Người quản lý thuê bao"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Những người phản biện"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Những người quản lý thuê bao"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Gán DOI {$pubId} cho {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI {$pubId} đã được gán."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI không thể được chỉ định vì hậu tố tùy chỉnh bị thiếu."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "Không thể gán DOI {$pubId} vì nó chứa một mẫu chưa được giải quyết."
+
+msgid "doi.editor.assigned"
+msgstr "DOI được gán cho {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Những gì bạn thấy là một bản xem trước của DOI. Chọn checkbox và lưu biểu mẫu để gán DOI."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Xóa sạch"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Bạn có chắc chắn muốn xóa DOI hiện tại không?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI không thể được chỉ định vì hậu tố tùy chỉnh bị thiếu."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Gán"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI phải bắt đầu bằng {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "bản in"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Hậu tố DOI đã cho đã được sử dụng cho một mục được xuất bản khác. Vui lòng nhập một hậu tố DOI duy nhất cho mỗi mục."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI phải bắt đầu với {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI không thể được chỉ định vì nó chứa một mẫu chưa được giải quyết."
+
+msgid "doi.editor.preview.objects"
+msgstr "Mục"
+
+msgid "doi.editor.preview.publication"
+msgstr "DOI cho ấn phẩm này sẽ là {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Một DOI đã không được chỉ định cho ấn phẩm này."
+
+msgid "doi.manager.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Phân lại DOI"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Bạn có chắc chắn muốn xóa tất cả các DOI hiện có?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Nếu bạn thay đổi cấu hình DOI, DOI đã được chỉ định sẽ không bị ảnh hưởng. Khi cấu hình DOI được lưu, sử dụng nút này để xóa tất cả các DOI hiện có để các cài đặt mới sẽ có hiệu lực với các đối tượng hiện có."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Vui lòng nhập mẫu hậu tố DOI cho các bản in."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "cho các bản in"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Vui lòng chọn các đối tượng xuất bản sẽ có Digital Object Identifiers (DOI) được giao:"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Ảnh bìa"
+
+msgid "editor.issues.pages"
+msgstr "Số trang"
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "Bài nộp, {$title}, đã bị từ chối và gửi vào kho lưu trữ. Tất cả các thông báo đã được gửi, ngoại trừ những thông báo bạn chọn bỏ qua."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Bất kỳ tập tin nào đã được tải lên bất kỳ giai đoạn gửi nào đều có thể được thêm vào danh sách Đọc lại bằng cách chọn checkbox Bao gồm bên dưới và nhấp vào Tìm kiếm: tất cả các tập tin có sẵn sẽ được liệt kê và có thể được chọn để đưa vào."
+
+msgid "editor.submissionArchive"
+msgstr "Lưu trữ bài gửi"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Số lượng thanh toán"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Loại tiền thanh toán, ví dụ VND"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Tên loại thanh toán"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nGhé thăm trang web của chúng tôi để đọc <a href=\"{$announcementUrl}\">thông báo đầy đủ</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Hoàn thành bản in"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Bài gửi {$submissionId} đã sẵn sàng xuất bản ở {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Chúng tôi đã nhận được yêu cầu đặt lại mật khẩu của bạn cho {$siteTitle}.<br />\n<br />\nNếu bạn không thực hiện yêu cầu này, vui lòng bỏ qua email này và mật khẩu của bạn sẽ không bị thay đổi. Nếu bạn muốn đặt lại mật khẩu của mình, nhấp vào URL bên dưới.<br />\n<br />\nĐặt lại mật khẩu của tôi: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Xác nhận đặt lại mật khẩu"
+
+msgid "emails.submissionAck.body"
+msgstr "<p>Kính gửi {$recipientName},</p><p>Cảm ơn bạn đã nộp bài cho {$contextName}. Chúng tôi đã nhận được bài nộp của bạn, {$submissionTitle}, và một thành viên đội ngũ biên tập của chúng tôi sẽ xem xét sớm. Bạn sẽ nhận được email khi có quyết định ban đầu được đưa ra và chúng tôi có thể liên hệ với bạn để biết thêm thông tin.</p><p>Bạn có thể xem bài nộp của mình và theo dõi tiến trình của nó trong quy trình biên tập tại đường dẫn sau:</p><p>URL bài nộp: <a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a></p><p>Nếu bạn đã đăng xuất, bạn có thể đăng nhập lại bằng tên người dùng {$recipientUsername}.</p><p>Nếu bạn có bất kỳ câu hỏi nào, vui lòng liên hệ với tôi từ <a href=\"{$authorSubmissionUrl}\">bảng điều khiển bài nộp</a> của bạn.</p><p>Cảm ơn bạn đã xem xét {$contextName} làm địa điểm cho công việc của mình.</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.body"
+msgstr "<p>Kính gửi {$recipientName},</p><p>Bạn đã được đặt tên là đồng tác giả trên bài nộp cho {$contextName}. Người gửi, {$submitterName}, đã cung cấp các chi tiết sau:</p><p>{$submissionTitle}<br>{$authorsWithAffiliation}</p><p>Nếu bất kỳ chi tiết nào trong số này không chính xác, hoặc bạn không muốn được đặt tên trên bài nộp này, vui lòng liên hệ với tôi.</p><p>Cảm ơn bạn đã xem xét {$contextName} làm địa điểm cho công việc của bạn.</p><p>Trân trọng,</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Xác nhận nộp bài"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nBạn đã tạo một tài khoản với {$contextName}, nhưng trước khi bạn có thể bắt đầu sử dụng nó, bạn cần xác thực tài khoản email của mình. Để làm điều này, chỉ cần truy cập liên kết dưới đây:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nTrân trọng,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Xác thực tài khoản của bạn"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nBạn đã tạo 1 tài khoản với {$siteTitle}, nhưng trước khi bắt đầu sử dụng, bạn cần phải xác nhận email. Để xác nhận, hãy click link dưới đây:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nCảm ơn,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Kiểm tra tài khoản của bạn"
+
+msgid "grid.action.addGalley"
+msgstr "Thêm bản in thử"
+
+msgid "grid.action.approveProof"
+msgstr "Phê duyệt bản in thử này để đưa vào bản in chính thức."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Bản in thử này đã được phê duyệt để đưa vào bản in chính thức."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Phê duyệt bản in này để xuất bản.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Xóa phê duyệt của bản in này.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Phê duyệt bản in"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Đã phê duyệt"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Chờ phê duyệt"
+
+msgid "grid.genres.title.short"
+msgstr "Các thành phần"
+
+msgid "help.goToEditPage"
+msgstr "Chỉnh sửa {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Trở về kết quả tìm kiếm"
+
+msgid "log.editor.archived"
+msgstr "Bài gửi {$submissionId} đã được chuyển sang lưu trữ."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} đã được giao như một biên tập viên cho bài gửi {$submissionId}."
+
+msgid "log.editor.restored"
+msgstr "Bài gửi {$submissionId} đã được khôi phục vào hàng đợi."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} đã giao {$proofreaderName} để hiệu đính bài gửi {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} đã cho {$submissionId} được lên lịch xuất bản."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} đã chấp nhận vòng phản biện {$round} của bài gửi {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} đã từ chối vòng phản biện {$round} của bài gửi {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "Ngày hết hạn của vòng phản biện {$round} của bài gửi {$submissionId} bởi {$reviewerName} đã được đặt thành {$reviewDueDate}."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Bài nộp đã từ chối"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Hoàn thành bản in"
+
+msgid "manager.language.forms"
+msgstr "Hình thức"
+
+msgid "manager.language.submissions"
+msgstr "Bài gửi"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Liên kết này sẽ chỉ hiển thị nếu bạn đã điền thông tin Liên hệ trong Cài đặt > Liên hệ."
+
+msgid "manager.people.allUsers"
+msgstr "Tất cả người dùng đã đăng ký"
+
+msgid "manager.people.confirmDisable"
+msgstr "Vô hiệu hóa người dùng này? Điều này sẽ ngăn người dùng đăng nhập vào hệ thống.\n\nBạn có thể tùy chọn cung cấp cho người dùng một lý do cho việc vô hiệu hóa tài khoản của họ."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Đăng ký một người dùng hiện tại"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Chọn một người dùng (hoặc một số) để hợp nhất vào một tài khoản người dùng khác (ví dụ: khi ai đó có hai tài khoản người dùng). (Các) tài khoản được chọn trước sẽ bị xóa và mọi nội dung gửi, công việc, v.v. sẽ được quy cho tài khoản thứ hai."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Chọn người dùng để gán thuộc tính của người dùng trước đó như tác giả, công tác biên tập, v.v."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Không yêu cầu tóm tắt"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Bạn có chắc chắn muốn xóa vĩnh viễn chuyên mục này?"
+
+msgid "manager.sections.create"
+msgstr "Tạo chuyên mục"
+
+msgid "manager.sections.policy"
+msgstr "Chính sách chuyên mục"
+
+msgid "manager.sections.wordCount"
+msgstr "Số từ"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr ""
+"Giới hạn số lượng từ tóm tắt cho chuyên mục này (0 sẽ là không giới hạn)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Nội dung"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Thêm mục nào đó"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Thêm mục kiểm tra"
+
+msgid "manager.setup.addItem"
+msgstr "Thêm mục"
+
+msgid "manager.setup.addNavItem"
+msgstr "Thêm mục"
+
+msgid "manager.setup.addSponsor"
+msgstr "Thêm tổ chức bảo trợ"
+
+msgid "manager.setup.announcements"
+msgstr "Các thông báo"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Giới thiệu"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Nhập bất kỳ thông tin nào bạn muốn xuất hiện trên trang thông báo của bạn."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Bước 5. Tùy chỉnh giao diện"
+
+msgid "manager.setup.details"
+msgstr "Chi tiết"
+
+msgid "manager.setup.discipline"
+msgstr "Nội quy và những nội quy riêng"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(Ví dụ: Lịch sử; Giáo dục; Xã hội học; Tâm lý học, Nghiên cứu văn hóa; Luật)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Quyết định của biên tập viên"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Địa chỉ trả lại"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Bất kỳ email nào không gửi được sẽ thông báo lỗi tới địa chỉ này."
+
+msgid "manager.setup.emailSignature"
+msgstr "Chữ ký"
+
+msgid "manager.setup.emails"
+msgstr "Nhận dạng email"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Bật thông báo"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Phạm vi và mục đích"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Để các tác giả lập chỉ mục nghiên cứu của họ"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Email liên hệ chính là bắt buộc."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Tên người liên lạc chính là bắt buộc."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Số lượng người phản biện trên một bài gửi là bắt buộc."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Email hỗ trợ là bắt buộc."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Tên người hỗ trợ là bắt buộc."
+
+msgid "manager.setup.generalInformation"
+msgstr "Thông tin chung"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Bước 1. Tìm hiểu chi tiết"
+
+msgid "manager.setup.guidelines"
+msgstr "Các hướng dẫn"
+
+msgid "manager.setup.information"
+msgstr "Thông tin"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Cho tác giả"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Cho thủ thư"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Cho độc giả"
+
+msgid "manager.setup.institution"
+msgstr "Tổ chức"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Mục trên mỗi trang"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Giới hạn số lượng mục (ví dụ: nội dung gửi, người dùng hoặc phân công biên tập) để hiển thị trong danh sách trước khi hiển thị các mục tiếp theo trong trang khác."
+
+msgid "manager.setup.labelName"
+msgstr "Tên nhãn"
+
+msgid "manager.setup.lists"
+msgstr "Các danh sách"
+
+msgid "manager.setup.look"
+msgstr "Giao diện"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Quản lý các bước biên tập cơ bản"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Quản lý và thiết lập xuất bản"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Không có tập tin hình ảnh được tải lên."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Không có style sheet tải lên."
+
+msgid "manager.setup.note"
+msgstr "Ghi chú"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Hiển thị trên Trang chủ"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Có bao nhiêu thông báo hiển thị trên trang chủ. Để trống nếu không muốn hiển thị."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Liên kết trang"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Giới hạn số lượng liên kết để hiển thị cho các trang tiếp theo trong danh sách."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN trực truyến"
+
+msgid "manager.setup.policies"
+msgstr "Các chính sách"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN in"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Hướng dẫn hiệu đính"
+
+msgid "manager.setup.publisher"
+msgstr "Nhà xuất bản"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Link liên kết của các tài liệu tham khảo"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Người dùng phải được đăng ký và đăng nhập để xem nội dung truy cập mở."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Hướng dẫn phản biện"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Nhắc nhở email tự động"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Hạn chế truy cập tệp"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Người phản biện sẽ không được cấp quyền truy cập vào tệp bài gửi cho đến khi họ đồng ý xem xét."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Người phản biện truy cập chỉ bằng một cú nhấp chuột"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Bao gồm một liên kết an toàn trong thư mời đến người phản biện."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Lập chỉ mục tìm kiếm"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Giúp các công cụ tìm kiếm như Google khám phá và hiển thị trang web của bạn. Bạn được khuyến khích gửi <a href=\"{$sitemapUrl}\" target=\"_blank\">sitemap</a> của bạn."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Các chuyên mục và các biên tập viên chuyên mục"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Luôn hiển thị các thư viện liên kết và chỉ ra quyền truy cập hạn chế."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Truy cập trang web"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(Ví dụ: Quang hợp; Lỗ đen; Vấn đề bản đồ bốn màu; Lý thuyết Bayes)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Từ khóa"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Cung cấp các ví dụ về từ khóa hoặc chủ đề làm hướng dẫn cho tác giả"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Hướng dẫn gửi bài"
+
+msgid "manager.setup.submissions.description"
+msgstr "Hướng dẫn tác giả, bản quyền và lập chỉ mục (bao gồm đăng ký)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(Ví dụ: Điều tra lịch sử; Quasi-Experimental; Phân tích văn học; Khảo sát/Phỏng vấn)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Loại (Phương pháp/Cách tiếp cận)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Cung cấp các ví dụ về các loại, phương pháp và cách tiếp cận nghiên cứu có liên quan cho lĩnh vực này"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Tiêu đề ảnh"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Tiêu đề văn bản"
+
+msgid "manager.setup.userRegistration"
+msgstr "Đăng ký người dùng"
+
+msgid "navigation.infoForAuthors"
+msgstr "Dành cho Tác giả"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Thông tin cho Tác giả"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Dành cho Thủ thư"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Thông tin cho Thủ thư"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Đang chờ phê duyệt."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Gán một người sử dụng để tạo ra các bản in sử dụng liên kết Gán trong danh "
+"sách Những người tham gia."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Đang chờ các bản in."
+
+msgid "notification.type.editing"
+msgstr "Các sự kiện trong quá trình biên tập"
+
+msgid "notification.type.public"
+msgstr "Thông báo công khai"
+
+msgid "notification.type.reviewing"
+msgstr "Các sự kiện trong quá trình phản biện"
+
+msgid "notification.type.site"
+msgstr "Các sự kiện của trang web"
+
+msgid "notification.type.submissions"
+msgstr "Các sự kiện của bài gửi"
+
+msgid "notification.type.userComment"
+msgstr "Một độc giả đã bình luận về \"{$title}\""
+
+msgid "orcid.about.display"
+msgstr ""
+"Để xác nhận rằng bạn đã sử dụng iD của mình và nó đã được xác thực, chúng "
+"tôi hiển thị biểu tượng ORCID iD <img src=\"https://orcid.org/sites/default/"
+"files/images/orcid_16x16(1).gif\" alt=\"iD icon\" width=\"16\" height=\"16\" "
+"border=\"0\"> cùng với tên của bạn trên trang bài viết của bạn và trên hồ sơ "
+"người dùng công khai của bạn.<br>\n"
+"\t\tTìm hiểu thêm trong <a href=\"https://orcid.org/blog/2013/02/22/how-"
+"should-orcid-id-be-displayed\">Làm thế nào một ORCID iD sẽ được hiển thị.</a>"
+
+msgid "publication.editorEditWarning"
+msgstr "Cảnh báo: Phiên bản này đã được xuất bản. Việc chỉnh sửa có thể ảnh hưởng đến nội dung đã xuất bản."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (không hoạt động)"
+
+msgid "publication.publicationDate"
+msgstr "Ngày xuất bản"
+
+msgid "publication.publishedIn"
+msgstr "Đã xuất bản trong <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Dự kiến xuất bản trong <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "Khuyến nghị"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Các bước đánh giá"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Chọn một đề xuất và gửi đánh giá để hoàn thành quá trình. Bạn phải nhập đánh giá hoặc tải lên một tập tin trước khi chọn một đề xuất."
+
+msgid "search.authorDetails"
+msgstr "Chi tiết về tác giả"
+
+msgid "search.results.orderBy"
+msgstr "Kết quả sắp xếp theo"
+
+msgid "search.results.orderBy.author"
+msgstr "Tác giả"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Mức độ phổ biến (Mọi lúc)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Mức độ phổ biến (Tháng trước)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Sự liên quan"
+
+msgid "search.results.orderDir.asc"
+msgstr "Tăng dần"
+
+msgid "search.results.orderDir.desc"
+msgstr "Giảm dần"
+
+msgid "section.abbreviation"
+msgstr "Viết tắt"
+
+msgid "section.any"
+msgstr "Bất kỳ chuyên mục nào"
+
+msgid "section.section"
+msgstr "Chuyên mục"
+
+msgid "section.title"
+msgstr "Tiêu đề chuyên mục"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Bài nộp đã xuất bản"
+
+msgid "stats.publications.abstracts"
+msgstr "Các tóm tắt"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Tổng lượt xem tóm tắt theo ngày"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Tổng lượt xem tập tin theo ngày"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Cho tác giả và biên tập viên"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Chỉ dành cho biên tập viên"
+
+msgid "submission.complete"
+msgstr "Đã phê duyệt"
+
+msgid "submission.copyediting"
+msgstr "Chỉnh sửa"
+
+msgid "submission.dashboard.view.published"
+msgstr "Đã xuất bản"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "Đã lên lịch xuất bản"
+
+msgid "submission.incomplete"
+msgstr "Chờ phê duyệt"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "URL của nội dung lưu trữ từ xa"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Bản in này sẽ có sẵn tại một trang web riêng."
+
+msgid "submission.pageProofs"
+msgstr "Hiệu đính"
+
+msgid "submission.queries.production"
+msgstr "Thảo luận về sản xuất"
+
+msgid "submission.round"
+msgstr "Vòng&nbsp;{$round}"
+
+msgid "submission.sectionNotFound"
+msgstr "Không thể tìm thấy phần dành cho bài nộp này."
+
+msgid "submission.sectionOptions"
+msgstr "Tùy chọn chuyên mục"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Chỉ có nhân viên biên tập mới được phép gửi đến phần này."
+
+msgid "submission.stage.published"
+msgstr "Đã xuất bản"
+
+msgid "submission.status.published"
+msgstr "Đã xuất bản"
+
+msgid "submission.status.scheduled"
+msgstr "Đã lên lịch"
+
+msgid "submission.submit.contributorRole"
+msgstr "Vai trò của người đóng góp"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Bắt đầu một bài gửi mới"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Bài gửi mới"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Cam kết bảo mật"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Danh sách yêu cầu trước gửi bài"
+
+msgid "submission.submit.userGroup"
+msgstr "Gửi trong vai trò như là ..."
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Thêm bất kỳ thông tin nào bạn nghĩ rằng đội ngũ biên tập của chúng tôi nên biết khi đánh giá bài nộp của bạn."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "Bài nộp, <strong>{$title}</strong>, sẽ được gửi đến <strong>{$context}</strong> để xem xét biên tập. Bạn có chắc chắn muốn hoàn thành bài nộp này không?"
+
+msgid "submissions.queuedReview"
+msgstr "Đang Phản biện"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Không tìm thấy dàn trang được yêu cầu."
+
+msgid "user.profile.profileImage"
+msgstr "Ảnh Hồ sơ"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Bạn phải đồng ý với việc cam kết bảo mật của trang web này."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Mật khẩu bạn đã nhập không đủ dài."
+
+msgid "user.register.otherContextRoles"
+msgstr "Yêu cầu các vai trò sau."
+
+msgid "user.register.privacyStatement"
+msgstr "Tuyên bố về quyền riêng tư"
+
+msgid "user.register.reviewerInterests"
+msgstr "Xác định những lĩnh vực quan tâm (lĩnh vực nghiên cứu độc lập và phương pháp nghiên cứu):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Có, yêu cầu vai trò {$userGroup}."
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Hoàn thành nộp bài ban đầu."
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>Kính gửi {$recipientName},</p><p>Bài nộp sau đây đã được gửi nhưng chưa có biên tập viên nào được chỉ định.</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$authors}</p><p><b>Tóm tắt</b></p>{$submissionAbstract}<p>Vui lòng chỉ định biên tập viên chịu trách nhiệm về bài nộp bằng cách nhấp vào tiêu đề trên và chỉ định biên tập viên trong phần Người tham gia.</p><hr><p>Đây là email tự động từ <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "Bài nộp mới cần chỉ định biên tập viên: {$submissionTitle}"
+
+msgid "section.sections"
+msgstr "Các chuyên mục"
+
+msgid "archive.archives"
+msgstr "Lưu trữ"

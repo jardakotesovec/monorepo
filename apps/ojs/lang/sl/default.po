@@ -1,0 +1,130 @@
+# Primož Svetek <primoz.svetek@gmail.com>, 2022, 2023, 2025.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sl\n"
+"Language-Team: Slovenian <http://translate.pkp.sfu.ca/projects/pkp-lib/default/sl/>\n"
+"Last-Translator: Primož Svetek <primoz.svetek@gmail.com>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2025-09-16 05:28+0000\n"
+"POT-Creation-Date: 2019-11-19T10:50:01+00:00\n"
+"Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || n%100==4 ? 2 : 3;\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "section.default.title"
+msgstr "Prispevki"
+
+msgid "section.default.abbrev"
+msgstr "PRS"
+
+msgid "section.default.policy"
+msgstr "Uredniška politika rubrike"
+
+msgid "default.genres.article"
+msgstr "Besedilo prispevka"
+
+msgid "default.contextSettings.authorGuidelines"
+msgstr "<p>Avtorji so vabljeni k oddaji prispevkov v to revijo. Vse prispevke bodo uredniki ocenili, da ugotovijo, ali ustrezajo ciljem in obsegu te revije. Primerni prispevki, bodo poslani v strokovni pregled in recenzijo, na osnovi česa bodo ali sprejeti ali zavrnjeni.</p><p>Pred oddajo prispevka so avtorji odgovorni za pridobitev dovoljenja za objavo kakršnega koli gradiva vključenega v prispevek, kot so fotografije, dokumenti in podatkov. Vsi soavtorji prispevka, se morajo strinjati, da so identificirani kot avtorji. Kjer je primerno, mora raziskavo odobriti ustrezen odbor za etiko v skladu z zakonskimi zahtevami države študije.</p><p>Urednik lahko zavrne prispevek, če ne izpolnjuje minimalnih standardov kakovosti. Pred oddajo se prepričajte, da sta zasnova študije in raziskovalni argument pravilno strukturirana in artikulirana. Naslov naj bo jedrnat, povzetek pa naj bo samostojen. To bo povečalo verjetnost, da se bodo recenzenti strinjali, da pregledajo članek. Ko se prepričate, da vaš prispevek ustreza temu standardu, sledite spodnjemu kontrolnemu seznamu, da pravilno pripravite prispevek.</p>"
+
+msgid "default.contextSettings.checklist"
+msgstr "<p>Vsi prispevki morajo izpolnjevati naslednje zahteve.</p><ul><li>Ta prispevek izpolnjuje zahteve, navedene v <a href=\"{$submissionGuidelinesUrl}\">Navodilih za avtorje</a>.</li ><li>Ta prispevek ni bil predhodno objavljen, niti ni oddan drugi reviji za obravnavo.</li><li>Vse reference so bile preverjene glede točnosti in popolnosti.</li><li>Vse tabele in slike so oštevilčene in označene.</li><li>Pridobljeno je bilo dovoljenje za objavo vseh fotografij, naborov podatkov in drugega gradiva, ki je priloženo prispevku.</li></ul>"
+
+msgid "default.contextSettings.privacyStatement"
+msgstr "<p>Imena in e-poštni naslovi vpisani v tem spletišču se bodo striktno uporabljala le za navedene namene te revije in ne bodo predane nobeni tretji osebi.</p>"
+
+msgid "default.contextSettings.openAccessPolicy"
+msgstr "Revija je takoj prosto dostopna vsem v prepričanju, da prosta dostopnost do rezultatov raziskav vzpodbuja večjo izmenjavo znanja."
+
+msgid "default.contextSettings.forReaders"
+msgstr "Bralce vzpodbujamo, da se prijavijo na obvestila o izdajah revije. Uporabite povezavo <a href=\"{$indexUrl}/{$contextPath}/user/register\">Registracija</a> na vrhu domače strani revije. Po registraciji boste po e-pošti prejemali kazalo vsebine vsake nove izdaje revije. Spisek tako registriranih bralcev pomeni za revijo tudi določeno podporo s strani bralcev. Preverite <a href=\"{$indexUrl}/{$contextPath}/about/privacy\">Izjavo o varstvu podatkov</a>, revije, ki zagotavlja, da se imena in e-poštni naslovi bralcev ne bodo zlorabili."
+
+msgid "default.contextSettings.forAuthors"
+msgstr "Vas zanima objavljanje v tej reviji? Predlagamo, da pogledate spletno stran <a href=\"{$indexUrl}/{$contextPath}/about\">O reviji</a> za uredniško politiko revije in <a href=\"{$indexUrl}/{$contextPath}/about/submissions#authorGuidelines\">Navodila avtorjem</a>. Avtorji se morajo pred objavljanjem <a href=\"{$indexUrl}/{$contextPath}/user/register\">registrirati</a> pri reviji, če pa so že registrirani, potem se enostavno <a href=\"{$indexUrl}/index/login\">prijavijo</a> in začnejo s procesom oddaje prispevka."
+
+msgid "default.contextSettings.forLibrarians"
+msgstr "Vzpodbujamo, da znanstvene knjižnice uvrstijo to revijo v svojo evidenco elektronskih revij. Enako velja poudariti, da je ta sistem za elektronsko izdajanje odprtokodni sistem, namenjen knjižnicam za gostovanje in izdajanje revij svoje institucije (več <a href=\"https://pkp.sfu.ca/ojs\">Open Journal Systems</a>)."
+
+msgid "default.contextSettings.lockssLicense"
+msgstr "Ta revija uporablja sistem LOCKSS za vzpostavitev distribuiranega sistema za arhiviranje med sodelujočimi knjižnicami in dovoljuje tem knjižnicam, da trajno arhivirajo revijo za namene ohranjanja in restavriranja. <a href=\"https://www.lockss.org\">Več...</a>"
+
+msgid "default.contextSettings.clockssLicense"
+msgstr "Ta revija uporablja CLOCKSS sistem za vzpostavitev distribuiranega sistema arhiviranja med sodelujočimi knjižnicami in dovoljuje tem knjižnicam, da trajno arhivirajo revijo za namene ohranjaja in restavriranja. <a href=\"https://clockss.org\">Več...</a>"
+
+msgid "default.groups.name.manager"
+msgstr "Upravljalec revije"
+
+msgid "default.groups.plural.manager"
+msgstr "Upravljalci revije"
+
+msgid "default.groups.abbrev.manager"
+msgstr "UP"
+
+msgid "default.groups.name.editor"
+msgstr "Urednik revije"
+
+msgid "default.groups.plural.editor"
+msgstr "Uredniki revije"
+
+msgid "default.groups.abbrev.editor"
+msgstr "UP"
+
+msgid "default.groups.name.guestEditor"
+msgstr "Gostujoči urednik"
+
+msgid "default.groups.plural.guestEditor"
+msgstr "Gostujoči uredniki"
+
+msgid "default.groups.abbrev.guestEditor"
+msgstr "GU"
+
+msgid "default.groups.name.sectionEditor"
+msgstr "Urednik rubrike"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "Uredniki rubrike"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "UR"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Urednik naročnin"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Uredniki naročnin"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "UN"
+
+msgid "default.genres.researchInstrument"
+msgstr "Raziskovalni instrumenti"
+
+msgid "default.genres.researchMaterials"
+msgstr "Raziskovalni materiali"
+
+msgid "default.genres.researchResults"
+msgstr "Rezultati raziskave"
+
+msgid "default.genres.transcripts"
+msgstr "Prepis"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Analiza podatkov"
+
+msgid "default.genres.dataSet"
+msgstr "Podatkovni niz"
+
+msgid "default.genres.sourceTexts"
+msgstr "Izvorna besedila"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Recenzent"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Recenzenti"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"

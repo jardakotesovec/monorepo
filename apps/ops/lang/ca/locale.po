@@ -1,0 +1,863 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ca\n"
+
+msgid "about.authorGuidelines"
+msgstr "Directrius per a l’autor/a"
+
+msgid "about.contact"
+msgstr "Contacte"
+
+msgid "about.copyrightNotice"
+msgstr "Avís de drets d'autor/a"
+
+msgid "about.editorialPolicies"
+msgstr "Polítiques editorials"
+
+msgid "about.focusAndScope"
+msgstr "Focus i abast"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Vés a l’inici de sessió"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Fer una nova tramesa"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Registrar"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Necessiteu {$login} o {$register} per fer una tramesa."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} o {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Fer una tramesa nova a la secció <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "veure les trameses pendents"
+
+msgid "about.openAccessPolicy"
+msgstr "Política d’accés obert"
+
+msgid "about.privacyStatement"
+msgstr "Declaració de privacitat"
+
+msgid "about.publicationFrequency"
+msgstr "Freqüència de publicació"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Llista de verificació per preparar trameses"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Com a part del procés de la tramesa, els autors/ores han de verificar que compleixen totes les condicions següents. En cas que no se segueixin aquestes instruccions, les trameses es podran retornar als autors/ores."
+
+msgid "about.submissions"
+msgstr "Trameses"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "La ruta només pot contenir caràcters alfanumèrics, guions baixos i guionets i ha de començar i acabar amb un caràcter alfanumèric."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Cal que introduïu una ruta."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Es necessita un títol."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Les configuracions regionals marcades poden estar incompletes."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>AVÍS</h4> <p>El sistema no ha pogut sobreescriure automàticament el fitxer de configuració. Per aplicar els canvis a la configuració heu d’obrir el fitxer <tt>config.inc.php</tt> en un editor de textos adequat i reemplaçar-ne el contingut amb el contingut del camp de text que es mostra a continuació.</p>"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Aquesta secció ja no rep més trameses."
+
+msgid "archive.archivesPageNumber"
+msgstr "Arxius - Pàgina {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Resum"
+
+msgid "article.authors"
+msgstr "Autors/ores"
+
+msgid "article.details"
+msgstr "Detalls"
+
+msgid "article.metadata"
+msgstr "Metadades"
+
+msgid "article.subject"
+msgstr "Paraules clau"
+
+msgid "author.submit"
+msgstr "Tramesa nova"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} elements"
+
+msgid "catalog.category.heading"
+msgstr "Tots els elements"
+
+msgid "common.homePageHeader.altText"
+msgstr "Capçalera de la pàgina inicial"
+
+msgid "common.payment"
+msgstr "Pagament"
+
+msgid "common.payments"
+msgstr "Pagaments"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Anàlisis de dades"
+
+msgid "default.genres.dataSet"
+msgstr "Conjunt de dades"
+
+msgid "default.genres.researchInstrument"
+msgstr "Instrument de recerca"
+
+msgid "default.genres.researchMaterials"
+msgstr "Materials de recerca"
+
+msgid "default.genres.researchResults"
+msgstr "Resultats de la recerca"
+
+msgid "default.genres.sourceTexts"
+msgstr "Textos font"
+
+msgid "default.genres.transcripts"
+msgstr "Transcripcions"
+
+msgid "default.groups.abbrev.editor"
+msgstr "ER"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "GSubs"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Revisor/a"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Gestor/a de subscripció"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Revisors/es"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Gestors/es de subscripció"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Assignar el DOI {$pubId} a aquest {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "S'ha assignat el DOI {$pubId}. Per editar-lo, visiteu la <a href=\"{$doiManagementLink}\">pàgina de gestió del DOI</a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "El DOI no es pot assignar perquè manca el sufix personalitzat."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "El DOI {$pubId} no es pot assignar perquè conté un patró no resolt."
+
+msgid "doi.editor.assigned"
+msgstr "El DOI s'ha assignat a aquest {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Això és una previsualització del DOI. Seleccioneu la casella de selecció i guardeu el formulari per assignar el DOI."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Netejar"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Segur que voleu eliminar el DOI existent?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "El DOI no es pot assignar perquè manca el sufix personalitzat."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Assignar"
+
+msgid "doi.editor.doi.description"
+msgstr "El DOI ha de començar amb {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "galerada"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "El sufix DOI proporcionat ja està en ús en un altre element publicat. Introduïu un sufix DOI únic per a cada element."
+
+msgid "doi.editor.missingParts"
+msgstr ""
+"No podeu generar un DOI perquè falten dades en una o més parts del patró DOI."
+
+msgid "doi.editor.missingPrefix"
+msgstr "El DOI ha de començar amb {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "El DOI no es pot assignar perquè conté un patró no resolt."
+
+msgid "doi.editor.preview.objects"
+msgstr "Element"
+
+msgid "doi.editor.preview.publication"
+msgstr "El DOI d'aquesta publicació serà {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "No s'ha assignat cap DOI a aquesta publicació."
+
+msgid "doi.manager.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Reassignar els DOI"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Segur que voleu eliminar tots els DOI existents?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Si canvieu la configuració del DOI, els DOI que ja s'havien assignat no es veuran afectats. Quan la configuració del DOI s'hagi guardat podeu fer servir aquest botó per netejar tots els DOI existents, d'aquesta manera la configuració nova s'aplicarà en els objectes ja existents."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Introduïu el patró del sufix DOI per a galerades."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "per a galerades"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Seleccioneu els objectes de publicació que tindran assignats identificadors d'objectes digitals (DOI):"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Imatge per a la portada"
+
+msgid "editor.issues.pages"
+msgstr "Pàgines"
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "La tramesa {$title} ha estat rebutjada i arxivada. Totes les notificacions s'han enviat, excepte les que hagueu decidit ometre."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Qualsevol arxiu ja carregat a una fase de la tramesa pot afegir-se a la llista de correcció de proves marcant la casella inferior \"Incloure\" i fent clic a \"Cercar\". D'aquesta manera es llistaran tots els arxius disponibles i es podran escollir per incloure'ls."
+
+msgid "editor.submissionArchive"
+msgstr "Arxivament de trameses"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "L'import del pagament"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "La moneda de l'import del pagament, per exemple USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "El nom del tipus de pagament"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nVisiteu el nostre lloc web per llegir <a href=\"{$announcementUrl}\">l'avís complet</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Galerades completades"
+
+msgid "emails.layoutRequest.subject"
+msgstr "La tramesa {$submissionId} està llesta per a producció a {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Hem rebut una sol·licitud per a reinicialitzar la vostra contrasenya per al lloc web {$siteTitle}.<br />\n<br />\nSi no sou l'autor d'aquesta sol·licitud, ignoreu aquest missatge de correu electrònic i no es canviarà la vostra contrasenya. Si voleu reinicialitzar la contrasenya, feu clic a l'URL següent.<br />\n<br />\nReinicialització de la meva contrasenya: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Confirmació per a la reinicialització de la contrasenya"
+
+#, fuzzy
+msgid "emails.submissionAckNotAuthor.body"
+msgstr ""
+"Hola,<br />\n"
+"<br />\n"
+"{$submitterName} ha tramès el manuscrit «{$submissionTitle}» a {$contextName}. <br />\n"
+"<br />\n"
+"Si teniu cap pregunta, contacteu amb mi. Gràcies per tenir en compte aquesta publicació per desenvolupar la vostra feina.<br />\n"
+"<br />\n"
+"{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Confirmació de tramesa"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nHeu creat un compte d'usuari/ària per a {$contextName}, però abans de poder-lo començar a utilitzar heu de validar el vostre compte de correu electrònic. Per fer-ho, seguiu l'enllaç següent:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nGràcies,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Valideu el vostre compte"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nHeu creat un compte d'usuari/ària per a {$siteTitle}, però abans de poder-lo començar a utilitzar heu de validar el vostre compte de correu electrònic. Per fer-ho, seguiu l'enllaç següent:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nGràcies,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Valideu el vostre compte"
+
+msgid "grid.action.addGalley"
+msgstr "Afegir galerada"
+
+msgid "grid.action.approveProof"
+msgstr "Acceptar aquesta prova per incloure-la a la galerada."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Aquesta prova ha estat acceptada per incloure-la a la galerada."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Acceptar aquesta galerada per a la publicació.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Cancel·lar l'acceptació d'aquesta galerada.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Acceptació de galerada"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Acceptat"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Esperant acceptació"
+
+msgid "grid.genres.title.short"
+msgstr "Components"
+
+msgid "help.goToEditPage"
+msgstr "Editar {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Torna als resultats de la cerca"
+
+msgid "log.editor.archived"
+msgstr "S’ha arxivat la tramesa {$submissionId}."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} s'ha assignat com a editor/a de la tramesa {$submissionId}."
+
+msgid "log.editor.restored"
+msgstr "La tramesa {$submissionId} s’ha restaurat a la cua."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} ha assignat {$proofreaderName} per a la correcció de proves de la tramesa {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} ha tramès {$submissionId} per a la planificació."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} ha acceptat la ronda {$round} de revisió per a la tramesa {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} ha rebutjat la ronda {$round} de revisió per a la tramesa {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "S’ha definit la data de venciment per a la ronda {$round} de revisió de la tramesa {$submissionId} feta per {$reviewerName}: {$reviewDueDate}."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Tramesa rebutjada"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Galerades completes"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Nova versió creada"
+
+msgid "manager.dois.filters.workflow"
+msgstr "Circuit de treball"
+
+msgid "manager.language.forms"
+msgstr "Formularis"
+
+msgid "manager.language.submissions"
+msgstr "Trameses"
+
+msgid "manager.language.ui"
+msgstr "Interfície d’usuari"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Aquest enllaç només es mostrarà si heu completat la informació de contacte que hi ha a Configuració > Contacte."
+
+msgid "manager.people.allUsers"
+msgstr "Tots els usuaris/àries donats d’alta"
+
+msgid "manager.people.confirmDisable"
+msgstr "Voleu inhabilitar aquest usuari/ària? Això evitarà que l‘usuari/ària iniciï sessió en el sistema. Podeu proporcionar a l‘usuari/ària una raó per inhabilitar el seu compte."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Dóna d’alta un usuari/ària existent"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Seleccioneu un usuari/ària (o més d'un) que vulgueu fusionar amb un altre compte d’usuari/ària (p. ex. un usuari/ària que tingui dos comptes). Amb aquesta acció s'elimina el primer compte que hagueu seleccionat, i les seves trameses, assignacions, etc. s’assignen al segon compte."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Seleccioneu l’usuari/ària al qual vulgueu assignar les característiques de l’usuari/ària anterior (autories, encàrrecs d’edició, etc.)."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "No demanar resums"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Esteu segur/a que voleu eliminar aquesta secció de manera permanent?"
+
+msgid "manager.sections.create"
+msgstr "Crea una secció"
+
+msgid "manager.sections.policy"
+msgstr "Política de la secció"
+
+msgid "manager.sections.wordCount"
+msgstr "Recompte de paraules"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr ""
+"Limitar el recompte de paraules dels resums per a aquesta secció (0 si no el "
+"voleu limitar)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Contingut"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Afegeix un element «Sobre...»"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Afegeix un element «Llista de verificació»"
+
+msgid "manager.setup.addItem"
+msgstr "Afegeix un element"
+
+msgid "manager.setup.addNavItem"
+msgstr "Afegeix un element"
+
+msgid "manager.setup.addSponsor"
+msgstr "Afegeix una organització patrocinadora"
+
+msgid "manager.setup.announcements"
+msgstr "Avisos"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Introducció"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Introduïu la informació addicional que vulgueu que vegin els lectors/ores a la pàgina «Avisos»."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Pas 5. Personalitzar la visualització"
+
+msgid "manager.setup.details"
+msgstr "Detalls"
+
+msgid "manager.setup.discipline"
+msgstr "Disciplines i subdisciplines acadèmiques"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(P. ex. història, educació, sociologia, psicologia, estudis culturals, dret)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Decisió de l’editor/a"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Adreça de retorn"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "S’enviarà un missatge d’error a aquesta adreça cada vegada que no s’hagi pogut entregar un missatge de correu electrònic."
+
+msgid "manager.setup.emailSignature"
+msgstr "Signatura"
+
+msgid "manager.setup.emails"
+msgstr "Identificació per correu electrònic"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Habilitar els avisos"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Objectius i temàtica"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Instruccions per a la indexació d’obres per part dels autors/ores"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Heu d’introduir l'adreça electrònica del contacte principal."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Heu d’introduir el nom del contacte principal."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Heu d’introduir el nombre de revisors/ores per a cada tramesa."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Heu d’introduir l’adreça electrònica de suport."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Heu d’introduir el nom de suport."
+
+msgid "manager.setup.generalInformation"
+msgstr "Informació general"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Pas 1. Concreció dels detalls"
+
+msgid "manager.setup.guidelines"
+msgstr "Directrius"
+
+msgid "manager.setup.information"
+msgstr "Informació"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Per als autors/ores"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Per als bibliotecaris/àries"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Per a lectors/ores"
+
+msgid "manager.setup.institution"
+msgstr "Institució"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Elements per pàgina"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Limitar el nombre d'elements (per exemple, de trameses, d'usuaris/àries o d'assignacions editorials) que es mostren en una llista abans d'haver de passar a una altra pàgina amb els elements que venen a continuació."
+
+msgid "manager.setup.labelName"
+msgstr "Nom de l’etiqueta"
+
+msgid "manager.setup.lists"
+msgstr "Llistes"
+
+msgid "manager.setup.look"
+msgstr "Aparença"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Administració de les etapes editorials bàsiques"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Configuració de l’administració i de la publicació"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "No s’ha carregat cap fitxer d’imatge."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "No s’ha carregat cap full d’estil."
+
+msgid "manager.setup.note"
+msgstr "Nota"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Mostrar a la pàgina d'inici"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Quantitat d'avisos que es mostraran a la pàgina d'inici. Deixeu-ho buit si no en voleu mostrar cap."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Enllaços"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Limitar el nombre d'enllaços que es mostren en les pàgines posteriors en una llista."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN en línia"
+
+msgid "manager.setup.policies"
+msgstr "Polítiques"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN en paper"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Instruccions per a la correcció de proves"
+
+msgid "manager.setup.publisher"
+msgstr "Institució publicadora"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Enllaços de referència"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Els usuaris/àries han d’estar registrats i han d’haver iniciat la sessió per poder visualitzar els continguts d’accés lliure."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Directrius de revisió"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Recordatoris de correu automàtics"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Restringir l'accés a l'arxiu"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Els revisors/ores només tenen accés al fitxer de la tramesa si han acceptat revisar-la."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Accés per a revisors/ores en un clic"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Incloure un enllaç segur en el correu electrònic d'invitació per a revisors/ores."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Indexació per als motors de cerca"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Ajudeu els motors de cerca a trobar i mostrar el seu lloc web. Us animem a enviar el <a href=\"{$sitemapUrl}\" target=\"_blank\">mapa del lloc</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Seccions i editors/ores de secció"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Mostra sempre els enllaços a les galerades i indica l’accés restringit."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Accés al lloc"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(P. ex. fotosíntesi, forats negres, teorema dels quatre colors, fórmula de Bayes)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Paraules clau"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Indiqueu exemples de paraules clau o temes que poden fer servir de guia als autors/ores"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Directrius per a les trameses"
+
+msgid "manager.setup.submissions.description"
+msgstr "Directrius per a l’autor/a, drets d’autoria i indexació (inclòs el registre)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(p. ex. recerca històrica, mètode quasiexperimental, anàlisi literària, enquesta/entrevista)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Tipus (mètode/enfocament)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Indiqueu exemples de tipus, mètodes i enfocaments de recerca rellevants per a aquest camp"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Imatge del títol"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Text del títol"
+
+msgid "manager.setup.userRegistration"
+msgstr "Registre d’usuaris/àries"
+
+msgid "navigation.infoForAuthors"
+msgstr "Per als autors/ores"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Informació per als autors/ores"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Per als bibliotecaris/àries"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Informació per als bibliotecaris/àries"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Esperant acceptació."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Assigneu la persona encarregada de la maquetació mitjançant l'opció "
+"\"Assignar\" de la llista de participants."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Esperant galerades."
+
+msgid "notification.type.editing"
+msgstr "Esdeveniments d'edició"
+
+msgid "notification.type.public"
+msgstr "Avisos públics"
+
+msgid "notification.type.reviewing"
+msgstr "Esdeveniments de revisió"
+
+msgid "notification.type.site"
+msgstr "Esdeveniments del lloc"
+
+msgid "notification.type.submissions"
+msgstr "Esdeveniments de tramesa"
+
+msgid "notification.type.userComment"
+msgstr "Un lector/a ha fet un comentari a \"{$title}\""
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inactiu)"
+
+msgid "publication.publishedIn"
+msgstr "Publicat a <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Programat per publicar-se a <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "Recomanació"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Passos per a la revisió"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Seleccioneu una recomanació i trameteu la revisió per completar el procés. Heu d'introduir una revisió o carregar un fitxer abans de seleccionar una recomanació."
+
+msgid "search.authorDetails"
+msgstr "Detalls de l’autor/a"
+
+msgid "search.results.orderBy"
+msgstr "Ordenar resultats per"
+
+msgid "search.results.orderBy.author"
+msgstr "Autor/a"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Popularitat (històric)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Popularitat (últim mes)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Rellevància"
+
+msgid "search.results.orderDir.asc"
+msgstr "Ascendent"
+
+msgid "search.results.orderDir.desc"
+msgstr "Descendent"
+
+msgid "section.abbreviation"
+msgstr "Abreviació"
+
+msgid "section.any"
+msgstr "Qualsevol secció"
+
+msgid "section.section"
+msgstr "Secció"
+
+msgid "section.title"
+msgstr "Títol de secció"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Trameses publicades"
+
+msgid "stats.publications.abstracts"
+msgstr "Resums"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Visualitzacions totals del resum per data"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Visualitzacions totals de l'arxiu per data"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Per a l'autor i l'editor"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Només per a l'editor"
+
+msgid "submission.complete"
+msgstr "Acceptat"
+
+msgid "submission.copyediting"
+msgstr "Edició"
+
+msgid "submission.incomplete"
+msgstr "Esperant acceptació"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "URL de contingut allotjat remotament"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Aquesta galerada estarà disponible en un lloc web diferent."
+
+msgid "submission.pageProofs"
+msgstr "Correcció de proves"
+
+msgid "submission.queries.production"
+msgstr "Discussions de producció"
+
+msgid "submission.round"
+msgstr "Ronda&nbsp;{$round}"
+
+msgid "submission.sectionNotFound"
+msgstr "No s'ha trobat la secció per a aquesta tramesa."
+
+msgid "submission.sectionOptions"
+msgstr "Opcions de secció"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Només el personal editorial pot fer trameses a aquesta secció."
+
+msgid "submission.status.published"
+msgstr "Publicat"
+
+msgid "submission.status.scheduled"
+msgstr "Programat"
+
+msgid "submission.submit.contributorRole"
+msgstr "Rol del col·laborador"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Començar una tramesa nova a"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Tramesa nova"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Declaració de privacitat"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Llista de comprovació de la tramesa"
+
+msgid "submission.submit.userGroup"
+msgstr "Enviar en el meu rol com a..."
+
+msgid "submissions.queuedReview"
+msgstr "En revisió"
+
+msgid "user.authorization.representationNotFound"
+msgstr "No s'ha pogut trobar la galerada sol·licitada."
+
+msgid "user.profile.profileImage"
+msgstr "Imatge del perfil"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Heu d'acceptar la declaració de privacitat d'aquest lloc."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "La contrasenya que heu introduït és massa curta."
+
+msgid "user.register.otherContextRoles"
+msgstr "Sol·licitar els rols següents."
+
+msgid "user.register.privacyStatement"
+msgstr "Declaració de privacitat"
+
+msgid "user.register.reviewerInterests"
+msgstr "Indiqueu els vostres interessos de revisió (àrees de coneixement i mètodes de recerca):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Sí, sol·licitar el rol {$userGroup}."
+
+msgid "submission.event.submissionSubmitted"
+msgstr "La tramesa inicial s'ha completat."
+
+msgid "section.sections"
+msgstr "Seccions de la revista"
+
+msgid "archive.archives"
+msgstr "Arxius"

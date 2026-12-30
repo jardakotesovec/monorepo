@@ -1,0 +1,96 @@
+# Jiří Dlouhý <jiri.dlouhy@czp.cuni.cz>, 2022, 2023, 2025, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:18+00:00\n"
+"PO-Revision-Date: 2026-09-04 12:24+0000\n"
+"Last-Translator: Jiří Dlouhý <jiri.dlouhy@czp.cuni.cz>\n"
+"Language-Team: Czech <http://translate.pkp.sfu.ca/projects/ojs/locale/cs/>\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Ruční platba předplatného"
+
+msgid "payment.manual.instructions"
+msgstr "Nastavení ruční platby"
+
+#~ msgid "manager.setup.porticoDescription"
+#~ msgstr ""
+#~ "Portico je nezisková služba, která se zasazuje o uchování digitálních "
+#~ "publikací, včetně e-časopisů, elektronických knih a digitalizovaných "
+#~ "historických sbírek. Pokud podepsal váš časopis smlouvu s Portico, "
+#~ "povolte tuto službu zde:"
+
+#~ msgid "category.category"
+#~ msgstr "Kategorie"
+
+msgid "reader.purchasePrice"
+msgstr "{$price}) ({$currency}"
+
+msgid "user.role.subscriptionManager"
+msgstr "Manažer předplatného"
+
+msgid "payment.paid"
+msgstr "Zaplaceno"
+
+msgid "payment.unpaid"
+msgstr "Nebylo zaplaceno"
+
+msgid "payment.waived"
+msgstr "Odpuštěno"
+
+msgid "payment.waive"
+msgstr "Převést"
+
+msgid "payment.type.publication"
+msgstr "Poplatek za publikování"
+
+msgid "payment.requestPublicationFee"
+msgstr "Požadovaný publikační poplatek ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Vyplňte prosím požadované položky."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Bylo vytvořeno nové oznámení."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Směrnice pro střet zájmů"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Událost příspěvku"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Přijmout příspěvek"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Požadovat menší úpravy"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Znovu předložit k recenzi"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Podat někde jinde"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Odmítnout příspěvek"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Viz komentáře"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Doporučení pro recenzní kolo {$round} příspěvku {$submissionId} bylo "
+"stanoveno redaktorem, {$editorName}, v zastoupení recenzenta {$reviewerName}."
+
+msgid "payment.payNow"
+msgstr "Zaplatit nyní"
+
+msgid "payment.paymentReceived"
+msgstr "Platba přijata"

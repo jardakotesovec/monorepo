@@ -1,0 +1,63 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-09-30T06:56:45-07:00\n"
+"PO-Revision-Date: 2019-09-30T06:56:45-07:00\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.native.import"
+msgstr "Import"
+
+msgid "plugins.importexport.common.error.invalidFileExtension"
+msgstr "A cover image with an invalid file extension was specified."
+
+msgid "plugins.importexport.native.line"
+msgstr "Line {$line}"
+
+msgid "plugins.importexport.native.import.error.contentsUnreadable"
+msgstr "The contents of \"{$name}\" are missing or damaged."
+
+msgid "plugins.importexport.native.import.error.addressNotAllowed"
+msgstr "The file refers to \"{$address}\" instead of having the contents in it. That is only possible with the command on the server."
+
+msgid "plugins.importexport.native.import.error.addressUnreadable"
+msgstr "\"{$address}\" could not be read. It has to be an address on the web or a file in the same directory as the file that is imported."
+
+msgid "plugins.importexport.native.import.error.fileMissing"
+msgstr "The file of \"{$name}\" is missing."
+
+msgid "plugins.importexport.native.import.error.nameMissing"
+msgstr "The contributor in line {$line} has no name."
+
+msgid "plugins.importexport.native.import.warning.invalidValue"
+msgstr "\"{$value}\" was left out because it is not valid."
+
+msgid "plugins.importexport.native.import.warning.identifierInUse"
+msgstr "{$name}: {$identifier} was left out because it belongs to something else already."
+
+msgid "plugins.importexport.native.import.warning.doiInUse"
+msgstr "The DOI {$doi} was left out because it belongs to something else already."
+
+msgid "plugins.importexport.native.import.warning.fileNotUsed"
+msgstr "The file \"{$name}\" was left out because nothing refers to it, or because it belongs to a review or a discussion."
+
+msgid "plugins.importexport.native.import.warning.unknownGenre"
+msgstr "There is no file type \"{$name}\" here. \"{$instead}\" was taken instead."
+
+msgid "plugins.importexport.native.import.warning.unknownContributorRole"
+msgstr "The role of {$name} is not known here. They are listed as an author."
+
+msgid "plugins.importexport.native.import.warning.dateMissing"
+msgstr "The date of publication is missing. {$date} was taken instead."
+
+msgid "plugins.importexport.native.import.warning.pathInUse"
+msgstr "The address \"{$path}\" was left out because it is in use already."
+
+msgid "plugins.importexport.native.export.warning.reviewedAnonymously"
+msgstr "It was left out because you review it without knowing the authors. Another manager can export it."

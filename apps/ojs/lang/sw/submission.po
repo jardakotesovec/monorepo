@@ -1,0 +1,26 @@
+# John Kungura <jkungura@gmail.com>, 2021.
+msgid ""
+msgstr ""
+"Language: sw\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Weblate\n"
+
+msgid "submission.submit.submissionChecklist"
+msgstr ""
+
+msgid "common.queue.long.submissionsUnassigned"
+msgstr ""
+
+msgid "submission.complete"
+msgstr ""
+
+msgid "submission.copyediting"
+msgstr ""
+
+msgid "submission.event.submissionSubmitted"
+msgstr ""
+
+msgid "submission.submit.contributorRole"
+msgstr ""

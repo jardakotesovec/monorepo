@@ -1,0 +1,19 @@
+msgid ""
+msgstr ""
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Chapitres"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Formats de publication "
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr ""
+"Vous ne pouvez pas générer d'URN car une ou plusieurs parties du modèle URN "
+"requièrent davantage de données. Vous devrez peut-être affecter la "
+"publication à un numéro, définir un ID d'éditeur ou encore saisir des "
+"numéros de page."

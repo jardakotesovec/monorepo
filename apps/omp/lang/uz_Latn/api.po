@@ -1,0 +1,9 @@
+msgid ""
+msgstr ""
+"Language: uz_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "api.publications.403.submissionsDidNotMatch"
+msgstr "Siz so'ragan nashr ushbu taqdimotning bir qismi emas."

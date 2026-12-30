@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Ta vtičnik omogoča, da se prispevkom, formatom publikacij in datotek dodeli enotno ime vira URN v OMP."
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Monografska publikacija"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Poglavja"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Format publikacije"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Datoteke"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Uporabite spodnji vzorec, da generirate URN pripone. Uporabite %p za začetnico založbe, %m za monografsko publikacijo, %f za ID formata publikacije, %s za ID datoteke in %x za \"identifikator po meri\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "za monografsko publikacijo"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.chapters"
+msgstr "za poglavja"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "za format publikacije"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.files"
+msgstr "za datoteke"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Vnesite vzorec URN pripone za monografske publikacije."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Vnesite vzorec URN pripone za formate publikacije."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSubmissionFileSuffixPatternRequired"
+msgstr "Vnesite vzorec URN pripone za datoteke."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%p.%m za monografije<br />%p.%m.c%c za poglavja<br />%p.%m.%f za publikacijske formate<br />%p.%m.%s za datoteke."

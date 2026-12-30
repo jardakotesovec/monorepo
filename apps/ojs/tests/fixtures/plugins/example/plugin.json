@@ -1,0 +1,8 @@
+{
+    "name": "example",
+    "apps": ["ojs"],
+    "title": "Example",
+    "version": "1.0.0",
+    "namespace": "Example\\",
+    "provider": "ExamplePlugin"
+}

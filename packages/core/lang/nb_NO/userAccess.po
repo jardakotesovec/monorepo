@@ -1,0 +1,17 @@
+msgid ""
+msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+
+msgid "userAccess.tableHeader.startDate"
+msgstr "Startdato"
+
+msgid "userAccess.tableHeader.name"
+msgstr "Navn"
+
+msgid "userAccess.copyOfEmail"
+msgstr "Kopier"
+
+msgid "userAccess.isDisabled"
+msgstr "Er slått av"
+
+msgid "userAccess.recommendOnly"
+msgstr "Redaksjonelle beslutninger"

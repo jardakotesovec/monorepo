@@ -128,7 +128,7 @@ function build(form) {
 		component: markRaw(FileManager),
 		componentProps: {
 			namespace: 'REVIEWER_ATTACHMENT_FILES',
-			stage: 'review',
+			stage: reviewAssignment.stage,
 			submission,
 			reviewAssignmentId: reviewAssignment.id,
 		},

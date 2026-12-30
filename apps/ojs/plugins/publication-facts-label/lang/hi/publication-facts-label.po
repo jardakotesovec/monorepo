@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.pfl.label.daysToPublication"
+msgstr "प्रकाशन के लिए दिन"
+
+msgid "plugins.generic.pfl.label.publisher"
+msgstr "प्रकाशक"

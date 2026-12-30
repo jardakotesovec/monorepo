@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: gd\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Monografaichean"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Caibideilean"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Fòrmatan foillseachaidh"

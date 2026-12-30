@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Այս փլագինը հնարավորություն է տալիս Միատեսակ Պաշարների Անունները հատկացնել OJS-ում առկա նյութերին, հոդվածներին և շարվածքներին:"
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Համարներ"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Հոդվածներ"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Շարվածքներ"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Օգտագործեք ստորև մուտքագրված կաղապարը՝ URN վերջածանցներ ստեղծելու համար: Օգտագործեք %j ամսագրի սկզբնատառերի համար, %v հատորի թվի համար, %i թողարկման թվի համար, %Y տարվա համար, %a OJS հոդվածի ID-ի համար, %g OJS շարվածքի ID-ի համար, %p էջի թվի համար և %x «Պատվերով նույնացուցիչ»-ի համար։"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "թողարկումների համար"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "հոդվածների համար"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "շարվածքների համար"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Խնդրում ենք մուտքագրել URN վերջածանցի կաղապարը թողարկումների համար:"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Խնդրում ենք մուտքագրել URN վերջածանցի կաղապարը հոդվածների համար:"
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Խնդրում ենք մուտքագրել URN վերջածանցի կաղապարը շարվածքների համար:"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%j.v%vi%i թողարկումների համար<br />%j.v%vi%i.%a հոդվածների համար<br />%j.v%vi%i.%a.g%g շարվածքների համար."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr "Դուք չեք կարող ստեղծել URN, քանի դեռ այս հրապարակումը չի վերագրվել որևէ թողարկման:"
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Դուք չեք կարող ստեղծել URN, քանի որ URN կաղապարի մեկ կամ մի քանի մասերում բացակայում են տվյալները: Ձեզ կարող է անհրաժեշտ լինել հրատարակությունը վերագրել որևէ թողարկման, սահմանել հրատարակչի ID կամ մուտքագրել էջերի թվերը:"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Մաքրել թողարկման օբյեկտների URN-ները"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Վստա՞հ եք, որ ցանկանում եք ջնջել առկա թողարկման օբյեկտների URN-ները:"

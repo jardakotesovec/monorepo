@@ -1,0 +1,11 @@
+{
+    "name": "pubmed",
+    "apps": ["ojs"],
+    "title": "plugins.importexport.pubmed.displayName",
+    "description": "plugins.importexport.pubmed.description",
+    "version": "2.0.0",
+    "namespace": "PubMed\\",
+    "provider": "PubMedPlugin",
+    "settingsName": "pubmedexportplugin",
+    "enabledByDefault": true
+}

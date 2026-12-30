@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "invitation.role.dateStart"
+msgstr "Дата начала"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "Дата начала"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "Дата окончания"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "Сақтау және жалғастыру"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "Сақтау және жалғастыру"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "Сақтау және жалғастыру"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "Пайдаланушы деректері"
+
+msgid "acceptInvitation.modal.button"
+msgstr "Барлық материалдарды қарау"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "Қайта  оралу"

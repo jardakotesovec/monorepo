@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"Language: es_MX\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "Pagos"
+
+msgid "monograph.coverImage"
+msgstr "Imagen de portada"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "Acceso abierto"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Aprobación de formato"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Esperando aceptación"
+
+msgid "catalog.published"
+msgstr "Publicado"
+
+msgid "common.homePageHeader.altText"
+msgstr "Encabezado de la página inicial"
+
+msgid "navigation.infoForAuthors"
+msgstr "Para autores/as"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Para bibliotecarios/as"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Información para autores/as"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Información para bibliotecarios/as"
+
+msgid "navigation.published"
+msgstr "Publicado"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "Envíe una propuesta"
+
+msgid "user.noRoles.regReviewer"
+msgstr "Registrarse como revisor/a"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr ""
+"Registrarse como revisor/a: En este momento el registro de revisores/as se "
+"encuentra deshabilitado."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Sí, solicitar el rol {$userGroup}."
+
+msgid "user.register.otherContextRoles"
+msgstr "Solicitar los siguientes roles."
+
+msgid "user.register.privacyStatement"
+msgstr "Declaración de privacidad"
+
+msgid "about.privacyStatement"
+msgstr "Declaración de privacidad"
+
+msgid "payment.directSales.openAccess"
+msgstr "Acceso abierto"
+
+msgid "catalog.coverImageTitle"
+msgstr "Imagen de portada"
+
+msgid "search.results.orderBy.article"
+msgstr "Título del artículo"
+
+msgid "search.results.orderBy.author"
+msgstr "Autor/a"
+
+msgid "search.results.orderBy.date"
+msgstr "Fecha de publicación"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Popularidad (histórico)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Popularidad (último mes)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relevancia"
+
+msgid "search.results.orderDir.asc"
+msgstr "Ascendente"
+
+msgid "search.results.orderDir.desc"
+msgstr "Descendente"

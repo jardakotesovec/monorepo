@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "userInvitation.roleTable.role"
+msgstr "Դեր"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "Ավարտի ամսաթիվ"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "Պահպանել և շարունակել"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "Պահպանել և շարունակել"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "Պահպանել և շարունակել"
+
+msgid "acceptInvitation.privacyStatement.btn"
+msgstr "Գաղտնիության քաղաքականությունը"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "Օգտագործողի մանրամասները"
+
+msgid "acceptInvitation.modal.button"
+msgstr "Դիտել բոլոր հայտերը"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "Գնալ հետ"
+
+msgid "acceptInvitation.privacyConsent"
+msgstr "Գաղտնիության համաձայնություն"

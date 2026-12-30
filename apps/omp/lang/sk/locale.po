@@ -1,0 +1,216 @@
+msgid ""
+msgstr ""
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "Platby"
+
+msgid "monograph.publicationFormat"
+msgstr "Formát"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "URL pre vzdialene hosťovaný obsah"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Schválenie formátu"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Schválené"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Čaká sa na schválenie"
+
+msgid "series.path"
+msgstr "Cesta"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "Online ISSN"
+
+msgid "catalog.manage.series.printIssn"
+msgstr "Tlačové ISSN"
+
+msgid "catalog.published"
+msgstr "Publikované"
+
+msgid "common.homePageHeader.altText"
+msgstr "Hlavička domácej stránky"
+
+msgid "navigation.infoForAuthors"
+msgstr "Pre autorov"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Pre knihovníkov"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Informácie pre autorov"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Informácie pre knihovníkov"
+
+msgid "navigation.published"
+msgstr "Publikované"
+
+msgid "user.noRoles.regReviewer"
+msgstr "Registrovať sa ako recenzent"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr ""
+"Registrovať sa ako recenzent: Registrácia recenzentov je aktuálne zakázaná."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Áno, požadovať rolu {$userGroup}."
+
+msgid "user.register.otherContextRoles"
+msgstr "Požadovať následujúce role."
+
+msgid "user.register.privacyStatement"
+msgstr "Vyhlásenie o súkromí"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Heslo, ktoré ste vložili, nie je dostatočne dlhé."
+
+msgid "user.register.reviewerInterests"
+msgstr ""
+"Napíšte vaše oblasti záujmu pre recenzie (predmety záujmu a výskumné metódy):"
+
+msgid "about.editorialPolicies"
+msgstr "Edičné pravidlá"
+
+msgid "about.focusAndScope"
+msgstr "Zameranie a záber"
+
+msgid "about.submissions"
+msgstr "Príspevky"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Ísť na prihlásenie"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Registrovať"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "K podaniu príspevku je treba {$login} alebo {$register}."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} alebo {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Zaslať nový príspevok"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "zobraziť vaše rozpracované príspevky"
+
+msgid "about.authorGuidelines"
+msgstr "Pokyny pre autorov"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Kontrolný zoznam pre prípravu príspevku"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Ako súčasť procesu odosielania príspevku je požadované, aby autori "
+"zaškrtnutím potvrdili, že ich príspevok je v súlade so všetkými "
+"nasledujúcimi položkami. Príspevky, ktoré nebudú v súlade s týmito "
+"pravidlami, môžu byť autorom vrátené."
+
+msgid "about.copyrightNotice"
+msgstr "Oznámenie o copyrightu"
+
+msgid "about.privacyStatement"
+msgstr "Vyhlásenie o súkromí"
+
+msgid "about.reviewPolicy"
+msgstr "Recenzné riadenie"
+
+msgid "about.publicationFrequency"
+msgstr "Frekvencia publikovania"
+
+msgid "about.openAccessPolicy"
+msgstr "Pravidlá otvoreného prístupu"
+
+msgid "help.searchReturnResults"
+msgstr "Späť k výsledkom vyhľadávania"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"Termín splnenia recenzného kola {$round} príspevku {$submissionId} "
+"recenzenta {$reviewerName} bol nastavený na {$reviewDueDate}."
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"{$reviewerName} odmietol recenzné kolo {$round} pre príspevok "
+"{$submissionId}."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"{$reviewerName} prijal recenzné kolo {$round} pre príspevok {$submissionId}."
+
+msgid "log.editor.archived"
+msgstr "Príspevok {$submissionId} bol archivovaný."
+
+msgid "log.editor.restored"
+msgstr "Príspevok {$submissionId} bol obnovený do fronty."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} bol pridelený ako editor príspevku {$submissionId}."
+
+msgid "log.proofread.assign"
+msgstr ""
+"{$assignerName} pridelil {$proofreaderName} pre spracovanie korektúr "
+"príspevku {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} odoslal {$submissionId} do plánovania."
+
+msgid "notification.type.editing"
+msgstr "Editácia udalostí"
+
+msgid "notification.type.reviewing"
+msgstr "Udalosti recenzného procesu"
+
+msgid "notification.type.site"
+msgstr "Udalosti stránok"
+
+msgid "notification.type.submissions"
+msgstr "Udalosti príspevku"
+
+msgid "notification.type.public"
+msgstr "Verejné oznámenie"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Očakáva sa schválenie."
+
+msgid "payment.directSales.approved"
+msgstr "Schválené"
+
+msgid "submission.pdf.download"
+msgstr "Stihnúť tento PDF súbor"
+
+msgid "search.results.orderBy.article"
+msgstr "Názov článku"
+
+msgid "search.results.orderBy.author"
+msgstr "Autor"
+
+msgid "search.results.orderBy.date"
+msgstr "Dátum zverejnenia"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Popularita (za celý čas)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Popularita (za mesiac)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relevantnosť"
+
+msgid "search.results.orderDir.asc"
+msgstr "Vzostupne"
+
+msgid "search.results.orderDir.desc"
+msgstr "Zostupne"

@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.subscription.displayName"
+msgstr "Abonēšanas bloks"
+
+msgid "plugins.block.subscription.blockTitle"
+msgstr "Abonēšana"
+
+msgid "plugins.block.subscription.providedBy"
+msgstr "Piekļuvi nodrošina: {$institutionName}"
+
+msgid "plugins.block.subscription.comingFromIP"
+msgstr "Piekļūts no: {$ip}"
+
+msgid "plugins.block.subscription.loginToVerifySubscription"
+msgstr "Pieteikties, lai piekļūtu resursiem, kas paredzēti tikai abonentiem."
+
+msgid "plugins.block.subscription.subscriptionRequired"
+msgstr "Lai piekļūtu dažiem resursiem, ir nepieciešams abonements."
+
+msgid "plugins.block.subscription.subscriptionRequired.learnMore"
+msgstr "Uzzināt vairāk"

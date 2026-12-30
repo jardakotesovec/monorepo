@@ -1,0 +1,109 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Abstract"
+
+msgid "article.authors"
+msgstr "Autor/innen"
+
+msgid "article.metadata"
+msgstr "Metadaten"
+
+msgid "article.subject"
+msgstr "Schlagwörter"
+
+msgid "common.payment"
+msgstr "Zahlung"
+
+msgid "editor.article.coverImage"
+msgstr "Titelbild"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Formulare"
+
+msgid "manager.language.submissions"
+msgstr "Einreichungen"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Benutzer/innen müssen registriert und angemeldet sein, um Open-Access-"
+"Inhalte aufrufen zu können."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inaktiv)"
+
+msgid "publication.journalIdentity"
+msgstr "Verlagsidentität"
+
+msgid "publication.publicationDate"
+msgstr "Publikationsdatum"
+
+msgid "publication.publicationSettings"
+msgstr "Katalog"
+
+msgid "reviewer.article.recommendation"
+msgstr "Empfehlung"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Begutachtungsschritte"
+
+msgid "search.allJournals"
+msgstr "Alle Verlage"
+
+msgid "search.authorDetails"
+msgstr "Nähere Angaben zu den Autor/innen"
+
+msgid "search.results.orderBy"
+msgstr "Ergebnisse sortieren nach"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Für Autor/in und Redakteur/in"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Nur für Redakteur/in"
+
+msgid "submission.copyediting"
+msgstr "Lektorat"
+
+msgid "submission.logType.review"
+msgstr "Gutachten"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Einreichungs-Checkliste"
+
+msgid "submissions.published"
+msgstr "Veröffentlicht"
+
+msgid "user.profile.profileImage"
+msgstr "Profilbild"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Sie müssen der Datenschutzerklärung dieser Website zustimmen."
+
+msgid "editor.issues.pages"
+msgstr "Seiten"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Dieser Link wird nur angezeigt, wenn Sie die Kontaktinformationen unter Einstellungen > Kontakt ausgefüllt haben."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Die Peer-Review-Formulare, die hier erzeugt werden, werden Gutachter/innen "
+"zum Vervollständigen gezeigt (statt der Voreinstellung, die zwei leere "
+"Textfelder vorsieht, das erste \"für Autor/in und Redakteur/in\", das zweite "
+"\"für Redakteur/in\"). Peer-Review-Formulare können spezifischen "
+"Zeitschriftenrubriken zugewiesen werden, und Redakteur/innen können wählen, "
+"welches Formular benutzt werden soll, wenn sie einen Text zur Begutachtung "
+"zuweisen. In jedem Fall haben Redakteur/innen die Möglichkeit, bei der "
+"Korrespondenz mit Autor/innen die Gutachten anzufügen."

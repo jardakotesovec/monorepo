@@ -1,0 +1,1124 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-28T15:10:06-08:00\n"
+"PO-Revision-Date: 2019-11-28T15:10:06-08:00\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "Πληρωμές"
+
+msgid "monograph.audience"
+msgstr "Κοινό"
+
+msgid "monograph.coverImage"
+msgstr "Εικόνα Εξωφύλλου"
+
+msgid "monograph.audience.rangeQualifier"
+msgstr "Προσδιορισμός Εύρος Κοινού"
+
+msgid "monograph.audience.rangeFrom"
+msgstr "Εύρος Κοινού (από)"
+
+msgid "monograph.audience.rangeTo"
+msgstr "Εύρος Κοινού (σε)"
+
+msgid "monograph.audience.rangeExact"
+msgstr "Εύρος Κοινού (ακριβής)"
+
+msgid "monograph.languages"
+msgstr "Γλώσσες (Αγγλικά, Γαλλικά, Ισπανικά)"
+
+msgid "monograph.publicationFormats"
+msgstr "Μορφές Δημοσίευσης"
+
+msgid "monograph.carousel.publicationFormats"
+msgstr "Μορφότυπα:"
+
+msgid "monograph.type"
+msgstr "Τύπος Υποβολής"
+
+msgid "submission.pageProofs"
+msgstr "Σελίδα Τυπογραφικών Δοκιμίων"
+
+msgid "monograph.proofReadingDescription"
+msgstr ""
+"Ο επιμελητής σελιδοποίησης ανεβάζει τα αρχεία για το στάδιο-παραγωγής που "
+"έχουν ετοιμαστεί για δημοσίευση εδώ. Επιλέξτε <em>+Ανάθεση</em> για να "
+"ορίσετε συγγραφείς και άλλους να διορθώσουν και να ελέγξουν τα τυπογραφικά "
+"δοκίμια ώστε τα διορθωμένα αρχεία να μεταφορτωθούν για έγκριση πριν τη "
+"δημοσίευση."
+
+msgid "monograph.task.addNote"
+msgstr "Προσθήκη Ανάθεσης"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "Ανοικτή Πρόσβαση"
+
+msgid "monograph.publicationFormat.imprint"
+msgstr "Αποτύπωμα (Λογότυπο)/ imprint"
+
+msgid "monograph.publicationFormat.pageCounts"
+msgstr "Αριθμός Σελίδων"
+
+msgid "monograph.publicationFormat.frontMatterCount"
+msgstr "Πρώτες Σελίδες"
+
+msgid "monograph.publicationFormat.backMatterCount"
+msgstr "Πίσω Σελίδες"
+
+msgid "monograph.publicationFormat.discountAmount"
+msgstr "Ποσοστό Έκπτωσης, κατα περίπτωση"
+
+msgid "monograph.publicationFormat.digitalInformation"
+msgstr "Ψηφιακές Πληροφορίες"
+
+msgid "monograph.publicationFormat.taxRate"
+msgstr "Φορολογικός Συντελεστής"
+
+msgid "monograph.publicationFormat.taxType"
+msgstr "Τύπος Φορολογίας"
+
+msgid "monograph.publicationFormat.isApproved"
+msgstr ""
+"Συμπεριλάβετε τα μεταδεδομένα του μορφότυπου της έκδοσης στην καταχώρηση του "
+"βιβλίου στον κατάλογο."
+
+msgid "monograph.publicationFormat.noMarketsAssigned"
+msgstr "Λείπουν αγορές και τιμές"
+
+msgid "monograph.publicationFormat.noCodesAssigned"
+msgstr "Λείπει ο κωδικός ταυτοπίοιησης (identification code)."
+
+msgid "monograph.publicationFormat.missingONIXFields"
+msgstr "Λείπουν ορισμένα πεδία μεταδεδομένων."
+
+msgid "monograph.publicationFormat.formatDoesNotExist"
+msgstr ""
+"<p>Ο τύπος αρχείου της έκδοσης που έχετε επιλέξει δεν υπάρχει πλέον για αυτή "
+"τη μονογραφία.</p>"
+
+msgid "monograph.publicationFormat.openTab"
+msgstr "Ετικέτα Μορφότυπου ανοικτής δημοσίευσης."
+
+msgid "monograph.publicationFormat.productComposition"
+msgstr "Σύνθεση Προϊόντος"
+
+msgid "monograph.publicationFormat.productFormDetailCode"
+msgstr "Λεπτομέρειες Προϊόντος (δεν απαιτείται)"
+
+msgid "monograph.publicationFormat.productIdentifierType"
+msgstr "Κωδικός Προϊόντος"
+
+msgid "monograph.publicationFormat.productAvailability"
+msgstr "Διαθεσιμότητα Προϊόντος"
+
+msgid "monograph.publicationFormat.returnInformation"
+msgstr "Δείκτης Επιστρεφόμενων"
+
+msgid "monograph.publicationFormat.productDimensions"
+msgstr "Φυσικές Διαστάσεις"
+
+msgid "monograph.publicationFormat.productHeight"
+msgstr "Ύψος"
+
+msgid "monograph.publicationFormat.productWidth"
+msgstr "Πλάτος"
+
+msgid "monograph.publicationFormat.productThickness"
+msgstr "Πάχος"
+
+msgid "monograph.publicationFormat.productWeight"
+msgstr "Βάρος"
+
+msgid "monograph.publicationFormat.countryOfManufacture"
+msgstr "Χώρα Κατασκευής"
+
+msgid "monograph.publicationFormat.productFileSize"
+msgstr "Μέγεθος Αρχείου σε Mbytes"
+
+msgid "monograph.publicationFormat.technicalProtection"
+msgstr "Digital Technical Protection"
+
+msgid "monograph.publicationFormat.price"
+msgstr "Τιμή"
+
+msgid "monograph.publicationFormat.priceType"
+msgstr "Τύπος Τιμής"
+
+msgid "grid.catalogEntry.publicationFormatType"
+msgstr "Μορφότυπο Δημοσίευσης"
+
+msgid "grid.catalogEntry.nameRequired"
+msgstr "Απαιτείται όνομα"
+
+msgid "grid.catalogEntry.validPriceRequired"
+msgstr "Σας παρακαλούμε εισάγεται μια έγκυρη τιμή."
+
+msgid "grid.catalogEntry.publicationFormatDetails"
+msgstr "Λεπτομέρειες Μορφότυπου"
+
+msgid "grid.catalogEntry.physicalFormat"
+msgstr "Physical format"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "Σύνδεσμος περιεχομένου που φιλοξενείται σε εξωτερικό ιστότοπο"
+
+msgid "grid.catalogEntry.monographRequired"
+msgstr "Απαιτείται ένα id της μονογραφίας."
+
+msgid "grid.catalogEntry.publicationFormatRequired"
+msgstr "Ένα μορφότυπο της έκδοσης πρέπει να επιλεγεί."
+
+msgid "grid.catalogEntry.isAvailable"
+msgstr "Διαθέσιμο"
+
+msgid "grid.catalogEntry.proof"
+msgstr "Τυπογραφικό Δοκίμιο"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Έγκριση μορφοποίησης"
+
+msgid "grid.catalogEntry.availableRepresentation.title"
+msgstr "Έγκριση Μορφότυπου"
+
+msgid "grid.catalogEntry.availableRepresentation.message"
+msgstr ""
+"<p>Αυτό το μορφότυπο θα γίνει τώρα <em>διαθέσιμο</em> στους αναγνώστες, μέσω "
+"αρχείων διαθέσιμων για λήψη που θα εμφανίζονται με την καταχώρηση του "
+"βιβλίου στον κατάλογο και/ή μέσω περαιτέρω ενεργειών από τις εκδόσεις για τη "
+"διανομή του βιβλίου.</p>"
+
+msgid "grid.catalogEntry.availableRepresentation.removeMessage"
+msgstr ""
+"<p>Αυτό το μορφότυπο <em>δεν διατίθεται πλεόν</em> στους αναγνώστες, μέσω "
+"αρχείων διαθέσιμων για λήψη που προηγούμένως εμφανίζονταν με την καταχώρηση "
+"του βιβλίου στον κατάλογο και/ή μέσω περαιτέρω ενεργειών από τις εκδόσεις "
+"για τη διανομή του βιβλίου.</p>"
+
+msgid "grid.catalogEntry.availableRepresentation.catalogNotApprovedWarning"
+msgstr "Η καταχώρηση στον κατάλογο δεν έγινε αποδεκτή"
+
+msgid "grid.catalogEntry.availableRepresentation.notApprovedWarning"
+msgstr "Το μορφότυπο δεν είναι καταχωρημένο στον κατάλογο"
+
+msgid "grid.catalogEntry.availableRepresentation.proofNotApproved"
+msgstr "Το τυπογραφικό δοκίμιο δεν έγινε αποδεκτό"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Εγκρίθηκε"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Σε αναμονή έγκρισης"
+
+msgid "grid.catalogEntry.fileSizeRequired"
+msgstr "Απαιτείται μέγεθος αρχείου για τα ψηφιακά μορφότυπα."
+
+msgid "grid.catalogEntry.productAvailabilityRequired"
+msgstr "Απαιτείται κωδικός διαθεσιμότητας για το προϊόν."
+
+msgid "grid.catalogEntry.productCompositionRequired"
+msgstr "Απαιτείται να επιλέξετε έναν κωδικό σύνθεσης του προϊόντος."
+
+msgid "grid.catalogEntry.identificationCodeValue"
+msgstr "Κωδικοποιημένες Τιμές (Code Value)"
+
+msgid "grid.catalogEntry.identificationCodeType"
+msgstr "Τύπος Κωδικού ONIX"
+
+msgid "grid.catalogEntry.codeRequired"
+msgstr "Απαιτείται ένας κωδικός."
+
+msgid "grid.catalogEntry.valueRequired"
+msgstr "Απαιτείται μία τιμή."
+
+msgid "grid.catalogEntry.salesRights"
+msgstr "Δικαιώματα Πώλησης"
+
+msgid "grid.catalogEntry.salesRightsValue"
+msgstr "Κωδικοποιημένες Τιμές (Code Value)"
+
+msgid "grid.catalogEntry.salesRightsType"
+msgstr "Τύπος Δικαιωμάτων Πώλησης"
+
+msgid "grid.catalogEntry.salesRightsROW"
+msgstr "Υπόλοιπος κόσμος?"
+
+msgid "grid.catalogEntry.salesRightsROW.tip"
+msgstr ""
+"Επιλέξτε αυτό το κουτάκι για να καταχωρήσετε τα Δικαιώματα Πώλησης σε όλα τα "
+"μορφότυπα σας. Δεν χρειάζεται να επιλεγούν Χώρες και Περιοχές σε αυτή την "
+"περίπτωση."
+
+msgid "grid.catalogEntry.oneROWPerFormat"
+msgstr ""
+"Υπάρχει ήδη ένας τύπος πωλήσεων για τον υπόλοιπο κόσμο καθορισμένος για το "
+"μορφότυπο της έκδοσης."
+
+msgid "grid.catalogEntry.countries"
+msgstr "Χώρες"
+
+msgid "grid.catalogEntry.regions"
+msgstr "Περιοχές"
+
+msgid "grid.catalogEntry.included"
+msgstr "Συμπεριλαμβάνεται"
+
+msgid "grid.catalogEntry.excluded"
+msgstr "Εξαιρούνται"
+
+msgid "grid.catalogEntry.markets"
+msgstr "Περιοχές Αγοράς"
+
+msgid "grid.catalogEntry.marketTerritory"
+msgstr "Περιοχές"
+
+msgid "grid.catalogEntry.publicationDates"
+msgstr "Ημερομηνίες Έκδοσης"
+
+msgid "grid.catalogEntry.roleRequired"
+msgstr "Απαιτείται ένας ρόλος αντιπροσώπου."
+
+msgid "grid.catalogEntry.dateFormatRequired"
+msgstr "Απαιτείται Μορφή Ημερομηνίας."
+
+msgid "grid.catalogEntry.dateValue"
+msgstr "Ημερομηνία"
+
+msgid "grid.catalogEntry.dateRole"
+msgstr "Ρόλος"
+
+msgid "grid.catalogEntry.dateFormat"
+msgstr "Μορφή Ημερομηνίας"
+
+msgid "grid.catalogEntry.dateRequired"
+msgstr ""
+"Απαιτείται ημερομηνία και η τιμή της πρέπει να ταιριάζει με το επιλεγμένο "
+"μορφότυπο."
+
+msgid "grid.catalogEntry.representatives"
+msgstr "Αντιπρόσωποι"
+
+msgid "grid.catalogEntry.representativeType"
+msgstr "Τύπος αντιπροσώπου (Representative Type)"
+
+msgid "grid.catalogEntry.agentsCategory"
+msgstr "Πράκτορες (Agents)"
+
+msgid "grid.catalogEntry.suppliersCategory"
+msgstr "Προμηθευτές"
+
+msgid "grid.catalogEntry.agent"
+msgstr "Πράκτορας"
+
+msgid "grid.catalogEntry.agentTip"
+msgstr ""
+"Μπορείτε να αναθέσετε σε έναν πράκτορα να σας αντιπροσωπεύσει σε αυτή την "
+"περιοχή. Δεν απαιτείται."
+
+msgid "grid.catalogEntry.supplier"
+msgstr "Προμηθευτής"
+
+msgid "grid.catalogEntry.representativeRoleChoice"
+msgstr "Επιλέξτε έναν ρόλο:"
+
+msgid "grid.catalogEntry.representativeRole"
+msgstr "Ρόλος"
+
+msgid "grid.catalogEntry.representativeName"
+msgstr "Όνομα"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "Τηλέφωνο"
+
+msgid "grid.catalogEntry.representativeEmail"
+msgstr "Email"
+
+msgid "grid.catalogEntry.representativeWebsite"
+msgstr "Ιστότοπος"
+
+msgid "grid.catalogEntry.representativeIdValue"
+msgstr "Αναγνωριστικό Αντιπροσώπου"
+
+msgid "grid.catalogEntry.representativeIdType"
+msgstr "Τύπος αναγνωριστικού Αντιπροσώπου (συστήνεται GLN)"
+
+msgid "grid.catalogEntry.representativesDescription"
+msgstr ""
+"Μπορείτε να αφήσετε την επόμενη ενότητα κενή εάν εσείς παρέχετε τις "
+"υπηρεσίες στους πελάτες σας."
+
+msgid "grid.action.addRepresentative"
+msgstr "Προσθήκη Αντοπροσώπου"
+
+msgid "grid.action.editRepresentative"
+msgstr "Επεξεργασία του Αντιπροσώπου"
+
+msgid "grid.action.deleteRepresentative"
+msgstr "Διαγραφή του Αντιπροσώπου"
+
+msgid "manager.series.open"
+msgstr "Ανοικτές Υποβολές"
+
+msgid "manager.series.indexed"
+msgstr "Έχει ευρετηριαστεί"
+
+msgid "grid.action.catalogEntry"
+msgstr "Προβολή φόρμας καταχώρησης στον κατάλογο"
+
+msgid "grid.action.formatInCatalogEntry"
+msgstr "Μορφότυπο που εμφανίζεται στην κατχώρηση στον κατάλογο"
+
+msgid "grid.action.editFormat"
+msgstr "Επεξεργασία αυτού του μορφότυπου"
+
+msgid "grid.action.deleteFormat"
+msgstr "Διαγραφή αυτού του μορφότυπου"
+
+msgid "grid.action.addFormat"
+msgstr "Προσθήκη μορφότυπου δημοσίευσης"
+
+msgid "grid.action.approveProof"
+msgstr ""
+"Έγκριση του τυπογραφικού δοκιμίου για ευρετηρίαση και ένταξη του στον "
+"κατάλογο."
+
+msgid "grid.action.pageProofApproved"
+msgstr ""
+"Το αρχείο με τις σελίδες τυπογραφικού δοκιμίου είναι έτοιμο για δημοσίευση"
+
+msgid "grid.action.newCatalogEntry"
+msgstr "Νέα Καταχώριση στον Κατάλογο"
+
+msgid "grid.action.publicCatalog"
+msgstr "Προβολή αυτού του στοιχείου στον κατάλογο"
+
+msgid "grid.action.feature"
+msgstr "Εναλλαγή εμφάνισης στα προτεινόμενα βιβλία"
+
+msgid "grid.action.featureMonograph"
+msgstr "Εμφάνιση στο καρουσέλ του καταλόγου"
+
+msgid "grid.action.releaseMonograph"
+msgstr "Επισήμανση της υποβολής στις \"νέες κυκλοφορίες\""
+
+msgid "grid.action.manageCategories"
+msgstr "Ρυθμίσεις κατηγοριών για αυτές τις εκδόσεις"
+
+msgid "grid.action.manageSeries"
+msgstr "Ρυθμίσεις σειρών για αυτές τις εκδόσεις"
+
+msgid "grid.action.addCode"
+msgstr "Προσθήκη Κωδικού"
+
+msgid "grid.action.editCode"
+msgstr "Επεξεργασία Κωδικού"
+
+msgid "grid.action.deleteCode"
+msgstr "Διαγραφή Κωδικού"
+
+msgid "grid.action.addRights"
+msgstr "Προσθήκη Δικαιωμάτων Πώλησης"
+
+msgid "grid.action.editRights"
+msgstr "Επεξεργασία των Διακαιωμάτων"
+
+msgid "grid.action.deleteRights"
+msgstr "Διαγραφή των Δικαιωμάτων"
+
+msgid "grid.action.addMarket"
+msgstr "Προσθήκη Αγοράς (Market)"
+
+msgid "grid.action.editMarket"
+msgstr "Επεξεργασία Αγοράς"
+
+msgid "grid.action.deleteMarket"
+msgstr "Διαγραφή Αγοράς"
+
+msgid "grid.action.addDate"
+msgstr "Προσθήκη ημερομηνίας δημοσίευσης"
+
+msgid "grid.action.editDate"
+msgstr "Επεξεργασία ημερομηνίας"
+
+msgid "grid.action.deleteDate"
+msgstr "Διαγραφή της ημερομηνία"
+
+msgid "grid.action.publicationFormatTab"
+msgstr "Προβολή ετικέτας του μορφότυπου δημοσίευσης"
+
+msgid "grid.action.moreAnnouncements"
+msgstr "Πήγαινε στη σελίδα ανακοινώσεων των εκδόσεων"
+
+msgid "grid.action.submissionEmail"
+msgstr "Επιλέξτε για να διαβάσετε αυτό το email"
+
+msgid "grid.action.approveProofs"
+msgstr "Προβολή πλέγματος (grid) τυπογραφικών δοκιμίων"
+
+msgid "grid.action.proofApproved"
+msgstr "Έχει γίνει το τυπογραφικό δοκίμιο αυτού του μορφότυπου."
+
+msgid "grid.action.availableRepresentation"
+msgstr "Αποδοχή/απόριψη αυτού του μορφότυπου"
+
+msgid "grid.action.formatAvailable"
+msgstr "Το μορφότυπο είναι διαθέσιμο και έχει δημοσιευθεί"
+
+msgid "grid.reviewAttachments.add"
+msgstr "Προσθήκη Συνημμένου για Αξιολόγηση"
+
+msgid "grid.reviewAttachments.availableFiles"
+msgstr "Διαθέσιμα Αρχεία"
+
+msgid "series.series"
+msgstr "Σειρές"
+
+msgid "series.featured.description"
+msgstr "Αυτή η σειρά θα εμφανιστεί στο κύριο μενού πλοήγησής"
+
+msgid "series.path"
+msgstr "Διαδρομή"
+
+msgid "catalog.manage"
+msgstr "Διαχείριση Καταλόγου"
+
+msgid "catalog.manage.newReleases"
+msgstr "Νέες Κυκλοφορίες"
+
+msgid "catalog.manage.category"
+msgstr "Κατηγορία"
+
+msgid "catalog.manage.series"
+msgstr "Σειρές"
+
+msgid "catalog.selectSeries"
+msgstr "Επιλέξτε Σειρά"
+
+msgid "catalog.selectCategory"
+msgstr "Επιλέξτε Κατηγορία"
+
+msgid "catalog.manage.homepageDescription"
+msgstr ""
+"Οι εικόνες με τα εξώφυλλα των επιλεγμένων βιβλίων εμφανίζεται στο πάνω μέρος "
+"της αρχικής σελίδας με τη δυνατότητα περιστροφής των εικόνων (carousel).   "
+"Επιλέξτε 'Εμφάνιση', έπειτα επιλέξτε το αστέρι για τη προσθήκη του βιβλίου "
+"στο carousel, το εικονίδιο με το θαυμαστικό για την εμφάνιση του στις νέες "
+"κυκλοφορίες. Σύρετε και αφήστε την εικόνα για να αλλάξετε τη σειρά."
+
+msgid "catalog.manage.categoryDescription"
+msgstr ""
+"Επιλέξτε 'Εμφάνιση', έπειτα το αστέρι για την επιλογή εμφάνισης του βιβλίου "
+"σε αυτή την κατηγορία. Σύρετε και αφήστε την εικόνα για να αλλάξετε τη σειρά."
+
+msgid "catalog.manage.seriesDescription"
+msgstr ""
+"Επιλέξτε 'Εμφάνιση', έπειτα το αστέρι για την επιλογή εμφάνισης του βιβλίου "
+"σε αυτή τη Σειρά, σύρετε και αφήστε την εικόνα για να αλλάξετε τη σειρά "
+"εμφάνισης. Οι Σειρές αναγνωρίζονται από τον/ους επιμελητή/ες και έναν τίτλο "
+"σειράς, μέσα σε μια κατηγορία ή ανεξάρτητα."
+
+msgid "catalog.manage.placeIntoCarousel"
+msgstr "Carousel"
+
+msgid "catalog.manage.newRelease"
+msgstr "Νέες Κυκλοφορίες"
+
+msgid "catalog.manage.manageSeries"
+msgstr "Διαχείριση Σειρών"
+
+msgid "catalog.manage.manageCategories"
+msgstr "Διαχείριση Κατηγοριών"
+
+msgid "catalog.manage.noMonographs"
+msgstr "Δεν υπάρχουν ανατιθέμενες μονογραφίες."
+
+msgid "catalog.feature"
+msgstr "Εμφάνιση"
+
+msgid "catalog.featuredBooks"
+msgstr "Προτεινόμενα βιβλία"
+
+msgid "catalog.newReleases"
+msgstr "Νέες Κυκλοφορίες"
+
+msgid "catalog.dateAdded"
+msgstr "Προστέθηκε"
+
+msgid "catalog.publicationInfo"
+msgstr "Πληροφορίες Έκδοσης"
+
+msgid "catalog.categories"
+msgstr "Κατηγορίες"
+
+msgid "catalog.parentCategory"
+msgstr "Γονική Κατηγορία"
+
+msgid "common.publication"
+msgstr "Μονογραφία"
+
+msgid "common.prefix"
+msgstr "Πρόθημα"
+
+msgid "common.preview"
+msgstr "Προεπισκόπηση"
+
+msgid "common.feature"
+msgstr "Προβολή"
+
+msgid "common.searchCatalog"
+msgstr "Αναζήτηση στον κατάλογο"
+
+msgid "common.moreInfo"
+msgstr "Περισσότερες Πληροφορίες"
+
+msgid "common.listbuilder.completeForm"
+msgstr "Παρακαλούμε συμπληρώστε όλα τα πεδία της φόρμας."
+
+msgid "common.listbuilder.selectValidOption"
+msgstr "Παρακαλούμε κάνετε μια έγκυρη επιλογή από τη λίστα."
+
+msgid "common.listbuilder.itemExists"
+msgstr "Δεν μπορείτε να προσθέσετε το ίδιο στοιχείο δύο φορές."
+
+msgid "common.software"
+msgstr "Open Monograph Press"
+
+msgid "common.omp"
+msgstr "OMP"
+
+msgid "common.homePageHeader.altText"
+msgstr "Κεφαλίδα Ιστοσελίδας"
+
+msgid "navigation.catalog"
+msgstr "Κατάλογος"
+
+msgid "navigation.competingInterestPolicy"
+msgstr "Πολιτική Συγκουόμενων Συμφερόντων"
+
+msgid "navigation.catalog.manage"
+msgstr "Διαχείριση"
+
+msgid "navigation.catalog.administration.short"
+msgstr "Διαχείριση"
+
+msgid "navigation.catalog.administration"
+msgstr "Διαχείριση Καταλόγου"
+
+msgid "navigation.catalog.administration.categories"
+msgstr "Κατηγορίες"
+
+msgid "navigation.catalog.administration.series"
+msgstr "Σειρές"
+
+msgid "navigation.infoForAuthors"
+msgstr "Για Συγγραφείς"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Για Βιβλιοθηκονόμους"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Πληροφορίες για Συγγραφείς"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Πληροφορίες για Βιβλιοθηκονόμους"
+
+msgid "navigation.newReleases"
+msgstr "Νέες Κυκλοφορίες"
+
+msgid "navigation.published"
+msgstr "Δημοσιευμένα"
+
+msgid "navigation.wizard"
+msgstr "Οδηγός"
+
+msgid "navigation.linksAndMedia"
+msgstr "Σύνδεσμοι και Κοινωνικά Μέσα"
+
+msgid "navigation.navigationMenus.newRelease"
+msgstr "Νέες Κυκλοφορίες"
+
+msgid "context.contexts"
+msgstr "Εκδόσεις"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "Υποβολή μιας πρότασης"
+
+msgid "user.noRoles.submitMonographRegClosed"
+msgstr ""
+"Υποβολή μιας Μονογραφίας: η εγγραφή Συγγραφέα είναο προς το παρόν "
+"απενεργοποιημένη."
+
+msgid "user.noRoles.regReviewer"
+msgstr "Εγγραφείτε ως Αξιολογητής"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr ""
+"Εγγραφείτε ως Αξιολογητής: Η εγγραφή αξιολογητών είναι προς το παρόν "
+"απενεργοποιημένη"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Ναι, ζητήστε τον ρόλο {$userGroup}."
+
+msgid "user.register.otherContextRoles"
+msgstr "Ζητήστε τους ακόλουθους ρόλους."
+
+msgid "user.role.manager"
+msgstr "Διαχειριστής Εκδόσεων"
+
+msgid "user.role.pressEditor"
+msgstr "Επιμελητής Εκδόσεων"
+
+msgid "user.role.subEditor"
+msgstr "Επιμελητής Σειράς"
+
+msgid "user.role.proofreader"
+msgstr "Επιμελητής Τυπογραφικών Δοκιμίων"
+
+msgid "user.role.productionEditor"
+msgstr "Επιμελητής Παραγωγής"
+
+msgid "user.role.managers"
+msgstr "Διαχειριστές Εκδόσεων"
+
+msgid "user.role.subEditors"
+msgstr "Επιμελητές Σειράς"
+
+msgid "user.role.proofreaders"
+msgstr "Επιμελητές Τυπογραφικών Δοκιμίων"
+
+msgid "user.role.productionEditors"
+msgstr "Επιμελητές Παραγωγής"
+
+msgid "user.register.selectContext"
+msgstr "Επιλέξτε μια έκδοση για να εγγραφείτε"
+
+msgid "user.register.noContexts"
+msgstr ""
+"Δεν υπάρχουν εκδόσεις στις οποίες μπορείτε να εγγραφείτε στον ιστότοπο αυτό."
+
+msgid "user.register.privacyStatement"
+msgstr "Πολιτική Προστασίας Προσωπικών Δεδομένων"
+
+msgid "user.register.registrationDisabled"
+msgstr "Οι εκδόσεις αυτές προς το παρόν δεν αποδέχεται εγγραφές χρηστών."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr ""
+"Ο κωδικός πρόσβασης που εισάγατε περιέχει λιγότερους χαρακτήρες από τον "
+"ελάχιστο επιτρεπτό αριθμό χαρακτήρων."
+
+msgid "user.register.readerDescription"
+msgstr ""
+"Θα  ενημερώνεστε με μήνυμα ηλεκτρονικού ταχυδρομείου όταν μια μονογραφία "
+"δημοσιεύεται."
+
+msgid "user.register.authorDescription"
+msgstr "Δυνατότητα υποβολής εργασιών στις εκδόσεις."
+
+msgid "user.register.reviewerDescriptionNoInterests"
+msgstr "Επιθυμία για συμμετοχή στην αξιολόγηση υποβολών στις Εκδόσεις"
+
+msgid "user.register.reviewerDescription"
+msgstr "Επιθυμία για συμμετοχή στην αξιολόγηση υποβολών στις Εκδόσεις."
+
+msgid "user.register.reviewerInterests"
+msgstr ""
+"Προσδιορίστε τα ενδιαφέροντα αξιολόγησης (θεματικές περιοχές και ερευνητικές "
+"μέθοδοι)"
+
+msgid "user.register.form.userGroupRequired"
+msgstr "Πρέπει να επιλέξετε τουλάχιστον ένα ρόλο"
+
+msgid "site.journalView"
+msgstr "Προβολή ιστοσελίδας εκδόσεων"
+
+msgid "about.pressContact"
+msgstr "Επικοινωνία"
+
+msgid "about.editorialPolicies"
+msgstr "Πολιτικές έκδοσης"
+
+msgid "about.focusAndScope"
+msgstr "Επίκεντρο και Σκοπός"
+
+msgid "about.seriesPolicies"
+msgstr "Πολιτικές σειρών και κατηγοριών"
+
+msgid "about.submissions"
+msgstr "Υποβολές"
+
+msgid "about.onlineSubmissions"
+msgstr "Online υποβολές"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Συνδεθείτε"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Εγγραφείτε"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr ""
+"Η εγγραφή και η σύνδεση είναι απαραίτητες για την online υποβολή τεκμηρίων  "
+"και για έλεγχο της κατάστασης των υποβολών σας."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} ή {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Ξεκινήστε μία νέα υποβολή"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "Προβολή των υποβολών που εκκρεμούν"
+
+msgid "about.authorGuidelines"
+msgstr "Οδηγίες προς συγγραφείς"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Λίστα ελέγχου προετοιμασίας υποβολής"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Ως μέρος της διαδικασίας υποβολής, είναι απαραίτητο οι συγγραφείας να "
+"ελέγχουν τη συμμόρφωση της υποβολής με όλα τα ακόλουθα τεκμήρια, ενώ οι "
+"υποβολές που δεν τηρούν τις Οδηγίες για τους συγγραφείς μπορεί να "
+"επιστραφούν στους συγγραφείς."
+
+msgid "about.copyrightNotice"
+msgstr "Ενημέρωση για τα πνευματικά δικαιώματα"
+
+msgid "about.privacyStatement"
+msgstr "Πολιτική Προστασίας Προσωπικών Δεδομένων"
+
+msgid "about.reviewPolicy"
+msgstr "Διαδικασία αξιολόγησης από ομότιμους αξιολογητές"
+
+msgid "about.publicationFrequency"
+msgstr "Συχνότητα δημοσίευσης"
+
+msgid "about.openAccessPolicy"
+msgstr "Πολιτική Ανοικτής Πρόσβασης"
+
+msgid "about.pressSponsorship"
+msgstr "Χορηγοί Εκδόσεων"
+
+msgid "about.aboutThisPublishingSystem"
+msgstr "Σχετικά με το Open Publishing System"
+
+msgid "about.aboutThisPublishingSystem.altText"
+msgstr "OMP Διαδικασία Επιμέλειας και Δημοσίευσης"
+
+msgid "help.searchReturnResults"
+msgstr "Επιστροφή στα αποτελέσματα της αναζήτησης"
+
+msgid "help.goToEditPage"
+msgstr "Ανοίξτε μια νέα σελίδα για να επεξεργαστείτε αυτές τις πληροφορίες"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"Η ημερομηνία προθεσμίας για τον γύρο αξιολόγησης {$round} της υποβολής "
+"{$submissionId} από τον/ην {$reviewerName} έχει οριστεί η {$reviewDueDate}."
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"Ο/Η {$reviewerName} έχει απορρίψει τον γύρο αξιολόγησης {$round} για την "
+"υποβολή {$submissionId}."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"Ο/Η {$reviewerName} έχει αποδεχτεί τον γύρο αξιολόγησης {$round} για την "
+"υποβολή {$submissionId}."
+
+msgid "log.editor.decision"
+msgstr ""
+"Μια απόφαση επιμελητή ({$decision}) για τη μονογραφία {$submissionId} "
+"καταγράφηκε από τον/ην {$editorName}."
+
+msgid "log.editor.archived"
+msgstr "Η υποβολή {$submissionId} αρχειοθετήθηκε."
+
+msgid "log.editor.restored"
+msgstr "Η υποβολή {$submissionId} επανατοποθετήθηκε στη σειρά αναμονής."
+
+msgid "log.editor.editorAssigned"
+msgstr ""
+"Ο/Η {$editorName} έχει αναλάβει ως επιμελητής της υποβολής {$submissionId}."
+
+msgid "log.proofread.assign"
+msgstr ""
+"Ο/Η{$assignerName} ανέθεσε στον/ην {$proofreaderName} την επιμέλεια του "
+"τυπογραφικού δοκιμίου της υποβολής {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "Ο/Η {$proofreaderName} υπέβαλλε το {$submissionId} για προγραμματισμό."
+
+msgid "log.imported"
+msgstr "Ο/Η {$userName} έχει εισάγει τη μονογραφία {$submissionId}."
+
+msgid "notification.addedIdentificationCode"
+msgstr "Ο κωδικός ταυτοποίησης (Identification Code) έχει προστεθεί."
+
+msgid "notification.editedIdentificationCode"
+msgstr "Ο κωδικός ταυτοποίησης (Identification Code) επεξεργάστηκε."
+
+msgid "notification.removedIdentificationCode"
+msgstr "Ο κωδικός ταυτοποίησης (Identification Code) έχει αφαιρεθεί."
+
+msgid "notification.addedPublicationDate"
+msgstr "Η ημερομηνία έκδοσης έχει προστεθεί."
+
+msgid "notification.editedPublicationDate"
+msgstr "Η ημερομηνία έκδοσης έχει επεξεργαστεί."
+
+msgid "notification.removedPublicationDate"
+msgstr "Η ημερομηνία έκδοσης έχει αφαιρεθεί."
+
+msgid "notification.addedPublicationFormat"
+msgstr "Το μορφότυπο (Format) της έκδοσης έχει προστεθεί."
+
+msgid "notification.editedPublicationFormat"
+msgstr "Το μορφότυπο (Format) της έκδοσης έχει επεξεργαστεί."
+
+msgid "notification.removedPublicationFormat"
+msgstr "Το μορφότυπο (Format) της έκδοσης έχει αφαιρεθεί."
+
+msgid "notification.addedSalesRights"
+msgstr "Τα Δικαιώματα Πώλησης έχουν προστεθεί."
+
+msgid "notification.editedSalesRights"
+msgstr "Τα Δικαιώματα Πώλησης έχουν επεξεργαστεί."
+
+msgid "notification.removedSalesRights"
+msgstr "Τα Δικαιώματα Πώλησης έχουν αφαιρεθεί."
+
+msgid "notification.addedRepresentative"
+msgstr "Ο Αντιπρόσωπος έχει προστεθεί."
+
+msgid "notification.editedRepresentative"
+msgstr "Ο Αντιπρόσωπος έχει επεξεργαστεί."
+
+msgid "notification.removedRepresentative"
+msgstr "Ο Αντιπρόσωπος έχει αφαιρεθεί."
+
+msgid "notification.addedMarket"
+msgstr "Η Αγορά έχει προστεθεί."
+
+msgid "notification.editedMarket"
+msgstr "Τα στοιχεία της Αγοράς έχουν επεξεργαστεί."
+
+msgid "notification.removedMarket"
+msgstr "Η Αγορά έχει αφαιρεθεί."
+
+msgid "notification.savedCatalogMetadata"
+msgstr "Τα μεταδεδομένα του Καταλόγου έχουν αποθηκευτεί."
+
+msgid "notification.savedPublicationFormatMetadata"
+msgstr "Τα μεταδεδομένα του μορφότυπου της έκδοσης έχουν αποθηκευτεί."
+
+msgid "notification.proofsApproved"
+msgstr "Το Τυπογραφικό δοκίμιο έχει εγκριθεί."
+
+msgid "notification.removedSubmission"
+msgstr "Η Υποβολή έχει διαγραφεί."
+
+msgid "notification.type.submissionSubmitted"
+msgstr "Μια νέα μονογραφία, \"{$title},\" έχει υποβληθεί."
+
+msgid "notification.type.editing"
+msgstr "Διόρθωση Γεγονότων"
+
+msgid "notification.type.reviewing"
+msgstr "Γεγονότα Αξιολόγησης"
+
+msgid "notification.type.site"
+msgstr "Γεγονότα Ιστοτόπου"
+
+msgid "notification.type.submissions"
+msgstr "Γεγονότα Υποβολής"
+
+msgid "notification.type.userComment"
+msgstr "Ένας αναγνώστης έχει κάνει ένα σχόλιο για το \"{$title}\"."
+
+msgid "notification.type.public"
+msgstr "Δημόσιες ανακοινώσεις"
+
+msgid "notification.type.editorAssignmentTask"
+msgstr ""
+"Μία νέα μονογραφία έχει υποβληθεί και έιναι απαραίτητο να ανατεθεί σε έναν "
+"επιμελητή."
+
+msgid "notification.type.layouteditorRequest"
+msgstr ""
+"Έχετε κληθεί να θεωρήσετε την επιμέλεια σελιδοποίησης για το \"{$title}\"."
+
+msgid "notification.type.indexRequest"
+msgstr "Έχετε κληθεί να ευρετηριάσετε το \"{$title}\"."
+
+msgid "notification.type.editorDecisionInternalReview"
+msgstr "Η διαδικασία εσωτερικής αξιολόγησης έχει ξεκινήσει."
+
+msgid "notification.type.approveSubmission"
+msgstr ""
+"Αυτή η υποβολή αναμένει πρόσφατα για Καταχώριση στον Κατάλογο πριν αυτή "
+"εμφανιστεί δημόσια στον κατάλογο."
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Εν αναμονή έγκρισης."
+
+msgid "notification.type.configurePaymentMethod.title"
+msgstr "Καμία μέθοδος πληρωμής εισφορών δεν έχει ρυθμιστεί."
+
+msgid "notification.type.configurePaymentMethod"
+msgstr ""
+"Μία διαμορφωμένη μέθοδος πληρωμής εισφορών απαιτείται πριν είστε σε θέση να "
+"καθορίσετε τις ρυθμίσεις για ηλεκτρονικό εμπόριο (e-commerce)."
+
+msgid "notification.type.visitCatalogTitle"
+msgstr "Διαχείριση Καταλόγου"
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr ""
+"Η πρόσβαση δεν είναι δυνατή επειδή δεν φαίνεται να είστε έγκυρος ως "
+"αναθεωρητής για αυτή τη μονογραφία."
+
+msgid "user.authorization.monographAuthor"
+msgstr ""
+"Η πρόσβαση δεν είναι δυνατή επειδή δεν φαίνεται να είστε ο συγγραφέας για "
+"αυτή τη μονογραφία."
+
+msgid "user.authorization.monographReviewer"
+msgstr ""
+"Η πρόσβαση δεν είναι δυνατή επειδή δεν φαίνεται να σας έχει ανατεθεί η "
+"αξιολόγηση για αυτή τη μονογραφία."
+
+msgid "user.authorization.monographFile"
+msgstr ""
+"Έχετε απαγορεύσει την πρόσβαση στο συγκεκριμένο αρχείο της μονογραφίας."
+
+msgid "user.authorization.invalidMonograph"
+msgstr "Μη έγκυρη μονογραφία ή δεν έχει ζητηθεί η μονογραφία!"
+
+msgid "user.authorization.seriesAssignment"
+msgstr ""
+"Προσπαθείτε να αποκτήσετε πρόσβαση σε μια μονογραφία που δεν είναι μέρος της "
+"σειράς που επιμελείστε."
+
+msgid "user.authorization.workflowStageAssignmentMissing"
+msgstr ""
+"Η πρόσβαση δεν είναι δυνατή! Δεν έχετε ανάθεση σε αυτό το στάδιο της ροής "
+"εργασιών."
+
+msgid "user.authorization.workflowStageSettingMissing"
+msgstr ""
+"Η πρόσβαση δεν είναι δυνατή! Η ομάδα χρηστών που πρόσφατα ενεργείτε μέσω "
+"αυτής δεν έχει ζητηθεί σε αυτό το στάδιο ροής εργασιών. Παρακαλούμε ελέγξτε "
+"τις ρυθμίσεις των εκδόσεων."
+
+msgid "payment.directSales"
+msgstr "Λήψη αρχείου (Download) από τον Ιστότοπο των Εκδόσεων"
+
+msgid "payment.directSales.price"
+msgstr "Τιμή"
+
+msgid "payment.directSales.availability"
+msgstr "Διαθεσιμότητα"
+
+msgid "payment.directSales.catalog"
+msgstr "Κατάλογος"
+
+msgid "payment.directSales.approved"
+msgstr "Έχει εγκριθεί"
+
+msgid "payment.directSales.priceCurrency"
+msgstr "Τιμή ({$currency})"
+
+msgid "payment.directSales.directSales"
+msgstr "Άμεσες Πωλήσεις"
+
+msgid "payment.directSales.amount"
+msgstr "{$amount} ({$currency})"
+
+msgid "payment.directSales.notAvailable"
+msgstr "Δεν είναι δυνατή η λήψη του αρχείου"
+
+msgid "payment.directSales.openAccess"
+msgstr "Ανοικτή Πρόσβαση"
+
+msgid "payment.directSales.price.description"
+msgstr ""
+"Τα μορφότυπα των αρχείων μπορεί να είναι διαθέσιμα για λήψη από τον ιστότοπο "
+"των εκδόσεων μέσω ανοικτής πρόσβασης χωρίς κόστος για τους αναγνώστες ή "
+"χωρίς άμεσες πωλήσεις (χρησιμοποιόντας μια online μέθοδο πληρωμής, όπως έχει "
+"ρυθμιστεί στη Διανομή). Για το αρχείο αυτό υποδείξτε την αρχή πρόσβασης."
+
+msgid "payment.directSales.validPriceRequired"
+msgstr "Απαιτείται ένας έγκυρος αριθμός τιμής."
+
+msgid "payment.directSales.purchase"
+msgstr "Αγορά ({$amount} {$currency})"
+
+msgid "payment.directSales.download"
+msgstr "Κατέβασμα"
+
+msgid "payment.directSales.monograph.name"
+msgstr "Αγορά Λήψης Αρχείου Μονογραφίας ή  Κεφαλαίου"
+
+msgid "payment.directSales.monograph.description"
+msgstr ""
+"Αυτή η συναλλαγή αφορά την αγορά άμεσης λήψης μιας μονογραφίας ή ενός "
+"κεφαλαίου μιας μονογραφίας."
+
+msgid "debug.notes.helpMappingLoad"
+msgstr ""
+"Η επαναφόρτωση XML βοηθάει τη χαρτογράφηση του αρχείου {$filename} για την "
+"αναζήτηση {$id}."
+
+msgid "submission.pdf.download"
+msgstr "Μεταφορτώστε αυτό το αρχείο PDF"
+
+msgid "submission.round"
+msgstr "Γύρος&nbsp;{$round}"
+
+msgid "grid.catalogEntry.chapters"
+msgstr "Κεφάλαια"
+
+msgid "search.results.orderBy.article"
+msgstr "Τίτλο άρθρου"
+
+msgid "search.results.orderBy.author"
+msgstr "Συγγραφέα"
+
+msgid "search.results.orderBy.date"
+msgstr "Ημερομηνία δημοσίευσης"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Επισκεψιμότητα (σε όλο το χρονικό διάστημα)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Επισκεψιμότητα (τον τελευταίο μήνα)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Συνάφεια"
+
+msgid "search.results.orderDir.asc"
+msgstr "Με αύξουσα σειρά"
+
+msgid "search.results.orderDir.desc"
+msgstr "Με φθίνουσα σειρά"
+
+msgid "section.section"
+msgstr "Σειρές"
+
+msgid "section.sections"
+msgstr "Σειρές"
+
+msgid "about.contact"
+msgstr "Επικοινωνία"

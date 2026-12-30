@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: ps\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "لنډیز"
+
+msgid "article.details"
+msgstr "جزیات"
+
+msgid "article.metadata"
+msgstr "میټاډاټا"
+
+msgid "article.subject"
+msgstr "کلیدي کلمې"
+
+msgid "common.payment"
+msgstr "تادیه"
+
+msgid "editor.article.coverImage"
+msgstr "د انځور پوښ"
+
+msgid "submission.copyediting"
+msgstr "کاپي کول"
+
+msgid "submission.preview"
+msgstr "مخکتنه"
+
+msgid "editor.issues.pages"
+msgstr "پاڼې"

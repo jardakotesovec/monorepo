@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.copyedit"
+msgstr "לערוך לשונית"
+
+msgid "submission.round"
+msgstr "&nbsp;{$round} סבב"
+
+msgid "submissions.queuedReview"
+msgstr "בסקירה"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "הגשה חדשה"
+
+msgid "submission.submit.upload"
+msgstr "העלאת הגשה"
+
+msgid "submission.submit.privacyStatement"
+msgstr "הצהרת פרטיות"
+
+msgid "submission.submit.submissionFile"
+msgstr "קובץ הגשה"
+
+msgid "submission.submit.nextSteps"
+msgstr "השלבים הבאים"
+
+msgid "submission.incomplete"
+msgstr "ממתין לאישור"
+
+msgid "publication.status.published"
+msgstr "פורסם"
+
+msgid "publication.datePublished"
+msgstr "תאריך פירסום"
+
+msgid "reviewer.submission.abstract"
+msgstr "תיאור"

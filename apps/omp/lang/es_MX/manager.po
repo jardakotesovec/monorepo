@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: es_MX\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.people.allUsers"
+msgstr "Todos los usuarios/as registrados"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"Seleccione un usuario/a al que atribuir las autorías del usuario anterior, "
+"tareas de edición, etc."
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"¿Deshabilitar esta cuenta de usuario/a? Esta acción no permitirá al usuario/"
+"a iniciar sesión en el sistema.\n"
+"De forma opcional, puede indicar el motivo por el cual se ha deshabilitado "
+"la cuenta de usuario/a."
+
+msgid "manager.setup.editorDecision"
+msgstr "Decisión del editor/a"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Para autores/as"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Para bibliotecarios/as"
+
+msgid "manager.setup.layoutTemplates.title"
+msgstr "Título"

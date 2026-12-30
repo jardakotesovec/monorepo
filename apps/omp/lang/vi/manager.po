@@ -1,0 +1,402 @@
+msgid ""
+msgstr ""
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "Vui lòng đảm bảo rằng bạn đã chọn một mẫu phản biện hợp lệ."
+
+msgid "manager.series.open"
+msgstr "Đệ trình mở"
+
+msgid "manager.series.submissionReview"
+msgstr "Sẽ không được đánh giá ngang hàng"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "Không yêu cầu tóm tắt"
+
+msgid "manager.users.currentRoles"
+msgstr "Vai trò hiện tại"
+
+msgid "manager.people.allUsers"
+msgstr "Tất cả người dùng đã đăng ký"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Đăng ký một người dùng hiện tại"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"Chọn một người dùng có thuộc tính tác giả, biên tập viên, v.v. của người "
+"dùng trước đó."
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"Vô hiệu hóa người dùng này? Điều này sẽ ngăn người dùng đăng nhập vào hệ "
+"thống.\n"
+"\n"
+"Bạn có thể tùy chọn cung cấp cho người dùng một lý do cho việc vô hiệu hóa "
+"tài khoản của họ."
+
+msgid "manager.system.archiving"
+msgstr "Lưu trữ"
+
+msgid "manager.system.payments"
+msgstr "Thanh toán"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Nội dung"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Thêm mục nào đó"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Thêm mục kiểm tra"
+
+msgid "manager.setup.addItem"
+msgstr "Thêm mục"
+
+msgid "manager.setup.addNavItem"
+msgstr "Thêm mục"
+
+msgid "manager.setup.addSponsor"
+msgstr "Thêm tổ chức bảo trợ"
+
+msgid "manager.setup.announcements"
+msgstr "Các thông báo"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "Hướng dẫn biên tập"
+
+msgid "manager.setup.details"
+msgstr "Chi tiết"
+
+msgid "manager.setup.discipline"
+msgstr "Nội quy và những nội quy riêng"
+
+msgid "manager.setup.disciplineExamples"
+msgstr ""
+"(Ví dụ: Lịch sử; Giáo dục; Xã hội học; Tâm lý học, Nghiên cứu văn hóa; Luật)"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "Ở giai đoạn biên tập bản thảo"
+
+msgid "manager.setup.editorDecision"
+msgstr "Quyết định của biên tập viên"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Địa chỉ trả lại"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Bất kỳ email nào không gửi được sẽ thông báo lỗi tới địa chỉ này."
+
+msgid "manager.setup.emails"
+msgstr "Nhận dạng email"
+
+msgid "manager.setup.emailSignature"
+msgstr "Chữ ký"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Bật thông báo"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Hiển thị trên Trang chủ"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"Có bao nhiêu thông báo hiển thị trên trang chủ. Để trống nếu không muốn hiển "
+"thị."
+
+msgid "manager.setup.focusScope"
+msgstr "Phạm vi và mục đích"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Để các tác giả lập chỉ mục nghiên cứu của họ"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Email liên hệ chính là bắt buộc."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Tên người liên lạc chính là bắt buộc."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Số lượng người phản biện trên một bài gửi là bắt buộc."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Email hỗ trợ là bắt buộc."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Tên người hỗ trợ là bắt buộc."
+
+msgid "manager.setup.generalInformation"
+msgstr "Thông tin chung"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Bước 1. Tìm hiểu chi tiết"
+
+msgid "manager.setup.guidelines"
+msgstr "Các hướng dẫn"
+
+msgid "manager.setup.information"
+msgstr "Thông tin"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Cho tác giả"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Cho thủ thư"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Cho độc giả"
+
+msgid "manager.setup.institution"
+msgstr "Tổ chức"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Mục trên mỗi trang"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"Giới hạn số lượng mục (ví dụ: nội dung gửi, người dùng hoặc phân công biên "
+"tập) để hiển thị trong danh sách trước khi hiển thị các mục tiếp theo trong "
+"trang khác."
+
+msgid "manager.setup.layoutInstructions"
+msgstr "Hướng dẫn trình bày"
+
+msgid "manager.setup.lists"
+msgstr "Các danh sách"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"Truy cập và bảo mật, lên lịch, thông báo, biên tập, bố cục và hiệu đính."
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Quản lý các bước biên tập cơ bản"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Quản lý và thiết lập xuất bản"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Không có tập tin hình ảnh được tải lên."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Không có style sheet tải lên."
+
+msgid "manager.setup.note"
+msgstr "Ghi chú"
+
+msgid "manager.setup.numPageLinks"
+msgstr "Liên kết trang"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr ""
+"Giới hạn số lượng liên kết để hiển thị cho các trang tiếp theo trong danh "
+"sách."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN trực truyến"
+
+msgid "manager.setup.policies"
+msgstr "Các chính sách"
+
+msgid "manager.setup.policies.description"
+msgstr ""
+"Mục đích, đánh giá ngang hàng, các chuyên mục, quyền riêng tư, bảo mật và "
+"các mục bổ sung."
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN in"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Hướng dẫn hiệu đính"
+
+msgid "manager.setup.publisher"
+msgstr "Nhà xuất bản"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Link liên kết của các tài liệu tham khảo"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr "Người dùng phải được đăng ký và đăng nhập để xem nội dung truy cập mở."
+
+msgid "manager.setup.reviewOptions"
+msgstr "Tùy chọn đánh giá"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Nhắc nhở email tự động"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"Biên tập viên sẽ đánh giá người phản biện theo thang điểm chất lượng năm "
+"điểm sau mỗi lần đánh giá."
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Hạn chế truy cập tệp"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "Truy cập của người phản biện"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Người phản biện truy cập chỉ bằng một cú nhấp chuột"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Bao gồm một liên kết an toàn trong thư mời đến người phản biện."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "Đánh giá người phản biện"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "Nhắc nhở phản biện"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "Chính sách phản biện"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Lập chỉ mục tìm kiếm"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"Giúp các công cụ tìm kiếm như Google khám phá và hiển thị trang web của bạn. "
+"Bạn được khuyến khích gửi <a href=\"{$sitemapUrl}\" target=\"_blank"
+"\">sitemap</a> của bạn."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Các chuyên mục và các biên tập viên chuyên mục"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Luôn hiển thị các thư viện liên kết và chỉ ra quyền truy cập hạn chế."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Truy cập trang web"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(Ví dụ: Quang hợp; Lỗ đen; Vấn đề bản đồ bốn màu; Lý thuyết Bayes)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Từ khóa"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Cung cấp các ví dụ về từ khóa hoặc chủ đề làm hướng dẫn cho tác giả"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Hướng dẫn gửi bài"
+
+msgid "manager.setup.submissions.description"
+msgstr "Hướng dẫn tác giả, bản quyền và lập chỉ mục (bao gồm đăng ký)."
+
+msgid "manager.setup.typeExamples"
+msgstr ""
+"(Ví dụ: Điều tra lịch sử; Quasi-Experimental; Phân tích văn học; Khảo sát/"
+"Phỏng vấn)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Loại (Phương pháp/Cách tiếp cận)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr ""
+"Cung cấp các ví dụ về các loại, phương pháp và cách tiếp cận nghiên cứu có "
+"liên quan cho lĩnh vực này"
+
+msgid "manager.setup.userRegistration"
+msgstr "Đăng ký người dùng"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Tiêu đề văn bản"
+
+msgid "manager.setup.publicationFormat.code"
+msgstr "Định dạng"
+
+msgid "manager.setup.currentRoles"
+msgstr "Vai trò hiện tại"
+
+msgid "grid.genres.title.short"
+msgstr "Các thành phần"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Tổng lượt xem tập tin theo ngày"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Tên loại thanh toán"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Số lượng thanh toán"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Loại tiền thanh toán, ví dụ VND"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.explainDois"
+msgstr ""
+"Vui lòng chọn các đối tượng xuất bản sẽ có Digital Object Identifiers (DOI) "
+"được giao:"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Phân lại DOI"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Bạn có chắc chắn muốn xóa tất cả các DOI hiện có?"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI phải bắt đầu bằng {$prefix}."
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Gán"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI không thể được chỉ định vì hậu tố tùy chỉnh bị thiếu."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI không thể được chỉ định vì nó chứa một mẫu chưa được giải quyết."
+
+msgid "doi.editor.canBeAssigned"
+msgstr ""
+"Những gì bạn thấy là một bản xem trước của DOI. Chọn checkbox và lưu biểu "
+"mẫu để gán DOI."
+
+msgid "doi.editor.assigned"
+msgstr "DOI được gán cho {$pubObjectType}."
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr ""
+"Hậu tố DOI đã cho đã được sử dụng cho một mục được xuất bản khác. Vui lòng "
+"nhập một hậu tố DOI duy nhất cho mỗi mục."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Xóa sạch"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Bạn có chắc chắn muốn xóa DOI hiện tại không?"
+
+msgid "doi.editor.assignDoi"
+msgstr "Gán DOI {$pubId} cho {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI không thể được chỉ định vì hậu tố tùy chỉnh bị thiếu."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "Không thể gán DOI {$pubId} vì nó chứa một mẫu chưa được giải quyết."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI phải bắt đầu với {$doiPrefix}."
+
+msgid "doi.editor.preview.publication"
+msgstr "DOI cho ấn phẩm này sẽ là {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Một DOI đã không được chỉ định cho ấn phẩm này."
+
+msgid "doi.editor.preview.objects"
+msgstr "Mục"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Hoàn thành bản in"

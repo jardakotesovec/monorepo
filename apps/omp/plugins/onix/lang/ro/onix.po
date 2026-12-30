@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.onix30.displayName"
+msgstr "ONIX 3.0 Plugin de export de monografii"
+
+msgid "plugins.importexport.onix30.description"
+msgstr "Exportați metadatele monografiei în format ONIX 3.0"
+
+msgid "plugins.importexport.onix30.pressMissingFields"
+msgstr ""
+"Din acestă presă lipsesc unele informații. Accesați <a href=\"{$url}\""
+">Apăsați Setări</a> și completați detalii lipsă."
+
+msgid "plugins.importexport.onix30.exportSubmissions"
+msgstr "Exportă articole"

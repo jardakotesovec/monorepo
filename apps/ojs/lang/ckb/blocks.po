@@ -1,0 +1,29 @@
+msgid ""
+msgstr ""
+"Language: ckb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.subscription.displayName"
+msgstr "بلۆکی بەشدایکردن"
+
+msgid "plugins.block.subscription.blockTitle"
+msgstr "بەشداریکردن"
+
+msgid "plugins.block.subscription.providedBy"
+msgstr "دەستپێگەیشتن لە لایەن : {$institutionName} دابین کراوە"
+
+msgid "plugins.block.subscription.comingFromIP"
+msgstr "دەستپێگەیشتن لە لایەن: {$ip}"
+
+msgid "plugins.block.subscription.loginToVerifySubscription"
+msgstr ""
+"بچۆ ژورەوە بۆ دەستگەیشتن بە ئەو بابەتانەی تایبەتن بەو کەسانەی کە "
+"بەشداربونیان هەیە."
+
+msgid "plugins.block.subscription.subscriptionRequired"
+msgstr "بەشداریکردن بۆ دەستگەیشتن بە هەندێک لە سەرچاوەکان مەرجە."
+
+msgid "plugins.block.subscription.subscriptionRequired.learnMore"
+msgstr "زانیاریی زیاتر"

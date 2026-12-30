@@ -1,0 +1,150 @@
+# "10 ..." <jaana.tonisson@tlulib.ee>, 2025, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-09-03 15:03+0000\n"
+"Last-Translator: \"10 ...\" <jaana.tonisson@tlulib.ee>\n"
+"Language-Team: Estonian <http://translate.pkp.sfu.ca/projects/ojs/submission/"
+"et/>\n"
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "metadata.property.displayName.date"
+msgstr "Avaldamiskuupäev"
+
+msgid "metadata.property.displayName.institution"
+msgstr "Asutus"
+
+msgid "metadata.property.displayName.issn"
+msgstr "Trükiversiooni ISSN"
+
+msgid "metadata.property.displayName.doi"
+msgstr "DOI"
+
+msgid "metadata.property.displayName.title"
+msgstr "Pealkiri"
+
+msgid "metadata.property.displayName.abstract"
+msgstr "Sisukokkuvõte"
+
+msgid "submission.changeComments"
+msgstr "Muuda"
+
+msgid "submission.citations.structured.label.doi"
+msgstr "DOI"
+
+msgid "submission.citations.structured.label.title"
+msgstr "Pealkiri"
+
+msgid "submission.citations.structured.label.date"
+msgstr "Avaldamiskuupäev"
+
+msgid "submission.citations.structured.label.urn"
+msgstr "URN"
+
+msgid "submission.parsedCitations.DOI"
+msgstr "DOI"
+
+msgid "submission.dataCitations.title"
+msgstr "Pealkiri"
+
+msgid "submission.dataCitations.label.title"
+msgstr "Pealkiri"
+
+msgid "submission.history.submissionEventLog"
+msgstr "Sündmuste logi"
+
+msgid "submission.informationCenter.metadata"
+msgstr "Metaandmed"
+
+msgid "submission.informationCenter.notes"
+msgstr "Märkused"
+
+msgid "submission.notes.breadcrumb"
+msgstr "Märkused"
+
+msgid "submissions.noSubmissions"
+msgstr "Kaastöid ei ole"
+
+msgid "submissions.queuedEditing"
+msgstr "Toimetamisel"
+
+msgid "submission.indexingInformation"
+msgstr "Indekseerimise informatsioon"
+
+msgid "submission.titleAndAbstract"
+msgstr "Pealkiri ja sisukokkuvõte"
+
+msgid "submission.submit.form.subjectsRequired"
+msgstr "Palun sisesta teema."
+
+msgid "submission.status.review"
+msgstr "Retsenseerimisel"
+
+msgid "submission.status.unassigned"
+msgstr "Määramata"
+
+msgid "submission.status.published"
+msgstr "Avaldatud"
+
+msgid "editor.submission.decision.accept"
+msgstr "Aktsepteeri esitatud kaastöö"
+
+msgid "editor.submission.decision.decline"
+msgstr "Lükka esitatud kaastöö tagasi"
+
+msgid "editor.submission.decision.resubmit"
+msgstr "Esita uuesti retsensiooniks"
+
+msgid "submission.description"
+msgstr "Kirjeldus"
+
+msgid "submission.supplementary.creator"
+msgstr "Faili looja (või omanik)"
+
+msgid "submission.list.reviewComplete"
+msgstr "Retsensioon esitatud"
+
+msgid "grid.category.categories"
+msgstr "Kategooriad"
+
+msgid "category.category"
+msgstr "Kategooriad"
+
+msgid "category.coverImage"
+msgstr "Kaanepilt"
+
+msgid "submission.submit.placement.categories"
+msgstr "Kategooriad"
+
+msgid "submission.submit.selectPrincipalContact"
+msgstr "Peamine kontakt toimetusküsimuste jaoks."
+
+msgid "submission.submissionFile"
+msgstr "Kaastöö fail"
+
+msgid "submission.dashboard.view.published"
+msgstr "Avaldatud"
+
+msgid "submission.dashboard.view.reviewAssignments.published"
+msgstr "Avaldatud"
+
+msgid "submission.stage.published"
+msgstr "Avaldatud"
+
+msgid "publication.access"
+msgstr "Juurdepääs"
+
+msgid "publication.required.reviewStage"
+msgstr ""
+"Kaastöö peab olema toimetamise või küljenduse etapis enne, kui seda saab "
+"avaldada."
+
+msgid "workflow.review.externalReview"
+msgstr "Retsenseerimine"
+
+msgid "editor.submission.decision.promoteFiles.externalReview"
+msgstr "Vali failid, mis tuleks saata retsenseerimise etappi."

@@ -1,0 +1,59 @@
+msgid ""
+msgstr ""
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#, fuzzy
+msgid "plugins.importexport.datacite.intro"
+msgstr ""
+"\n"
+"\t\tAgar siz DOIlarni DataCite bilan ro'yxatdan o'tkazmoqchi bo'lsangiz, "
+"iltimos, boshqaruvchi bilan bog'laning\n"
+"\t\tAgent <a href=\"https://datacite.org/contact\" target=\"_blank\""
+">DataCite orqali\n"
+"\t\tbosh sahifa</a>da, sizni mahalliy DataCite a'zosiga yo'naltiradi. Bir "
+"marta\n"
+"\t\testablished a relationship with the Member organisation, you will be "
+"provided\n"
+"\t\tdoimiy identifikatorlarni (DOI) yaratish uchun DataCite xizmatiga kirish "
+"imkoniyati bilan\n"
+"\t\tva tegishli metama'lumotlarni ro'yxatdan o'tkazish. Agar sizda o'z "
+"foydalanuvchi nomingiz bo'lmasa va\n"
+"\t\tparolni hali ham DataCite XML formatiga eksport qila olasiz, lekin siz\n"
+"\t\tOJS ichidan DataCite bilan DOIlaringizni ro'yxatdan o'tkaza olmaydi.\n"
+"\t\tIltimos, parol oddiy matn sifatida saqlanadi, ya'ni shifrlanmaganligini "
+"unutmang\n"
+"\t\tDataCite ro'yxatdan o'tish xizmati talablariga.\n"
+"\t"
+
+msgid "plugins.importexport.datacite.settings.form.username"
+msgstr "Foydalanuvchi nomi (belgi)"
+
+#, fuzzy
+msgid "plugins.importexport.datacite.settings.form.testMode.description"
+msgstr ""
+"DOI ro'yxatdan o'tish uchun DataCite test prefiksidan foydalaning. Iltimos, "
+"ishlab chiqarish uchun ushbu parametrni olib tashlashni unutmang."
+
+msgid "plugins.importexport.datacite.settings.form.testUsername"
+msgstr "Sinov foydalanuvchi nomi"
+
+msgid "plugins.importexport.datacite.settings.form.testPassword"
+msgstr "Test paroli"
+
+msgid "plugins.importexport.datacite.settings.form.testDOIPrefix"
+msgstr "DOI prefiksini sinab ko'ring"
+
+#, fuzzy
+msgid "plugins.importexport.datacite.settings.form.testDOIPrefixRequired"
+msgstr ""
+"\"DOI ro'yxatdan o'tish uchun test prefiksidan foydalanish\" tanlanganda "
+"test DOI prefiksi talab qilinadi."
+
+msgid "plugins.generic.datacite.description"
+msgstr "DataCite metama'lumotlarini saqlash va eksport qilishni amalga oshiradi"
+
+msgid "plugins.generic.datacite.registrationAgency.name"
+msgstr "DataCite"

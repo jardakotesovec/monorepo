@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Žurnāla numuri"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Raksti"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Saliktņi"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "žurnāla numuriem"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Lūdzu, ievadiet URN sufiksa modeli rakstiem."
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Šis spraudnis ļauj piešķirt URN (Uniform Resource Names – vienotie resursu nosaukumi) žurnālu numuriem, rakstiem un saliktņiem OJS."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Izmantojiet paraugu, lai ģenerētu URN sufiksus. Izmantojiet %j žurnāla iniciāļiem, %v – sējuma numuram, %i – žurnāla numuram, %Y – gadam, %a – OJS raksta ID, %g – OJS spraudņa ID, %p – lappuses numuram un %x – \"pielāgotajam identifikatoram\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "rakstiem"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "saliktņiem"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Lūdzu, ievadiet URN sufiksa modeli žurnāla numuriem."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Lūdzu, ievadiet URN sufiksa modeli saliktņiem."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%j.v%vi%i žurnāla numuriem<br />%j.v%vi%i.%a rakstiem<br />%j.v%vi%i.%a.g%g saliktņiem."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr "Jūs nevarat ģenerēt URN, kamēr šī publikācija nav piešķirta žurnāla numuram."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Jūs nevarat ģenerēt URN, jo trūkst datu vienai vai vairākām URN parauga daļām. Iespējams, jums būs jāpiešķir publikācija žurnāla numuram, jāiestata izdevēja ID vai jāievada lappušu numuri."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Notīrīt žurnāla numuru objektu URN"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Vai tiešām vēlaties dzēst esošos žurnāla numuru objektu URN?"

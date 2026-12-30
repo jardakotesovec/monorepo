@@ -17,7 +17,7 @@ import IdentifierEditor from './IdentifierEditor.vue';
 
 /** The public identifiers of one item, except the DOI, which has a page of its own */
 const props = defineProps({
-	/** "publication", "galley" or "issue" */
+	/** As the API calls it in the address: "publication", or what the application has beside it */
 	kind: {type: String, required: true},
 	id: {type: Number, required: true},
 	/** What the item is called, where there are several */

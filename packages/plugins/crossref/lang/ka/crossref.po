@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.crossref.settings.form.username"
+msgstr "მომხმარებლის სახელი"
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmailRequired"
+msgstr "გთხოვთ, შეიტანოთ დეპოზიტორის ელფოსტა."
+
+msgid "plugins.importexport.crossref.settings.form.depositorNameRequired"
+msgstr "გთხოვთ, შეიტანოთ დეპოზიტორის სახელი."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail"
+msgstr "დეპოზიტორის ელფოსტა"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName"
+msgstr "დეპოზიტორის სახელი"
+
+#,fuzzy
+msgid "plugins.importexport.crossref.settings.form.testMode.description"
+msgstr ""
+"ტექსტური API Crossref-ის გამოყენება (ტესტირების გარემო) DOI-ის "
+"დეპონირებისათვის. გთხოვთ, არ დაგავიწყდეთ ამ პარამეტრის გათიშვა რეალური "
+"მუშაობისას."

@@ -1,0 +1,258 @@
+msgid ""
+msgstr ""
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "Thanh toán"
+
+msgid "monograph.publicationFormat"
+msgstr "Định dạng"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "Truy cập mở"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "URL của nội dung lưu trữ từ xa"
+
+msgid "grid.catalogEntry.isNotAvailable"
+msgstr "Không khả dụng"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Định dạng được phê duyệt"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Đã phê duyệt"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Chờ phê duyệt"
+
+msgid "grid.catalogEntry.dateValue"
+msgstr "Ngày"
+
+msgid "grid.catalogEntry.dateRole"
+msgstr "Vai trò"
+
+msgid "grid.catalogEntry.representativeRole"
+msgstr "Vai trò"
+
+msgid "grid.catalogEntry.representativeName"
+msgstr "Tên"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "Điện thoại"
+
+msgid "series.path"
+msgstr "Đường dẫn"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "ISSN trực truyến"
+
+msgid "catalog.parentCategory"
+msgstr "Danh mục cha"
+
+msgid "common.moreInfo"
+msgstr "Thông tin thêm"
+
+msgid "common.homePageHeader.altText"
+msgstr "Tiêu đề trang chủ"
+
+msgid "navigation.infoForAuthors"
+msgstr "Dành cho Tác giả"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Dành cho Thủ thư"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Thông tin cho Tác giả"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Thông tin cho Thủ thư"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "Gửi một Đề xuất"
+
+msgid "user.noRoles.regReviewer"
+msgstr "Đăng ký làm Người phản biện"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr ""
+"Đăng ký làm Người phản biện: Đăng ký làm người phản biện hiện đang bị vô "
+"hiệu hóa."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Có, yêu cầu vai trò {$userGroup}."
+
+msgid "user.register.otherContextRoles"
+msgstr "Yêu cầu các vai trò sau."
+
+msgid "user.register.privacyStatement"
+msgstr "Tuyên bố về quyền riêng tư"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Mật khẩu bạn đã nhập không đủ dài."
+
+msgid "user.register.reviewerDescription"
+msgstr "Sẵn sàng tiến hành đánh giá ngang hàng các bài gửi vào trang web."
+
+msgid "user.register.reviewerInterests"
+msgstr ""
+"Xác định những lĩnh vực quan tâm (lĩnh vực nghiên cứu độc lập và phương pháp "
+"nghiên cứu):"
+
+msgid "user.register.form.userGroupRequired"
+msgstr "Phải chọn ít nhất một vai trò."
+
+msgid "about.editorialPolicies"
+msgstr "Chính sách biên tập"
+
+msgid "about.focusAndScope"
+msgstr "Phạm vi và mục đích"
+
+msgid "about.submissions"
+msgstr "Các bài gửi"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Đăng nhập"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Đăng ký"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} hoặc {$register} để gửi bài."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} hoặc {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Nộp bài mới"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "xem các bài nộp đang chờ của bạn"
+
+msgid "about.authorGuidelines"
+msgstr "Hướng dẫn tác giả"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Checklist cho các bài chuẩn bị gửi"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Là một phần của quy trình gửi, các tác giả được yêu cầu kiểm tra sự tuân thủ "
+"của họ đối với tất cả các mục sau đây và các bài gửi có thể được trả lại cho "
+"các tác giả không tuân thủ các mục này."
+
+msgid "about.copyrightNotice"
+msgstr "Thông báo bản quyền"
+
+msgid "about.privacyStatement"
+msgstr "Cam kết bảo mật"
+
+msgid "about.reviewPolicy"
+msgstr "Quy trình đánh giá ngang hàng"
+
+msgid "about.publicationFrequency"
+msgstr "Tần suất xuất bản"
+
+msgid "about.openAccessPolicy"
+msgstr "Chính sách truy cập mở"
+
+msgid "help.searchReturnResults"
+msgstr "Trở về kết quả tìm kiếm"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"Ngày hết hạn của vòng phản biện {$round} của bài gửi {$submissionId} bởi "
+"{$reviewerName} đã được đặt thành {$reviewDueDate}."
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"{$reviewerName} đã từ chối vòng phản biện {$round} của bài gửi "
+"{$submissionId}."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"{$reviewerName} đã chấp nhận vòng phản biện {$round} của bài gửi "
+"{$submissionId}."
+
+msgid "log.editor.archived"
+msgstr "Bài gửi {$submissionId} đã được chuyển sang lưu trữ."
+
+msgid "log.editor.restored"
+msgstr "Bài gửi {$submissionId} đã được khôi phục vào hàng đợi."
+
+msgid "log.editor.editorAssigned"
+msgstr ""
+"{$editorName} đã được giao như một biên tập viên cho bài gửi {$submissionId}."
+
+msgid "log.proofread.assign"
+msgstr ""
+"{$assignerName} đã giao {$proofreaderName} để hiệu đính bài gửi "
+"{$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} đã cho {$submissionId} được lên lịch xuất bản."
+
+msgid "notification.removedSubmission"
+msgstr "Đã xóa bài nộp."
+
+msgid "notification.type.editing"
+msgstr "Các sự kiện trong quá trình biên tập"
+
+msgid "notification.type.reviewing"
+msgstr "Các sự kiện trong quá trình phản biện"
+
+msgid "notification.type.site"
+msgstr "Các sự kiện của trang web"
+
+msgid "notification.type.submissions"
+msgstr "Các sự kiện của bài gửi"
+
+msgid "notification.type.public"
+msgstr "Thông báo công khai"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Đang chờ phê duyệt."
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr "Bạn không có quyền truy cập chỉ định đánh giá này."
+
+msgid "payment.directSales.approved"
+msgstr "Đã phê duyệt"
+
+msgid "payment.directSales.notAvailable"
+msgstr "Không khả dụng"
+
+msgid "payment.directSales.openAccess"
+msgstr "Truy cập mở"
+
+msgid "submission.pdf.download"
+msgstr "Tải xuống tập tin PDF này"
+
+msgid "search.results.orderBy.article"
+msgstr "Tiều đề bài báo"
+
+msgid "search.results.orderBy.author"
+msgstr "Tác giả"
+
+msgid "search.results.orderBy.date"
+msgstr "Ngày xuất bản"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Mức độ phổ biến (Mọi lúc)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Mức độ phổ biến (Tháng trước)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Sự liên quan"
+
+msgid "search.results.orderDir.asc"
+msgstr "Tăng dần"
+
+msgid "search.results.orderDir.desc"
+msgstr "Giảm dần"

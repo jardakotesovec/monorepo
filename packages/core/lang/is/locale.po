@@ -1,0 +1,82 @@
+# Kolbrun Reynisdottir <kolla@probus.is>, 2022.
+# Haukur Arnthorsson <haukura@haukura.is>, 2023.
+# Helgi Sigurbjörnsson <helgi.sigurbjornsson@landsbokasafn.is>, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-06-15 11:29+0000\n"
+"Last-Translator: Helgi Sigurbjörnsson <helgi.sigurbjornsson@landsbokasafn.is>"
+"\n"
+"Language-Team: Icelandic <http://translate.pkp.sfu.ca/projects/ojs/locale/is/"
+">\n"
+"Language: is\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n % 10 != 1 || n % 100 == 11;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Umsjón með áskriftum"
+
+msgid "payment.paid"
+msgstr "Greitt"
+
+msgid "payment.unpaid"
+msgstr "Ógreitt"
+
+msgid "payment.waived"
+msgstr "Fellt niður"
+
+msgid "payment.waive"
+msgstr "Fella niður"
+
+msgid "payment.type.publication"
+msgstr "Útgáfugjald"
+
+msgid "payment.requestPublicationFee"
+msgstr "Útgáfugjald ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Vinsamlega fylltu inn áskilin svæði."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Ný tilkynning hefur verið búin til."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Leiðbeininar vegna hagsmunaárekstra"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Innsending - atburður"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Samþykkja innsendingu"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Þarfnast endurskoðunar"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Senda aftur í ritrýni"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Senda aftur annarstaðar"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Hafna innsendingu"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Sjá athugasemdir"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Ráðleggingum fyrir umferð {$round} af ritrýni fyrir {$submissionId} hefur "
+"verið skilað af ritstjóra, {$editorName}, fyrir hönd ritrýnis. Ritrýnir "
+"{$reviewerName}."
+
+msgid "payment.payNow"
+msgstr "Greiða núna"
+
+msgid "payment.paymentReceived"
+msgstr "Greiðsla móttekin"

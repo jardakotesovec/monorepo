@@ -1,0 +1,114 @@
+msgid ""
+msgstr ""
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.pfl.displayName"
+msgstr "Vtičnik za infromacije o objavi"
+
+msgid "plugins.generic.pfl.percentage"
+msgstr "{$num}%"
+
+msgid "plugins.generic.pfl.academicSociety.fieldLabel"
+msgstr "Ime družbe ali okrajšava"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart"
+msgstr "Začetni datum"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart.description"
+msgstr "Če vaša revija ni uporabljala OJS uredniški proces do določenega datuma, lahko t adatum tukaj določite, da se iz statistik izvzamejo prispevki pred tem datumom. Podatki o izdaji se ne bodo prikazali pri člankih pred tem datumom."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj"
+msgstr "DOAJ"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline"
+msgstr "MEDLINE"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex"
+msgstr "Latindex"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.scholar"
+msgstr "Google Scholar"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj.validationFailed"
+msgstr "Indeksiranja revije v DOAJ ni bilo mogoče preveriti. Preverite, da je revija res indeksirana v DOAJ in ima v Nastavitvah revije nastavljen pravi ISSN."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline.validationFailed"
+msgstr "Indeksiranja revije v MEDLINE ni bilo mogoče preveriti. Preverite, da je revija res indeksirana v MEDLINE in ima v Nastavitvah revije nastavljen pravi ISSN."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex.validationFailed"
+msgstr "Indeksiranja revije v Latindex ni bilo mogoče preveriti. Preverite, da je revija res indeksirana v Latindex in ima v Nastavitvah revije nastavljen pravi ISSN."
+
+msgid "plugins.generic.pfl.scopus.description"
+msgstr "Pojdite na ' <a href=\"https://www.scopus.com/sources.uri?zone=TopNavBar&origin=\" target=\"_new\">Scopus</a> spletno stran in izberite \"Naslov\" iz spustnega menija. Vpišite naslov revije in, če je indeksirana, se bo pojavilo kot \"Result\". Če revija ni indekisrana, lahko pogledate <a target=\"_new\" href=\"https://www.elsevier.com/solutions/scopus/how-scopus-works/content/content-policy-and-selection\">postopek</a> za vključitev v indekisranje. Kliknite na naslov in vnesite pripadajoči URL strani sem:"
+
+msgid "plugins.generic.pfl.wos.description"
+msgstr "Pojdite na <a href=\"https://mjl.clarivate.com/search-results\" target=\"_new\">Web of Science</a> in vnesite naslove revije v iskalno polje. Če je revija indeksirana, se bo pojavila pod \"Result\". Če revija ni indeksirana, je tukaj <a target=\"_new\" href=\"https://clarivate.com/products/scientific-and-academic-research/research-discovery-and-workflow-solutions/webofscience-platform/web-of-science-core-collection/editorial-selection-process/\">postopek</a> za vključitev. Skopirajte URL z uporabo \"Share This Journal\" in ga vnesite sem:"
+
+msgid "plugins.generic.pfl.label.metric"
+msgstr "Metrika"
+
+msgid "plugins.generic.pfl.label.thisArticle"
+msgstr "Ta članek"
+
+msgid "plugins.generic.pfl.label.otherArticles"
+msgstr "Ostali članki"
+
+msgid "plugins.generic.pfl.label.peerReviewers"
+msgstr "Recenzije"
+
+msgid "plugins.generic.pfl.label.authorStatements"
+msgstr "Izjave avtorjev"
+
+msgid "plugins.generic.pfl.label.dataAvailability"
+msgstr "Razpoložljivost podatkov"
+
+msgid "plugins.generic.pfl.label.externalFunding"
+msgstr "Zunanje financiranje"
+
+msgid "plugins.generic.pfl.label.competingInterests"
+msgstr "Nasprotje interesov"
+
+msgid "plugins.generic.pfl.label.forThisJournal"
+msgstr "Ta revija"
+
+msgid "plugins.generic.pfl.label.otherJournals"
+msgstr "Ostale revije"
+
+msgid "plugins.generic.pfl.label.articlesAccepted"
+msgstr "Sprejeti članki"
+
+msgid "plugins.generic.pfl.label.daysToPublication"
+msgstr "Število dni do objave"
+
+msgid "plugins.generic.pfl.label.indexedIn"
+msgstr "Indeksirano pri"
+
+msgid "plugins.generic.pfl.label.academicSociety"
+msgstr "Akademska družba"
+
+msgid "plugins.generic.pfl.label.publisher"
+msgstr "Izdajatelj"
+
+msgid "plugins.generic.pfl.label.informationFooter"
+msgstr "Za informacije o objavi kliknite"
+
+msgid "plugins.generic.pfl.label.informationIcon"
+msgstr "Stran z informacijami o objavi."
+
+msgid "plugins.generic.pfl.label.notAvailable"
+msgstr "Ni na voljo"
+
+msgid "plugins.generic.pfl.label.yes"
+msgstr "Da"
+
+msgid "plugins.generic.pfl.label.no"
+msgstr "Ne"
+
+msgid "plugins.generic.pfl.label.publicationFacts"
+msgstr "Publication Facts"
+
+msgid "plugins.generic.pfl.label.editorAndBoard"
+msgstr "Uredniški odbor <a href=\"{$url}\">seznam</a>"

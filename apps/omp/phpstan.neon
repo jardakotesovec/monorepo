@@ -1,0 +1,38 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+    - ../../packages/core/phpstan/extension.neon
+
+parameters:
+    # What this application adds to the models of the core, see `php artisan core:models`.
+    stubFiles:
+        - vendor/_models.php
+    databaseMigrationsPath:
+        - ../../packages/core/database/migrations
+        - database/migrations
+    level: 5
+    paths:
+        - app
+        - config
+        - database
+        - plugins
+        - routes
+        - tests
+        # Also those that are added later.
+        - ../../packages
+    excludePaths:
+        # Analysed by itself, see composer.json.
+        - ../../packages/core
+        # Its templates are those of journals.
+        - ../../packages/eidos
+        # A press has publication formats.
+        - ../../packages/galleys
+        # What only another application has.
+        - ../../packages/*/src/Ojs (?)
+        - ../../packages/*/src/Ops (?)
+    ignoreErrors:
+        # The tables of OMP 3.6 as they are created there.
+        -
+            identifier: match.unhandled
+            path: database/migrations
+    tmpDir: storage/framework/cache/phpstan
+    parseModelCastsMethod: true

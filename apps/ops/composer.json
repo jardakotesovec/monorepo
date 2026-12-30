@@ -1,0 +1,65 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "pkp/ops",
+    "type": "project",
+    "description": "Open Preprint Systems: managing and posting preprints.",
+    "license": "GPL-3.0-or-later",
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../../packages/*"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "laravel/framework": "^13.17",
+        "laravel/tinker": "^3.0",
+        "pkp/core": "*@dev",
+        "pkp/default-theme": "*@dev",
+        "pkp/galleys": "*@dev",
+        "pkp/plugins": "*@dev"
+    },
+    "require-dev": {
+        "brianium/paratest": "^7.20",
+        "fakerphp/faker": "^1.23",
+        "larastan/larastan": "^3.16",
+        "laravel/pint": "^1.27",
+        "mockery/mockery": "^1.6",
+        "nunomaduro/collision": "^8.6",
+        "phpunit/phpunit": "^12.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi",
+            "@php artisan core:models --ansi"
+        ],
+        "lint": "pint . ../../packages",
+        "analyse": [
+            "phpstan analyse --memory-limit=3G --no-progress",
+            "phpstan analyse --memory-limit=3G --no-progress -c ../../packages/core/phpstan.neon"
+        ],
+        "test": "sh tests/run.sh"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

@@ -1,0 +1,109 @@
+msgid ""
+msgstr ""
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Абстракт"
+
+msgid "article.authors"
+msgstr "Автори"
+
+msgid "article.details"
+msgstr "Детайли"
+
+msgid "article.metadata"
+msgstr "Метаданни"
+
+msgid "article.subject"
+msgstr "Ключови думи"
+
+msgid "common.payment"
+msgstr "Плащане"
+
+msgid "editor.article.coverImage"
+msgstr "Изображение на корицата"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Форми"
+
+msgid "manager.language.submissions"
+msgstr "Изпратени материали"
+
+msgid "manager.language.ui"
+msgstr "UI - потребителски интерфейс"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Потребителите трябва да бъдат регистрирани и да влизат в системата, за да "
+"видят съдържание с отворен достъп."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (неактивен)"
+
+msgid "publication.journalIdentity"
+msgstr "Идентичност на издателството"
+
+msgid "publication.publicationSettings"
+msgstr "Каталожен запис"
+
+msgid "reviewer.article.recommendation"
+msgstr "Препоръка"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Стъпки за рецензиране"
+
+msgid "search.allJournals"
+msgstr "Всички издателства"
+
+msgid "search.authorDetails"
+msgstr "Информация за автора"
+
+msgid "search.results.orderBy"
+msgstr "Подреждане на резултатите по"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "За автор и редактор"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Само за редактор"
+
+msgid "submission.copyediting"
+msgstr "Стилова корекция"
+
+msgid "submission.logType.review"
+msgstr "Рецензия"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Контролен списък за изпращаните материали"
+
+msgid "submissions.published"
+msgstr "Публикуван"
+
+msgid "user.profile.profileImage"
+msgstr "Изображение на профила"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Трябва да приемете декларацията за поверителност на този сайт."
+
+msgid "editor.issues.pages"
+msgstr "Страници"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Тази връзка ще се показва само ако сте попълнили информацията за контакт в Настройки > Контакт."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Създадените тук формуляри за партньорска рецензия ще бъдат представени на "
+"рецензентите за попълване, вместо формуляра по подразбиране, който се състои "
+"от две отворени текстови полета, първото „за автор и редактор“ и второто „за "
+"редактор“. Формулярите за рецензия могат да бъдат определени за конкретна "
+"секция на изданието и редакторите ще имат възможността да избират кой "
+"формуляр да използват при възлагането на рецензията. Във всички случаи "
+"редакторите ще имат възможността да включат рецензиите в кореспонденцията с "
+"автора."

@@ -1,0 +1,630 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sr_Cyrl\n"
+
+msgid "about.authorGuidelines"
+msgstr "Смернице за ауторе"
+
+msgid "about.contact"
+msgstr "Контакт"
+
+msgid "about.copyrightNotice"
+msgstr "Ауторска права"
+
+msgid "about.editorialPolicies"
+msgstr "Уређивачка политика"
+
+msgid "about.focusAndScope"
+msgstr "Фокус и подручје деловањa"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Пријавите се"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Направи нову предају"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Регистрација"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login}  или {$register} да пријавите чланак."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} или {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "види преостале пријављене чланке"
+
+msgid "about.openAccessPolicy"
+msgstr "Отворени приступ"
+
+msgid "about.privacyStatement"
+msgstr "Изјава о приватности"
+
+msgid "about.publicationFrequency"
+msgstr "Учесталост издавања"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Услови за предају прилога"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Као део поступка пријаве прилога, аутори су дужни потврдити складност прилога који пријављују са свим следећим ставкама. Ауторима који се не придржавају ових смерница пријаве могу бити враћене."
+
+msgid "about.submissions"
+msgstr "Пријаве прилога"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Путања може да садржи само алфанумеричке карактере, подвлаке и цртице и мора почињати и завршавати са алфанумеричким карактером"
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Путања је обавезна."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Наслов је обавезан."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Маркиране локализације нису комплетне."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>НАПОМЕНА!</h4>\n<p>Систем не може аутоматски извршити преписивање конфигурационог фајла. Да бисте извршили измене фајл  <tt>config.inc.php</tt> мора имати perm. mod 777.</p>"
+
+msgid "archive.archivesPageNumber"
+msgstr "Архива - страна {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Апстракт"
+
+msgid "article.authors"
+msgstr "Аутори"
+
+msgid "article.details"
+msgstr "Детаљи"
+
+msgid "article.metadata"
+msgstr "Метаподаци"
+
+msgid "article.subject"
+msgstr "Кључне речи"
+
+msgid "author.submit"
+msgstr "Нова предаја"
+
+msgid "common.homePageHeader.altText"
+msgstr "Заглавље насловне стране"
+
+msgid "common.payment"
+msgstr "Плаћање"
+
+msgid "common.payments"
+msgstr "Плаћања"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Анализа података"
+
+msgid "default.genres.dataSet"
+msgstr "Скуп података"
+
+msgid "default.genres.researchInstrument"
+msgstr "Истраживачки инструмент"
+
+msgid "default.genres.researchMaterials"
+msgstr "Истраживачки материјал"
+
+msgid "default.genres.researchResults"
+msgstr "Истраживачки резултати"
+
+msgid "default.genres.sourceTexts"
+msgstr "Изворни текстови"
+
+msgid "default.genres.transcripts"
+msgstr "Транскрипт"
+
+msgid "default.groups.abbrev.editor"
+msgstr "JE"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "Р"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "SubM"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Рецензент"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Менаџер претплата"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Рецензенти"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Менаџери претплата"
+
+msgid "editor.article.coverImage"
+msgstr "Слика насловне стране"
+
+msgid "editor.issues.pages"
+msgstr "Стране"
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Било који фајл који је већ био постављен на сервер у било којој фази пријаве чланка може бити додат на лситу за Коректуру означавањем Укључи кутије испод и кликом на Претрага: сви доступни фајлови ће бити излистани и одабрани за укључење."
+
+msgid "editor.submissionArchive"
+msgstr "Архива предаја"
+
+msgid "grid.action.addGalley"
+msgstr "Додај фајл приказа"
+
+msgid "grid.action.approveProof"
+msgstr "Одобри пртобну копију за укључивање у приказ."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Ова пробна копија је одобрена за укључивање у приказ."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Одобри ову пробну копију за објављивање.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Уклони одобрење за ову пробну копију.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Одобрена пробна копија"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Одобрено"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Чека се одобрење"
+
+msgid "grid.genres.title.short"
+msgstr "Компоненте"
+
+msgid "help.goToEditPage"
+msgstr "Уреди {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Повратак на резултате претраживања"
+
+msgid "log.editor.archived"
+msgstr "Пријава {$submissionId} је архивирана."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} је додељен као уредник прлога {$submissionId}."
+
+msgid "log.editor.restored"
+msgstr "Пријава {$submissionId} је враћена у уређивачки поступак."
+
+msgid "log.proofread.assign"
+msgstr "Коректура прилога {$submissionId} додељена је {$proofreaderName} од стране {$assignerName}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} је поставио прилог {$submissionId} у распоред за издавање."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} је прихватио израду {$round}. круга рецензије за прилог {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} је одбио израду {$round}. круга рецензије за прилог {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "Крајњи рок за {$round}. круг рецензије за прилог {$submissionId} за рецензента {$reviewerName} је промењен на {$reviewDueDate}."
+
+msgid "manager.language.forms"
+msgstr "Обрасци"
+
+msgid "manager.language.submissions"
+msgstr "Пријављени чланци"
+
+msgid "manager.language.ui"
+msgstr "УИ"
+
+msgid "manager.people.allUsers"
+msgstr "Сви уписани корисници"
+
+msgid "manager.people.confirmDisable"
+msgstr "Да ли желите да онемогућите овог корисника? Ово ће спречити корисника да се пријави у систем.\n\nОпционо можете проследити кориснику разлог зашто сте му онемогућили налог."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Упиши постојећег корисника"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Одабери корисника (или неколико корисника) да их спојите у један налог (нпр. кад неко користи два налога). Налог(зи) које одаберете че најпре бити обрисани а пријављени чланци, задаци, доделе задатака и сл. ће бити додељени другом налогу."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Одаберите корисника којем желите да доделите ауторства, задатке итд. претходног корисника."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Није потребан апстракт"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Да ли сте сигурни да желите трајно обрисати ову рубрику?"
+
+msgid "manager.sections.create"
+msgstr "Креирај рубрику"
+
+msgid "manager.sections.policy"
+msgstr "Правила рубрике"
+
+msgid "manager.sections.wordCount"
+msgstr "Број речи"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "Ограничи број речи за апстракт за ову секцију (0 за без ограничења)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Садржај"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Додај елемент \"О\" (о нама, о часопису)"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Додај елемент \"Контролна листа\""
+
+msgid "manager.setup.addItem"
+msgstr "Додај елемент"
+
+msgid "manager.setup.addNavItem"
+msgstr "Додај елемент"
+
+msgid "manager.setup.addSponsor"
+msgstr "Додај организацију подршке"
+
+msgid "manager.setup.announcements"
+msgstr "Обавештења"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Унесите додатне информације које ће бити приказане читаоцима на страници Обавештења."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "5. корак Прилагођавање изгледа"
+
+msgid "manager.setup.details"
+msgstr "Детаљи"
+
+msgid "manager.setup.discipline"
+msgstr "Академска дисциплина и поддисциплине"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(нпр. Историја; Образовање; Социологија; Психологија; Студије културе; Право)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Одлука уредника"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Адреса за враћене поруке"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Све неиуспоручене поруке ће се вратити на ову адресу"
+
+msgid "manager.setup.emailSignature"
+msgstr "Потпис"
+
+msgid "manager.setup.emails"
+msgstr "Емаил идентификација"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Омогућите да Управник часописа додаје обавештења."
+
+msgid "manager.setup.focusAndScope"
+msgstr "Фокус и опсег"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "За ауторе да индексирају свој рад"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Потребна је примарна контакт е-адреса."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Потребно је примарно име за контакт."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Потребан је број рецензената по пријављеном чланку."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Потреббна је е-адреса особе за техничку подршку."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Потребно је име особе за техничку подршку."
+
+msgid "manager.setup.generalInformation"
+msgstr "Опште информације"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Корак 1.  Идемо у детаље"
+
+msgid "manager.setup.guidelines"
+msgstr "Смернице"
+
+msgid "manager.setup.information"
+msgstr "Информације"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "За ауторе"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "За библиотекаре"
+
+msgid "manager.setup.information.forReaders"
+msgstr "За читаоце"
+
+msgid "manager.setup.institution"
+msgstr "Институција"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Ставки по страни"
+
+msgid "manager.setup.labelName"
+msgstr "Име етикете"
+
+msgid "manager.setup.lists"
+msgstr "Листе"
+
+msgid "manager.setup.look"
+msgstr "Изглед"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Управљање и основни кораци уређивања"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Управљање и подешавање објављивања"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Није постављен на сервер фајл слике."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Нема постављених страница стила."
+
+msgid "manager.setup.note"
+msgstr "Напомена"
+
+msgid "manager.setup.numPageLinks"
+msgstr "Везе страница"
+
+msgid "manager.setup.onlineIssn"
+msgstr "Онлајн ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Политике"
+
+msgid "manager.setup.printIssn"
+msgstr "Штампани ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Финалне инструкције"
+
+msgid "manager.setup.publisher"
+msgstr "Издвач"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Повезивање референци"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Корисници морају бити регистровани и пријављени да би приступили садржају отвореног приступа."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Упутство за рецензију"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Аутоматски подсетници имејлом"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Рецензенти ће имати приступ пријављеном чланку тек након што прихвате рецензију."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Укључи приступ рецензента једним кликом."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Иидексирање претраживачима"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Напишите кртак опис часописа који могу приказати претраживачи кад приказују резултате претраге."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Секције и уредници секција"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Увек покажи везе прем финалним копијама и укажи на ограничен приступ."
+
+msgid "manager.setup.subjectExamples"
+msgstr "(нпр. Фотосинтеза; Црне рупе; Проблем четверобојне мапе; Бајезианска теорија)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Кључне речи"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Напишите примере кључних речи или тема као смернице за ауторе."
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Упутство за пријављивање чланка"
+
+msgid "manager.setup.submissions.description"
+msgstr "Упутсво ауторима, ауторска права и индексирање (уклјучујући регистрацију)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(нпр., Историјско истраживање; Квазиекспериментално; Литерарна анализа; АНкета/интервју)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Тип (метод/приступ)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Напишите примере релевантних типова истраживања, метода и приступа овом пољу"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Слика наслова"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Текст наслова"
+
+msgid "manager.setup.userRegistration"
+msgstr "Регистрација корисника"
+
+msgid "navigation.infoForAuthors"
+msgstr "За ауторе"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Информације за ауторе"
+
+msgid "navigation.infoForLibrarians"
+msgstr "За библиотекаре"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Информације за библиотекаре"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Чека се одобрење."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Додели корисника да креира пробне копије користећи Додај линк у листи "
+"Учесника."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Очекујемо пробне копије."
+
+msgid "notification.type.editing"
+msgstr "Догађаји у уредништву"
+
+msgid "notification.type.reviewing"
+msgstr "Догађаји у читалачком делу"
+
+msgid "notification.type.site"
+msgstr "Догађаји на сајту"
+
+msgid "notification.type.submissions"
+msgstr "Догађаји у делу за предаје"
+
+msgid "notification.type.userComment"
+msgstr "Читаоц је коментарисао \"{$title}\""
+
+msgid "reviewer.article.recommendation"
+msgstr "Препорука"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Кораци рецензије"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Одаберите препоруку из менија. Препоруку можете одабрати тек након што сте приложили текст рецензије или фајл са рецензијом. Тиме завршавате поступак рецензије и више не можете допуњавати рецензију."
+
+msgid "search.authorDetails"
+msgstr "Детаљи о аутору"
+
+msgid "search.results.orderBy"
+msgstr "Поређај резултате по"
+
+msgid "search.results.orderBy.author"
+msgstr "Аутор"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Популарност (све време)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Популарност (последњи месец)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Релевантност"
+
+msgid "search.results.orderDir.asc"
+msgstr "Растући"
+
+msgid "search.results.orderDir.desc"
+msgstr "Опадајући"
+
+msgid "section.abbreviation"
+msgstr "Скраћеница"
+
+msgid "section.section"
+msgstr "Рубрика"
+
+msgid "section.title"
+msgstr "Наслов рубрике"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "За уредника и аутора"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Само за уредника"
+
+msgid "submission.complete"
+msgstr "Одобрено"
+
+msgid "submission.copyediting"
+msgstr "Лектура"
+
+msgid "submission.dashboard.view.published"
+msgstr "Објављено"
+
+msgid "submission.forTheEditors"
+msgstr "За читаоце"
+
+msgid "submission.incomplete"
+msgstr "Чекам одобрење"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "URL за садржај на удаљеном серверу"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Овај пробни отисак ће бити доступан на посебном сајту."
+
+msgid "submission.pageProofs"
+msgstr "Лектура"
+
+msgid "submission.queries.production"
+msgstr "Продукционе дискусије"
+
+msgid "submission.round"
+msgstr "Круг {$round}"
+
+msgid "submission.stage.published"
+msgstr "Објављено"
+
+msgid "submission.status.published"
+msgstr "Објављено"
+
+msgid "submission.submit.contributorRole"
+msgstr "Улоге сарадника"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Започните предају новог рада у"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Предаја новог рада"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Изјава о приватности"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Чеклиста предаје"
+
+msgid "submission.submit.userGroup"
+msgstr "Предај у мојој улози као..."
+
+msgid "submissions.queuedReview"
+msgstr "У рецензији"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Тражени комплетан број није пронађен."
+
+msgid "user.profile.profileImage"
+msgstr "Слика профила"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Лозинка коју сте унели није довољно дуга."
+
+msgid "user.register.otherContextRoles"
+msgstr "Захтевај следеће улоге."
+
+msgid "user.register.privacyStatement"
+msgstr "Изјава о приватности"
+
+msgid "user.register.reviewerInterests"
+msgstr "Идентификујте рецензентове интересе (суштинска подручја и истраживачке методе)."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Да, захтевам улогу {$userGroup}."
+
+msgid "section.sections"
+msgstr "Рубрике часописа"
+
+msgid "archive.archives"
+msgstr "Архива издања"

@@ -1,0 +1,89 @@
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2020-11-27 08:29+0000\n"
+"Last-Translator: mhh <mhh@centrum.sk>\n"
+"Language-Team: Slovak <http://translate.pkp.sfu.ca/projects/ojs/locale/sk_SK/"
+">\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Weblate 3.9.1\n"
+
+msgid "payment.manual"
+msgstr "Manuálna platba poplatkov"
+
+msgid "payment.manual.instructions"
+msgstr "Nastavenie manuálnej platby"
+
+#~ msgid "debug.notes.currencyListLoad"
+#~ msgstr "Nahraný zoznam mien \"{$filename}\" z XML"
+
+#~ msgid "category.category"
+#~ msgstr "Kategória"
+
+msgid "reader.purchasePrice"
+msgstr "{$price}) ({$currency}"
+
+msgid "user.role.subscriptionManager"
+msgstr "Manažér predplatného"
+
+msgid "payment.paid"
+msgstr "Zaplatené"
+
+msgid "payment.unpaid"
+msgstr ""
+
+msgid "payment.waived"
+msgstr ""
+
+msgid "payment.waive"
+msgstr "Previesť"
+
+msgid "payment.type.publication"
+msgstr "Poplatok za publikovanie"
+
+msgid "payment.requestPublicationFee"
+msgstr "Požadovaný publikačný poplatok ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Vyplňte prosím požadované položky."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Bolo vytvorené nové oznámenie."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Smernica pre konflikt záujmov"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Udalosť príspevku"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Prijať príspevok"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Požadovať prepracovanie"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Znovu predložiť na recenziu"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Podať niekde inde"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Odmietnuť príspevok"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Pozri komentáre"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Odporúčanie pre recenzné kolo {$round} príspevku {$submissionId} bolo "
+"stanovené editorom, {$editorName}, v zastúpení recenzenta {$reviewerName}."
+
+msgid "payment.payNow"
+msgstr "Zaplatiť teraz"
+
+msgid "payment.paymentReceived"
+msgstr "Platba prijatá"

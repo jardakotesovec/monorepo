@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "editor.submissionArchive"
+msgstr "Bidalketa-artxiboa"
+
+msgid "editor.monograph.recommendation"
+msgstr "Gomendioa"
+
+msgid "editor.monograph.copyediting.personalMessageToUser"
+msgstr "Erabiltzaileari mezua"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Editore bati esleituta"

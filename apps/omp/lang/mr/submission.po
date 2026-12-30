@@ -1,0 +1,178 @@
+msgid ""
+msgstr ""
+"Language: mr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.workflowType.change"
+msgstr "बदला"
+
+msgid "submission.copyedit"
+msgstr "सुसंगतता आणि अचूकता तपासणी"
+
+msgid "submission.round"
+msgstr "फेरी&nbsp;{$round}"
+
+msgid "submissions.queuedReview"
+msgstr "समीक्षणाच्या टप्प्यात"
+
+msgid "submission.metadata"
+msgstr "सादरीकरणाचा मेटाडेटा"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "यामध्ये नवीन सादरीकरणाची सुरूवात करा"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "नवीन सादरीकरण"
+
+msgid "submission.submit.privacyStatement"
+msgstr "गोपनीयता विधान"
+
+msgid "submission.submit.submissionFile"
+msgstr "सादरीकरणाची फाईल"
+
+msgid "submission.submit.nextSteps"
+msgstr "पुढील टप्पे"
+
+msgid "submission.submit.userGroup"
+msgstr "या भूमिकेतून सादर करतो..."
+
+msgid "submission.complete"
+msgstr "स्वीकृत"
+
+msgid "submission.incomplete"
+msgstr "स्वीकृतीच्या प्रतिक्षेत"
+
+msgid "submission.catalogEntry.viewSubmission"
+msgstr "सादरीकरणाचे अवलोकन करा (View)"
+
+msgid "submission.dependentFiles"
+msgstr "अवलंबित फाईल्स"
+
+msgid "submission.list.saveFeatureOrder"
+msgstr "अनुक्रम (Order) सेव्ह करा"
+
+msgid "publication.publishedIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a> मध्ये प्रकाशित."
+
+msgid "publication.scheduledIn"
+msgstr ""
+"<a href=\"{$issueUrl}\">{$issueName}</a> मध्ये प्रकाशनासाठी अनुसूचीत "
+"(शेड्यूल) केले आहे."
+
+msgid "submission.publication"
+msgstr "प्रकाशन"
+
+msgid "publication.status.published"
+msgstr "प्रकाशित"
+
+msgid "submission.status.scheduled"
+msgstr "अनुसूचीत केले (शेड्यूल्ड)"
+
+msgid "publication.status.unscheduled"
+msgstr "अनुसूचीत (शेड्यूल) केला गेला नाही"
+
+msgid "submission.publications"
+msgstr "प्रकाशने"
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr ""
+"प्रकाशनाच्या तारखेनुसार स्वामित्वाधिकार (कॉपीराईट) वर्ष स्वनियंत्रितपणे "
+"निश्चित (सेट) केले जाईल."
+
+msgid "publication.datePublished"
+msgstr "प्रकाशन दिनांक"
+
+msgid "publication.editDisabled"
+msgstr "या प्रारूपाचे प्रकाशन झाले आहे आणि त्याचे संपादन आता शक्य नाही."
+
+msgid "publication.event.published"
+msgstr "सादरीकरणाचे प्रकाशन झाले आहे."
+
+msgid "publication.event.scheduled"
+msgstr "सादरीकरण प्रकाशनासाठी अनुसूचीत केले (शेड्यूल्ड) गेले होते."
+
+msgid "publication.event.unpublished"
+msgstr "सादरीकरण अप्रकाशित होते."
+
+msgid "publication.event.versionPublished"
+msgstr "नवी आवृत्ती प्रकाशित झाली होती."
+
+msgid "publication.event.versionScheduled"
+msgstr "नवी आवृत्ती प्रकाशित करण्यासाठी अनुसूचीत केली (शेड्यूल्ड) गेली होती."
+
+msgid "publication.event.versionUnpublished"
+msgstr "प्रकाशनातून ही आवृत्ती हटवली गेली."
+
+msgid "publication.invalidSubmission"
+msgstr "प्रकाशनासाठी हे सादरीकरण उपलब्ध नाही."
+
+msgid "publication.publish"
+msgstr "प्रकाशित करा"
+
+msgid "publication.publish.requirements"
+msgstr "हे प्रकाशित करण्यापूर्वी खालील बाबींची पूर्तता करणे आवश्यक आहे."
+
+msgid "publication.required.declined"
+msgstr "नाकारलेले सादरीकरण प्रकाशित केले जात नाही."
+
+msgid "submission.license.description"
+msgstr ""
+"याचे प्रकाशन झाल्यावर परवाना आपोआप <a href='{$licenseUrl}' "
+"target='_blank'>{$licenseName}</a> वर निश्चित (सेट) केला जाईल."
+
+msgid "submission.copyrightHolder.description"
+msgstr ""
+"याचे प्रकाशन झाल्यावर {$copyright} ला स्वामित्वाधिकार (कॉपीराइट) आपोआप नियुक्"
+"त केला जाईल."
+
+msgid "submission.copyrightOther.description"
+msgstr ""
+"प्रकाशन झालेल्या सादरीकरणाचा स्वामित्वाधिकार (कॉपीराइट) खाली नमूद केलेल्यांना"
+" द्यावा."
+
+msgid "publication.unpublish"
+msgstr "अप्रकाशित करा"
+
+msgid "publication.unpublish.confirm"
+msgstr "तुम्ही प्रकाशित करू इच्छित नाही हे खात्रीपूर्वक सांगता ना?"
+
+msgid "publication.unschedule.confirm"
+msgstr "तुम्ही खात्रीने हा प्रकाशनासाठी अनुसूचीत (शेड्यूल) करू इच्छित नाही ना?"
+
+msgid "publication.version.details"
+msgstr "आवृत्ती {$version} साठी प्रकाशनाचा तपशील"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "प्रकाशनासंबंधी विचारविनिमय"
+
+msgid "chapter.volume"
+msgstr "खंड"
+
+msgid "editor.submission.decision.backToReview"
+msgstr "पुनर्समीक्षणासाठी"
+
+msgid "editor.submission.decision.backToReview.description"
+msgstr ""
+"हे सादरीकरण स्वीकारण्याचा निर्णय फिरवून ते पुनर्समीक्षणाच्या टप्प्यावर पाठवा."
+
+msgid "editor.submission.decision.backToReview.log"
+msgstr ""
+"{$editorName} ने हे सादरीकरण स्वीकारण्याचा निर्णय फिरवून ते पुनर्समीक्षणाच्या"
+" टप्प्यावर पाठवले."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "समीक्षणाच्या टप्प्यावर परतवले"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed.description"
+msgstr "सादरीकरण {$title}, समीक्षणाच्या टप्प्यावर परत पाठवले गेले."
+
+msgid "publication.chapter.licenseUrl"
+msgstr "परवान्याचा URL"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "प्रारंभिक सादरीकरण पूर्ण झाले."

@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "Kontaktai"
+
+msgid "article.abstract"
+msgstr "Santrauka"
+
+msgid "article.authors"
+msgstr "Autoriai"
+
+msgid "article.details"
+msgstr "Išsami informacija"
+
+msgid "article.metadata"
+msgstr "Metaduomenys"
+
+msgid "article.subject"
+msgstr "Reikšminiai žodžiai"
+
+msgid "common.payment"
+msgstr "Mokestis"
+
+msgid "editor.article.coverImage"
+msgstr "Viršelio atvaizdas"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Formos"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Vartotojas, norintis matyti atvirosios prieigos turinį, turi užsiregistruoti "
+"arba prisijungti."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Neaktyvus)"
+
+msgid "reviewer.article.recommendation"
+msgstr "Rekomendacija"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Recenzavimo eiga"
+
+msgid "search.authorDetails"
+msgstr "Apie autorių"
+
+msgid "search.results.orderBy"
+msgstr "Rikiuoti rezultatus pagal"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Autoriui ir redaktoriui"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Tik redaktoriui"
+
+msgid "submission.copyediting"
+msgstr "Redaguojami"
+
+msgid "submission.logType.review"
+msgstr "Recenzavimas"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Pateikimo kontrolinis sąrašas"
+
+msgid "submissions.published"
+msgstr "Publikuota"
+
+msgid "user.profile.profileImage"
+msgstr "Profilio atvaizdas"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Turite sutikti su šios svetainės privatumo nuostatomis."
+
+msgid "editor.issues.pages"
+msgstr "Puslapiai"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Ši nuoroda bus pateikta tik užpildžius skyrių „Kontaktinė informacija“ puslapyje Nustatymai > Kontaktai."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Čia sukurtos recenzijos formos bus pateiktos recenzentams užbaigti, vietoje "
+"numatytosios formos, kuri yra sudaryta iš dviejų teksto langelių, pirmo „"
+"autoriui ir redaktoriui“ ir antro „redaktoriui“. Recenzijos formos gali būti "
+"skirtos konkrečiai spaudos sekcijai, o redaktoriai galės pasirinkti, kurią "
+"formą naudoti priskiriant recenzentą. Bet kokiu atveju redaktoriai galės "
+"įtraukti recenzijas atitinkamiems autoriams."

@@ -37,7 +37,7 @@ import {useProfilePageStore} from './profilePageStore.js';
 
 const {t} = useLocalize();
 const {formatShortDate} = useDate();
-const {journal} = useSessionStore();
+const {context: journal} = useSessionStore();
 const store = useProfilePageStore();
 
 // The tabs keep what was typed, so only leaving the page loses something.

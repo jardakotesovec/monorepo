@@ -1,0 +1,79 @@
+# Milutin Markovic <admin@fcjk.me>, 2024.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-12-18 14:05+0000\n"
+"Last-Translator: Milutin Markovic <admin@fcjk.me>\n"
+"Language-Team: Montenegrin <http://translate.pkp.sfu.ca/projects/ojs/locale/"
+"cnr/>\n"
+"Language: cnr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "reader.purchasePrice"
+msgstr "({$price} {$currency} )"
+
+msgid "user.role.subscriptionManager"
+msgstr "Menadžer pretplata"
+
+msgid "payment.paid"
+msgstr "Uplaćeno"
+
+msgid "payment.unpaid"
+msgstr "Neplaćeno"
+
+msgid "payment.waived"
+msgstr "Odrečeno"
+
+msgid "payment.waive"
+msgstr "Izuzeće"
+
+msgid "payment.type.publication"
+msgstr "Cijena objavljivanja članka"
+
+msgid "payment.requestPublicationFee"
+msgstr "Zatraži naknadu za objavljivanje ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Ispunite obavezana polja."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Novo obavještenje je napisano."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Smjernice o sukobu interesa"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Podnošenje događaja"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Objaviti bez izmjena"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Objaviti uz predložene izmjene"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Vratiti na recenziju"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Predložiti za objavljivanje drugdje"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Tekst nije za objavljivanje"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Pogledajte komentare"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"{$editorName} je unio u ime recenzenta {$reviewerName} preporuku za {$round}"
+". krug recenzije za prilog {$submissionId}."
+
+msgid "payment.payNow"
+msgstr "Uplatite sada"
+
+msgid "payment.paymentReceived"
+msgstr "Uplata primljena"

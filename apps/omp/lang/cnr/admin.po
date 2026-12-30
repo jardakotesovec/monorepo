@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: cnr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Naslov je obavezan."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Putanja je obavezna."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"Putanja može da sadrži samo alfanumeričke karaktere, podvlake i crtice i "
+"mora počinjati i završavati sa alfanumeričkim karakterom."

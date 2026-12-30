@@ -1,5 +1,5 @@
 node_modules
 vendor
 public
-plugins/pdf-viewer/dist
+packages/plugins/pdf-viewer/dist
 package.json

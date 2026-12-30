@@ -1,0 +1,1400 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: es\n"
+
+msgid "about.aboutContext"
+msgstr "Sobre el servidor"
+
+#, fuzzy
+msgid "about.aboutThisPublishingSystem"
+msgstr ""
+"Más información sobre el sistema de publicación, la plataforma y el flujo de "
+"trabajo de OPS/PKP."
+
+#, fuzzy
+msgid "about.aboutThisPublishingSystem.altText"
+msgstr "Proceso editorial y de publicación de OPS"
+
+msgid "about.authorGuidelines"
+msgstr "Directrices para autores/as"
+
+msgid "about.contact"
+msgstr "Contacto"
+
+msgid "about.copyrightNotice"
+msgstr "Aviso de derechos de autor/a"
+
+msgid "about.editorialPolicies"
+msgstr "Políticas de la editorial"
+
+msgid "about.focusAndScope"
+msgstr "Enfoque y alcance"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Ir a Iniciar sesión"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Realizar un nuevo envío"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Registrar"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los envíos recientes. {$login} a una cuenta existente o {$register} una nueva cuenta."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} o {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Realizar un nuevo envío a la sección <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "Ver sus envíos pendientes"
+
+msgid "about.openAccessPolicy"
+msgstr "Política de acceso abierto"
+
+msgid "about.privacyStatement"
+msgstr "Declaración de privacidad"
+
+msgid "about.publicationFrequency"
+msgstr "Frecuencia de publicación"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Lista de comprobación para la preparación de envíos"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Como parte del proceso de envío, los autores/as están obligados a comprobar que su envío cumpla todos los elementos que se muestran a continuación. Se devolverán a los autores/as aquellos envíos que no cumplan estas directrices."
+
+msgid "about.submissions"
+msgstr "Envíos"
+
+msgid "admin.contexts.contextDescription"
+msgstr "Descripción del servidor"
+
+msgid "admin.contexts.create"
+msgstr "Crear Servidor"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "La ruta sólo puede contener caracteres alfanuméricos, guiones y guiones bajos, y debe empezar y terminar con un carácter alfanumérico."
+
+msgid "admin.contexts.form.pathExists"
+msgstr "La ruta que proporcionó ya está en uso por otro servidor."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Inserte una ruta."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Se necesita un título."
+
+msgid "admin.hostedContexts"
+msgstr "Servidores alojados"
+
+msgid "admin.languages.confirmDisable"
+msgstr "¿Seguro que quiere deshabilitar esta configuración regional? Esto puede afectar a los servidores alojados que actualmente usan la configuración regional."
+
+msgid "admin.languages.confirmUninstall"
+msgstr "¿Seguro que quiere desinstalar esta configuración regional? Esto puede afectar a los servidores alojados que actualmente usan la configuración regional."
+
+msgid "admin.languages.installNewLocalesInstructions"
+msgstr "Seleccione las configuraciones regionales adicionales para instalar el soporte en este sistema. Las configuraciones regionales deben instalarse antes de que puedan ser utilizadas por los servidores alojados. Consulte la documentación de OPS para obtener información sobre cómo agregar soporte para nuevos idiomas."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Las configuraciones regionales marcadas pueden estar incompletas."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>¡NOTA!</h4>\n<p>El sistema no puede sobrescribir automáticamente el archivo de configuración. Para aplicar los cambios de configuración es necesario abrir <tt>config.inc.php</tt> en un editor de texto adecuado y reemplazar los contenidos por los del campo de texto que se muestran a continuación.</p>"
+
+msgid "admin.settings.redirect"
+msgstr "Redireccionamiento del servidor"
+
+msgid "admin.settings.redirectInstructions"
+msgstr "Las solicitudes al sitio principal serán redirigidas a este servidor. Esto puede ser útil si el sitio aloja un solo servidor, por ejemplo."
+
+msgid "admin.systemConfiguration"
+msgstr "Configuración OPS"
+
+msgid "api.emailTemplates.403.notAllowedChangeContext"
+msgstr "No tiene permiso para mover esta plantilla de correo electrónico a otro servidor."
+
+#, fuzzy
+msgid "api.publications.403.submissionsDidNotMatch"
+msgstr "La publicación que solicitó no forma parte de este envío."
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Esta sección ya no recibe envíos."
+
+msgid "api.submissions.403.cantChangeContext"
+msgstr "No puede cambiar el servidor de un envío."
+
+msgid "archive.archives"
+msgstr "Archivos"
+
+msgid "archive.archivesPageNumber"
+msgstr "Archivos - Página {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Resumen"
+
+msgid "article.articles"
+msgstr "Preprints"
+
+msgid "article.authors"
+msgstr "Autores/as"
+
+msgid "article.details"
+msgstr "Detalles"
+
+msgid "article.metadata"
+msgstr "Metadatos"
+
+msgid "article.subject"
+msgstr "Palabras clave"
+
+msgid "author.submit"
+msgstr "Nuevo envío"
+
+msgid "author.submit.notAccepting"
+msgstr "Este servidor no acepta envíos en este momento."
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} elementos"
+
+msgid "catalog.category.heading"
+msgstr "Todos los ítems"
+
+msgid "common.homePageHeader.altText"
+msgstr "Encabezado de la página inicial"
+
+msgid "common.payment"
+msgstr "Pago"
+
+msgid "common.payments"
+msgstr "Pagos"
+
+msgid "common.publication"
+msgstr "Preprint"
+
+msgid "common.publications"
+msgstr "Preprints"
+
+msgid "common.software"
+msgstr "Open Preprint Systems"
+
+msgid "context.context"
+msgstr "Servidor"
+
+msgid "context.contexts"
+msgstr "Servidores"
+
+msgid "context.current"
+msgstr "Servidor actual:"
+
+msgid "context.select"
+msgstr "Cambie a otro servidor:"
+
+msgid "default.contextSettings.forAuthors"
+msgstr "¿Interesado en enviar a este servidor? Recomendamos que revise la página <a href=\"{$indexUrl}/{$contextPath}/about\">Acerca de</a> para conocer las políticas, así como la <a href=\"{$indexUrl}/{$contextPath}/about/submissions#authorGuidelines\">Directrices del autor</a>. Los autores deben <a href=\"{$indexUrl}/{$contextPath}/user/register\"> registrarse</a> antes de enviar o, si ya está registrado, pueden simplemente <a href=\"{$ indexUrl}/index/log in\">iniciar sesión </a> y comenzar el proceso."
+
+#, fuzzy
+msgid "default.contextSettings.forLibrarians"
+msgstr ""
+"Alentamos a los bibliotecarios de investigación a enumerar este servidor "
+"entre las existencias de su biblioteca. Además, vale la pena señalar que el "
+"sistema de publicación de código abierto de este servidor es adecuado para "
+"que las bibliotecas alojen a los miembros de su facultad (ver <a href="
+"\"http://pkp.sfu.ca\"> Proyecto de conocimiento público </a>)."
+
+msgid "default.contextSettings.forReaders"
+msgstr "Alentamos a los lectores a registrarse en el servicio de notificaciones de publicación para este servidor. Utilice el enlace <a href=\"{$indexUrl}/{$contextPath}/user/register\"> Registrarse </a> en la parte superior de la página principal. Esta lista también permite al servidor reclamar un cierto nivel de soporte o lectores. Consulte la <a href=\"{$indexUrl}/{$contextPath}/about/submissions#privacyStatement\"> Declaración de privacidad </a>, que garantiza a los lectores que su nombre y dirección de correo electrónico no se utilizarán para otros fines."
+
+msgid "default.contextSettings.openAccessPolicy"
+msgstr "Este servidor proporciona acceso abierto inmediato a su contenido bajo el principio de que hacer que la investigación esté disponible gratuitamente para el público apoya un mayor intercambio global de conocimiento."
+
+msgid "default.contextSettings.privacyStatement"
+msgstr "<p>Los nombres y las direcciones de correo electrónico ingresados en este sitio del servidor se utilizarán exclusivamente para los fines establecidos por este servidor y no estarán disponibles para ningún otro propósito ni para ninguna otra parte.</p>"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Análisis de los datos"
+
+msgid "default.genres.dataSet"
+msgstr "Conjunto de datos"
+
+msgid "default.genres.preprint"
+msgstr "texto preprint"
+
+msgid "default.genres.researchInstrument"
+msgstr "Instrumento de investigación"
+
+msgid "default.genres.researchMaterials"
+msgstr "Materiales de investigación"
+
+msgid "default.genres.researchResults"
+msgstr "Resultados de la investigacion"
+
+msgid "default.genres.sourceTexts"
+msgstr "Textos fuente"
+
+msgid "default.genres.transcripts"
+msgstr "Transcripciones"
+
+msgid "default.groups.abbrev.editor"
+msgstr "ER"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.manager"
+msgstr "PSM"
+
+#, fuzzy
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "SecE"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "GSus"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Revisor/a"
+
+#, fuzzy
+msgid "default.groups.name.manager"
+msgstr "Administrador de servidores"
+
+#, fuzzy
+msgid "default.groups.name.sectionEditor"
+msgstr "Editor de series"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Gestor/a de suscripción"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Revisores/as"
+
+#, fuzzy
+msgid "default.groups.plural.manager"
+msgstr "Administradores de servidores"
+
+#, fuzzy
+msgid "default.groups.plural.sectionEditor"
+msgstr "Editores de series"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Gestores/as de suscripción"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Asignar el DOI {$pubId} a este {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "Se ha asignado el DOI {$pubId}. Para editarlo visite la página de <a href=\"{$doiManagementLink}\">Gestión del DOI</a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "El DOI no puede ser asignado porque falta el sufijo personalizado."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "El DOI {$pubId} no puede ser asignado porque contiene un patrón irresoluble."
+
+msgid "doi.editor.assigned"
+msgstr "Se ha asignado un DOI a este {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Esto es una previsualización del DOI. Seleccione la casilla de verificación y guarde el formulario para asignar el DOI."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Limpiar"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "¿Seguro que quiere eliminar el DOI existente?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "El DOI no puede ser asignado porque falta el sufijo personalizado."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Asignar"
+
+msgid "doi.editor.doi.description"
+msgstr "El DOI debe empezar con {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "galerada"
+
+msgid "doi.editor.doiObjectTypeSubmission"
+msgstr "preprint"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "El sufijo DOI proporcionado ya está en uso por otro objeto publicado. Introduzca un sufijo DOI único para cada objeto."
+
+msgid "doi.editor.missingParts"
+msgstr "No puede generar un DOI porque faltan datos en una o más partes del patrón de DOI."
+
+msgid "doi.editor.missingPrefix"
+msgstr "El DOI debe empezar con {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "El DOI no puede ser asignado porque contiene un patrón irresoluble."
+
+msgid "doi.editor.preview.objects"
+msgstr "Elemento"
+
+msgid "doi.editor.preview.publication"
+msgstr "El DOI de esta publicación será {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "No se ha asignado ningún DOI a esta publicación."
+
+msgid "doi.manager.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.description"
+msgstr "Configure el complemento DOI para poder administrar y usar DOI en OPS:"
+
+#, fuzzy
+msgid "doi.manager.settings.doiObjectsRequired"
+msgstr "Elija los objetos a los que se deben asignar los DOI."
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Reasignar DOIs"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "¿Seguro que quiere eliminar todos los DOI existentes?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Si cambia su configuración, los DOIs que ya han sido asignados no se verán afectados. Si lo desea, cuando guarde la configuración del DOI, use este botón para borrar todos los DOIs existentes y que los nuevos ajustes también tengan efecto sobre los identificadores ya asignados."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Introduzca el patrón del sufijo DOI para galeradas."
+
+msgid "doi.manager.settings.doiSuffixPattern"
+msgstr "Use el patrón ingresado a continuación para generar sufijos DOI. Use %j para las iniciales del servidor %a para la ID de preprint de OPS, %g para la ID de la galera de OPS, %f para la ID de archivo de OPS y %x para el \"Identificador Personalizado\"."
+
+msgid "doi.manager.settings.doiSuffixPattern.example"
+msgstr "Por ejemplo, %j.%a podría crear un DOI como 10.1234/server_initials.12345"
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "para galeradas"
+
+msgid "doi.manager.settings.doiSuffixPattern.submissions"
+msgstr "para preprints"
+
+msgid "doi.manager.settings.enableRepresentationDoi"
+msgstr "Galeradas"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Seleccione los objetos de publicación que tendrán Identificadores de Objetos Digitales (Digital Object Identifier, DOI) asignados:"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Imagen de portada"
+
+msgid "editor.issues.pages"
+msgstr "Páginas"
+
+msgid "editor.publicIdentificationExistsForTheSameType"
+msgstr "El identificador público '{$publicIdentifier}' ya existe para otro objeto del mismo tipo. Elija identificadores únicos para los objetos del mismo tipo dentro de su servidor."
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "El envío, {$title}, ha sido rechazado y archivado. Se han enviado todas las notificaciones, excepto las que haya decidido omitir."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Cualquier archivo que ya haya sido asignado a una fase del envío puede añadirse a la lista de corrección de originales marcando la casilla \"Añadir\" y haciendo clic en \"Buscar\": se listarán todos los archivos disponibles y podrán ser seleccionados para su inclusión."
+
+msgid "editor.submissionArchive"
+msgstr "Archivo de envíos"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "El monto del pago"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "La moneda del importe del pago, por ejemplo USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "El nombre del tipo de pago"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nVisite nuestro site para leer el <a href=\"{$announcementUrl}\">anuncio completo</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Galeradas completadas"
+
+msgid "emails.layoutRequest.subject"
+msgstr "El envío {$submissionId} está listo para producción en {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Hemos recibido una petición para cambiar su contraseña en {$siteTitle}.<br />\n<br />\nSi no hizo usted esta petición ignore este correo-e y su contraseña no cambiará. Si desea cambiar su contraseña pinche en el enlace que le mostramos a continuación.<br />\n<br />\nCambiar mi contraseña: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Confirmación de cambio de contraseña"
+
+msgid "emails.submissionAck.body"
+msgstr "<p>Estimado/a {$recipientName},</p><p>Gracias por su envío a {$contextName}. Hemos recibido su envío, \"{$submissionTitle}\", y un miembro de nuestro equipo editorial lo revisará pronto. Recibirá un correo electrónico cuando se tome una decisión inicial, y es posible que nos pongamos en contacto con usted para solicitarle más información.</p><p>Puede ver su envío y seguir su progreso a través del proceso editorial en la siguiente ubicación:</p><p>URL de envío: <a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a></p><p>Si ha cerrado sesión, puede volver a iniciar sesión con el nombre de usuario {$recipientUsername}.</p><p>Si tiene alguna pregunta, póngase en contacto conmigo desde su <a href=\"{$authorSubmissionUrl}\">panel de envío</a>.</p><p>Gracias por considerar {$contextName} como plataforma para su trabajo.</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.body"
+msgstr "<p>Estimado/a {$recipientName},</p> <p>Usted ha sido nombrado/a como coautor/a en un envío a {$contextName}. La persona que realizó el envío, {$submitterName}, proporcionó los siguientes datos:</p> <p>\"{$submissionTitle}\"<br />{$authorsWithAffiliation}</p> <p>Si alguno de estos datos es incorrecto, o si no desea ser mencionado/a como parte de este envío, por favor contácteme.</p> <p>Gracias por considerar a {$contextName} como un espacio para compartir su trabajo.</p> <p>Saludos cordiales,</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Acuse de recibo del envío"
+
+msgid "emails.postedAck.body"
+msgstr "{$recipientName}:\n\nSu preprint, “{$submissionTitle}”, ha sido publicado en línea en {$contextName}.\n\nURL del preprint: <a href=\"{$submissionUrl}\">{$submissionUrl}</a>\n\nSi tiene alguna pregunta, no dude en ponerse en contacto conmigo.\n\n{$contextSignature}"
+
+msgid "emails.postedAck.subject"
+msgstr "Confirmación de publicación del preprint"
+
+msgid "emails.submissionAckCanPost.body"
+msgstr "<p>Estimado/a {$recipientName},</p><p>Gracias por su envío a {$contextName}. Este es un mensaje automático para informarle de que hemos recibido su preprint, {$submissionTitle}. Como autor de confianza, no se requiere moderación, por lo que le invitamos a <a href=\"{$authorSubmissionUrl}\">publicar su preprint</a> cuando esté listo.</p><p>Si ha cerrado sesión, puede volver a iniciar sesión con el nombre de usuario {$recipientUsername}.</p><p>Gracias por considerar {$contextName} como lugar para su trabajo.</p>{$contextSignature}"
+
+msgid "emails.userRegister.body"
+msgstr "{$recipientName} <br />\n<br />\nAhora ha sido registrado como usuario con {$contextName}. Hemos incluido su nombre de usuario y contraseña en este correo electrónico, que son necesarios para todo el trabajo con este servidor a través de su sitio web. En cualquier momento, puede solicitar que lo eliminen de la lista de usuarios del servidor poniéndose en contacto conmigo. <br />\n<br />\nNombre de usuario: {$recipientUsername} <br />\nContraseña: {$password} <br />\n<br />\nGracias <br />\n{$signature}"
+
+msgid "emails.userRegister.subject"
+msgstr "Registro en el servidor"
+
+msgid "emails.userValidateContext.body"
+msgstr "Estimado/a {$recipientName}<br />\n<br />\nHa creado una cuenta de usuario/a en {$contextName}, pero antes de poder utilizarla debe validar su correo electrónico. Para ello, simplemente haga clic en el siguiente enlace:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nGracias,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Valide su cuenta"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nHa creado una cuenta en {$siteTitle}, pero antes de poder utilizarla, debe validar su email. Para hacerlo, simplemente haga clic en el siguiente enlace:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nGracias,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Valide su cuenta"
+
+msgid "grid.action.addGalley"
+msgstr "Añadir galerada"
+
+msgid "grid.action.approveProof"
+msgstr "Aceptar esta prueba para incluirla en la galerada."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Esta prueba ha sido aceptada para su inclusión en la galerada."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Aceptar esta galerada para su publicación.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Cancelar la aceptación de esta galerada.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Aceptación de galerada"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Aceptado"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Esperando aceptación"
+
+msgid "grid.genres.title"
+msgstr "Componentes del preprint"
+
+msgid "grid.genres.title.short"
+msgstr "Componentes"
+
+msgid "help.goToEditPage"
+msgstr "Editar {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Volver a los resultados de la búsqueda"
+
+msgid "index.latestPreprints"
+msgstr "Últimos preprints"
+
+msgid "log.editor.archived"
+msgstr "El envío {$submissionId} se archivó."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} ha sido asignado/a como editor/a para el envío {$submissionId}."
+
+msgid "log.editor.restored"
+msgstr "El envío {$submissionId} se volvió a poner en cola."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} asignó a {$proofreaderName} la corrección de pruebas del envío {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} envió {$submissionId} a planificación."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} aceptó la ronda de revisión {$round} para el envío {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} rechazó la ronda de revisión {$round} para el envío {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "La fecha límite para la ronda de revisión {$round} del envío {$submissionId} de {$reviewerName} se estableció para {$reviewDueDate}."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Envío rechazado"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Galeradas completas"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Nueva versión creada"
+
+msgid "manager.dois.filters.workflow"
+msgstr "Flujo de trabajo"
+
+msgid "manager.institutions.noContext"
+msgstr "No se pudo encontrar la editorial de esta institución."
+
+msgid "manager.distribution.publishingMode"
+msgstr "Modo de publicación"
+
+msgid "manager.distribution.publishingMode.none"
+msgstr ""
+"OPS no se utilizará para publicar los contenidos del servidor en línea."
+
+msgid "manager.distribution.publishingMode.openAccess"
+msgstr "El servidor proporcionará acceso abierto a sus contenidos."
+
+msgid "manager.language.confirmDefaultSettingsOverwrite"
+msgstr "Esto reemplazará cualquier configuración de servidor específica local que haya tenido para esta localidad"
+
+msgid "manager.language.forms"
+msgstr "Formularios"
+
+msgid "manager.language.submissions"
+msgstr "Envíos"
+
+msgid "manager.language.ui"
+msgstr "IU"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Este enlace solo se mostrará si ha completado la sección Información de contacto en Ajustes > Contacto."
+
+msgid "manager.people.allUsers"
+msgstr "Todos los usuarios/as registrados"
+
+msgid "manager.people.confirmDisable"
+msgstr "¿Deshabilitar este usuario/a? Esta acción no permitirá al usuario/a iniciar sesión en el sistema. \n\nOpcionalmente puede indicar el motivo por el cual se ha deshabilitado la cuenta."
+
+msgid "manager.people.confirmRemove"
+msgstr "¿Eliminar este usuario de este servidor? Esta acción anulará la inscripción del usuario de todos los roles dentro de este servidor."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Asignar un rol a un usuario/a existente"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Seleccione un usuario/a (o varios) para fusionar con otra cuenta de usuario/a (p. ej., si se tienen dos cuentas de usuario/a). Las cuentas seleccionadas en primer lugar se eliminarán, y los envíos, tareas, etc. se atribuirán a la segunda cuenta."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Seleccione el usuario/a final al que se le atribuirán las autorías, tareas de edición, etc. de los usuarios/as anteriores."
+
+msgid "manager.people.noAdministrativeRights"
+msgstr "Lo sentimos, no tiene derechos administrativos sobre este usuario. Esto puede deberse a que: <ul> <li>El usuario es administrador del sitio</li> <li>El usuario está activo en servidores que no administra</li> </ul>Esta tarea debe ser realizada por un administrador del sitio."
+
+msgid "manager.publication.library"
+msgstr "Biblioteca del servidor de preprints"
+
+#, fuzzy
+msgid "manager.sections.abstractsNotRequired"
+msgstr "No requiere resúmenes"
+
+#, fuzzy
+msgid "manager.sections.alertDelete"
+msgstr ""
+"Antes de que pueda ser eliminada esta serie, debe mover las preimpresiones "
+"publicadas dentro a otras series."
+
+#, fuzzy
+msgid "manager.sections.confirmDelete"
+msgstr "¿Seguro que quiere eliminar esta serie de forma permanente?"
+
+#, fuzzy
+msgid "manager.sections.create"
+msgstr "Crear serie"
+
+#, fuzzy
+msgid "manager.sections.policy"
+msgstr "Política de serie"
+
+msgid "manager.sections.wordCount"
+msgstr "Recuento de palabras"
+
+#, fuzzy
+msgid "manager.sections.wordCountInstructions"
+msgstr ""
+"Límite de recuentos de palabras del resumen para esta serie (0 sin límite)"
+
+msgid "manager.setup"
+msgstr "Configuración del servidor"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Contenido"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Añadir un elemento \"Acerca de\""
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Añadir un elemento de lista de comprobación"
+
+msgid "manager.setup.addItem"
+msgstr "Añadir elemento"
+
+msgid "manager.setup.addNavItem"
+msgstr "Añadir elemento"
+
+msgid "manager.setup.addSponsor"
+msgstr "Añadir patrocinador"
+
+msgid "manager.setup.announcements"
+msgstr "Avisos"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Introducción"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Introduzca la información adicional que ha de mostrarse en la página Avisos."
+
+msgid "manager.setup.contextAbout"
+msgstr "Sobre el servidor"
+
+#, fuzzy
+msgid "manager.setup.contextAbout.description"
+msgstr ""
+"Incluya cualquier información sobre su servidor que pueda ser de interés "
+"para lectores o autores. Esto podría incluir su política de acceso abierto, "
+"el enfoque y el alcance del servidor, el aviso de derechos de autor, la "
+"divulgación del patrocinio, el historial del servidor y una declaración de "
+"privacidad."
+
+msgid "manager.setup.contextInitials"
+msgstr "Iniciales del servidor"
+
+msgid "manager.setup.contextSummary"
+msgstr "Resumen del servidor"
+
+msgid "manager.setup.contextThumbnail"
+msgstr "Miniatura del servidor"
+
+msgid "manager.setup.contextThumbnail.description"
+msgstr ""
+"Un pequeño logotipo o representación del servidor que se puede usar en "
+"listas de servidores."
+
+msgid "manager.setup.contextTitle"
+msgstr "Título del servidor"
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Paso 5. Apariencia personalizada"
+
+msgid "manager.setup.details"
+msgstr "Detalles"
+
+msgid "manager.setup.disableSubmissions.description"
+msgstr "Impida que los usuarios envíen nuevos preprints al servidor. Los envíos pueden desactivarse para secciones individuales del servidor en la página de configuración <a href=\"{$url}\">Secciones del servidor</a>."
+
+msgid "manager.setup.disableSubmissions.notAccepting"
+msgstr "Este servidor no acepta envíos en este momento. Visite la configuración del workflow para permitir los envíos."
+
+msgid "manager.setup.disableUserRegistration"
+msgstr "El Administrador del servidor registrará todas las cuentas de usuario."
+
+msgid "manager.setup.discipline"
+msgstr "Disciplina académica y subdisciplinas"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(p. ej., historia, educación, sociología, psicología, estudios culturales, derecho)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Decisión del editor/a"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Dirección para los mensajes devueltos"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Si un correo electrónico no se puede enviar, se recibirá un mensaje de error en esta dirección."
+
+msgid "manager.setup.emailBounceAddress.disabled"
+msgstr "Para enviar correos electrónicos que no se pueden entregar a una dirección de devolución, el administrador del sitio debe habilitar la opción <code>allow_envelope_sender</code> en el archivo de configuración del sitio. La configuración del servidor puede ser necesaria, como se indica en la documentación de OPS."
+
+msgid "manager.setup.emailSignature"
+msgstr "Firma"
+
+#, fuzzy
+msgid "manager.setup.emailSignature.description"
+msgstr ""
+"Los correos electrónicos preparados que envía el sistema en nombre del "
+"servidor tendrán la siguiente firma agregada al final."
+
+msgid "manager.setup.emails"
+msgstr "Identificación del correo electrónico"
+
+msgid "manager.setup.enableAnnouncements.description"
+msgstr "Se pueden publicar anuncios para informar a los lectores sobre noticias y eventos del servidor. Los anuncios publicados aparecerán en la página de Anuncios."
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Habilitar avisos"
+
+msgid "manager.setup.enableUserRegistration"
+msgstr "Los visitantes pueden registrar una cuenta de usuario con el servidor."
+
+msgid "manager.setup.focusAndScope"
+msgstr "Objeto y alcance"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Instrucciones de indexación para los autores/as"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Especifique el correo electrónico de contacto principal."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Especifique el nombre del contacto principal."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Especifique el número de revisores/as por envío."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Especifique el correo electrónico secundario."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Especifique el nombre secundario."
+
+msgid "manager.setup.generalInformation"
+msgstr "Información general"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Paso 1. Profundizar en los detalles"
+
+msgid "manager.setup.guidelines"
+msgstr "Indicaciones"
+
+#, fuzzy
+msgid "manager.setup.identity"
+msgstr "Identidad del servidor"
+
+msgid "manager.setup.information"
+msgstr "Información"
+
+msgid "manager.setup.information.description"
+msgstr "Breves descripciones del servidor para bibliotecarios y futuros autores y lectores. Estas están disponibles en la barra lateral del sitio cuando se agrega el bloque de información."
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Para autores/as"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Para bibliotecarios/as"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Para lectores/as"
+
+msgid "manager.setup.institution"
+msgstr "Institución"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Elementos por página"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Limitar el número de ítems (por ejemplo, envíos, usuarios/as o asignaciones de edición) que mostrar en una lista antes de mostrar los ítems subsiguientes en otra página."
+
+msgid "manager.setup.journalAbbreviation"
+msgstr "Abreviatura del servidor"
+
+msgid "manager.setup.labelName"
+msgstr "Nombre de la etiqueta"
+
+msgid "manager.setup.lists"
+msgstr "Listas"
+
+msgid "manager.setup.look"
+msgstr "Apariencia"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Gestión de los pasos básicos de la editorial"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Gestión y configuración de la publicación"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "No se cargó ningún archivo de imagen."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "No se cargó ninguna hoja de estilo."
+
+msgid "manager.setup.note"
+msgstr "Nota"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Mostrar en la página de inicio"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Cantidad de avisos que mostrar en la página de inicio. Déjelo vacío para no mostrar ninguno."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Enlaces de la página"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Limitar el número de enlaces que mostrar en las páginas subsiguientes de una lista."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN en línea"
+
+msgid "manager.setup.policies"
+msgstr "Políticas"
+
+msgid "manager.setup.printIssn"
+msgstr "Imprimir ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Instrucciones de corrección de pruebas"
+
+msgid "manager.setup.publisher"
+msgstr "Editorial"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Enlaces de referencia"
+
+msgid "manager.setup.resetPermissions"
+msgstr "Restablecer permisos de preprint"
+
+msgid "manager.setup.resetPermissions.confirm"
+msgstr "¿Está seguro de que desea restablecer los datos de permisos para todos los preprints? Esta acción no se puede deshacer."
+
+msgid "manager.setup.resetPermissions.success"
+msgstr "Los permisos de preprints se han restablecido con éxito."
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Los usuarios/as deben registrarse e iniciar sesión para ver el contenido de acceso abierto."
+
+msgid "manager.setup.restrictSiteAccess"
+msgstr "Los usuarios deben estar registrados e iniciar sesión para ver el contenido de acceso abierto."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Indicaciones para la revisión"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Recordatorios de correo automáticos"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Restringir el acceso al archivo"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Permitir que los revisores/as tengan acceso a los archivos de envío sólo después de que éstos/as hayan aceptado la revisión."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Acceso para revisores/as con un solo clic"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Incluir un enlace seguro en el correo electrónico de invitación para los revisores/as."
+
+msgid "manager.setup.searchDescription.description"
+msgstr "Proporcione una breve descripción (50-300 caracteres) del servidor para que los motores de búsqueda pueden mostrar al incluir el servidor en los resultados de búsqueda."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Indización en buscadores"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Ayude a buscadores como Google a descubrir y mostrar su sitio. Para ello le animamos a enviar su <a href=\"{$sitemapUrl}\" target=\"_blank\">mapa del sitio</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Secciones y editores/as de secciones"
+
+msgid "manager.setup.selectCountry"
+msgstr "Seleccione el país donde este servidor está localizado o el país de la dirección postal del servidor o del editor."
+
+msgid "manager.setup.serverAbbreviation"
+msgstr "Abreviatura del servidor"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Mostrar siempre los enlaces de galeradas e indicar que el acceso es restringido."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Acceso al sitio"
+
+msgid "manager.setup.siteAccess.viewContent"
+msgstr "Ver contenido de preprint"
+
+msgid "manager.setup.sponsoringOrganization"
+msgstr "Organización patrocinadora"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(p. ej., fotosíntesis; agujeros negros; Teorema de los cuatro colores; Teoría de Bayes)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Palabras clave"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Proporcione ejemplos de palabras clave y temas que sirvan de guía para los autores/as"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Indicaciones para el envío"
+
+msgid "manager.setup.submissions.description"
+msgstr "Indicaciones para los autores/as, derechos de autor/a e indexación (incluido el registro)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(p. ej., investigación histórica; casi experimental; análisis literario; encuesta/entrevista)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Tipo (método/enfoque)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Proporcione ejemplos de tipos de investigación, métodos y enfoques para este campo"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Título en formato de imagen"
+
+#, fuzzy
+msgid "manager.setup.useStyleSheet"
+msgstr "Hoja de estilo del servidor"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Título en formato de texto"
+
+msgid "manager.setup.userRegistration"
+msgstr "Registro de usuarios/as"
+
+msgid "navigation.infoForAuthors"
+msgstr "Para autores/as"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Información para autores/as"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Para bibliotecarios/as"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Información para bibliotecarios/as"
+
+msgid "navigation.skip.about"
+msgstr "Saltar a sobre el servidor"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Esperando aceptación."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Asigne la persona encargada de la maquetación mediante la opción \"Asignar\" "
+"del panel de participantes."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Esperando galeradas."
+
+msgid "notification.type.editing"
+msgstr "Edición de eventos"
+
+msgid "notification.type.public"
+msgstr "Avisos públicos"
+
+msgid "notification.type.reviewing"
+msgstr "Revisar eventos"
+
+msgid "notification.type.site"
+msgstr "Eventos del sitio"
+
+msgid "notification.type.submissions"
+msgstr "Eventos de los envíos"
+
+msgid "notification.type.userComment"
+msgstr "Un lector/a hizo un comentario en \"{$title}\""
+
+msgid "preprint.entry"
+msgstr "Entrada de preprint"
+
+msgid "publication.copyrightYearBasis.issueDescription"
+msgstr "El año del copyright se asignará automáticamente cuando esto se publique."
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr "El año del copyright se asignará automáticamente basado en la fecha de publicación."
+
+msgid "publication.datePublished"
+msgstr "Fecha de publicación"
+
+msgid "publication.editDisabled"
+msgstr "Esta versión ha sido publicada y no puede ser editada."
+
+msgid "publication.editorEditWarning"
+msgstr "Atención: Esta versión ya ha sido publicada. Editarla podría tener impacto en el contenido publicado."
+
+msgid "publication.event.published"
+msgstr "El envío ha sido publicado."
+
+msgid "publication.event.scheduled"
+msgstr "El envío ha sido programado para ser publicado."
+
+msgid "publication.event.unpublished"
+msgstr "El envío ha sido retirado de publicación."
+
+msgid "publication.event.versionPublished"
+msgstr "Una nueva versión se publicó."
+
+msgid "publication.event.versionScheduled"
+msgstr "Una nueva versión se programó para ser publicada."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Esta versión fue retirada de publicación y ya no está disponible publicamente."
+
+msgid "publication.galley.downloads"
+msgstr "Descargas: {$downloads}"
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inactivo)"
+
+msgid "publication.invalidSubmission"
+msgstr "El envío para este preprint no pudo encontrarse."
+
+msgid "publication.publicationDate"
+msgstr "Fecha de publicación"
+
+msgid "publication.publish"
+msgstr "Publicación."
+
+#, fuzzy
+msgid "publication.publish.confirmation"
+msgstr ""
+"Se han cumplido todos los requisitos de publicación. ¿Está seguro de que "
+"quiere publicar esto?"
+
+msgid "publication.publish.requirements"
+msgstr "Los siguientes requisitos deben cumplirse antes de que esto pueda publicarse."
+
+msgid "publication.publishedIn"
+msgstr "Publicado en <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.relation.description"
+msgstr "Por favor indicar si este preprint ha sido publicado o envado para publicación en otra plataforma."
+
+#, fuzzy
+msgid "publication.relation.label"
+msgstr "Enviado para publicación"
+
+msgid "publication.relation.none"
+msgstr "El preprint no ha sido enviado para publicación."
+
+msgid "publication.relation.published"
+msgstr "Este preprint ha sido publicado como es otra plataforma."
+
+msgid "publication.relation.vorDoi"
+msgstr "DOI del artículo publicado"
+
+msgid "publication.required.declined"
+msgstr "Un envío rechazado no puede publicarse."
+
+msgid "publication.scheduledIn"
+msgstr "Programado para publicarse en <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.status.published"
+msgstr "Publicado"
+
+msgid "publication.status.unscheduled"
+msgstr "Retirado de publicación"
+
+msgid "reviewer.article.recommendation"
+msgstr "Recomendación"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Pasos de revisión"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Seleccione una recomendación y envíe la revisión para completar el proceso. Debe introducir la revisión o subir un archivo antes de seleccionar una recomendación."
+
+msgid "search.authorDetails"
+msgstr "Detalles de autor/a"
+
+msgid "search.results.orderBy"
+msgstr "Ordenar resultados por"
+
+msgid "search.results.orderBy.article"
+msgstr "Título de preprint"
+
+msgid "search.results.orderBy.author"
+msgstr "Autor/a"
+
+#, fuzzy
+msgid "search.results.orderBy.date"
+msgstr "Fecha de publicación"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Popularidad (histórico)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Popularidad (último mes)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relevancia"
+
+msgid "search.results.orderDir.asc"
+msgstr "Ascendente"
+
+msgid "search.results.orderDir.desc"
+msgstr "Descendente"
+
+msgid "search.searchFor"
+msgstr "Buscar preimpresos para"
+
+msgid "section.abbreviation"
+msgstr "Abreviatura"
+
+msgid "section.any"
+msgstr "Cualquier sección"
+
+#, fuzzy
+msgid "section.description"
+msgstr "Descripción del Archivo de la Serie"
+
+#, fuzzy
+msgid "section.pathDescription"
+msgstr ""
+"Ruta URL de la serie. Use guiones (-) en lugar de espacios. Ejemplo: "
+"historia-cultural."
+
+msgid "section.emptySection"
+msgstr "Todavía no se ha postado nada en esta serie."
+
+msgid "section.section"
+msgstr "Sección"
+
+msgid "section.title"
+msgstr "Título de la sección"
+
+msgid "site.noJournals"
+msgstr "No hay servidores disponibles."
+
+msgid "stats.name.submissionsPublished"
+msgstr "Envíos publicados"
+
+msgid "stats.publications.abstracts"
+msgstr "Resúmenes"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Visualizaciones totales del resumen por fecha"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Visualizaciones totales del archivo por fecha"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Para el autor/a y el editor/a"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Solo para el editor/a"
+
+msgid "submission.complete"
+msgstr "Aceptado"
+
+msgid "submission.copyediting"
+msgstr "Edición"
+
+msgid "submission.dashboard.view.published"
+msgstr "Publicado"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "Programado para publicación"
+
+msgid "submission.dates"
+msgstr "Enviado {$submitted} - Postado {$published}"
+
+msgid "submission.incomplete"
+msgstr "Esperando aceptación"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "URL del contenido alojado remotamente"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Esta galerada se abrirá en una página web nueva."
+
+msgid "submission.metadataDescription"
+msgstr "Estas especificaciones se basan en el conjunto de metadatos Dublin Core, un estándar internacional utilizado para describir contenido."
+
+msgid "submission.numberOfVersions"
+msgstr "Versiones: {$numberOfVersions}"
+
+msgid "submission.pageProofs"
+msgstr "Corrección de pruebas"
+
+msgid "submission.publication"
+msgstr "Preprint"
+
+msgid "submission.publications"
+msgstr "Preprints"
+
+msgid "submission.queries.production"
+msgstr "Discusiones de producción"
+
+msgid "submission.round"
+msgstr "Ronda&nbsp;{$round}"
+
+msgid "submission.search"
+msgstr "Búsqueda de preprint"
+
+msgid "submission.sectionNotFound"
+msgstr "No se pudo encontrar la sección para este envío."
+
+msgid "submission.sectionOptions"
+msgstr "Opciones de sección"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Solo el personal editorial puede enviar a esta sección."
+
+msgid "submission.stage.published"
+msgstr "Publicado"
+
+msgid "submission.status.published"
+msgstr "Publicado"
+
+msgid "submission.status.scheduled"
+msgstr "Programado"
+
+msgid "submission.submit.complete.canPost"
+msgstr ""
+"Gracias por enviar su preprint. Ahora puede <a href=\"{$workflowUrl}\""
+">postar su preprint</a> públicamente."
+
+msgid "submission.submit.contributorRole"
+msgstr "Rol del colaborador"
+
+#, fuzzy
+msgid "submission.submit.coverNote"
+msgstr "Comentarios para el Editor"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Empezar un nuevo envío en"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Nuevo envío"
+
+msgid "submission.submit.noContext"
+msgstr "No se pudo encontrar el servidor de este envío."
+
+msgid "submission.submit.privacyStatement"
+msgstr "Declaración de privacidad"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Lista de verificación del envío"
+
+msgid "submission.submit.userGroup"
+msgstr "Enviar en mi rol como..."
+
+msgid "submission.title"
+msgstr "Título de preprint"
+
+msgid "submission.upload.fileContents"
+msgstr "Componente de preprint"
+
+msgid "submission.upload.selectComponent"
+msgstr "Seleccionar el componente de preprint"
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Añada la información que considere que nuestro personal editorial debería conocer en el momento de evaluar su envío."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "El envío <strong>{$title}</strong> se remitirá a <strong>{$context}</strong> para la revisión editorial. ¿Seguro que quiere completar este envío?"
+
+msgid "submissions.published"
+msgstr "Postado"
+
+msgid "submissions.queuedReview"
+msgstr "En revisión"
+
+msgid "user.authorization.representationNotFound"
+msgstr "No se ha podido encontrar la galerada solicitada."
+
+msgid "user.noRoles.selectUsersWithoutRoles"
+msgstr "Incluya usuarios sin roles en este servidor."
+
+msgid "user.profile.profileImage"
+msgstr "Imagen de perfil"
+
+msgid "user.register.contextsPrompt"
+msgstr "¿Con qué servidores de este sitio le gustaría registrarse?"
+
+msgid "user.register.form.missingContextConsent"
+msgstr "Debe aceptar la declaración de privacidad de cualquier servidor con el que se esté registrando."
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Debe aceptar la declaración de privacidad de este sitio."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "La contraseña que ha introducido no es bastante larga."
+
+msgid "user.register.form.privacyConsentThisContext"
+msgstr "Sí, acepto que mis datos se recopilen y almacenen de acuerdo con la <a href=\"{$privacyUrl}\" target=\"_blank\"> declaración de privacidad</a> de este servidor."
+
+msgid "user.register.noContextReviewerInterests"
+msgstr "Si solicitó ser un revisor, ingrese sus temas de interés."
+
+msgid "user.register.otherContextRoles"
+msgstr "Solicitar los siguientes roles."
+
+msgid "user.register.privacyStatement"
+msgstr "Declaración de privacidad"
+
+msgid "user.register.registrationDisabled"
+msgstr "Este servidor actualmente no acepta registro de usuarios."
+
+msgid "user.register.reviewerInterests"
+msgstr "Identificar intereses de revisión (áreas fundamentales y métodos de investigación):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Sí, solicitar el rol {$userGroup}."
+
+#, fuzzy
+msgid "user.role.manager"
+msgstr "Administrador de servidores"
+
+#, fuzzy
+msgid "user.role.subEditor"
+msgstr "Editor de series"
+
+#, fuzzy
+msgid "user.role.subEditors"
+msgstr "Editores de series"
+
+msgid "userInvitation.searchUser.stepDescription"
+msgstr ""
+"Si el usuario/a no existe, puede invitarlo a asumir roles. Si el usuario/a "
+"ya existe en el sistema, puede ver su información e invitarlo a asumir roles "
+"adicionales."
+
+msgid "section.default.title"
+msgstr "Preprints"
+
+msgid "section.default.abbrev"
+msgstr "PRE"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Envío inicial completado."
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "Un envío nuevo necesita que le asignen un editor/a: {$submissionTitle}"
+
+#, fuzzy
+msgid "manager.setup.authorScreening"
+msgstr "Complementos de selección del autor"
+
+msgid "section.sections"
+msgstr "Secciones de la revista"
+
+msgid "site.journalView"
+msgstr "Ver servidor"
+
+msgid "about.aboutOJSJournal"
+msgstr ""
+"Este servidor utiliza Open Preprint Systems {$ojsVersion}, un software de "
+"gestión de servidores de preprints de código abierto desarrollado, mantenido "
+"y distribuido libremente por el Public Knowledge Project bajo la Licencia "
+"Pública General GNU. Visite el sitio web de PKP para <a href=\"https://pkp."
+"sfu.ca\">obtener más información sobre el software</a>. Por favor, <a href=\""
+"{$contactUrl}\">contacte directamente con el servidor</a> si tiene preguntas "
+"sobre el servidor o el envío de preprints."
+
+#, fuzzy
+msgid "about.aboutOJSSite"
+msgstr ""
+"Este sitio utiliza Open Preprint Systems {$ojsVersion}, que es un software "
+"de gestión y publicación de servidores de código abierto desarrollado, "
+"respaldado y distribuido libremente por el <a href=\"http://pkp.sfu.ca/"
+"\">Public Knowledge Project</a> bajo la Licencia Pública General de GNU."

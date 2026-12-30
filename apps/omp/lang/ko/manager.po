@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.people.allUsers"
+msgstr "등록된 모든 사용자"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"이전 사용자의 저작권, 심사 내용 편집 등을 대신할 사용자를 선택하십시오."
+
+msgid "manager.setup.editorDecision"
+msgstr "편집자 결정"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "저자를 위해"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "도서관 사서를 위해"
+
+msgid "manager.setup.layoutTemplates.title"
+msgstr "제목"
+
+msgid "doi.displayName"
+msgstr "DOI"

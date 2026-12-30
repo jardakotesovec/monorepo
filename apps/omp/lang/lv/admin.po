@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Nepieciešams virsraksts."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Nepieciešams ceļš."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"Ceļš var ietvert tikai burtus, ciparus un rakstzīmes _ un -. Tam jāsākas un "
+"jābeidzas ar burtu vai ciparu."

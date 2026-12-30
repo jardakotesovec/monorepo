@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "invitation.role.dateStart"
+msgstr "Sākuma datums"
+
+msgid "userInvitation.roleTable.role"
+msgstr "Loma"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "Sākuma datums"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "Beigu datums"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "Saglabāt un turpināt"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "Saglabāt un turpināt"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "Saglabāt un turpināt"
+
+msgid "acceptInvitation.privacyStatement.btn"
+msgstr "Privātuma atruna"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "Lietotāja dati"
+
+msgid "acceptInvitation.modal.button"
+msgstr "Skatīt visus iesniegtos materiālus"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "Atgriezties atpakaļ"
+
+msgid "acceptInvitation.privacyConsent"
+msgstr "Piekrišana privātuma aizsardzībai"

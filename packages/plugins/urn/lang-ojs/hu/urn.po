@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Ez a plugin lehetővé teszi az Egységes Erőforrás-névek (Uniform Resource Names) hozzárendelését folyóiratszámokhoz, cikkekhez, preprintekhez az OJS-ben."
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Folyóiratszámok"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Cikkek"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Preprintek"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Használja az alább begépelt mintát URN utótag generálásához. Használja a %j -t a folyóirat kezdőbetűkhöz, %v -t a évfolyamszámhoz, %i -t a folyóiratszámhoz, %Y -t az évhez, %a -t az OJS cikkazonosítóhoz, %g -t az OJS preprint azonosítóhoz, %p -t az oldalszámhoz and %x -et, mint egyéni azonosítót."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "folyóiratszámok számára"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "cikkek számára"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "preprintek számára"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Gépeljen be URN utótag mintát folyóiratszámok számára."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Kérjük adja meg az URN utótag mintát ehhez a cikkhez."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Gépeljen be URN utótag mintát preprintek számára."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%j.v%vi%i folyóiratszámoknak<br />%j.v%vi%i.%a cikkeknek<br />%j.v%vi%i.%a.g%g preprinteknek."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr "Nem generálhat URN-t amíg a publikáció nem lett folyóiratszámhoz rendelve."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "URN nem generálható, mert az URN minta hiányos."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Folyóiratszám URN-k törlése"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Biztos, hogy törölni akarja a létező folyóiratszám URN-eket?"

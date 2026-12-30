@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Numbrid"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Artiklid"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Küljendatud lõppfailid"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "numbritele"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "artiklitele"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "küljendatud lõppfailidele"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Palun sisesta URN-i sufiksi muster artiklite jaoks."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Palun sisesta URN-i sufiksi muster lõppfailide jaoks."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr "URN-i ei saa genereerida enne, kui kaastöö on määratud ajakirja numbrile."
+
+msgid "plugins.pubIds.urn.description"
+msgstr "See plugin võimaldab OJS-is olevatele numbritele, artiklitele ja küljendatud lõppfailidele määrata ühtseid ressursside nimesid (Uniform Resource Names)."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "URN-i ei saa luua, kuna URN-i mustri üks või mitu osa on puudu. Võimalik, et pead kaastöö määrama ajakirja numbrile, sisestama kirjastaja ID või leheküljenumbrid."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Kasuta allolevat mustrit URN-i sufiksite genereerimiseks. Kasuta %j ajakirja initsiaalide, %v köite, %i numbri, %Y aasta, %a OJS artikli ID, %g OJS lõppfaili ID, %p lehekülje numbri ja %x \"Muu identifikaator\" jaoks."
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Palun sisesta URN-i sufiksi muster numbrite jaoks."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%j.v%vi%i numbritele<br />%j.v%vi%i.%a artiklitele<br />%j.v%vi%i.%a.g%g lõppfailidele."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Kustuta numbri objektide URN-id"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Kas oled kindel, et soovid olemasolevad numbri objektide URN-id kustutada?"

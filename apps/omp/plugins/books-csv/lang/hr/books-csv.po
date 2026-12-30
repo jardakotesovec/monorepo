@@ -1,0 +1,16 @@
+msgid ""
+msgstr ""
+"Language: hr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.csv.displayName"
+msgstr "Dodatak za uvoz sadržaja razdvojenog tabulatorom"
+
+msgid "plugins.importexport.csv.description"
+msgstr "Uvoz ponešenog iz podataka odvojenih tabulatorima u izdavače."
+
+msgid "plugins.importexport.csv.noSeries"
+msgstr ""
+"Serijski put {$seriesPath} ne postoji. Put se ne može dodati ovom podnošenju."

@@ -1,0 +1,89 @@
+msgid ""
+msgstr ""
+"Language: an\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "Contacto"
+
+msgid "article.abstract"
+msgstr "Resumen"
+
+msgid "article.authors"
+msgstr "Autors/as"
+
+msgid "article.details"
+msgstr "Detalles"
+
+msgid "article.metadata"
+msgstr "Metadatos"
+
+msgid "article.subject"
+msgstr "Parolas clau"
+
+msgid "common.payment"
+msgstr "Pago"
+
+msgid "editor.article.coverImage"
+msgstr "Imachen de portalada"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Formularios"
+
+msgid "manager.language.submissions"
+msgstr "Ninvios"
+
+msgid "manager.language.ui"
+msgstr "IU"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Los usuarios/as han de rechistrar-se y iniciar sesión pa veyer lo conteniu "
+"de acceso ubierto."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inactivo)"
+
+msgid "reviewer.article.recommendation"
+msgstr "Recomendación"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Pasos de revisión"
+
+msgid "search.authorDetails"
+msgstr "Detalles d'autor/a"
+
+msgid "search.results.orderBy"
+msgstr "Ordenar resultaus per"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Pa l'autor/a y l'editor/a"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Nomás pa l'editor/a"
+
+msgid "submission.copyediting"
+msgstr "Edición"
+
+msgid "submission.logType.review"
+msgstr "Revisión"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Lista de verificación d'o ninvio"
+
+msgid "submissions.published"
+msgstr "Publicau"
+
+msgid "user.profile.profileImage"
+msgstr "Imachen de perfil"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Ha d'aceptar la declaración de privacidat d'este puesto."
+
+msgid "editor.issues.pages"
+msgstr "Pachinas"

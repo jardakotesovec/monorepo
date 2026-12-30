@@ -1,0 +1,94 @@
+# Marie-Hélène Vézina [UdeMontréal] <marie-helene.vezina@umontreal.ca>, 2022, 2023.
+# Pierre Lasou <pierre.lasou@bibl.ulaval.ca>, 2023.
+# "Marie-Hélène Vézina [UdeMontréal]" <marie-helene.vezina@umontreal.ca>, 2023.
+# Nicolas Dickner <dickner.nicolas@uqam.ca>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-10-15T14:05:03-07:00\n"
+"PO-Revision-Date: 2025-04-16 21:34+0000\n"
+"Last-Translator: Nicolas Dickner <dickner.nicolas@uqam.ca>\n"
+"Language-Team: French (Canada) <http://translate.pkp.sfu.ca/projects/ojs/"
+"locale/fr_CA/>\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Paiement manuel des frais"
+
+msgid "payment.manual.instructions"
+msgstr "Paramètres pour le paiement manuel"
+
+#~ msgid "category.category"
+#~ msgstr "Catégories"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Responsable des abonnements"
+
+msgid "payment.paid"
+msgstr "Payé"
+
+msgid "payment.unpaid"
+msgstr "Impayé"
+
+msgid "payment.waived"
+msgstr "Renonçé"
+
+msgid "payment.waive"
+msgstr "Renonciation"
+
+msgid "payment.type.publication"
+msgstr "Frais de publication"
+
+msgid "payment.requestPublicationFee"
+msgstr "Demande de frais de publication ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Veuillez remplir les champs obligatoires."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Une nouvelle annonce a été créée."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Directives au sujet des conflits d'intérêts"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Événement de soumission"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Accepter la soumission"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Révisions requises"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Soumettre à nouveau pour évaluation"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Soumettre à nouveau ailleurs"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Refuser la soumission"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Voir les commentaires"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"La recommandation pour le cycle {$round} d'évaluation de la soumission "
+"{$submissionId} a été établie par le,la rédacteur-trice, {$editorName}, au "
+"nom de l'évaluateur-trice, {$reviewerName}."
+
+msgid "payment.payNow"
+msgstr "Payer maintenant"
+
+msgid "payment.paymentReceived"
+msgstr "Paiement reçu"

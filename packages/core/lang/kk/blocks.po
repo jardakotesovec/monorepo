@@ -1,0 +1,24 @@
+msgid ""
+msgstr ""
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.browse"
+msgstr "Шолу"
+
+msgid "plugins.block.developedBy.displayName"
+msgstr "\"Әзірлеген\" Блогы"
+
+msgid "plugins.block.developedBy.blockTitle"
+msgstr "Әзірленді"
+
+msgid "plugins.block.information.displayName"
+msgstr "«Ақпарат» Блогы"
+
+msgid "plugins.block.information.link"
+msgstr "Ақпарат"
+
+msgid "plugins.block.languageToggle.displayName"
+msgstr "\"Тіл ауыстыру\" блогы"

@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: uz_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Bu plagin OJSdagi muammolar, maqolalar va galeylarga yagona manba nomlarini tayinlash imkonini beradi."
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Muammolar"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Maqolalar"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Galleylar"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "URN qo'shimchalarini yaratish uchun quyida ko'rsatilgan naqshdan foydalaning. Jurnal bosh harflari uchun %j, jild soni uchun %v, nashr raqami uchun %i, yil uchun %Y, OJS maqola identifikatori uchun %a, OJS gadjet identifikatori uchun %g, sahifa raqami uchun %p va \"Maxsus identifikator\" uchun %x."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "masalalar uchun"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "maqolalar uchun"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "oshxonalar uchun"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Muammolar uchun URN qo'shimchasini kiriting."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Maqolalar uchun URN qo'shimchasini kiriting."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Galereyalar uchun URN qo'shimchasini kiriting."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%j.v%vi%i masalalar uchun <br />%j.v%vi%i.%a maqolalar uchun <br />%j.v%vi%i.%a.g%g."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr "Bu nashr muammoga qo'yilmaguncha URN yaratib bo'lmaydi."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Siz URN yaratolmaysiz, chunki URN naqshining bir yoki bir nechta qismida ma'lumotlar yo'q. Nashrni muammoga qo'yishingiz, nashriyot identifikatorini o'rnatishingiz yoki sahifa raqamlarini kiritishingiz kerak bo'lishi mumkin."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Muammo ob'ektlarining URN -larini tozalash"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Haqiqatan ham mavjud URN ob'ektlarini o'chirib tashlamoqchimisiz?"

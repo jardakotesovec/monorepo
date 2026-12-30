@@ -1,0 +1,25 @@
+msgid ""
+msgstr ""
+"Language: sid\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.themes.default.name"
+msgstr "Qaraa Seesa"
+
+msgid "plugins.themes.default.description"
+msgstr "Tini Seeso qara seesa loosiissanno."
+
+msgid "plugins.themes.default.option.typography.label"
+msgstr "Fidallate seera"
+
+msgid "plugins.themes.default.option.typography.description.ojs"
+msgstr "Kunni borreessammera seeyitaata Fontete gambooshshe doori."
+
+msgid "plugins.themes.default.option.typography.notoSans"
+msgstr ""
+"Noto Sans: Dijitaale rumuxxitino fonte afuu kaa'lora Google qineessitinoti."
+
+msgid "plugins.themes.default.option.colour.label"
+msgstr "Dana"

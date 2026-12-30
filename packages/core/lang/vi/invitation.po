@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "invitation.role.dateStart"
+msgstr "Ngày bắt đầu"
+
+msgid "userInvitation.roleTable.role"
+msgstr "Vai trò"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "Ngày bắt đầu"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "Ngày kết thúc"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "Lưu và tiếp tục"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "Lưu và tiếp tục"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "Lưu và tiếp tục"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "Chi tiết người dùng"
+
+msgid "acceptInvitation.modal.button"
+msgstr "Xem tất cả bài nộp"
+
+msgid "invitation.tableHeader.name"
+msgstr "Tên"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "Quay lại"
+
+msgid "acceptInvitation.privacyConsent"
+msgstr "Đồng ý quyền riêng tư"

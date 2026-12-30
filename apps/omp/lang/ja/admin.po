@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "タイトルは必須です。"
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "パスは必須です。"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"パスに使用できる文字列は半角英数字・ハイフン（-）・アンダーバー（_）のみで"
+"す。先頭および末尾文字は必ず半角英数字を使用してください。"

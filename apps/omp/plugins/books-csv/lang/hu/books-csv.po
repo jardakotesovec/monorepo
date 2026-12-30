@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.csv.displayName"
+msgstr "Tab Delimited Content Import bővítmény"
+
+msgid "plugins.importexport.csv.description"
+msgstr "A beküldések importálása tabulátorral elválasztott adatokból."
+
+msgid "plugins.importexport.csv.noSeries"
+msgstr ""
+"A sorozat elérési útvonala {$seriesPath} nem létezik.  Nem lehet hozzáadni "
+"ehhez a beküldéshez."

@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Abonēšanas pārzinis"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Abonēšanas pārziņi"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "AbP"

@@ -1,0 +1,46 @@
+msgid ""
+msgstr ""
+"Language: hsb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "navigation.infoForAuthors"
+msgstr "Za awtorow/awtorki"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Za bibliotekarow/bibliotekarki"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Informacije za awtorow/awtorki"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Informacije za bibliotekarow/bibliotekarki"
+
+msgid "about.focusAndScope"
+msgstr "Koncept"
+
+msgid "about.submissions"
+msgstr "Zapodaće přinoškow"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Nowy přinošk zapodać"
+
+msgid "about.authorGuidelines"
+msgstr "Směrnicy za awtorow/awtorki"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Pruwowanska lisćina za zapodaće přinoškow"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Při zapodaću tekstow prosymy wo to, zo byšće na zakładźe tuteje "
+"pruwowanskeje lisćiny přezjednosć swojeho přinoška dypk po dypku z podatymi "
+"směrnicami přirunali. Hdyž směrnicy spjelnjene njejsu, móža so přinoški "
+"awtorkam/awtoram wróćić."
+
+msgid "search.results.orderBy.author"
+msgstr "Awtor/ka"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relewanca"

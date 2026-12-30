@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr ""
+"Nedá sa vygenerovať URN, pretože v jednej alebo viac častiach vzoru URN "
+"chýbajú dáta. Pravdepodobne budete musieť publikácii priradiť číslo, "
+"nastaviť ID vydavateľa alebo zadať čísla stránok."

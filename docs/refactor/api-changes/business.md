@@ -6,7 +6,7 @@
 
 | Old | New |
 |---|---|
-| Page `dois`, `GET _submissions`, `GET issues` for its lists | `GET …/dois` (settings, problems and what is possible), `GET …/dois/submissions?filter=needsDoi`, `GET …/dois/issues`. Submissions that are not accepted yet and have no DOI are listed with `filter=notAccepted` only |
+| Page `dois`, `GET _submissions`, `GET issues` for its lists | `GET …/dois` (settings, problems and what is possible), `GET …/dois/submissions?filter=needsDoi`, `GET …/dois/issues`. Submissions that are not accepted yet and have no DOI are listed with `filter=notAccepted` only. `filter=published` and `filter=unpublished` ask what is online |
 | `POST dois/submissions/assignDois`, `POST dois/issues/assignDois` | `POST …/dois/assign` `{"submissionIds", "issueIds"}` |
 | `PUT dois/{submissions\|issues}/deposit`, `markRegistered`, `markUnregistered`, `markStale` | `POST …/dois/deposit`, `markRegistered`, `markUnregistered`, `markStale`, with the same body |
 | `PUT dois/{submissions\|issues}/export`, `GET dois/exports/{fileId}` | `POST …/dois/export`: answers with the file |
@@ -43,9 +43,10 @@ All with `?startDate=&endDate=`, and with `Accept: text/csv` as a file, except u
 | Old | New |
 |---|---|
 | `GET stats/publications`, `/timeline`, `/files`, `/countries`, `/regions`, `/cities` | `GET …/statistics/publications`, and the same after it. `meta.places` tells whether countries, regions or cities can be asked for |
+| `timelineType=files`, `galleyViews` | `type=file`, `views.files`, in all applications. Issues keep `galley` and `galleys` |
 | `GET stats/publications/{id}`, `/{id}/timeline` | the same lists with `?submissionIds[]={id}` |
 | `GET stats/issues`, `/timeline`, `/{id}`, `/{id}/timeline` | `GET …/statistics/issues`, `/timeline`, `?issueIds[]={id}` |
-| `GET stats/contexts/timeline`, `/{id}/timeline` | `GET …/statistics/journal/timeline`. The sum is at `GET …/statistics/journal` |
+| `GET stats/contexts/timeline`, `/{id}/timeline` | `GET …/statistics/context/timeline`. The sum is at `GET …/statistics/context` |
 | `GET stats/contexts`, `/{id}` | `GET /api/v2/site/statistics`, for site administrators |
 | `GET stats/editorial`, `/averages` | `GET …/statistics/editorial`, both in one. `partOf` is the row to which another one belongs |
 | `GET stats/users` | `GET …/statistics/users` |

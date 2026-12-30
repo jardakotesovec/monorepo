@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.pfl.displayName"
+msgstr "Nome do plugin Factos de Publicação"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart"
+msgstr "Data de início"
+
+msgid "plugins.generic.pfl.label.thisArticle"
+msgstr "Este trabalho"
+
+msgid "plugins.generic.pfl.label.otherArticles"
+msgstr "Outros trabalhos"
+
+msgid "plugins.generic.pfl.label.peerReviewers"
+msgstr "Revisores"
+
+msgid "plugins.generic.pfl.label.authorStatements"
+msgstr "Declarações do Autor"
+
+msgid "plugins.generic.pfl.label.competingInterests"
+msgstr "Conflito de interesses"
+
+msgid "plugins.generic.pfl.label.forThisJournal"
+msgstr "Esta revista"
+
+msgid "plugins.generic.pfl.label.otherJournals"
+msgstr "Outras revistas"
+
+msgid "plugins.generic.pfl.label.articlesAccepted"
+msgstr "Artigos aceites"
+
+msgid "plugins.generic.pfl.label.daysToPublication"
+msgstr "Dias até à publicação"
+
+msgid "plugins.generic.pfl.label.academicSociety"
+msgstr "Sociedade"
+
+msgid "plugins.generic.pfl.label.publisher"
+msgstr "Editora"
+
+msgid "plugins.generic.pfl.label.informationFooter"
+msgstr "Para saber mais sobre estes factos de publicação, clique em"
+
+msgid "plugins.generic.pfl.label.informationIcon"
+msgstr "Página de informação sobre factos de publicação."
+
+msgid "plugins.generic.pfl.label.notAvailable"
+msgstr "N/A"
+
+msgid "plugins.generic.pfl.label.yes"
+msgstr "Sim"
+
+msgid "plugins.generic.pfl.label.no"
+msgstr "Não"
+
+msgid "plugins.generic.pfl.label.publicationFacts"
+msgstr "Publication Facts"
+
+msgid "plugins.generic.pfl.label.metric"
+msgstr "Métricas"
+
+msgid "plugins.generic.pfl.label.dataAvailability"
+msgstr "Data de disponibilização"
+
+msgid "plugins.generic.pfl.label.externalFunding"
+msgstr "Financiamento externo"
+
+msgid "plugins.generic.pfl.label.indexedIn"
+msgstr "Indexado em"

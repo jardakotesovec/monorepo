@@ -1,0 +1,24 @@
+msgid ""
+msgstr ""
+"Language: mn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "invitation.role.dateStart"
+msgstr "Эхлэх огноо"
+
+msgid "userInvitation.roleTable.role"
+msgstr "Үүрэг"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "Эхлэх огноо"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "Дуусах огноо"
+
+msgid "acceptInvitation.privacyStatement.btn"
+msgstr "Нууцлалын мэдэгдэл"
+
+msgid "invitation.tableHeader.name"
+msgstr "Нэр"

@@ -1,0 +1,10 @@
+{
+    "name": "oai-jats",
+    "apps": ["ojs"],
+    "title": "plugins.oaiMetadata.jats.displayName",
+    "description": "plugins.oaiMetadata.jats.description",
+    "version": "2.0.0",
+    "namespace": "OaiJats\\",
+    "provider": "OaiJatsPlugin",
+    "settingsName": "oaimetadataformatplugin_jats"
+}

@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: se\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "editor.issues.currentIssue"
+msgstr "Ođđaseamos ilmmus"
+
+msgid "editor.issues.published"
+msgstr "Almmuhuvvon"
+
+msgid "editor.issues.datePublished"
+msgstr "Almmuhuvvon dáhton"

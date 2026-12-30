@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: be\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.details"
+msgstr "Дэталі"
+
+msgid "manager.language.forms"
+msgstr "Формы"
+
+msgid "manager.language.submissions"
+msgstr "Адпраўленыя матэрыялы"
+
+msgid "manager.language.ui"
+msgstr "Інтэрфейс карыстальніка"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Карыстальнікі павінны быць зарэгістраваны і ўвайсці ў сістэму пад сваім "
+"уліковым запісам, каб праглядаць кантэнт, які знаходзіцца ў адкрытым доступе."
+
+#, fuzzy
+msgid "submission.submit.submissionChecklist"
+msgstr "Кантрольны спіс падрыхтоўкі матэрыялу для адпраўкі"

@@ -1,0 +1,273 @@
+msgid ""
+msgstr ""
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "Maksājumi"
+
+msgid "monograph.coverImage"
+msgstr "Vāka attēls"
+
+msgid "monograph.publicationFormat"
+msgstr "Formāts"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "Atvērtā piekļuve"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "Attālināti izvietotā satura URL"
+
+msgid "grid.catalogEntry.isNotAvailable"
+msgstr "Nav pieejams"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Formāta apstiprināšana"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Apstiprināts"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Tiek gaidīts apstiprinājums"
+
+msgid "grid.catalogEntry.dateValue"
+msgstr "Datums"
+
+msgid "grid.catalogEntry.dateRole"
+msgstr "Loma"
+
+msgid "grid.catalogEntry.representativeRole"
+msgstr "Loma"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "Tālrunis"
+
+msgid "series.path"
+msgstr "Ceļš"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "Tiešsaistes ISSN"
+
+msgid "catalog.manage.series.printIssn"
+msgstr "Drukāta izdevuma ISSN"
+
+msgid "catalog.published"
+msgstr "Publicēts"
+
+msgid "catalog.categories"
+msgstr "Kategorijas"
+
+msgid "catalog.parentCategory"
+msgstr "Vecākelementa kategorija"
+
+msgid "common.moreInfo"
+msgstr "Papildu informācija"
+
+msgid "common.homePageHeader.altText"
+msgstr "Sākumlapas galvene"
+
+msgid "navigation.catalog.administration.categories"
+msgstr "Kategorijas"
+
+msgid "navigation.infoForAuthors"
+msgstr "Autoriem"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Bibliotekāriem"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Informācija autoriem"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Informācija bibliotekāriem"
+
+msgid "navigation.published"
+msgstr "Publicēts"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "Iesniegt priekšlikumu"
+
+msgid "user.noRoles.regReviewer"
+msgstr "Reģistrēties kā recenzentam"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr ""
+"Reģistrēties kā recenzentam: Recenzentu reģistrācija pašlaik ir atspējota."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Jā, pieprasīt {$userGroup} lomu."
+
+msgid "user.register.otherContextRoles"
+msgstr "Pieprasīt šādas lomas."
+
+msgid "user.register.privacyStatement"
+msgstr "Privātuma atruna"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Ievadītā parole nav pietiekami gara."
+
+msgid "user.register.reviewerDescription"
+msgstr "Gatavība veikt vietnē iesniegto darbu recenzēšanu."
+
+msgid "user.register.reviewerInterests"
+msgstr ""
+"Noteikt recenzēšanas intereses ( būtiskās jomas un pētniecības metodes):"
+
+msgid "user.register.form.userGroupRequired"
+msgstr "Jāizvēlas vismaz viena loma."
+
+msgid "about.editorialPolicies"
+msgstr "Redakcijas politika"
+
+msgid "about.focusAndScope"
+msgstr "Mērķis un darbības joma"
+
+msgid "about.submissions"
+msgstr "Iesniegtie materiāli"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Pieteikties"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Reģistrēties"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} vai {$register}, lai iesniegtu materiālu."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} vai {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Iesniegt jaunu materiālu"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "skatiet iesniegtos materiālus gaidīšanas rindā"
+
+msgid "about.authorGuidelines"
+msgstr "Vadlīnijas autoriem"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Kontrolsaraksts materiāla sagatavošanai pirms iesniegšanas"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Iesniegšanas procesā autoriem ir jāatzīmē, vai materiāls atbilst visiem "
+"turpmāk minētajiem punktiem. Autoriem, kas neievēro šīs vadlīnijas, "
+"iesniegtie materiāli var tikt nosūtīti atpakaļ."
+
+msgid "about.copyrightNotice"
+msgstr "Paziņojums par autortiesībām"
+
+msgid "about.privacyStatement"
+msgstr "Privātuma atruna"
+
+msgid "about.reviewPolicy"
+msgstr "Recenzēšanas process"
+
+msgid "about.publicationFrequency"
+msgstr "Publicēšanas biežums"
+
+msgid "about.openAccessPolicy"
+msgstr "Atvērtās piekļuves politika"
+
+msgid "help.searchReturnResults"
+msgstr "Atgriezties pie meklēšanas rezultātiem"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"Iesniegtā materiāla {$submissionId} {$round}. kārtas recenzijas, ko veic "
+"{$reviewerName}, termiņš iestatīts uz {$reviewDueDate}."
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"{$reviewerName} ir atteicies no materiāla {$submissionId} recenzēšanas "
+"{$round}. kārtā."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"{$reviewerName} ir pieņēmis materiāla {$submissionId} recenzēšanu {$round}. "
+"kārtā."
+
+msgid "log.editor.archived"
+msgstr "Iesniegtais materiāls {$submissionId} ir arhivēts."
+
+msgid "log.editor.restored"
+msgstr "Iesniegtais materiāls {$submissionId} ir atjaunots rindā."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} ir piešķirts kā redaktors materiālam{$submissionId}."
+
+msgid "log.proofread.assign"
+msgstr ""
+"{$assignerName} ir norīkojis {$proofreaderName} veikt iesniegtā materiāla "
+"{$submissionId} korektūru."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} ir iesniedzis {$submissionId} plānošanai."
+
+msgid "notification.removedSubmission"
+msgstr "Noņemts iesniegtais materiāls."
+
+msgid "notification.type.editing"
+msgstr "Rediģēšanas darbības"
+
+msgid "notification.type.reviewing"
+msgstr "Recenzēšanas notikumi"
+
+msgid "notification.type.site"
+msgstr "Vietnes notikumi"
+
+msgid "notification.type.submissions"
+msgstr "Iesniegšanas notikumi"
+
+msgid "notification.type.public"
+msgstr "Publiskie paziņojumi"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Tiek gaidīts apstiprinājums."
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr "Jums nav tiesību piekļūt šim recenzēšanas uzdevumam."
+
+msgid "payment.directSales.approved"
+msgstr "Apstiprināts"
+
+msgid "payment.directSales.notAvailable"
+msgstr "Nav pieejams"
+
+msgid "payment.directSales.openAccess"
+msgstr "Atvērtā piekļuve"
+
+msgid "submission.pdf.download"
+msgstr "Lejupielādēt šo PDF failu"
+
+msgid "catalog.coverImageTitle"
+msgstr "Vāka attēls"
+
+msgid "search.results.orderBy.article"
+msgstr "Raksta virsraksts"
+
+msgid "search.results.orderBy.author"
+msgstr "Autors"
+
+msgid "search.results.orderBy.date"
+msgstr "Publicēšanas datums"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Popularitāte (visos laikos)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Popularitāte (pēdējā mēneša laikā)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Atbilstība"
+
+msgid "search.results.orderDir.asc"
+msgstr "Augošā secībā"
+
+msgid "search.results.orderDir.desc"
+msgstr "Dilstošā secībā"

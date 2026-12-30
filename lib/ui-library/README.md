@@ -1,6 +1,6 @@
 # PKP UI Library
 
-The components, composables and pages of the editorial interface of [Open Journal Systems](https://pkp.sfu.ca/ojs/), in Vue. The application in `resources/js/editorial` of OJS starts it, and it is part of OJS as `lib/ui-library`.
+The components, composables and pages of the editorial interface of [Open Journal Systems](https://pkp.sfu.ca/ojs/), in Vue. `packages/core/resources/js/editorial` of OJS starts it, for OMP as well, and it is part of the repository of OJS as `lib/ui-library`.
 
 ## Storybook
 
@@ -11,7 +11,7 @@ npm install
 npm run storybook   # localhost:6006
 ```
 
-Start with **Guide**. In OJS, run the scripts from the root with `-w ui-library`, after `npm install` there. After a new message key, `npm run storybook-messages` in the root of OJS brings the text to Storybook.
+Start with **Guide**. In OJS, run the scripts from the root of its repository with `-w ui-library`, after `npm install` there. After a new message key, `npm run storybook-messages` in the root of the repository of OJS brings the text to Storybook.
 
 ## Tests
 
@@ -24,7 +24,7 @@ npm run lint
 
 The `package.json` in here is the list of npm packages of the editorial interface. OJS has the library as an [npm workspace](https://docs.npmjs.com/cli/using-npm/workspaces), so that everything is in one `node_modules` in its root. The `package-lock.json` in here says which versions are installed, and that of OJS is made from it. What only the public site needs is in the `package.json` of OJS.
 
-To change a package, in the root of OJS:
+To change a package, in the root of the repository of OJS:
 
 ```bash
 cd lib/ui-library

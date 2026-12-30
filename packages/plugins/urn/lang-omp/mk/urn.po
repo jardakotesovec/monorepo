@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: mk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Овој приклучок овозможува доделување на URN на монографии, поглавја, формати на публикации и датотеки во ОМП."
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Монографи"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Поглавја"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Формати за објавување"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Датотеки"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Користете ја шемата внесена подолу за да генерирате URN суфикси. Користете %p за иницијали, %m за ID на монографот, %c за ID на поглавјето,%f за ID на форматот за објавување,%0s за датотека и %x за \"Прилагоден идентификатор\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "за монографи"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.chapters"
+msgstr "за поглавја"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "за формати на објавување"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.files"
+msgstr "за датотеки"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Внесете ја шемата за URN суфикси за монографии."
+
+msgid "plugins.pubIds.urn.manager.settings.urnChapterSuffixPatternRequired"
+msgstr "Внесете ја шемата за URN суфикси за поглавја."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Внесете ја шемата на URN суфикси за формати на објавување."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSubmissionFileSuffixPatternRequired"
+msgstr "Внесете ја шемата на URN суфикси за датотеки."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%p.%m за монографи <br />%p.%m.c%c за поглавја <br />%p.%m.%f за формати на објавување <br />%p.%m.%s за датотеки."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Не можете да генерирате URN бидејќи на еден или повеќе делови на URN шемата недостасуваат податоци. Можеби е потребно да ја доделите публикацијата на издание, да поставите ID на издавач или да внесете броеви на страницата."

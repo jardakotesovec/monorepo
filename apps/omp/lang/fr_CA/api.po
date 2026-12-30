@@ -1,0 +1,13 @@
+msgid ""
+msgstr ""
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "api.publications.403.submissionsDidNotMatch"
+msgstr ""
+"La publication que vous avez demandée ne fait pas partie de cette soumission."
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Cette rubrique ne reçoit plus de soumission."

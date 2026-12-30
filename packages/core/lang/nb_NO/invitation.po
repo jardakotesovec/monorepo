@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "invitation.role.dateStart"
+msgstr "Startdato"
+
+msgid "userInvitation.roleTable.role"
+msgstr "Rolle"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "Startdato"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "Sluttdato"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "Lagre og fortsett"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "Lagre og fortsett"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "Lagre og fortsett"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "Detaljer om bruker"
+
+msgid "acceptInvitation.modal.button"
+msgstr "Se alle innsendinger"
+
+msgid "invitation.tableHeader.name"
+msgstr "Navn"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "Gå tilbake"
+
+msgid "acceptInvitation.privacyConsent"
+msgstr "Personvernrelatert samtykke"

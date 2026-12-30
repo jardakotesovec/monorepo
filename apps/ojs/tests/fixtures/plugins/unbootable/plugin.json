@@ -1,0 +1,8 @@
+{
+    "name": "unbootable",
+    "apps": ["ojs"],
+    "title": "Unbootable",
+    "version": "1.0.0",
+    "namespace": "Unbootable\\",
+    "provider": "UnbootablePlugin"
+}

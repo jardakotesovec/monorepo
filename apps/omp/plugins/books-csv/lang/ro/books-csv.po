@@ -1,0 +1,16 @@
+msgid ""
+msgstr ""
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.csv.displayName"
+msgstr "Plugin de import al conținutului delimitat de tab-uri (TSV)"
+
+msgid "plugins.importexport.csv.noSeries"
+msgstr ""
+"Ruta seriei {$seriesPath} nu există.  Nu se poate adăuga la această cerere."
+
+msgid "plugins.importexport.csv.invalidAuthor"
+msgstr "Autorul \"{$author}\" deține un format invalid sau a fost omis."

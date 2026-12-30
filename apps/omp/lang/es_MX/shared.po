@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: es_MX\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Resumen"
+
+msgid "article.authors"
+msgstr "Autores/as"
+
+msgid "article.details"
+msgstr "Detalles"
+
+msgid "article.metadata"
+msgstr "Metadatos"
+
+msgid "article.subject"
+msgstr "Palabras clave"
+
+msgid "common.payment"
+msgstr "Pago"
+
+msgid "editor.article.coverImage"
+msgstr "Imagen de portada"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inactivo)"
+
+msgid "publication.publicationDate"
+msgstr "Fecha de publicación"
+
+msgid "search.results.orderBy"
+msgstr "Ordenar resultados por"
+
+msgid "submission.copyediting"
+msgstr "Edición"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Lista de verificación del envío"
+
+msgid "submissions.published"
+msgstr "Publicado"
+
+msgid "user.profile.profileImage"
+msgstr "Imagen de perfil"

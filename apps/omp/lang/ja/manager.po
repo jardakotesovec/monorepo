@@ -1,0 +1,432 @@
+msgid ""
+msgstr ""
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "有効なレビューフォームが選択されていることを確認してください。"
+
+msgid "manager.series.open"
+msgstr "オープンサブミッション"
+
+msgid "manager.series.readingTools"
+msgstr "リーディングツール"
+
+msgid "manager.series.submissionReview"
+msgstr "査読されません"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "アブストラクトは不要"
+
+msgid "manager.settings"
+msgstr "設定"
+
+msgid "manager.users.currentRoles"
+msgstr "現在の役割"
+
+msgid "manager.people.allUsers"
+msgstr "すべての登録ユーザー"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "既存のユーザーを登録する"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"前のユーザーの著者権限や査読者アサインなどを割り当てるユーザーを選択します。"
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"このユーザーを無効にしますか？この処理によってユーザーはシステムにログインで"
+"きなくなります。\n"
+"\n"
+"アカウントを無効にする理由をユーザーに対して連絡したほうがよいかもしれませ"
+"ん。"
+
+msgid "manager.system.reviewForms"
+msgstr "査読フォーム"
+
+msgid "manager.system.readingTools"
+msgstr "リーディングツール"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "コンテンツ"
+
+msgid "manager.setup.addAboutItem"
+msgstr "アバウトアイテムを追加"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "チェックリストアイテムを追加"
+
+msgid "manager.setup.addItem"
+msgstr "アイテムを追加"
+
+msgid "manager.setup.addNavItem"
+msgstr "アイテムを追加"
+
+msgid "manager.setup.addSponsor"
+msgstr "スポンサー組織の追加"
+
+msgid "manager.setup.announcements"
+msgstr "お知らせ"
+
+msgid "manager.setup.copyediting"
+msgstr "原稿整理者"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "原稿整理の手引き"
+
+msgid "manager.setup.details"
+msgstr "詳細"
+
+msgid "manager.setup.discipline"
+msgstr "学問分野とサブ分野"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(例えば、歴史、教育、社会学、心理学、カルチュラル・スタディーズ、法学)"
+
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "コピーエディット段階に到達したとき"
+
+msgid "manager.setup.editorDecision"
+msgstr "編集方針"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "バウンスアドレス"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "不達のメールは、このアドレスにエラーメッセージがだされます。"
+
+msgid "manager.setup.emails"
+msgstr "メールアドレスの識別"
+
+msgid "manager.setup.emailSignature"
+msgstr "署名"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "アナウンスの有効化"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "ホームページに表示"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"トップページに表示するお知らせの数です。何も表示しない場合は、この項目を空に"
+"します。"
+
+msgid "manager.setup.focusScope"
+msgstr "対象と範囲"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "主たる連絡先の電子メールは必須です。"
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "主たる連絡先の氏名は必須です。"
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "投稿ごとの査読者数が必要です。"
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "サポートメールが必要です。"
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "サポート名は必須です。"
+
+msgid "manager.setup.generalInformation"
+msgstr "基本情報"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "ステップ1. ディテールにこだわる"
+
+msgid "manager.setup.guidelines"
+msgstr "ガイドライン"
+
+msgid "manager.setup.information"
+msgstr "情報"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "著者の方へ"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "図書館員の方へ"
+
+msgid "manager.setup.information.forReaders"
+msgstr "読者の皆様へ"
+
+msgid "manager.setup.institution"
+msgstr "発行機関"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "ページあたりの項目"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"別のページで後続のアイテムを表示する前に、リストに表示するアイテム（投稿、"
+"ユーザー、割り当ての編集など）の数を制限することができます。"
+
+msgid "manager.setup.layoutAndGalleys"
+msgstr "レイアウトエディタ"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "レイアウトの手引き"
+
+msgid "manager.setup.lists"
+msgstr "リスト"
+
+msgid "manager.setup.settings"
+msgstr "設定"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"アクセスとセキュリティ、スケジュール管理、アナウンス、コピー、レイアウト、校"
+"正。"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "基本的な編集ステップの管理"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "管理・公開設定"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "画像ファイルがアップロードされていません。"
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "スタイルシートがアップロードされていません。"
+
+msgid "manager.setup.note"
+msgstr "注意"
+
+msgid "manager.setup.numPageLinks"
+msgstr "ページリンク"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "リスト内の後続ページに表示するリンクの数を制限する。"
+
+msgid "manager.setup.onlineIssn"
+msgstr "オンライン ISSN"
+
+msgid "manager.setup.policies"
+msgstr "ポリシー"
+
+msgid "manager.setup.policies.description"
+msgstr ""
+"フォーカス、ピアレビュー、セクション、プライバシー、セキュリティ、および追加"
+"の項目について。"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSNの印刷"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "校正手順"
+
+msgid "manager.setup.proofreading"
+msgstr "校正者"
+
+msgid "manager.setup.publisher"
+msgstr "出版社"
+
+msgid "manager.setup.referenceLinking"
+msgstr "参考リンク集"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr ""
+"オープンアクセスコンテンツの閲覧には、ユーザー登録とログインが必要です。"
+
+msgid "manager.setup.reviewOptions"
+msgstr "査読オプション"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "自動メールリマインダー"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr "編集者は各査読の後、査読者を5段階の品質評価で評価します。"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "ファイルアクセスの制限"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "査読者アクセス"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "1クリック査読者アクセス"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "査読者への招待メールに、安全なリンクを記載する。"
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "査読の評価"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "査読リマインダー"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "査読ポリシー"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "検索インデックス"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"Googleなどの検索エンジンがあなたのサイトを発見・表示するのに役立ちます。<a "
+"href=\"{$sitemapUrl}\" target=\"_blank\">サイトマップ</a>を送信することをお勧"
+"めします。"
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "セクションとセクション編集者"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "常にゲラ刷りへのリンクを表示し、アクセス制限を示す。"
+
+msgid "manager.setup.siteAccess.view"
+msgstr "サイトアクセス"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(例：光合成、ブラックホール、4色地図問題、ベイズ理論）"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "キーワード"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "キーワードやトピックの例を著者へのガイドとして提供する"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "投稿規定"
+
+msgid "manager.setup.submissions.description"
+msgstr "著者ガイドライン、著作権、索引（登録を含む）などの情報です。"
+
+msgid "manager.setup.typeExamples"
+msgstr "(例：歴史的調査、疑似実験、文学的分析、調査・インタビューなど）"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "タイプ（手法・アプローチ）"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "この分野に関連する研究の種類、方法、およびアプローチの例を示す"
+
+msgid "manager.setup.userRegistration"
+msgstr "ユーザー登録"
+
+msgid "manager.setup.useTextTitle"
+msgstr "タイトル文字"
+
+msgid "manager.setup.reviewForms"
+msgstr "査読フォーム"
+
+msgid "manager.setup.currentRoles"
+msgstr "現在の役割"
+
+msgid "manager.setup.files"
+msgstr "ファイル"
+
+msgid "grid.genres.title.short"
+msgstr "要素"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "日付ごとのファイルの総閲覧数"
+
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "決済の種類の名称"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "支払い金額"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "支払い金額の通貨（USDなど）"
+
+
+msgid "doi.manager.displayName"
+msgstr "DOI"
+
+
+msgid "doi.manager.settings.explainDois"
+msgstr "デジタルオブジェクト識別子（DOI）を割り当てる出版物を選択してください:"
+
+msgid "doi.manager.settings.enableSubmissionFileDoi"
+msgstr "ファイル"
+
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "DOIを再割当"
+
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "既存のすべてのDOIを削除してもよろしいですか？"
+
+
+msgid "doi.editor.doi.description"
+msgstr "DOIは {$prefix} で始まる必要があります。"
+
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "割り当て"
+
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "カスタムサフィックスがないため、DOIを割り当てられません。"
+
+
+msgid "doi.editor.patternNotResolved"
+msgstr "未解決のパターンが含まれているため、DOIを割り当てられません。"
+
+
+msgid "doi.editor.canBeAssigned"
+msgstr "表示されているDOIはプレビューです。DOIを割り当てるには、チェックボックスを選択してフォームを保存してください。"
+
+
+msgid "doi.editor.assigned"
+msgstr "DOIはこの {$pubObjectType} に割り当てられています。"
+
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "指定されたDOIサフィックスは、別の公開済み項目で既に使用されています。一意のDOIサフィックスを入力してください。"
+
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "クリア"
+
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "既存のDOIを削除してもよろしいですか？"
+
+
+msgid "doi.editor.assignDoi"
+msgstr "DOI {$pubId} をこの {$pubObjectType} に割り当て"
+
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "カスタムサフィックスがないため、DOIを割り当てられません。"
+
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "未解決のパターンが含まれているため、DOI {$pubId} を割り当てられません。"
+
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOIは {$doiPrefix} で始まる必要があります。"
+
+
+msgid "doi.editor.preview.publication"
+msgstr "この出版物のDOIは {$doi} になります。"
+
+
+msgid "doi.editor.preview.publication.none"
+msgstr "この出版物にはDOIが割り当てられていません。"
+
+
+msgid "doi.editor.preview.objects"
+msgstr "項目"
+
+
+msgid "mailable.layoutComplete.name"
+msgstr "ゲラ完了"
+
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "新しいバージョン作成"
+
+msgid "userAccess.search"
+msgstr "ユーザー名、役割、または所属を入力"

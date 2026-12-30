@@ -1,0 +1,123 @@
+msgid ""
+msgstr ""
+"Language: uz_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.description"
+msgstr "Tavsif"
+
+msgid "announcement.announcements"
+msgstr "E'lonlar"
+
+msgid "announcement.announcementsHome"
+msgstr "E'lonlar"
+
+msgid "common.startDate"
+msgstr "Boshlanish vaqti"
+
+msgid "common.action"
+msgstr "Harakat"
+
+msgid "common.active"
+msgstr "Faol"
+
+msgid "common.add"
+msgstr "Qo'shish"
+
+msgid "common.attachedFiles"
+msgstr "Biriktirilgan fayllar"
+
+msgid "common.name"
+msgstr "Ism"
+
+msgid "common.assign"
+msgstr "Belgilang"
+
+msgid "common.create"
+msgstr "Yaratmoq"
+
+msgid "common.delete"
+msgstr "O'chirish"
+
+msgid "common.description"
+msgstr "Tavsif"
+
+msgid "common.details"
+msgstr "Tafsilotlar"
+
+msgid "common.edit"
+msgstr "Tahrirlash"
+
+msgid "common.enable"
+msgstr "Yoqish"
+
+msgid "common.itemsPerPage"
+msgstr "Har bir sahifadagi elementlar"
+
+msgid "common.notes"
+msgstr "Eslatmalar"
+
+msgid "common.options"
+msgstr "Variantlar"
+
+msgid "common.status"
+msgstr "Holat"
+
+msgid "common.title"
+msgstr "Sarlavha"
+
+msgid "common.type"
+msgstr "Turi"
+
+msgid "common.user"
+msgstr "Foydalanuvchi"
+
+msgid "help.toc"
+msgstr "Mundarija"
+
+msgid "icon.delete.alt"
+msgstr "O'chirish"
+
+msgid "icon.edit.alt"
+msgstr "Tahrirlash"
+
+msgid "navigation.archives"
+msgstr "Arxivlar"
+
+msgid "navigation.infoForReaders"
+msgstr "O'quvchilar uchun"
+
+msgid "navigation.register"
+msgstr "Ro'yxatdan o'tish"
+
+msgid "navigation.settings"
+msgstr "Sozlamalar"
+
+msgid "navigation.user"
+msgstr "Foydalanuvchi"
+
+msgid "search.author"
+msgstr "Muallif tomonidan"
+
+msgid "search.date"
+msgstr "Nashr qilingan sana"
+
+msgid "search.deleteFilter"
+msgstr "O'chirish"
+
+msgid "search.title"
+msgstr "Sarlavha"
+
+msgid "context.path"
+msgstr "Yo'l"
+
+msgid "reviewer.submission.reviewSchedule"
+msgstr "Ko'rib chiqish jadvali"
+
+msgid "reviewer.submission.reviewRequestDate"
+msgstr "Tahririyat so'rovi"
+
+msgid "reviewer.submission.reviewDueDate"
+msgstr "Ko'rib chiqish muddati"

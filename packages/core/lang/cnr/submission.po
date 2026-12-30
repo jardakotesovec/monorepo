@@ -1,0 +1,159 @@
+# Milutin Markovic <admin@fcjk.me>, 2025.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cnr\n"
+"Language-Team: Montenegrin <http://translate.pkp.sfu.ca/projects/pkp-lib/submission/cnr/>\n"
+"Last-Translator: Milutin Markovic <admin@fcjk.me>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2025-03-15 22:18+0000\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "submission.authors.label"
+msgstr "Autori"
+
+msgid "metadata.property.displayName.author"
+msgstr "Autori"
+
+msgid "metadata.property.displayName.issn"
+msgstr "Štampani ISSN"
+
+msgid "metadata.property.displayName.doi"
+msgstr "DOI"
+
+msgid "metadata.property.displayName.abstract"
+msgstr "Sažetak"
+
+msgid "submission.authors"
+msgstr "Autori"
+
+msgid "submission.addFile"
+msgstr "Učitaj fajl"
+
+msgid "submission.changeComments"
+msgstr "Promjena u"
+
+msgid "submission.changeFile"
+msgstr "Izmijeni fajl"
+
+msgid "submission.citations.structured.label.doi"
+msgstr "DOI"
+
+msgid "submission.parsedCitations.DOI"
+msgstr "DOI"
+
+msgid "submission.dataCitations.label.year"
+msgstr "Godina"
+
+msgid "submission.comments.noComments"
+msgstr "Nema komentara"
+
+msgid "submission.history.submissionEventLog"
+msgstr "Zapis događaja"
+
+msgid "submissions.noSubmissions"
+msgstr "Nema prijava"
+
+msgid "submissions.queuedEditing"
+msgstr "Uređuje se"
+
+msgid "submission.start"
+msgstr "Početak"
+
+msgid "submission.indexingInformation"
+msgstr "Informacije o indeksiranju"
+
+msgid "submission.submit.form.subjectsRequired"
+msgstr "Molimo unesite predmet."
+
+msgid "workflow.attachUploadedFiles"
+msgstr ""
+"Priložite datoteke učitane tokom rada na prijavi, kao što su revizije ili "
+"datoteke koje treba pregledati."
+
+msgid "submission.status.unassigned"
+msgstr "Nedodijeljeno"
+
+msgid "submission.status.published"
+msgstr "Objavljeno"
+
+msgid "submission.upload.finalDraft"
+msgstr "Učitaj fajl"
+
+msgid "editor.submission.decision.accept"
+msgstr "Objaviti bez izmjena"
+
+msgid "editor.submission.decision.decline"
+msgstr "Tekst nije za objavljivanje"
+
+msgid "editor.submission.decision.resubmit"
+msgstr "Vratiti na recenziju"
+
+msgid "submission.wizard.title"
+msgstr "Pošaljite zahtjev"
+
+msgid "submission.wizard.titleWithStep"
+msgstr "Pošaljite zahtjev: {$step}"
+
+msgid "editor.submission.makeRecommendation"
+msgstr "Dajte preporuku"
+
+msgid "submission.description"
+msgstr "Opis"
+
+msgid "submission.supplementary.creator"
+msgstr "Autor (ili vlasnik) fajla"
+
+msgid "submission.supplementary.publisher"
+msgstr "Izdavač"
+
+msgid "submission.list.reviewComplete"
+msgstr "Recenzija predata"
+
+msgid "submission.wizard.completeSteps"
+msgstr "Dovršite korake za izradu prijave"
+
+msgid "grid.category.categories"
+msgstr "Kategorije"
+
+msgid "category.category"
+msgstr "Kategorije"
+
+msgid "submission.submit.placement.categories"
+msgstr "Kategorije"
+
+msgid "submission.submit.selectPrincipalContact"
+msgstr "Glavni kontakt za komunikaciju sa uredništvom."
+
+msgid "submission.submissionFile"
+msgstr "Prijavni fajl"
+
+msgid "submission.dashboard.view.published"
+msgstr "Objavljeno"
+
+msgid "submission.dashboard.view.reviewAssignments.published"
+msgstr "Objavljeno"
+
+msgid "submission.stage.published"
+msgstr "Objavljeno"
+
+msgid "author.competingInterests"
+msgstr "Sukob interesa"
+
+msgid "reviewer.competingInterests"
+msgstr "Sukob interesa"
+
+msgid "fileManager.upload.file"
+msgstr "Učitaj fajl"
+
+msgid "fileManager.upload.confirm"
+msgstr "Potvrdi"
+
+msgid "publication.access"
+msgstr "Pristup"
+
+msgid "publication.reviewRound.optionNoDate"
+msgstr "Runda {$round}"

@@ -1,0 +1,873 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+
+msgid "about.authorGuidelines"
+msgstr "إرشادات المؤلف"
+
+msgid "about.contact"
+msgstr "عنوان الاتصال"
+
+msgid "about.copyrightNotice"
+msgstr "بيان الحقوق الفكرية"
+
+msgid "about.editorialPolicies"
+msgstr "سياسات التحرير"
+
+msgid "about.focusAndScope"
+msgstr "التركيز ومجال العمل"
+
+msgid "about.onlineSubmissions.login"
+msgstr "إذهب إلى صفحة الولوج"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "قدم طلباً جديداً"
+
+msgid "about.onlineSubmissions.register"
+msgstr "سجّل"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} أو {$register} لتقديم طلبات النشر."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} أو {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "قدم طلباً جديداً إلى القسم <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "عاين طلباتك التي قيد الانتظار"
+
+msgid "about.openAccessPolicy"
+msgstr "سياسة الوصول المفتوح"
+
+msgid "about.privacyStatement"
+msgstr "بيان الخصوصية"
+
+msgid "about.publicationFrequency"
+msgstr "معدل النشر"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "متطلبات تحضير طلب النشر"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "كجزء من عملية تقديم طلب النشر، على المؤلفين التأكد من كون طلباتهم مستوفية لجميع الفقرات الآتية، وعليه، فقد تُرد الطلبات التي لا تلبي تلك الضوابط."
+
+msgid "about.submissions"
+msgstr "طلبات النشر"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "تسمية المسار متوقع لها أن تتكون من سلسلة حروف إنجليزية وأرقام وشُرط تحتية وواصلات، ولا بد لها أن تبدأ وتنتهي بحرف إنجليزي أو رقم حصراً."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "المسار مطلوب حتماً."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "العنوان مطلوب حتماً."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "اللغات المعلمة بالنجمة قد تكون غير مكتملة."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>ملاحظة!</h4>\n\t<p>لا يتمكن النظام من تعديل ملف الإعدادات تلقائياً. لتتمكن من تغيير إعداداتك، عليك بفتح الملف <tt>config.inc.php</tt> مستعملاً أي برنامج مناسب لتحرير النصوص، واستبدل محتوياته بالمحتوى الظاهر في الخانة النصية أدناه.</p>"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "هذا القسم لم يعد يستلم طلبات التقديم."
+
+msgid "archive.archivesPageNumber"
+msgstr "المحفوظات - صفحة {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "الملخص"
+
+msgid "article.authors"
+msgstr "المؤلفون"
+
+msgid "article.details"
+msgstr "التفاصيل"
+
+msgid "article.metadata"
+msgstr "البيانات الوصفية"
+
+msgid "article.subject"
+msgstr "الكلمات المفتاحية"
+
+msgid "author.submit"
+msgstr "طلب نشر جديد"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} فقرة/فقرات"
+
+msgid "catalog.category.heading"
+msgstr "كل الفقرات"
+
+msgid "common.homePageHeader.altText"
+msgstr "رأس الصفحة الرئيسية"
+
+msgid "common.payment"
+msgstr "دفع مال"
+
+msgid "common.payments"
+msgstr "أجور مدفوعة"
+
+msgid "default.genres.dataAnalysis"
+msgstr "تحليل البيانات"
+
+msgid "default.genres.dataSet"
+msgstr "جداول البيانات"
+
+msgid "default.genres.researchInstrument"
+msgstr "أدوات البحث العلمي"
+
+msgid "default.genres.researchMaterials"
+msgstr "مواد البحث العلمي"
+
+msgid "default.genres.researchResults"
+msgstr "نتائج البحث العلمي"
+
+msgid "default.genres.sourceTexts"
+msgstr "نصوص المصادر"
+
+msgid "default.genres.transcripts"
+msgstr "النسخ"
+
+msgid "default.groups.abbrev.editor"
+msgstr "م"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "ح"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "م ش"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "محكم"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "مدير الاشتراكات"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "محكمون"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "مديرو الاشتراكات"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "عيِّن DOI {$pubId} لهذا {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "لقد تم تعيين معُعرف المكون الرقمي {$pubId}. لتحرير هذا المُعرف، قم بزيارة <a href=\"{$doiManagementLink}\">صفحة إدارة مُعرفات المكونات الرقمية</a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "تعذر تعيين DOI لأن اللاحقة المخصصة مفقودة."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "تعذر تعيين DOI {$pubId} لأنها تتضمن نمطاً غير متوافق."
+
+msgid "doi.editor.assigned"
+msgstr "لقد تم تعيين DOI لهذا المكون {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "ما تشاهده هو معاينة أولية لـ DOI. أشر خانة التأشير واحفظ النموذج لتعيين DOI."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "إزالة DOI"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "هل أنت متأكد من رغبتك في حذف DOI الموجود حالياً؟"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "تعذر تعيين DOI لأن اللاحقة المخصصة مفقودة."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "تعيين"
+
+msgid "doi.editor.doi.description"
+msgstr "معرف المكون الرقمي لا بد أن يبدأ بـ {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "لوح طباعي"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "لاحقة DOI المعطاة قيد الاستعمال حالياً لمكون منشور آخر. لطفاً، أدخل لاحقة DOI فريدة لكل فقرة."
+
+msgid "doi.editor.missingPrefix"
+msgstr "معرف المكون الرقمي لا بد له أن يبدأ بـ {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "تعذر تعيين DOI لأنها تتضمن نمطاً غير متوافق."
+
+msgid "doi.editor.preview.objects"
+msgstr "العنصر"
+
+msgid "doi.editor.preview.publication"
+msgstr "معرف المكون الرقمي لهذا المؤلَّف سيكون {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "لم يتم تعيين معرف المكون الرقمي لهذا المنشور بعد."
+
+msgid "doi.manager.displayName"
+msgstr "معرفات المكونات الرقمية"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "أعد تعيين DOI"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "هل أنت متأكد من رغبتك في إزالة كل ما موجود من DOI؟"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "إذا قمت بتغيير إعدادات DOI، فإن DOI التي سبق لك تعيينها لن تكون ذات جدوى. بمجرد حفظ إعدادات DOI، استعمل هذا الزر لإزالة كل ما موجود من DOI بحيث يمكن للإعدادات الجديدة أن يظهر مفعولها في المكونات الموجودة سلفاً."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "لطفاً، أدخل نمط لاحقة DOI للألواح الطباعية."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "للألواح الطباعية"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "لطفاً، إختر مكونات النشر التي ستكون لها معرفات للمكونات الرقمية (DOI) معينة لها:"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "صورة الغلاف"
+
+msgid "editor.issues.pages"
+msgstr "الصفحات"
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "طلب التقديم، {$title}، قد تم رفضه وأُرسل إلى المحفوظات. باستثناء أي شيء اخترت تخطيه."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "أي ملفات سبق رفعها إلى أي مرحلة من مراحل طلب النشر يمكن إضافتها إلى قائمة القراءة التصحيحية عبر تأشير خانة تضمين الملفات أدناه ومن ثم النقر على زر البحث. كل الملفات المتاحة سيتم عرضها وستكون جاهزة لهذا الغرض."
+
+msgid "editor.submissionArchive"
+msgstr "أرشيف طلبات النشر"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "المبلغ المدفوع"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "عملة المبلغ المدفوع، الدولار الأمريكي مثلاً"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "اسم نوع الدفع المالي"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nقم بزيارة موقعنا للاطلاع على <a href=\"{$announcementUrl}\">الإعلان بشكله الكامل</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "التصميمات الطباعي إكتملت"
+
+msgid "emails.layoutRequest.subject"
+msgstr "طلب التقديم {$submissionId} صار جاهزًا لمرحلة الإنتاج من أجل {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "لقد تلقينا طلباً لإعادة تعيين كلمة مرورك في الموقع {$siteTitle}.<br />\n<br />\nإن لم تكن أنت شخصياً من أرسل هذا الطلب، لطفاً تجاهل هذه الرسالة لتحتفظ بكلمة مرورك إلى الموقع دون تغيير. لو أردت إعادة تعيين كلمة مرورك، أنقر الرابط أدناه.<br />\n<br />\nأعد تعيين كلمة مروري: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "تأكيد إعادة تعيين كلمة المرور"
+
+msgid "emails.submissionAck.body"
+msgstr "<p>عزيزي {$recipientName}،</p><p>شكراً على تقديمك إلى {$contextName}. لقد تلقينا طلب تقديمك، \"{$submissionTitle}\"، وسيقوم أحد أعضاء هيئة التحرير بالنظر فيه قريبًا. ستتلقى بريدًا الكترونيًا عند اتخاذ قرار أولي بشأنه، وقد نتواصل معك بصدد المزيد من المعلومات.</p><p>يمكنك معاينة طلبك ومتابعة سير تقدمه في مراحل التحرير في الموقع الآتي:</p><p>رابط التقديم: <a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a></p><p>إذا خرجت من الموقع، بإمكانك معاودة تسجيل الدخول باستعمال اسم المستخدم {$recipientUsername}.</p><p>إذا كانت لديك أي استفسارات، لطفًا تواصل معي عبر <a href=\"{$authorSubmissionUrl}\">دفة قيادة طلب التقديم</a>.</p><p>شكراً على اعتبارك {$contextName} جديرة بعملك.</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "تأكيد طلب التقديم"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nقمت بإنشاء حساب في {$contextName}، لكن قبل شروعك باستعماله، عليك تأكيد عنوان بريدك الالكتروني، وكل ما عليك القيام به الآن، اتباع الرابط أدناه:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nشكراً لك.<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "تأكيد صحة حسابك"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nلقد أنشأت حسابًا في {$siteTitle}، ولكن قبل أن يتسنى لك استعماله، أنت بحاجة إلى تأكيد صحة عنوان بريدك الالكتروني. للقيام بذلك، فقط عليك اتباع الرابط أدناه:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nشكرًا لك،<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "تأكيد صحة حسابك"
+
+msgid "grid.action.addGalley"
+msgstr "أضف لوحاً طباعياً"
+
+msgid "grid.action.approveProof"
+msgstr "صادق على هذه التصحيحات ليتم تضمينها في اللوح الطباعي."
+
+msgid "grid.action.pageProofApproved"
+msgstr "تمت المصادقة على التصحيحات ليتم تضمينها في اللوح الطباعي."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>وافق على نشر هذا اللوح الطباعي.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>إلغاء الموافقة على هذا اللوح الطباعي.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "موافقة اللوح الطباعي"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "موافق عليه"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "ينتظر الموافقة"
+
+msgid "grid.genres.title.short"
+msgstr "المكونات"
+
+msgid "help.goToEditPage"
+msgstr "تعديل {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "العودة إلى نتائج البحث"
+
+msgid "log.editor.archived"
+msgstr "المؤلَّف {$submissionId} قد تم حفظه."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} قد تم تعيينه كمحرر لطلب النشر {$submissionId}."
+
+msgid "log.editor.restored"
+msgstr "المؤلَّف {$submissionId} قد تمت استعادته إلى طابور التحرير."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} قد عين {$proofreaderName} لمهمة القراءة التصحيحية للمؤلَّف {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} قد قدم {$submissionId} للجدولة."
+
+msgid "log.review.reviewAccepted"
+msgstr "المحكم {$reviewerName} وافق خلال الجولة {$round} لتحكيم المؤلَّف {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "المحكم {$reviewerName} إعتذر خلال الجولة {$round} من تحكيم المؤلَّف {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "تأريخ استيجاب التحكيم للجولة {$round} من تحكيم المؤلَّف {$submissionId} من قبل {$reviewerName}تم ضبطها إلى {$reviewDueDate}."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "طلب التقديم مرفوض"
+
+msgid "mailable.layoutComplete.name"
+msgstr "الألواح الطباعية مكتملة"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "إصدار جديد تم إنشاؤه"
+
+msgid "manager.language.forms"
+msgstr "النماذج"
+
+msgid "manager.language.submissions"
+msgstr "طلبات النشر"
+
+msgid "manager.language.ui"
+msgstr "واجهة المستخدم"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "هذا الرابط سيتم عرضه فقط عندما تقوم بتعبئة معلومات الاتصال المتوضعة ضمن: الإعدادات > معلومات الاتصال."
+
+msgid "manager.people.allUsers"
+msgstr "جميع المستخدمين ذوي الأدوار"
+
+msgid "manager.people.confirmDisable"
+msgstr "أتريد تعطيل هذا المستخدم؟ هذا سيحرمه من دخول الموقع.\n\nستقوم إختيارياً بتبرير تعطيلك لحساب مستخدم معين."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "إمنح دوراً لمستخدم موجود"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "إختر مستخدماً (أو أكثر) لضمهم مع حساب مستخدم آخر (مثلاً: عندما يكون لأحدهم حسابين مختلفين في الموقع). الحساب/الحسابات التي يتم اختيارها أولاً سيتم حذفها، وكل متعلقاتها من طلبات نشر ومهام... ستُلحق للمستخدم المختار ثانياً."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "إختر مستخدماً ستمنحه ما سبق من الصلاحيات ومهام التحرير... إلخ."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "لا تشترط وجود الملخصات"
+
+msgid "manager.sections.confirmDelete"
+msgstr "هل أنت متأكد من رغبتك في حذف هذا القسم؟"
+
+msgid "manager.sections.create"
+msgstr "أنشئ قسماً"
+
+msgid "manager.sections.policy"
+msgstr "سياسة القسم"
+
+msgid "manager.sections.wordCount"
+msgstr "عدد الكلمات"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "قيد عدد كلمات الملخص في هذا القسم (الصفر يعني بلا قيد)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "المحتوى"
+
+msgid "manager.setup.addAboutItem"
+msgstr "أضف فقرة (عن)"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "أضف فقرة (قائمة خيارات)"
+
+msgid "manager.setup.addItem"
+msgstr "أضف فقرة"
+
+msgid "manager.setup.addNavItem"
+msgstr "أضف فقرة"
+
+msgid "manager.setup.addSponsor"
+msgstr "أضف منظمة راعية"
+
+msgid "manager.setup.announcements"
+msgstr "الإعلانات"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "المقدمة"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "أدخل أي معلومات إضافية ينبغي عرضها للقراء على صفحة الإعلانات."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "الخطوة 5. تخصيص المظهر"
+
+msgid "manager.setup.details"
+msgstr "التفاصيل"
+
+msgid "manager.setup.discipline"
+msgstr "التخصصات الأكاديمية وتفرعاتها"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(مثلاً: التأريخ، التعليم، علم الاجتماع، علم النفس، القانون)"
+
+msgid "manager.setup.editorDecision"
+msgstr "قرار المحرر"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "عنوان الرسائل المردودة"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "أي رسالة لا تصل إلى هدفها سيعتبرها الموقع خطأً يُبلغ عنه إلى هذا العنوان البريدي."
+
+msgid "manager.setup.emailSignature"
+msgstr "التوقيع"
+
+msgid "manager.setup.emails"
+msgstr "تحديد هوية البريد الالكتروني"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "تمكين الإعلانات"
+
+msgid "manager.setup.focusAndScope"
+msgstr "التركيز ومجال التخصص"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "للمؤلفين لغرض فهرسة أعمالهم"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "عنوان الاتصال الرئيسي مطلوب حتماً."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "اسم صاحب الاتصال الرئيسي مطلوب حتماً."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "عدد المحكمين المعتمد لكل طلب نشر مطلوب حتماً."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "العنوان البريدي لجهة الدعم الفني مطلوب حتماً."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "اسم المعني بالدعم الفني مطلوب حتماً."
+
+msgid "manager.setup.generalInformation"
+msgstr "معلومات عامة"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "الخطوة 1. الدخول في التفاصيل"
+
+msgid "manager.setup.guidelines"
+msgstr "الإرشادات"
+
+msgid "manager.setup.information"
+msgstr "المعلومات"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "للمؤلفين"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "لأمناء المكتبات"
+
+msgid "manager.setup.information.forReaders"
+msgstr "للقراء"
+
+msgid "manager.setup.institution"
+msgstr "المؤسسة"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "عدد فقرات الصفحة"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "تحديد عدد الفقرات (على سبيل المثال، طلبات النشر، المستخدمون، مهام التحرير) التي ستظهر ضمن قائمة واحدة، قبل متابعة باقي فقرات القائمة في صفحة أخرى."
+
+msgid "manager.setup.labelName"
+msgstr "اسم الملصق"
+
+msgid "manager.setup.lists"
+msgstr "القوائم"
+
+msgid "manager.setup.look"
+msgstr "المظهر"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "إدارة خطوات التحرير الأساسية"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "تهيئة الإدارة والنشر"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "لم يُرفع ملف صورة إلى الموقع."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "لم يُرفع ملف أنماط إلى الموقع."
+
+msgid "manager.setup.note"
+msgstr "ملاحظة"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "العرض على الصفحة الرئيسية"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "عدد الإعلانات التي تظهر على الصفحة الرئيسية. أترك الحقل فارغاً لحجب الإعلانات."
+
+msgid "manager.setup.numPageLinks"
+msgstr "روابط الصفحة"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "تحديد عدد الروابط التي تظهر للصفحات القادمة من القوائم المجزأة على عدة صفحات."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN في الإنترنت"
+
+msgid "manager.setup.policies"
+msgstr "السياسات"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN الطباعي"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "إرشادات القراءة التصحيحية"
+
+msgid "manager.setup.publisher"
+msgstr "الناشر"
+
+msgid "manager.setup.referenceLinking"
+msgstr "ربط المراجع"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "على المستخدمين التسجيل في الموقع والدخول فيه لمعاينة المحتوى المتاح للوصول المفتوح."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "دليل التحكيم"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "رسائل التذكير الآلية (المتوافرة في الرسائل الإفتراضية لنظام المجلات المفتوحة) يمكن إرسالها إلى المحكمين في موضعين (فضلاً عن تمكن المحرر من مراسلة المحكم يدوياً متى شاء)"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "تقييد الوصول إلى الملف"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "سيكون ملف طلب النشر متاحاً للمحكمين فقط عند قبولهم لمهمة تحكيمه."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "وصول المحكم بنقرة واحدة"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "تضمين رسائل التماس التحكيم لرابط الوصول المؤمن."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "فهرسة محركات البحث"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "لمساعدة محركات البحث مثل Google في العثور على هذه المجلة وعرض محتوياتها، نحثك على تقديم <a href=\"{$sitemapUrl}\" target=\"_blank\">خريطة الموقع</a> لمجلتك."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "الأقسام ومحرروها"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "دائماً أظهر روابط لوح الطباعة وقيّد الوصول إلى المحتوى."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "الوصول إلى الموقع"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(مثل: التركيب الضوئي، الثقوب السوداء، مشكلة الخرائط رباعية الألوان، نظرية الكم)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "الكلمات المفتاحية"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "أدرج أمثلة من الكلمات المفتاحية أو موضوعاتها كدليل للمؤلفين"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "إرشادات طلب النشر"
+
+msgid "manager.setup.submissions.description"
+msgstr "إرشادات المؤلفين، الحقوق الفكرية والفهرسة (بضمنها عملية التسجيل)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(مثل: الاستبيان التأريخي، البحث شبه التجريبي، التحليل الأدبي، المسح/المقابلة)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "النوع (الأسلوب/المنهج)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "أدرج أمثلة عن طرق بحث مماثلة، وأساليب ومناهج تتعلق بهذا الحقل العلمي"
+
+msgid "manager.setup.useImageTitle"
+msgstr "صورة العنوان"
+
+msgid "manager.setup.useTextTitle"
+msgstr "نص العنوان"
+
+msgid "manager.setup.userRegistration"
+msgstr "تسجيل المستخدم"
+
+msgid "navigation.infoForAuthors"
+msgstr "للمؤلفين"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "معلومات للمؤلفين"
+
+msgid "navigation.infoForLibrarians"
+msgstr "لأمناء المكتبات"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "معلومات لأمناء المكتبات"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "بانتظار الموافقة."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"عين أحد المستخدمين لإنشاء الألواح الطباعية مستعملاً رابط التعيين في قائمة "
+"المشاركين."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "الألواح الطباعية قيد الانتظار."
+
+msgid "notification.type.editing"
+msgstr "أحداث التحرير"
+
+msgid "notification.type.public"
+msgstr "إشعارات عامة"
+
+msgid "notification.type.reviewing"
+msgstr "أحداث التحكيم"
+
+msgid "notification.type.site"
+msgstr "أحداث الموقع"
+
+msgid "notification.type.submissions"
+msgstr "أحداث طلب النشر"
+
+msgid "notification.type.userComment"
+msgstr "وضع قارئ تعليقاً عن المؤلَّف \"{$title}\""
+
+msgid "publication.editorEditWarning"
+msgstr "تحذير: هذا الإصدار قد تم نشره. تعديله قد يؤثر على المحتوى المنشور."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (غير فعال)"
+
+msgid "publication.publishedIn"
+msgstr "منشور في <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "مجدول للنشر في <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "التوصيات"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "خطوات التحكيم"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "إختر التوصية وقدم التحكيم لإكمال العملية. عليك أن تُدخل تحكيماً أو أن ترفع ملفاً قبل اختيار التوصية."
+
+msgid "search.authorDetails"
+msgstr "تفاصيل المؤلف"
+
+msgid "search.results.orderBy"
+msgstr "فرز النتائج حسب"
+
+msgid "search.results.orderBy.author"
+msgstr "المؤلف"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "الشعبية (لأي وقت)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "الشعبية (خلال الشهر الماضي)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "مدى الصلة"
+
+msgid "search.results.orderDir.asc"
+msgstr "تصاعدياً"
+
+msgid "search.results.orderDir.desc"
+msgstr "تنازلياً"
+
+msgid "section.abbreviation"
+msgstr "المختصر"
+
+msgid "section.any"
+msgstr "أي قسم"
+
+msgid "section.section"
+msgstr "القسم"
+
+msgid "section.title"
+msgstr "عنوان القسم"
+
+msgid "stats.name.submissionsPublished"
+msgstr "طلبات التقديم المنشورة"
+
+msgid "stats.publications.abstracts"
+msgstr "الملخصات"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "إجمالي معاينات الملخص حسب التاريخ"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "إجمالي معاينات الملف حسب التاريخ"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "للمؤلف والمحرر"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "للمحرر حصراً"
+
+msgid "submission.complete"
+msgstr "مصادق عليه"
+
+msgid "submission.copyediting"
+msgstr "التدقيق"
+
+msgid "submission.dashboard.view.published"
+msgstr "منشورة"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "مجدولة للنشر"
+
+msgid "submission.forTheEditors"
+msgstr "للقراء"
+
+msgid "submission.incomplete"
+msgstr "ينتظر المصادقة"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "رابط المحتوى المستضاف خارجياً"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "هذا اللوح الطباعي سيكون متاحاً على موقع مستقل."
+
+msgid "submission.pageProofs"
+msgstr "القراءة التصحيحية"
+
+msgid "submission.queries.production"
+msgstr "مناقشات الإنتاج"
+
+msgid "submission.round"
+msgstr "الجولة {$round}"
+
+msgid "submission.sectionNotFound"
+msgstr "تعذر العثور على القسم الخاص بطلب التقديم هذا."
+
+msgid "submission.sectionOptions"
+msgstr "خيارات القسم"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "طاقم هيئة التحرير وحدهم مسموح لهم بالتقديم إلى هذا القسم."
+
+msgid "submission.stage.published"
+msgstr "منشور"
+
+msgid "submission.status.published"
+msgstr "منشور"
+
+msgid "submission.status.scheduled"
+msgstr "مجدول"
+
+msgid "submission.submit.contributorRole"
+msgstr "دور المساهمين"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "إبدأ طلباً جديداً في"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "طلب جديد"
+
+msgid "submission.submit.privacyStatement"
+msgstr "بيان الخصوصية"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "قائمة إجراءات طلب النشر"
+
+msgid "submission.submit.userGroup"
+msgstr "قدم طلباً بصفتي..."
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "أضف أي معلومات تعتقد أن فريق التحرير يجب أن يعرفها عند تقييم طلب تقديمك."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "سيتم إرسال طلب النشر ، <strong> {$title} </strong> ، إلى <strong> {$context} </strong> لمراجعته من قبل المحرر. هل أنت متأكد أنك تريد إكمال هذا الطلب؟"
+
+msgid "submissions.queuedReview"
+msgstr "قيد التحكيم"
+
+msgid "user.authorization.representationNotFound"
+msgstr "تعذر العثور على اللوح الطباعي المطلوب."
+
+msgid "user.profile.profileImage"
+msgstr "صورة الملف التعريفي"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "عليك الموافقة على فقرات بيان الخصوصية في هذا الموقع."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "كلمة المرور التي أدخلتها ليست طويلة بما يكفي."
+
+msgid "user.register.otherContextRoles"
+msgstr "أطلب الأدوار الآتية."
+
+msgid "user.register.privacyStatement"
+msgstr "بيان الخصوصية"
+
+msgid "user.register.reviewerInterests"
+msgstr "عرِّف إهتمامات التحكيم (مجالاته الثابتة وطرق البحث):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "نعم، أطلب دور {$userGroup}."
+
+msgid "submission.event.submissionSubmitted"
+msgstr "طلب النشر الأساسي إكتمل."
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>عزيزي {$recipientName}،</p><p>طلب التقديم الآتي قد تم تسليمه ولم يتكفل به أي محرر بعد.</p><p><a href=\"{$submissionUrl}\">\"{$submissionTitle}\"</a><br />{$authors}</p><p><b>الملخص</b></p>{$submissionAbstract}<p>يرجى تعيين المحرر الذي سيتولى مسؤولية متابعة طلب التقديم عبر النقر على العنوان أعلاه ثم تعيين المحرر من مقطع المساهمين.</p><hr><p>هذه رسالة مؤتمتة من <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "طلب تقديم جديد بحاجة إلى تعيين أحد المحررين له: \"{$submissionTitle}\""
+
+msgid "section.sections"
+msgstr "أقسام المجلة"
+
+msgid "archive.archives"
+msgstr "المحفوظات"

@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "invitation.role.dateStart"
+msgstr "วันที่เริ่มต้น"
+
+msgid "userInvitation.roleTable.role"
+msgstr "บทบาท"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "วันที่เริ่มต้น"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "วันที่สิ้นสุด"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "บันทึกและดำเนินการต่อ"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "บันทึกและดำเนินการต่อ"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "บันทึกและดำเนินการต่อ"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "รายละเอียดผู้ใช้"
+
+msgid "acceptInvitation.modal.button"
+msgstr "ดูการส่งงานทั้งหมด"
+
+msgid "invitation.tableHeader.name"
+msgstr "ชื่อ"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "ย้อนกลับ"
+
+msgid "acceptInvitation.privacyConsent"
+msgstr "ความยินยอมด้านความเป็นส่วนตัว"

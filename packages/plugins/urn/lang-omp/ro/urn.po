@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Acest plugin permite alocarea numelor de resurse uniforme (URN) monografiilor, capitolelor, formatelor de publicație și fișierelor în OMP."
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Monografii"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Capitole"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Formate de publicație"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Fișiere"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Folosiți modelul inserat mai jos pentru a genera sufixe URN. Folosiți %p pentru inițiale de presă, %m pentru id-ul de monografie, %c pentru id-ul capitolului, %f pentru id-ul formatului de publicație, %s pentru id-ul fișierului și %x pentru „Identificator personalizat”."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "pentru monografii"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.chapters"
+msgstr "pentru capitole"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "pentru formate de publicație"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.files"
+msgstr "pentru fișiere"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Introduceți modelul de sufix URN pentru monografii."
+
+msgid "plugins.pubIds.urn.manager.settings.urnChapterSuffixPatternRequired"
+msgstr "Introduceți modelul de sufix URN pentru capitole."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Introduceți modelul de sufix URN pentru formatele de publicație."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSubmissionFileSuffixPatternRequired"
+msgstr "Introduceți modelul de sufix URN pentru fișiere."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%p.%m pentru monografii<br />%p.%m.c%c pentru capitole<br />%p.%m.%f pentru formate de publicație<br />%p.%m.%s pentru fișiere."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Nu puteți genera un URN deoarece lipsesc date ale unei sau a mai multor părți ale modelului de URN. Poate fi necesar să atribuiți publicația unui număr de revistă, să stabiliți un ID de editor sau să introduceți numere de pagină."

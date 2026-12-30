@@ -1,0 +1,55 @@
+msgid ""
+msgstr ""
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#, fuzzy
+msgid "plugins.importexport.datacite.intro"
+msgstr ""
+"\n"
+"\t\tSe pretender registar DOIs na DataCite, entre em contacto com o Agente "
+"de\n"
+"\t\tRegisto através do <a href=\"https://datacite.org/contact\" target="
+"\"_blank\">site da\n"
+"\t\tDataCite</a>, que o irá reencaminhar para o membro da DataCite mais "
+"próximo.\n"
+"\t\tQuando tiver acesso a uma conta com uma organização que seja Membro,\n"
+"\t\tterá acesso ao serviço da DataCite para atribuição de identificadores "
+"persistentes (DOI)\n"
+"\t\te registo dos metadados associados. Se não tiver o seu próprio\n"
+"\t\tutilizador e senha pode exportar na mesma para o formato DataCite XML\n"
+"\t\tmas não pode registar DOIs na DataCite através do OJS.\n"
+"\t\tNote que a sua senha será gravada como texto, i.e. não encriptada, "
+"devido aos\n"
+"\t\trequisitos do serviço de registo da DataCite.\n"
+"\t"
+
+msgid "plugins.importexport.datacite.settings.form.username"
+msgstr "Utilizador (símbolo)"
+
+msgid "plugins.importexport.datacite.settings.form.testMode.description"
+msgstr ""
+"Use o prefixo de teste DataCite para registo do DOI. Não se esqueça de "
+"remover esta opção para produção."
+
+msgid "plugins.importexport.datacite.settings.form.testUsername"
+msgstr "Nome de utilizador de Teste"
+
+msgid "plugins.importexport.datacite.settings.form.testPassword"
+msgstr "Senha de teste"
+
+msgid "plugins.importexport.datacite.settings.form.testDOIPrefix"
+msgstr "Prefixo DOI de teste"
+
+msgid "plugins.importexport.datacite.settings.form.testDOIPrefixRequired"
+msgstr ""
+"É necessário um prefixo DOI de teste quando usar o sistema de testes para "
+"registo de DOI."
+
+msgid "plugins.generic.datacite.description"
+msgstr "Gere o depósito e exportação de metadados DataCite"
+
+msgid "plugins.generic.datacite.registrationAgency.name"
+msgstr "DataCite"

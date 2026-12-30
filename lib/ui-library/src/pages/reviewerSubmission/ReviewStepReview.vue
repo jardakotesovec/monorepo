@@ -28,7 +28,7 @@
 			<DiscussionManager
 				v-if="!review.submittedAt && store.submission"
 				:submission="store.submission"
-				stage="review"
+				:stage="review.stage"
 			/>
 		</template>
 	</div>

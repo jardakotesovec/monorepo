@@ -1,9 +1,0 @@
-{
-    "name": "recommend-by-similarity",
-    "title": "plugins.generic.recommendBySimilarity.displayName",
-    "description": "plugins.generic.recommendBySimilarity.description",
-    "version": "2.0.0",
-    "namespace": "RecommendBySimilarity\\",
-    "provider": "RecommendBySimilarityPlugin",
-    "settingsName": "recommendbysimilarityplugin"
-}

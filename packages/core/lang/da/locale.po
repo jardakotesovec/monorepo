@@ -1,0 +1,90 @@
+# Alexandra Fogtmann-Schulz <alfo@kb.dk>, 2022, 2023, 2024, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:19+00:00\n"
+"PO-Revision-Date: 2025-03-17 12:10+0000\n"
+"Last-Translator: Alexandra Fogtmann-Schulz <alfo@kb.dk>\n"
+"Language-Team: Danish <http://translate.pkp.sfu.ca/projects/ojs/locale/da/>\n"
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Manuel betaling af gebyr"
+
+msgid "payment.manual.instructions"
+msgstr "Manuelle betalingsinstruktioner"
+
+#~ msgid "category.category"
+#~ msgstr "Kategorier"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Abonnementschef"
+
+msgid "payment.paid"
+msgstr "Betalt"
+
+msgid "payment.unpaid"
+msgstr "Ubetalt"
+
+msgid "payment.waived"
+msgstr "Frafaldet"
+
+msgid "payment.waive"
+msgstr "Afkald"
+
+msgid "payment.type.publication"
+msgstr "Publikationsgebyr"
+
+msgid "payment.requestPublicationFee"
+msgstr "Rekvirer publikationsgebyr ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Udfyld de obligatoriske felter."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Der er blevet oprettet en ny meddelelse."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Retningslinjer for konkurrerende interesser"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Manuskripthændelse"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Accepter manuskript"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Rettelser er påkrævet"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Fremsend igen til bedømmelse"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Fremsend igen til andet sted/anden bedømmer"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Afvis manuskript"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Se kommentarer"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Anbefalingen for rundebedømmelsen {$round} af manuskriptet {$submissionId} "
+"er angivet af redaktøren, {$editorName}, på vegne af bedømmeren, "
+"{$reviewerName}."
+
+msgid "payment.payNow"
+msgstr "Betal nu"
+
+msgid "payment.paymentReceived"
+msgstr "Betalingen er modtaget"

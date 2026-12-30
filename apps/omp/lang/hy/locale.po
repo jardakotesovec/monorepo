@@ -1,0 +1,252 @@
+msgid ""
+msgstr ""
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "Վճարումներ"
+
+msgid "monograph.publicationFormat"
+msgstr "Ձևաչափ"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "Հեռակառավարվող բովանդակության URL"
+
+msgid "grid.catalogEntry.isNotAvailable"
+msgstr "Հասանելի չէ"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Ձևաչափի հաստատում"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Հաստատված է"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Սպասում է հաստատմանը"
+
+msgid "grid.catalogEntry.dateValue"
+msgstr "Ամսաթիվ"
+
+msgid "grid.catalogEntry.dateRole"
+msgstr "Դեր"
+
+msgid "grid.catalogEntry.representativeRole"
+msgstr "Դեր"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "Հեռախոս"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "Առցանց ISSN"
+
+msgid "catalog.manage.series.printIssn"
+msgstr "Տպագիր ISSN"
+
+msgid "catalog.categories"
+msgstr "Դասեր"
+
+msgid "catalog.parentCategory"
+msgstr "Ծնողի դաս"
+
+msgid "common.homePageHeader.altText"
+msgstr "Գլխավոր էջի վերնախորագիր"
+
+msgid "navigation.catalog.administration.categories"
+msgstr "Դասեր"
+
+msgid "navigation.infoForAuthors"
+msgstr "Հեղինակների համար"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Գրադարանավարների հանար"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Տեղեկատվություն հեղինակների համար"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Տեղեկատվություն գրադարանավարների համար"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "Ներկայացրե՛ք առաջարկ"
+
+msgid "user.noRoles.regReviewer"
+msgstr "Գրանցվիր որպես գրախոս"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr "Գրանցվեք որպես գրախոս. Գրախոսի գրանցումն այս պահին անջատված է:"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Այո, պահանջեք {$userGroup} դերը:"
+
+msgid "user.register.otherContextRoles"
+msgstr "Հարցրեք հետևյալ դերերը."
+
+msgid "user.register.privacyStatement"
+msgstr "Գաղտնիության քաղաքականությունը"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Ձեր մուտքագրած գաղտնաբառը բավականաչափ երկար չէ:"
+
+msgid "user.register.reviewerDescription"
+msgstr ""
+"Ցանկանում եք կայքում ներկայացված փաստաթղթերի գործընկերային գրախոսություն "
+"իրականացնել:"
+
+msgid "user.register.reviewerInterests"
+msgstr ""
+"Բացահայտեք գրախոսման հետաքրքրությունները (էական ոլորտներ և հետազոտության "
+"մեթոդներ)."
+
+msgid "user.register.form.userGroupRequired"
+msgstr "Պետք է ընտրել առնվազն մեկ դեր:"
+
+msgid "about.editorialPolicies"
+msgstr "Խմբագրական քաղաքականություն"
+
+msgid "about.focusAndScope"
+msgstr "Ուղղվածություն և շրջանակ"
+
+msgid "about.submissions"
+msgstr "Ներկայացումներ"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Մուտք գործել"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Գրանցվել"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} կամ {$register} ներկայացնելու համար։"
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} կամ {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Կատարեք նոր ներկայացում"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "դիտեք ձեր առկախված ներկայացումները"
+
+msgid "about.authorGuidelines"
+msgstr "Հեղինակի ուղեցույցներ"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Ներկայացման նախապատրաստման ստուգաթերթ"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Որպես ներկայացման գործընթացի մաս, հեղինակներից պահանջվում է ստուգել իրենց "
+"ներկայացման համապատասխանությունը հետևյալ բոլոր կետերին, և ներկայացումները "
+"կարող են վերադարձվել այն հեղինակներին, որոնք չեն հետևում այս ուղեցույցներին:"
+
+msgid "about.copyrightNotice"
+msgstr "Հեղինակային իրավունքի ծանուցում"
+
+msgid "about.privacyStatement"
+msgstr "Գաղտնիության քաղաքականությունը"
+
+msgid "about.reviewPolicy"
+msgstr "Գործընկերային գրախոսության գործընթաց"
+
+msgid "about.publicationFrequency"
+msgstr "Հրապարակման հաճախականությունը"
+
+msgid "about.openAccessPolicy"
+msgstr "Բաց մատչելիության քաղաքականություն"
+
+msgid "help.searchReturnResults"
+msgstr "Վերադարձ դեպի որոնման արդյունքներ"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"{$reviewerName} -ի {$submissionId} ներկայացման {$round} փուլի գրախոսման "
+"վերջնաժամկետը սահմանվել է {$reviewDueDate}:"
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"{$reviewerName} -ը մերժել է {$submissionId} -ի {$round} փուլի գրախոսումը:"
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"{$reviewerName} -ը ընդունել է {$round} փուլի գրախոսությունը {$submissionId} "
+"ներկայացման համար։"
+
+msgid "log.editor.archived"
+msgstr "{$submissionId} Ներկայացումը արխիվացված է:"
+
+msgid "log.editor.restored"
+msgstr "{$submissionId} ներկայացումը վերականգնվել է հերթում:"
+
+msgid "log.editor.editorAssigned"
+msgstr ""
+"{$editorName} -ը նշանակվել է որպես խմբագիր {$submissionId} ներկայացման համար:"
+
+msgid "log.proofread.assign"
+msgstr ""
+"{$assignerName} -ը հանձնարարել է {$proofreaderName} -ին սրբագրել "
+"{$submissionId} ներկայացումը:"
+
+msgid "log.proofread.complete"
+msgstr ""
+"{$proofreaderName}-ը ներկայացրել է {$submissionId}՝ ժամանակացույցի համար:"
+
+msgid "notification.removedSubmission"
+msgstr "Ջնջված հայտ։"
+
+msgid "notification.type.editing"
+msgstr "Իրադարձությունների խմբագրում"
+
+msgid "notification.type.reviewing"
+msgstr "Գրախոսության իրադարձություններ"
+
+msgid "notification.type.site"
+msgstr "Կայքի իրադարձություններ"
+
+msgid "notification.type.submissions"
+msgstr "Ներկայացման Իրադարձություններ"
+
+msgid "notification.type.public"
+msgstr "Հանրային հայտարարություններ"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Սպասում է հաստատմանը:"
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr "Դուք վերանայման այս առաջադրանքին մուտք գործելու թույլտվություն չունեք:"
+
+msgid "payment.directSales.approved"
+msgstr "Հաստատված է"
+
+msgid "payment.directSales.notAvailable"
+msgstr "Հասանելի չէ"
+
+msgid "submission.pdf.download"
+msgstr "Ներբեռնեք այս PDF նիշքը"
+
+msgid "search.results.orderBy.article"
+msgstr "Հոդվածի վերնագիրը"
+
+msgid "search.results.orderBy.author"
+msgstr "Հեղինակ"
+
+msgid "search.results.orderBy.date"
+msgstr "Հրապարակման ամսաթիվ"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Հանրաճանաչություն (Բոլոր ժամանակներում)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Հանրաճանաչություն (անցյալ ամիս)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Համապատասխանություն"
+
+msgid "search.results.orderDir.asc"
+msgstr "Ըստ աճման"
+
+msgid "search.results.orderDir.desc"
+msgstr "Ըստ նվազման"

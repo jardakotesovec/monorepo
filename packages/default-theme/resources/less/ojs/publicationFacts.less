@@ -1,0 +1,204 @@
+// The label with the facts of an article. It looks the same in every journal, whatever font and colours the theme has.
+@pfl-size: 14px;
+
+@font-face {
+	font-family: 'PFL Noto Sans';
+	src: url('../../fonts/noto-sans-variable.woff2') format('woff2');
+	font-weight: 100 900;
+}
+
+.pfl {
+	max-width: 260px;
+	margin-bottom: (1.4 * @pfl-size);
+	color: #000;
+	font-family: 'PFL Noto Sans', 'Noto Sans', sans-serif;
+	font-size: @pfl-size;
+	font-weight: 350;
+	line-height: normal;
+
+	h2,
+	h3,
+	p,
+	ul,
+	dl,
+	dt,
+	dd {
+		margin: 0;
+		padding: 0;
+		font-family: inherit;
+		font-size: inherit;
+		font-weight: inherit;
+		line-height: inherit;
+	}
+
+	ul {
+		display: flex;
+		padding-inline-start: 4px;
+		list-style: none;
+	}
+
+	a {
+		color: #006798;
+		text-decoration: underline;
+		white-space: nowrap;
+	}
+}
+
+.pfl-dropdown {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	box-sizing: content-box;
+	border: 1px solid rgba(0, 0, 0, 0.4);
+	border-radius: (0.2 * @pfl-size);
+	// It was a button without a font of its own.
+	font-family: Arial, sans-serif;
+	font-size: (1.5 * @pfl-size);
+	font-weight: 850;
+	white-space: nowrap;
+	cursor: pointer;
+
+	&::-webkit-details-marker {
+		display: none;
+	}
+
+	&:hover {
+		border-color: rgba(0, 0, 0, 0.6);
+		background: rgba(0, 0, 0, 0.06);
+	}
+
+	svg {
+		box-sizing: content-box;
+		width: (0.8 * @pfl-size);
+		height: (0.8 * @pfl-size);
+		margin: 0 (0.8 * @pfl-size) 0 auto;
+		padding-top: (0.1 * @pfl-size);
+		opacity: 0.5;
+	}
+}
+
+.pfl-button-text {
+	margin-inline-start: (0.5 * @pfl-size);
+}
+
+.pfl[open] {
+	.pfl-dropdown {
+		height: (2.2 * @pfl-size);
+		border-color: #d0d0d0;
+		background: #d0d0d0;
+		border-bottom-left-radius: 0;
+		border-bottom-right-radius: 0;
+
+		svg {
+			opacity: 0.25;
+		}
+	}
+
+	.pfl-button-text {
+		.pkp_screen_reader();
+	}
+}
+
+.pfl-container {
+	padding: 0.2em (0.35 * @pfl-size) (0.2 * @pfl-size);
+	border: 2px solid #000;
+	background: #fff;
+	box-shadow: 0 (0.1 * @pfl-size) (0.5 * @pfl-size) rgba(0, 0, 0, 0.3);
+}
+
+.pfl .pfl-title {
+	font-size: (1.9 * @pfl-size);
+	font-weight: 850;
+	white-space: nowrap;
+}
+
+.pfl-header-row {
+	display: flex;
+	padding-top: (0.18 * @pfl-size);
+	padding-bottom: (0.12 * @pfl-size);
+	border-top: 8px solid #000;
+	border-bottom: 3px solid #000;
+	font-size: (0.8 * @pfl-size);
+	font-weight: 500;
+}
+
+.pfl .pfl-body-row {
+	display: flex;
+	align-items: center;
+	padding: (0.15 * @pfl-size) 0;
+	border-bottom: 1px solid #000;
+	font-size: (0.9 * @pfl-size);
+}
+
+.pfl-body-row li {
+	display: inline-block;
+
+	a {
+		display: inline-block;
+		min-width: 24px;
+		min-height: 24px;
+		line-height: 24px;
+		text-align: center;
+	}
+}
+
+.pfl-this-cell {
+	margin-inline-start: (0.2 * @pfl-size);
+	margin-inline-end: (2 * @pfl-size);
+}
+
+.pfl-other-cell {
+	margin-inline-start: auto;
+}
+
+.pfl .pfl-list-item {
+	margin-inline-start: (0.2 * @pfl-size);
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.pfl .pfl-bold,
+.pfl .pfl-editors {
+	font-size: @pfl-size;
+	font-weight: 550;
+}
+
+.pfl-editors a {
+	margin-inline-start: 0.25em;
+	font-weight: 350;
+}
+
+.pfl .pfl-indent {
+	padding-inline-start: (1.2 * @pfl-size);
+}
+
+.pfl .pfl-footer {
+	margin-bottom: 1px;
+	padding-top: (0.4 * @pfl-size);
+	border-top: 5px solid #000;
+	font-size: (0.75 * @pfl-size);
+	text-align: center;
+	white-space: nowrap;
+}
+
+.pfl-info-icon {
+	width: (1.25 * @pfl-size);
+	margin-top: (-0.5 * @pfl-size);
+	vertical-align: middle;
+}
+
+// Where a link of the label leads to.
+#funding-data,
+#competing-interests,
+#data-availability-statement {
+	&:target {
+		animation: pflflash 1s;
+	}
+}
+
+@keyframes pflflash {
+	0% {
+		background: yellow;
+	}
+}

@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: mn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "default.groups.plural.copyeditor"
+msgstr "Хянан тохиолдуулагчид"
+
+msgid "default.groups.plural.proofreader"
+msgstr "Үсгийн алдаа шалгагчид"
+
+msgid "default.groups.plural.layoutEditor"
+msgstr "Эх бэлтгэлийн редакторууд"
+
+msgid "default.groups.name.author"
+msgstr "Зохиогч"
+
+msgid "default.genres.other"
+msgstr "Бусад"

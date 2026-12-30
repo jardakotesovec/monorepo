@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<monograph xmlns="http://pkp.sfu.ca" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="en" date_submitted="2024-01-10" status="3" submission_progress="" current_publication_id="8" stage="production" work_type="2" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+  <id type="internal" advice="ignore">7</id>
+  <submission_file id="31" created_at="2024-01-10" date_created="" file_id="41" stage="proof" updated_at="2024-01-10" viewable="true" genre="Book Manuscript" uploader="fern" sales_type="openAccess" direct_sales_price="0">
+    <name locale="en">moss.pdf</name>
+    <file id="41" filesize="5" extension="pdf">
+      <embed encoding="base64">aGVsbG8=</embed>
+    </file>
+  </submission_file>
+  <publication version="2" status="3" primary_contact_id="12" url_path="" seq="0" access_status="0" date_published="2024-04-02" series_position="4">
+    <id type="internal" advice="ignore">8</id>
+    <title locale="en">The Winter Moss</title>
+    <prefix locale="en">The</prefix>
+    <keywords locale="en">
+      <keyword>moss</keyword>
+    </keywords>
+    <authors>
+      <author primary_contact="true" include_in_browse="true" user_group_ref="Author" seq="0" id="12">
+        <givenname locale="en">Ada</givenname>
+        <familyname locale="en">Fern</familyname>
+        <affiliation locale="en">Garden</affiliation>
+        <country>CA</country>
+        <email>ada@example.org</email>
+      </author>
+      <author include_in_browse="true" user_group_ref="Volume editor" seq="1" id="13">
+        <givenname locale="en">Li</givenname>
+        <familyname locale="en">Wu</familyname>
+        <country>CN</country>
+        <email>li@example.org</email>
+      </author>
+    </authors>
+    <publication_format locale="" url_path="" approved="true" available="true" physical_format="false" entry_key="DA">
+      <id type="internal" advice="ignore">9</id>
+      <name locale="en">PDF</name>
+      <seq>0</seq>
+      <submission_file_ref id="31"/>
+      <Product xmlns:onix="http://ns.editeur.org/onix/3.0/reference">
+        <onix:ProductIdentifier>
+          <onix:ProductIDType>15</onix:ProductIDType>
+          <onix:IDValue>9789519854885</onix:IDValue>
+        </onix:ProductIdentifier>
+        <onix:DescriptiveDetail>
+          <onix:ProductComposition>00</onix:ProductComposition>
+          <onix:ProductForm>DA</onix:ProductForm>
+        </onix:DescriptiveDetail>
+      </Product>
+    </publication_format>
+    <series>
+      <title locale="en">Green Books</title>
+      <subtitle locale="en"/>
+      <description locale="en"/>
+      <printIssn/>
+      <onlineIssn/>
+      <path>green</path>
+      <sequence>1</sequence>
+    </series>
+    <chapters>
+      <chapter seq="0" id="20">
+        <id type="internal" advice="ignore">20</id>
+        <title locale="en">In the Snow</title>
+        <pages/>
+        <chapterAuthor author_id="12" primary_contact="true" seq="0"/>
+        <submission_file_ref id="31"/>
+      </chapter>
+    </chapters>
+  </publication>
+</monograph>

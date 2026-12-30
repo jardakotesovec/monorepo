@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.browse"
+msgstr "Naršyti"
+
+msgid "plugins.block.browse.category"
+msgstr "Kategorijos"
+
+msgid "plugins.block.developedBy.displayName"
+msgstr "Blokas „Sukūrė“"
+
+msgid "plugins.block.developedBy.blockTitle"
+msgstr "Sukūrė"
+
+msgid "plugins.block.information.displayName"
+msgstr "Informacijos blokas"
+
+msgid "plugins.block.information.link"
+msgstr "Informacija"
+
+msgid "plugins.block.languageToggle.displayName"
+msgstr "Kalbos perjungimo blokas"
+
+msgid "plugins.block.makeSubmission.linkLabel"
+msgstr "Pateikti paraišką"
+
+msgid "plugins.generic.customBlock.content"
+msgstr "Turinys"

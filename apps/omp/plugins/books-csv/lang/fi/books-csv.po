@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.csv.displayName"
+msgstr "Tabulaattorilla erotetun sisällön tuonti"
+
+msgid "plugins.importexport.csv.description"
+msgstr ""
+"Tuo käsikirjoituksia julkaisijoiden sivustoille käyttämällä tabulaattorilla "
+"erotettua dataa."
+
+msgid "plugins.importexport.csv.noSeries"
+msgstr "Sarjan polkua {$seriesPath} ei löydy. Käsikirjoitusta ei voida lisätä."
+
+msgid "plugins.importexport.csv.invalidAuthor"
+msgstr ""
+"Kirjoittajalla \"{$author}\" on virheellinen muoto, joten se ohitettiin."

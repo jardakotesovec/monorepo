@@ -1,0 +1,231 @@
+msgid ""
+msgstr ""
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "支付"
+
+msgid "monograph.coverImage"
+msgstr "封面图片"
+
+msgid "monograph.publicationFormat"
+msgstr "格式"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "开放存取"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "远程托管内容的 URL"
+
+msgid "grid.catalogEntry.isNotAvailable"
+msgstr "不可用"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "格式合格"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "通过"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "待批"
+
+msgid "grid.catalogEntry.dateValue"
+msgstr "日期"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "电话"
+
+msgid "series.path"
+msgstr "路径"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "在线 ISSN"
+
+msgid "common.homePageHeader.altText"
+msgstr "主页标头"
+
+msgid "navigation.infoForAuthors"
+msgstr "对于作者"
+
+msgid "navigation.infoForLibrarians"
+msgstr "对于图书馆员"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "作者须知"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "图书馆员须知"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "提交建议"
+
+msgid "user.noRoles.regReviewer"
+msgstr "注册为审稿人"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr "注册为审稿人: 注册审稿人功能目前已关闭。"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "是的，请求 {$userGroup} 角色。"
+
+msgid "user.register.otherContextRoles"
+msgstr "申请以下角色。"
+
+msgid "user.register.privacyStatement"
+msgstr "隐私权声明"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "您输入的密码太短。"
+
+msgid "user.register.reviewerDescription"
+msgstr "愿意对投稿本系统的稿件进行审稿。"
+
+msgid "user.register.reviewerInterests"
+msgstr "识别审稿利益冲突 （实质性领域和研究方法）："
+
+msgid "user.register.form.userGroupRequired"
+msgstr "必须至少选择一个角色。"
+
+msgid "about.editorialPolicies"
+msgstr "编辑政策"
+
+msgid "about.focusAndScope"
+msgstr "重点和范围"
+
+msgid "about.submissions"
+msgstr "稿件"
+
+msgid "about.onlineSubmissions.login"
+msgstr "登录"
+
+msgid "about.onlineSubmissions.register"
+msgstr "注册"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} 或 {$register} 才能投稿。"
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} 或 {$viewSubmissions} 。"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "投稿"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "查看您的待审稿件"
+
+msgid "about.authorGuidelines"
+msgstr "作者指南"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "投稿准备清单"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"作为投稿的一部分，作者必须核对其稿件是否符合下列所有要求，当不遵守这些准则，"
+"稿件将被退回。"
+
+msgid "about.copyrightNotice"
+msgstr "版权公告"
+
+msgid "about.privacyStatement"
+msgstr "隐私声明"
+
+msgid "about.reviewPolicy"
+msgstr "同行评议流程"
+
+msgid "about.publicationFrequency"
+msgstr "出版周期"
+
+msgid "about.openAccessPolicy"
+msgstr "开放存取政策"
+
+msgid "help.searchReturnResults"
+msgstr "返回到检索结果"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"{$reviewerName}对稿件{$submissionId}进行{$round}审工作的截止期限日期已经被配"
+"置为{$reviewDueDate}。"
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName}已经婉谢对稿件{$submissionId}进行{$round}审。"
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName}已经接受对稿件{$submissionId}进行{$round}审。"
+
+msgid "log.editor.archived"
+msgstr "稿件{$submissionId}已存档。"
+
+msgid "log.editor.restored"
+msgstr "稿件{$submissionId}已复原至列表中。"
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName}被分配为稿件{$submissionId}的编辑."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} 已分配{$proofreaderName}对稿件{$submissionId}校对。"
+
+msgid "notification.removedSubmission"
+msgstr "删除的提交。"
+
+msgid "notification.type.editing"
+msgstr "编辑事件"
+
+msgid "notification.type.reviewing"
+msgstr "审稿事件"
+
+msgid "notification.type.site"
+msgstr "站点事件"
+
+msgid "notification.type.submissions"
+msgstr "稿件事件"
+
+msgid "notification.type.public"
+msgstr "公告"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "待审。"
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr "您无权访问此审阅。"
+
+msgid "payment.directSales.notAvailable"
+msgstr "不可用"
+
+msgid "payment.directSales.openAccess"
+msgstr "开放存取"
+
+msgid "submission.pdf.download"
+msgstr "下载此 PDF 文件"
+
+msgid "catalog.coverImageTitle"
+msgstr "封面图片"
+
+msgid "search.results.orderBy.article"
+msgstr "文章标题"
+
+msgid "search.results.orderBy.author"
+msgstr "作者"
+
+msgid "search.results.orderBy.date"
+msgstr "发表日期"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "受欢迎度（所有时间）"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "受欢迎度（上一个月）"
+
+msgid "search.results.orderBy.relevance"
+msgstr "关联度"
+
+msgid "search.results.orderDir.asc"
+msgstr "升序"
+
+msgid "search.results.orderDir.desc"
+msgstr "降序"

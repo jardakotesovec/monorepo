@@ -1,0 +1,160 @@
+msgid ""
+msgstr ""
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.artwork.permissions"
+msgstr "İcazələr"
+
+msgid "submission.copyedit"
+msgstr "Çapa hazırlıq"
+
+msgid "submission.download"
+msgstr "Endirin"
+
+msgid "submission.round"
+msgstr "&nbsp; {$round}. Tur"
+
+msgid "submissions.queuedReview"
+msgstr "Dəyərləndirmədə"
+
+msgid "submission.metadata"
+msgstr "Üst data"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Yeni Göndərmə"
+
+msgid "submission.submit.upload"
+msgstr "Faylı Yüklə"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Məxfilik Bəyannaməsi"
+
+msgid "submission.submit.contributorRole"
+msgstr "Töhfə verənin rolu"
+
+msgid "submission.submit.submissionFile"
+msgstr "Fayl"
+
+msgid "submission.submit.metadata"
+msgstr "Üst data"
+
+msgid "submission.submit.nextSteps"
+msgstr "Sonrakı Addım"
+
+msgid "submission.submit.generalInformation"
+msgstr "Ümumi məlumat"
+
+msgid "submission.submit.userGroup"
+msgstr "Kimi göndər ..."
+
+msgid "submission.complete"
+msgstr "Təsdiqlədi"
+
+msgid "submission.incomplete"
+msgstr "Təsdiq gözləyir"
+
+msgid "submission.dependentFiles"
+msgstr "Asılı sənədlər"
+
+msgid "submission.list.saveFeatureOrder"
+msgstr "Sıralamanı yadda saxlayın"
+
+msgid "publication.required.issue"
+msgstr "Nəşr üçün bir nömrə təyin edilməlidir."
+
+msgid "publication.publishedIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a> içində nəşr edildi."
+
+msgid "publication.scheduledIn"
+msgstr ""
+"<a href=\"{$issueUrl}\">{$issueName}</a> içində nəşr edilmək üzrə "
+"planlaşdırıldı."
+
+msgid "submission.publication"
+msgstr "Nəşr"
+
+msgid "publication.status.published"
+msgstr "Nəşr edildi"
+
+msgid "submission.status.scheduled"
+msgstr "Proqramlaşdırılmışdır"
+
+msgid "publication.status.unscheduled"
+msgstr "Planlanmamışdır"
+
+msgid "submission.publications"
+msgstr "Nəşrlər"
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr "Müəllif hüquqları ili, nəşr tarixinə görə avtomatik olaraq tənzimləndi."
+
+msgid "publication.datePublished"
+msgstr "Nəşr tarixi"
+
+msgid "publication.editDisabled"
+msgstr "Bu versiya nəşr edildi və redaktə edilə bilməz."
+
+msgid "publication.event.versionPublished"
+msgstr "Yeni bir versiya nəşr edildi."
+
+msgid "publication.event.versionScheduled"
+msgstr "Yeni bir versiyanın yayımlanacağı planlaşdırıldı."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Bir versiya nəşrdən çıxarıldı."
+
+msgid "publication.publish"
+msgstr "Nəşr etmək"
+
+msgid "publication.publish.requirements"
+msgstr ""
+"Bunun nəşr edilə bilməsi üçün aşağıdakı tələblərin yerinə yetirilməsi "
+"lazımdır."
+
+msgid "submission.license.description"
+msgstr ""
+"Lisenziya yayımlandığında avtomatik <a href='{$licenseUrl}' "
+"target='_blank'>{$licenseName}</a> olaraq tənzimlənəcəkdir."
+
+msgid "submission.copyrightHolder.description"
+msgstr ""
+"Müəllif hüququ, yayımlandığında {$copyright} adresinə avtomatik olaraq təyin "
+"ediləcəkdir."
+
+msgid "submission.copyrightOther.description"
+msgstr "Nəşr edilən məqalələrin müəllif hüququnu aşağıdakı qismə təyin edin."
+
+msgid "publication.unpublish"
+msgstr "Nəşrdən çıxarın"
+
+msgid "publication.unpublish.confirm"
+msgstr "Bunun dərc olunmasını istəmədiyinizə əminsinizmi?"
+
+msgid "publication.unschedule.confirm"
+msgstr "Bunun yayımlanmaq üzrə planlaşdırılmasını istəmədiyinizə əminsinizmi?"
+
+msgid "publication.version.details"
+msgstr "{$version} versiyası üçün nəşr detalları"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "Çap müzakirələri"
+
+msgid "chapter.volume"
+msgstr "Cild"
+
+msgid "editor.submission.decision.backToReview"
+msgstr "Dəyərləndirməyə qayıdın"
+
+msgid "editor.submission.decision.backToReview.description"
+msgstr "Qəbul qərarını ləğv edin və dəyərləndirmə mərhələsinə qayıdın."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "Dəyərləndirmə üçün qaytarın"
+
+msgid "publication.chapter.licenseUrl"
+msgstr "Lisenziya URL"

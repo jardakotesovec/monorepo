@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: kab\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "publication.publish"
+msgstr "Suffeɣ-d"
+
+msgid "reviewer.submission.abstract"
+msgstr "Aglam"

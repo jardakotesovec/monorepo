@@ -1,0 +1,835 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: kk\n"
+
+msgid "about.authorGuidelines"
+msgstr "Авторларға арналған нұсқаулық"
+
+msgid "about.contact"
+msgstr "Байланыстар"
+
+msgid "about.copyrightNotice"
+msgstr "Авторлық құқықты беру шарттары"
+
+msgid "about.editorialPolicies"
+msgstr "Редакциялық саясат"
+
+msgid "about.focusAndScope"
+msgstr "Журнал концепциясы"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Кіру"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Жаңа материал жіберіңіз"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Тіркелу"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Материалды жіберу үшін сізге {$login} немесе {$register} қажет."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} немесе {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "<a href=\"{$url}\">{$name}</a> бөліміне жаңа материал жіберіңіз."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "бұрын жіберілген материалдарды қарау"
+
+msgid "about.openAccessPolicy"
+msgstr "Қол жетімділік саясаты"
+
+msgid "about.privacyStatement"
+msgstr "Құпиялық туралы мәлімдеме"
+
+msgid "about.publicationFrequency"
+msgstr "Жариялау жиілігі"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Материалды редакцияға жіберер алдындағы дайындық тізімі"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Жіберу процесінің бөлігі ретінде авторлар олардың ұсыныстары келесі тармақтардың барлығына сәйкес келетінін тексеруі керек, ал егер олар осы талаптарға сәйкес келмесе, авторларға қайтарылуы мүмкін."
+
+msgid "about.submissions"
+msgstr "Материалдарды жіберу"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Жолға тек әріптер, сандар, \"_\" және \"-\" таңбалары кіруі мүмкін. Ол әріппен немесе цифрмен басталып, аяқталуы керек."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Жол қажет."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Тақырып қажет."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Белгіленген тілдер толық болмауы мүмкін."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4> назар аударыңыз!</h4>\n<p>Жүйе конфигурация файлын автоматты түрде қайта жаза алмайды. Өзгертілген конфигурация параметрлерін қолдану үшін <tt>config.inc.php</tt> конфигурациялау файлын тиісті мәтіндік редакторда ашып, оның мазмұнын төмендегі мәтін жолағының мазмұнымен ауыстырыңыз.</p>"
+
+msgid "archive.archivesPageNumber"
+msgstr "Мұрағат - {$pageNumber} беті"
+
+msgid "article.abstract"
+msgstr "Аңдатпа"
+
+msgid "article.authors"
+msgstr "Авторлар"
+
+msgid "article.details"
+msgstr "Толық ақпарат"
+
+msgid "article.metadata"
+msgstr "Метадеректер"
+
+msgid "article.subject"
+msgstr "Кілт сөздер"
+
+msgid "author.submit"
+msgstr "Жаңа мақала"
+
+msgid "catalog.browseTitles"
+msgstr "Атаулар саны: {$numTitles}"
+
+msgid "catalog.category.heading"
+msgstr "Барлық категориялар"
+
+msgid "common.homePageHeader.altText"
+msgstr "Басты бет атауы"
+
+msgid "common.payment"
+msgstr "Төлем"
+
+msgid "common.payments"
+msgstr "Төлем"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Деректерді талдау"
+
+msgid "default.genres.dataSet"
+msgstr "Деректер жиыны"
+
+msgid "default.genres.researchInstrument"
+msgstr "Зерттеу құралдары"
+
+msgid "default.genres.researchMaterials"
+msgstr "Зерттеу материалдары"
+
+msgid "default.genres.researchResults"
+msgstr "Зерттеу нәтижелері"
+
+msgid "default.genres.sourceTexts"
+msgstr "Мәтіннің түпнұсқасы"
+
+msgid "default.genres.transcripts"
+msgstr "Транскрипттер"
+
+msgid "default.groups.abbrev.editor"
+msgstr "ЖР"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "Рец"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "ХМ"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Рецензент"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Хабарлама меңгерушісі"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Рецензенттер"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Хабарлама басқармасы"
+
+msgid "doi.displayName"
+msgstr "\"DOI\" модулі"
+
+msgid "doi.editor.assignDoi"
+msgstr "DOI идентификаторын {$pubId} {$pubObjectType} мақаласына тағайындау"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI {$pubId} тағайындалды."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI-ді тағайындау мүмкін емес, өйткені қолданушы жұрнағы көрсетілмеген."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI {$pubId} тағайындалуы мүмкін емес, өйткені оның құрамында реттелмеген DOI үлгісі бар."
+
+msgid "doi.editor.assigned"
+msgstr "DOI тағайындалған {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Сіз DOI идентификаторын алдын ала көре аласыз. Белгіні орнатып, DOI тағайындау үшін пішінді сақтаңыз."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Өшіру"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "DOI идентификаторын жою керек пе?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI-ді тағайындау мүмкін емес, өйткені қолданушы жұрнағы көрсетілмеген."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Тағайындау"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI {$prefix}-пен басталуы тиіс."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "Электрондық жазба"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Сіз енгізген DOI жұрнағы басқа мақалалардың бірінде орнатылған. Әр элемент үшін бірегей DOI жұрнағын енгізіңіз."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI идентификаторы {$doiPrefix} префиксімен басталуы керек."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI-ді тағайындау мүмкін емес, өйткені оның құрамында реттелмеген үлгі бар."
+
+msgid "doi.editor.preview.objects"
+msgstr "Элемент"
+
+msgid "doi.editor.preview.publication"
+msgstr "Мақаланың DOI идентификаторы: {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "DOI бұл басылымға берілмеген."
+
+msgid "doi.manager.displayName"
+msgstr "ДОИ-лар"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "DOIs қайта тағайындау"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Сіз барлық қолданыстағы DOI-ді жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Егер сіз DOI конфигурациясын өзгертсеңіз, онда ол бұрын тағайындалған DOI-ге әсер етпейді. DOI конфигурациясын аяқтағаннан кейін, жаңа параметрлері бар нысандарды қолдану үшін барлық қолданыстағы DOI-ді осы батырманың көмегімен жойыңыз."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Электрондық жазбалар үшін DOI жұрнағының үлгісін енгізіңіз."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "электрондық жазба үшін"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Берілген сандық нысандардың идентификаторлары бар жарияланатын нысандарды таңдаңыз (Digital Object Identifier, DOI) :"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Мұқаба суреті"
+
+msgid "editor.issues.pages"
+msgstr "Беттер"
+
+#, fuzzy
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "{$title} материал қабылданбады және архивке жіберілді."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Материалды жіберудің кез-келген кезеңінде жүктелген барлық файлдарды \"Корректура\" тізіміне қосуға болады, ол үшін төмендегі \"Қосу\" белгісін қойып, \"Іздеу\" батырмасын басыңыз: барлық қол жетімді файлдар тізімде көрсетіледі және оларды қосу үшін таңдауға болады."
+
+msgid "editor.submissionArchive"
+msgstr "Материалдар мұрағаты"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Төлем сомасы"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Төлем сомасының валютасы, мысалы, АҚШ доллары"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Төлем түрінің атауы"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\n<a href=\"{$announcementUrl}\">толық хабарландыруды</a> оқу үшін біздің веб-сайтқа кіріңіз."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Галереялар аяқталды"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Жіберу {$submissionId} мекен-жайы бойынша жіберуге дайын {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Біз {$siteTitle} сайтында құпия сөзді қалпына келтіру туралы сұрау алдық.<br/>\n<br />\nЕгер сіз бұл сұрауды жібермеген болсаңыз, осы хатты елемеңіз және құпия сөзіңіз өзгермейді. Егер құпия сөзді қалпына келтіргіңіз келсе, төмендегі сілтемені басыңыз.<br />\n<br />\nҚұпия сөзімді қалпына келтіріңіз: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br/>\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Құпия сөзді қалпына келтіруді растау"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Жіберуді растау"
+
+msgid "emails.userValidateContext.body"
+msgstr "Сәлеметсіз бе, {$recipientName}!<br />\n<br />\nСіз {$contextName} журналында тіркелгі жасадыңыз, бірақ оны пайдаланбас бұрын электрондық пошта мекенжайын растауыңыз керек. Мұны істеу үшін төмендегі сілтемеге өтіңіз:<br / >\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nҚұрметпен,<br / >\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Есептік жазбаңызды растаңыз"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br / >\n<br />\nСіз {$siteTitle} көмегімен есептік жазба жасадыңыз, бірақ оны пайдалануды бастамас бұрын электрондық пошта есептік жазбаңызды растауыңыз керек. Ол үшін төмендегі сілтемеге өтіңіз:<br / >\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nРахмет сізге,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Есептік жазбаңызды растаңыз"
+
+msgid "grid.action.addGalley"
+msgstr "Жаңа электронды қолжазбаны енгізу"
+
+msgid "grid.action.approveProof"
+msgstr "Бұл жобаны электрондық жазбаға қосу үшін мақұлдаңыз."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Бұл жоба электрондық жазбаға қосу үшін мақұлданды."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Одобрить эту гранку для публикации.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Отменить одобрение этой гранки.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Одобрение гранок"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Одобрен"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Ожидает одобрения"
+
+msgid "grid.genres.title.short"
+msgstr "Компоненты"
+
+msgid "help.goToEditPage"
+msgstr "{$sectionTitle} өңдеу"
+
+msgid "help.searchReturnResults"
+msgstr "Іздеу нәтижелеріне оралу"
+
+msgid "log.editor.archived"
+msgstr "{$submissionId} мұрағатқа көшірілді."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} редакторы {$submissionId} жіберу редакторы болып тағайындалды."
+
+msgid "log.editor.restored"
+msgstr "{$submissionId} материалы мұрағаттан кезекке қалпына келтірілді."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} пайдаланушысы {$proofreaderName} пайдаланушысын жіберуді тексеруші ретінде тағайындады {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} корректоры басылымға орналастыру үшін {$submissionId} сайтына материал жіберді."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} шолушысы {$submissionId} материалына {$round} шолу кезеңін қарауға келісті."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} шолушысы {$submissionId} материалына {$round} шолу кезеңін қараудан бас тартты."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "{$reviewerName} шолушысының {$submissionId} материалын қараудың {$round} раундында қараудың соңғы мерзімі {$reviewDueDate} деп белгіленді."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Материал қабылданбады"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Галереялар аяқталды"
+
+msgid "manager.language.forms"
+msgstr "Формалар"
+
+msgid "manager.language.submissions"
+msgstr "Жіберілген материалдар"
+
+msgid "manager.language.ui"
+msgstr "Қолданушы интерфейсі"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Бұл сілтеме Параметрлер > Контакт ішіндегі «Байланыс мәліметтері» бөлімін аяқтасаңыз ғана көрсетіледі."
+
+msgid "manager.people.allUsers"
+msgstr "Барлық тіркелген қолданушылар"
+
+msgid "manager.people.confirmDisable"
+msgstr "Бұл қолданушыны жүйеден өшіру керек пе? Бұдан кейін қолданушы өзінің жойылған есептік жазбасымен жүйеге ене алмайды.\n\nСондай-ақ, сіз (қажет болған жағдайда) қолданушыларға олардың есептік жазбасын өшіру себебін көрсете аласыз."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Бар қолданушыны тіркеу"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Басқа пайдаланушы тіркелгісіне қосылу үшін пайдаланушыны (немесе бірнеше) таңдаңыз (мысалы, біреудің екі есептік жазбасы болғанда). Алдымен таңдалған есептік жазбалар жойылады және барлық байланысты мазмұн, редакциялық тапсырмалар және т.б. екінші есептік жазбаға қосылады."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Алдыңғы пайдаланушылардың авторлық құқығын, олардың редакторлық тапсырмаларын және т.б. беру үшін пайдаланушыны таңдаңыз."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Аннотация қажет емес"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Бұл бөлімді біржола жойғыңыз келетініне сенімдісіз бе?"
+
+msgid "manager.sections.create"
+msgstr "Бөлімді құру"
+
+msgid "manager.sections.policy"
+msgstr "Бөлім ережесі"
+
+msgid "manager.sections.wordCount"
+msgstr "Сөздер саны"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "Осы бөлім үшін аннотациядағы сөздердің санын шектеу (0-шектеусіз)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Контент"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Добавить информацию о журнале"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Добавить элемент в контрольный список"
+
+msgid "manager.setup.addItem"
+msgstr "Добавить элемент"
+
+msgid "manager.setup.addNavItem"
+msgstr "Добавить элемент"
+
+msgid "manager.setup.addSponsor"
+msgstr "Добавить организацию-спонсора"
+
+msgid "manager.setup.announcements"
+msgstr "Объявления"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Описание"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Введите любую информацию, которая будет показана на странице «Объявления»."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Шаг 5. Настройка внешнего вида"
+
+msgid "manager.setup.details"
+msgstr "Детали"
+
+msgid "manager.setup.discipline"
+msgstr "Академические дисциплины и разделы дисциплин"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(Например: История; Образование; Социология; Психология; Культурология; Право)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Решение редакции"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Адрес для ошибок"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "В случае возникновения проблем с доставкой письма электронной почты сообщение об ошибке будет направлено на этот адрес."
+
+msgid "manager.setup.emailSignature"
+msgstr "Подпись"
+
+msgid "manager.setup.emails"
+msgstr "Идентификация в письме электронной почты"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Включить объявления"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Концепция журнала"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Для авторов, чтобы проиндексировать их работу"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Байланысатын адамның электрондық пошта мекенжайы қажет."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Байланысатын адамның аты -жөні қажет."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Бір материалға рецензенттер саны қажет."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Техникалық қолдау көрсететін адамның электрондық пошта мекенжайы қажет."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Техникалық қолдау көрсететін адамның аты -жөні міндетті."
+
+msgid "manager.setup.generalInformation"
+msgstr "жалпы ақпарат"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Қадам 1. Журнал туралы мәліметтер"
+
+msgid "manager.setup.guidelines"
+msgstr "Басқару"
+
+msgid "manager.setup.information"
+msgstr "Ақпарат"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Авторлар үшін"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Кітапханалар үшін"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Оқырмандар үшін"
+
+msgid "manager.setup.institution"
+msgstr "Ұйым"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Әр бетке арналған элементтер"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Тізімде көрсетілген элементтер санын (мазмұн, пайдаланушылар немесе өңдеу тапсырмалары сияқты) шектеңіз. Келесі бетте келесі элементтер көрсетіледі."
+
+msgid "manager.setup.labelName"
+msgstr "Название метки"
+
+msgid "manager.setup.lists"
+msgstr "Списки"
+
+msgid "manager.setup.look"
+msgstr "Внешний вид журнала"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Управление основными шагами редакционного процесса"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Управление и настройка процесса публикации"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Файл изображения не загружен."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Таблица стилей не загружена."
+
+msgid "manager.setup.note"
+msgstr "Примечание"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Показывать на главной странице"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Сколько объявлений показывать на главной странице. Оставьте поле пустым, если вы не хотите показывать объявления на главной странице."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Ссылки на страницы"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Ограничение числа ссылок, показываемых на последующих страницах в списке."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN онлайн-версии"
+
+msgid "manager.setup.policies"
+msgstr "Правила"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN печатной версии"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Руководство по корректуре"
+
+msgid "manager.setup.publisher"
+msgstr "Издатель"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Вставка гиперссылок на источники"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Пользователи должны быть зарегистрированы и войти в систему под своей учетной записью, чтобы просмотреть находящийся в открытом доступе контент."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Руководство для рецензентов"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Автоматические напоминания по электронной почте"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Ограничить доступ к файлам"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Рецензенты не получат доступ к файлам материала до тех пор, пока не согласятся его рецензировать."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Прямой доступ для рецензента"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Добавить безопасную ссылку в письмо-приглашение для рецензентов."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Индексация для поиска"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Помогите поисковым машинам вроде Google находить и показывать ваш сайт. Рекомендуется отправить <a href=\"{$sitemapUrl}\" target=\"_blank\">карту вашего сайта</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Разделы и редакторы разделов"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Всегда показывать ссылки на гранки и уведомлять об ограниченном доступе."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Доступ к сайту"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(Например, Фотосинтез; Черные дыры; Проблема четырех красок; Теория Байеса)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Ключевые слова"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Введите примеры ключевых слов или тем, на которые могут ориентироваться авторы"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Руководство по отправке материала"
+
+msgid "manager.setup.submissions.description"
+msgstr "Руководство для авторов, авторские права и индексирование (включая регистрацию)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(Например, Историческая справка; Квазиэкспериментальный; Литературный анализ; Исследование/Опрос)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Тип (метод/подход)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Введите примеры соответствующих типов исследования, методов и подходов для данной области"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Изображение заголовка"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Текст заголовка"
+
+msgid "manager.setup.userRegistration"
+msgstr "Регистрация пользователей"
+
+msgid "navigation.infoForAuthors"
+msgstr "Авторлар үшін"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Авторларға арналған ақпарат"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Кітапханалар үшін"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Кітапханаларға арналған ақпарат"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Ожидает одобрения."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Қатысушылар тізіміндегі Тағайындау сілтемесін пайдаланып, қолданушыларға "
+"электрондық жазба құруды тағайындаңыз."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Ожидающие гранок."
+
+msgid "notification.type.editing"
+msgstr "Оқиғаларды өңдеу"
+
+msgid "notification.type.public"
+msgstr "Хабарландырулар"
+
+msgid "notification.type.reviewing"
+msgstr "Рецензиялау оқиғалары"
+
+msgid "notification.type.site"
+msgstr "Сайт оқиғалары"
+
+msgid "notification.type.submissions"
+msgstr "Жіберу процесінің оқиғалары"
+
+msgid "notification.type.userComment"
+msgstr "Оқырман \"{$title}\"-ге пікір қосты"
+
+msgid "publication.inactiveSection"
+msgstr "\"{$section} \" (мақаланы редакцияға жіберу мүмкіндігі сөндірулі)"
+
+msgid "publication.publishedIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a> жарияланды."
+
+msgid "publication.scheduledIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName} </a> сайтында жариялануы жоспарланған."
+
+msgid "reviewer.article.recommendation"
+msgstr "Ұсыныс"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Рецензиялау қадамдары"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Өңдеу процесін аяқтау үшін ұсынысты таңдап, рецензияны жіберіңіз. Ұсынысты таңдаудан бұрын шолуды енгізу немесе файлды жүктеу қажет."
+
+msgid "search.authorDetails"
+msgstr "Автор туралы мәлімет"
+
+msgid "search.results.orderBy"
+msgstr "Нәтижелерді сұрыптау"
+
+msgid "search.results.orderBy.author"
+msgstr "Автор"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Көп қарастырылған (барлық уақыт аралығында)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Көп қарастырылған (соңғы айда)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Өзектілігі"
+
+msgid "search.results.orderDir.asc"
+msgstr "Өсу реті бойынша"
+
+msgid "search.results.orderDir.desc"
+msgstr "Кему реті бойынша"
+
+msgid "section.abbreviation"
+msgstr "Қысқартылған атау"
+
+msgid "section.any"
+msgstr "Кез-келген бөлім"
+
+msgid "section.section"
+msgstr "Бөлім"
+
+msgid "section.title"
+msgstr "Бөлімнің атауы"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Жарияланған материалдар"
+
+msgid "stats.publications.abstracts"
+msgstr "Аннотации"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Общее число просмотров аннотации по датам"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Общее число просмотров файлов по датам"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Автор мен редактор үшін"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Тек редактор үшін"
+
+msgid "submission.complete"
+msgstr "Мақұлданды"
+
+msgid "submission.copyediting"
+msgstr "Әдеби редакциялау барысында"
+
+msgid "submission.forTheEditors"
+msgstr "Оқырмандар үшін"
+
+msgid "submission.incomplete"
+msgstr "Мақұлдауды күтуде"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "Өзге ресурста орналастырылған мағлұматтың URL мекенжайы"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Бұл мақала жазбасы өзге сайтта орналастырылады."
+
+msgid "submission.pageProofs"
+msgstr "Корректура"
+
+msgid "submission.queries.production"
+msgstr "Басылым туралы пікірталастар"
+
+msgid "submission.round"
+msgstr "{$round}&nbsp;раунд"
+
+msgid "submission.sectionOptions"
+msgstr "Бөлім параметрлері"
+
+msgid "submission.status.published"
+msgstr "Жарияланды"
+
+msgid "submission.status.scheduled"
+msgstr "Жоспарланған"
+
+msgid "submission.submit.contributorRole"
+msgstr "Жіберушінің рөлі"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Жаңа материалды жіберуді бастаңыз"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Жаңа материал"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Құпиялылық туралы мәлімдеме"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Мақаланы редакцияға жіберудің бақылау тізімі"
+
+msgid "submission.submit.userGroup"
+msgstr "Менің топтағы рөлімді ескере отырып жіберу."
+
+msgid "submissions.queuedReview"
+msgstr "Рецензияда"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Сұралған мақаланың электрондық нұсқасы табылған жоқ."
+
+msgid "user.profile.profileImage"
+msgstr "Профиль суреті"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Сіз бұл сайттың құпиялылық саясатына келісіміңізді беруіңіз тиіс."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Сіз енгізген құпия сөз тым қысқа."
+
+msgid "user.register.otherContextRoles"
+msgstr "Келесі рөлдерді сұрау."
+
+msgid "user.register.privacyStatement"
+msgstr "Құпиялық туралы мәлімдеме"
+
+msgid "user.register.reviewerInterests"
+msgstr "Рецензент ретінде өз қызығушылықтарыңызды көрсетіңіз (негізгі тақырыптар, зерттеу әдістері):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "\"{$userGroup}\" рөлін сұрау."
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Материалды бастапқы жіберу аяқталды."
+
+msgid "section.sections"
+msgstr "Журнал бөлімдері"
+
+msgid "archive.archives"
+msgstr "Мұрағаттар"

@@ -1,0 +1,425 @@
+msgid ""
+msgstr ""
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "Prašom patikrinti, ar pasirinkote reikiamą recenzijos formą."
+
+msgid "manager.series.readingTools"
+msgstr "Skaitymo įrankiai"
+
+msgid "manager.series.submissionReview"
+msgstr "Nebus recenzuojama"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "Nereikalauti santraukų"
+
+msgid "manager.users.currentRoles"
+msgstr "Dabartinės funkcijos"
+
+msgid "manager.people.allUsers"
+msgstr "Visi užsiregistravę vartotojai"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Įtraukti esamą vartotoją"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"Nurodykite, kuriam vartotojui paskirti ankstesnio vartotojo autorystę, "
+"redagavimo užduotis ir pan."
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"Ar tikrai norite išjungti šį naudotoją? Išjungus paskyrą, naudotojas "
+"nebegalės prisijungti prie sistemos.\n"
+"\n"
+"Pasirinktinai galite nurodyti paskyros išjungimo priežastį."
+
+msgid "manager.system.archiving"
+msgstr "Archyvavimas"
+
+msgid "manager.system.readingTools"
+msgstr "Skaitymo įrankiai"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Turinys"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Pridėti „Apie žurnalą“"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Pridėti katalogą"
+
+msgid "manager.setup.addItem"
+msgstr "Pridėti elementą"
+
+msgid "manager.setup.addNavItem"
+msgstr "Pidėti elementą"
+
+msgid "manager.setup.addSponsor"
+msgstr "Nurodyti paramą teikiančią organizaciją"
+
+msgid "manager.setup.announcements"
+msgstr "Naujienos"
+
+msgid "manager.setup.copyediting"
+msgstr "Kalbos redaktoriai"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "Nurodymai kalbos redaktoriui"
+
+msgid "manager.setup.coverage"
+msgstr "Aprėptis"
+
+msgid "manager.setup.details"
+msgstr "Išsamiau"
+
+msgid "manager.setup.discipline"
+msgstr "Mokslinių tyrimų kryptis ir sritys"
+
+msgid "manager.setup.disciplineExamples"
+msgstr ""
+"(pvz., istorija, edukologija, sociologija, psichologija, kultūra, teisė)"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "Pasiekus kopijavimo etapą"
+
+msgid "manager.setup.editorDecision"
+msgstr "Redaktoriaus sprendimas"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Peradresavimas"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr ""
+"Dėl bet kokių nepristatomų el. laiškų šiuo adresu bus išsiųstas klaidos "
+"pranešimas."
+
+msgid "manager.setup.emails"
+msgstr "E. laiško identifikavimas"
+
+msgid "manager.setup.emailSignature"
+msgstr "Parašas"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Įjungti pranešimus"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Rodyti pagrindiniame puslapyje"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"Kiek pranešimų rodyti pagrindiniame puslapyje. Palikite šį lauką tuščią, jei "
+"nenorite rodyti nė vieno."
+
+msgid "manager.setup.focusScope"
+msgstr "Tematika ir aprėptis"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Autoriams – kad jų tekstas indeksuojamas"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Reikalingas pagrindinio kontakto el. pašto adresas."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Reikalingas pagrindinio kontakto vardas ir pavardė."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Reikia nurodyti, kiek recenzentų recenzuoja kiekvieną straipsnį."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Reikalingas pagalbos el. pašto adresas."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Nurodykite kitą asmenį, su kuriuo būtų galima susisiekti."
+
+msgid "manager.setup.generalInformation"
+msgstr "Pagrindinė informacija"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "1 etapas. Parsisiųsti išsamią informaciją"
+
+msgid "manager.setup.guidelines"
+msgstr "Nurodymai"
+
+msgid "manager.setup.information"
+msgstr "Informacija"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Autoriams"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Bibliotekininkams"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Skaitytojams"
+
+msgid "manager.setup.institution"
+msgstr "Institucija"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Rodyti puslapyje"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"Apribokite elementų (pvz., pateiktų darbų, vartotojų ar redagavimo užduočių) "
+"rodymą sąraše prieš rodant kitus elementus kitame puslapyje."
+
+msgid "manager.setup.layoutInstructions"
+msgstr "Nurodymai maketuotojui"
+
+msgid "manager.setup.lists"
+msgstr "Sąrašas"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"Prieiga ir saugumo nustatymai, leidybos planai, pranešimai, kalbos "
+"redagavimas, maketavimas, korektūrų skaitymas."
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Pagrindinių leidybos etapų reguliavimas"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Rengimo ir spausdinimo diegimas"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Neišsiųsta jokių paveikslų."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Neišsiųsta jokių stiliaus lentelių."
+
+msgid "manager.setup.note"
+msgstr "Pastaba"
+
+msgid "manager.setup.numPageLinks"
+msgstr "Puslapio nuorodos"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr ""
+"Apriboti nuorodų, kurios bus rodomos į tolesnius sąrašo puslapius, skaičių."
+
+msgid "manager.setup.onlineIssn"
+msgstr "Internetinio leidinio ISNN"
+
+msgid "manager.setup.policies"
+msgstr "Nuostatos"
+
+msgid "manager.setup.policies.description"
+msgstr ""
+"Tematika, recenzavimas, skyriai, privatumas, saugumas ir papildoma "
+"informacija apie žurnalą."
+
+msgid "manager.setup.printIssn"
+msgstr "Spausdinto leidinio ISNN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Nuorodos dėl korektūros"
+
+msgid "manager.setup.proofreading"
+msgstr "Korektoriai"
+
+msgid "manager.setup.publisher"
+msgstr "Leidėjas"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Literatūros tvarkymas"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr ""
+"Vartotojas, norintis matyti atvirosios prieigos turinį, turi užsiregistruoti "
+"arba prisijungti."
+
+msgid "manager.setup.reviewOptions"
+msgstr "Recenzijų parinktys"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Automatinis priminimas e. paštu"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"Parengus recenziją, redaktorius recenzentą vertins taikydamas penkiabalę "
+"kokybės vertinimo skalę."
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Riboti failų prieigą"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "Prieiga recenzentui"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Vieno paspaudimo recenzento prieiga"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Į recenzentams skirtą el. pašto kvietimą įtraukite saugią nuorodą."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "Recenzentų įvertinimai"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "Priminimas recenzentams"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "Recenzavimo nuostatos"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Paieškos vykdyklės indeksavimas"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"Padėkite paieškos sistemoms, tokioms kaip „Google“, atrasti ir rodyti jūsų "
+"svetainę. Raginame pateikti savo <a href=\"{$sitemapUrl}\" target=\"_blank\""
+">svetainės schemą</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Skyriai ir skyrių redaktoriai"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Visada rodyti skilčių nuorodas ir nuorodą apie ribojamąją prieigą."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Prieiga prie svetainės"
+
+msgid "manager.setup.subjectExamples"
+msgstr ""
+"(Pvz., nurodyti „Fotosintezė“, „Juodosios skylės“, „Keturspalvių žemėlapių "
+"problema“, „Bayso teorija“.)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Pagrindiniai žodžiai"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Skaitytojui pateikti pagrindinių žodžių ar temų pavyzdžius"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Kaip teikti straipsnį"
+
+msgid "manager.setup.submissions.description"
+msgstr ""
+"Nurodymai autoriams, autorių teisės, indeksavimas (įskaitant registraciją)."
+
+msgid "manager.setup.typeExamples"
+msgstr ""
+"(Pvz., Istorinė analizė; kvazieksperimentinis; literatūrinė analizė; "
+"apklausa/interviu)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Rūšis (metodas ar modelis)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr ""
+"Pateikite pavyzdžių, rodančių, kokie gali būi taikomi tyrimai, modeliai ar "
+"metodai"
+
+msgid "manager.setup.userRegistration"
+msgstr "Vartotojo registracija"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Pavadinimo tekstas"
+
+msgid "manager.setup.publicationFormat.code"
+msgstr "Formatas"
+
+msgid "manager.setup.currentRoles"
+msgstr "Dabartinės funkcijos"
+
+msgid "manager.setup.files"
+msgstr "Failai"
+
+msgid "grid.genres.title.short"
+msgstr "Elementai"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Bendras failų peržiūrų skaičius pagal datą"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Mokėjimo tipo pavadinimas"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Mokėjimo suma"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Mokėjimo sumos valiuta, pvz., USD"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.explainDois"
+msgstr ""
+"Pasirinkite publikuojamus objektus, kuriems bus priskirti skaitmeniniai "
+"objektų identifikatoriai (DOI):"
+
+msgid "doi.manager.settings.enableSubmissionFileDoi"
+msgstr "Failai"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Priskirti DOI iš naujo"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Ar tikrai norite ištrinti visus esamus DOI?"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI turi prasidėti {$prefix}."
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Priskirti"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI priskirti negalima, nes trūksta pasirinktinės priesagos."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI priskirti negalima, nes jame yra neišspręstas šablonas."
+
+msgid "doi.editor.canBeAssigned"
+msgstr ""
+"Matote DOI peržiūrą. Pažymėkite žymimąjį langelį ir išsaugokite formą, kad "
+"priskirtumėte DOI."
+
+msgid "doi.editor.assigned"
+msgstr "DOI priskirtas šiam {$pubObjectType}."
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr ""
+"Nurodytas DOI priesaga jau naudojama kitam publikuotam elementui. Įveskite "
+"unikalią DOI priesagą kiekvienam elementui."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Išvalyti"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Ar tikrai norite ištrinti esamą DOI?"
+
+msgid "doi.editor.assignDoi"
+msgstr "Priskirkite DOI {$pubId} šiam {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI priskirti negalima, nes trūksta pasirinktinės priesagos."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI {$pubId} negalima priskirti, nes jame yra neišspręstas šablonas."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI turi prasidėti {$doiPrefix}."
+
+msgid "doi.editor.preview.publication"
+msgstr "Šios publikacijos DOI bus {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Šiam leidiniui DOI nepriskirtas."
+
+msgid "doi.editor.preview.objects"
+msgstr "Prekė"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Publikacijos versijos užbaigtos"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Sukurta nauja versija"

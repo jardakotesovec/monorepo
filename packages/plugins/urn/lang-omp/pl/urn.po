@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Ta wtyczka uruchamia przypisanie URN do monografii, rozdziałów, formatów publikacji i plików w OMP."
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Monografie"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Rozdziały"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Formaty publikacji"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Pliki"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Użyj wzoru podanego niżej, aby wygenerować sufiks URN. Użyj %p dla inicjałów wydawnictwa, %m dla id monografii,  %c dla id rozdziału, %f dla id formatu publikacji, %s dla id pliku i %x dla niestandardowego identyfikatora."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "dla monografii"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.chapters"
+msgstr "dla rozdziałów"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "dla formatów publikacji"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.files"
+msgstr "dla plików"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Wprowadź wzór sufiksu URN dla monografii."
+
+msgid "plugins.pubIds.urn.manager.settings.urnChapterSuffixPatternRequired"
+msgstr "Wprowadź wzór sufiksu URN dla rozdziałów."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Wprowadź wzór sufiksu URN dla formatów publikacji."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSubmissionFileSuffixPatternRequired"
+msgstr "Wprowadź wzór sufiksu URN dla plików."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%p.%m dla monografii<br />%p.%m.c%c dla rozdziałów<br />%p.%m.%f dla formatów publikacji<br />%p.%m.%s dla plików."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Nie możesz wygenerować URN ponieważ jedna lub więcej część wzoru URN to brakujące dane. Musisz przypisać publikację do zagadnienia, ustalić ID wydawcy i wprowadzić numery stron."

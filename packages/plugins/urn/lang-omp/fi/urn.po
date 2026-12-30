@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Tämä lisäosa mahdollistaa URN-tunnisteiden (Uniform Resource Name) määrittämisen OMP-järjestelmässä oleville kirjoille, luvuille, julkaisumuodoille ja tiedostoille."
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Teokset"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Luvut"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Julkaisumuodot"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Tiedostot"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Käytä alla annettua rakennetta luodaksesi URN-suffikseja. Käytä %p julkaisijan alkukirjaimille, %m teoksen tunnisteelle, %c luvun tunnisteelle, %f julkaisumuodon tunnisteelle, %s tiedoston tunnisteelle ja %x \"mukautetulle tunnisteelle\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "teoksille"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.chapters"
+msgstr "luvuille"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "julkaisumuodoille"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.files"
+msgstr "tiedostoille"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Anna URN-suffiksin rakenne teoksille."
+
+msgid "plugins.pubIds.urn.manager.settings.urnChapterSuffixPatternRequired"
+msgstr "Anna URN-suffiksin rakenne luvuille."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Anna URN-suffiksin rakenne julkaisumuodoille."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSubmissionFileSuffixPatternRequired"
+msgstr "Anna URN-suffiksin rakenne tiedostoille."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%p.%m teoksille<br />%p.%m.c%c luvuille<br />%p.%m.%f julkaisumuodoille<br />%p.%m.%s tiedostoille."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Et voi luoda DOI-tunnusta, koska jokin tunnuksen loppuosan vaatimista muuttujista puuttuu. Sinun pitää mahdollisesti liittää julkaistava versio numeroon, asettaa sille ID-tunnus tai antaa sivunumerot."

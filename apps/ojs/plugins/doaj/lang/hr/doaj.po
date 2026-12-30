@@ -1,0 +1,41 @@
+msgid ""
+msgstr ""
+"Language: hr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.doaj.displayName"
+msgstr "Dodatak za iznošenje u DOAJ"
+
+#, fuzzy
+msgid "plugins.importexport.doaj.description"
+msgstr ""
+"Ovaj dodatak iznosi časopis za DOAJ i omogućuje slanje informacija o "
+"časopisu DOAJ kontaktu."
+
+#, fuzzy
+msgid "plugins.importexport.doaj.registrationIntro"
+msgstr ""
+"Ako želite registrirati članke iz OJS-a, molimo unesite svoj DOAJ API ključ. "
+"Inače ćete i dalje moći izvoziti u DOAJ XML format, ali nećete moći "
+"registrirati svoje članke s DOAJ iz OJS-a."
+
+msgid "plugins.importexport.doaj.settings.form.apiKey"
+msgstr "DOAJ API ključ"
+
+msgid "plugins.importexport.doaj.settings.form.automaticRegistration.description"
+msgstr ""
+"OJS će članke automatski deponirati u DOAJ. Molimo imajte na umu da će možda "
+"biti potrebno kraće vrijeme nakon objavljivanja do procesiranja. Možete "
+"provjeriti postoje li neregistrirani članci."
+
+msgid "plugins.importexport.doaj.register.error.mdsError"
+msgstr ""
+"Registracija nije bila uspješna! DOAJ API je vratio pogrešku: '{$param}'."
+
+msgid "plugins.importexport.doaj.export.contact"
+msgstr "Kontaktiraj DOAJ za uključenje"
+
+msgid "plugins.importexport.doaj.export.articles"
+msgstr "Izvezi članke"

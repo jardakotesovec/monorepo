@@ -1,0 +1,805 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ckb\n"
+
+msgid "about.authorGuidelines"
+msgstr "ڕێنمایی بۆ توێژەر"
+
+msgid "about.contact"
+msgstr "پەیوەندی"
+
+msgid "about.copyrightNotice"
+msgstr "ڕێنماییەکانی مافی خاوەندارێتی"
+
+msgid "about.editorialPolicies"
+msgstr "سیاسەتەکانی گۆڤار"
+
+msgid "about.focusAndScope"
+msgstr "سەرنج و بوواری کارکردن"
+
+msgid "about.onlineSubmissions.login"
+msgstr "داخلبون"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "پێشکەشکردنی توێژینەوەی نوێ"
+
+msgid "about.onlineSubmissions.register"
+msgstr "خۆتۆمارکردن"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} یان{$register} بۆ پێشکەشکردنی توێژینەو."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} یان {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "توێژینەوەیەکی نوێ پێشکەش بکە <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "پیشاندانی توێژینەوە پێشکەشکراوەکانت"
+
+msgid "about.openAccessPolicy"
+msgstr "سیاسەتی دەستپێڕاگەیشتنی کراوە"
+
+msgid "about.privacyStatement"
+msgstr "دەستەواژەی تایبەتمەندێتی"
+
+msgid "about.publicationFrequency"
+msgstr "ڕێژەی بڵاوکردنەوە"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "داواکارییەکان بۆ پێشکەشکردن"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "وەک بەشێک لە پرۆسەی پێشکەشکردن، توێژەران دەبێت وردبینی لە پێشکەشکردنەکانیاندا بکەن. چونکە پێشکەشکردنەکە لەوانەیە بۆ توێژەر بگەڕێندرێتەوە لە ئەگەری کەموکوڕی و جێبەجێنەکردنی ڕێنماییەکان."
+
+msgid "about.submissions"
+msgstr "پێشکەشکردنەکان"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "ڕێچکەکە تەنیا پیت، ژمارە، کاراکتەر، خەتی ژێرەوە و سەرەوە لەخۆ دەگرێت. دەبێت دەستپێک و کۆتاییەکەی بە ژمارە یان پیت بێت."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "ڕێچکەیەک داواکراوە."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "ناونیشانێک داواکراوە."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "زمانە دیاریکراوەکان لەوانەیە تەواونەکراو بن."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>تێبینی!</h4>\n<p>سیستەمەکە ناتوانێت بە شێوەی تۆماتیکی فایلی ڕێکخستنەکان بگۆڕێت. بۆ گۆڕینی ڕێکخستنەکان ئێرە بکەوە<tt>config.inc.php</tt>لەم ڕێگەیەوە دەتوانیت بەرنامەی تایبەت بۆ گۆڕانکاری بەکار بهێنیت لەم خانەیەی خوارەوە</p>"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "ئەم بەشە چیتر پێشکەشکردن وەرناگرێت."
+
+msgid "archive.archivesPageNumber"
+msgstr "ئەرشیفەکان - پەڕە {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "پوختە"
+
+msgid "article.authors"
+msgstr "توێژەران"
+
+msgid "article.details"
+msgstr "وردەکارییەکان"
+
+msgid "article.metadata"
+msgstr "زانیاریی ناسێنەر"
+
+msgid "article.subject"
+msgstr "کلیلە وشەکان"
+
+msgid "author.submit"
+msgstr "داواکاری بڵاوکردنەوەی نوێ"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} دانە"
+
+msgid "catalog.category.heading"
+msgstr "هەمو دانەکان"
+
+msgid "common.homePageHeader.altText"
+msgstr "سەرپەڕەی سەرەکی"
+
+msgid "common.payment"
+msgstr "پارەدان"
+
+msgid "common.payments"
+msgstr "پارە دراوەکان"
+
+msgid "default.genres.dataAnalysis"
+msgstr "شیکردنەوە"
+
+msgid "default.genres.dataSet"
+msgstr "کۆمەڵە داتا"
+
+msgid "default.genres.sourceTexts"
+msgstr "دەقەکانی سەرچاوە"
+
+msgid "default.genres.transcripts"
+msgstr "ڤەگۆتن"
+
+msgid "default.groups.abbrev.editor"
+msgstr "JE"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "SubM"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "هەڵسەنگێنەر"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "بەڕێوەبردنی بەشداربووان"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "هەڵسەنگێنەرەکان"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "بەڕێوەبەرانی بەشداربووان"
+
+msgid "doi.displayName"
+msgstr "DOI ناسێنەری سەرچاوە دیجیتاڵییەکان"
+
+msgid "doi.editor.assignDoi"
+msgstr "ئەرکدارکردنی ناسێنەری سەرچاوە دیجیتاڵییەکان {$pubId} بۆ {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "ناسێنەری سەرچاوە دیجیتاڵییەکان بۆ {$pubId} ئەرکدار کرا. سەردانی <a href=\"{$doiManagementLink}\"> لاپەڕەی ڕێکخستنی DOI</a> بکە."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "ناسێنەری سەرچاوە دیجیتاڵییەکان جێگیر نابێت چونکە پاشگری تایبەتی بۆ دانەندراوە."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "ناسێنەری سەرچاوە دیجیتاڵییەکانی {$pubId} جێگیر نابێت چونکە کێشەی تێدایە."
+
+msgid "doi.editor.assigned"
+msgstr "ناسێنەری سەرچاوە دیجیتاڵییەکان بۆ {$pubObjectType} ئەرکدار کراوە."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "تۆ چی دەبینیت لە پیشاندانی پێشوەختەی ناسێنەری سەرچاوە دیجیتاڵییەکان. یەکێک لە بۆکسەکان دیاری بکە و فۆڕمەکە خەزن بکە بۆ ئەرکدارکردنی ناسێنەری سەرچاوە دیجیتاڵییەکان."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "سڕینەوەی ناسێنەری سەرچاوە دیجیتاڵییەکان"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "ئایا تۆ لە سڕینەوەی ناسێنەری سەرچاوە دیجیتاڵییەکان دڵنیایت؟"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "ناسێنەری سەرچاوە دیجیتاڵییەکان جێگیر نابێت چونکە پاشگرەکەی بۆ دیاری نەکراوە."
+
+msgid "doi.editor.doi"
+msgstr "ناسێنەری سەرچاوە دیجیتاڵییەکان DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "ئەرکدارکردن"
+
+msgid "doi.editor.doi.description"
+msgstr "ناسێنەری سەرچاوە دیجیتاڵییەکان دەبێت بە {$prefix}دەست پێ بکات."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "تابلۆ"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "پاشگری ئەم ناسێنەری سەرچاوە دیجیتاڵییە بۆ بڵاوکراوەیەکی دیکە بەکار هاتووە. تکایە پاشگری جیاواز بۆ هەر بڵاوکراوەیەک بەکار بهێنە."
+
+msgid "doi.editor.missingPrefix"
+msgstr "ناسێنەری سەرچاوە دیجیتاڵییەکان دەبێت بە {$doiPrefix} دەست پێ بکات."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "ناسێنەری سەرچاوە دیجیتاڵییەکان گرێ نادرێت چونکە کێشەی تێدا هەیە."
+
+msgid "doi.editor.preview.objects"
+msgstr "دانە"
+
+msgid "doi.editor.preview.publication"
+msgstr "ناسێنەری سەرچاوە دیجیتاڵییەکانی ئەم بڵاوکراوەیە {$doi} دەبێت."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "ناسێنەری سەرچاوە دیجیتاڵییەکان بۆ ئەم بڵاوکراوەیە جێگیر نەکراوە."
+
+msgid "doi.manager.displayName"
+msgstr "DOIs ناسێنەری دیگیتاڵی"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "دوبارە ئەرکدارکردنەوەی ناسێنەری سەرچاوە دیجیتاڵییەکان"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "ئایا تۆ دڵنیایت لە سڕینەوەی هەمو ناسێنەری سەرچاوە دیجیتاڵییە بەردەستەکان؟"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "ئەگەر ڕێکخستنەکانی ناوی سەرچاوە دیجیتاڵییەکان بگۆڕدرێن، ناوی سەرچاوە دیجیتاڵییەکان کە ئەرکدار کراون ناگۆڕێن. کاتێک گۆڕانکارییەکە خەزن بو، کلیک بکە بۆ سڕینەوەی هەمو ناوی سەرچاوە دیجیتاڵییە بەردەستەکان، بەمجۆرە ڕێکخستنە نوێیەکە جێیان دەگرێتەوە."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "تکایە پاشگری ناسێنەری سەرچاوە دیجیتاڵییەکان بۆ تابلۆکان زیاد بکە."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "بۆ تابلۆکان"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "تکایە ئەو بڵاوکراوانە دیاری بکە کە ناسێنەری سەرچاوە دیجیتاڵییەکانیان بۆ دیاری کراوە:"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI ناسێنەری سەرچاوە دیجیتاڵییەکان"
+
+msgid "editor.article.coverImage"
+msgstr "وێنەی بەرگ"
+
+msgid "editor.issues.pages"
+msgstr "پەڕەکان"
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "هەر فایلێک کە پێشتر بار کراوە لە ڕێگەی ئەم بۆکسەوە دەکرێت بنێردرێت بۆ هەڵسەنگاندنی زمانی: هەمو ئەو فایلانەی دەچنە ناو لیستەکەوە هەڵبژێردراون."
+
+msgid "editor.submissionArchive"
+msgstr "ئەرشیفی نێردراوان"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "بڕی پارەکە"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "دراوی پارەدان"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "ناو و جۆری پارەدان"
+
+msgid "emails.layoutComplete.subject"
+msgstr "تابلۆسازی تەواوە"
+
+msgid "emails.layoutRequest.subject"
+msgstr "داواکاریی تابلۆسازی"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "{$siteTitle} داواكاريتان بۆ گۆڕينى وشەى نهێنيمان  پێگەيشت.<br />\n<br />\nئەگەر ئەم داواكارييە بەبێ ئاگادارى ئێوە نێردراوە، ئەم پەيامە بە هەند وەرمەگرن؛ دەتوانن وشە نهێنييە كۆنەكەتان بەكار بهێنن. ئەگەر دەتانەوێت تێپەڕەوشەتان بگۆڕن تكايە كرتە لەسەر بەستەرەكەى خوارەوە بكەن.\n<br />\n<br />\nبۆ گۆڕينى وشەى نهێنى: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "دڵنیابوونەوەی لە دانانەوەی وشەى نهێنى"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "دانپێدانانی پێشکەشکردن"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nتۆ ئەژمارێکی کەسیت دروست کرد {$contextName}, بەڵام پێش ئەوەی بتوانیت بەکاری بهێنیت، بۆ دڵنیایی ڕاستیی زانیارییەکان دەبێت کلیک لەسەر ئەم لینکە بکەیت:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nسوپاس،<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "هه‌ژماره‌كه‌ت پشتڕاست بكه‌ره‌وه‌"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nتۆ ئەکاونتێکت بە {$siteTitle} دروست کردووە، بەڵام پێش ئەوەی دەست بکەیت بە بەکارهێنانی، پێویستە هەژماری ئیمەیڵەکەت پشتڕاست بکەیتەوە. بۆ ئەم مەبەستە کرتە لە سەر ئەم بەستەرەی خوارەوە بکە:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nسوپاس،<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "هەژمارەکەت پشتڕاست بکەرەوە"
+
+msgid "grid.action.addGalley"
+msgstr "تابلۆیەک زیاد بکە"
+
+msgid "grid.action.approveProof"
+msgstr "ئەم زانیارییانە لە تابلۆی چاپ پشتڕاست بکەوە."
+
+msgid "grid.action.pageProofApproved"
+msgstr ".ئەم بەڵگەیە پشتڕاست کرایەوە بۆ هەڵگرتنی لە تابلۆی چاپدا."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>ئەم تابلۆیە بۆ بڵاوکردنەوە قبوڵ بکە.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>قبوڵکردنی ئەم تابلۆیە لا ببە.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "قبوڵکردنی تابلۆ"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "قبوڵ کرا"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "چاوەڕێی قبوڵ کردنە"
+
+msgid "grid.genres.title.short"
+msgstr "پێکهاتەکان"
+
+msgid "help.goToEditPage"
+msgstr "{$sectionTitle} بگۆڕە"
+
+msgid "help.searchReturnResults"
+msgstr "گەڕانەوە بۆ ئەنجامەکانی گەڕانەکە"
+
+msgid "log.editor.archived"
+msgstr "ئەم پێشکەشکردنە {$submissionId} ئەرشیف کرا."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} وەک سەرنوسەری توێژینەوەی {$submissionId} دیاری کرا."
+
+msgid "log.editor.restored"
+msgstr "توێژینەوەی {$submissionId} لە ڕیزبەندی داندرا."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} دیاری کرا {$proofreaderName} بۆ هەڵسەنگاندنیی زمانیی {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName}پێشکەش کرا {$submissionId} بۆ."
+
+msgid "log.review.reviewAccepted"
+msgstr "هەڵسەنگێنەر{$reviewerName} خولی {$round} پەسەند کرد بۆ هەڵسەنگاندنی {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "هەڵسەنگێنەر{$reviewerName}بەخشرا لە خولی {$round} بۆ هەڵسەنگاندنی {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "دوا وادە بۆ خولی {$round} هەڵسەنگاندنی {$submissionId} لە لایەن {$reviewerName}ئەمەیە: {$reviewDueDate}."
+
+msgid "mailable.layoutComplete.name"
+msgstr "تابلۆکان تەواون"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "ڤێرژنی نوێ دروستکرا"
+
+msgid "manager.language.forms"
+msgstr "فۆڕمەکان"
+
+msgid "manager.language.submissions"
+msgstr "پێشکەشکردنەکان"
+
+msgid "manager.language.ui"
+msgstr "ڕوکاری بەکارهێنەر"
+
+msgid "manager.people.allUsers"
+msgstr "هەموو بەکارهێنەرانی تۆمار کراو"
+
+msgid "manager.people.confirmDisable"
+msgstr "ئایا دەتەوێت ئەم بەکارهێنەرە ناچالاک بکەیت؟ ئەمە ڕێگا لە بەکارهێنەرەکە دەگرێت بۆ ئەوەی داخلی سیستەمەکە ببێت.\n\nتۆ دەتوانیت هۆکاری ناچالاککردنەکەش بنوسیت ئەگەر بتەوێت."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "ڕۆڵێک بە بەکارهێنەرێکی تۆمارکراو بدە"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "بەکارهێنەرێک دەستنیشان بکە (یان چەند بەکارهێنەرێک) بۆ ئەوەی لەگەڵ ئەژماری کەسیی یەکێکی دیکە پەیوەستییان بکەیت بە یەکدییەوە (بۆ نمونە کاتێک کەسێک دو ئەژماری هەیە). ئەو ئەژمارانەی کە دەستنیشان دەکرێن لەگەڵ هەمو شتەکانیان دەسڕدرێنەوە و بە ئەژماری کەسیی دووەمەوە پەیوەست دەکرێن."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "بەکارهێنەرێک دیاری بکە بۆ ئەوەی ئەرکی خاوەندارێتی، گۆڕانکاری یان هەر ئەرکێکی دیکەی پێ بدەیت."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "پوختە داواکراو نییە"
+
+msgid "manager.sections.confirmDelete"
+msgstr "ئایا تۆ لە سڕینەوەی ئەم بەشە دڵنیایت؟"
+
+msgid "manager.sections.create"
+msgstr "بەشێک دروست بکە"
+
+msgid "manager.sections.policy"
+msgstr "سیاسەتی بەشەکە"
+
+msgid "manager.sections.wordCount"
+msgstr "ژمارەی وشەکان"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "ناوەرۆک"
+
+msgid "manager.setup.addAboutItem"
+msgstr "(دەربارە) زیاد بکە"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "دانەی یەکەزیادکردن زیاد بکە"
+
+msgid "manager.setup.addItem"
+msgstr "دانە زیاد بکە"
+
+msgid "manager.setup.addNavItem"
+msgstr "دانەیەک زیاد بکە"
+
+msgid "manager.setup.addSponsor"
+msgstr "سپۆنسەرزیاد بکە"
+
+msgid "manager.setup.announcements"
+msgstr "ڕاگەیاندنەکان"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "پێشەکی"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "ئەو زانیارییانە داخل بکە کە تۆ دەتەوێت لە پەڕەی ڕاگەیاندنەکاندا دەربکەوێت."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "هەنگاوی ٥. دەستکاریکردنی شێواز"
+
+msgid "manager.setup.details"
+msgstr "وردەکارییەکان"
+
+msgid "manager.setup.discipline"
+msgstr "پسپۆڕی گشتی و تایبەتی"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(بۆ نمونە: مێژو، پەروەردە، کۆمەڵناسی، دەرونزانی، خوێندنە کەلتورییەکان، یاسا)"
+
+msgid "manager.setup.editorDecision"
+msgstr "بڕیاری سەرنوسەر"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "ناونیشانی نامە گەڕاوەکان"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "ئەو ئیمەیڵانەی نەگەیشتون دەبنە هۆکاری هاتنی ئەم نامانە بۆ ئەم ناونیشانە."
+
+msgid "manager.setup.emailSignature"
+msgstr "واژۆ"
+
+msgid "manager.setup.emails"
+msgstr "پێناسی ئیمەیڵ"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "ڕاگەیاندنەکان چالاک بکە"
+
+msgid "manager.setup.focusAndScope"
+msgstr "چەق و بوار"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "بۆ نوسەرەکان بۆ ئەوەی کارەکانیان پێرست بکەن"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "ئیمێڵی سەرەکی پەیوەندیکردن پێوستە."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "ناوی سەرەکی بۆ پەیوەندیکردن پێویستە."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "ژمارەی هەڵسەنگێنەرەکان بۆ هەر توێژینەوەیەکی پێشکەشکراو پێویستە."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "ئیمێڵی پاڵپشت پێویستە."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "ناوی پاڵپشت پێویستە."
+
+msgid "manager.setup.generalInformation"
+msgstr "زانیاری گشتی"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "هەنگاوی ١. وردەکارییەکان بنوسە"
+
+msgid "manager.setup.guidelines"
+msgstr "ڕێنماییەکان"
+
+msgid "manager.setup.information"
+msgstr "زانیاری"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "بۆ نوسەران"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "بۆ کارمەندانی کتێبخانە"
+
+msgid "manager.setup.information.forReaders"
+msgstr "بۆ خوێنەران"
+
+msgid "manager.setup.institution"
+msgstr "دەزگا"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "بڕگە و ماددەکان بۆ هەر پەڕێک"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "ژمارەی بڕگەو ماددەکان سنورداربکە (بۆ نمونە، پیشکەشکراوەکان، بەکارهێنەرەکان، یان ئەرکە ئامادەکراوەکان بۆ چاپ) بۆ پیشاندانیان لە لیستێکدا پێش خستنەڕووی بڕگەوماددەکانی داهاتوو لە پەڕێکی تر."
+
+msgid "manager.setup.labelName"
+msgstr "ناوە ناسێنەرەکە"
+
+msgid "manager.setup.lists"
+msgstr "لیستەکان"
+
+msgid "manager.setup.look"
+msgstr "شێوازی دەرکەوتن"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "بەڕێوەبردنی هەنگاوە بنەڕەتییەکانی سەرنوسەر"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "ڕێکخستنی بەڕێوەبردن و بڵاوکردنەوە"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "هیچ فایلێکی وێنە بار نەکراوە."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "پەڕەی ڕێنامییەکانی شێوازی نوسین بارنەکراوە."
+
+msgid "manager.setup.note"
+msgstr "سەرەنج، تێبینی"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "لە پەڕەی سەرەکی پیشانی بدە"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "چەند ئاگاداری پیشاندەدرێت لە سەر پەڕەی سەرەکی. ئەمە بە بەتاڵی بەجێبهێڵە بۆ ئەوەی هیچ پیشان نەدات."
+
+msgid "manager.setup.numPageLinks"
+msgstr "بەستەرەکانی لاپەڕە"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "ژمارەی بەستەرەکان سنوردار بکە لە پیشاندانیان لە لاپەڕە یەک لەدوای یەکەکان لە لیستێکدا."
+
+msgid "manager.setup.onlineIssn"
+msgstr "زنجیرە ژمارەی ستانداردی نێودەوڵەتی سەرهێڵ"
+
+msgid "manager.setup.policies"
+msgstr "سیاسەتەکان (ڕێو و شوێنەکان)"
+
+msgid "manager.setup.printIssn"
+msgstr "زنجیرەی ژمارەی ستانداردی نێوەدەوڵەتی چاپبکە"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "ڕێنماییەکانی هەڵبڕکردن"
+
+msgid "manager.setup.publisher"
+msgstr "دەزگای بڵاوکردنەوە"
+
+msgid "manager.setup.referenceLinking"
+msgstr "بەستنەوەی سەرچاوەکان"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "بەکار‌هێنەرکان دەبێت تۆمارکراوبن و بچنە ژوورەوە بۆ بینینی ناوەڕۆکی دەستپێگەیشتنی کراوە."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "ڕێساکانی هەڵسەنگاندن"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "بیرخەرەوەی خودکاری ئیمێڵەکان"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "فاییلی دەستپێگەیشتن جڵەو و سنورداری بکە"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "هەڵسەنگێنەران مافی دەستپێگەیشتن بە فایلی پێشکەشکردنیان پێنادرێت هەتا ڕەزامەند نەبن بە پێداچوونەوەی."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "مافی دەستپێگەیشتنی هەڵسەنگێنەر بە یەک کرتە(کلیک)"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "بەستەرێکی پارێزراو دابنێ لە ناو ئیمێڵی داوەتنامە بۆ هەڵسەنگێنەران."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "پێنوێنی گەڕان"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "یارمەتی پەڕەی گەڕانەکانی وەک گوگڵ بدە بۆ ئەوەی ساییتەکەی تۆ پیشانبدات و بدۆزێتەوە. تۆ هاندەدەین بۆ ئەوەی نەخشتەی ساییتەکەت <a href=\"{$sitemapUrl}\" target=\"_blank\">sitemap</a> پێشکەش بکەیت."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "بەشەکان و سەرنوسەری بەشەکان"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "هەمیشە بەستەری تابلۆکان پیشان بدە بەڵام بە دەستپێڕاگەیشتنی داخراو."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "دەستپێڕاگەیشتنی پەڕە"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(نمونە، کرداری ڕۆشنەپێکهاتن، کونەڕەشەکان، کێشەی نەخشەی چوار ڕەنگ؛ تیۆری بایسی)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "کلیلە وشەکان (وشە سەرەکییەکان)"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "نمونەی کلیلە وشەکان یان سەرەبابەتەکان پێشکەشبکە وەک ڕێنیشاندەرێک بۆ نوسەرەکان"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "ڕێساکانی پێشکەشکردن"
+
+msgid "manager.setup.submissions.description"
+msgstr "ڕێساکانی نوسەر، مافی لەبەرگرتنەوە، پێرستکردن ( بە تۆمارکردنیشەوە)."
+
+msgid "manager.setup.typeExamples"
+msgstr "( نمونە، لێپرسینەوەی مێژوویی؛ نیمچە تاقیکاری زانستی؛ شیکاری وێژەیی؛ ڕاپرسی/ چاوپێکەوتن)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "میتۆد/ ڕێباز) چاپ بکە)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "نمونەی جۆرەکانی توێژینەوە، میتۆدەکان، و ڕێبازەکانی پەیوەندیدار بەو بوارە پێشکەش بکە"
+
+msgid "manager.setup.useImageTitle"
+msgstr "وێنەی ناونیشان"
+
+msgid "manager.setup.useTextTitle"
+msgstr "دەقی ناونیشان"
+
+msgid "manager.setup.userRegistration"
+msgstr "تۆمارکردنی بەکارهێنەر"
+
+msgid "navigation.infoForAuthors"
+msgstr "بۆ توێژەران"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "زانیاری بۆ توێژەران"
+
+msgid "navigation.infoForLibrarians"
+msgstr "بۆ کەسانێک کە لە کتێبخانە کار دەکەن"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "زانیاری بۆ کەسانی کتێبخانەکان"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "چاوەڕێی قبوڵ کردنە."
+
+msgid "notification.type.assignProductionUser"
+msgstr "بەکارهێنەرێک بۆ دروستکردنی تابلۆکان ئەرکدار بکە لە ڕێگەی ئەم لینکەوە."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "تابلۆکانی لە چاوەڕوانیکردن دان."
+
+msgid "notification.type.editing"
+msgstr "گۆڕانەکان"
+
+msgid "notification.type.public"
+msgstr "ڕاگەیاندنە گشتییەکان"
+
+msgid "notification.type.reviewing"
+msgstr "ڕوداوەکانی هەڵسەنگاندن"
+
+msgid "notification.type.site"
+msgstr "ڕوداوەکانی پەڕە"
+
+msgid "notification.type.submissions"
+msgstr "ڕوداوەکانی پێشکەشکردن"
+
+msgid "notification.type.userComment"
+msgstr "خوێنەرێک تێچێنێکی دەربارەی \"{$title}\" نوسیوە"
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (ناچالاک)"
+
+msgid "publication.publicationDate"
+msgstr "ڕێککەوتی بڵاوکردنەوە"
+
+msgid "publication.publishedIn"
+msgstr "بڵاو کرایەوە لە <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "بڵاو دەکرێتەوە لە <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "پێشنیاز"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "هەنگاوەکانی هەڵسەنگاندن"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "پێشنیازەکان دیاری بکە و هەڵسەنگاندنەکە پێشکەش بکە بۆ تەواوکردنی پرۆسەکە. تۆ دەبێت هەڵسەنگاندنەکەت بنوسیت یان بە فایلێک باری بکەیت پێش دیاریکردنی پێشنیازەکان."
+
+msgid "search.authorDetails"
+msgstr "زانیارییەکانی توێژەر"
+
+msgid "search.results.orderBy"
+msgstr "ئەنجامەکان ڕێک بخە بە گوێرەی"
+
+msgid "search.results.orderBy.author"
+msgstr "توێژەر"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "ژمارەی بینینەکان (هەمو کاتێک)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "ئاستی بینین (لە مانگی ڕابردودا)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "پەیوەندیدار"
+
+msgid "search.results.orderDir.asc"
+msgstr "بەرزبونەوە"
+
+msgid "search.results.orderDir.desc"
+msgstr "دابەزین"
+
+msgid "section.abbreviation"
+msgstr "کورتکراوەکان"
+
+msgid "section.any"
+msgstr "هەر بەشێک"
+
+msgid "section.section"
+msgstr "بەش"
+
+msgid "section.title"
+msgstr "ناونیشانی بەش"
+
+msgid "stats.publications.abstracts"
+msgstr "پوختەکان"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "کۆی بینینی پوختە لە ڕۆژێکدا"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "کۆی بینینی فایل لە ڕۆژێکدا"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "بۆ توێژەر و سەرنوسەر"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "تەنیا بۆ سەرنوسەر"
+
+msgid "submission.complete"
+msgstr "پەسەند کرا"
+
+msgid "submission.copyediting"
+msgstr "وردبینیکردن"
+
+msgid "submission.forTheEditors"
+msgstr "بۆ خوێنەران"
+
+msgid "submission.incomplete"
+msgstr "لە چاوەڕوانیی پەسەندکردن دایە"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "لینک یان میوانی دەرەکیی ناوەرۆک"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "تابلۆکە لە پەڕەیەکی دیکە بەردەست دەبێت."
+
+msgid "submission.pageProofs"
+msgstr "هەڵسەنگاندنی زمانی"
+
+msgid "submission.round"
+msgstr "خولی &nbsp;{$round}"
+
+msgid "submission.sectionOptions"
+msgstr "هەڵبژاردنەکانی بەش"
+
+msgid "submission.status.published"
+msgstr "بڵاوکراوە"
+
+msgid "submission.status.scheduled"
+msgstr "لە خشتەی کار دانراوە"
+
+msgid "submission.submit.contributorRole"
+msgstr "ڕۆڵی هاوبەشکار"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "توێژینەوەیەکی نوێ پێشکەش بکە لە"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "پێشکەشکردنی توێژینەوەی نوێ"
+
+msgid "submission.submit.privacyStatement"
+msgstr "دەستەواژەی تایبەتێتی"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "لیستی پێشکەشکراوەکان"
+
+msgid "submission.submit.userGroup"
+msgstr "توێژینەوەکە پێشکەش بکە بە ڕۆڵی…"
+
+msgid "submissions.queuedReview"
+msgstr "لە هەڵسەنگاندن دایە"
+
+msgid "user.profile.profileImage"
+msgstr "وێنەی پڕۆفایل"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "تۆ دەبێت بە دەستەواژەکانی تایبەتێتی ئەم پەڕەیە ڕازی ببیت."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "ئەو وشە نهێنییەی کە تۆ داخلت کردووە کەمە."
+
+msgid "user.register.otherContextRoles"
+msgstr "ئەم ڕۆڵانەی خوارەوە لە ئەستۆ دەگرم."
+
+msgid "user.register.privacyStatement"
+msgstr "دەستەواژەی تایبەتێتییەکان"
+
+msgid "user.register.reviewerInterests"
+msgstr "بوارەکانی هەڵسەنگاندن دیاری بکە (پسپۆڕی ورد و میتۆدی توێژینەوە):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "بەڵێ، ڕۆڵی  {$userGroup} لە ئەستۆ دەگرم."
+
+msgid "submission.event.submissionSubmitted"
+msgstr "پێشکەشکردنی سەرەتایی تەواو کرا."
+
+msgid "section.sections"
+msgstr "بەشەکان"
+
+msgid "archive.archives"
+msgstr "ئەرشیف"

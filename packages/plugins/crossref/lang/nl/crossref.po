@@ -1,0 +1,25 @@
+msgid ""
+msgstr ""
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName"
+msgstr "Depositor naam"
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail"
+msgstr "E-mail depositor"
+
+msgid "plugins.importexport.crossref.settings.form.depositorNameRequired"
+msgstr "Geef de naam van de depositor."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmailRequired"
+msgstr "Geef het e-mail adres van de depositor."
+
+msgid "plugins.importexport.crossref.settings.form.username"
+msgstr "Gebruikersnaam"
+
+#,fuzzy
+msgid "plugins.importexport.crossref.settings.form.testMode.description"
+msgstr "Gebruik de Crossref test API (testomgeving) voor de DOI deposit. Vergeet deze test-optie niet te verwijderen voor de uiteindelijke publicatie."

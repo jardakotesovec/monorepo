@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: ur\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "grid.action.addAuthor"
+msgstr "مقالہ نگار کا اضافہ کریں"
+
+msgid "grid.action.deleteAuthor"
+msgstr "مقالہ نگار کو حذف کریں"

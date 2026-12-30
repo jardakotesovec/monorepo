@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Reikia nurodyti antraštę."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Reikia nurodyti kelią."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"Kelias gali būti sudarytas tik iš raidžių, skaitmenų, apatinių brūkšnių ir "
+"brūkšnelių, taip pat turi prasidėti ir baigtis raide arba skaitmeniu."

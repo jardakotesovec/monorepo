@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: cnr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.browse.category"
+msgstr "Kategorije"
+
+msgid "plugins.block.makeSubmission.linkLabel"
+msgstr "Pošaljite zahtjev"
+
+msgid "plugins.generic.customBlock.content"
+msgstr "Sadržaj"

@@ -1,0 +1,882 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
+
+msgid "about.authorGuidelines"
+msgstr "Richtlijnen voor auteurs"
+
+msgid "about.contact"
+msgstr "Contact"
+
+msgid "about.copyrightNotice"
+msgstr "Auteursrechtverklaring"
+
+msgid "about.editorialPolicies"
+msgstr "Redactioneel beleid"
+
+msgid "about.focusAndScope"
+msgstr "Focus en missie"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Ga naar inloggen"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Dien een artikel in"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Registeer"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} of {$register} om een manuscript te kunnen inzenden."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} of {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Dien een nieuw artikel in voor de sectie <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "Bekijk uw inzendingen die in behandeling zijn"
+
+msgid "about.openAccessPolicy"
+msgstr "Open Access beleid"
+
+msgid "about.privacyStatement"
+msgstr "Privacyverklaring"
+
+msgid "about.publicationFrequency"
+msgstr "Verschijningsfrequentie"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Checklist ter voorbereiding van inzending"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Als onderdeel van de inzendingsprocedure moeten auteurs verklaren dat hun inzending voldoet aan de volgende richtlijnen. Inzendingen kunnen geretourneerd worden als ze daar niet aan voldoen."
+
+msgid "about.submissions"
+msgstr "Inzendingen"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Het pad mag alleen alfanumerieke tekens, liggende streepjes en koppeltekens bevatten en moet beginnen en eindigen met een alfanumeriek teken."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Een pad is verplicht."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Een titel is verplicht."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "De gemarkeerde talen kunnen onvolledig zijn."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>Attentie!</h4>\n<p>Het systeem kon het instellingenbestand niet overschrijven. Om uw wijzigingen te effectueren moet u <tt>config.inc.php</tt> openen in een geschikte teksteditor en de inhoud van het bestand vervangen door de inhoud van het tekstveld hieronder.</p>"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Deze sectie accepteert niet langer inzendingen."
+
+msgid "archive.archivesPageNumber"
+msgstr "Archieven - Pagina {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Samenvatting"
+
+msgid "article.authors"
+msgstr "Auteurs"
+
+msgid "article.details"
+msgstr "Details"
+
+msgid "article.metadata"
+msgstr "Metadata"
+
+msgid "article.subject"
+msgstr "Trefwoorden"
+
+msgid "author.submit"
+msgstr "Nieuwe inzending"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} Onderdelen"
+
+msgid "catalog.category.heading"
+msgstr "Alle onderdelen"
+
+msgid "common.homePageHeader.altText"
+msgstr "Homepage kop"
+
+msgid "common.payment"
+msgstr "Betaling"
+
+msgid "common.payments"
+msgstr "Betalingen"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Data-analyse"
+
+msgid "default.genres.dataSet"
+msgstr "Dataverzameling"
+
+msgid "default.genres.researchInstrument"
+msgstr "Onderzoeksinstrument"
+
+msgid "default.genres.researchMaterials"
+msgstr "Onderzoeksmateriaal"
+
+msgid "default.genres.researchResults"
+msgstr "Onderzoeksresultaten"
+
+msgid "default.genres.sourceTexts"
+msgstr "Brontekst"
+
+msgid "default.genres.transcripts"
+msgstr "Transcripties"
+
+msgid "default.groups.abbrev.editor"
+msgstr "TR"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "AB"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Recensent"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Abonnementenbeheerder"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Recensenten"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Abonnementenbeheerders"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Ken de DOI {$pubId} toe aan dit {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "De DOI {$pubId} is toegekend. Om de DOI te wijzigen, ga naar de <a href=\"{$doiManagementLink}\">DOI Management pagina</a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "De DOI kan niet worden toegekend omdat het aangepaste achtervoegsel ontbreekt."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "De DOI {$pubId} kan niet worden toegekend omdat het een ongeldig patroon bevat."
+
+msgid "doi.editor.assigned"
+msgstr "De DOI werd toegekend aan dit {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "U ziet een voorbeeld van de DOI. Selecteer de checkbox en dien het formulier in om de DOI toe te kennen."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Verwijder DOI"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Weet u zeker dat u de bestaande DOI wilt verwijderen?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "De DOI kan niet worden toegekend omdat het achtervoegsel ontbreekt."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Toewijzen"
+
+msgid "doi.editor.doi.description"
+msgstr "De DOI moet beginnen met {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "proef"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "het opgegeven DOI voorvoegsel is al in gebruik bij een ander gepubliceerd item. Kies een uniek DOI voorvoegsel voor ieder item."
+
+msgid "doi.editor.missingPrefix"
+msgstr "De DOI moet beginnen met {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "De DOI kan niet worden toegekend omdat het een ongeldig patroon bevat."
+
+msgid "doi.editor.preview.objects"
+msgstr "Onderdeel"
+
+msgid "doi.editor.preview.publication"
+msgstr "De DOI voor deze publicatie is {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Aan deze publicatie is geen DOI toegewezen."
+
+msgid "doi.manager.displayName"
+msgstr "DOI's"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "DOI's opnieuw toekennen"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Weet u zeker dat u alle bestaande DOI's wilt verwijderen?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Als u de DOI configuratie verandert, heeft dat geen gevolgen voor reeds toegekende DOI's. Nadat de gewijzigde DOI configuratie is opgeslagen kunt u deze knop gebruiken om alle bestaande DOI's te wissen om de nieuwe instellingen ook toe te passen op bestaande objecten."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Kies het DOI voorvoegsel voor proeven."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "voor proeven"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Kies de objecten waaraan Digital Object Identifiers (DOI) toegekend worden:"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Omslagafbeelding"
+
+msgid "editor.issues.pages"
+msgstr "Pagina's"
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "De inzending, {$title}, is geweigerd en naar het archief gestuurd. Alle berichten zijn verzonden, tenzij u ervoor heeft gekozen om e-mails over te slaan."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Bestanden die al waren opgeladen voor eender welke fase in het redactieproces kunnen worden toegevoegd aan de lijst voor proeflezing door de optie \"Opnemen\" hieronder aan te vinken en op Zoeken te klikken: alle beschikbare bestanden worden dan opgelijst en kunnen worden opgenomen voor proeflezing."
+
+msgid "editor.submissionArchive"
+msgstr "Archief met inzendingen"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Het betaalbedrag"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "De munteenheid van het betaalbedrag, zoals USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "De naam van de betaalwijze"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nBezoek onze website om de <a href=\"{$announcementUrl}\">volledige aankondiging</a> te lezen."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Proeven gereed"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Verzoek aanmaken proeven"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "We hebben een verzoek van u ontvangen om uw wachtwoord voor de website {$siteTitle} te herstellen.<br />\n<br />\nAls u dat verzoek niet gedaan hebt, negeer dan deze e-mail en uw wachtwoord wordt niet veranderd. Als u uw wachtwoord wilt herstellen , klik dan op de url hieronder.<br />\n<br />\nHerstel mijn wachtwoord: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Bevestiging wachtwoord herstellen"
+
+msgid "emails.submissionAck.body"
+msgstr "<p>Beste {$recipientName},</p><p>Bedankt voor je inzending bij {$contextName}. We hebben je inzending, {$submissionTitle}, ontvangen en een lid van ons redactieteam zal het binnenkort bekijken. Je ontvangt een e-mail wanneer er een eerste beslissing is genomen, en we kunnen contact met je opnemen voor verdere informatie.</p><p>Je kunt je inzending bekijken en de voortgang ervan door de redactionele processen volgen op de volgende locatie:</p><p>Inzendings-URL: <a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a></p><p>Als je bent uitgelogd, kun je opnieuw inloggen met de gebruikersnaam {$recipientUsername}.</p><p>Als je vragen hebt, neem dan contact met me op via je <a href=\"{$authorSubmissionUrl}\">inzendingsdashboard</a>.</p><p>Bedankt voor het overwegen van {$contextName} als platform voor je werk.</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.body"
+msgstr "<p>Beste {$recipientName},</p><p>Je bent genoemd als medeauteur bij een inzending voor {$contextName}. De indiener, {$submitterName}, heeft de volgende details verstrekt:</p><p>{$submissionTitle}<br>{$authorsWithAffiliation}</p><p>Als een van deze details onjuist is, of als je niet genoemd wilt worden bij deze inzending, neem dan contact met me op.</p><p>Bedankt voor je overweging van {$contextName} als platform voor je werk.</p><p>Met vriendelijke groet,</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Bevestiging van inzending"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nU hebt een account aangemaakt bij {$contextName}. Voordat u dat kunt gebruiken moet u uw account valideren. U doet dat door de link hieronder te volgen:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nDank u,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Valideer uw account"
+
+msgid "emails.userValidateSite.body"
+msgstr "<p>Beste {$recipientName},</p>U heeft een account aangemaakt bij {$siteTitle}, maar voordat u het kunt gaan gebruiken, moet u uw e-mailadres valideren. Volg hiervoor de onderstaande link:<p><a href=\"{$activateUrl}\">{$activateUrl}</a>,</p><p>Bedankt,</p>{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Valideer uw account"
+
+msgid "grid.action.addGalley"
+msgstr "Voeg proef toe"
+
+msgid "grid.action.approveProof"
+msgstr "Accepteer deze proef."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Deze proef werd geaccepteerd."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Keur deze proef goed voor publicatie.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Maak goedkeuring van deze proef ongedaan.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Goedkeuring van proeven"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Goedgekeurd"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "In afwachting van goedkeuring"
+
+msgid "grid.genres.title.short"
+msgstr "Onderdelen"
+
+msgid "help.goToEditPage"
+msgstr "Bewerk {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Terug naar zoekresultaten"
+
+msgid "log.editor.archived"
+msgstr "Inzending {$submissionId} is gearchiveerd."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} is als redacteur toegekend aan de inzending {$submissionId}."
+
+msgid "log.editor.restored"
+msgstr "Inzending {$submissionId} staat weer in de wachtrij."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} heeft {$proofreaderName} aangwezen voor het proeflezen van inzending {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} heeft {$submissionId} ingezonden voor inplannen."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} heeft de review voor ronde {$round} van inzending {$submissionId} geaccepteerd."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} heeft de review voor ronde {$round} van inzending {$submissionId} geweigerd."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "De uiterste reviewdatum voor ronde {$round} van inzending {$submissionId} door {$reviewerName} is ingesteld op {$reviewDueDate}."
+
+msgid "mailable.layoutComplete.name"
+msgstr "Drukproeven compleet"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Nieuwe versie aangemaakt"
+
+msgid "manager.language.forms"
+msgstr "Formulieren"
+
+msgid "manager.language.submissions"
+msgstr "Inzendingen"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.people.allUsers"
+msgstr "Alle ingeschreven gebruikers"
+
+msgid "manager.people.confirmDisable"
+msgstr "Deze gebruiker blokkeren?. De gebruiker kan dan niet meer inloggen op het systeem\n\nEventueel kunt u de gebruiker een reden voor het blokkeren geven."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Schrijf een bestaande gebruiker in"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Kies de gebruiker die samengevoegd moet worden met een andere gebruiker (bv. als iemand twee keer is ingeschreven). De eerstgekozen gebruiker wordt verwijderd en alle inzendingen, taken, enz. worden overgeheveld naar de tweede gebruiker."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Kies de gebruiker die de auteurschappen, redactietaken, enz. van de vorige gebruiker krijgt."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Samenvattingen niet verplicht stellen"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Weet u zeker dat u deze sectie wilt verwijderen?"
+
+msgid "manager.sections.create"
+msgstr "Sectie aanmaken"
+
+msgid "manager.sections.policy"
+msgstr "Sectiebeleid"
+
+msgid "manager.sections.wordCount"
+msgstr "Aantal woorden"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "Begrens aantal woorden voor deze sectie (0 voor ongelimiteerd)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Inhoud"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Over item toevoegen"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Checklist uitbreiden"
+
+msgid "manager.setup.addItem"
+msgstr "Punt toevoegen"
+
+msgid "manager.setup.addNavItem"
+msgstr "Onderdeel toevoegen"
+
+msgid "manager.setup.addSponsor"
+msgstr "Sponsor toevoegen"
+
+msgid "manager.setup.announcements"
+msgstr "Nieuwsberichten"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Bijkomende informatie"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Andere informatie die op de Nieuwsberichten pagina getoond moet worden aan de lezers."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Stap 5. Aanpassen van het uiterlijk"
+
+msgid "manager.setup.details"
+msgstr "Details"
+
+msgid "manager.setup.discipline"
+msgstr "Academische discipline en subdisciplines"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(bv. Geschiedenis; Onderwijs; Sociologie; psychologie; Culturele studies; Rechten)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Beslissing redacteur"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Retouradres voor onbestelbare e-mail"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "E-mails die niet afgeleverd kunnen worden, resulteren in een foutbericht op dit adres."
+
+msgid "manager.setup.emailSignature"
+msgstr "Ondertekening"
+
+msgid "manager.setup.emails"
+msgstr "E-mail identificatie"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Aankondigingen inschakelen"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Focus en missie"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Voor auteurs ter indexering van hun werk"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Het e-mailadres van de eerste contactpersoon is verplicht."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "De naam van de eerste contactpersoon is verplicht."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Er moet een aantal reviews per inzending opgegeven worden."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Het e-mailadres van de ondersteuner is verplicht."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "De naam van de ondersteuner is verplicht."
+
+msgid "manager.setup.generalInformation"
+msgstr "Algemene informatie"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Stap 1. Tot in detail"
+
+msgid "manager.setup.guidelines"
+msgstr "Richtlijnen"
+
+msgid "manager.setup.information"
+msgstr "Informatie"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Voor auteurs"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Voor bibliothecarissen"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Voor lezers"
+
+msgid "manager.setup.institution"
+msgstr "Instituut"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Items per pagina"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Beperk het aantal items (bv. inzendingen, gebruikers of redactietaken) die per pagina worden getoond."
+
+msgid "manager.setup.labelName"
+msgstr "Label naam"
+
+msgid "manager.setup.lists"
+msgstr "Lijsten"
+
+msgid "manager.setup.look"
+msgstr "Uiterlijk"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Beheer van de basis-redactiestappen"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Beheer en publicatie inrichten"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Geen afbeeldingsbestand geladen."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Geen stylesheet geladen."
+
+msgid "manager.setup.note"
+msgstr "Notitie"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Weergeven op startpagina"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Hoeveel aankondigingen er op de startpagina moeten worden weergegeven. Laat dit leeg om er geen te weergeven."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Paginalinks"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Beperk het aantal links dat per pagina wordt getoond."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN online versie"
+
+msgid "manager.setup.policies"
+msgstr "Beleid"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN gedrukte versie"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Instructies voor proeflezen"
+
+msgid "manager.setup.publisher"
+msgstr "Uitgever"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Linken van referenties"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Gebruikers moeten geregistreerd en ingelogd zijn om open access materiaal te bekijken."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Review richtlijnen"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Automatische herinnerings-e-mails (beschikbaar in de standaard e-mails van OJS) kunnen op twee momenten naar de reviewer gestuurd worden (de redacteur kan de reviewer altijd direct e-mailen)"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Beperk de toegang tot bestanden"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Reviewers hebben pas toegang tot een inzending nadat ze toegestemd hebben om die te beoordelen."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Schakel één-klik toegang voor reviewers in"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Voeg een veilige link toe aan de uitnodigings-e-mail voor reviewers."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Zoek-indexering"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Help zoekmachines zoals Google uw site te ontdekken en weer te geven. U wordt aangemoedigd om uw <a href=\"{$sitemapUrl}\" target=\"_blank\">sitemap</a> in te dienen."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Secties en Sectieredacteurs"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Altijd de proefdruk-links tonen en beperkte toegang aangeven."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Toegang"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(Bv. Fotosynthese; Zwarte gaten; Vier-kleuren kaart vraagstuk; Bayesiaanse Theorie)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Trefwoorden"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Geef voorbeelden van trefwoorden of onderwerpen om auteurs te helpen"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Richtlijnen voor inzendingen"
+
+msgid "manager.setup.submissions.description"
+msgstr "Auteursrichtlijnen, copyright, and indexering (inclusief registratie)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(Bv. Historisch onderzoek; Quasi-Experimenteel; Literaire Analyse; Enquete/Interview)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Type (methode/benadering)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Geef voorbeelden van relevante onderzoekstypes, -methodes en -benaderingen voor dit veld"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Titelafbeelding"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Titel tekst"
+
+msgid "manager.setup.userRegistration"
+msgstr "Registratie van gebruikers"
+
+msgid "navigation.infoForAuthors"
+msgstr "Voor auteurs"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Informatie voor auteurs"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Voor bibliothecarissen"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Informatie voor bibliothecarissen"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "In afwachting van goedkeuring."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Gebruik de link \"Toevoegen\" in de deelnemerslijst om een gebruiker te "
+"vragen om proeven te maken."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Proeven afwachten."
+
+msgid "notification.type.editing"
+msgstr "Redactieberichten"
+
+msgid "notification.type.public"
+msgstr "Aankondigingen"
+
+msgid "notification.type.reviewing"
+msgstr "Nieuws over reviews"
+
+msgid "notification.type.site"
+msgstr "Nieuws over de site"
+
+msgid "notification.type.submissions"
+msgstr "Nieuws over inzendingen"
+
+msgid "notification.type.userComment"
+msgstr "Een lezer heeft een opmerking geplaatst bij \"{$title}\""
+
+msgid "orcid.about.display"
+msgstr ""
+"Om aan te geven dat u uw ID heeft gebruikt en dat dit geauthenticeerd is, wordt het ORCID ID icoon <img src=\"https://orcid.org/sites/default/files/images/orcid_16x16.png\" alt=\"iD icon\" width=\"16\" height=\"16\" border=\"0\"/> getoond naast uw naam bij de weergave van uw inzending en op uw publieke gebruikersprofiel.<br/>\n"
+"\t\tMeer informatie op <a href=\"https://orcid.org/blog/2013/02/22/how-should-orcid-id-be-displayed\">How should an ORCID iD be displayed.</a>"
+
+msgid "publication.editorEditWarning"
+msgstr "Attentie: Deze versie is gepubliceerd. Indien u het bewerkt, kan dit gevolgen hebben voor de gepubliceerde content."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inactief)"
+
+msgid "publication.publishedIn"
+msgstr "Gepubliceerd in <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Gepland voor publicatie in <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "Aanbeveling"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Review stappen"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Kies een aanbeveling en stuur het review in om het prodes af te ronden. U moet een review invoeren of een bestand laden voor u een aanbeveling kiest."
+
+msgid "search.authorDetails"
+msgstr "Auteursdetails"
+
+msgid "search.results.orderBy"
+msgstr "Sorteer zoekresultaten volgens"
+
+msgid "search.results.orderBy.author"
+msgstr "Auteur"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Populariteit (algemeen)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Populariteit (voorbije maand)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relevantie"
+
+msgid "search.results.orderDir.asc"
+msgstr "Oplopend"
+
+msgid "search.results.orderDir.desc"
+msgstr "Aflopend"
+
+msgid "section.abbreviation"
+msgstr "Afkorting"
+
+msgid "section.any"
+msgstr "Alle secties"
+
+msgid "section.section"
+msgstr "Sectie"
+
+msgid "section.title"
+msgstr "Sectietitel"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Gepubliceerde inzendingen"
+
+msgid "stats.publications.abstracts"
+msgstr "Samenvattingen"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Totaal aantal weergaven van de samenvatting op datum"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Totaal aantal bestandsweergaven op datum"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Voor auteur en redacteur"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Enkel voor de redacteur"
+
+msgid "submission.complete"
+msgstr "Geaccepteerd"
+
+msgid "submission.copyediting"
+msgstr "Tekstredactie"
+
+msgid "submission.dashboard.view.published"
+msgstr "Gepubliceerd"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "Gepland voor publicatie"
+
+msgid "submission.forTheEditors"
+msgstr "Voor lezers"
+
+msgid "submission.incomplete"
+msgstr "In afwachting van goedkeuring"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "URL van inhoud die elders wordt aangeboden"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Deze proef zal beschikbaar zijn op een afzonderlijke website."
+
+msgid "submission.pageProofs"
+msgstr "Proeflezing"
+
+msgid "submission.queries.production"
+msgstr "Productie-discussies"
+
+msgid "submission.round"
+msgstr "Ronde {$round}"
+
+msgid "submission.sectionNotFound"
+msgstr "De sectie voor deze inzending kon niet worden gevonden."
+
+msgid "submission.sectionOptions"
+msgstr "Sectie opties"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Alleen de redactie mag een inzending maken voor deze sectie."
+
+msgid "submission.stage.published"
+msgstr "Gepubliceerd"
+
+msgid "submission.status.published"
+msgstr "Gepubliceerd"
+
+msgid "submission.status.scheduled"
+msgstr "Ingepland"
+
+msgid "submission.submit.contributorRole"
+msgstr "Rol"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Begin een nieuwe inzending in"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Nieuwe inzending"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Privacyverklaring"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Checklist voor inzendingen"
+
+msgid "submission.submit.userGroup"
+msgstr "Stuur in als..."
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Voeg informatie toe waarvan u denkt dat onze redactie deze moet weten bij het beoordelen van uw inzending."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "De inzending, <strong>{$title}</strong>, wordt ter redactionele beoordeling naar <strong>{$context}</strong> gestuurd. Weet u zeker dat u deze inzending wilt voltooien?"
+
+msgid "submissions.queuedReview"
+msgstr "In afwachting van review"
+
+msgid "user.authorization.representationNotFound"
+msgstr "De gevraagde drukproef kon niet gevonden worden."
+
+msgid "user.profile.profileImage"
+msgstr "Profielafbeelding"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "U moet instemmen met de privacyverklaring van deze site."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Het ingevoerde wachtwoord is niet lang genoeg."
+
+msgid "user.register.otherContextRoles"
+msgstr "Vraag volgende rollen aan."
+
+msgid "user.register.privacyStatement"
+msgstr "Privacyverklaring"
+
+msgid "user.register.reviewerInterests"
+msgstr "Geef review-interesses (kennisgebieden en onderzoeksmethodes):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Ja, vraag de {$userGroup} rol aan."
+
+msgid "userInvitation.searchUser.stepDescription"
+msgstr ""
+"Indien de gebruiker nog niet in het systeem voorkomt, kunt u deze uitnodigen "
+"om een rol op zich te nemen. Als de gebruiker wel in het systeem voorkomt, "
+"kunt u diens gegevens zien en deze uitnodigen om aanvullende rollen op zich "
+"te nemen."
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Initiële inzending voltooid."
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>Beste {$recipientName},</p><p>De volgende inzending is ingediend en er is nog geen redacteur toegewezen.</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$authors}</p><p><b>Samenvatting</b></p>{$submissionAbstract}<p>Wijs alsjeblieft een redacteur toe die verantwoordelijk zal zijn voor de inzending door op de titel hierboven te klikken en een redacteur toe te wijzen onder de sectie Deelnemers.</p><hr><p>Dit is een geautomatiseerde e-mail vanuit <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "Er moet een redacteur worden toegewezen aan een nieuwe inzending: {$submissionTitle}"
+
+msgid "section.sections"
+msgstr "Tijdschriftsecties"
+
+msgid "archive.archives"
+msgstr "Archieven"

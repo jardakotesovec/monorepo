@@ -13,7 +13,9 @@
 			></p>
 		</section>
 		<section v-if="localize(review.submission.abstract)">
-			<h3 class="text-lg-bold">{{ t('common.abstract') }}</h3>
+			<h3 class="text-lg-bold">
+				{{ t('reviewer.submission.abstract') }}
+			</h3>
 			<div
 				v-strip-unsafe-html="localize(review.submission.abstract)"
 				dir="auto"

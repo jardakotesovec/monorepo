@@ -1,0 +1,114 @@
+msgid ""
+msgstr ""
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.pfl.displayName"
+msgstr "Plugin pre Štítok s informáciami o publikácii"
+
+msgid "plugins.generic.pfl.percentage"
+msgstr "{$num} %"
+
+msgid "plugins.generic.pfl.academicSociety.fieldLabel"
+msgstr "Názov alebo skratka spoločnosti"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart"
+msgstr "Dátum spustenia"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart.description"
+msgstr "Ak váš časopis nevyužíval redakčný pracovný postup OJS pred určitým dátumom, uveďte to tu, aby sa predchádzajúce príspevky vylúčili zo zberu štatistík. Štítok s informáciami o publikácii sa nebude zobrazovať pri príspevkoch pred týmto dátumom."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj"
+msgstr "Adresár Open Access časopisov"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline"
+msgstr "MEDLINE"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex"
+msgstr "Latindex"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.scholar"
+msgstr "Google Scholar"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj.validationFailed"
+msgstr "Indexáciu časopisu v DOAJ nebolo možné overiť. Skontrolujte, či je váš časopis indexovaný a či je v Nastaveniach časopisu nakonfigurované príslušné ISSN."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline.validationFailed"
+msgstr "Indexovanie časopisu v databáze MEDLINE nebolo možné overiť. Skontrolujte, či je váš časopis indexovaný a či je v Nastaveniach časopisu nakonfigurované príslušné ISSN."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex.validationFailed"
+msgstr "Indexovanie časopisu v Latindexe nebolo možné overiť. Skontrolujte, či je váš časopis indexovaný a či je v Nastaveniach časopisu nakonfigurované príslušné ISSN."
+
+msgid "plugins.generic.pfl.scopus.description"
+msgstr "Prejdite na stránku <a href=\"https://www.scopus.com/sources.uri?zone=TopNavBar&origin=\" target=\"_new\">Sources</a> služby Scopus a z rozbaľovacieho menu vyberte položku „Title“. Zadajte názov časopisu a ak je indexovaný, zobrazí sa ako „Result“. If the journal is not indexed, here is the <a target=\"_new\" href=\"https://www.elsevier.com/solutions/scopus/how-scopus-works/content/content-policy-and-selection\">postup</a> na jeho zaradenie. Kliknite na názov a vložte sem výslednú adresu URL stránky:"
+
+msgid "plugins.generic.pfl.wos.description"
+msgstr "Prejdite na stránku <a href=\"https://mjl.clarivate.com/search-results\" target=\"_new\">Web of Science</a> a do vyhľadávacieho poľa zadajte názov časopisu. Ak je indexovaný v databáze Web of Science, zobrazí sa ako „Result“. Ak časopis nie je indexovaný, tu je <a target=\"_new\" href=\"https://clarivate.com/products/scientific-and-academic-research/research-discovery-and-workflow-solutions/webofscience-platform/web-of-science-core-collection/editorial-selection-process/\">postup</a> na jeho zaradenie. Skopírujte adresu URL pomocou „Share This Journal“ a vložte ju sem:"
+
+msgid "plugins.generic.pfl.label.metric"
+msgstr "Metrika"
+
+msgid "plugins.generic.pfl.label.thisArticle"
+msgstr "Tento článok"
+
+msgid "plugins.generic.pfl.label.otherArticles"
+msgstr "Ďalšie články"
+
+msgid "plugins.generic.pfl.label.peerReviewers"
+msgstr "Recenzenti"
+
+msgid "plugins.generic.pfl.label.dataAvailability"
+msgstr "Dostupnosť dát"
+
+msgid "plugins.generic.pfl.label.competingInterests"
+msgstr "Konkurenčné záujmy"
+
+msgid "plugins.generic.pfl.label.forThisJournal"
+msgstr "Tento časopis"
+
+msgid "plugins.generic.pfl.label.otherJournals"
+msgstr "Iné časopisy"
+
+msgid "plugins.generic.pfl.label.articlesAccepted"
+msgstr "Prijaté články"
+
+msgid "plugins.generic.pfl.label.daysToPublication"
+msgstr "Dni do publikovania"
+
+msgid "plugins.generic.pfl.label.indexedIn"
+msgstr "Indexované v"
+
+msgid "plugins.generic.pfl.label.academicSociety"
+msgstr "Spoločnosť"
+
+msgid "plugins.generic.pfl.label.publisher"
+msgstr "Vydavateľ"
+
+msgid "plugins.generic.pfl.label.informationFooter"
+msgstr "Ak sa chcete dozvedieť viac o týchto publikáciách, kliknite na"
+
+msgid "plugins.generic.pfl.label.informationIcon"
+msgstr "Stránka s informáciami o publikácii."
+
+msgid "plugins.generic.pfl.label.no"
+msgstr "Nie"
+
+msgid "plugins.generic.pfl.label.notAvailable"
+msgstr "Neuvádza sa"
+
+msgid "plugins.generic.pfl.label.yes"
+msgstr "Áno"
+
+msgid "plugins.generic.pfl.label.publicationFacts"
+msgstr "Publication Facts"
+
+msgid "plugins.generic.pfl.label.authorStatements"
+msgstr "Vyhlásenia autora"
+
+msgid "plugins.generic.pfl.label.externalFunding"
+msgstr "Externé financovanie"
+
+msgid "plugins.generic.pfl.label.editorAndBoard"
+msgstr "<a href=\"{$url}\">Zoznam</a> redakčného tímu"

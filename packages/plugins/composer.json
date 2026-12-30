@@ -1,0 +1,10 @@
+{
+    "name": "pkp/plugins",
+    "version": "4.0.x-dev",
+    "type": "library",
+    "description": "Plugins that come with several applications, each in a directory of its own. Its plugin.json says with which ones.",
+    "license": "GPL-3.0-or-later",
+    "require": {
+        "pkp/core": "*"
+    }
+}

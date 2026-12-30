@@ -1,0 +1,40 @@
+# Karl Magnus Nilsen <karl.magnus.nilsen@uit.no>, 2024.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: se\n"
+"Language-Team: Sami (Northern) <http://translate.pkp.sfu.ca/projects/pkp-lib/manager/se/>\n"
+"Last-Translator: Karl Magnus Nilsen <karl.magnus.nilsen@uit.no>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2024-12-18 14:05+0000\n"
+"Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n == 2) ? 1 : 2);\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "manager.website.information"
+msgstr "Dieđut"
+
+msgid "manager.announcements.datePublish"
+msgstr "Almmuhuvvon"
+
+msgid "manager.setup.copyrightNotice"
+msgstr "Copyright cealkámuš"
+
+msgid "manager.setup.authorGuidelines"
+msgstr "Čállinrávvagat"
+
+msgid "manager.setup.openAccessPolicy"
+msgstr "Open Access njuolggadusat"
+
+msgid "manager.setup.principalContact"
+msgstr "Oktavuođaolmmoš"
+
+msgid "manager.setup.privacyStatement"
+msgstr "Persovdnasuodjalus-cealkámuš"
+
+msgid "manager.newSubmission"
+msgstr "Ođđa čálus"
+
+msgid "manager.setup.editorialTeam"
+msgstr "Doaimmahus"

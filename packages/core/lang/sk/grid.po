@@ -1,0 +1,45 @@
+msgid ""
+msgstr ""
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "grid.action.addItem"
+msgstr "Pridať položku"
+
+msgid "grid.action.delete"
+msgstr "Zmazať"
+
+msgid "grid.action.remove"
+msgstr "Odstrániť"
+
+msgid "grid.action.edit"
+msgstr "Editovať"
+
+msgid "grid.action.addAuthor"
+msgstr "Pridať autora"
+
+msgid "grid.action.deleteAuthor"
+msgstr "Zmazať autora"
+
+msgid "grid.action.enable"
+msgstr "Povoliť"
+
+msgid "grid.submissionChecklist.title"
+msgstr "Zaškrtávací zoznam pre prípravu príspevku"
+
+msgid "contributor.listPanel.preview.format"
+msgstr "Formát"
+
+msgid "grid.user.selectUser"
+msgstr "Vybrať užívateľa"
+
+msgid "grid.user.mergeUsers"
+msgstr "Zlúčiť užívateľov"
+
+msgid "grid.user.mergeUsers.mergeUser"
+msgstr "Zlúčiť užívateľov"
+
+msgid "grid.publication.itemSubmissionId"
+msgstr "ID príspevku"

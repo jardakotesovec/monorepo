@@ -1,0 +1,205 @@
+msgid ""
+msgstr ""
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.artwork.permissions"
+msgstr "Թույլտվություններ"
+
+msgid "submission.copyedit"
+msgstr "Գրական խմբագրում"
+
+msgid "submission.download"
+msgstr "Ներբեռնել"
+
+msgid "submission.round"
+msgstr "Շրջանագիծ&nbsp;{$round}"
+
+msgid "submissions.queuedReview"
+msgstr "Գրախոսվում է"
+
+msgid "submission.metadata"
+msgstr "Մետատվյալներ"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Սկսել նոր ներկայացում"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Նոր ներկայացում"
+
+msgid "submission.submit.upload"
+msgstr "Վերբեռնեք ներկայացումը"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Գաղտնիության քաղաքականությունը"
+
+msgid "submission.submit.contributorRole"
+msgstr "Աջակցողի դերը"
+
+msgid "submission.submit.submissionFile"
+msgstr "Ներկայացման նիշք"
+
+msgid "submission.submit.metadata"
+msgstr "Մետատվյալներ"
+
+msgid "submission.submit.confirmation"
+msgstr "Հաստատում"
+
+msgid "submission.submit.nextSteps"
+msgstr "Հաջորդ քայլերը"
+
+msgid "submission.submit.userGroup"
+msgstr "Ներկայացնել իմ դերը որպես..."
+
+msgid "submission.complete"
+msgstr "Հաստատված է"
+
+msgid "submission.incomplete"
+msgstr "Սպասում է հաստատմանը"
+
+msgid "submission.catalogEntry.viewSubmission"
+msgstr "Դիտել ներկայացումը"
+
+msgid "submission.dependentFiles"
+msgstr "Կախյալ նիշքեր"
+
+msgid "submission.list.saveFeatureOrder"
+msgstr "Պահել կարգը"
+
+msgid "publication.required.issue"
+msgstr "Հրապարակումը պետք է վերագրվի որևէ համարի՝ նախքան այն հրապարակելը:"
+
+msgid "publication.publishedIn"
+msgstr "Հրապարակված է <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Պլանավորված է հրապարակման <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "submission.publication"
+msgstr "Հրապարակում"
+
+msgid "publication.status.published"
+msgstr "Հրապարակվել է"
+
+msgid "submission.status.scheduled"
+msgstr "Պլանավորված է"
+
+msgid "publication.status.unscheduled"
+msgstr "Չպլանավորված"
+
+msgid "submission.publications"
+msgstr "Հրապարակումներ"
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr ""
+"Հեղինակային իրավունքի տարին ինքնաշխատ կերպով կսահմանվի հրապարակման ամսաթվի "
+"հիման վրա:"
+
+msgid "publication.datePublished"
+msgstr "Հրապարակման ամսաթիվ"
+
+msgid "publication.editDisabled"
+msgstr "Այս տարբերակը հրապարակվել է և հնարավոր չէ խմբագրել:"
+
+msgid "publication.event.published"
+msgstr "Ներկայացված նյութը հրապարակվել է."
+
+msgid "publication.event.scheduled"
+msgstr "Ներկայացված նյութը նախատեսվում էր հրապարակել։"
+
+msgid "publication.event.unpublished"
+msgstr "Ներկայացված նյութը հրապարակված չէր:"
+
+msgid "publication.event.versionPublished"
+msgstr "Հրապարակվել է նոր տարբերակ."
+
+msgid "publication.event.versionScheduled"
+msgstr "Նախատեսված էր նոր տարբերակի հրապարակում։"
+
+msgid "publication.event.versionUnpublished"
+msgstr "Տարբերակը հեռացվել է հրապարակումից։"
+
+msgid "publication.invalidSubmission"
+msgstr "Այս հրապարակման համար ներկայացված նյութը չի գտնվել:"
+
+msgid "publication.publish"
+msgstr "Հրապարակել"
+
+msgid "publication.publish.requirements"
+msgstr "Հետևյալ պահանջները պետք է բավարարվեն՝ նախքան սա կարող է հրապարակվել։"
+
+msgid "publication.required.declined"
+msgstr "Մերժված ներկայացված նյութը չի կարող հրապարակվել:"
+
+msgid "submission.license.description"
+msgstr ""
+"Արտոնագիրն ինքնաշխատ կերպով կսահմանվի <a href='{$licenseUrl}' "
+"target='_blank'>{$licenseName}</a> երբ սա հրապարակվում է:"
+
+msgid "submission.copyrightHolder.description"
+msgstr ""
+"Հեղինակային իրավունքը ինքնաշխատ կերպով կնշանակվի {$copyright} երբ այն "
+"հրապարակվի:"
+
+msgid "submission.copyrightOther.description"
+msgstr ""
+"Հրապարակված ներկայացումների համար հեղինակային իրավունքը նշանակեք հետևյալ "
+"կողմին."
+
+msgid "publication.unpublish"
+msgstr "Չհրապարակել"
+
+msgid "publication.unpublish.confirm"
+msgstr "Վստա՞հ եք, որ չեք ցանկանում, որ սա հրապարակվի:"
+
+msgid "publication.unschedule.confirm"
+msgstr "Համոզվա՞ծ եք, որ չեք ցանկանում, որ սա հրապարակվի:"
+
+msgid "publication.version.details"
+msgstr "Հրապարակման մանրամասներ {$version} տարբերակի համար"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "Թողարկման քննարկումներ"
+
+msgid "chapter.volume"
+msgstr "Հատոր"
+
+msgid "editor.submission.decision.backToReview"
+msgstr "Վերադարձ դեպի Նախադիտում"
+
+msgid "editor.submission.decision.backToReview.description"
+msgstr ""
+"Չեղարկեք այս ներկայացումն ընդունելու որոշումը և այն հետ ուղարկեք վերանայման "
+"փուլ:"
+
+msgid "editor.submission.decision.backToReview.log"
+msgstr ""
+"{$editorName} -ը չեղարկեց այս ներկայացումն ընդունելու որոշումը և այն հետ "
+"ուղարկեց վերանայման փուլ:"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "Ուղարկվել է հետ Վերանայման"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed.description"
+msgstr "Այս ներկայացումը՝ {$title}, հետ է ուղարկվել վերանայման փուլ:"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.notifyAuthorsDescription"
+msgstr ""
+"Նամակ ուղարկեք հեղինակներին՝ տեղեկացնելով, որ իրենց ներկայացումը հետ է "
+"ուղարկվում վերանայման փուլ: Բացատրեք, թե ինչու է կայացվել այս որոշումը և "
+"տեղեկացրեք հեղինակին հետագա վերանայման մասին:"
+
+msgid "publication.chapter.licenseUrl"
+msgstr "URL արտոնագիր"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Նախնական ներկայացումն ավարտված է:"
+
+msgid "reviewer.submission.abstract"
+msgstr "Նկարագրություն"

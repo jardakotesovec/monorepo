@@ -1,0 +1,25 @@
+msgid ""
+msgstr ""
+"Language: ps\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.people.allUsers"
+msgstr "ټول ثبت/ شامل شوي کاروونکي"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"د پخواني کاروونکي پر ځای نوی هغه وټاکئ څو د ليکوالي او ايډېټ دندې پر مخ يوسي."
+
+msgid "manager.setup.editorDecision"
+msgstr "د مدیر پریکړه"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "د لیکوال لپاره"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "د کتابتونونو لپاره"
+
+msgid "mailable.layoutComplete.name"
+msgstr "ګالیز بشپړ شو"

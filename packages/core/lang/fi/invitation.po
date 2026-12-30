@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "userInvitation.roleTable.role"
+msgstr "Rooli"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "Tallenna ja jatka"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "Tallenna ja jatka"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "Tallenna ja jatka"
+
+msgid "acceptInvitation.privacyStatement.btn"
+msgstr "Tietosuojaseloste"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "Käyttäjätiedot"
+
+msgid "acceptInvitation.modal.button"
+msgstr "Näytä kaikki käsikirjoitukset"
+
+msgid "invitation.tableHeader.name"
+msgstr "Nimi"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "Mene takaisin"
+
+msgid "acceptInvitation.privacyConsent"
+msgstr "Tietosuojasuostumus"

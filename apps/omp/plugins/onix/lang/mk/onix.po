@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: mk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.onix30.displayName"
+msgstr "Приклучок за извоз на монографија ONIX 3.0"
+
+msgid "plugins.importexport.onix30.description"
+msgstr "Извоз на метаподатоци за монографија во формат ONIX 3.0"
+
+msgid "plugins.importexport.onix30.pressMissingFields"
+msgstr ""
+"На ова издание недостасуваат некои потребни информации. Одете на <a href="
+"\"{$url}\"> Притиснете Поставки </a> и пополнете ги деталите што "
+"недостасуваат."
+
+msgid "plugins.importexport.onix30.exportSubmissions"
+msgstr "Поднесоци за извоз"

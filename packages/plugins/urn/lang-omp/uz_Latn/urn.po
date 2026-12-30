@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: uz_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr ""
+"Siz URN yaratolmaysiz, chunki URN naqshining bir yoki bir nechta qismida "
+"ma'lumotlar yo'q. Nashrni muammoga qo'yishingiz, nashriyot identifikatorini "
+"o'rnatishingiz yoki sahifa raqamlarini kiritishingiz kerak bo'lishi mumkin."

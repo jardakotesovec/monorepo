@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "reviewer.submission.reviewerGuidelines"
+msgstr "심사 지침"
+
+msgid "reviewer.submission.reviewRound.metadata.abstract"
+msgstr "초록"
+
+msgid "openReview.sortByReviewRound"
+msgstr "심사 단계"
+
+msgid "reviewer.submission.abstract"
+msgstr "초록"

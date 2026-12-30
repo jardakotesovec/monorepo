@@ -1,0 +1,244 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "about.contact"
+msgstr "Contact"
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Make a new submission to the <a href=\"{$url}\">{$name}</a> series."
+
+msgid "account.invitedToRoles"
+msgstr "You are invited to work with {$journal} in these roles:"
+
+msgid "account.ownAccess"
+msgstr "This would take away your own access to the users and settings of the press. Ask another manager to do it."
+
+msgid "admin.languages.confirmPrimary"
+msgstr "Are you sure you want to change the site primary locale? New presses start with it, and the pages of the site appear in it for visitors who have not chosen a language."
+
+msgid "article.abstract"
+msgstr "Abstract"
+
+msgid "article.articles"
+msgstr "Books"
+
+msgid "article.authors"
+msgstr "Authors"
+
+msgid "article.details"
+msgstr "Details"
+
+msgid "article.metadata"
+msgstr "Metadata"
+
+msgid "article.return"
+msgstr "Return to Book Details"
+
+msgid "article.subject"
+msgstr "Keywords"
+
+msgid "author.submit.journalSectionDescription"
+msgstr "Your submission can belong to one of the series of the press."
+
+msgid "common.captcha.needsScript"
+msgstr "This form is protected against spam. To send it, please switch on JavaScript in your browser, or write to the contact of the press."
+
+msgid "common.payment"
+msgstr "Payment"
+
+msgid "editor.article.coverImage"
+msgstr "Cover Image"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Forms"
+
+msgid "manager.language.submissions"
+msgstr "Submissions"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.navigationMenus.catalog.description"
+msgstr "The books of the press."
+
+msgid "manager.reviewerRecommendations"
+msgstr "Reviewer Recommendations"
+
+msgid "manager.setup.journalAbbreviation"
+msgstr "Press Abbreviation"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Users must be registered and log in to view open access content."
+
+msgid "notification.type.assignProductionUser"
+msgstr "Assign a user to create publication formats using the Assign link in the Participants list."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Awaiting publication formats."
+
+msgid "orcid.verify.sendSubmissionToOrcid.soon"
+msgstr "Your book will be added to your ORCID record in a few minutes."
+
+msgid "publication.access.openAccess.description"
+msgstr "Everyone can read this book."
+
+msgid "publication.alreadyScheduled"
+msgstr "The publication is scheduled already."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inactive)"
+
+msgid "publication.journalIdentity"
+msgstr "Press Identity"
+
+msgid "publication.pages.description"
+msgstr "Enter page numbers for this publication, if applicable."
+
+msgid "publication.publicationDate"
+msgstr "Publication Date"
+
+msgid "publication.publicationSettings"
+msgstr "Catalog Entry"
+
+msgid "publication.publicationSettings.urlPath.description"
+msgstr "Set a custom URL for this publication, or leave blank to use the default."
+
+msgid "publication.references.lookupDisabled"
+msgstr "The settings of the press do not allow to look up references."
+
+msgid "publication.section.description"
+msgstr "Choose the series to which this book belongs, if any."
+
+msgid "reviewer.article.recommendation"
+msgstr "Recommendation"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Review Steps"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Select a recommendation and submit the review to complete the process. You should enter a review or upload a file before selecting a recommendation."
+
+msgid "reviewer.submission.reviewFormResponse.form.recommendationRequired"
+msgstr "Must select a recommendation associated with press"
+
+msgid "search.allJournals"
+msgstr "All Presses"
+
+msgid "search.authorDetails"
+msgstr "Author Details"
+
+msgid "search.journal"
+msgstr "By Press"
+
+msgid "search.results.orderBy"
+msgstr "Order results by"
+
+msgid "search.searchFor"
+msgstr "Search books for"
+
+msgid "settings.roles.gridDescription"
+msgstr "Roles are groups of users in the press who are given access to different permission levels and associated workflows within the press. There are five different permission levels: Press Managers have access to everything in the press (all content and settings); Series Editors have complete access to all assigned content; Press Assistants have limited access to all submissions that have been explicitly assigned to them by an editor; Reviewers can see and perform the submissions they have been assigned to review; and Authors can see and interact with a limited amount of information on their own submissions. Additionally, there are five different stage assignments that roles may be given access to: Submission, Internal Review, Review, Editorial, and Production."
+
+msgid "site.contentNotOnline"
+msgstr "This press does not publish its books on this website."
+
+msgid "site.journalNotEnabled"
+msgstr "This press is not open to readers yet. Only people with a role in it can see its pages."
+
+msgid "site.noAccess"
+msgstr "Requires a subscription or purchase"
+
+msgid "submission.articleNumber"
+msgstr "Book Number"
+
+msgid "submission.articleNumber.description"
+msgstr "The book number can be used in citations and other metadata instead of page numbers."
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "For author and editor"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "For editor only"
+
+msgid "submission.copyediting"
+msgstr "Copyediting"
+
+msgid "submission.logType.review"
+msgstr "Review"
+
+msgid "submission.participant.notInRole"
+msgstr "This person does not have the role in this press any more."
+
+msgid "submission.preview"
+msgstr "Preview"
+
+msgid "submission.reviewRound.authorResponse.delete.message.publiclyVisible"
+msgstr "This will delete the response, and it will not appear on the book page. It will also clear the request, so the editor will need to request a response again. This action cannot be undone."
+
+msgid "submission.reviewerSuggestions.disabled"
+msgstr "This press does not take suggestions of reviewers."
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Submission Checklist"
+
+msgid "submission.submit.whatNext.descriptionWithoutEmail"
+msgstr "The press has been notified of your submission. Once the editor has reviewed the submission, they will contact you."
+
+msgid "submission.wizard.noSectionAllowed.description"
+msgstr "You are not allowed to submit to this press because submissions to all series of this press have been deactivated or restricted. If you believe this is an error, please contact <a href='mailto:{$email}'>{$name}</a>."
+
+msgid "submissions.browseByCategory.viewCategory"
+msgstr "View Category"
+
+msgid "submissions.published"
+msgstr "Published"
+
+msgid "submissions.published.viewAllIn"
+msgstr "View all publications in {$name}"
+
+msgid "submissions.search.searchBy"
+msgstr "Search by author, title or keyword"
+
+msgid "user.profile.profileImage"
+msgstr "Profile Image"
+
+msgid "user.register.form.missingContextConsent"
+msgstr "You must consent to the privacy statement for any press with which you are registering."
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "You must consent to this site's privacy statement."
+
+msgid "editor.issues.pages"
+msgstr "Pages"
+
+msgid "publication.scheduledForPublication.reviewDetails.description"
+msgstr "Before publishing this book, please take a moment to review some of the entered important details. This is your opportunity to assign a version name and ensure all necessary information is correct."
+
+msgid "publication.scheduledForPublication.versionStage.description"
+msgstr "A book cannot be published while it is still an \"Unassigned version\". Please choose a publication stage."
+
+msgid "manager.navigationMenus.about.description"
+msgstr "Link to a page displaying the About the Press content in Settings > Press"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "This link will only be displayed if you have filled out the Contact information under Settings > Press > Contact."
+
+msgid "manager.navigationMenus.form.submenuWarning"
+msgstr "When a menu item opens a submenu, it's link can not be followed on all devices. For example, if you have an \"About\" item which opens a submenu with \"Contact\" and \"Editorial Masthead\", the \"About\" link may not be reachable on all devices. In the default menu, this is handled by creating a second menu item, \"About the Press\", which appears in the submenu."
+
+msgid "manager.reviewForms.list.description"
+msgstr "The peer review forms created here will be presented to reviewers to complete, instead of the default form which consists of two open text boxes, the first \"for author and editor,\" and the second \"for editor.\" Review forms can be designated for a specific press section, and editors will have the option to choose which form to use in assigning the review. In all cases, editors will have the option of including the reviews in corresponding with the author."
+
+msgid "orcid.about.display"
+msgstr "To acknowledge that you have used your iD and that it has been authenticated, we display the ORCID iD icon <img src=\"https://info.orcid.org/wp-content/uploads/2020/12/ORCIDiD_icon16x16.png\" alt=\"iD icon\" width=\"16\" height=\"16\" border=\"0\"> alongside your name on the book page of your submission and on your public user profile.<br>\n\t\tLearn more in <a href=\"https://info.orcid.org/how-should-an-orcid-id-be-displayed/\">How should an ORCID iD be displayed.</a>"
+
+msgid "mailable.decision.recommendation.notifyEditors.description"
+msgstr "This message notifies a senior Editor or Series Editor that an editorial recommendation has been made regarding one of their assigned submissions. This message is used when an editor is only allowed to recommend an editorial decision and requires an authorized editor to record editorial decisions. This option can be selected when assigning participants to a submission."
+
+msgid "mailable.reviewRequest.description"
+msgstr "This email from the Series Editor to a Reviewer requests that the reviewer accept or decline the task of reviewing a submission. "

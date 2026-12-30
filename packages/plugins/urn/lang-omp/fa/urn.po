@@ -1,0 +1,14 @@
+msgid ""
+msgstr ""
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "فرمت‌های انتشار"
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr ""
+"یک یا چند قسمت از الگوی شناسه URN یا اطلاعات موجود ناقص است و امکان تولید "
+"شناسه وجود ندارد."

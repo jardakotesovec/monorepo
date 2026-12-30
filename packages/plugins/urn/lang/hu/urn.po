@@ -1,0 +1,77 @@
+msgid ""
+msgstr ""
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr ""
+"Kérjük, hogy válassza ki azokat az objektumokat, amelyekhez URN-eket "
+"szeretne rendelni."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Kérjük, hogy válassza ki azokat az megjelentetési objektumokat, amelyekhez  "
+"Uniform Resource Names (URN)-eket fog rendelni:"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "URN Előtag"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"Az URN prefix is the fix, never changing part of Az URN (e.g. \"urn:nbn:"
+"de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "URN Utótag"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Használjon alapértelmezett mintákat."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Adjon meg egy egyedi URN-utótagot minden megjelent tételhez. Minden egyes "
+"elem metaadat-oldalán további URN beviteli mezőt talál."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Ellenörzőszám"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Az ellenörzőszám automatikusan lesz kiszámolva és végére illesztve, mint az "
+"URN utolsó számjegye."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "Feloldó URL"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(pl. http://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "URN-ek újrakiosztása"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Ha megváltoztatja az URN konfigurációját, a már kioszott URN-ekre nem lesz "
+"hatással. Miután az URN konfiguráció mentésre került, ezzel a gombbal "
+"törölheti az összes létező URN-t, hogy az új beállítások érvénybe lépjenek a "
+"meglévő objektumokkal."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Biztos benne, hogy törli az összes létező URN-t?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "Az URN nem hozzárendelhető, mert az egyéni utótag hiányzik."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Ellenörzőszám hozzáadása"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "Az URN-nek az alábbival kell kezdődnie: {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "Az URN prefix pattern must be in the form \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;."

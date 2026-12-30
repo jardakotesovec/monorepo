@@ -1,0 +1,203 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: mn_MN\n"
+"Language-Team: Mongolian <http://translate.pkp.sfu.ca/projects/ojs/author/mn_MN/>\n"
+"Last-Translator: Gantulga <cybermon@gmail.com>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2021-01-25 10:19+0000\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 3.9.1\n"
+
+msgid "metadata.property.displayName.date"
+msgstr "Нийтэлсэн огноо"
+
+msgid "metadata.property.displayName.issue"
+msgstr "Дугаар"
+
+msgid "metadata.property.displayName.volume"
+msgstr "Боть"
+
+msgid "metadata.property.displayName.series"
+msgstr "Цуврал"
+
+msgid "metadata.property.displayName.institution"
+msgstr "Байгууллага"
+
+msgid "metadata.property.displayName.issn"
+msgstr "Хэвлэмэл ISSN"
+
+msgid "metadata.property.displayName.doi"
+msgstr "DOI"
+
+msgid "metadata.property.displayName.title"
+msgstr "Гарчиг"
+
+msgid "metadata.property.displayName.abstract"
+msgstr "Хураангуй"
+
+msgid "submission.changeComments"
+msgstr "Рүү өөрчлөх"
+
+msgid "submission.citations.structured.label.doi"
+msgstr "DOI"
+
+msgid "submission.citations.structured.label.title"
+msgstr "Гарчиг"
+
+msgid "submission.citations.structured.label.date"
+msgstr "Нийтэлсэн огноо"
+
+msgid "submission.citations.structured.label.volume"
+msgstr "Боть"
+
+msgid "submission.citations.structured.label.issue"
+msgstr "Дугаар"
+
+msgid "submission.citations.structured.label.pages"
+msgstr "Хуудаснууд"
+
+msgid "submission.parsedCitations.DOI"
+msgstr "DOI"
+
+msgid "submission.dataCitations.title"
+msgstr "Гарчиг"
+
+msgid "submission.dataCitations.label.title"
+msgstr "Гарчиг"
+
+msgid "submission.files"
+msgstr "Файлууд"
+
+msgid "submission.history.submissionEventLog"
+msgstr "Үйл явдлын лог"
+
+msgid "submission.informationCenter.metadata"
+msgstr "Мета өгөгдөл"
+
+msgid "submission.informationCenter.notes"
+msgstr "Тэмдэглэл"
+
+msgid "submission.notes.breadcrumb"
+msgstr "Тэмдэглэл"
+
+msgid "submissions.active"
+msgstr "Идэвхтэй"
+
+msgid "submissions.noSubmissions"
+msgstr "Илгээлт алга"
+
+msgid "submissions.queuedEditing"
+msgstr "Засварлагдаж буй"
+
+msgid "submission.start"
+msgstr "Эхлэх"
+
+msgid "submission.submit.dependentFiles"
+msgstr "Хамааралтай файлууд"
+
+msgid "submission.supportingAgencies"
+msgstr "Дэмжигч байгууллагууд"
+
+msgid "submission.indexingInformation"
+msgstr "Индексжүүлэх мэдээлэл"
+
+msgid "submission.titleAndAbstract"
+msgstr "Гарчиг болон Хураангуй"
+
+msgid "submission.submit.form.subjectsRequired"
+msgstr "Сэдвийг оруулна уу."
+
+msgid "submission.status.review"
+msgstr "Хянагдаж буй"
+
+msgid "submission.status.unassigned"
+msgstr "Хуваарилаагүй"
+
+msgid "submission.status.published"
+msgstr "Нийтлэгдсэн"
+
+msgid "editor.submission.decision.accept"
+msgstr "Илгээлтийг зөвшөөрөх"
+
+msgid "editor.submission.decision.decline"
+msgstr "Илгээлтээс татгалзах"
+
+msgid "editor.submission.decision.resubmit"
+msgstr "Дахин хянуулахаар илгээх"
+
+msgid "editor.submission.decision.sendInternalReview"
+msgstr "Дотоод хяналт руу илгээх"
+
+msgid "editor.submission.recommendation"
+msgstr "Зөвлөмж"
+
+msgid "submission.description"
+msgstr "Тайлбар"
+
+msgid "notification.type.layouteditorRequest"
+msgstr "Танд \"{$title}\" бүтээлийн эх бэлтгэлийг хянах хүсэлт ирлээ."
+
+msgid "notification.type.indexRequest"
+msgstr "Танд \"{$title}\" бүтээлд индекс үүсгэх хүсэлт ирлээ."
+
+msgid "log.review.reviewUnconsidered"
+msgstr ""
+"Редактор {$editorName} {$submissionId} илгээлтийн {$round}-р үеийн хяналтыг "
+"анхааралдаа авахгүйгээр тэмдэглэлээ."
+
+msgid "submission.supplementary.creator"
+msgstr "Файлыг үүсгэгч (эсвэл эзэмшигч)"
+
+msgid "submission.licenseURL"
+msgstr "Лицензийн URL"
+
+msgid "submission.list.reviewComplete"
+msgstr "Хяналтын хариу ирсэн"
+
+msgid "submission.list.viewSubmission"
+msgstr "Илгээлтийг үзэх"
+
+msgid "category.coverImage"
+msgstr "Нүүр зураг"
+
+msgid "catalog.category.subcategories"
+msgstr "Дэд ангилалууд"
+
+msgid "submission.submit.selectPrincipalContact"
+msgstr "Редакцийн харилцаа холбоо барих үндсэн хүн."
+
+msgid "submission.submissionFile"
+msgstr "Илгээх файл"
+
+msgid "submission.dashboard.view.published"
+msgstr "Нийтлэгдсэн"
+
+msgid "submission.dashboard.view.reviewAssignments.published"
+msgstr "Нийтлэгдсэн"
+
+msgid "submission.stage.published"
+msgstr "Нийтлэгдсэн"
+
+
+msgid "author.competingInterests"
+msgstr "Ашиг сонирхлын зөрчил"
+
+msgid "publication.access"
+msgstr "Хандалт"
+
+msgid "submission.submit.creditRoles.role"
+msgstr "Үүрэг"
+
+msgid "reviewer.competingInterests"
+msgstr "Ашиг сонирхлын зөрчил"
+
+msgid "publication.required.reviewStage"
+msgstr "Нийтлэхийн өмнө илгээлт Хянан тохиолдуулах (Copyediting) эсвэл Хэвлэлийн бэлтгэл (Production) шатанд байх ёстой."
+
+msgid "workflow.review.externalReview"
+msgstr "Хяналтын шат"
+
+msgid "editor.submission.decision.promoteFiles.externalReview"
+msgstr "Хяналтын шат руу илгээх файлуудыг сонгоно уу."

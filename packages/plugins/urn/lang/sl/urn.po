@@ -1,0 +1,73 @@
+msgid ""
+msgstr ""
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Prosimo izberite objekte, ki se jim bodo dodelili URN-ji."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr "Prosimo izberite objekte, ki se jim bodo dodelili URN-ji:"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "URN predpona"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"URN predpona je fiksen del URN-ja, ki se ne spreminja (npr. \"urn:nbn:"
+"de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "URN pripona"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Uporabi privzete vzorce."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Za vsak izdan objekt vnesite svojo URN priponko. Pri metapodatkih vsakega "
+"objekta boste našli URN vnosno polje."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Kontrolna številka"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Kontrolna številka bo avtomatično izračunana in dodana na koncu, kot zadnja "
+"števka URN."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "URL povezava do URN resolverja"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(npr. https://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Ponastavi URN-je"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Če spremenite URN nastavitve, se že dodeljeni URN-ji ne bodo spremenili. Ko "
+"je URN nastavitev shranjena, uporabite ta gumb, da odstranite vse obstoječe "
+"URN-je, tako da bodo nove nastavitve vplivale na obstoječe objekte."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Ste prepričani, da želite odstraniti vse obstoječe URN-je?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr ""
+"URN-ja ni mogoče dodeliti, ker manjka pripona za identifikator po meri."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Dodaj kontrolno številko"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "URN se mora začeti z {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "URN predpona mora biti oblike \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;."

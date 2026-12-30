@@ -1,0 +1,40 @@
+msgid ""
+msgstr ""
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.doaj.displayName"
+msgstr "Plugin Eksport DOAJ"
+
+#, fuzzy
+msgid "plugins.importexport.doaj.description"
+msgstr "Eksport Jurnal untuk DOAJ."
+
+#, fuzzy
+msgid "plugins.importexport.doaj.registrationIntro"
+msgstr ""
+"Sekiranya anda ingin mendaftarkan artikel dari dalam OJS, sila masukkan "
+"Kunci API DOAJ anda. Jika tidak, anda masih dapat mengeksport ke format DOAJ "
+"XML tetapi anda tidak dapat mendaftarkan artikel anda dengan DOAJ dari dalam "
+"OJS."
+
+msgid "plugins.importexport.doaj.settings.form.apiKey"
+msgstr "Kunci API DOAJ"
+
+msgid "plugins.importexport.doaj.settings.form.automaticRegistration.description"
+msgstr ""
+"OJS akan mendepositkan artikel secara automatik ke DOAJ. Harap maklum bahawa "
+"proses ini mungkin memerlukan sedikit masa selepas penerbitan (mis. "
+"Bergantung pada konfigurasi cronjob anda). Anda boleh menyemak semua artikel "
+"yang tidak berdaftar."
+
+msgid "plugins.importexport.doaj.register.error.mdsError"
+msgstr "Deposit tidak berjaya! API DOAJ mengembalikan ralat: '{$param}'."
+
+msgid "plugins.importexport.doaj.export.contact"
+msgstr "Hubungi DOAJ untuk kemasukan"
+
+msgid "plugins.importexport.doaj.export.articles"
+msgstr "Eksport Artikel"

@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: es_MX\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Gestor/a de suscripción"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Gestores/as de suscripción"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "GSus"

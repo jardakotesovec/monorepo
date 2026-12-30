@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: ur\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "default.genres.researchInstrument"
+msgstr "تحقیقی آلات"
+
+msgid "default.genres.researchMaterials"
+msgstr "تحقیقی مواد"
+
+msgid "default.genres.researchResults"
+msgstr "تحقیق کے نتائج"

@@ -1,0 +1,815 @@
+<?xml version="1.0" encoding="utf-8"?>
+<monographs xmlns="http://pkp.sfu.ca" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:onix="http://ns.editeur.org/onix/3.0/reference" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+  <monograph xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="en" date_submitted="2023-04-19" status="5" submission_progress="" current_publication_id="4" stage="production" work_type="1">
+    <id type="internal" advice="ignore">4</id>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="14" created_at="2023-04-19" file_id="10" stage="submission" updated_at="2023-04-19" viewable="false" genre="Chapter Manuscript" uploader="bbeaty" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">Chapter 3. Hawkers and Public Space: Fre.pdf</name>
+      <file id="10" filesize="10" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMQ==</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="13" created_at="2023-04-19" file_id="9" stage="submission" updated_at="2023-04-19" viewable="false" genre="Chapter Manuscript" uploader="bbeaty" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">Chapter 2. Log On, Goof Off, and Look Up.pdf</name>
+      <file id="9" filesize="10" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMg==</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="12" created_at="2023-04-19" file_id="8" stage="submission" updated_at="2023-04-19" viewable="false" genre="Chapter Manuscript" uploader="bbeaty" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">Chapter 1. A Future for Media Studies: C.pdf</name>
+      <file id="8" filesize="10" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMw==</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="11" created_at="2023-04-19" file_id="7" stage="submission" updated_at="2023-04-19" viewable="false" genre="Chapter Manuscript" uploader="bbeaty" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">Introduction: Contexts of Popular Cultur.pdf</name>
+      <file id="7" filesize="10" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgNA==</embed>
+      </file>
+    </submission_file>
+    <publication xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version_stage="VoR" version_minor="0" version_major="1" id="4" status="5" primary_contact_id="11" url_path="" seq="0" access_status="0" date_published="2030-01-01" series_position="" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <id type="internal" advice="ignore">4</id>
+      <title locale="en">How Canadians Communicate: Contexts of Canadian Popular Culture</title>
+      <abstract locale="en">&lt;p&gt;What does Canadian popular culture say about the construction and negotiation of Canadian national identity? This third volume of How Canadians Communicate describes the negotiation of popular culture across terrains where national identity is built by producers and audiences, government and industry, history and geography, ethnicities and citizenships.&lt;/p&gt;</abstract>
+      <keywords locale="en">
+        <keyword>
+          <name>Canadian Studies</name>
+        </keyword>
+        <keyword>
+          <name>Communication &amp; Cultural Studies</name>
+        </keyword>
+      </keywords>
+      <authors xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+        <author include_in_browse="true" seq="0" id="11" contributor_type="PERSON">
+          <givenname locale="en">Bart</givenname>
+          <familyname locale="en">Beaty</familyname>
+          <affiliation>
+            <name locale="en">University of British Columbia</name>
+          </affiliation>
+          <country>CA</country>
+          <email>bbeaty@mailinator.com</email>
+          <contributor_roles>
+            <contributor_role_id>4</contributor_role_id>
+          </contributor_roles>
+        </author>
+        <author include_in_browse="true" seq="1" id="12" contributor_type="PERSON">
+          <givenname locale="en">Toby</givenname>
+          <familyname locale="en">Miller</familyname>
+          <affiliation>
+            <name locale="en">University of Alberta</name>
+          </affiliation>
+          <country>CA</country>
+          <email>tmiller@mailinator.com</email>
+          <contributor_roles>
+            <contributor_role_id>1</contributor_role_id>
+          </contributor_roles>
+        </author>
+        <author include_in_browse="true" seq="2" id="13" contributor_type="PERSON">
+          <givenname locale="en">Ira</givenname>
+          <familyname locale="en">Wagman</familyname>
+          <affiliation>
+            <name locale="en">Athabasca University</name>
+          </affiliation>
+          <country>CA</country>
+          <email>awagman@mailinator.com</email>
+          <contributor_roles>
+            <contributor_role_id>1</contributor_role_id>
+          </contributor_roles>
+        </author>
+        <author include_in_browse="true" seq="3" id="14" contributor_type="PERSON">
+          <givenname locale="en">Will</givenname>
+          <familyname locale="en">Straw</familyname>
+          <affiliation>
+            <name locale="en">University of Calgary</name>
+          </affiliation>
+          <country>CA</country>
+          <email>wstraw@mailinator.com</email>
+          <contributor_roles>
+            <contributor_role_id>1</contributor_role_id>
+          </contributor_roles>
+        </author>
+      </authors>
+      <series>
+        <title locale="en">History</title>
+        <printIssn/>
+        <onlineIssn/>
+        <path>his</path>
+        <sequence>0</sequence>
+      </series>
+      <chapters xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+        <chapter seq="1" id="13">
+          <id type="internal" advice="ignore">13</id>
+          <title locale="en">Introduction: Contexts of Popular Culture</title>
+          <pages/>
+          <chapterAuthor author_id="11" seq="0"/>
+          <submission_file_ref id="11"/>
+        </chapter>
+        <chapter seq="2" id="14">
+          <id type="internal" advice="ignore">14</id>
+          <title locale="en">Chapter 1. A Future for Media Studies: Cultural Labour, Cultural Relations, Cultural Politics</title>
+          <pages/>
+          <chapterAuthor author_id="12" seq="0"/>
+          <submission_file_ref id="12"/>
+        </chapter>
+        <chapter seq="3" id="15">
+          <id type="internal" advice="ignore">15</id>
+          <title locale="en">Chapter 2. Log On, Goof Off, and Look Up: Facebook and the Rhythms of Canadian Internet Use</title>
+          <pages/>
+          <chapterAuthor author_id="13" seq="0"/>
+          <submission_file_ref id="13"/>
+        </chapter>
+        <chapter seq="4" id="16">
+          <id type="internal" advice="ignore">16</id>
+          <title locale="en">Chapter 3. Hawkers and Public Space: Free Commuter Newspapers in Canada</title>
+          <pages/>
+          <chapterAuthor author_id="14" seq="0"/>
+          <submission_file_ref id="14"/>
+        </chapter>
+      </chapters>
+    </publication>
+  </monograph>
+  <monograph xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:onix="http://ns.editeur.org/onix/3.0/reference" locale="en" date_submitted="2023-04-19" status="3" submission_progress="" current_publication_id="18" stage="production" work_type="1">
+    <id type="internal" advice="ignore">14</id>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="102" created_at="2026-01-02" file_id="50" stage="proof" updated_at="2026-01-02" viewable="true" direct_sales_price="0" genre="Book Manuscript" sales_type="openAccess" uploader="dbarnes" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">Figures of the first chapter.pdf</name>
+      <file id="50" filesize="15" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQKJSVFT0YK</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="100" created_at="2023-04-19" file_id="40" stage="proof" updated_at="2023-04-19" viewable="true" direct_sales_price="0" genre="Table" sales_type="openAccess" source_submission_file_id="78" uploader="mdawson" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">The Canadian Nutrient File: Nutrient Val.pdf</name>
+      <file id="40" filesize="10" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgNg==</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="99" created_at="2023-04-19" file_id="39" stage="proof" updated_at="2023-04-19" viewable="true" direct_sales_price="0" genre="Other" sales_type="openAccess" source_submission_file_id="77" uploader="mdawson" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">Segmentation of Vascular Ultrasound Imag.pdf</name>
+      <file id="39" filesize="10" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgNw==</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="98" created_at="2023-04-19" file_id="38" stage="proof" updated_at="2023-04-19" viewable="true" genre="Chapter Manuscript" sales_type="notAvailable" source_submission_file_id="76" uploader="mdawson" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">Chapter 4: Braitenberg’s Vehicle 2.pdf</name>
+      <file id="38" filesize="10" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgOA==</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="97" created_at="2023-04-19" file_id="37" stage="proof" updated_at="2023-04-19" viewable="true" direct_sales_price="9.99" genre="Chapter Manuscript" sales_type="directSales" source_submission_file_id="75" uploader="mdawson" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">Chapter 3: Situated Cognition and Bricol.pdf</name>
+      <file id="37" filesize="10" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgOQ==</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="96" created_at="2023-04-19" file_id="36" stage="proof" updated_at="2023-04-19" viewable="true" direct_sales_price="0" genre="Chapter Manuscript" sales_type="openAccess" source_submission_file_id="74" uploader="mdawson" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">Chapter 2: Classical Music and the Class.pdf</name>
+      <file id="36" filesize="11" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMTA=</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="95" created_at="2023-04-19" file_id="35" stage="proof" updated_at="2023-04-19" viewable="true" direct_sales_price="0" genre="Chapter Manuscript" sales_type="openAccess" source_submission_file_id="73" uploader="mdawson" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <id type="doi" advice="update">10.1234/jpk.14.2.73</id>
+      <name locale="en">Chapter 1: Mind Control—Internal or Exte.pdf</name>
+      <file id="35" filesize="11" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMTE=</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="78" created_at="2023-04-19" file_id="40" stage="proof" updated_at="2023-04-19" viewable="true" direct_sales_price="0" genre="Table" sales_type="openAccess" source_submission_file_id="66" uploader="mdawson" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">The Canadian Nutrient File: Nutrient Val.pdf</name>
+      <file id="40" filesize="11" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMTI=</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="77" created_at="2023-04-19" file_id="39" stage="proof" updated_at="2023-04-19" viewable="true" direct_sales_price="0" genre="Other" sales_type="openAccess" source_submission_file_id="65" uploader="mdawson" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">Segmentation of Vascular Ultrasound Imag.pdf</name>
+      <file id="39" filesize="11" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMTM=</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="76" created_at="2023-04-19" file_id="38" stage="proof" updated_at="2023-04-19" viewable="true" genre="Chapter Manuscript" sales_type="notAvailable" source_submission_file_id="64" uploader="mdawson" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">Chapter 4: Braitenberg’s Vehicle 2.pdf</name>
+      <file id="38" filesize="11" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMTQ=</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="75" created_at="2023-04-19" file_id="37" stage="proof" updated_at="2023-04-19" viewable="true" direct_sales_price="9.99" genre="Chapter Manuscript" sales_type="directSales" source_submission_file_id="63" uploader="mdawson" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">Chapter 3: Situated Cognition and Bricol.pdf</name>
+      <file id="37" filesize="11" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMTU=</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="74" created_at="2023-04-19" file_id="36" stage="proof" updated_at="2023-04-19" viewable="true" direct_sales_price="0" genre="Chapter Manuscript" sales_type="openAccess" source_submission_file_id="62" uploader="mdawson" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">Chapter 2: Classical Music and the Class.pdf</name>
+      <file id="36" filesize="11" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMTY=</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="73" created_at="2023-04-19" file_id="35" stage="proof" updated_at="2023-04-19" viewable="true" direct_sales_price="0" genre="Chapter Manuscript" sales_type="openAccess" source_submission_file_id="61" uploader="mdawson" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <id type="doi" advice="update">10.1234/jpk.14.2.73</id>
+      <name locale="en">Chapter 1: Mind Control—Internal or Exte.pdf</name>
+      <file id="35" filesize="11" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMTc=</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="66" created_at="2023-04-19" file_id="40" stage="submission" updated_at="2023-04-19" viewable="false" genre="Table" uploader="mdawson" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">The Canadian Nutrient File: Nutrient Val.pdf</name>
+      <file id="40" filesize="11" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMTg=</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="65" created_at="2023-04-19" file_id="39" stage="submission" updated_at="2023-04-19" viewable="false" genre="Other" uploader="mdawson" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">Segmentation of Vascular Ultrasound Imag.pdf</name>
+      <file id="39" filesize="11" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMTk=</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="64" created_at="2023-04-19" file_id="38" stage="submission" updated_at="2023-04-19" viewable="false" genre="Chapter Manuscript" uploader="mdawson" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">Chapter 4: Braitenberg’s Vehicle 2.pdf</name>
+      <file id="38" filesize="11" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMjA=</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="63" created_at="2023-04-19" file_id="37" stage="submission" updated_at="2023-04-19" viewable="false" genre="Chapter Manuscript" uploader="mdawson" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">Chapter 3: Situated Cognition and Bricol.pdf</name>
+      <file id="37" filesize="11" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMjE=</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="62" created_at="2023-04-19" file_id="36" stage="submission" updated_at="2023-04-19" viewable="false" genre="Chapter Manuscript" uploader="mdawson" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">Chapter 2: Classical Music and the Class.pdf</name>
+      <file id="36" filesize="11" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMjI=</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="61" created_at="2023-04-19" file_id="35" stage="submission" updated_at="2023-04-19" viewable="false" genre="Chapter Manuscript" uploader="mdawson" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">Chapter 1: Mind Control—Internal or Exte.pdf</name>
+      <file id="35" filesize="11" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgMjM=</embed>
+      </file>
+    </submission_file>
+    <publication xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:onix="http://ns.editeur.org/onix/3.0/reference" version_stage="VoR" version_minor="0" version_major="1" id="14" status="3" primary_contact_id="45" url_path="bricks" seq="0" access_status="0" date_published="2026-02-10" series_position="Volume 2" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <id type="internal" advice="ignore">14</id>
+      <id type="public" advice="update">book-14</id>
+      <id type="doi" advice="update">10.1234/jpk.14</id>
+      <title locale="en">From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots</title>
+      <title locale="fr_CA">Des briques aux cerveaux</title>
+      <subtitle locale="en">With 40 Pictures</subtitle>
+      <abstract locale="en">&lt;p&gt;From Bricks to Brains introduces embodied cognitive science, and illustrates its foundational ideas through the construction and observation of LEGO Mindstorms robots. Discussing the characteristics that distinguish embodied cognitive science from classical cognitive science, From Bricks to Brains places a renewed emphasis on sensing and acting, the importance of embodiment, the exploration of distributed notions of control, and the development of theories by synthesizing simple systems and exploring their behaviour. Numerous examples are used to illustrate a key theme: the importance of an agent’s environment. Even simple agents, such as LEGO robots, are capable of exhibiting complex behaviour when they can sense and affect the world around them.&lt;/p&gt;</abstract>
+      <coverage locale="en">Canada</coverage>
+      <rights locale="en">All rights of the authors</rights>
+      <licenseUrl>https://creativecommons.org/licenses/by/4.0</licenseUrl>
+      <copyrightHolder locale="en">Public Knowledge Press</copyrightHolder>
+      <copyrightHolder locale="fr_CA">Press de la connaissance du public</copyrightHolder>
+      <copyrightYear>2023</copyrightYear>
+      <keywords locale="en">
+        <keyword>
+          <name>Psychology</name>
+        </keyword>
+        <keyword>
+          <name>robots</name>
+        </keyword>
+        <keyword>
+          <name>cognition</name>
+        </keyword>
+      </keywords>
+      <keywords locale="fr_CA">
+        <keyword>
+          <name>robots</name>
+        </keyword>
+      </keywords>
+      <subjects locale="en">
+        <subject>
+          <name>Psychology</name>
+        </subject>
+      </subjects>
+      <authors xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+        <author include_in_browse="true" seq="0" id="45" contributor_type="PERSON">
+          <givenname locale="en">Michael</givenname>
+          <familyname locale="en">Dawson</familyname>
+          <affiliation>
+            <name locale="en">Athabasca University</name>
+          </affiliation>
+          <affiliation>
+            <name locale="en">University of Alberta</name>
+          </affiliation>
+          <country>CA</country>
+          <email>mdawson@mailinator.com</email>
+          <url>https://example.org/mdawson</url>
+          <orcid>https://orcid.org/0000-0002-1825-0097</orcid>
+          <biography locale="en">&lt;p&gt;Teaches in Athabasca.&lt;/p&gt;</biography>
+          <contributor_roles>
+            <contributor_role_id>4</contributor_role_id>
+          </contributor_roles>
+        </author>
+        <author include_in_browse="true" seq="1" id="46" contributor_type="PERSON">
+          <givenname locale="en">Brian</givenname>
+          <familyname locale="en">Dupuis</familyname>
+          <affiliation>
+            <name locale="en">Athabasca University</name>
+          </affiliation>
+          <country>CA</country>
+          <email>bdupuis@mailinator.com</email>
+          <contributor_roles>
+            <contributor_role_id>1</contributor_role_id>
+          </contributor_roles>
+        </author>
+        <author include_in_browse="true" seq="2" id="47" contributor_type="PERSON">
+          <givenname locale="en">Michael</givenname>
+          <familyname locale="en">Wilson</familyname>
+          <affiliation>
+            <name locale="en">University of Calgary</name>
+          </affiliation>
+          <country>CA</country>
+          <email>mwilson@mailinator.com</email>
+          <contributor_roles>
+            <contributor_role_id>1</contributor_role_id>
+          </contributor_roles>
+        </author>
+      </authors>
+      <publication_format xmlns:onix="http://ns.editeur.org/onix/3.0/reference" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="" url_path="pdf" approved="true" available="true" physical_format="false" entry_key="DA" xsi:schemaLocation="http://pkp.sfu.ca native.xsd"><id type="internal" advice="ignore">2</id><id type="public" advice="update">format-2</id><id type="doi" advice="update">10.1234/jpk.14.2</id><name locale="en">PDF</name><name locale="fr_CA">PDF en français</name><seq>0</seq><submission_file_ref id="78"/><submission_file_ref id="77"/><submission_file_ref id="76"/><submission_file_ref id="75"/><submission_file_ref id="74"/><submission_file_ref id="73"/><Product xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:onix="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIdentifier xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIDType>06</onix:ProductIDType><onix:IDValue>10.1234/jpk.14.2</onix:IDValue></onix:ProductIdentifier><onix:DescriptiveDetail xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductComposition>00</onix:ProductComposition><onix:ProductForm>DA</onix:ProductForm><onix:ProductFormDetail>E107</onix:ProductFormDetail><onix:CountryOfManufacture>CA</onix:CountryOfManufacture><onix:EpubTechnicalProtection>00</onix:EpubTechnicalProtection><onix:EpubLicense><onix:EpubLicenseName>CC Attribution 4.0</onix:EpubLicenseName><onix:EpubLicenseExpression><onix:EpubLicenseExpressionType>02</onix:EpubLicenseExpressionType><onix:EpubLicenseExpressionLink>https://creativecommons.org/licenses/by/4.0</onix:EpubLicenseExpressionLink></onix:EpubLicenseExpression></onix:EpubLicense><onix:TitleDetail><onix:TitleType>01</onix:TitleType><onix:TitleElement><onix:TitleElementLevel>01</onix:TitleElementLevel><onix:NoPrefix/><onix:TitleWithoutPrefix>From Bricks to Brains, Revised</onix:TitleWithoutPrefix><onix:Subtitle>With 40 Pictures</onix:Subtitle></onix:TitleElement></onix:TitleDetail><onix:Language><onix:LanguageRole>01</onix:LanguageRole><onix:LanguageCode>eng</onix:LanguageCode></onix:Language><onix:Extent><onix:ExtentType>03</onix:ExtentType><onix:ExtentValue>10</onix:ExtentValue><onix:ExtentUnit>03</onix:ExtentUnit></onix:Extent><onix:Extent><onix:ExtentType>04</onix:ExtentType><onix:ExtentValue>24</onix:ExtentValue><onix:ExtentUnit>03</onix:ExtentUnit></onix:Extent><onix:Extent><onix:ExtentType>22</onix:ExtentType><onix:ExtentValue>12</onix:ExtentValue><onix:ExtentUnit>19</onix:ExtentUnit></onix:Extent><onix:Subject><onix:SubjectSchemeIdentifier>20</onix:SubjectSchemeIdentifier><onix:SubjectHeadingText>robots; cognition</onix:SubjectHeadingText></onix:Subject><onix:Audience><onix:AudienceCodeType>05</onix:AudienceCodeType><onix:AudienceCodeValue>01</onix:AudienceCodeValue></onix:Audience><onix:AudienceRange><onix:AudienceRangeQualifier>11</onix:AudienceRangeQualifier><onix:AudienceRangePrecision>03</onix:AudienceRangePrecision><onix:AudienceRangeValue>15</onix:AudienceRangeValue><onix:AudienceRangePrecision>04</onix:AudienceRangePrecision><onix:AudienceRangeValue>18</onix:AudienceRangeValue></onix:AudienceRange></onix:DescriptiveDetail><onix:PublishingDetail xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:Publisher><onix:PublishingRole>01</onix:PublishingRole><onix:PublisherName>Public Knowledge Press</onix:PublisherName><onix:Website><onix:WebsiteRole>18</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge</onix:WebsiteLink></onix:Website><onix:Website><onix:WebsiteRole>29</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge/en/catalog/book/bricks</onix:WebsiteLink></onix:Website></onix:Publisher><onix:PublishingDate><onix:PublishingDateRole>01</onix:PublishingDateRole><onix:Date dateformat="00">20260210</onix:Date></onix:PublishingDate><onix:PublishingDate><onix:PublishingDateRole>11</onix:PublishingDateRole><onix:Date dateformat="05">2025</onix:Date></onix:PublishingDate><onix:SalesRights><onix:SalesRightsType>01</onix:SalesRightsType><onix:Territory><onix:CountriesIncluded>CA US</onix:CountriesIncluded><onix:RegionsExcluded>CA-QC</onix:RegionsExcluded></onix:Territory></onix:SalesRights><onix:SalesRights><onix:SalesRightsType>03</onix:SalesRightsType><onix:Territory><onix:RegionsIncluded>WORLD</onix:RegionsIncluded></onix:Territory></onix:SalesRights><onix:ROWSalesRightsType>03</onix:ROWSalesRightsType></onix:PublishingDetail><onix:RelatedMaterial xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:RelatedProduct><onix:ProductRelationCode>06</onix:ProductRelationCode><onix:ProductIdentifier><onix:ProductIDType>15</onix:ProductIDType><onix:IDValue>9780306406157</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier><onix:ProductIDType>01</onix:ProductIDType><onix:IDValue>PKP-2</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier><onix:ProductIDType>15</onix:ProductIDType><onix:IDValue>9781861972712</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier><onix:ProductIDType>01</onix:ProductIDType><onix:IDValue>PKP-3</onix:IDValue></onix:ProductIdentifier></onix:RelatedProduct></onix:RelatedMaterial><onix:ProductSupply xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:Market><onix:Territory><onix:CountriesIncluded>CA</onix:CountriesIncluded></onix:Territory></onix:Market><onix:MarketPublishingDetail><onix:PublisherRepresentative><onix:AgentRole>08</onix:AgentRole><onix:AgentName>Agents of Vancouver</onix:AgentName><onix:Website><onix:WebsiteRole>18</onix:WebsiteRole><onix:WebsiteLink>https://example.org/agent</onix:WebsiteLink></onix:Website></onix:PublisherRepresentative><onix:MarketPublishingStatus>04</onix:MarketPublishingStatus><onix:MarketDate><onix:MarketDateRole>01</onix:MarketDateRole><onix:DateFormat>00</onix:DateFormat><onix:Date>20260210</onix:Date></onix:MarketDate></onix:MarketPublishingDetail><onix:SupplyDetail><onix:Supplier><onix:SupplierRole>02</onix:SupplierRole><onix:SupplierName>Books by Bicycle</onix:SupplierName><onix:TelephoneNumber>604 555 0111</onix:TelephoneNumber><onix:EmailAddress>supplier@mailinator.com</onix:EmailAddress><onix:Website><onix:WebsiteRole>29</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge/en/catalog/book/bricks</onix:WebsiteLink></onix:Website></onix:Supplier><onix:ProductAvailability>20</onix:ProductAvailability><onix:Price><onix:PriceType>02</onix:PriceType><onix:Discount><onix:DiscountPercent>10</onix:DiscountPercent></onix:Discount><onix:PriceAmount>29.95</onix:PriceAmount><onix:CurrencyCode>CAD</onix:CurrencyCode></onix:Price></onix:SupplyDetail></onix:ProductSupply><onix:ProductSupply xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:Market><onix:Territory><onix:CountriesIncluded>DE FR</onix:CountriesIncluded></onix:Territory></onix:Market><onix:MarketPublishingDetail><onix:MarketPublishingStatus>04</onix:MarketPublishingStatus><onix:MarketDate><onix:MarketDateRole>01</onix:MarketDateRole><onix:DateFormat>00</onix:DateFormat><onix:Date>20260210</onix:Date></onix:MarketDate></onix:MarketPublishingDetail><onix:SupplyDetail><onix:Supplier><onix:SupplierRole>02</onix:SupplierRole><onix:SupplierName>Books by Bicycle</onix:SupplierName><onix:TelephoneNumber>604 555 0111</onix:TelephoneNumber><onix:EmailAddress>supplier@mailinator.com</onix:EmailAddress><onix:Website><onix:WebsiteRole>29</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge/en/catalog/book/bricks</onix:WebsiteLink></onix:Website></onix:Supplier><onix:ProductAvailability>20</onix:ProductAvailability><onix:Price><onix:PriceType>02</onix:PriceType><onix:PriceAmount>24.00</onix:PriceAmount><onix:CurrencyCode>EUR</onix:CurrencyCode></onix:Price></onix:SupplyDetail></onix:ProductSupply></Product>
+</publication_format>
+      <publication_format xmlns:onix="http://ns.editeur.org/onix/3.0/reference" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="" approved="true" available="true" physical_format="true" url_path="" entry_key="BC" xsi:schemaLocation="http://pkp.sfu.ca native.xsd"><id type="internal" advice="ignore">3</id><name locale="en">Paperback</name><seq>2</seq><Product xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:onix="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIdentifier xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIDType>01</onix:ProductIDType><onix:IDTypeName>PKID</onix:IDTypeName><onix:IDValue>3</onix:IDValue></onix:ProductIdentifier><onix:DescriptiveDetail xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductComposition>00</onix:ProductComposition><onix:ProductForm>BC</onix:ProductForm><onix:Measure><onix:MeasureType>01</onix:MeasureType><onix:Measurement>229</onix:Measurement><onix:MeasureUnitCode>mm</onix:MeasureUnitCode></onix:Measure><onix:Measure><onix:MeasureType>02</onix:MeasureType><onix:Measurement>152</onix:Measurement><onix:MeasureUnitCode>mm</onix:MeasureUnitCode></onix:Measure><onix:Measure><onix:MeasureType>03</onix:MeasureType><onix:Measurement>18</onix:Measurement><onix:MeasureUnitCode>mm</onix:MeasureUnitCode></onix:Measure><onix:Measure><onix:MeasureType>08</onix:MeasureType><onix:Measurement>450</onix:Measurement><onix:MeasureUnitCode>gr</onix:MeasureUnitCode></onix:Measure><onix:EpubLicense><onix:EpubLicenseName>CC Attribution 4.0</onix:EpubLicenseName><onix:EpubLicenseExpression><onix:EpubLicenseExpressionType>02</onix:EpubLicenseExpressionType><onix:EpubLicenseExpressionLink>https://creativecommons.org/licenses/by/4.0</onix:EpubLicenseExpressionLink></onix:EpubLicenseExpression></onix:EpubLicense><onix:TitleDetail><onix:TitleType>01</onix:TitleType><onix:TitleElement><onix:TitleElementLevel>01</onix:TitleElementLevel><onix:NoPrefix/><onix:TitleWithoutPrefix>From Bricks to Brains, Revised</onix:TitleWithoutPrefix><onix:Subtitle>With 40 Pictures</onix:Subtitle></onix:TitleElement></onix:TitleDetail><onix:Language><onix:LanguageRole>01</onix:LanguageRole><onix:LanguageCode>eng</onix:LanguageCode></onix:Language><onix:Extent><onix:ExtentType>03</onix:ExtentType><onix:ExtentValue>10</onix:ExtentValue><onix:ExtentUnit>03</onix:ExtentUnit></onix:Extent><onix:Extent><onix:ExtentType>04</onix:ExtentType><onix:ExtentValue>24</onix:ExtentValue><onix:ExtentUnit>03</onix:ExtentUnit></onix:Extent><onix:Subject><onix:SubjectSchemeIdentifier>20</onix:SubjectSchemeIdentifier><onix:SubjectHeadingText>robots; cognition</onix:SubjectHeadingText></onix:Subject><onix:Audience><onix:AudienceCodeType>05</onix:AudienceCodeType><onix:AudienceCodeValue>01</onix:AudienceCodeValue></onix:Audience><onix:AudienceRange><onix:AudienceRangeQualifier>11</onix:AudienceRangeQualifier><onix:AudienceRangePrecision>03</onix:AudienceRangePrecision><onix:AudienceRangeValue>15</onix:AudienceRangeValue><onix:AudienceRangePrecision>04</onix:AudienceRangePrecision><onix:AudienceRangeValue>18</onix:AudienceRangeValue></onix:AudienceRange></onix:DescriptiveDetail><onix:PublishingDetail xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:Publisher><onix:PublishingRole>01</onix:PublishingRole><onix:PublisherName>Public Knowledge Press</onix:PublisherName><onix:Website><onix:WebsiteRole>18</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge</onix:WebsiteLink></onix:Website><onix:Website><onix:WebsiteRole>29</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge/en/catalog/book/bricks</onix:WebsiteLink></onix:Website></onix:Publisher><onix:PublishingDate><onix:PublishingDateRole>01</onix:PublishingDateRole><onix:Date dateformat="00">20260210</onix:Date></onix:PublishingDate><onix:PublishingDate><onix:PublishingDateRole>11</onix:PublishingDateRole><onix:Date dateformat="05">2025</onix:Date></onix:PublishingDate><onix:SalesRights><onix:SalesRightsType>01</onix:SalesRightsType><onix:Territory><onix:CountriesIncluded>CA US</onix:CountriesIncluded><onix:RegionsExcluded>CA-QC</onix:RegionsExcluded></onix:Territory></onix:SalesRights><onix:SalesRights><onix:SalesRightsType>03</onix:SalesRightsType><onix:Territory><onix:RegionsIncluded>WORLD</onix:RegionsIncluded></onix:Territory></onix:SalesRights><onix:ROWSalesRightsType>03</onix:ROWSalesRightsType></onix:PublishingDetail><onix:RelatedMaterial xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:RelatedProduct><onix:ProductRelationCode>06</onix:ProductRelationCode><onix:ProductIdentifier><onix:ProductIDType>15</onix:ProductIDType><onix:IDValue>9780306406157</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier><onix:ProductIDType>01</onix:ProductIDType><onix:IDValue>PKP-2</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier><onix:ProductIDType>15</onix:ProductIDType><onix:IDValue>9781861972712</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier><onix:ProductIDType>01</onix:ProductIDType><onix:IDValue>PKP-3</onix:IDValue></onix:ProductIdentifier></onix:RelatedProduct></onix:RelatedMaterial><onix:ProductSupply xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:Market><onix:Territory><onix:CountriesIncluded>CA</onix:CountriesIncluded></onix:Territory></onix:Market><onix:MarketPublishingDetail><onix:PublisherRepresentative><onix:AgentRole>08</onix:AgentRole><onix:AgentName>Agents of Vancouver</onix:AgentName><onix:Website><onix:WebsiteRole>18</onix:WebsiteRole><onix:WebsiteLink>https://example.org/agent</onix:WebsiteLink></onix:Website></onix:PublisherRepresentative><onix:MarketPublishingStatus>04</onix:MarketPublishingStatus><onix:MarketDate><onix:MarketDateRole>01</onix:MarketDateRole><onix:DateFormat>00</onix:DateFormat><onix:Date>20260210</onix:Date></onix:MarketDate></onix:MarketPublishingDetail><onix:SupplyDetail><onix:Supplier><onix:SupplierRole>02</onix:SupplierRole><onix:SupplierName>Books by Bicycle</onix:SupplierName><onix:TelephoneNumber>604 555 0111</onix:TelephoneNumber><onix:EmailAddress>supplier@mailinator.com</onix:EmailAddress><onix:Website><onix:WebsiteRole>29</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge/en/catalog/book/bricks</onix:WebsiteLink></onix:Website></onix:Supplier><onix:ReturnsConditions><onix:ReturnsCodeType>02</onix:ReturnsCodeType><onix:ReturnsCode>Y</onix:ReturnsCode></onix:ReturnsConditions><onix:ProductAvailability>21</onix:ProductAvailability><onix:Price><onix:PriceType>02</onix:PriceType><onix:Discount><onix:DiscountPercent>10</onix:DiscountPercent></onix:Discount><onix:PriceAmount>29.95</onix:PriceAmount><onix:CurrencyCode>CAD</onix:CurrencyCode></onix:Price></onix:SupplyDetail></onix:ProductSupply><onix:ProductSupply xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:Market><onix:Territory><onix:CountriesIncluded>DE FR</onix:CountriesIncluded></onix:Territory></onix:Market><onix:MarketPublishingDetail><onix:MarketPublishingStatus>04</onix:MarketPublishingStatus><onix:MarketDate><onix:MarketDateRole>01</onix:MarketDateRole><onix:DateFormat>00</onix:DateFormat><onix:Date>20260210</onix:Date></onix:MarketDate></onix:MarketPublishingDetail><onix:SupplyDetail><onix:Supplier><onix:SupplierRole>02</onix:SupplierRole><onix:SupplierName>Books by Bicycle</onix:SupplierName><onix:TelephoneNumber>604 555 0111</onix:TelephoneNumber><onix:EmailAddress>supplier@mailinator.com</onix:EmailAddress><onix:Website><onix:WebsiteRole>29</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge/en/catalog/book/bricks</onix:WebsiteLink></onix:Website></onix:Supplier><onix:ReturnsConditions><onix:ReturnsCodeType>02</onix:ReturnsCodeType><onix:ReturnsCode>Y</onix:ReturnsCode></onix:ReturnsConditions><onix:ProductAvailability>21</onix:ProductAvailability><onix:Price><onix:PriceType>02</onix:PriceType><onix:PriceAmount>24.00</onix:PriceAmount><onix:CurrencyCode>EUR</onix:CurrencyCode></onix:Price></onix:SupplyDetail></onix:ProductSupply></Product>
+</publication_format>
+      <publication_format xmlns:onix="http://ns.editeur.org/onix/3.0/reference" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="" approved="true" available="true" physical_format="false" url_path="" entry_key="DA" xsi:schemaLocation="http://pkp.sfu.ca native.xsd"><id type="internal" advice="ignore">4</id><name locale="en">At a partner</name><seq>3</seq><remote src="https://example.org/bricks"/><Product xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:onix="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIdentifier xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIDType>01</onix:ProductIDType><onix:IDTypeName>PKID</onix:IDTypeName><onix:IDValue>4</onix:IDValue></onix:ProductIdentifier><onix:DescriptiveDetail xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductComposition>00</onix:ProductComposition><onix:ProductForm>DA</onix:ProductForm><onix:EpubLicense><onix:EpubLicenseName>CC Attribution 4.0</onix:EpubLicenseName><onix:EpubLicenseExpression><onix:EpubLicenseExpressionType>02</onix:EpubLicenseExpressionType><onix:EpubLicenseExpressionLink>https://creativecommons.org/licenses/by/4.0</onix:EpubLicenseExpressionLink></onix:EpubLicenseExpression></onix:EpubLicense><onix:TitleDetail><onix:TitleType>01</onix:TitleType><onix:TitleElement><onix:TitleElementLevel>01</onix:TitleElementLevel><onix:NoPrefix/><onix:TitleWithoutPrefix>From Bricks to Brains, Revised</onix:TitleWithoutPrefix><onix:Subtitle>With 40 Pictures</onix:Subtitle></onix:TitleElement></onix:TitleDetail><onix:Language><onix:LanguageRole>01</onix:LanguageRole><onix:LanguageCode>eng</onix:LanguageCode></onix:Language><onix:Extent><onix:ExtentType>22</onix:ExtentType><onix:ExtentValue>0.3</onix:ExtentValue><onix:ExtentUnit>19</onix:ExtentUnit></onix:Extent><onix:Subject><onix:SubjectSchemeIdentifier>20</onix:SubjectSchemeIdentifier><onix:SubjectHeadingText>robots; cognition</onix:SubjectHeadingText></onix:Subject><onix:Audience><onix:AudienceCodeType>05</onix:AudienceCodeType><onix:AudienceCodeValue>01</onix:AudienceCodeValue></onix:Audience><onix:AudienceRange><onix:AudienceRangeQualifier>11</onix:AudienceRangeQualifier><onix:AudienceRangePrecision>03</onix:AudienceRangePrecision><onix:AudienceRangeValue>15</onix:AudienceRangeValue><onix:AudienceRangePrecision>04</onix:AudienceRangePrecision><onix:AudienceRangeValue>18</onix:AudienceRangeValue></onix:AudienceRange></onix:DescriptiveDetail><onix:PublishingDetail xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:Publisher><onix:PublishingRole>01</onix:PublishingRole><onix:PublisherName>Public Knowledge Press</onix:PublisherName><onix:Website><onix:WebsiteRole>18</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge</onix:WebsiteLink></onix:Website><onix:Website><onix:WebsiteRole>29</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge/en/catalog/book/bricks</onix:WebsiteLink></onix:Website></onix:Publisher></onix:PublishingDetail><onix:RelatedMaterial xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:RelatedProduct><onix:ProductRelationCode>06</onix:ProductRelationCode><onix:ProductIdentifier><onix:ProductIDType>15</onix:ProductIDType><onix:IDValue>9780306406157</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier><onix:ProductIDType>01</onix:ProductIDType><onix:IDValue>PKP-2</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier><onix:ProductIDType>15</onix:ProductIDType><onix:IDValue>9781861972712</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier><onix:ProductIDType>01</onix:ProductIDType><onix:IDValue>PKP-3</onix:IDValue></onix:ProductIdentifier></onix:RelatedProduct></onix:RelatedMaterial></Product>
+</publication_format>
+      <citations>
+        <citation>Braitenberg, V. (1984). Vehicles. MIT Press. https://doi.org/10.1234/vehicles</citation>
+        <citation>Clark, A. (1997). Being There. MIT Press.</citation>
+      </citations>
+      <contextName locale="fr_CA">Press de la connaissance du public</contextName>
+      <contextName locale="en">Public Knowledge Press</contextName>
+      <contextAbbreviation locale="en">JPK</contextAbbreviation>
+      <contextPrimaryLocale>en</contextPrimaryLocale>
+      <series>
+        <title locale="en">Psychology</title>
+        <subtitle locale="en">Mind and Machine</subtitle>
+        <description locale="en">&lt;p&gt;Books about the mind.&lt;/p&gt;</description>
+        <printIssn>0317-8471</printIssn>
+        <onlineIssn>0378-5955</onlineIssn>
+        <path>psy</path>
+        <sequence>0</sequence>
+      </series>
+      <chapters xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+        <chapter seq="1" id="54">
+          <id type="internal" advice="ignore">54</id>
+          <id type="public" advice="update">chapter-54</id>
+          <id type="doi" advice="update">10.1234/jpk.14.c54</id>
+          <title locale="en">Chapter 1: Mind Control—Internal or External?</title>
+          <abstract locale="en">&lt;p&gt;Who controls whom?&lt;/p&gt;</abstract>
+          <subtitle locale="en">A Question</subtitle>
+          <pages>1-32</pages>
+          <chapterAuthor author_id="45" seq="0"/>
+          <submission_file_ref id="73"/>
+          <submission_file_ref id="67"/>
+          <submission_file_ref id="61"/>
+        </chapter>
+        <chapter seq="2" id="55">
+          <id type="internal" advice="ignore">55</id>
+          <title locale="en">Chapter 2: Classical Music and the Classical Mind</title>
+          <pages>33-60</pages>
+          <chapterAuthor author_id="46" seq="0"/>
+          <submission_file_ref id="74"/>
+          <submission_file_ref id="68"/>
+          <submission_file_ref id="62"/>
+        </chapter>
+        <chapter seq="3" id="56">
+          <id type="internal" advice="ignore">56</id>
+          <title locale="en">Chapter 3: Situated Cognition and Bricolage</title>
+          <pages/>
+          <chapterAuthor author_id="47" seq="0"/>
+          <submission_file_ref id="75"/>
+          <submission_file_ref id="69"/>
+          <submission_file_ref id="63"/>
+        </chapter>
+        <chapter seq="4" id="57">
+          <id type="internal" advice="ignore">57</id>
+          <title locale="en">Chapter 4: Braitenberg’s Vehicle 2</title>
+          <pages/>
+          <chapterAuthor author_id="45" seq="0"/>
+          <submission_file_ref id="76"/>
+          <submission_file_ref id="70"/>
+          <submission_file_ref id="64"/>
+        </chapter>
+        <chapter seq="6" id="77">
+          <id type="internal" advice="ignore">77</id>
+          <id type="doi" advice="update">10.1234/jpk.14.c99</id>
+          <title locale="en">A Chapter That Was Left Out</title>
+          <pages/>
+        </chapter>
+      </chapters>
+      <covers>
+        <cover locale="en">
+          <cover_image>bricks.png</cover_image>
+          <cover_image_alt_text>A robot made of bricks</cover_image_alt_text>
+          <embed encoding="base64">iVBORw0KGgoAAAANSUhEUgAAASwAAAGQCAIAAACbF8osAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAFcUlEQVR4nO3bQW7aQABA0aTqOZq7NetcpllzuNyki0iWa2wzEOgv9D1lhcfDIPnHAyTPP37+egI63+oFwP9OhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAixExF+HN4+Dm8Xz37u6V98OrhH7oQQ+37T2V9e3286PzyA0QinXeLU1ecjL6/v8w3kvLrjU44PbQ2Yz796ytZZqzOMLH515dOhj8ObXyjcyPP+P/UurtGtMFaPrj6yNclihp0xOzOPL/7koa3XCFc39J5wuv4WV/Dx0fG70/z0/Uq3ljRYxc7i91/X6iRwdbd9T3gtn/fGkU0s3J1/McIpucUNcz7meMDVn33rqeG6hraj0xU5slHcd7zxW/1ucDFs5PvDrTHnLn4aNv3sj4cvGroTbn2KuGOR2dOfb8BGbjXz++HJ7ei8tMVs5y7e1pe/7MSno3fksk9QbzcPDHqcCI9dHM8F30nCxR45QrgL/nYUYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKE2G+5Df+Va/YdpgAAAABJRU5ErkJggg==</embed>
+        </cover>
+      </covers>
+    </publication>
+    <publication xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:onix="http://ns.editeur.org/onix/3.0/reference" version_stage="VoR" version_minor="0" version_major="2" source_publication_id="14" id="18" status="3" primary_contact_id="58" url_path="bricks" seq="0" access_status="0" date_published="2026-04-15" series_position="Volume 2" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <id type="internal" advice="ignore">18</id>
+      <id type="public" advice="update">book-14</id>
+      <id type="doi" advice="update">10.1234/jpk.14</id>
+      <title locale="fr_CA">Des briques aux cerveaux</title>
+      <title locale="en">From Bricks to Brains, Revised</title>
+      <subtitle locale="en">With 40 Pictures</subtitle>
+      <abstract locale="en">&lt;p&gt;From Bricks to Brains introduces embodied cognitive science, and illustrates its foundational ideas through the construction and observation of LEGO Mindstorms robots. Discussing the characteristics that distinguish embodied cognitive science from classical cognitive science, From Bricks to Brains places a renewed emphasis on sensing and acting, the importance of embodiment, the exploration of distributed notions of control, and the development of theories by synthesizing simple systems and exploring their behaviour. Numerous examples are used to illustrate a key theme: the importance of an agent’s environment. Even simple agents, such as LEGO robots, are capable of exhibiting complex behaviour when they can sense and affect the world around them.&lt;/p&gt;</abstract>
+      <plainLanguageSummary locale="en">&lt;p&gt;Robots made of &lt;strong&gt;bricks&lt;/strong&gt; can learn.&lt;/p&gt;</plainLanguageSummary>
+      <dataAvailability locale="en">&lt;p&gt;All data are in the &lt;em&gt;last&lt;/em&gt; chapter.&lt;/p&gt;</dataAvailability>
+      <fundingStatement locale="en">&lt;p&gt;The pictures were paid by a foundation.&lt;/p&gt;</fundingStatement>
+      <coverage locale="en">Canada</coverage>
+      <rights locale="en">All rights of the authors</rights>
+      <licenseUrl>https://creativecommons.org/licenses/by/4.0</licenseUrl>
+      <copyrightHolder locale="en">Public Knowledge Press</copyrightHolder>
+      <copyrightHolder locale="fr_CA">Press de la connaissance du public</copyrightHolder>
+      <copyrightYear>2023</copyrightYear>
+      <keywords locale="en">
+        <keyword>
+          <name>robots</name>
+        </keyword>
+        <keyword>
+          <name>cognition</name>
+        </keyword>
+      </keywords>
+      <keywords locale="fr_CA">
+        <keyword>
+          <name>robots</name>
+        </keyword>
+      </keywords>
+      <authors xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+        <author include_in_browse="true" seq="0" id="58" contributor_type="PERSON">
+          <givenname locale="en">Michael</givenname>
+          <familyname locale="en">Dawson</familyname>
+          <affiliation>
+            <name locale="en">Institute of Bricks</name>
+          </affiliation>
+          <affiliation>
+            <name locale="en">Athabasca University</name>
+          </affiliation>
+          <country>CA</country>
+          <email>mdawson@mailinator.com</email>
+          <url>https://example.org/mdawson</url>
+          <orcid>https://orcid.org/0000-0002-1825-0097</orcid>
+          <biography locale="en">&lt;p&gt;Teaches in Athabasca.&lt;/p&gt;</biography>
+          <contributor_roles>
+            <contributor_role_id>4</contributor_role_id>
+          </contributor_roles>
+        </author>
+        <author include_in_browse="true" seq="1" id="59" contributor_type="PERSON">
+          <givenname locale="en">Brian</givenname>
+          <familyname locale="en">Dupuis</familyname>
+          <country>CA</country>
+          <email>bdupuis@mailinator.com</email>
+          <orcid>https://orcid.org/0000-0001-5109-3700</orcid>
+          <biography locale="en">&lt;p&gt;Writes about &lt;em&gt;music&lt;/em&gt;.&lt;/p&gt;</biography>
+          <contributor_roles>
+            <contributor_role_id>1</contributor_role_id>
+          </contributor_roles>
+        </author>
+        <author include_in_browse="true" seq="2" id="60" contributor_type="PERSON">
+          <givenname locale="en">Michael</givenname>
+          <familyname locale="en">Wilson</familyname>
+          <country>CA</country>
+          <email>mwilson@mailinator.com</email>
+          <contributor_roles>
+            <contributor_role_id>1</contributor_role_id>
+          </contributor_roles>
+        </author>
+      </authors>
+      <publication_format xmlns:onix="http://ns.editeur.org/onix/3.0/reference" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="" url_path="pdf" approved="true" available="true" physical_format="false" entry_key="DA" xsi:schemaLocation="http://pkp.sfu.ca native.xsd"><id type="internal" advice="ignore">5</id><id type="public" advice="update">format-2</id><id type="other::urn" advice="update">urn:nbn:de:0000-jpk.14.5</id><id type="doi" advice="update">10.1234/jpk.14.2</id><name locale="en">PDF</name><name locale="fr_CA">PDF en français</name><seq>0</seq><submission_file_ref id="102"/><submission_file_ref id="100"/><submission_file_ref id="99"/><submission_file_ref id="98"/><submission_file_ref id="97"/><submission_file_ref id="96"/><submission_file_ref id="95"/><Product xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:onix="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIdentifier xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIDType>15</onix:ProductIDType><onix:IDValue>9780306406157</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIDType>01</onix:ProductIDType><onix:IDValue>PKP-2</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIDType>06</onix:ProductIDType><onix:IDValue>10.1234/jpk.14.2</onix:IDValue></onix:ProductIdentifier><onix:DescriptiveDetail xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductComposition>00</onix:ProductComposition><onix:ProductForm>DA</onix:ProductForm><onix:ProductFormDetail>E107</onix:ProductFormDetail><onix:CountryOfManufacture>CA</onix:CountryOfManufacture><onix:EpubTechnicalProtection>00</onix:EpubTechnicalProtection><onix:EpubLicense><onix:EpubLicenseName>CC Attribution 4.0</onix:EpubLicenseName><onix:EpubLicenseExpression><onix:EpubLicenseExpressionType>02</onix:EpubLicenseExpressionType><onix:EpubLicenseExpressionLink>https://creativecommons.org/licenses/by/4.0</onix:EpubLicenseExpressionLink></onix:EpubLicenseExpression></onix:EpubLicense><onix:TitleDetail><onix:TitleType>01</onix:TitleType><onix:TitleElement><onix:TitleElementLevel>01</onix:TitleElementLevel><onix:NoPrefix/><onix:TitleWithoutPrefix>From Bricks to Brains, Revised</onix:TitleWithoutPrefix><onix:Subtitle>With 40 Pictures</onix:Subtitle></onix:TitleElement></onix:TitleDetail><onix:Language><onix:LanguageRole>01</onix:LanguageRole><onix:LanguageCode>eng</onix:LanguageCode></onix:Language><onix:Extent><onix:ExtentType>03</onix:ExtentType><onix:ExtentValue>10</onix:ExtentValue><onix:ExtentUnit>03</onix:ExtentUnit></onix:Extent><onix:Extent><onix:ExtentType>04</onix:ExtentType><onix:ExtentValue>24</onix:ExtentValue><onix:ExtentUnit>03</onix:ExtentUnit></onix:Extent><onix:Extent><onix:ExtentType>22</onix:ExtentType><onix:ExtentValue>12</onix:ExtentValue><onix:ExtentUnit>19</onix:ExtentUnit></onix:Extent><onix:Subject><onix:SubjectSchemeIdentifier>20</onix:SubjectSchemeIdentifier><onix:SubjectHeadingText>robots; cognition</onix:SubjectHeadingText></onix:Subject><onix:Audience><onix:AudienceCodeType>05</onix:AudienceCodeType><onix:AudienceCodeValue>01</onix:AudienceCodeValue></onix:Audience><onix:AudienceRange><onix:AudienceRangeQualifier>11</onix:AudienceRangeQualifier><onix:AudienceRangePrecision>03</onix:AudienceRangePrecision><onix:AudienceRangeValue>15</onix:AudienceRangeValue><onix:AudienceRangePrecision>04</onix:AudienceRangePrecision><onix:AudienceRangeValue>18</onix:AudienceRangeValue></onix:AudienceRange></onix:DescriptiveDetail><onix:PublishingDetail xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:Publisher><onix:PublishingRole>01</onix:PublishingRole><onix:PublisherName>Public Knowledge Press</onix:PublisherName><onix:Website><onix:WebsiteRole>18</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge</onix:WebsiteLink></onix:Website><onix:Website><onix:WebsiteRole>29</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge/en/catalog/book/bricks</onix:WebsiteLink></onix:Website></onix:Publisher><onix:PublishingDate><onix:PublishingDateRole>01</onix:PublishingDateRole><onix:Date dateformat="00">20260210</onix:Date></onix:PublishingDate><onix:PublishingDate><onix:PublishingDateRole>11</onix:PublishingDateRole><onix:Date dateformat="05">2025</onix:Date></onix:PublishingDate><onix:SalesRights><onix:SalesRightsType>01</onix:SalesRightsType><onix:Territory><onix:CountriesIncluded>CA US</onix:CountriesIncluded><onix:RegionsExcluded>CA-QC</onix:RegionsExcluded></onix:Territory></onix:SalesRights><onix:SalesRights><onix:SalesRightsType>03</onix:SalesRightsType><onix:Territory><onix:RegionsIncluded>WORLD</onix:RegionsIncluded></onix:Territory></onix:SalesRights><onix:ROWSalesRightsType>03</onix:ROWSalesRightsType></onix:PublishingDetail><onix:RelatedMaterial xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:RelatedProduct><onix:ProductRelationCode>06</onix:ProductRelationCode><onix:ProductIdentifier><onix:ProductIDType>15</onix:ProductIDType><onix:IDValue>9781861972712</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier><onix:ProductIDType>01</onix:ProductIDType><onix:IDValue>PKP-3</onix:IDValue></onix:ProductIdentifier></onix:RelatedProduct></onix:RelatedMaterial><onix:ProductSupply xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:Market><onix:Territory><onix:CountriesIncluded>CA</onix:CountriesIncluded></onix:Territory></onix:Market><onix:MarketPublishingDetail><onix:PublisherRepresentative><onix:AgentRole>08</onix:AgentRole><onix:AgentName>Agents of Vancouver</onix:AgentName><onix:Website><onix:WebsiteRole>18</onix:WebsiteRole><onix:WebsiteLink>https://example.org/agent</onix:WebsiteLink></onix:Website></onix:PublisherRepresentative><onix:MarketPublishingStatus>04</onix:MarketPublishingStatus><onix:MarketDate><onix:MarketDateRole>01</onix:MarketDateRole><onix:DateFormat>00</onix:DateFormat><onix:Date>20260210</onix:Date></onix:MarketDate></onix:MarketPublishingDetail><onix:SupplyDetail><onix:Supplier><onix:SupplierRole>02</onix:SupplierRole><onix:SupplierName>Books by Bicycle</onix:SupplierName><onix:TelephoneNumber>604 555 0111</onix:TelephoneNumber><onix:EmailAddress>supplier@mailinator.com</onix:EmailAddress><onix:Website><onix:WebsiteRole>29</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge/en/catalog/book/bricks</onix:WebsiteLink></onix:Website></onix:Supplier><onix:ProductAvailability>20</onix:ProductAvailability><onix:Price><onix:PriceType>02</onix:PriceType><onix:Discount><onix:DiscountPercent>10</onix:DiscountPercent></onix:Discount><onix:PriceAmount>29.95</onix:PriceAmount><onix:CurrencyCode>CAD</onix:CurrencyCode></onix:Price></onix:SupplyDetail></onix:ProductSupply><onix:ProductSupply xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:Market><onix:Territory><onix:CountriesIncluded>DE FR</onix:CountriesIncluded></onix:Territory></onix:Market><onix:MarketPublishingDetail><onix:MarketPublishingStatus>04</onix:MarketPublishingStatus><onix:MarketDate><onix:MarketDateRole>01</onix:MarketDateRole><onix:DateFormat>00</onix:DateFormat><onix:Date>20260210</onix:Date></onix:MarketDate></onix:MarketPublishingDetail><onix:SupplyDetail><onix:Supplier><onix:SupplierRole>02</onix:SupplierRole><onix:SupplierName>Books by Bicycle</onix:SupplierName><onix:TelephoneNumber>604 555 0111</onix:TelephoneNumber><onix:EmailAddress>supplier@mailinator.com</onix:EmailAddress><onix:Website><onix:WebsiteRole>29</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge/en/catalog/book/bricks</onix:WebsiteLink></onix:Website></onix:Supplier><onix:ProductAvailability>20</onix:ProductAvailability><onix:Price><onix:PriceType>02</onix:PriceType><onix:PriceAmount>24.00</onix:PriceAmount><onix:CurrencyCode>EUR</onix:CurrencyCode></onix:Price></onix:SupplyDetail></onix:ProductSupply></Product>
+</publication_format>
+      <publication_format xmlns:onix="http://ns.editeur.org/onix/3.0/reference" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="" approved="true" available="true" physical_format="true" url_path="" entry_key="BC" xsi:schemaLocation="http://pkp.sfu.ca native.xsd"><id type="internal" advice="ignore">6</id><name locale="en">Paperback</name><seq>2</seq><Product xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:onix="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIdentifier xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIDType>15</onix:ProductIDType><onix:IDValue>9781861972712</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIDType>01</onix:ProductIDType><onix:IDValue>PKP-3</onix:IDValue></onix:ProductIdentifier><onix:DescriptiveDetail xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductComposition>00</onix:ProductComposition><onix:ProductForm>BC</onix:ProductForm><onix:Measure><onix:MeasureType>01</onix:MeasureType><onix:Measurement>229</onix:Measurement><onix:MeasureUnitCode>mm</onix:MeasureUnitCode></onix:Measure><onix:Measure><onix:MeasureType>02</onix:MeasureType><onix:Measurement>152</onix:Measurement><onix:MeasureUnitCode>mm</onix:MeasureUnitCode></onix:Measure><onix:Measure><onix:MeasureType>03</onix:MeasureType><onix:Measurement>18</onix:Measurement><onix:MeasureUnitCode>mm</onix:MeasureUnitCode></onix:Measure><onix:Measure><onix:MeasureType>08</onix:MeasureType><onix:Measurement>450</onix:Measurement><onix:MeasureUnitCode>gr</onix:MeasureUnitCode></onix:Measure><onix:EpubLicense><onix:EpubLicenseName>CC Attribution 4.0</onix:EpubLicenseName><onix:EpubLicenseExpression><onix:EpubLicenseExpressionType>02</onix:EpubLicenseExpressionType><onix:EpubLicenseExpressionLink>https://creativecommons.org/licenses/by/4.0</onix:EpubLicenseExpressionLink></onix:EpubLicenseExpression></onix:EpubLicense><onix:TitleDetail><onix:TitleType>01</onix:TitleType><onix:TitleElement><onix:TitleElementLevel>01</onix:TitleElementLevel><onix:NoPrefix/><onix:TitleWithoutPrefix>From Bricks to Brains, Revised</onix:TitleWithoutPrefix><onix:Subtitle>With 40 Pictures</onix:Subtitle></onix:TitleElement></onix:TitleDetail><onix:Language><onix:LanguageRole>01</onix:LanguageRole><onix:LanguageCode>eng</onix:LanguageCode></onix:Language><onix:Extent><onix:ExtentType>03</onix:ExtentType><onix:ExtentValue>10</onix:ExtentValue><onix:ExtentUnit>03</onix:ExtentUnit></onix:Extent><onix:Extent><onix:ExtentType>04</onix:ExtentType><onix:ExtentValue>24</onix:ExtentValue><onix:ExtentUnit>03</onix:ExtentUnit></onix:Extent><onix:Subject><onix:SubjectSchemeIdentifier>20</onix:SubjectSchemeIdentifier><onix:SubjectHeadingText>robots; cognition</onix:SubjectHeadingText></onix:Subject><onix:Audience><onix:AudienceCodeType>05</onix:AudienceCodeType><onix:AudienceCodeValue>01</onix:AudienceCodeValue></onix:Audience><onix:AudienceRange><onix:AudienceRangeQualifier>11</onix:AudienceRangeQualifier><onix:AudienceRangePrecision>03</onix:AudienceRangePrecision><onix:AudienceRangeValue>15</onix:AudienceRangeValue><onix:AudienceRangePrecision>04</onix:AudienceRangePrecision><onix:AudienceRangeValue>18</onix:AudienceRangeValue></onix:AudienceRange></onix:DescriptiveDetail><onix:PublishingDetail xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:Publisher><onix:PublishingRole>01</onix:PublishingRole><onix:PublisherName>Public Knowledge Press</onix:PublisherName><onix:Website><onix:WebsiteRole>18</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge</onix:WebsiteLink></onix:Website><onix:Website><onix:WebsiteRole>29</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge/en/catalog/book/bricks</onix:WebsiteLink></onix:Website></onix:Publisher><onix:PublishingDate><onix:PublishingDateRole>01</onix:PublishingDateRole><onix:Date dateformat="00">20260210</onix:Date></onix:PublishingDate><onix:PublishingDate><onix:PublishingDateRole>11</onix:PublishingDateRole><onix:Date dateformat="05">2025</onix:Date></onix:PublishingDate><onix:SalesRights><onix:SalesRightsType>01</onix:SalesRightsType><onix:Territory><onix:CountriesIncluded>CA US</onix:CountriesIncluded><onix:RegionsExcluded>CA-QC</onix:RegionsExcluded></onix:Territory></onix:SalesRights><onix:SalesRights><onix:SalesRightsType>03</onix:SalesRightsType><onix:Territory><onix:RegionsIncluded>WORLD</onix:RegionsIncluded></onix:Territory></onix:SalesRights><onix:ROWSalesRightsType>03</onix:ROWSalesRightsType></onix:PublishingDetail><onix:RelatedMaterial xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:RelatedProduct><onix:ProductRelationCode>06</onix:ProductRelationCode><onix:ProductIdentifier><onix:ProductIDType>15</onix:ProductIDType><onix:IDValue>9780306406157</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier><onix:ProductIDType>01</onix:ProductIDType><onix:IDValue>PKP-2</onix:IDValue></onix:ProductIdentifier></onix:RelatedProduct></onix:RelatedMaterial><onix:ProductSupply xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:Market><onix:Territory><onix:CountriesIncluded>CA</onix:CountriesIncluded></onix:Territory></onix:Market><onix:MarketPublishingDetail><onix:PublisherRepresentative><onix:AgentRole>08</onix:AgentRole><onix:AgentName>Agents of Vancouver</onix:AgentName><onix:Website><onix:WebsiteRole>18</onix:WebsiteRole><onix:WebsiteLink>https://example.org/agent</onix:WebsiteLink></onix:Website></onix:PublisherRepresentative><onix:MarketPublishingStatus>04</onix:MarketPublishingStatus><onix:MarketDate><onix:MarketDateRole>01</onix:MarketDateRole><onix:DateFormat>00</onix:DateFormat><onix:Date>20260210</onix:Date></onix:MarketDate></onix:MarketPublishingDetail><onix:SupplyDetail><onix:Supplier><onix:SupplierRole>02</onix:SupplierRole><onix:SupplierName>Books by Bicycle</onix:SupplierName><onix:TelephoneNumber>604 555 0111</onix:TelephoneNumber><onix:EmailAddress>supplier@mailinator.com</onix:EmailAddress><onix:Website><onix:WebsiteRole>29</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge/en/catalog/book/bricks</onix:WebsiteLink></onix:Website></onix:Supplier><onix:ReturnsConditions><onix:ReturnsCodeType>02</onix:ReturnsCodeType><onix:ReturnsCode>Y</onix:ReturnsCode></onix:ReturnsConditions><onix:ProductAvailability>21</onix:ProductAvailability><onix:Price><onix:PriceType>02</onix:PriceType><onix:Discount><onix:DiscountPercent>10</onix:DiscountPercent></onix:Discount><onix:PriceAmount>29.95</onix:PriceAmount><onix:CurrencyCode>CAD</onix:CurrencyCode></onix:Price></onix:SupplyDetail></onix:ProductSupply><onix:ProductSupply xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:Market><onix:Territory><onix:CountriesIncluded>DE FR</onix:CountriesIncluded></onix:Territory></onix:Market><onix:MarketPublishingDetail><onix:MarketPublishingStatus>04</onix:MarketPublishingStatus><onix:MarketDate><onix:MarketDateRole>01</onix:MarketDateRole><onix:DateFormat>00</onix:DateFormat><onix:Date>20260210</onix:Date></onix:MarketDate></onix:MarketPublishingDetail><onix:SupplyDetail><onix:Supplier><onix:SupplierRole>02</onix:SupplierRole><onix:SupplierName>Books by Bicycle</onix:SupplierName><onix:TelephoneNumber>604 555 0111</onix:TelephoneNumber><onix:EmailAddress>supplier@mailinator.com</onix:EmailAddress><onix:Website><onix:WebsiteRole>29</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge/en/catalog/book/bricks</onix:WebsiteLink></onix:Website></onix:Supplier><onix:ReturnsConditions><onix:ReturnsCodeType>02</onix:ReturnsCodeType><onix:ReturnsCode>Y</onix:ReturnsCode></onix:ReturnsConditions><onix:ProductAvailability>21</onix:ProductAvailability><onix:Price><onix:PriceType>02</onix:PriceType><onix:PriceAmount>24.00</onix:PriceAmount><onix:CurrencyCode>EUR</onix:CurrencyCode></onix:Price></onix:SupplyDetail></onix:ProductSupply></Product>
+</publication_format>
+      <publication_format xmlns:onix="http://ns.editeur.org/onix/3.0/reference" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="" approved="true" available="true" physical_format="false" url_path="" entry_key="DA" xsi:schemaLocation="http://pkp.sfu.ca native.xsd"><id type="internal" advice="ignore">7</id><name locale="en">At a partner</name><seq>3</seq><remote src="https://example.org/bricks"/><Product xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:onix="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIdentifier xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIDType>01</onix:ProductIDType><onix:IDTypeName>PKID</onix:IDTypeName><onix:IDValue>7</onix:IDValue></onix:ProductIdentifier><onix:DescriptiveDetail xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductComposition>00</onix:ProductComposition><onix:ProductForm>DA</onix:ProductForm><onix:EpubLicense><onix:EpubLicenseName>CC Attribution 4.0</onix:EpubLicenseName><onix:EpubLicenseExpression><onix:EpubLicenseExpressionType>02</onix:EpubLicenseExpressionType><onix:EpubLicenseExpressionLink>https://creativecommons.org/licenses/by/4.0</onix:EpubLicenseExpressionLink></onix:EpubLicenseExpression></onix:EpubLicense><onix:TitleDetail><onix:TitleType>01</onix:TitleType><onix:TitleElement><onix:TitleElementLevel>01</onix:TitleElementLevel><onix:NoPrefix/><onix:TitleWithoutPrefix>From Bricks to Brains, Revised</onix:TitleWithoutPrefix><onix:Subtitle>With 40 Pictures</onix:Subtitle></onix:TitleElement></onix:TitleDetail><onix:Language><onix:LanguageRole>01</onix:LanguageRole><onix:LanguageCode>eng</onix:LanguageCode></onix:Language><onix:Extent><onix:ExtentType>22</onix:ExtentType><onix:ExtentValue>0.3</onix:ExtentValue><onix:ExtentUnit>19</onix:ExtentUnit></onix:Extent><onix:Subject><onix:SubjectSchemeIdentifier>20</onix:SubjectSchemeIdentifier><onix:SubjectHeadingText>robots; cognition</onix:SubjectHeadingText></onix:Subject><onix:Audience><onix:AudienceCodeType>05</onix:AudienceCodeType><onix:AudienceCodeValue>01</onix:AudienceCodeValue></onix:Audience><onix:AudienceRange><onix:AudienceRangeQualifier>11</onix:AudienceRangeQualifier><onix:AudienceRangePrecision>03</onix:AudienceRangePrecision><onix:AudienceRangeValue>15</onix:AudienceRangeValue><onix:AudienceRangePrecision>04</onix:AudienceRangePrecision><onix:AudienceRangeValue>18</onix:AudienceRangeValue></onix:AudienceRange></onix:DescriptiveDetail><onix:PublishingDetail xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:Publisher><onix:PublishingRole>01</onix:PublishingRole><onix:PublisherName>Public Knowledge Press</onix:PublisherName><onix:Website><onix:WebsiteRole>18</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge</onix:WebsiteLink></onix:Website><onix:Website><onix:WebsiteRole>29</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge/en/catalog/book/bricks</onix:WebsiteLink></onix:Website></onix:Publisher></onix:PublishingDetail><onix:RelatedMaterial xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:RelatedProduct><onix:ProductRelationCode>06</onix:ProductRelationCode><onix:ProductIdentifier><onix:ProductIDType>15</onix:ProductIDType><onix:IDValue>9780306406157</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier><onix:ProductIDType>01</onix:ProductIDType><onix:IDValue>PKP-2</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier><onix:ProductIDType>15</onix:ProductIDType><onix:IDValue>9781861972712</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier><onix:ProductIDType>01</onix:ProductIDType><onix:IDValue>PKP-3</onix:IDValue></onix:ProductIdentifier></onix:RelatedProduct></onix:RelatedMaterial></Product>
+</publication_format>
+      <citations>
+        <citation>Clark, A. (1997). Being There. MIT Press.</citation>
+      </citations>
+      <contextName locale="en">Public Knowledge Press</contextName>
+      <contextName locale="fr_CA">Press de la connaissance du public</contextName>
+      <contextAbbreviation locale="en">JPK</contextAbbreviation>
+      <contextPrimaryLocale>en</contextPrimaryLocale>
+      <series>
+        <title locale="en">Psychology</title>
+        <subtitle locale="en">Mind and Machine</subtitle>
+        <description locale="en">&lt;p&gt;Books about the mind.&lt;/p&gt;</description>
+        <printIssn>0317-8471</printIssn>
+        <onlineIssn>0378-5955</onlineIssn>
+        <path>psy</path>
+        <sequence>0</sequence>
+      </series>
+      <chapters xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+        <chapter seq="1" id="72">
+          <id type="internal" advice="ignore">72</id>
+          <id type="public" advice="update">chapter-54</id>
+          <id type="doi" advice="update">10.1234/jpk.14.c54</id>
+          <title locale="en">Chapter 1: Mind Control—Internal or External?</title>
+          <abstract locale="en">&lt;p&gt;Who controls whom?&lt;/p&gt;</abstract>
+          <subtitle locale="en">A Question</subtitle>
+          <pages>1-32</pages>
+          <chapterAuthor author_id="58" seq="0"/>
+          <submission_file_ref id="102"/>
+          <submission_file_ref id="95"/>
+        </chapter>
+        <chapter seq="2" id="73">
+          <id type="internal" advice="ignore">73</id>
+          <title locale="en">Chapter 2: Classical Music and the Classical Mind</title>
+          <pages>33-60</pages>
+          <chapterAuthor author_id="59" seq="0"/>
+          <submission_file_ref id="96"/>
+        </chapter>
+        <chapter seq="3" id="74">
+          <id type="internal" advice="ignore">74</id>
+          <title locale="en">Chapter 3: Situated Cognition and Bricolage</title>
+          <pages/>
+          <chapterAuthor author_id="60" seq="0"/>
+          <submission_file_ref id="97"/>
+        </chapter>
+        <chapter seq="4" id="75">
+          <id type="internal" advice="ignore">75</id>
+          <title locale="en">Chapter 4: Braitenberg’s Vehicle 2</title>
+          <pages/>
+          <chapterAuthor author_id="58" seq="0"/>
+          <submission_file_ref id="98"/>
+        </chapter>
+        <chapter seq="5" id="76">
+          <id type="internal" advice="ignore">76</id>
+          <title locale="en">A Chapter with Nothing but a Title</title>
+          <pages/>
+        </chapter>
+      </chapters>
+      <covers>
+        <cover locale="en">
+          <cover_image>bricks.png</cover_image>
+          <cover_image_alt_text>A robot made of bricks</cover_image_alt_text>
+          <embed encoding="base64">iVBORw0KGgoAAAANSUhEUgAAASwAAAGQCAIAAACbF8osAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAFcUlEQVR4nO3bQW7aQABA0aTqOZq7NetcpllzuNyki0iWa2wzEOgv9D1lhcfDIPnHAyTPP37+egI63+oFwP9OhBATIcRECDERQkyEEBMhxEQIMRFCTIQQEyHERAixExF+HN4+Dm8Xz37u6V98OrhH7oQQ+37T2V9e3286PzyA0QinXeLU1ecjL6/v8w3kvLrjU44PbQ2Yz796ytZZqzOMLH515dOhj8ObXyjcyPP+P/UurtGtMFaPrj6yNclihp0xOzOPL/7koa3XCFc39J5wuv4WV/Dx0fG70/z0/Uq3ljRYxc7i91/X6iRwdbd9T3gtn/fGkU0s3J1/McIpucUNcz7meMDVn33rqeG6hraj0xU5slHcd7zxW/1ucDFs5PvDrTHnLn4aNv3sj4cvGroTbn2KuGOR2dOfb8BGbjXz++HJ7ei8tMVs5y7e1pe/7MSno3fksk9QbzcPDHqcCI9dHM8F30nCxR45QrgL/nYUYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKEmAghJkKIiRBiIoSYCCEmQoiJEGIihJgIISZCiIkQYiKE2G+5Df+Va/YdpgAAAABJRU5ErkJggg==</embed>
+        </cover>
+      </covers>
+    </publication>
+  </monograph>
+  <monograph xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:onix="http://ns.editeur.org/onix/3.0/reference" locale="en" date_submitted="2026-01-02" status="3" submission_progress="" current_publication_id="23" stage="production" work_type="1">
+    <id type="internal" advice="ignore">22</id>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="111" created_at="2026-01-02" file_id="61" stage="proof" updated_at="2026-01-02" viewable="true" genre="Book Manuscript" sales_type="notAvailable" uploader="dbarnes" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">kept.pdf</name>
+      <file id="61" filesize="20" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQga2VwdAolJUVPRgo=</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="110" created_at="2026-01-02" file_id="60" stage="proof" updated_at="2026-01-02" viewable="true" direct_sales_price="9.90" genre="Book Manuscript" sales_type="directSales" uploader="dbarnes" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">sold.pdf</name>
+      <file id="60" filesize="20" extension="pdf">
+        <embed encoding="base64">JVBERi0xLjQgc29sZAolJUVPRgo=</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="109" created_at="2026-01-02" file_id="59" stage="production_ready" updated_at="2026-01-02" viewable="true" genre="Book Manuscript" uploader="dbarnes" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">ready.txt</name>
+      <file id="59" filesize="5" extension="txt">
+        <embed encoding="base64">UmVhZHk=</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="108" created_at="2026-01-02" file_id="58" stage="copyedit" updated_at="2026-01-02" viewable="true" genre="Book Manuscript" uploader="dbarnes" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">copyedited.txt</name>
+      <file id="58" filesize="10" extension="txt">
+        <embed encoding="base64">Q29weWVkaXRlZA==</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="107" created_at="2026-01-02" file_id="57" stage="final" updated_at="2026-01-02" viewable="true" genre="Book Manuscript" source_submission_file_id="106" uploader="dbarnes" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">final.txt</name>
+      <file id="57" filesize="5" extension="txt">
+        <embed encoding="base64">RmluYWw=</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="106" created_at="2026-01-02" file_id="56" stage="submission" updated_at="2026-01-02" viewable="false" genre="Book Manuscript" uploader="dbarnes" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <name locale="en">draft.txt</name>
+      <file id="56" filesize="5" extension="txt">
+        <embed encoding="base64">RHJhZnQ=</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="105" created_at="2026-01-02" date_created="2025-12-24" file_id="55" stage="dependent" updated_at="2026-01-02" viewable="true" caption="Moss &amp; &quot;water&quot;" copyright_owner="Moss &amp; Sons" credit="Ada &lt;Fern&gt;" genre="Image" language="en" terms="Ask first" uploader="dbarnes" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <creator locale="en">Ada</creator>
+      <creator locale="fr_CA">Ada, en français</creator>
+      <description locale="en">&lt;p&gt;A drawing.&lt;/p&gt;</description>
+      <description locale="fr_CA">&lt;p&gt;A drawing.&lt;/p&gt;, en français</description>
+      <name locale="en">moss.png</name>
+      <name locale="fr_CA">moss.png, en français</name>
+      <publisher locale="en">Garden</publisher>
+      <publisher locale="fr_CA">Garden, en français</publisher>
+      <source locale="en">A box</source>
+      <source locale="fr_CA">A box, en français</source>
+      <sponsor locale="en">Nobody</sponsor>
+      <sponsor locale="fr_CA">Nobody, en français</sponsor>
+      <subject locale="en">Moss</subject>
+      <subject locale="fr_CA">Moss, en français</subject>
+      <submission_file_ref id="104"/>
+      <file id="55" filesize="70" extension="png">
+        <embed encoding="base64">iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==</embed>
+      </file>
+    </submission_file>
+    <submission_file xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="104" created_at="2026-01-02" file_id="54" stage="proof" updated_at="2026-01-02" viewable="true" direct_sales_price="0" genre="Book Manuscript" sales_type="openAccess" uploader="dbarnes" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <id type="doi" advice="update">10.1234/everything.f1</id>
+      <name locale="en">everything.html</name>
+      <file id="54" filesize="90" extension="html">
+        <embed encoding="base64">PCFET0NUWVBFIGh0bWw+PGh0bWw+PGhlYWQ+PHRpdGxlPjM8L3RpdGxlPjwvaGVhZD48Ym9keT48aW1nIHNyYz0ibW9zcy5wbmciPjwvYm9keT48L2h0bWw+</embed>
+      </file>
+      <file id="53" filesize="90" extension="html">
+        <embed encoding="base64">PCFET0NUWVBFIGh0bWw+PGh0bWw+PGhlYWQ+PHRpdGxlPjI8L3RpdGxlPjwvaGVhZD48Ym9keT48aW1nIHNyYz0ibW9zcy5wbmciPjwvYm9keT48L2h0bWw+</embed>
+      </file>
+      <file id="52" filesize="75" extension="html">
+        <embed encoding="base64">PCFET0NUWVBFIGh0bWw+PGh0bWw+PGhlYWQ+PHRpdGxlPjE8L3RpdGxlPjwvaGVhZD48Ym9keT5GaXJzdDwvYm9keT48L2h0bWw+</embed>
+      </file>
+    </submission_file>
+    <publication xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:onix="http://ns.editeur.org/onix/3.0/reference" version_stage="VoR" version_minor="0" version_major="1" id="23" status="3" primary_contact_id="88" url_path="everything" seq="0" access_status="0" date_published="2026-02-20" series_position="Volume 3 &amp; a half" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+      <id type="internal" advice="ignore">23</id>
+      <id type="public" advice="update">pub-everything</id>
+      <id type="doi" advice="update">10.1234/everything</id>
+      <title locale="en">The &lt;i&gt;Sphagnum&lt;/i&gt; &amp;amp; Water: 1 &amp;lt; 2</title>
+      <title locale="fr_CA">&lt;i&gt;Sphagnum&lt;/i&gt; &amp;amp; Water: 1 &amp;lt; 2, en français</title>
+      <prefix locale="en">The</prefix>
+      <subtitle locale="en">A &lt;sup&gt;small&lt;/sup&gt; Study</subtitle>
+      <subtitle locale="fr_CA">A &lt;sup&gt;small&lt;/sup&gt; Study, en français</subtitle>
+      <abstract locale="en">&lt;p&gt;Moss &amp;amp; &lt;strong&gt;wet&lt;/strong&gt;.&lt;/p&gt;</abstract>
+      <abstract locale="fr_CA">&lt;p&gt;Moss &amp;amp; &lt;strong&gt;wet&lt;/strong&gt;.&lt;/p&gt;, en français</abstract>
+      <plainLanguageSummary locale="en">&lt;p&gt;Moss is wet.&lt;/p&gt;</plainLanguageSummary>
+      <plainLanguageSummary locale="fr_CA">&lt;p&gt;Moss is wet.&lt;/p&gt;, en français</plainLanguageSummary>
+      <dataAvailability locale="en">&lt;p&gt;On request.&lt;/p&gt;</dataAvailability>
+      <dataAvailability locale="fr_CA">&lt;p&gt;On request.&lt;/p&gt;, en français</dataAvailability>
+      <fundingStatement locale="en">&lt;p&gt;Paid by &amp;amp; for all.&lt;/p&gt;</fundingStatement>
+      <coverage locale="en">Bogs, 1900–2000</coverage>
+      <coverage locale="fr_CA">Bogs, 1900–2000, en français</coverage>
+      <type locale="en">Survey</type>
+      <type locale="fr_CA">Survey, en français</type>
+      <source locale="en">Field notes</source>
+      <source locale="fr_CA">Field notes, en français</source>
+      <rights locale="en">Ask first</rights>
+      <rights locale="fr_CA">Ask first, en français</rights>
+      <licenseUrl>https://creativecommons.org/licenses/by/4.0/?a=1&amp;b=2</licenseUrl>
+      <copyrightHolder locale="en">Moss &amp; Sons</copyrightHolder>
+      <copyrightHolder locale="fr_CA">Moss &amp; Sons, en français</copyrightHolder>
+      <copyrightYear>2026</copyrightYear>
+      <keywords locale="en">
+        <keyword>
+          <name>submissionKeyword &amp; one</name>
+        </keyword>
+        <keyword>
+          <name>submissionKeyword two</name>
+        </keyword>
+      </keywords>
+      <keywords locale="fr_CA">
+        <keyword>
+          <name>submissionKeyword un</name>
+          <identifier>https://example.org/submissionKeyword?a=1&amp;b=2</identifier>
+          <source>Our words</source>
+        </keyword>
+      </keywords>
+      <agencies locale="en">
+        <agency>
+          <name>submissionAgency &amp; one</name>
+        </agency>
+        <agency>
+          <name>submissionAgency two</name>
+        </agency>
+      </agencies>
+      <agencies locale="fr_CA">
+        <agency>
+          <name>submissionAgency un</name>
+          <identifier>https://example.org/submissionAgency?a=1&amp;b=2</identifier>
+          <source>Our words</source>
+        </agency>
+      </agencies>
+      <disciplines locale="en">
+        <discipline>
+          <name>submissionDiscipline &amp; one</name>
+        </discipline>
+        <discipline>
+          <name>submissionDiscipline two</name>
+        </discipline>
+      </disciplines>
+      <disciplines locale="fr_CA">
+        <discipline>
+          <name>submissionDiscipline un</name>
+          <identifier>https://example.org/submissionDiscipline?a=1&amp;b=2</identifier>
+          <source>Our words</source>
+        </discipline>
+      </disciplines>
+      <subjects locale="en">
+        <subject>
+          <name>submissionSubject &amp; one</name>
+        </subject>
+        <subject>
+          <name>submissionSubject two</name>
+        </subject>
+      </subjects>
+      <subjects locale="fr_CA">
+        <subject>
+          <name>submissionSubject un</name>
+          <identifier>https://example.org/submissionSubject?a=1&amp;b=2</identifier>
+          <source>Our words</source>
+        </subject>
+      </subjects>
+      <authors xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+        <author include_in_browse="true" seq="0" id="88" contributor_type="PERSON">
+          <givenname locale="en">Ada</givenname>
+          <givenname locale="fr_CA">Ada, en français</givenname>
+          <familyname locale="en">Fern</familyname>
+          <familyname locale="fr_CA">Fern, en français</familyname>
+          <affiliation>
+            <name locale="en">Garden &amp; Bog</name>
+            <name locale="fr_CA">Garden &amp; Bog, en français</name>
+          </affiliation>
+          <country>CA</country>
+          <email>author0@mailinator.com</email>
+          <url>https://example.org/ada?a=1&amp;b=2</url>
+          <orcid>https://orcid.org/0000-0002-1825-0097</orcid>
+          <biography locale="en">&lt;p&gt;Collects &amp;amp; draws moss.&lt;/p&gt;</biography>
+          <biography locale="fr_CA">&lt;p&gt;Collects &amp;amp; draws moss.&lt;/p&gt;, en français</biography>
+          <contributor_roles>
+            <contributor_role_id>1</contributor_role_id>
+          </contributor_roles>
+        </author>
+        <author include_in_browse="true" seq="1" id="89" contributor_type="PERSON">
+          <givenname locale="en">Plato</givenname>
+          <country>GR</country>
+          <email>author1@mailinator.com</email>
+          <contributor_roles>
+            <contributor_role_id>1</contributor_role_id>
+          </contributor_roles>
+        </author>
+        <author seq="4" id="90" contributor_type="PERSON">
+          <givenname locale="en">Li</givenname>
+          <familyname locale="en">Wu</familyname>
+          <rorAffiliation>
+            <ror>https://ror.org/03rmrcq20</ror>
+            <name locale="en">University of British Columbia</name>
+            <name locale="fr_CA">University of British Columbia</name>
+            <name locale="ar">University of British Columbia</name>
+          </rorAffiliation>
+          <country>CN</country>
+          <email>translator@mailinator.com</email>
+          <contributor_roles>
+            <contributor_role_id>1</contributor_role_id>
+            <contributor_role_id>2</contributor_role_id>
+            <contributor_role_id>3</contributor_role_id>
+            <contributor_role_id>4</contributor_role_id>
+          </contributor_roles>
+        </author>
+      </authors>
+      <publication_format xmlns:onix="http://ns.editeur.org/onix/3.0/reference" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="" url_path="html" approved="true" available="true" physical_format="false" entry_key="DA" xsi:schemaLocation="http://pkp.sfu.ca native.xsd"><id type="internal" advice="ignore">11</id><id type="public" advice="update">galley-everything</id><id type="doi" advice="update">10.1234/everything.g1</id><name locale="en">HTML &amp; more</name><name locale="fr_CA">HTML &amp; more, en français</name><seq>0</seq><submission_file_ref id="111"/><submission_file_ref id="110"/><submission_file_ref id="104"/><Product xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:onix="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIdentifier xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIDType>06</onix:ProductIDType><onix:IDValue>10.1234/everything.g1</onix:IDValue></onix:ProductIdentifier><onix:DescriptiveDetail xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductComposition>00</onix:ProductComposition><onix:ProductForm>DA</onix:ProductForm><onix:TitleDetail><onix:TitleType>01</onix:TitleType><onix:TitleElement><onix:TitleElementLevel>01</onix:TitleElementLevel><onix:TitlePrefix>The</onix:TitlePrefix><onix:TitleWithoutPrefix>&lt;i&gt;Sphagnum&lt;/i&gt; &amp;amp; Water: 1 &amp;lt; 2</onix:TitleWithoutPrefix><onix:Subtitle>A &lt;sup&gt;small&lt;/sup&gt; Study</onix:Subtitle></onix:TitleElement></onix:TitleDetail><onix:Language><onix:LanguageRole>01</onix:LanguageRole><onix:LanguageCode>eng</onix:LanguageCode></onix:Language><onix:Extent><onix:ExtentType>22</onix:ExtentType><onix:ExtentValue>0.3</onix:ExtentValue><onix:ExtentUnit>19</onix:ExtentUnit></onix:Extent><onix:Subject><onix:SubjectSchemeIdentifier>20</onix:SubjectSchemeIdentifier><onix:SubjectHeadingText>submissionKeyword &amp; one; submissionKeyword two</onix:SubjectHeadingText></onix:Subject><onix:Audience><onix:AudienceCodeType>05</onix:AudienceCodeType><onix:AudienceCodeValue>01</onix:AudienceCodeValue></onix:Audience><onix:AudienceRange><onix:AudienceRangeQualifier>11</onix:AudienceRangeQualifier><onix:AudienceRangePrecision>01</onix:AudienceRangePrecision><onix:AudienceRangeValue>12</onix:AudienceRangeValue></onix:AudienceRange></onix:DescriptiveDetail><onix:PublishingDetail xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:Publisher><onix:PublishingRole>01</onix:PublishingRole><onix:PublisherName>Moss &amp; Sons</onix:PublisherName><onix:Website><onix:WebsiteRole>18</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge</onix:WebsiteLink></onix:Website><onix:Website><onix:WebsiteRole>29</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge/en/catalog/book/everything</onix:WebsiteLink></onix:Website></onix:Publisher><onix:CityOfPublication>Burnaby &amp; Vancouver</onix:CityOfPublication></onix:PublishingDetail><onix:RelatedMaterial xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:RelatedProduct><onix:ProductRelationCode>06</onix:ProductRelationCode><onix:ProductIdentifier><onix:ProductIDType>15</onix:ProductIDType><onix:IDValue>9780306406157</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier><onix:ProductIDType>03</onix:ProductIDType><onix:IDValue>9780306406157</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier><onix:ProductIDType>15</onix:ProductIDType><onix:IDValue>9781861972712</onix:IDValue></onix:ProductIdentifier></onix:RelatedProduct></onix:RelatedMaterial></Product>
+</publication_format>
+      <publication_format xmlns:onix="http://ns.editeur.org/onix/3.0/reference" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="" approved="true" available="false" physical_format="true" url_path="" entry_key="BC" xsi:schemaLocation="http://pkp.sfu.ca native.xsd"><id type="internal" advice="ignore">12</id><name locale="en">Paperback &lt;small&gt;</name><seq>1</seq><Product xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:onix="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIdentifier xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIDType>15</onix:ProductIDType><onix:IDValue>9780306406157</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIDType>03</onix:ProductIDType><onix:IDValue>9780306406157</onix:IDValue></onix:ProductIdentifier><onix:DescriptiveDetail xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductComposition>00</onix:ProductComposition><onix:ProductForm>BC</onix:ProductForm><onix:ProductFormDetail>B206</onix:ProductFormDetail><onix:Measure><onix:MeasureType>01</onix:MeasureType><onix:Measurement>229.5</onix:Measurement><onix:MeasureUnitCode>mm</onix:MeasureUnitCode></onix:Measure><onix:Measure><onix:MeasureType>02</onix:MeasureType><onix:Measurement>152</onix:Measurement><onix:MeasureUnitCode>mm</onix:MeasureUnitCode></onix:Measure><onix:Measure><onix:MeasureType>03</onix:MeasureType><onix:Measurement>18</onix:Measurement><onix:MeasureUnitCode>mm</onix:MeasureUnitCode></onix:Measure><onix:Measure><onix:MeasureType>08</onix:MeasureType><onix:Measurement>450</onix:Measurement><onix:MeasureUnitCode>gr</onix:MeasureUnitCode></onix:Measure><onix:CountryOfManufacture>CA</onix:CountryOfManufacture><onix:TitleDetail><onix:TitleType>01</onix:TitleType><onix:TitleElement><onix:TitleElementLevel>01</onix:TitleElementLevel><onix:TitlePrefix>The</onix:TitlePrefix><onix:TitleWithoutPrefix>&lt;i&gt;Sphagnum&lt;/i&gt; &amp;amp; Water: 1 &amp;lt; 2</onix:TitleWithoutPrefix><onix:Subtitle>A &lt;sup&gt;small&lt;/sup&gt; Study</onix:Subtitle></onix:TitleElement></onix:TitleDetail><onix:Language><onix:LanguageRole>01</onix:LanguageRole><onix:LanguageCode>eng</onix:LanguageCode></onix:Language><onix:Extent><onix:ExtentType>03</onix:ExtentType><onix:ExtentValue>10</onix:ExtentValue><onix:ExtentUnit>03</onix:ExtentUnit></onix:Extent><onix:Extent><onix:ExtentType>04</onix:ExtentType><onix:ExtentValue>24</onix:ExtentValue><onix:ExtentUnit>03</onix:ExtentUnit></onix:Extent><onix:Subject><onix:SubjectSchemeIdentifier>20</onix:SubjectSchemeIdentifier><onix:SubjectHeadingText>submissionKeyword &amp; one; submissionKeyword two</onix:SubjectHeadingText></onix:Subject><onix:Audience><onix:AudienceCodeType>05</onix:AudienceCodeType><onix:AudienceCodeValue>01</onix:AudienceCodeValue></onix:Audience><onix:AudienceRange><onix:AudienceRangeQualifier>11</onix:AudienceRangeQualifier><onix:AudienceRangePrecision>01</onix:AudienceRangePrecision><onix:AudienceRangeValue>12</onix:AudienceRangeValue></onix:AudienceRange></onix:DescriptiveDetail><onix:PublishingDetail xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:Publisher><onix:PublishingRole>01</onix:PublishingRole><onix:PublisherName>Moss &amp; Sons</onix:PublisherName><onix:Website><onix:WebsiteRole>18</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge</onix:WebsiteLink></onix:Website><onix:Website><onix:WebsiteRole>29</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge/en/catalog/book/everything</onix:WebsiteLink></onix:Website></onix:Publisher><onix:CityOfPublication>Burnaby &amp; Vancouver</onix:CityOfPublication><onix:PublishingDate><onix:PublishingDateRole>01</onix:PublishingDateRole><onix:Date dateformat="00">20260220</onix:Date></onix:PublishingDate><onix:PublishingDate><onix:PublishingDateRole>11</onix:PublishingDateRole><onix:Date dateformat="05">2025</onix:Date></onix:PublishingDate><onix:SalesRights><onix:SalesRightsType>01</onix:SalesRightsType><onix:Territory><onix:CountriesIncluded>CA US</onix:CountriesIncluded><onix:RegionsExcluded>CA-QC</onix:RegionsExcluded></onix:Territory></onix:SalesRights><onix:SalesRights><onix:SalesRightsType>02</onix:SalesRightsType><onix:Territory><onix:RegionsIncluded>WORLD</onix:RegionsIncluded><onix:CountriesExcluded>FR DE</onix:CountriesExcluded></onix:Territory></onix:SalesRights><onix:SalesRights><onix:SalesRightsType>03</onix:SalesRightsType><onix:Territory><onix:RegionsIncluded>WORLD</onix:RegionsIncluded></onix:Territory></onix:SalesRights><onix:ROWSalesRightsType>03</onix:ROWSalesRightsType></onix:PublishingDetail><onix:RelatedMaterial xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:RelatedProduct><onix:ProductRelationCode>06</onix:ProductRelationCode><onix:ProductIdentifier><onix:ProductIDType>15</onix:ProductIDType><onix:IDValue>9781861972712</onix:IDValue></onix:ProductIdentifier></onix:RelatedProduct></onix:RelatedMaterial><onix:ProductSupply xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:Market><onix:Territory><onix:CountriesIncluded>CA US</onix:CountriesIncluded></onix:Territory></onix:Market><onix:MarketPublishingDetail><onix:PublisherRepresentative><onix:AgentRole>08</onix:AgentRole><onix:AgentName>Agents &amp; Friends</onix:AgentName><onix:Website><onix:WebsiteRole>18</onix:WebsiteRole><onix:WebsiteLink>https://example.org/agent?a=1&amp;b=2</onix:WebsiteLink></onix:Website></onix:PublisherRepresentative><onix:MarketPublishingStatus>04</onix:MarketPublishingStatus><onix:MarketDate><onix:MarketDateRole>01</onix:MarketDateRole><onix:DateFormat>00</onix:DateFormat><onix:Date>20260220</onix:Date></onix:MarketDate></onix:MarketPublishingDetail><onix:SupplyDetail><onix:Supplier><onix:SupplierRole>02</onix:SupplierRole><onix:SupplierName>Books by Bicycle</onix:SupplierName><onix:TelephoneNumber>604 555 0111</onix:TelephoneNumber><onix:EmailAddress>supplier@mailinator.com</onix:EmailAddress><onix:Website><onix:WebsiteRole>18</onix:WebsiteRole><onix:WebsiteLink>https://example.org/supplier</onix:WebsiteLink></onix:Website><onix:Website><onix:WebsiteRole>29</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge/en/catalog/book/everything</onix:WebsiteLink></onix:Website></onix:Supplier><onix:ReturnsConditions><onix:ReturnsCodeType>02</onix:ReturnsCodeType><onix:ReturnsCode>Y</onix:ReturnsCode></onix:ReturnsConditions><onix:ProductAvailability>21</onix:ProductAvailability><onix:Price><onix:PriceType>02</onix:PriceType><onix:Discount><onix:DiscountPercent>10</onix:DiscountPercent></onix:Discount><onix:PriceAmount>29.95</onix:PriceAmount><onix:CurrencyCode>CAD</onix:CurrencyCode></onix:Price></onix:SupplyDetail></onix:ProductSupply><onix:ProductSupply xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:Market><onix:Territory><onix:RegionsIncluded>WORLD</onix:RegionsIncluded><onix:CountriesExcluded>CA US</onix:CountriesExcluded></onix:Territory></onix:Market><onix:MarketPublishingDetail><onix:MarketPublishingStatus>04</onix:MarketPublishingStatus><onix:MarketDate><onix:MarketDateRole>01</onix:MarketDateRole><onix:DateFormat>00</onix:DateFormat><onix:Date>20260220</onix:Date></onix:MarketDate></onix:MarketPublishingDetail><onix:SupplyDetail><onix:Supplier><onix:SupplierRole>09</onix:SupplierRole><onix:SupplierName>Moss &amp; Sons</onix:SupplierName><onix:EmailAddress>rvaca@mailinator.com</onix:EmailAddress><onix:Website><onix:WebsiteRole>18</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge</onix:WebsiteLink></onix:Website></onix:Supplier><onix:ReturnsConditions><onix:ReturnsCodeType>02</onix:ReturnsCodeType><onix:ReturnsCode>Y</onix:ReturnsCode></onix:ReturnsConditions><onix:ProductAvailability>21</onix:ProductAvailability><onix:Price><onix:PriceType>02</onix:PriceType><onix:PriceAmount>24</onix:PriceAmount><onix:CurrencyCode>EUR</onix:CurrencyCode></onix:Price></onix:SupplyDetail></onix:ProductSupply></Product>
+</publication_format>
+      <publication_format xmlns:onix="http://ns.editeur.org/onix/3.0/reference" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" locale="" approved="false" available="true" physical_format="false" url_path="" entry_key="EA" xsi:schemaLocation="http://pkp.sfu.ca native.xsd"><id type="internal" advice="ignore">13</id><name locale="en">Elsewhere</name><seq>2</seq><remote src="https://example.org/everything?a=1&amp;b=2"/><Product xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:onix="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIdentifier xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductIDType>15</onix:ProductIDType><onix:IDValue>9781861972712</onix:IDValue></onix:ProductIdentifier><onix:DescriptiveDetail xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:ProductComposition>00</onix:ProductComposition><onix:ProductForm>EA</onix:ProductForm><onix:EpubTechnicalProtection>00</onix:EpubTechnicalProtection><onix:TitleDetail><onix:TitleType>01</onix:TitleType><onix:TitleElement><onix:TitleElementLevel>01</onix:TitleElementLevel><onix:TitlePrefix>The</onix:TitlePrefix><onix:TitleWithoutPrefix>&lt;i&gt;Sphagnum&lt;/i&gt; &amp;amp; Water: 1 &amp;lt; 2</onix:TitleWithoutPrefix><onix:Subtitle>A &lt;sup&gt;small&lt;/sup&gt; Study</onix:Subtitle></onix:TitleElement></onix:TitleDetail><onix:Language><onix:LanguageRole>01</onix:LanguageRole><onix:LanguageCode>eng</onix:LanguageCode></onix:Language><onix:Extent><onix:ExtentType>22</onix:ExtentType><onix:ExtentValue>1.5</onix:ExtentValue><onix:ExtentUnit>19</onix:ExtentUnit></onix:Extent><onix:Subject><onix:SubjectSchemeIdentifier>20</onix:SubjectSchemeIdentifier><onix:SubjectHeadingText>submissionKeyword &amp; one; submissionKeyword two</onix:SubjectHeadingText></onix:Subject><onix:Audience><onix:AudienceCodeType>05</onix:AudienceCodeType><onix:AudienceCodeValue>01</onix:AudienceCodeValue></onix:Audience><onix:AudienceRange><onix:AudienceRangeQualifier>11</onix:AudienceRangeQualifier><onix:AudienceRangePrecision>01</onix:AudienceRangePrecision><onix:AudienceRangeValue>12</onix:AudienceRangeValue></onix:AudienceRange></onix:DescriptiveDetail><onix:PublishingDetail xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:Publisher><onix:PublishingRole>01</onix:PublishingRole><onix:PublisherName>Moss &amp; Sons</onix:PublisherName><onix:Website><onix:WebsiteRole>18</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge</onix:WebsiteLink></onix:Website><onix:Website><onix:WebsiteRole>29</onix:WebsiteRole><onix:WebsiteLink>http://127.0.0.1:39990/publicknowledge/en/catalog/book/everything</onix:WebsiteLink></onix:Website></onix:Publisher><onix:CityOfPublication>Burnaby &amp; Vancouver</onix:CityOfPublication></onix:PublishingDetail><onix:RelatedMaterial xmlns="http://ns.editeur.org/onix/3.0/reference"><onix:RelatedProduct><onix:ProductRelationCode>06</onix:ProductRelationCode><onix:ProductIdentifier><onix:ProductIDType>15</onix:ProductIDType><onix:IDValue>9780306406157</onix:IDValue></onix:ProductIdentifier><onix:ProductIdentifier><onix:ProductIDType>03</onix:ProductIDType><onix:IDValue>9780306406157</onix:IDValue></onix:ProductIdentifier></onix:RelatedProduct></onix:RelatedMaterial></Product>
+</publication_format>
+      <citations>
+        <citation>Moss, A. &amp; Fern, B. (2001). &lt;i&gt;Bogs&lt;/i&gt;. https://doi.org/10.1234/bogs</citation>
+        <citation>Žába, Ř. (2002). 沼泽.</citation>
+      </citations>
+      <contextName locale="en">An Older Name</contextName>
+      <contextName locale="fr_CA">An Older Name, en français</contextName>
+      <contextAbbreviation locale="en">Old Nm</contextAbbreviation>
+      <contextPrimaryLocale>en</contextPrimaryLocale>
+      <publisherLocation>Burnaby &amp; Vancouver</publisherLocation>
+      <series>
+        <title locale="en">Psychology</title>
+        <subtitle locale="en">Mind and Machine</subtitle>
+        <description locale="en">&lt;p&gt;Books about the mind.&lt;/p&gt;</description>
+        <printIssn>0317-8471</printIssn>
+        <onlineIssn>0378-5955</onlineIssn>
+        <path>psy</path>
+        <sequence>0</sequence>
+      </series>
+      <chapters xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+        <chapter seq="1" id="78">
+          <id type="internal" advice="ignore">78</id>
+          <id type="public" advice="update">chapter-everything</id>
+          <id type="doi" advice="update">10.1234/everything.c1</id>
+          <title locale="en">Bogs &amp; Fens</title>
+          <title locale="fr_CA">Tourbières</title>
+          <abstract locale="en">&lt;p&gt;Wet &amp;amp; &lt;em&gt;cold&lt;/em&gt;.&lt;/p&gt;</abstract>
+          <subtitle locale="en">A Walk</subtitle>
+          <pages>1–20, 25</pages>
+          <chapterAuthor author_id="89" seq="0"/>
+          <chapterAuthor author_id="88" seq="1"/>
+          <submission_file_ref id="110"/>
+          <submission_file_ref id="104"/>
+        </chapter>
+        <chapter seq="2" id="79">
+          <id type="internal" advice="ignore">79</id>
+          <title locale="en">Only a Title</title>
+          <pages/>
+        </chapter>
+      </chapters>
+      <covers>
+        <cover locale="en">
+          <cover_image>everything_en.png</cover_image>
+          <cover_image_alt_text>Moss &amp; water</cover_image_alt_text>
+          <embed encoding="base64">iVBORw0KGgoAAAANSUhEUgAAADwAAAAoCAIAAAAt2Q6oAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAA3ElEQVRYhe2WQQ7CIBBFqfEcejddcxld93DcxAXJhDAUvlW/JflvVel8fB2QulxujzAbp38L7EHSLCTNQtIsJM1C0iwkzWIm6bTGtMYwl7SxIP+n8/NlrvdnOWgf/Ug/5e92JiyLA9JpS5ZT705VfuCcVpmvB9LV0/uW2Pf5wWaq9PBCIGekCOzuV1IIkPRWJ/Juq5Z+mPqcwfbwK1ta/jTVqX/79Aiuhf5X309t1VcpOzT8eQJJc0hrBNtxIOnQ2hLNBTmWNMiUr3FJs5A0C0mzkDQLSbOQNIsppV8RkouRDw3ruAAAAABJRU5ErkJggg==</embed>
+        </cover>
+        <cover locale="fr_CA">
+          <cover_image>everything_fr.png</cover_image>
+          <cover_image_alt_text/>
+          <embed encoding="base64">iVBORw0KGgoAAAANSUhEUgAAACgAAAA8CAIAAACb22+3AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAoElEQVRYhe3WwQmAMAyFYRXn0N307DJ67nDdxEMhhFTaqIiCf04a+vrRKGI7TGvzRnWvqMDAwMDAwJ+Ee8+iGBa5HudNN+U275RT9RPL0hTW211IyW0FNofQu5gd8+ZhSur0qP1VTrlg/SBNP4bFjLGaSlUZdT4lLd1JtZ6/TJMxR8lf73Iq9V3wE/W/LxcwMDAwMDAwMDAwMDAwMPAf4R1Jz1hJQpS7aAAAAABJRU5ErkJggg==</embed>
+        </cover>
+      </covers>
+      <publisher>Moss &amp; Sons</publisher>
+      <codeType>01</codeType>
+      <codeValue>MOSS-1</codeValue>
+    </publication>
+  </monograph>
+</monographs>

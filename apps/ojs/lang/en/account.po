@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "account.ownAccess"
+msgstr "This would take away your own access to the users and settings of the journal. Ask another manager to do it."
+
+msgid "account.invitedToRoles"
+msgstr "You are invited to work with {$journal} in these roles:"
+
+msgid "account.isDefaultRole"
+msgstr "This role comes with the journal and cannot be removed."

@@ -146,7 +146,7 @@ import {useUserInvitationPageStore} from './userInvitationPageStore.js';
 
 const {t, localize} = useLocalize();
 const {formatShortDate} = useDate();
-const {features} = useSessionStore().journal;
+const {features} = useSessionStore().context;
 const store = useUserInvitationPageStore();
 
 const mastheadOptions = [

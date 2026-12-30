@@ -1,9 +1,0 @@
-{
-    "name": "eidos",
-    "title": "Eidos",
-    "description": "The look of the public website, with many options. Other themes are made from it.",
-    "version": "2.0.0",
-    "namespace": "Eidos\\",
-    "provider": "EidosTheme",
-    "settingsName": "eidostheme"
-}

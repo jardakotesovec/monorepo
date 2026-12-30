@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: uz_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Sarlavha kerak."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Yo'l kerak."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"Yo'lda faqat harflar, raqamlar va _ va - belgilar bo'lishi mumkin. U harf "
+"yoki raqam bilan boshlanishi va tugashi kerak."

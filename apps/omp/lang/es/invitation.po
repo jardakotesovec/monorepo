@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "userInvitation.searchUser.stepDescription"
+msgstr ""
+"Si el usuario/a no existe, puede invitarlo a asumir roles. Si el usuario/a "
+"ya existe en el sistema, puede ver su información e invitarlo a asumir roles "
+"adicionales."

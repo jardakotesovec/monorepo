@@ -1,0 +1,844 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: mn\n"
+
+msgid "about.authorGuidelines"
+msgstr "Зохиогчид зориулсан удирдамж"
+
+msgid "about.contact"
+msgstr "Холбоо барих"
+
+msgid "about.copyrightNotice"
+msgstr "Зохиогчийн эрхийн мэдэгдэл"
+
+msgid "about.editorialPolicies"
+msgstr "Редакцийн бодлого"
+
+msgid "about.focusAndScope"
+msgstr "Зорилго ба Хамрах хүрээ"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Нэвтрэх"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Шинэ илгээлт хийх"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Бүртгүүлэх"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Бичлэг илгээхийн тулд {$login} эсвэл {$register} хийнэ үү."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} эсвэл {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "<a href=\"{$url}\">{$name}</a> салбар хэсэгт шинэ илгээлт хийх."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "хянагдаж буй илгээлтүүдээ харах"
+
+msgid "about.openAccessPolicy"
+msgstr "Нээлттэй хандалтын бодлого"
+
+msgid "about.privacyStatement"
+msgstr "Нууцлалын мэдэгдэл"
+
+msgid "about.publicationFrequency"
+msgstr "Нийтлэлийн давтамж"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Илгээлт бэлтгэх хяналтын хуудас"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Илгээлтийн үйл явцын хүрээнд зохиогчид өөрийн илгээлт нь дараах бүх зүйлсийг хангаж буй эсэхийг шалгах шаардлагатай бөгөөд эдгээр удирдамжийг дагаж мөрдөөгүй илгээлтийг зохиогчид буцааж болно."
+
+msgid "about.submissions"
+msgstr "Илгээлтүүд"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Зам нь зөвхөн үсэг, тоо болон _ ба - тэмдэгтүүдийг агуулж болно. Мөн үсэг эсвэл тоогоор эхэлж, төгсөх ёстой."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Зам (path) шаардлагатай."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Гарчиг шаардлагатай."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Тэмдэглэсэн локалууд дутуу байж магадгүй."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>АНХААР!</h4>\n<p>Систем тохиргооны файлыг автоматаар дарж бичиж чадсангүй. Өөрчлөлтийг хэрэгжүүлэхийн тулд та <tt>config.inc.php</tt> файлыг текст засварлагчаар нээж, агуулгыг нь доорх текстээр солих шаардлагатай.</p>"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Энэ салбар хэсэг илгээмж хүлээн авахаа зогсоосон байна."
+
+msgid "archive.archivesPageNumber"
+msgstr "Архив - Хуудас {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Хураангуй"
+
+msgid "article.authors"
+msgstr "Зохиогчид"
+
+msgid "article.details"
+msgstr "Дэлгэрэнгүй"
+
+msgid "article.metadata"
+msgstr "Мета өгөгдөл"
+
+msgid "article.subject"
+msgstr "Түлхүүр үгс"
+
+msgid "author.submit"
+msgstr "Шинэ илгээлт"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} Бичлэг"
+
+msgid "catalog.category.heading"
+msgstr "Бүх бичлэг"
+
+msgid "common.homePageHeader.altText"
+msgstr "Нүүр хуудасны толгой"
+
+msgid "common.payment"
+msgstr "Төлбөр"
+
+msgid "common.payments"
+msgstr "Төлбөрүүд"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Өгөгдлийн шинжилгээ"
+
+msgid "default.genres.dataSet"
+msgstr "Өгөгдлийн багц"
+
+msgid "default.genres.researchInstrument"
+msgstr "Судалгааны хэрэгсэл"
+
+msgid "default.genres.researchMaterials"
+msgstr "Судалгааны материалууд"
+
+msgid "default.genres.researchResults"
+msgstr "Судалгааны үр дүн"
+
+msgid "default.genres.sourceTexts"
+msgstr "Эх бичвэрүүд"
+
+msgid "default.genres.transcripts"
+msgstr "Бичвэрүүд (Transcripts)"
+
+msgid "default.groups.abbrev.editor"
+msgstr "СР"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "Х"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "Зм"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Хянагч"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Захиалгын менежер"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Хянагч нар"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Захиалгын менежерүүд"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Энэ {$pubObjectType}-д {$pubId} DOI-г оноох"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "{$pubId} DOI оноогдлоо. DOI-г засварлах бол <a href=\"{$doiManagementLink}\">DOI удирдлагын хуудсанд</a> зочилно уу."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "Тусгай дагавар байхгүй тул DOI оноох боломжгүй."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "{$pubId} DOI нь шийдэгдээгүй загвар агуулсан тул оноох боломжгүй."
+
+msgid "doi.editor.assigned"
+msgstr "DOI энэ {$pubObjectType}-д оноогдсон байна."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Таны харж буй зүйл бол DOI-ийн урьдчилан харалт юм. Чагтыг чагталж, маягтыг хадгалснаар DOI оноогдоно."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Цэвэрлэх"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Та байгаа DOI-г устгахдаа итгэлтэй байна уу?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "Тусгай дагавар байхгүй тул DOI оноох боломжгүй."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Оноох"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI нь {$prefix}-ээр эхлэх ёстой."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "эх бэлтгэл"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Өгөгдсөн DOI дагавар өөр бичлэгт аль хэдийн ашиглагдсан байна. Бичлэг бүрт үл давхцах дагавар оруулна уу."
+
+msgid "doi.editor.missingParts"
+msgstr ""
+"DOI загварын зарим хэсэгт өгөгдөл дутуу байгаа тул DOI үүсгэж чадсангүй."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI нь {$doiPrefix}-ээр эхлэх ёстой."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI нь шийдэгдээгүй загвар агуулсан тул оноох боломжгүй."
+
+msgid "doi.editor.preview.objects"
+msgstr "Бичлэг"
+
+msgid "doi.editor.preview.publication"
+msgstr "Энэ нийтлэлийн DOI нь {$doi} байх болно."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Энэ нийтлэлд DOI оноогоогүй байна."
+
+msgid "doi.manager.displayName"
+msgstr "DOI-нууд"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "DOI-г дахин оноох"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Та бүх DOI-г устгахдаа итгэлтэй байна уу?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "DOI тохиргоогоо өөрчилбөл өмнө нь оноосон DOI-нуудад нөлөөлөхгүй. Шинэ тохиргоог одоо байгаа объектуудад хэрэгжүүлэхийн тулд энэ товчийг ашиглан хуучин DOI-нуудыг цэвэрлэж болно."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Эх бэлтгэлийн DOI дагаврын загварыг оруулна уу."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "эх бэлтгэлд зориулсан"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "DOI оноох объектуудыг сонгоно уу:"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Нүүр зураг"
+
+msgid "editor.issues.pages"
+msgstr "Хуудаснууд"
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Илгээлтийн аль ч шатанд аль хэдийн хуулагдсан файлуудыг доорх 'Багтаах' нүдийг чагталж, 'Хайх' товчийг дарснаар Үсгийн алдаа шалгах жагсаалтад нэмэх боломжтой: бүх боломжит файлуудыг жагсааж, багтаахаар сонгож болно."
+
+msgid "editor.submissionArchive"
+msgstr "Илгээлтийн архив"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Төлбөрийн дүн"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Төлбөрийн валютын код (жишээ нь: USD)"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Төлбөрийн төрлийн нэр"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nМанай вэб сайтад зочилж <a href=\"{$announcementUrl}\">бүрэн эхээр нь</a> уншина уу."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Эх бэлтгэл дууслаа"
+
+msgid "emails.layoutRequest.subject"
+msgstr "{$submissionId} илгээлт {$contextAcronym} сэтгүүлийн хэвлэлийн бэлтгэлд бэлэн боллоо"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Бид {$siteTitle} вэб сайт дахь таны нууц үгийг сэргээх хүсэлт хүлээн авлаа.<br />\n<br />\nХэрэв та энэ хүсэлтийг гаргаагүй бол энэ имэйлийг үл тоомсорлоно уу, таны нууц үг өөрчлөгдөхгүй. Хэрэв та нууц үгээ сэргээхийг хүсвэл доорх URL холбоос дээр дарна уу.<br />\n<br />\nМиний нууц үгийг сэргээх: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Нууц үг сэргээх баталгаажуулалт"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nТа {$contextName} системд бүртгэл үүсгэлээ. Бүртгэлээ ашиглаж эхлэхийн өмнө имэйл хаягаа баталгаажуулах шаардлагатай. Баталгаажуулахын тулд доорх холбоосыг дагана уу:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nБаярлалаа,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Бүртгэлээ баталгаажуулна уу"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nТа {$siteTitle} системд бүртгэл үүсгэлээ. Бүртгэлээ ашиглаж эхлэхийн өмнө имэйл хаягаа баталгаажуулах шаардлагатай. Баталгаажуулахын тулд доорх холбоосыг дагана уу:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nБаярлалаа,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Бүртгэлээ баталгаажуулна уу"
+
+msgid "grid.action.addGalley"
+msgstr "Эх бэлтгэл нэмэх"
+
+msgid "grid.action.approveProof"
+msgstr "Энэхүү хяналтын хувийг (proof) эх бэлтгэлд оруулахаар батлах."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Энэхүү хяналтын хувийг эх бэлтгэлд оруулахаар баталлаа."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Энэхүү эх бэлтгэлийг нийтлэхийг зөвшөөрөх.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Энэхүү эх бэлтгэлийн зөвшөөрлийг цуцлах.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Эх бэлтгэлийг (Galley) батлах"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Батлагдсан"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Батлахыг хүлээж байна"
+
+msgid "grid.genres.title.short"
+msgstr "Бүрэлдэхүүн хэсэг"
+
+msgid "help.goToEditPage"
+msgstr "{$sectionTitle}-ийг засварлах"
+
+msgid "help.searchReturnResults"
+msgstr "Хайлтын үр дүн рүү буцах"
+
+msgid "log.editor.archived"
+msgstr "{$submissionId} илгээлтийг архивлалаа."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$submissionId} илгээлтэд редактороор {$editorName} томилогдлоо."
+
+msgid "log.editor.restored"
+msgstr "{$submissionId} илгээлтийг архиваас дараалал руу буцаалаа."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} нь {$submissionId} илгээлтийн үсгийн алдааг шалгуулахаар {$proofreaderName}-ийг томиллоо."
+
+msgid "log.proofread.complete"
+msgstr "Үсгийн алдаа шалгагч {$proofreaderName} {$submissionId} илгээлтийг төлөвлөлтөд шилжүүлэв."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} хянагч {$submissionId} илгээлтийн {$round}-р үеийн хяналтыг хийхийг зөвшөөрлөө."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} хянагч {$submissionId} илгээлтийн {$round}-р үеийн хяналтыг хийхээс татгалзлаа."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "{$submissionId} илгээлтийн {$round}-р үеийн хяналтыг хийх {$reviewerName} хянагчийн дуусах хугацааг {$reviewDueDate} болгож тохирууллаа."
+
+msgid "mailable.layoutComplete.name"
+msgstr "Эх бэлтгэл дууссан"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Шинэ хувилбар үүсгэгдлээ"
+
+msgid "manager.institutions.noContext"
+msgstr "Энэ байгууллагын хэвлэлийн газар олдсонгүй."
+
+msgid "manager.language.forms"
+msgstr "Маягтууд"
+
+msgid "manager.language.submissions"
+msgstr "Илгээлтүүд"
+
+msgid "manager.language.ui"
+msgstr "Хэрэглэгчийн интерфэйс"
+
+msgid "manager.people.allUsers"
+msgstr "Бүх бүртгэлтэй хэрэглэгчид"
+
+msgid "manager.people.confirmDisable"
+msgstr "Энэ хэрэглэгчийг идэвхгүй болгох уу? Энэ нь хэрэглэгчийг системд нэвтрэх боломжгүй болгоно.\n\nТа хэрэглэгчид бүртгэлийг нь идэвхгүй болгосон шалтгааныг тайлбарлаж болно."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Системд байгаа хэрэглэгчийг бүртгэх"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Өөр хэрэглэгчийн данстай нэгтгэх хэрэглэгчийг сонгоно уу. Эхний сонгосон данс устаж, бүх илгээлт, даалгаврууд нь хоёр дахь дансанд шилжих болно."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Өмнөх хэрэглэгчийн зохиогчийн эрх, засварлах даалгавар зэргийг шилжүүлэн авах хэрэглэгчийг сонгоно уу."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Хураангуй шаардахгүй"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Та энэ салбар хэсгийг бүрмөсөн устгахдаа итгэлтэй байна уу?"
+
+msgid "manager.sections.create"
+msgstr "Салбар хэсэг үүсгэх"
+
+msgid "manager.sections.policy"
+msgstr "Салбар хэсгийн бодлого"
+
+msgid "manager.sections.wordCount"
+msgstr "Үгийн тоо"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "Энэ хэсгийн хураангуйн үгийн хязгаар (0 бол хязгааргүй)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Агуулга"
+
+msgid "manager.setup.addAboutItem"
+msgstr "About-д зүйл нэмэх"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Хяналтын хуудасны зүйл нэмэх"
+
+msgid "manager.setup.addItem"
+msgstr "Зүйл нэмэх"
+
+msgid "manager.setup.addNavItem"
+msgstr "Цэсний зүйл нэмэх"
+
+msgid "manager.setup.addSponsor"
+msgstr "Ивээн тэтгэгч байгууллага нэмэх"
+
+msgid "manager.setup.announcements"
+msgstr "Зарлал"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Удиртгал"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Зарлалын хуудсан дээр харуулахыг хүссэн мэдээллээ оруулна уу."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Алхам 5. Харагдах байдлыг тохируулах"
+
+msgid "manager.setup.details"
+msgstr "Дэлгэрэнгүй"
+
+msgid "manager.setup.discipline"
+msgstr "Эрдэм шинжилгээний салбар ба дэд салбарууд"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(Жишээ нь: Түүх; Боловсрол; Социологи; Сэтгэл судлал; Хууль)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Редакторын шийдвэр"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Буцаах хаяг (Bounce Address)"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Хүргэгдээгүй имэйлүүдийн алдааны мэдэгдэл энэ хаяг руу очих болно."
+
+msgid "manager.setup.emailSignature"
+msgstr "Гарын үсэг"
+
+msgid "manager.setup.emails"
+msgstr "Имэйлийн таних мэдээлэл"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Зарлалыг идэвхжүүлэх"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Зорилго ба Хамрах хүрээ"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Зохиогчид бүтээлээ индексжүүлэхэд зориулав"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Үндсэн холбоо барих имэйл хаяг шаардлагатай."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Үндсэн холбоо барих хүний нэр шаардлагатай."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Илгээлт бүрт оноох хянагчийн тоог оруулна уу."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Техник дэмжлэгийн имэйл хаяг шаардлагатай."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Техник дэмжлэгийн хүний нэр шаардлагатай."
+
+msgid "manager.setup.generalInformation"
+msgstr "Ерөнхий мэдээлэл"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Алхам 1. Дэлгэрэнгүй мэдээлэл оруулах"
+
+msgid "manager.setup.guidelines"
+msgstr "Удирдамж"
+
+msgid "manager.setup.information"
+msgstr "Мэдээлэл"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Зохиогчдод"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Номын санчдад"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Уншигчдад"
+
+msgid "manager.setup.institution"
+msgstr "Байгууллага"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Хуудас дахь зүйлийн тоо"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Жагсаалтад нэг хуудсанд харуулах зүйлсийн (илгээлт, хэрэглэгч, даалгавар гэх мэт) тоог хязгаарлах."
+
+msgid "manager.setup.labelName"
+msgstr "Шошгоны нэр"
+
+msgid "manager.setup.lists"
+msgstr "Жагсаалтууд"
+
+msgid "manager.setup.look"
+msgstr "Харагдах байдал"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Редакцийн үндсэн алхмуудын удирдлага"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Удирдлага болон хэвлэлийн тохиргоо"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Зургийн файл хуулаагүй байна."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Загварын файл хуулаагүй байна."
+
+msgid "manager.setup.note"
+msgstr "Тэмдэглэл"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Нүүр хуудсан дээр харуулах тоо"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Нүүр хуудсан дээр хэдэн зарлал харуулах вэ. Харуулахгүй бол хоосон үлдээнэ үү."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Хуудасны холбоосууд"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Жагсаалтад харуулах хуудасны холбоосын тоог хязгаарлах."
+
+msgid "manager.setup.onlineIssn"
+msgstr "Онлайн ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Бодлогууд"
+
+msgid "manager.setup.printIssn"
+msgstr "Хэвлэмэл ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Үсгийн алдаа шалгах заавар"
+
+msgid "manager.setup.publisher"
+msgstr "Хэвлэн нийтлэгч"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Ишлэл холбох"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Нээлттэй хандалтын агуулгыг үзэхийн тулд хэрэглэгчид бүртгүүлж, нэвтрэх ёстой."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Хянан үзэх удирдамж"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Автомат имэйл сануулга"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Файл хандалтыг хязгаарлах"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Хянагч хяналтыг хийхийг зөвшөөрөх хүртэл илгээх файл руу хандах эрх өгөхгүй."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Нэг товшилтоор хандах (One-click Access)"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Хянагч нарт илгээх имэйл урилгад хамгаалалттай холбоос багтаах."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Хайлтын системийн индексжүүлэлт"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Google зэрэг хайлтын системүүдэд танай сайтыг олоход туслах. Та өөрийн <a href=\"{$sitemapUrl}\" target=\"_blank\">sitemap</a>-аа илгээхийг зөвлөж байна."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Салбар хэсгүүд болон Салбар хэсгийн редакторууд"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Эх бэлтгэлийн холбоосуудыг үргэлж харуулж, хязгаарлагдмал хандалтыг заах."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Сайтын хандалт"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(Жишээ нь: Фотосинтез; Хар нүх; Байесын онол)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Түлхүүр үгс"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Зохиогчдод заавар болгож түлхүүр үг эсвэл сэдвүүдийн жишээ оруулна уу"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Илгээлт хийх удирдамж"
+
+msgid "manager.setup.submissions.description"
+msgstr "Зохиогчийн удирдамж, зохиогчийн эрх, индексжүүлэлт."
+
+msgid "manager.setup.typeExamples"
+msgstr "(Жишээ нь: Түүхэн судалгаа; Туршилт; Уран зохиолын дүн шинжилгээ; Судалгаа/Ярилцлага)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Төрөл (Арга зүй/Хандлага)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Энэ салбарын судалгааны төрөл, арга зүй, хандлагын жишээг оруулна уу"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Зураг гарчиг"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Текст гарчиг"
+
+msgid "manager.setup.userRegistration"
+msgstr "Хэрэглэгчийн бүртгэл"
+
+msgid "navigation.infoForAuthors"
+msgstr "Зохиогчдод"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Зохиогчдод зориулсан мэдээлэл"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Номын санчдад"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Номын санчдад зориулсан мэдээлэл"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Батлахыг хүлээж байна."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Оролцогчдын жагсаалт дахь 'Томилох' холбоосыг ашиглан эх бэлтгэл хийх "
+"хэрэглэгчийг томилно уу."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Эх бэлтгэлийн хувийг (Galleys) хүлээж байна."
+
+msgid "notification.type.editing"
+msgstr "Засварлах үеийн үйл явдлууд"
+
+msgid "notification.type.public"
+msgstr "Нийтийн зарлалууд"
+
+msgid "notification.type.reviewing"
+msgstr "Хяналтын үеийн үйл явдлууд"
+
+msgid "notification.type.site"
+msgstr "Сайтын үйл явдлууд"
+
+msgid "notification.type.submissions"
+msgstr "Илгээлтийн үйл явдлууд"
+
+msgid "notification.type.userComment"
+msgstr "Уншигч \"{$title}\" өгүүлэлд тайлбар үлдээлээ"
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Идэвхгүй)"
+
+msgid "publication.publicationDate"
+msgstr "Нийтэлсэн огноо"
+
+msgid "publication.publishedIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a> дугаарт нийтлэгдсэн."
+
+msgid "publication.scheduledIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a> дугаарт нийтлэхээр төлөвлөв."
+
+msgid "reviewer.article.recommendation"
+msgstr "Зөвлөмж"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Хяналтын алхмууд"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Зөвлөмжөө сонгоод хяналтын хариуг илгээж үйл явцыг дуусгана уу. Зөвлөмж сонгохын өмнө саналаа бичих эсвэл файл хуулах шаардлагатай."
+
+msgid "search.authorDetails"
+msgstr "Зохиогчийн дэлгэрэнгүй"
+
+msgid "search.results.orderBy"
+msgstr "Үр дүнг эрэмбэлэх"
+
+msgid "search.results.orderBy.author"
+msgstr "Зохиогч"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Хамгийн их үзсэн (Бүх цаг үеийн)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Хамгийн их үзсэн (Сүүлийн сар)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Хамаарал"
+
+msgid "search.results.orderDir.asc"
+msgstr "Өсөхөөр"
+
+msgid "search.results.orderDir.desc"
+msgstr "Буурахаар"
+
+msgid "section.abbreviation"
+msgstr "Товчлол"
+
+msgid "section.any"
+msgstr "Дурын салбар хэсэг"
+
+msgid "section.section"
+msgstr "Салбар хэсэг"
+
+msgid "section.title"
+msgstr "Салбар хэсгийн гарчиг"
+
+msgid "stats.publications.abstracts"
+msgstr "Хураангуй"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Огноогоорх нийт хураангуй үзсэн тоо"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Огноогоорх нийт файл үзсэн тоо"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Зохиогч болон редакторт"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Зөвхөн редакторт"
+
+msgid "submission.complete"
+msgstr "Баталсан"
+
+msgid "submission.copyediting"
+msgstr "Хянан тохиолдуулах"
+
+msgid "submission.dashboard.view.published"
+msgstr "Нийтлэгдсэн"
+
+msgid "submission.forTheEditors"
+msgstr "Уншигчдад"
+
+msgid "submission.incomplete"
+msgstr "Батлахыг хүлээж байна"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "Алсаас байршуулсан агуулгын URL"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Энэхүү эх бэлтгэл нь тусдаа вэб сайт дээр байх болно."
+
+msgid "submission.pageProofs"
+msgstr "Хэвлэлтийн өмнөх сүүлийн шалгалт"
+
+msgid "submission.queries.production"
+msgstr "Хэвлэлийн бэлтгэлийн хэлэлцүүлэг"
+
+msgid "submission.round"
+msgstr "Үе&nbsp;{$round}"
+
+msgid "submission.sectionNotFound"
+msgstr "Энэхүү илгээлтэд харгалзах салбар хэсэг олдсонгүй."
+
+msgid "submission.sectionOptions"
+msgstr "Салбар хэсгийн сонголтууд"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Энэ хэсэгт зөвхөн редакцийн ажилтнууд илгээлт хийх боломжтой."
+
+msgid "submission.stage.published"
+msgstr "Нийтлэгдсэн"
+
+msgid "submission.status.published"
+msgstr "Нийтлэгдсэн"
+
+msgid "submission.status.scheduled"
+msgstr "Төлөвлөсөн"
+
+msgid "submission.submit.contributorRole"
+msgstr "Оролцогчийн үүрэг"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Дараах хэсэгт шинэ илгээлт эхлүүлэх"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Шинэ илгээлт"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Нууцлалын мэдэгдэл"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Илгээлтийн хяналтын хуудас"
+
+msgid "submission.submit.userGroup"
+msgstr "Дараах үүргээр илгээх..."
+
+msgid "submissions.queuedReview"
+msgstr "Хянагдаж буй"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Хүссэн эх бэлтгэл (galley) олдсонгүй."
+
+msgid "user.profile.profileImage"
+msgstr "Профайл зураг"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Та энэхүү сайтын нууцлалын мэдэгдлийг зөвшөөрөх ёстой."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Таны оруулсан нууц үг хангалттай урт биш байна."
+
+msgid "user.register.otherContextRoles"
+msgstr "Дараах үүрэгүүдийг хүсэх."
+
+msgid "user.register.privacyStatement"
+msgstr "Нууцлалын мэдэгдэл"
+
+msgid "user.register.reviewerInterests"
+msgstr "Хянан үзэх сонирхдог чиглэлүүд (салбар, судалгааны аргууд):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Тийм, {$userGroup} үүргийг хүсэж байна."
+
+msgid "section.sections"
+msgstr "Салбар хэсгүүд"
+
+msgid "archive.archives"
+msgstr "Архив"

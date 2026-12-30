@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: kab\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "grid.action.addItem"
+msgstr "Rnu aferdis"
+
+msgid "grid.action.remove"
+msgstr "Kkes"
+
+msgid "grid.action.edit"
+msgstr "Ẓreg"
+
+msgid "grid.action.addAuthor"
+msgstr "Rnu ameskar"
+
+msgid "grid.action.deleteAuthor"
+msgstr "Kkes ameskar"
+
+msgid "grid.action.enable"
+msgstr "Rmed"
+
+msgid "grid.user.mergeUsers"
+msgstr "Asmezdi n iseqdacen"
+
+msgid "grid.user.mergeUsers.mergeUser"
+msgstr "Smezdi aseqdac"

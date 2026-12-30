@@ -1,0 +1,92 @@
+msgid ""
+msgstr ""
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "Kontaktua"
+
+msgid "article.abstract"
+msgstr "Laburpena"
+
+msgid "article.authors"
+msgstr "Egileak"
+
+msgid "article.details"
+msgstr "Xehetasunak"
+
+msgid "article.metadata"
+msgstr "Metadatuak"
+
+msgid "article.subject"
+msgstr "Gako-hitzak"
+
+msgid "common.payment"
+msgstr "Ordainketa"
+
+msgid "editor.article.coverImage"
+msgstr "Azaleko irudia"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Inprimakiak"
+
+msgid "manager.language.submissions"
+msgstr "Bidalketak"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Sarrera libreko edukia ikusteko, erabiltzaileak erregistratuta egon behar du "
+"eta saioa hasi."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Ez-aktiboa)"
+
+msgid "reviewer.article.recommendation"
+msgstr "Gomendioa"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Ebaluazioaren urratsak"
+
+msgid "search.authorDetails"
+msgstr "Egilearen xehetasunak"
+
+msgid "search.results.orderBy"
+msgstr "Antolatu emaitzak honen arabera:"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Egile eta editorearentzat"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Editorearentzat bakarrik"
+
+msgid "submission.copyediting"
+msgstr "Zuzenketa"
+
+msgid "submission.logType.review"
+msgstr "Ebaluazioa"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Bidalketaren kontrol-zerrenda"
+
+msgid "submissions.published"
+msgstr "Argitaratua"
+
+msgid "user.profile.profileImage"
+msgstr "Profilaren irudia"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Gune honetako pribatutasun-adierazpena onartu behar duzu."
+
+msgid "editor.issues.pages"
+msgstr "Orrialdeak"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Esteka hori Ezarpenak > Kontaktua ataleko \"Harremanetarako informazioa\" atala bete baduzu bakarrik bistaratuko da."

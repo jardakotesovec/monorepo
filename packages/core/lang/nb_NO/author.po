@@ -1,0 +1,47 @@
+# Tormod Strømme <tormod.stromme@uib.no>, 2022.
+# Eirik Hanssen <eirikhanssen79@gmail.com>, 2022.
+# Aysa Ekanger <aysa.ekanger@uit.no>, 2023, 2024.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:27+00:00\n"
+"PO-Revision-Date: 2024-02-19 14:37+0000\n"
+"Last-Translator: Aysa Ekanger <aysa.ekanger@uit.no>\n"
+"Language-Team: Norwegian Bokmål <http://translate.pkp.sfu.ca/projects/ojs/"
+"author/nb_NO/>\n"
+"Language: nb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+#~ msgid "author.submit.howToSubmit"
+#~ msgstr ""
+#~ "Forfattere skal sende inn bidragene til dette tidsskriftet på nettet, "
+#~ "gjennom en femtrinns prosess for opplasting av manuskript og annen "
+#~ "relevant informasjon (med mulighet for også å laste opp tilleggsfiler, "
+#~ "som for eksempel forskningsdata og -instrument). Hvis det oppstår "
+#~ "problemer med denne prosessen, vennligst kontakt teknisk kontaktperson "
+#~ "(<a href=\"mailto:{$supportEmail}\">{$supportName}</a>) med e-post, eller "
+#~ "på telefon {$supportPhone}, for å få hjelp."
+
+#~ msgid "submission.submit.selectSection"
+#~ msgstr "Vennligst velg en seksjon ..."
+
+#~ msgid "author.submit.suppFile.contributorOrSponsor"
+#~ msgstr "Bidragsyter eller kilde til støtte"
+
+#~ msgid "author.submit.expedite"
+#~ msgstr ""
+#~ "Hvis dette manuskriptet er i et format som er klart for publisering uten "
+#~ "ytterligere vurdering eller redigering, kan det sendes rett til det siste "
+#~ "stadiet i manuskriptarbeidskøen ved å <a href=\"{$expediteUrl}\" class="
+#~ "\"action\">Klikke her</a>. (NB: Bare ansvarlig redaktør har denne "
+#~ "valgmuligheten for sin manuskriptbehandling.)"
+
+#~ msgid "author.submit.howToSubmitNoPhone"
+#~ msgstr ""
+#~ "Trenger du hjelp? Kontakt <a href=\"mailto:"
+#~ "{$supportEmail}\">{$supportName}</a>"

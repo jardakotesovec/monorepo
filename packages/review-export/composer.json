@@ -1,0 +1,16 @@
+{
+    "name": "pkp/review-export",
+    "version": "4.0.x-dev",
+    "type": "library",
+    "description": "A review as PDF, HTML and XML: for OJS and OMP. A preprint server has no reviews.",
+    "license": "GPL-3.0-or-later",
+    "require": {
+        "mpdf/mpdf": "^8.2.5",
+        "pkp/core": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Pkp\\ReviewExport\\": "src/"
+        }
+    }
+}

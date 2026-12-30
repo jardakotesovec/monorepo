@@ -1,0 +1,9 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "installer.locale.maybeIncomplete"
+msgstr "표시한 언어는 아직 완성되지 않았습니다."

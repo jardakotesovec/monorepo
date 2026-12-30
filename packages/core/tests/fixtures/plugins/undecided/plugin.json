@@ -1,0 +1,7 @@
+{
+    "name": "undecided",
+    "title": "Does not say for which application it is",
+    "version": "1.0.0",
+    "namespace": "Undecided\\",
+    "provider": "UndecidedPlugin"
+}

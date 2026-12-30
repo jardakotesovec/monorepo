@@ -1,0 +1,11 @@
+{
+    "name": "reviews-report",
+    "apps": ["ojs", "omp"],
+    "title": "plugins.reports.reviews.displayName",
+    "description": "plugins.reports.reviews.description",
+    "version": "2.0.0",
+    "namespace": "ReviewsReport\\",
+    "provider": "ReviewsReportPlugin",
+    "settingsName": "reviewreportplugin",
+    "enabledByDefault": true
+}

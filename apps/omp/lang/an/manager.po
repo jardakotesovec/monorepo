@@ -1,0 +1,437 @@
+msgid ""
+msgstr ""
+"Language: an\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "s'Asegure que ha triau un formulario de revisión valido."
+
+msgid "manager.series.open"
+msgstr "Ubrir ninvios"
+
+msgid "manager.series.readingTools"
+msgstr "Ferramientas de lectura"
+
+msgid "manager.series.submissionReview"
+msgstr "No s'avaluarán per pars"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "No se requiere un resumen"
+
+msgid "manager.settings"
+msgstr "Achustes"
+
+msgid "manager.people.allUsers"
+msgstr "Toz los usuarios/as rechistraus"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Asignar un rol a un usuario/a existent"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"Tríe un usuario/a pa atribuyir-le las autorías de l'anterior usuario/a, "
+"editar asignacions, etc."
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"Deshabilitar este usuario/a? Esta acción no permitirá a l'usuario/a iniciar "
+"sesión en o sistema. \n"
+"\n"
+"Opcionalment puede indicar lo motivo per lo cual s'ha deshabilitau la cuenta."
+
+msgid "manager.system.readingTools"
+msgstr "Ferramientas de lectura"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Conteniu"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Anyadir un elemento \"Sobre\""
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Anyadir un elemento de lista de comprebación"
+
+msgid "manager.setup.addItem"
+msgstr "Anyadir elemento"
+
+msgid "manager.setup.addNavItem"
+msgstr "Anyadir elemento"
+
+msgid "manager.setup.addSponsor"
+msgstr "Anyadir patrocinador"
+
+msgid "manager.setup.announcements"
+msgstr "Avisos"
+
+msgid "manager.setup.copyediting"
+msgstr "Correctors/as d'estilo"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "Instruccions de corrección d'orichinals"
+
+msgid "manager.setup.coverage"
+msgstr "Cobertura"
+
+msgid "manager.setup.details"
+msgstr "Detalles"
+
+msgid "manager.setup.discipline"
+msgstr "Disciplina academica y subdisciplinas"
+
+msgid "manager.setup.disciplineExamples"
+msgstr ""
+"(p. eix., historia, educación, sociolochía, psicolochía, estudios culturals, "
+"dreito)"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "En plegar a la fase d'edición"
+
+msgid "manager.setup.editorDecision"
+msgstr "Decisión d'o editor/a"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Adreza pa los mensaches tornaus"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr ""
+"Si un correu electronico no se puede ninviar, se recibirá un mensache "
+"d'error en esta adreza."
+
+msgid "manager.setup.emails"
+msgstr "Identificación d'o correu electronico"
+
+msgid "manager.setup.emailSignature"
+msgstr "Sinyatura"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Habilitar avisos"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Amostrar en a pachina d'inicio"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"Cantidat d'avisos que amostrar en a pachina d'inicio. lo Deixe vuedo pa no "
+"amostrar garra."
+
+msgid "manager.setup.focusScope"
+msgstr "Enfoque y aconsiga"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Instruccions d'indexación pa los autors/as"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Especifique lo correu electronico de contacto prencipal."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Especifique lo nombre d'o contacto prencipal."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Especifique lo numero de revisors/as per ninvio."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Especifique lo correu electronico secundario."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Especifique lo nombre secundario."
+
+msgid "manager.setup.generalInformation"
+msgstr "Información cheneral"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Paso 1. Profundizar en os detalles"
+
+msgid "manager.setup.guidelines"
+msgstr "Indicacions"
+
+msgid "manager.setup.information"
+msgstr "Información"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Pa autors/as"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Pa bibliotecarios/as"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Pa lectors/as"
+
+msgid "manager.setup.institution"
+msgstr "Institución"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Elementos per pachina"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"Limitar lo numero de ítems (per eixemplo, ninvios, usuarios/as u asignacions "
+"d'edición) que amostrar en una lista antes d'amostrar los ítems subsiguients "
+"en unatra pachina."
+
+msgid "manager.setup.layoutAndGalleys"
+msgstr "Maquetadors/as"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "Instruccions de maquetación"
+
+msgid "manager.setup.layoutTemplates.title"
+msgstr "Títol"
+
+msgid "manager.setup.lists"
+msgstr "Listas"
+
+msgid "manager.setup.settings"
+msgstr "Achustes"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"Acceso y seguranza, planificación, avisos, corrección d'orichinals, "
+"maquetación y revisión."
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Chestión d'os pasos basicos d'a editorial"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Chestión y configuración d'a publicación"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "No se cargó garra fichero d'imachen."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "No se cargó garra fuella d'estilo."
+
+msgid "manager.setup.note"
+msgstr "Nota"
+
+msgid "manager.setup.numPageLinks"
+msgstr "Vinclos d'a pachina"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr ""
+"Limitar lo numero de vinclos que amostrar en as pachinas subsiguients d'una "
+"lista."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN en linia"
+
+msgid "manager.setup.policies"
+msgstr "Politicas"
+
+msgid "manager.setup.printIssn"
+msgstr "Imprentar ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Instruccions de corrección de prebas"
+
+msgid "manager.setup.proofreading"
+msgstr "Correctors/as de prebas"
+
+msgid "manager.setup.publisher"
+msgstr "Editorial"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Vinclos de referencia"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr ""
+"Los usuarios/as han de rechistrar-se y iniciar sesión pa veyer lo conteniu "
+"de acceso ubierto."
+
+msgid "manager.setup.reviewOptions"
+msgstr "Opcions de revisión"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Recordatorios de correu automaticos"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"Los editors/as pueden cualificar a los revisors/as en una escala de cinco "
+"puntos dimpués de cada revisión."
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Restrinchir l'acceso a lo fichero"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "Acceso pa los revisors/as"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Acceso pa revisors/as con un solo clic"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr ""
+"Incluyir un vinclo seguro en o correu electronico d'invitación pa los "
+"revisors/as."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "Cualificación d'os revisors/as"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "Recordatorios pa los revisors/as"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "Politica de revisión"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Indización en buscadores"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"Aduye a buscadores como Google a descubrir y amostrar lo suyo puesto. Pa ixo "
+"le animamos a ninviar lo suyo <a href=\"{$sitemapUrl}\" target=\"_blank\""
+">mapa d'o puesto</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Seccions y editors/as de seccions"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr ""
+"Amostrar siempre los vinclos de galeradas y indicar que l'acceso ye "
+"restrinchiu."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Acceso a lo puesto"
+
+msgid "manager.setup.subjectExamples"
+msgstr ""
+"(p. eix., fotosintesi; foraus negros; Teorema d'as cuatro colors; Teoría de "
+"Bayes)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Parolas clau"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr ""
+"Proporcione eixemplos de parolas clau y temas que sirvan de guía pa los "
+"autors/as"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Indicacions pa lo ninvio"
+
+msgid "manager.setup.submissions.description"
+msgstr ""
+"Indicacions pa los autors/as, dreitos d'autor/a y indexación (incluyiu lo "
+"rechistro)."
+
+msgid "manager.setup.typeExamples"
+msgstr ""
+"(p. eix., investigación historica; cuasi experimental; analisi literaria; "
+"enquesta/columbrada)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Tipo (metodo/enfoque)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr ""
+"Proporcione eixemplos de tipos d'investigación, metodos y enfoques pa este "
+"campo"
+
+msgid "manager.setup.userRegistration"
+msgstr "Rechistro d'usuarios/as"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Títol en formato de texto"
+
+msgid "manager.setup.publicationFormat.code"
+msgstr "Formato"
+
+msgid "manager.setup.files"
+msgstr "Fichers"
+
+msgid "grid.genres.title.short"
+msgstr "Components"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Visualizacions totals d'o fichero per data"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Lo nombre d'o tipo de pago"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "L'amonto d'o pago"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "La moneda de l'importe d'o pago, per eixemplo USD"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.explainDois"
+msgstr ""
+"Tríe los obchectos de publicación que tendrán Identificadors d'Obchectos "
+"Dichitals (Dichital Object Identifier, DOI) asignaus:"
+
+msgid "doi.manager.settings.enableSubmissionFileDoi"
+msgstr "Fichers"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Reasignar DOIs"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Seguro que quiere eliminar toz los DOI existents?"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.description"
+msgstr "Lo DOI ha d'empecipiar con {$prefix}."
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Asignar"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "Lo DOI no puede estar asignau perque falta lo sufixo personalizau."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "Lo DOI no puede estar asignau perque contiene un patrón irresoluble."
+
+msgid "doi.editor.canBeAssigned"
+msgstr ""
+"Esto ye una previsualización d'o DOI. Tríe la caixeta de verificación y alce "
+"lo formulario pa asignar lo DOI."
+
+msgid "doi.editor.assigned"
+msgstr "S'ha asignau un DOI a este {$pubObjectType}."
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr ""
+"Lo sufixo DOI proporcionau ya ye en uso per unatro obchecto publicau. "
+"Introduzca un sufixo DOI solo pa cada obchecto."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Limpiar"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Seguro que quiere eliminar lo DOI existent?"
+
+msgid "doi.editor.assignDoi"
+msgstr "Asignar lo DOI {$pubId} a este {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "Lo DOI no puede estar asignau perque falta lo sufixo personalizau."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr ""
+"Lo DOI {$pubId} no puede estar asignau perque contiene un patrón irresoluble."
+
+msgid "doi.editor.missingPrefix"
+msgstr "Lo DOI ha d'empecipiar con {$doiPrefix}."
+
+msgid "doi.editor.preview.publication"
+msgstr "Lo DOI d'esta publicación será {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "No s'ha asignau garra DOI a esta publicación."
+
+msgid "doi.editor.preview.objects"
+msgstr "Elemento"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Galeradas completas"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Nueva versión creada"

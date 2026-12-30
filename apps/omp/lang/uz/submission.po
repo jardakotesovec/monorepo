@@ -1,0 +1,39 @@
+msgid ""
+msgstr ""
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.round"
+msgstr "{$round} &nbsp; bosqich"
+
+msgid "submissions.queuedReview"
+msgstr "Taqrizda"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "... da yangi yuborishni boshlash"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Yangi ariza yuborish"
+
+msgid "submission.submit.upload"
+msgstr "Юклаш"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Maxfiylik bayonoti"
+
+msgid "submission.submit.contributorRole"
+msgstr "Ishtirokchining roli"
+
+msgid "submission.submit.nextSteps"
+msgstr "Кейинги қадам"
+
+msgid "submission.submit.userGroup"
+msgstr "... rolida yuborish"
+
+msgid "submission.complete"
+msgstr "Tasdiqlangan"
+
+msgid "submission.incomplete"
+msgstr "Tasdiqlash kutilmoqda"

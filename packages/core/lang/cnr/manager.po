@@ -1,0 +1,286 @@
+# Milutin Markovic <admin@fcjk.me>, 2025.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cnr\n"
+"Language-Team: Montenegrin <http://translate.pkp.sfu.ca/projects/pkp-lib/manager/cnr/>\n"
+"Last-Translator: Milutin Markovic <admin@fcjk.me>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2025-03-12 15:24+0000\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+#, fuzzy
+msgid "manager.website.information"
+msgstr "Informacije"
+
+#, fuzzy
+msgid "manager.website.appearance"
+msgstr "Izgled"
+
+msgid "manager.website.imageFileRequired"
+msgstr "Fajl slike je neophodan. Provjerite da li ste odabrali i dostavili fajl."
+
+msgid "manager.announcements"
+msgstr "Obaveštenja"
+
+msgid "manager.announcements.confirmDelete"
+msgstr "Da li ste sigurni da želite da trajno obrišete ovo obaveštenje?"
+
+msgid "manager.announcements.create"
+msgstr "Napravi novo obaveštenje"
+
+#, fuzzy
+msgid "manager.announcements.createTitle"
+msgstr "Napravi"
+
+msgid "manager.announcements.dateExpire"
+msgstr "Ističе"
+
+msgid "manager.announcements.datePublish"
+msgstr "Objavljeno"
+
+msgid "manager.announcements.deleteAnnouncement"
+msgstr "Izbrišite obavijest"
+
+msgid "manager.announcements.edit"
+msgstr "Izmijeni obaveštenje"
+
+msgid "manager.announcements.editTitle"
+msgstr "Izmijeni"
+
+msgid "manager.announcements.form.dateExpireDayIncompleteDate"
+msgstr "Molimo odaberite godinu i/ili mjesec kao dodatak datuma dana isticanja."
+
+msgid "manager.announcements.form.dateExpire"
+msgstr "Datum isticanja"
+
+msgid "manager.users"
+msgstr "Korisnici"
+
+msgid "manager.workflow"
+msgstr "Proces rada"
+
+msgid "manager.workflow.title"
+msgstr "Podešavanje procesa rada"
+
+msgid "manager.distribution"
+msgstr "Distribucija"
+
+msgid "manager.website"
+msgstr "Sajt"
+
+msgid "manager.website.title"
+msgstr "Podešavanja sajta"
+
+msgid "stats.editorialActivity"
+msgstr "Urednička aktivnost"
+
+msgid "manager.distribution.title"
+msgstr "Podešavanje distribucije"
+
+msgid "manager.statistics.reports"
+msgstr "Izvještaji"
+
+msgid "manager.announcementTypes"
+msgstr "Tipovi obavještenja"
+
+msgid "manager.announcementTypes.createTitle"
+msgstr "Kreiraj"
+
+msgid "manager.announcementTypes.form.typeName"
+msgstr "Ime"
+
+msgid "manager.dois.registration.viewError"
+msgstr "Pogledaj grešku"
+
+msgid "manager.emails.disable"
+msgstr "Onemogući"
+
+msgid "manager.emails.emailTemplates"
+msgstr "Obrasci e-pošte"
+
+msgid "manager.emails.enable"
+msgstr "Omogući"
+
+msgid "manager.files.uploadFile"
+msgstr "Učitaj fajl"
+
+msgid "manager.people.disable"
+msgstr "Onemogući"
+
+msgid "manager.people.editProfile"
+msgstr "Uredi profil"
+
+msgid "manager.people.enable"
+msgstr "Omogući"
+
+msgid "manager.people.mergeUser"
+msgstr "Spoji korisnika"
+
+msgid "manager.people.mergeUsers.confirm"
+msgstr ""
+"Da li ste sigurni da želite da spojite korisničke naloge {$oldAccountCount} "
+"u nalog sa korisničkim imenom \"{$newUsername}\"? odabrani nalozi "
+"{$oldAccountCount} više neće postojati. Ovo je nepovratna radnja."
+
+msgid "manager.people.mergeUsers"
+msgstr "Spoji korisnike"
+
+msgid "manager.people.noneEnrolled"
+msgstr "Nema evidentiranih korisnika."
+
+msgid "manager.people.remove"
+msgstr "Ukloni"
+
+msgid "manager.plugins.disable"
+msgstr "Onemogući"
+
+msgid "manager.plugins.enable"
+msgstr "Omogući"
+
+msgid "manager.readingTools"
+msgstr "Alati za čitanje"
+
+msgid "manager.statistics.counterR5Report.settings.startDate"
+msgstr "Datum početka"
+
+msgid "manager.statistics.counterR5Report.settings.endDate"
+msgstr "Datum završetka"
+
+msgid "manager.setup.masthead"
+msgstr "Uprava"
+
+msgid "manager.setup.keyInfo"
+msgstr "Ključne informacije"
+
+msgid "manager.setup.keyInfo.description"
+msgstr "Popis urednika, menadžera i drugih osoba povezanih s časopisom."
+
+msgid "manager.setup.reviewOptions.automatedRemindersDisabled"
+msgstr "<strong>Napomena:</strong> Da biste aktivirali ovu opciju, administrator stranice mora omogućiti <tt>scheduled_tasks</tt> opciju u konfiguracijskom fajlu (što možda neće biti moguće na svim serverima), kao što je pojašnjeno u OJS dokumentaciji."
+
+msgid "manager.subscriptionPolicies.expiryRemindersDisabled"
+msgstr "<strong>Napomena:</strong> Da bi aiktivirali ove mogućnosti administrator mora omogućiti <tt>scheduled_tasks</tt> opciju u konfiguracionom fajlu za OJS. Moguće je da su potrebna dodatna podešavanja servera da bi se podržala ova funkcija (što možda nije moguće na svim serverima) kao što je naznačeno u dokumentaciji za OJS."
+
+msgid "manager.subscriptionPolicies.openAccessNotificationDisabled"
+msgstr "<strong>Napomena:</strong> Da bi aktivirali ove mogućnosti administrator mora omogućiti <tt>scheduled_tasks</tt> opciju u konfiguracionom fajlu za OJS. Mogće je da su potrebna dodatna podešavanja servera da bi se podržala ova funkcija (što možda nije moguće na svim serverima) kao što je naznačeno u dokumentaciji za OJS."
+
+msgid "manager.importExport.status.done"
+msgstr "Završeno"
+
+msgid "manager.statistics.reports.counter.institution"
+msgstr "Čitaoci"
+
+msgid "manager.setup.doiPrefix"
+msgstr "DOI prefiks"
+
+msgid "manager.setup.copyrightNotice"
+msgstr "Autorska prava"
+
+msgid "manager.setup.authorGuidelines"
+msgstr "Smjernice za autore"
+
+msgid "manager.setup.competingInterests"
+msgstr "Sukob interesa"
+
+msgid "manager.setup.noTemporaryFile"
+msgstr "Fajl koji ste učitali nije pronađen. Pokušajte ga ponovno učitati."
+
+msgid "manager.setup.openAccessPolicy"
+msgstr "Otvoreni pristup"
+
+msgid "manager.setup.principalContact"
+msgstr "Glavni kontakt"
+
+msgid "manager.setup.privacyStatement"
+msgstr "Izjava o privatnosti"
+
+msgid "manager.plugins.pluginGallery.status"
+msgstr "Status"
+
+msgid "manager.paymentMethod.method"
+msgstr "Metod plaćanja"
+
+msgid "manager.paymentMethod.currency"
+msgstr "Valuta"
+
+msgid "settings.libraryFiles.category.other"
+msgstr "Ostalo"
+
+msgid "manager.setup.genres.label"
+msgstr "Tip fajla"
+
+msgid "manager.reviewFormElements.description"
+msgstr "Opis"
+
+msgid "manager.statistics.reports.users"
+msgstr "Korisnici"
+
+msgid "manager.setup.permissions"
+msgstr "Dozvole"
+
+msgid "doi.manager.settings.doiPrefix"
+msgstr "DOI prefiks"
+
+msgid "grid.category.path"
+msgstr "Putanja"
+
+msgid "manager.distribution.access"
+msgstr "Pristup"
+
+msgid "manager.setup.enableOai"
+msgstr "Uključi OAI"
+
+msgid "manager.setup.enableOai.description"
+msgstr "Pružanje metapodataka vanjskim uslugama indeksiranja kroz <a href=\"https://www.openarchives.org/\">Open Archives Initiative</a>."
+
+msgid "manager.setup.reviewOptions.numWeeksPerReview"
+msgstr "Dozvoljen broj nedelja da se završi recenzija"
+
+msgid "plugins.importexport.common.missingRequirements"
+msgstr "Zahtijevi dodatka nisu ispunjeni"
+
+msgid "manager.payment.details"
+msgstr "Detalji"
+
+msgid "manager.payment.noPayments"
+msgstr "Bez uplata"
+
+msgid "manager.payment.paymentId"
+msgstr "ID plaćanja"
+
+msgid "manager.payment.paymentMethod"
+msgstr "Metod plaćanja"
+
+msgid "manager.payment.paymentType"
+msgstr "Tip plaćanja"
+
+msgid "manager.payment.amount"
+msgstr "Iznos"
+
+msgid "plugins.importexport.common.settings.form.password"
+msgstr "Lozinka"
+
+msgid "manager.navigationMenus.form.content"
+msgstr "Sadržaj"
+
+msgid "manager.navigationMenu.unassigned"
+msgstr "Nedodijeljeno"
+
+msgid "grid.category.name"
+msgstr "Ime"
+
+msgid "grid.category.description"
+msgstr "Opis"
+
+msgid "mailable.decision.resubmit.notifyAuthor.name"
+msgstr "Vratiti na recenziju"
+
+msgid "mailable.reviewRemind.name"
+msgstr "Podśetnik za recenziji"
+
+msgid "manager.userComment.all"
+msgstr "Sve"

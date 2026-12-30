@@ -1,0 +1,89 @@
+msgid ""
+msgstr ""
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "الملخص"
+
+msgid "article.authors"
+msgstr "المؤلفون"
+
+msgid "article.details"
+msgstr "التفاصيل"
+
+msgid "article.metadata"
+msgstr "البيانات الوصفية"
+
+msgid "article.subject"
+msgstr "الكلمات المفتاحية"
+
+msgid "common.payment"
+msgstr "دفع مال"
+
+msgid "editor.article.coverImage"
+msgstr "صورة الغلاف"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "النماذج"
+
+msgid "manager.language.submissions"
+msgstr "طلبات النشر"
+
+msgid "manager.language.ui"
+msgstr "واجهة المستخدم"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"على المستخدمين التسجيل في الموقع والدخول فيه لمعاينة المحتوى المتاح للوصول "
+"المفتوح."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (غير فعال)"
+
+msgid "reviewer.article.recommendation"
+msgstr "التوصيات"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "خطوات التحكيم"
+
+msgid "search.authorDetails"
+msgstr "تفاصيل المؤلف"
+
+msgid "search.results.orderBy"
+msgstr "فرز النتائج حسب"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "للمؤلف والمحرر"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "للمحرر حصراً"
+
+msgid "submission.copyediting"
+msgstr "التدقيق"
+
+msgid "submission.logType.review"
+msgstr "التحكيم"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "قائمة إجراءات طلب النشر"
+
+msgid "submissions.published"
+msgstr "منشور"
+
+msgid "user.profile.profileImage"
+msgstr "صورة الملف التعريفي"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "عليك الموافقة على فقرات بيان الخصوصية في هذا الموقع."
+
+msgid "editor.issues.pages"
+msgstr "الصفحات"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "هذا الرابط سيتم عرضه فقط عندما تقوم بتعبئة معلومات الاتصال المتوضعة ضمن: الإعدادات > معلومات الاتصال."

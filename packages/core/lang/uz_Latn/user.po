@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: uz_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "user.name"
+msgstr "Ism"
+
+msgid "user.profile.form.profileImage"
+msgstr "Profil tasviri"
+
+msgid "user.login.registerNewAccount"
+msgstr "Ro'yxatdan o'tish"
+
+msgid "user.register"
+msgstr "Ro'yxatdan o'tish"
+
+msgid "user.role.author"
+msgstr "Muallif"
+
+msgid "user.title"
+msgstr "Sarlavha"
+
+msgid "user.profile.contact"
+msgstr "Aloqa"
+
+msgid "user.apiKey.remove"
+msgstr "O'chirish"
+
+msgid "orcid.manager.settings.orcidClientId"
+msgstr "Mijoz identifikatori"

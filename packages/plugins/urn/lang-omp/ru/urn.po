@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Включает присвоение единообразных имен ресурсов (Uniform Resource Name, URN) книгам, главам, видам изданий и файлам в OMP."
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Монографии"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Главы"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Форматы публикации"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Файлы"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Используйте шаблон, введенный ниже, для генерации суффиксов DOI. Используйте %p для абревиатуры издательства, %m для идентификатора монографии, %c для идентификатора главы, %f для идентификатора формата публикации, %s для идентификатора файла и %x для \"Идентификатора пользователя\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "для монографий"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.chapters"
+msgstr "для глав"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "для форматов изданий"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.files"
+msgstr "для файлов"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Пожалуйста, введите шаблон суффикса URN для монографий."
+
+msgid "plugins.pubIds.urn.manager.settings.urnChapterSuffixPatternRequired"
+msgstr "Пожалуйста, введите шаблон суффикса URN для глав."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Пожалуйста, введите пример суффикса URN для форматов публикаций."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSubmissionFileSuffixPatternRequired"
+msgstr "Пожалуйста, введите шаблон суффикса URN для файлов."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%p.%m для монографий<br />%p.%m.c%c для глав<br />%p.%m.%f для форматов публикаций<br />%p.%m.%s для файлов."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Вы не можете сгенерировать URN, так как для одной или нескольких частей шаблона URN не хватает данных. Вам может быть необходимо назначить публикацию в конкретный выпуск, задать ID издателя или ввести номера страниц."

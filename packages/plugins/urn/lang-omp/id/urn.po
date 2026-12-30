@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Monograf"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Bab"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "File"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "untuk monograf"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.chapters"
+msgstr "untuk bab"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "untuk format publikasi"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.files"
+msgstr "untuk file"
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr ""
+"Anda tidak dapat membuat URN karena satu atau lebih bagian dari pola URN "
+"kehilangan data. Anda mungkin perlu menetapkan publikasi ke sebuah volume/"
+"isu tertentu, mengatur ID penerbit atau memasukkan nomor halaman."

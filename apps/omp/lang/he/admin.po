@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "נדרשת כותרת."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "דרוש נתיב (path)."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"הנתיב יכול לכלול אותיות בלבד, מספרים והתווים _ ו- -. עליו להתחיל ולהסתיים "
+"באות או במספר."

@@ -18,12 +18,12 @@
 			:type="store.type"
 			:title="t('submission.views')"
 			:caption="
-				store.type === 'galley'
+				store.type === 'file'
 					? t('stats.publications.totalGalleyViews.timelineInterval')
 					: t('stats.publications.totalAbstractViews.timelineInterval')
 			"
 			:value-label="
-				store.type === 'galley'
+				store.type === 'file'
 					? t('stats.fileViews')
 					: t('submission.abstractViews')
 			"

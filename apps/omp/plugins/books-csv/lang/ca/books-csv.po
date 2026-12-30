@@ -1,0 +1,19 @@
+msgid ""
+msgstr ""
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.csv.displayName"
+msgstr "Mòdul d'importació de contingut delimitat per tabuladors (TSV)"
+
+msgid "plugins.importexport.csv.description"
+msgstr ""
+"Importar trameses a les publicacions des de les dades delimitades per "
+"tabuladors."
+
+msgid "plugins.importexport.csv.noSeries"
+msgstr ""
+"La ruta de la sèrie {$seriesPath} no existeix. Impossible afegir-la a "
+"aquesta tramesa."

@@ -1,0 +1,10 @@
+# What models have beside their own code. Included by the phpstan.neon of each application.
+parameters:
+    bootstrapFiles:
+        - bootstrap.php
+
+services:
+    -
+        class: Pkp\Core\PHPStan\FieldPropertyExtension
+        tags:
+            - phpstan.broker.propertiesClassReflectionExtension

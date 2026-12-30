@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "installer.contentsOfConfigFile"
+msgstr "कॉन्फ़िगरेशन फ़ाइल की सामग्री"
+
+msgid "installer.databaseDriver"
+msgstr "डेटाबेस ड्राइवर"
+
+# (pofilter) endpunc: Different punctuation at the end
+# (pofilter) simplecaps: Different capitalization
+msgid "installer.locale.maybeIncomplete"
+msgstr "चिह्नित लोकेल अपूर्ण हो सकते हैं।"
+
+msgid "installer.timezone"
+msgstr "समय क्षेत्र"

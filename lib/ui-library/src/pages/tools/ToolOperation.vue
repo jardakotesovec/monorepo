@@ -2,6 +2,9 @@
 	<p v-if="operation.description" class="mb-4 max-w-4xl text-base-normal">
 		{{ operation.description }}
 	</p>
+	<Notification v-if="operation.notice" type="warning" class="mb-4 max-w-4xl">
+		<span v-strip-unsafe-html="operation.notice" />
+	</Notification>
 	<BuiltForm
 		:id="`tool_${tool.name}_${operation.name}`"
 		:key="version"
@@ -14,6 +17,7 @@
 <script setup>
 import {ref} from 'vue';
 import BuiltForm from '@/components/Form/BuiltForm.vue';
+import Notification from '@/components/Notification/Notification.vue';
 import {useModal} from '@/composables/useModal';
 import ToolRunModal from '@/managers/ToolRunManager/ToolRunModal.vue';
 import {buildToolForm} from './toolForm.js';

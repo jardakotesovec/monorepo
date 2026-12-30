@@ -94,7 +94,7 @@ import {escapeHtml} from '@/utils/html';
 import {getDoiKey} from './doiItems.js';
 import DoiStatus from './DoiStatus.vue';
 
-/** The DOIs of one version or of an issue, to read or to edit */
+/** The DOIs of one version, or of something that has none, to read or to edit */
 defineProps({
 	/** From the API */
 	dois: {type: Array, required: true},

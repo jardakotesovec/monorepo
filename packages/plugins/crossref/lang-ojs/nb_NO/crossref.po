@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.crossref.error.issnNotConfigured"
+msgstr "Et ISSN for tidsskriftet har ikke blitt konfigurert! Du må legge til et ISSN-nummer i siden <a href=\"{$journalSettingsUrl}\" target=\"_blank\">Tidsskriftsinstillinger</a>."
+
+msgid "plugins.importexport.crossref.registrationIntro"
+msgstr "<p>Hvis du ønsker å bruke denne programtillegget til å registrere Digital Object Identifiers (DOI-er) direkte hos <a href=\"http://www.crossref.org/\">Crossref</a>, må du legge inn <a href=\"https://www.crossref.org/documentation/member-setup/account-credentials/\">påloggingsopplysningene for Crossref-kontoen din</a> i feltene for brukernavn og passord nedenfor.</p>\n<p>Avhengig av Crossref-medlemskapet ditt finnes det to måter å skrive inn brukernavn og passord på:</p>\n<ul>\n<li>Hvis du bruker en organisasjonskonto, legg inn <a href=\"https://www.crossref.org/documentation/member-setup/account-credentials/#00376\">delt brukernavn og passord</a></li>\n<li>Hvis du bruker en <a href=\"https://www.crossref.org/documentation/member-setup/account-credentials/#00368\">personlig konto</a>, skriver du inn e-postadressen din og rollen i brukernavnfeltet. Brukernavnet vil se slik ut: email@example.com/rolle</li>\n<li>Hvis du ikke kjenner til eller har tilgang til påloggingsopplysninger hos Crossref, kan du kontakte <a href=\"https://support.crossref.org/\">Crossref support</a> for hjelp. Uten påloggingsopplysninger kan du fortsatt eksportere metadata i Crossref XML-format, men du kan ikke registrere DOI-ene dine hos Crossref fra OJS.</li>\n</ul>"
+
+msgid "plugins.importexport.crossref.error.publisherNotConfigured"
+msgstr "Et utgiver for tidsskriftet er ikke konfigurert! Du må legge til en utgiverinstitusjon på <a href=\"{$journalSettingsUrl}\" target=\"_blank\">Journal Settings Page</a>."

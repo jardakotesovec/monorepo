@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Language: rue\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.announcements.form.title"
+msgstr "Наголовок"
+
+msgid "manager.announcements.title"
+msgstr "Наголовок"
+
+msgid "manager.institutions.form.ipRanges"
+msgstr "обсяг IP"
+
+msgid "manager.groups.title"
+msgstr "Наголовок"
+
+msgid "manager.statistics.counterR5Report.settings.itemId"
+msgstr "Ідентыфікатор зголошыня"
+
+msgid "manager.setup.copyrightNotice"
+msgstr "Авторскы права"
+
+msgid "manager.setup.authorGuidelines"
+msgstr "Вказівкы для авторів"
+
+msgid "manager.setup.openAccessPolicy"
+msgstr "Політыка отвертого доступу"
+
+msgid "manager.setup.privacyStatement"
+msgstr "Політыка приватности"
+
+msgid "manager.reviewForms.inReview"
+msgstr "В рецензиі"
+
+msgid "manager.reviewForms.title"
+msgstr "Наголовок"
+
+msgid "manager.navigationMenus.form.title"
+msgstr "Наголовок"
+
+msgid "manager.navigationMenu.unassigned"
+msgstr "Неприписане"
+
+msgid "stats.file.type.suppFile"
+msgstr "Поміцничый файль"
+
+msgid "stats.submissionsActive"
+msgstr "Актывны зголошыня"
+
+msgid "mailable.decision.resubmit.notifyAuthor.name"
+msgstr "Вымагат ся поправок і новой рецензиі"
+
+msgid "manager.newSubmission"
+msgstr "Нове зголошыня"

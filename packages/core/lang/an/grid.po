@@ -1,0 +1,90 @@
+msgid ""
+msgstr ""
+"Language: an\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "grid.settings"
+msgstr "Achustes"
+
+msgid "grid.action.addItem"
+msgstr "Anyadir elemento"
+
+msgid "grid.action.addNote"
+msgstr "Anyadir nota"
+
+msgid "grid.action.export"
+msgstr "Exportar"
+
+msgid "grid.action.remove"
+msgstr "Eliminar"
+
+msgid "grid.action.edit"
+msgstr "Editar"
+
+msgid "grid.action.addAuthor"
+msgstr "Anyadir autor/a"
+
+msgid "grid.action.deleteAuthor"
+msgstr "Eliminar autor/a"
+
+msgid "grid.action.order"
+msgstr "Orden"
+
+msgid "grid.action.collapseAll"
+msgstr "Contrayer tot"
+
+msgid "grid.action.settings"
+msgstr "Achustes"
+
+msgid "grid.action.search"
+msgstr "Buscar"
+
+msgid "grid.action.bookInfo"
+msgstr "Información d'o ninvio"
+
+msgid "grid.columns.institution"
+msgstr "Institución"
+
+msgid "grid.action.addContributor"
+msgstr "Anyadir colaborador/a"
+
+msgid "grid.libraryFiles.column.files"
+msgstr "Fichers"
+
+msgid "grid.submissionChecklist.title"
+msgstr "Lista de verificación d'o ninvio"
+
+msgid "contributor.listPanel.preview.format"
+msgstr "Formato"
+
+msgid "contributor.listPanel.preview.publicationLists"
+msgstr "Listas de publicacions"
+
+msgid "grid.user.email"
+msgstr "Correu electronico"
+
+msgid "grid.user.mustChangePassword"
+msgstr "Cambiar clau"
+
+msgid "grid.user.selectUser"
+msgstr "Tríe un usuario/a"
+
+msgid "grid.user.mergeUsers"
+msgstr "Fusionar usuarios/as"
+
+msgid "grid.user.mergeUsers.mergeUser"
+msgstr "Fusionar usuario/a"
+
+msgid "grid.user.mergeUsers.allUsers"
+msgstr "Toz los usuarios/as rechistraus"
+
+msgid "grid.publication.itemSubmissionId"
+msgstr "Id. d'o ninvio"
+
+msgid "grid.action.view"
+msgstr "Veyer"
+
+msgid "author.users.contributor.name"
+msgstr "Nombre"

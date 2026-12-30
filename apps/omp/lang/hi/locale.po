@@ -1,0 +1,237 @@
+msgid ""
+msgstr ""
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "भुगतान"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "monograph.coverImage"
+msgstr "आवरण छवि"
+
+# (pofilter) startcaps: Different capitalization at the start
+msgid "monograph.accessLogoOpen.altText"
+msgstr "ओपन एक्सेस"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "दूरस्थ रूप से होस्ट की गई सामग्री का URL"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "प्रारूप स्वीकृति"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "स्वीकृत"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "अनुमोदन का इंतजार।"
+
+msgid "grid.catalogEntry.representativeName"
+msgstr "नाम"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "catalog.manage.series.onlineIssn"
+msgstr "ऑनलाइन ISSN"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "catalog.manage.series.printIssn"
+msgstr "ISSN प्रिंट करें"
+
+msgid "catalog.published"
+msgstr "प्रकाशित"
+
+msgid "catalog.categories"
+msgstr "श्रेणियाँ"
+
+msgid "common.moreInfo"
+msgstr "अधिक जानकारी"
+
+msgid "navigation.catalog.administration.categories"
+msgstr "श्रेणियाँ"
+
+msgid "navigation.infoForLibrarians"
+msgstr "लाइब्रेरियन के लिए"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "लाइब्रेरियन के लिए सूचना"
+
+msgid "navigation.published"
+msgstr "प्रकाशित"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "प्रस्ताव प्रस्तुत करें"
+
+msgid "user.noRoles.regReviewer"
+msgstr "एक समीक्षक के रूप में पंजीकृत करें"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "user.noRoles.regReviewerClosed"
+msgstr "एक समीक्षक के रूप में पंजीकरण करें: वर्तमान में समीक्षक पंजीकरण अक्षम है।"
+
+# (pofilter) brackets: Added '{', '}'
+# (pofilter) endpunc: Different punctuation at the end
+# (pofilter) pythonbraceformat: Unknown named placeholders in translation: {$ userGroup}
+msgid "user.reviewerPrompt.userGroup"
+msgstr "हां, {$userGroup} भूमिका का अनुरोध करें।"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "user.register.otherContextRoles"
+msgstr "निम्नलिखित भूमिकाओं का अनुरोध करें।"
+
+msgid "user.register.privacyStatement"
+msgstr "गोपनीयता वाले कथन"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "आपके द्वारा दर्ज किया गया पासवर्ड लंबा नहीं है।"
+
+msgid "user.register.reviewerDescription"
+msgstr "साइट के लिए सबमिशन की सहकर्मी समीक्षा करने की इच्छा करना।"
+
+msgid "user.register.reviewerInterests"
+msgstr "समीक्षा संबंधी रुचियों (मूल क्षेत्रों और शोध विधियों) की पहचान करें:"
+
+msgid "about.editorialPolicies"
+msgstr "संपादकीय नीतियां"
+
+msgid "about.focusAndScope"
+msgstr "फोकस और स्कोप"
+
+msgid "about.submissions"
+msgstr "सबमिशन्स"
+
+msgid "about.onlineSubmissions.login"
+msgstr "लॉग इन करें"
+
+msgid "about.onlineSubmissions.register"
+msgstr "रजिस्टर करें"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "सबमिशन करने के लिए {$login} या {$register}।"
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} या {$viewSubmissions}।"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "एक नया सबमिशन करें"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "अपना अपूर्ण सबमिशन्स देखें"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "सबमिशन तैयारी चेकलिस्ट"
+
+msgid "about.copyrightNotice"
+msgstr "सर्वाधिकार सूचना"
+
+msgid "about.privacyStatement"
+msgstr "गोपनीयता वाले कथन"
+
+msgid "about.reviewPolicy"
+msgstr "पीर रिव्यु प्रक्रिया"
+
+msgid "about.publicationFrequency"
+msgstr "प्रकाशन की आवृत्ति"
+
+msgid "about.openAccessPolicy"
+msgstr "ओपन एक्सेस नीति"
+
+msgid "help.searchReturnResults"
+msgstr "खोज परिणामों पर वापस लौटें"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"{$round} सबमिशन {$submissionId} की समीक्षा {$reviewerName} द्वारा {$reviewDueDate} के "
+"लिए नियत तिथि निर्धारित की गई है।"
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"{$reviewerName} ने सबमिशन {$submissionId} के लिए राउंड {$round} रिव्यू को "
+"अस्वीकार कर दिया है।"
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"{$reviewerName} ने {$submissionId} के लिए दौर {$round} समीक्षा को स्वीकार कर "
+"लिया है।"
+
+msgid "log.editor.archived"
+msgstr "सबमिशन {$submissionId} को संग्रहीत किया गया है।"
+
+msgid "log.editor.editorAssigned"
+msgstr ""
+"{$editorName} को सबमिशन करने के लिए {$submissionId} संपादक के रूप में सौंपा गया है।"
+
+msgid "log.proofread.assign"
+msgstr ""
+"{$assignerName} ने {$proofreaderName} को प्रूफ़रीड सबमिशन {$submissionId} करने "
+"के लिए असाइन किया है।"
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} शेड्यूलिंग के लिए {$submissionId} जमा किया है।"
+
+msgid "notification.removedSubmission"
+msgstr "सबमिशन हटा दिया गया।"
+
+msgid "notification.type.editing"
+msgstr "संपादन कार्यक्रम"
+
+msgid "notification.type.reviewing"
+msgstr "आयोजन की समीक्षा करना"
+
+msgid "notification.type.site"
+msgstr "साइट आयोजन"
+
+msgid "notification.type.submissions"
+msgstr "सबमिशन आयोजन"
+
+msgid "notification.type.public"
+msgstr "सार्वजनिक घोषणाएँ"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "अनुमोदन का इंतजार।"
+
+msgid "payment.directSales.approved"
+msgstr "स्वीकृत"
+
+# (pofilter) startcaps: Different capitalization at the start
+msgid "payment.directSales.openAccess"
+msgstr "ओपन एक्सेस"
+
+msgid "submission.pdf.download"
+msgstr "इस पीडीएफ फाइल को डाउनलोड करें"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "catalog.coverImageTitle"
+msgstr "आवरण छवि"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "search.results.orderBy.article"
+msgstr "लेख का शीर्षक"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "search.results.orderBy.date"
+msgstr "प्रकाशन तिथि"
+
+# (pofilter) brackets: Added '(', ')'
+msgid "search.results.orderBy.popularityAll"
+msgstr "लोकप्रियता (सभी समय)"
+
+# (pofilter) brackets: Added '(', ')'
+msgid "search.results.orderBy.popularityMonth"
+msgstr "लोकप्रियता (अंतिम माह)"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "search.results.orderBy.relevance"
+msgstr "प्रासंगिकता"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "search.results.orderDir.asc"
+msgstr "आरोही"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "search.results.orderDir.desc"
+msgstr "अवरोही"

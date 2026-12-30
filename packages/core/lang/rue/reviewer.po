@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: rue\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "reviewer.submission.reviewerGuidelines"
+msgstr "Вказівкы для рецензентів"
+
+msgid "reviewer.submission.reviewRound.metadata.abstract"
+msgstr "Резуме"
+
+msgid "reviewer.complete"
+msgstr "Высланы рецензиі"
+
+msgid "openReview.sortByReviewRound"
+msgstr "Етап рецензиі"
+
+msgid "reviewer.submission.abstract"
+msgstr "Резуме"

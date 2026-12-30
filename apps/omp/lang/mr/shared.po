@@ -1,0 +1,83 @@
+msgid ""
+msgstr ""
+"Language: mr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "संपर्क"
+
+msgid "article.abstract"
+msgstr "गोषवारा"
+
+msgid "article.details"
+msgstr "विवरण"
+
+msgid "article.metadata"
+msgstr "प्राथमिक माहिती (मेटाडेटा)"
+
+msgid "article.subject"
+msgstr "शोधशब्द"
+
+msgid "common.payment"
+msgstr "शुल्क भरणा"
+
+msgid "editor.article.coverImage"
+msgstr "मुखपृष्ठप्रतिमा"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "फॉर्म्स"
+
+msgid "manager.language.submissions"
+msgstr "सादरीकरणे"
+
+msgid "manager.language.ui"
+msgstr "UI (वापरकर्ता संवाद-सेतू)"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"वापरकर्ते नोंदणीकृत असणे आणि मुक्त उपलब्ध लेखन वाचण्यासाठी त्यांनी लॉग-इन "
+"करणे आवश्यक आहे."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (निष्क्रिय)"
+
+msgid "reviewer.article.recommendation"
+msgstr "शिफारस"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "टप्प्यांचा आढावा घ्या"
+
+msgid "search.results.orderBy"
+msgstr "यादीचा अनुक्रम याप्रमाणे"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "केवळ संपादकाकरता"
+
+msgid "submission.copyediting"
+msgstr "कॉपीएडिट करणे (Copyediting)"
+
+msgid "submission.logType.review"
+msgstr "समीक्षण"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "सादरीकरणादरम्यान करावयाच्या कामांची यादी (चेकलिस्ट)"
+
+msgid "submissions.published"
+msgstr "प्रकाशित"
+
+msgid "user.profile.profileImage"
+msgstr "संक्षिप्त परिचय पृष्ठावरील प्रतिमा"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "या संकेतस्थळाच्या गोपनीयता विधानाला तुमची संमती आवश्यक आहे."
+
+msgid "editor.issues.pages"
+msgstr "पृष्ठे"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "तुम्ही सेटिंग्ज > संपर्क अंतर्गत संपर्क माहिती भरली असेल तरच हा दुवा (link) प्रदर्शित होईल."

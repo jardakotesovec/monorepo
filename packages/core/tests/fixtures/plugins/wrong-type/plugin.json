@@ -1,0 +1,9 @@
+{
+    "name": "wrong-type",
+    "apps": ["ojs", "omp", "ops"],
+    "title": "Has a text where true or false belongs",
+    "version": "1.0.0",
+    "namespace": "WrongType\\",
+    "provider": "WrongTypePlugin",
+    "siteWide": "no"
+}

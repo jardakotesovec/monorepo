@@ -1,0 +1,9 @@
+{
+    "name": "plain",
+    "apps": ["ojs", "omp", "ops"],
+    "title": "Plain",
+    "version": "1.0.0",
+    "namespace": "Plain\\",
+    "provider": "PlainTheme",
+    "parent": "default"
+}

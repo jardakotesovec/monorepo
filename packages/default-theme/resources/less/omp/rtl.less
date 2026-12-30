@@ -1,0 +1,72 @@
+// What only a press has, from right to left.
+body[dir="rtl"] {
+
+	.pkp_navigation_primary {
+
+		> li:first-child > a,
+		> li:first-child > button {
+			margin-left: 1em;
+			margin-right: 0;
+		}
+
+		// Open the first dropdown under its toggle, as from the keyboard
+		> li:first-child:hover ul {
+			transform: translate3d(14px, 40px, 0px);
+		}
+	}
+
+	// Monograph summary
+	.obj_monograph_summary {
+
+		@media(min-width: @screen-tablet) {
+
+			> * {
+				margin-right: 110px;
+				margin-left: 0;
+			}
+
+			.cover {
+				float: right;
+				margin-right: 0;
+				margin-left: inherit;
+			}
+		}
+	}
+
+	// The name of a button that is only a picture, which would make the page wider on this side
+	.header_viewable_file .download .label {
+		left: auto;
+		right: -9999px;
+
+		@media(min-width: @screen-tablet) {
+			right: auto;
+		}
+	}
+
+	// Catalog
+	.pkp_structure_main .page .monograph_count {
+		float: left;
+	}
+
+	// Pagination
+	.cmp_pagination {
+		text-align: left;
+
+		.prev {
+			float: right;
+			margin-left: 0.5em;
+
+			&:before {
+				margin-left: 0.5em;
+			}
+		}
+
+		.next {
+			margin-right: 0.5em;
+
+			&:after {
+				margin-right: 0.5em;
+			}
+		}
+	}
+}

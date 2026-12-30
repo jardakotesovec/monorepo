@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: rue\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "grid.action.addAuthor"
+msgstr "Додай автора"
+
+msgid "grid.action.deleteAuthor"
+msgstr "Усун автора"
+
+msgid "contributor.listPanel.preview.format"
+msgstr "Формат"
+
+msgid "grid.publication.itemSubmissionId"
+msgstr "Ідентыфікатор зголошыня"

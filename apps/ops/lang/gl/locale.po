@@ -1,0 +1,847 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: gl\n"
+
+msgid "about.authorGuidelines"
+msgstr "Directrices para o autor/a"
+
+msgid "about.contact"
+msgstr "Contacto"
+
+msgid "about.copyrightNotice"
+msgstr "Aviso de dereitos de autor/a"
+
+msgid "about.editorialPolicies"
+msgstr "Políticas editoriais"
+
+msgid "about.focusAndScope"
+msgstr "Enfoque e alcance"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Ir ao inicio de sesión"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Realizar un novo envío"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Rexistrarse"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Necesita {$login} ou {$register} para realizar un envío."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} ou {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Efectuar un novo envío á sección <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "Ver os seus envíos pendentes"
+
+msgid "about.openAccessPolicy"
+msgstr "Política de acceso libre"
+
+msgid "about.privacyStatement"
+msgstr "Declaración de privacidade"
+
+msgid "about.publicationFrequency"
+msgstr "Frecuencia de publicación"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Listaxe de verificación para preparar envíos"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Como parte integrante do proceso de envío, os autores/as teñen que asegurarse de que o seu envío cumpra todas as condicións que veñen a continuación.  No caso de non se seguiren estas directrices, os envíos poderanse devolver aos autores/as."
+
+msgid "about.submissions"
+msgstr "Envíos"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "A ruta só pode conter caracteres alfanuméricos, guións e guións baixos, e ten que empezar e acabar cun carácter alfanumérico."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Introduza unha ruta."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "É necesario un título."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "As configuracións rexionais marcadas poden estar incompletas."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>NOTA!</h4> <p>O sistema non puido modificar automaticamente o arquivo de configuración. Para aplicar os cambios na configuración cómpre abrir o arquivo <tt>config.inc.php</tt> nun editor de texto axeitado e substituír o seu contido polo que se encontra no campo de texto que se mostra a continuación.</p>"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Esta sección temática xa non acepta propostas."
+
+msgid "archive.archivesPageNumber"
+msgstr "Arquivos - Páxina {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Resumo"
+
+msgid "article.authors"
+msgstr "Autores/as"
+
+msgid "article.details"
+msgstr "Detalles"
+
+msgid "article.metadata"
+msgstr "Metadatos"
+
+msgid "article.subject"
+msgstr "Palabras clave"
+
+msgid "author.submit"
+msgstr "Novo envío"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} elementos"
+
+msgid "catalog.category.heading"
+msgstr "Tódolos elementos"
+
+msgid "common.homePageHeader.altText"
+msgstr "Cabeceira da páxina inicial"
+
+msgid "common.payment"
+msgstr "Pagamento"
+
+msgid "common.payments"
+msgstr "Pagamentos"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Análise de datos"
+
+msgid "default.genres.dataSet"
+msgstr "Conxunto de datos"
+
+msgid "default.genres.researchInstrument"
+msgstr "Instrumento de investigación"
+
+msgid "default.genres.researchMaterials"
+msgstr "Materiais de investigación"
+
+msgid "default.genres.researchResults"
+msgstr "Resultados da investigación"
+
+msgid "default.genres.sourceTexts"
+msgstr "Fontes do texto"
+
+msgid "default.genres.transcripts"
+msgstr "Transcricións"
+
+msgid "default.groups.abbrev.editor"
+msgstr "ER"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "RespSubs"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Revisor/a"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Responsable das subscricións"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Revisores/as"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Responsables das subscricións"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Asignar o DOI {$pubId} a este {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "Asignouse o DOI {$pubId}."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "Non se pode asignar o DOI porque falta o sufixo personalizado."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "Non se pode asignar o DOI {$pubId} porque contén un padrón sen resolver."
+
+msgid "doi.editor.assigned"
+msgstr "O DOI está asignado a este {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "O que ves é unha vista previa do DOI. Marque a caixa de verificación e garde o formulario para asignar o DOI."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Limpar"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Estás seguro/a de que desexas eliminar o DOI existente?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "Non se pode asignar o DOI porque falta o sufixo personalizado."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Asignar"
+
+msgid "doi.editor.doi.description"
+msgstr "O DOI debe comezar con {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "galerada"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "O sufixo DOI indicado xa está en uso para outro elemento publicado. Insira un sufixo DOI único para cada elemento."
+
+msgid "doi.editor.missingParts"
+msgstr ""
+"Non podes xerar un DOI porque faltan datos nunha ou máis partes do padrón "
+"DOI."
+
+msgid "doi.editor.missingPrefix"
+msgstr "O DOI debe comezar por {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "Non se pode asignar o DOI porque contén un padrón sen resolver."
+
+msgid "doi.editor.preview.objects"
+msgstr "Elemento"
+
+msgid "doi.editor.preview.publication"
+msgstr "O DOI desta publicación será {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Non se asignou un DOI a esta publicación."
+
+msgid "doi.manager.displayName"
+msgstr "DOIs"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Reasignar os DOIs"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Estás seguro/a de que desexas eliminar todos os DOIs existentes?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Se cambia a configuración do DOI, os DOI xa asignados non se verán afectados. Unha vez gardada a configuración do DOI, use este botón para borrar todos os DOIs existentes para que a nova configuración teña efecto cos obxectos existentes."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Introduza o padrón do sufixo DOI para as galeradas."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "para as galeradas"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Seleccione os obxectos da publicación que terán asignados DOI:"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Imaxe da cuberta"
+
+msgid "editor.issues.pages"
+msgstr "Páxinas"
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Calquera arquivo xa asignado a unha fase do envío pode engadirse á lista de corrección de orixinais marcando \"Engadir\" e facendo clic en \"Buscar\": listaranse todos os arquivos dispoñibles e poderán ser seleccionados para a súa inclusión."
+
+msgid "editor.submissionArchive"
+msgstr "Arquivo de envíos"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Importe do pagamento"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "A moeda do importe do pagamento, por exemplo EUR"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Nome do tipo de pagamento"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nVisite o noso sitio web para ler <a href=\"{$announcementUrl}\">o anuncio completo</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Probas de maquetación completadas"
+
+msgid "emails.layoutRequest.subject"
+msgstr "A proposta {$submissionId} está lista para á fase de produción en {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Recibimos unha solicitude para cambiar o seu contrasinal para o sitio web {$siteTitle}.<br />\n<br />\nSe vostede non fixo esta solicitude, ignore este correo electrónico e o seu contrasinal non cambiará. Se quere cambiar o seu contrasinal, faga clic en URL.<br />\n<br />\nCambiar o meu contrasinal: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Confirmación de restablecemento de contrasinal"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Xustificante de recepción do envío"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nCreou unha conta de usuario/a para {$contextName}, pero antes de poder empezar a utilizala debe validar a súa conta de correo electrónico. Para facelo,  siga simplemente o enlace seguinte:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nGrazas,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Valide a súa conta"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nCreaches unha conta en {$siteTitle}, pero antes de poder comezar a usala, necesitas validar a túa conta de correo electrónico. Para facelo, simplemente segue o enlace que aparece a continuación:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nGrazas,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Valida a túa conta"
+
+msgid "grid.action.addGalley"
+msgstr "Engadir galerada"
+
+msgid "grid.action.approveProof"
+msgstr "Aceptar esta proba para a súa inclusión na galerada."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Esta proba aceptouse para a súa inclusión na galerada."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Aceptar esta galerada para a publicación.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Cancelar a aceptación desta galerada.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Aprobación da galerada"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Aprobado"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Á espera de aprobación"
+
+msgid "grid.genres.title.short"
+msgstr "Compoñentes"
+
+msgid "help.goToEditPage"
+msgstr "Editar {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Volver aos resultados da busca"
+
+msgid "log.editor.archived"
+msgstr "Arquivouse o envío {$submissionId}."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} foi asignado como editor/a do envío {$submissionId}."
+
+msgid "log.editor.restored"
+msgstr "O envío {$submissionId} foi recolocado na fila de espera."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} asignou {$proofreaderName} para a corrección de probas do envío {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} enviou {$submissionId} para a planificación."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} aceptou a rolda {$round} de revisión para o envío {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} rexeitou a rolda {$round} de revisión para o envío {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "Determinouse a data de vencemento para a rolda {$round} de revisión do envío {$submissionId} asignada a {$reviewerName}: {$reviewDueDate}."
+
+msgid "mailable.layoutComplete.name"
+msgstr "Número completo"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Creada Nova Versión"
+
+msgid "manager.dois.filters.workflow"
+msgstr "Fluxo de traballo"
+
+msgid "manager.language.forms"
+msgstr "Formularios"
+
+msgid "manager.language.submissions"
+msgstr "Envíos"
+
+msgid "manager.language.ui"
+msgstr "Interface do usuario"
+
+msgid "manager.people.allUsers"
+msgstr "Todos os usuarios/as inscritos"
+
+msgid "manager.people.confirmDisable"
+msgstr "Desactivar este usuario/a? Isto impediralle iniciar sesión no sistema. Pode proporcionarlle ao usuario/a unha razón para desactivar a súa conta."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Dar de alta un usuario existente"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Seleccione un usuario/a (ou máis) para fusionar con outra conta de usuario/a (p. ex., un usuario/a que teña dúas contas). Con esta acción elimínase a primeira conta que seleccionou, e os seus envíos, tarefas etc. asígnanse á segunda conta."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Seleccione o usuario/a a quen asignar as características do usuario/a anterior (autorías, encargos de edición etc.)."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Non requirir resumos"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Está seguro/a de que quere eliminar esta sección de forma permanente?"
+
+msgid "manager.sections.create"
+msgstr "Crear unha sección"
+
+msgid "manager.sections.policy"
+msgstr "Política da sección"
+
+msgid "manager.sections.wordCount"
+msgstr "Reconto de palabras"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr ""
+"Limitar o número de palabras do resumo para esta sección (0 se non quere "
+"poñer límite)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Contido"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Engadir un elemento \"Sobre...\""
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Engadir un elemento \"Lista de verificación\""
+
+msgid "manager.setup.addItem"
+msgstr "Engadir un elemento"
+
+msgid "manager.setup.addNavItem"
+msgstr "Engadir un elemento"
+
+msgid "manager.setup.addSponsor"
+msgstr "Engadir unha organización patrocinadora"
+
+msgid "manager.setup.announcements"
+msgstr "Avisos"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Introdución"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Introduza a información adicional que quere que vexan os lectores na páxina \"Avisos\"."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Paso 5. Personalización do deseño"
+
+msgid "manager.setup.details"
+msgstr "Detalles"
+
+msgid "manager.setup.discipline"
+msgstr "Disciplina e subdisciplinas académicas"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(P. ex., historia, educación, socioloxía, psicoloxía, estudos culturais, dereito)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Decisión do editor/a"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Enderezo de retorno"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Enviarase unha mensaxe de erro a este enderezo cada vez que non se poida entregar unha mensaxe de correo electrónico."
+
+msgid "manager.setup.emailSignature"
+msgstr "Sinatura"
+
+msgid "manager.setup.emails"
+msgstr "Identificación por correo electrónico"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Activar os avisos"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Enfoque e alcance"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Para que os autores/as indexen o seu traballo"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "É necesario o correo electrónico do contacto principal."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "O nome do contacto principal é obrigatorio."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "É necesario o número de revisores por envío."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "É necesario o correo electrónico de soporte."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "O nome do Soporte Técnico é obrigatorio."
+
+msgid "manager.setup.generalInformation"
+msgstr "Información xeral"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Paso 1. Detalles da revista"
+
+msgid "manager.setup.guidelines"
+msgstr "Pautas"
+
+msgid "manager.setup.information"
+msgstr "Información"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Para os autores/as"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Para bibliotecarios/as"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Para lectores/as"
+
+msgid "manager.setup.institution"
+msgstr "Institución"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Elementos por páxina"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Limita o número de elementos (por exemplo, envíos, usuarios ou tarefas de edición) para amosar nunha listaxe antes de amosar os elementos posteriores noutra páxina."
+
+msgid "manager.setup.labelName"
+msgstr "Nome da etiqueta"
+
+msgid "manager.setup.lists"
+msgstr "Listaxes"
+
+msgid "manager.setup.look"
+msgstr "Aparencia"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Administración das etapas editoriais básicas"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Configuración da administración e a publicación"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Non se cargou ningún arquivo de imaxe."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Non se cargou ningunha folla de estilo."
+
+msgid "manager.setup.note"
+msgstr "Nota"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Mostrar na páxina de inicio"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Número de anuncios  que se amosarán na páxina de inicio. Deixe este campo baleiro se non se vai amosar ningún."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Ligazóns"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Limita o número de ligazóns que se amosarán ás páxinas seguintes dunha lista."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN en liña"
+
+msgid "manager.setup.policies"
+msgstr "Políticas"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN de impresión"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Instrucións para a corrección de probas"
+
+msgid "manager.setup.publisher"
+msgstr "Editora"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Ligazóns de referencia"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Os usuarios/as deben estar rexistrados/as e iniciar sesión para ver o contido de acceso aberto."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Pautas de revisión"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Recordatorios de correo electrónico automatizados"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Restrinxir o acceso aos arquivos"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Os/as revisores/as non terán acceso ao arquivo de envío ata que acorden revisalo."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Acceso para revisores/as nun clic"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Inclúa unha ligazón segura no correo electrónico de invitación aos revisores."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Indexación para os motores de busca"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Axuda aos motores de busca como Google a descubrir e amosar o seu sitio web. Animámosche a enviar o teu <a href=\"{$sitemapUrl}\" target=\"_blank\">mapa do sitio</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Seccións e editores/as de seccións"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Amosa sempre as ligazóns as galeradas e indica que o acceso é restrinxido."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Acceso ao sitio"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(Por exemplo, fotosíntese; buratos negros; Teorema das catro cores; Teoría de Bayes)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Palabras chave"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Proporciona exemplos de palabras chave ou temas que sirvan como guía aos autores/as"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Pautas de envío"
+
+msgid "manager.setup.submissions.description"
+msgstr "Indicacións para o autor/a, dereitos de autor/a e indexación (incluído o rexistro)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(P. ex., investigación histórica; cuasi-experimental; análise literaria; enquisa/entrevista)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Tipo (método/enfoque)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Forneza exemplos de tipos de investigación, métodos e enfoques relevantes para este campo"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Imaxe do título"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Texto do título"
+
+msgid "manager.setup.userRegistration"
+msgstr "Rexistro de usuarios/as"
+
+msgid "navigation.infoForAuthors"
+msgstr "Para os autores/as"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Información para os autores/as"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Para os bibliotecarios/as"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Información para os bibliotecarios/as"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Á espera de aprobación."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Asignar un usuario/a para crear galeradas utilizando o enlace \"Engadir\" da "
+"listaxe de participantes."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Esperando galeradas."
+
+msgid "notification.type.editing"
+msgstr "Eventos editoriais"
+
+msgid "notification.type.public"
+msgstr "Anuncios públicos"
+
+msgid "notification.type.reviewing"
+msgstr "Eventos de revisión"
+
+msgid "notification.type.site"
+msgstr "Eventos do sitio"
+
+msgid "notification.type.submissions"
+msgstr "Eventos relacionados cos envíos"
+
+msgid "notification.type.userComment"
+msgstr "Un lector/a fixo un comentario sobre \"{$title}\""
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inactiva)"
+
+msgid "publication.publicationDate"
+msgstr "Data de publicación"
+
+msgid "publication.publishedIn"
+msgstr "Publicado en <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Programado para a súa publicación en <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "Recomendación"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Pasos para a revisión"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Seleccione unha recomendación e envíe a revisión para completar o proceso. Debe introducir unha revisión ou cargar un arquivo antes de seleccionar unha recomendación."
+
+msgid "search.authorDetails"
+msgstr "Detalles do autor/a"
+
+msgid "search.results.orderBy"
+msgstr "Ordenar resultados por"
+
+msgid "search.results.orderBy.author"
+msgstr "Autor/a"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Popularidade (desde o comezo)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Popularidade (último mes)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relevancia"
+
+msgid "search.results.orderDir.asc"
+msgstr "Ascendente"
+
+msgid "search.results.orderDir.desc"
+msgstr "Descendente"
+
+msgid "section.abbreviation"
+msgstr "Abreviatura"
+
+msgid "section.any"
+msgstr "Calquera sección"
+
+msgid "section.section"
+msgstr "Sección"
+
+msgid "section.title"
+msgstr "Título de sección"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Envíos publicados"
+
+msgid "stats.publications.abstracts"
+msgstr "Resumos"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Total de visualizacións do resumo por data"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Total de visualizacións do arquivo por data"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Para o autor/a e o editor/a"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Só para o editor/a"
+
+msgid "submission.complete"
+msgstr "Aprobado"
+
+msgid "submission.copyediting"
+msgstr "Corrección dos orixinais"
+
+msgid "submission.incomplete"
+msgstr "Agardando aprobación"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "URL de contido aloxado remotamente"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Esta galerada estará dispoñible nun sitio web distinto."
+
+msgid "submission.pageProofs"
+msgstr "Correción de probas"
+
+msgid "submission.queries.production"
+msgstr "Discusións de produción"
+
+msgid "submission.round"
+msgstr "Rolda&nbsp;{$round}"
+
+msgid "submission.sectionNotFound"
+msgstr "Non se puido atopar a sección para esta entrega."
+
+msgid "submission.sectionOptions"
+msgstr "Opcións da sección"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Só o persoal editorial pode enviar contidos a esta sección."
+
+msgid "submission.status.published"
+msgstr "Publicado"
+
+msgid "submission.status.scheduled"
+msgstr "Programado"
+
+msgid "submission.submit.contributorRole"
+msgstr "Rol de colaborador"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Comezar un novo envío en"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Novo envío"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Declaración de privacidade"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Lista de verificación do envío"
+
+msgid "submission.submit.userGroup"
+msgstr "Enviar na meu rol de..."
+
+msgid "submissions.queuedReview"
+msgstr "En revisión"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Non se puido atopar a galerada solicitada."
+
+msgid "user.profile.profileImage"
+msgstr "Imaxe do perfil"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Debe aceptar a declaración de privacidade deste sitio."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "O contrasinal que introduciu non é longo abondo."
+
+msgid "user.register.otherContextRoles"
+msgstr "Solicitar os roles seguintes."
+
+msgid "user.register.privacyStatement"
+msgstr "Declaración de privacidade"
+
+msgid "user.register.reviewerInterests"
+msgstr "Indique os seus intereses de revisión (áreas de coñecemento e métodos de investigación):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Si, solicitar o rol {$userGroup}."
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Envío inicial rematado."
+
+msgid "section.sections"
+msgstr "Seccións da revista"
+
+msgid "archive.archives"
+msgstr "Arquivos"

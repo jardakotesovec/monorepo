@@ -1,0 +1,11 @@
+{
+    "name": "onix",
+    "apps": ["omp"],
+    "title": "plugins.importexport.onix30.displayName",
+    "description": "plugins.importexport.onix30.description",
+    "version": "2.0.0",
+    "namespace": "OnixXml\\",
+    "provider": "OnixPlugin",
+    "settingsName": "onix30exportplugin",
+    "enabledByDefault": true
+}

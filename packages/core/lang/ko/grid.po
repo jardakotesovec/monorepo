@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "grid.user.mergeUsers"
+msgstr "사용자 통합"
+
+msgid "grid.user.mergeUsers.mergeUser"
+msgstr "사용자 통합"
+
+msgid "grid.user.mergeUsers.allUsers"
+msgstr "등록된 모든 사용자"
+
+msgid "grid.publication.itemSubmissionId"
+msgstr "투고 ID"

@@ -1,0 +1,70 @@
+msgid ""
+msgstr ""
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "تائیدیه تنظیم دوباره رمز عبور"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr ""
+"درخواستی مبنی بر تنظیم دوباره رمز عبور شما برای وب سایت {$siteTitle} دریافت "
+"شده است.\n"
+"لطفا چنانچه شما این درخواست را نفرستاده اید، به این ایمیل توجهی نکنید، در "
+"این صورت رمز عبور شما تغییری نخواهد کرد. اگر مایل به تنظیم دوباره رمزعبور "
+"خود هستید، بر روی پیوند زیر کلیک نمائید.\n"
+"تنظیم مجدد رمز عبور: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a>\n"
+"\n"
+"با تشکر،\n"
+"{$siteContactName}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "حساب خود را اعتبار سنجی کنید"
+
+msgid "emails.userValidateSite.subject"
+msgstr "حساب کاربری خود را تأیید کنید"
+
+msgid "emails.userValidateSite.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"حساب کاربری شما در {$siteTitle}، ایجاد شد. قبل از استفاده از امکانات سامانه "
+"می بایست آن را تایید کنید. برای انجام این کار فقط کافی است که بر روی لینک "
+"زیر کلیک کنید:<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"با تشکر<br />\n"
+"{$siteSignature}"
+
+msgid "emails.reviewerRegister.subject"
+msgstr "ثبت نام به عنوان داور در {$contextName}"
+
+msgid "emails.reviewCancel.subject"
+msgstr "درخواست لغو داوری"
+
+msgid "emails.reviewDecline.subject"
+msgstr "قادر به داوری نیستم"
+
+msgid "emails.layoutComplete.subject"
+msgstr "نسخه‌ نهایی تکمیل شد"
+
+msgid "emails.revisedVersionNotify.subject"
+msgstr "آپلود نسخه اصلاح شده"
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "فعالیت دبیر در {$month}, {$year}"
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.announcement.body"
+msgstr ""
+"{$announcementTitle}\n"
+"\n"
+"{$announcementSummary}\n"
+"\n"
+"برای مشاهده کامل اطلاعیه به لینک زیر مراجعه کنید:\n"
+"<a href=\"{$announcementUrl}\">{$announcementTitle}</a>"

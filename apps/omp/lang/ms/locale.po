@@ -1,0 +1,266 @@
+msgid ""
+msgstr ""
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "Bayaran"
+
+msgid "monograph.publicationFormat"
+msgstr "Format"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "Akses Terbuka"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "URL kandungan yang dihoskan dari jarak jauh"
+
+msgid "grid.catalogEntry.isNotAvailable"
+msgstr "Tidak Tersedia"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Kelulusan Format"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Diluluskan"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Menunggu Kelulusan"
+
+msgid "grid.catalogEntry.dateValue"
+msgstr "Tarikh"
+
+msgid "grid.catalogEntry.representativeName"
+msgstr "Nama"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "Telefon"
+
+msgid "series.path"
+msgstr "Laluan URL"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "ISSN dalam talian"
+
+msgid "catalog.manage.series.printIssn"
+msgstr "Cetak ISSN"
+
+msgid "catalog.published"
+msgstr "Diterbitkan"
+
+msgid "catalog.categories"
+msgstr "Kategori"
+
+msgid "catalog.parentCategory"
+msgstr "Kategori Induk"
+
+msgid "common.moreInfo"
+msgstr "Maklumat lanjut"
+
+msgid "common.homePageHeader.altText"
+msgstr "Tajuk Laman Web"
+
+msgid "navigation.catalog.administration.categories"
+msgstr "Kategori"
+
+msgid "navigation.infoForAuthors"
+msgstr "Untuk Pengarang"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Untuk Pustakawan"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Maklumat Untuk Pengarang"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Maklumat Untuk Pustakawan"
+
+msgid "navigation.published"
+msgstr "Diterbitkan"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "Serah Cadangan"
+
+msgid "user.noRoles.regReviewer"
+msgstr "Daftar sebagai Pengulas"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr "Daftar sebagai Pengulas: Pendaftaran pengulas dinyahdayakan."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Ya, minta peranan {$userGroup}."
+
+msgid "user.register.otherContextRoles"
+msgstr "Minta peranan berikut."
+
+msgid "user.register.privacyStatement"
+msgstr "Kenyataan Privasi"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Kata laluan yang anda masukkan tidak cukup panjang."
+
+msgid "user.register.reviewerDescription"
+msgstr "Bersedia melakukan ulasan sejawat untuk penyerahan ke laman web ini."
+
+msgid "user.register.reviewerInterests"
+msgstr "Kenal pasti bidang ulasan (bidang substantif dan kaedah penyelidikan):"
+
+msgid "user.register.form.userGroupRequired"
+msgstr "Sekurang-kurangnya satu peranan mesti dipilih."
+
+msgid "about.editorialPolicies"
+msgstr "Polisi Editorial"
+
+msgid "about.focusAndScope"
+msgstr "Fokus dan Skop"
+
+msgid "about.submissions"
+msgstr "Penyerahan"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Log masuk"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Daftar"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} atau {$register} untuk membuat penyerahan."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} atau {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Buat penyerahan baharu"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "Lihat penyerahan belum selesai anda"
+
+msgid "about.authorGuidelines"
+msgstr "Garis Panduan Pengarang"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Senarai Semak Penyediaan Penyerahan"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Sebagai sebahagian daripada proses penyerahan, pengarang dikehendaki "
+"menyemak pematuhan penyerahan mereka dengan semua perkara berikut, dan "
+"penyerahan boleh dikembalikan kepada pengarang yang tidak mematuhi garis "
+"panduan ini."
+
+msgid "about.copyrightNotice"
+msgstr "Notis Hak Cipta"
+
+msgid "about.privacyStatement"
+msgstr "Kenyataan Privasi"
+
+msgid "about.reviewPolicy"
+msgstr "Proses Ulasan Sejawat"
+
+msgid "about.publicationFrequency"
+msgstr "Kekerapan Penerbitan"
+
+msgid "about.openAccessPolicy"
+msgstr "Dasar Akses Terbuka"
+
+msgid "help.searchReturnResults"
+msgstr "Kembali ke Hasil Carian"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"Tarikh tamat tempoh untuk pusingan ulasan {$round} penyerahan "
+"{$submissionId} oleh {$reviewerName} telah ditetapkan menjadi {$reviewDueDate}."
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"{$reviewerName} telah menolak ulasan pusingan {$round} untuk penyerahan "
+"{$submissionId}."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"{$reviewerName} telah menerima ulasan pusingan {$round} untuk penyerahan "
+"{$submissionId}."
+
+msgid "log.editor.archived"
+msgstr "Penyerahan {$submissionId} telah diarkibkan."
+
+msgid "log.editor.restored"
+msgstr "Penyerahan {$submissionId} telah dipulihkan ke barisan."
+
+msgid "log.editor.editorAssigned"
+msgstr ""
+"{$editorName} telah ditetapkan sebagai editor untuk penyerahan "
+"{$submissionId}."
+
+msgid "log.proofread.assign"
+msgstr ""
+"{$assignerName} telah ditugaskan {$proofreaderName} untuk proofread "
+"penyerahan {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr ""
+"{$proofreaderName} telah menyerahkan {$submissionId} untuk penjadualan."
+
+msgid "notification.removedSubmission"
+msgstr "Penyerahan telah dibuang."
+
+msgid "notification.type.editing"
+msgstr "Menyunting Peristiwa"
+
+msgid "notification.type.reviewing"
+msgstr "Mengulas Peristiwa"
+
+msgid "notification.type.site"
+msgstr "Peristiwa Laman"
+
+msgid "notification.type.submissions"
+msgstr "Peristiwa Penyerahan"
+
+msgid "notification.type.public"
+msgstr "Pengumuman Umum"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Menunggu kelulusan."
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr "Anda tidak mempunyai kebenaran untuk mengakses tugasan ulasan ini."
+
+msgid "payment.directSales.approved"
+msgstr "Diluluskan"
+
+msgid "payment.directSales.notAvailable"
+msgstr "Tidak Tersedia"
+
+msgid "payment.directSales.openAccess"
+msgstr "Akses Terbuka"
+
+msgid "submission.pdf.download"
+msgstr "Muat turun fail PDF ini"
+
+msgid "search.results.orderBy.article"
+msgstr "Tajuk Artikel"
+
+msgid "search.results.orderBy.author"
+msgstr "Pengarang"
+
+msgid "search.results.orderBy.date"
+msgstr "Tarikh penerbitan"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Populariti (Sepanjang Masa)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Populariti (Bulan Lalu)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Perkaitan"
+
+msgid "search.results.orderDir.asc"
+msgstr "Menaik"
+
+msgid "search.results.orderDir.desc"
+msgstr "Menurun"

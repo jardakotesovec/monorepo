@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.browse"
+msgstr "Navega"
+
+msgid "plugins.block.browse.displayName"
+msgstr "Bloc de navegació"
+
+msgid "plugins.block.browse.category"
+msgstr "Navega per categories"
+
+msgid "plugins.block.developedBy.displayName"
+msgstr "Bloc \"Desenvolupat per\""
+
+msgid "plugins.block.developedBy.blockTitle"
+msgstr "Desenvolupat per"
+
+msgid "plugins.block.information.displayName"
+msgstr "Bloc d'informació"
+
+msgid "plugins.block.information.link"
+msgstr "Informació"
+
+msgid "plugins.block.languageToggle.displayName"
+msgstr "Bloc de commutació de llengües"
+
+msgid "plugins.block.makeSubmission.displayName"
+msgstr "Bloc per \"Fer una tramesa\""
+
+msgid "plugins.block.makeSubmission.linkLabel"
+msgstr "Fer una tramesa"
+
+msgid "plugins.generic.customBlockManager.customBlocks"
+msgstr "Blocs personalitzats"
+
+msgid "plugins.generic.customBlockManager.blockName"
+msgstr "Nom del bloc"
+
+msgid "plugins.generic.customBlockManager.addBlock"
+msgstr "Afegeix un bloc"
+
+msgid "plugins.generic.customBlockManager.noneCreated"
+msgstr "No s'ha creat cap bloc personalitzat."
+
+msgid "plugins.generic.customBlock.content"
+msgstr "Contingut"
+
+msgid "plugins.generic.customBlock.nameSuffix"
+msgstr "(Bloc personalitzat)"
+
+msgid "plugins.generic.customBlock.showName"
+msgstr "Mostrar nom"
+
+msgid "plugins.generic.customBlock.showName.description"
+msgstr "Mostrar el nom d'aquest bloc a sobre del seu contingut."

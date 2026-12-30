@@ -1,0 +1,91 @@
+msgid ""
+msgstr ""
+"Language: ckb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "دڵنیابوونەوەی لە دانانەوەی وشەى نهێنى"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr ""
+"{$siteTitle} داواكاريتان بۆ گۆڕينى وشەى نهێنيمان  پێگەيشت.<br />\n"
+"<br />\n"
+"ئەگەر ئەم داواكارييە بەبێ ئاگادارى ئێوە نێردراوە، ئەم پەيامە بە هەند "
+"وەرمەگرن؛ دەتوانن وشە نهێنييە كۆنەكەتان بەكار بهێنن. ئەگەر دەتانەوێت "
+"تێپەڕەوشەتان بگۆڕن تكايە كرتە لەسەر بەستەرەكەى خوارەوە بكەن.\n"
+"<br />\n"
+"<br />\n"
+"بۆ گۆڕينى وشەى نهێنى: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n"
+"<br />\n"
+"{$siteContactName}"
+
+#, fuzzy
+msgid "emails.userValidateContext.subject"
+msgstr "هه‌ژماره‌كه‌ت پشتڕاست بكه‌ره‌وه‌"
+
+#, fuzzy
+msgid "emails.userValidateContext.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"تۆ ئەژمارێکی کەسیت دروست کرد {$contextName}, بەڵام پێش ئەوەی بتوانیت بەکاری "
+"بهێنیت، بۆ دڵنیایی ڕاستیی زانیارییەکان دەبێت کلیک لەسەر ئەم لینکە بکەیت:<br /"
+">\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"سوپاس،<br />\n"
+"{$contextSignature}"
+
+#, fuzzy
+msgid "emails.userValidateSite.subject"
+msgstr "هەژمارەکەت پشتڕاست بکەرەوە"
+
+#, fuzzy
+msgid "emails.userValidateSite.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"تۆ ئەکاونتێکت بە {$siteTitle} دروست کردووە، بەڵام پێش ئەوەی دەست بکەیت بە "
+"بەکارهێنانی، پێویستە هەژماری ئیمەیڵەکەت پشتڕاست بکەیتەوە. بۆ ئەم مەبەستە "
+"کرتە لە سەر ئەم بەستەرەی خوارەوە بکە:<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"سوپاس،<br />\n"
+"{$siteSignature}"
+
+msgid "emails.reviewerRegister.subject"
+msgstr "تۆماركردن وه‌كو پێداچوونه‌وه‌ له‌گه‌ڵ  ناوی ده‌ق"
+
+#, fuzzy
+msgid "emails.editorAssign.subject"
+msgstr "ئەرکدارکردنی سەرنوسەر"
+
+msgid "emails.reviewDecline.subject"
+msgstr "هەڵسەنگاندنەکە ناتوانم"
+
+#, fuzzy
+msgid "emails.editorDecisionAccept.subject"
+msgstr "بڕیاری سەرنوسەر"
+
+#, fuzzy
+msgid "emails.layoutRequest.subject"
+msgstr "داواکاریی تابلۆسازی"
+
+msgid "emails.layoutComplete.subject"
+msgstr "تابلۆسازی تەواوە"
+
+msgid "emails.emailLink.body"
+msgstr ""
+"من وا بیر دەکەمەوە کە ئارەزوی بینینی &quot;{$submissionTitle}&quot; بۆ "
+"{$authors} بکەن کە لە وەرزی {$volume}, ژمارەی{$number} ({$year}) لە "
+"{$contextName} لە &quot;{$submissionUrl}&quot;. بڵاو دەکرێتەوە."
+
+msgid "emails.revisedVersionNotify.subject"
+msgstr "وەشانی دوای پێداچونەوە بار کرا"
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "چالاکی سەرنوسەر لە {$month}،{$year}"

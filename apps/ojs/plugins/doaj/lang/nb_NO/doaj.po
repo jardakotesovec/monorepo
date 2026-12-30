@@ -1,0 +1,37 @@
+msgid ""
+msgstr ""
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.doaj.displayName"
+msgstr "Programtillegg for DOAJ eksport"
+
+#, fuzzy
+msgid "plugins.importexport.doaj.description"
+msgstr "Eksporter tidsskrift til DOAJ."
+
+#, fuzzy
+msgid "plugins.importexport.doaj.registrationIntro"
+msgstr ""
+"Hvis du vil registrere artiklene fra OJS, legg inn DOAJ API-nøkkelen din. "
+"Dersom du ikke gjør det, vil du fremdeles kunne eksportere til DOAJ XML-"
+"format, men du kan ikke registrere artiklene dine hos DOAJ fra OJS."
+
+msgid "plugins.importexport.doaj.settings.form.apiKey"
+msgstr "DOAJ API-nøkkel"
+
+msgid "plugins.importexport.doaj.settings.form.automaticRegistration.description"
+msgstr ""
+"OJS vil sende artikler automatisk til DOAJ. Dette kan ta tid å behandle. Du "
+"kan se etter uregistrerte artikler."
+
+msgid "plugins.importexport.doaj.register.error.mdsError"
+msgstr "Oversendingen mislyktes. DOAJ API returnerte feilen: '{$param}'."
+
+msgid "plugins.importexport.doaj.export.contact"
+msgstr "Kontakt DOAJ for å inkludere tidsskriftet ditt i systemet"
+
+msgid "plugins.importexport.doaj.export.articles"
+msgstr "Eksporter artikler"

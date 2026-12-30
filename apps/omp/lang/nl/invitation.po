@@ -1,0 +1,13 @@
+msgid ""
+msgstr ""
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "userInvitation.searchUser.stepDescription"
+msgstr ""
+"Indien de gebruiker nog niet in het systeem voorkomt, kunt u deze uitnodigen "
+"om een rol op zich te nemen. Als de gebruiker wel in het systeem voorkomt, "
+"kunt u diens gegevens zien en deze uitnodigen om aanvullende rollen op zich "
+"te nemen."

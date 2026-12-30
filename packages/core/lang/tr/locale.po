@@ -1,0 +1,170 @@
+# Osman Durmaz <osmandurmaz@hotmail.de>, 2022.
+# Hüseyin Körpeoğlu <yoruyenturk@hotmail.com>, 2022, 2023, 2025.
+# Mustafa Tat <tridinebandim@yahoo.com>, 2024.
+# "Dr. Uğur Koçak" <ugurkocak@hotmail.com>, 2025.
+# Kerim Sarıgül <sarigulkerim@gmail.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:36+00:00\n"
+"PO-Revision-Date: 2025-04-08 23:35+0000\n"
+"Last-Translator: Hüseyin Körpeoğlu <yoruyenturk@hotmail.com>\n"
+"Language-Team: Turkish <http://translate.pkp.sfu.ca/projects/ojs/locale/tr/>"
+"\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Manuel Ücret Ödeme"
+
+msgid "payment.manual.instructions"
+msgstr "Manuel Ücret Ödeme Ayarları"
+
+#~ msgid "manager.setup.lockssDescription"
+#~ msgstr ""
+#~ "Açık Dergi Sistemleri, dergi için güvenli ve kalıcı arşiv sistemi olan <a "
+#~ "href=\"http://www.lockss.org/\" target=\"_blank\">LOCKSS</a> (Lots of "
+#~ "Copies Keep Stuff Safe) uygulamasını destekler. LOCKSS uygulaması "
+#~ "Stanford Üniversitesi Kütüphanesinde geliştirilmiştir. Kütüphanelerde "
+#~ "düzenli olarak toplanan kayıtlı dergilerin web sitelerinde yeni "
+#~ "yayınlanmış içerikleri arşivlemeyi sağlayan açık kaynak kodlu bir "
+#~ "yazılımdır. Her arşiv kütüphane sisteminde meydana gelebilecek bir kayıba "
+#~ "karşı veriyi korur. Eğer bozulur veya kaybolursa diğer önbellek verinin "
+#~ "temini için kullanılır.\n"
+#~ "<br /><br />\n"
+#~ "Açık Dergi Sistemleri için LOCKSS desteğini dergi tümüyle yayına geçmeden "
+#~ "açmayınız, dergi tümüyle yayına başlayınca aşağıdaki iki adımı izleyiniz:"
+
+#~ msgid "manager.setup.clockssDescription"
+#~ msgstr ""
+#~ "Açık Dergi Sistemleri ayrıca, dergi için güvenli ve kalıcı bir arşiv "
+#~ "sağlamak için CLOCKSS (Kontrollü Çok Sayıdaki Kopyaları Güvenli Tutma) "
+#~ "sistemini destekler. Derginiz CLOCKSS Arşivi ile bir sözleşme "
+#~ "imzaladıysa, buradan etkinleştirin:"
+
+#~ msgid "manager.setup.porticoDescription"
+#~ msgstr ""
+#~ "Portico, e-dergiler, e-kitaplar ve sayısallaştırılmış tarihsel "
+#~ "koleksiyonlar dahil olmak üzere dijital yayınların korunmasına yönelik "
+#~ "kar amacı gütmeyen bir hizmettir. Derginiz Portico ile bir sözleşme "
+#~ "imzaladıysa, buradan etkinleştirin:"
+
+#~ msgid "manager.setup.authorCopyrightNotice.sample"
+#~ msgstr ""
+#~ "<h3>Proposed Creative Commons Copyright Notices</h3>\n"
+#~ "<h4>1. Proposed Policy for Journals That Offer Open Access</h4>\n"
+#~ "Authors who publish with this journal agree to the following terms:\n"
+#~ "<ol type=\"a\">\n"
+#~ "\t<li>Authors retain copyright and grant the journal right of first "
+#~ "publication with the work simultaneously licensed under a <a target=\"_new"
+#~ "\" href=\"http://creativecommons.org/licenses/by/3.0/\">Creative Commons "
+#~ "Attribution License</a> that allows others to share the work with an "
+#~ "acknowledgement of the work's authorship and initial publication in this "
+#~ "journal.</li>\n"
+#~ "\t<li>Authors are able to enter into separate, additional contractual "
+#~ "arrangements for the non-exclusive distribution of the journal's "
+#~ "published version of the work (e.g., post it to an institutional "
+#~ "repository or publish it in a book), with an acknowledgement of its "
+#~ "initial publication in this journal.</li>\n"
+#~ "\t<li>Authors are permitted and encouraged to post their work online (e."
+#~ "g., in institutional repositories or on their website) prior to and "
+#~ "during the submission process, as it can lead to productive exchanges, as "
+#~ "well as earlier and greater citation of published work (See <a target="
+#~ "\"_new\" href=\"http://opcit.eprints.org/oacitation-biblio.html\">The "
+#~ "Effect of Open Access</a>).</li>\n"
+#~ "</ol>\n"
+#~ "\n"
+#~ "<h4>2. Proposed Policy for Journals That Offer Delayed Open Access</h4>\n"
+#~ "Authors who publish with this journal agree to the following terms:\n"
+#~ "<ol type=\"a\">\n"
+#~ "\t<li>Authors retain copyright and grant the journal right of first "
+#~ "publication, with the work [SPECIFY PERIOD OF TIME] after publication "
+#~ "simultaneously licensed under a <a target=\"_new\" href=\"http://"
+#~ "creativecommons.org/licenses/by/3.0/\">Creative Commons Attribution "
+#~ "License</a> that allows others to share the work with an acknowledgement "
+#~ "of the work's authorship and initial publication in this journal.</li>\n"
+#~ "\t <li>Authors are able to enter into separate, additional contractual "
+#~ "arrangements for the non-exclusive distribution of the journal's "
+#~ "published version of the work (e.g., post it to an institutional "
+#~ "repository or publish it in a book), with an acknowledgement of its "
+#~ "initial publication in this journal.</li>\n"
+#~ "\t <li>Authors are permitted and encouraged to post their work online (e."
+#~ "g., in institutional repositories or on their website) prior to and "
+#~ "during the submission process, as it can lead to productive exchanges, as "
+#~ "well as earlier and greater citation of published work (See <a target="
+#~ "\"_new\" href=\"http://opcit.eprints.org/oacitation-biblio.html\"> The "
+#~ "Effect of Open Access</a>).</li>\n"
+#~ "</ol>"
+
+#~ msgid "category.category"
+#~ msgstr "Kategori"
+
+msgid "reader.purchasePrice"
+msgstr "({$price} {$currency})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Abone Yöneticisi"
+
+msgid "payment.paid"
+msgstr "Ödeme"
+
+msgid "payment.unpaid"
+msgstr "Ödenmemiş"
+
+msgid "payment.waived"
+msgstr "Muaf"
+
+msgid "payment.waive"
+msgstr "Vazgeç"
+
+msgid "payment.type.publication"
+msgstr "Yayın Ücreti"
+
+msgid "payment.requestPublicationFee"
+msgstr "Yayınlama ücreti: ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Lütfen gerekli alanları doldurunuz."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Yeni duyuru oluşturuldu."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Çıkar Çelişkisi Rehberi"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Gönderi Durumu"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Yayımlanması Uygundur"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Düzeltmeler Yapıldıktan Sonra Yayımlanabilir"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Düzeltmelerden Sonra İncelenmesi Gerekir"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Yayımlanmaması Daha Uygundur"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Yayımlanamaz"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Başka Bir Hakeme Gönderiniz"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Editör {$editorName}, {$submissionId} numaralı gönderinin {$round}. turdaki "
+"değerlendirmesi için {$reviewerName} adlı hakemi önerdi."
+
+msgid "payment.payNow"
+msgstr "Şimdi Öde"
+
+msgid "payment.paymentReceived"
+msgstr "Ödeme Alındı"

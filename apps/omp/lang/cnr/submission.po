@@ -1,0 +1,39 @@
+msgid ""
+msgstr ""
+"Language: cnr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.copyedit"
+msgstr "Lektura"
+
+msgid "submission.round"
+msgstr "Krug{$round}"
+
+msgid "submissions.queuedReview"
+msgstr "U recenziji"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Izjava o privatnosti"
+
+msgid "submission.submit.submissionFile"
+msgstr "Prijavni fajl"
+
+msgid "submission.submit.nextSteps"
+msgstr "Sljedeći koraci"
+
+msgid "submission.submit.generalInformation"
+msgstr "Opšte informacije"
+
+msgid "submission.incomplete"
+msgstr "Čeka se odobrenje"
+
+msgid "publication.status.published"
+msgstr "Objavljeno"
+
+msgid "publication.datePublished"
+msgstr "Datum objavljivanja"
+
+msgid "reviewer.submission.abstract"
+msgstr "Opis"

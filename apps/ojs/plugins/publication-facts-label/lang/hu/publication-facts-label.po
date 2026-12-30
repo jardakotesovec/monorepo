@@ -1,0 +1,114 @@
+msgid ""
+msgstr ""
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.pfl.displayName"
+msgstr "Publikáció-adatlap plugin"
+
+msgid "plugins.generic.pfl.percentage"
+msgstr "{$num}%"
+
+msgid "plugins.generic.pfl.academicSociety.fieldLabel"
+msgstr "A tudományos szervezet neve vagy nevének rövidítése"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart"
+msgstr "Kezdő dátum"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart.description"
+msgstr "Ha a folyóirat nem használta az OJS szerkesztői munkafolyamatát egy adott dátum előtt, jelölje meg itt annak érdekében, hogy a korábbi beküldések kizárásra kerülhessenek a statisztikákból. A Publikáció-adatlap nem fog megjelenni a dátum előtti beküldések esetében."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj"
+msgstr "Directory of Open Access Journals (DOAJ)"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline"
+msgstr "MEDLINE"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex"
+msgstr "Latindex"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.scholar"
+msgstr "Google Tudós"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj.validationFailed"
+msgstr "A folyóirat DOAJ indexeltségének ellenőrzése meghiúsult. Győződjön meg róla, hogy a folyóirat indexelt, és a megfelelő ISSN beállításra került a Folyóirat beállításokban."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline.validationFailed"
+msgstr "A folyóirat MEDLINE indexeltségének ellenőrzése meghiúsult. Győződjön meg róla, hogy a folyóirat indexelt, és a megfelelő ISSN beállításra került a Folyóirat beállításokban."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex.validationFailed"
+msgstr "A folyóirat Latindex indexeltségének ellenőrzése meghiúsult. Győződjön meg róla, hogy a folyóirat indexelt, és a megfelelő ISSN beállításra került a Folyóirat beállításokban."
+
+msgid "plugins.generic.pfl.scopus.description"
+msgstr "Látogassa meg a Scopus <a href=\"https://www.scopus.com/sources.uri?zone=TopNavBar&origin=\" target=\"_new\">Sources</a> oldalát és válassza ki a \"Title\" elemet a legördülő menüből. Írja be a folyóirat címét. Amennyiben indexelt, megjelenik majd mint találat. Ha a folyóirat nem indexelt, tájékozódjon az <a target=\"_new\" href=\"https://www.elsevier.com/solutions/scopus/how-scopus-works/content/content-policy-and-selection\">indexelési folyamatról</a>. Kattintson a címre, és illessze be a megnyíló oldal URL-jét ide:"
+
+msgid "plugins.generic.pfl.wos.description"
+msgstr "Látogassa meg a <a href=\"https://mjl.clarivate.com/search-results\" target=\"_new\">Web of Science</a> oldalát és írja be a folyóirat címét a keresőmezőbe. Ha a folyóirat indexelt a Web of Science-ben, akkor megjelenik találatként. Ha a folyóirat nem indexelt, tájékozódjon az <a target=\"_new\" href=\"https://clarivate.com/products/scientific-and-academic-research/research-discovery-and-workflow-solutions/webofscience-platform/web-of-science-core-collection/editorial-selection-process/\">indexelési folyamatról</a>. A \"Share This Journal\" funkciót használva másolja az URL-t, majd illessze be ide:"
+
+msgid "plugins.generic.pfl.label.metric"
+msgstr "Mérőszám"
+
+msgid "plugins.generic.pfl.label.peerReviewers"
+msgstr "Lektorok"
+
+msgid "plugins.generic.pfl.label.authorStatements"
+msgstr "Szerzői nyilatkozatok"
+
+msgid "plugins.generic.pfl.label.externalFunding"
+msgstr "Külső finanszírozás"
+
+msgid "plugins.generic.pfl.label.competingInterests"
+msgstr "Összeférhetetlenség"
+
+msgid "plugins.generic.pfl.label.forThisJournal"
+msgstr "Ez a folyóirat"
+
+msgid "plugins.generic.pfl.label.otherJournals"
+msgstr "Más folyóiratok"
+
+msgid "plugins.generic.pfl.label.articlesAccepted"
+msgstr "Elfogadott cikkek"
+
+msgid "plugins.generic.pfl.label.daysToPublication"
+msgstr "Napok a publikálásig"
+
+msgid "plugins.generic.pfl.label.indexedIn"
+msgstr "Indexelt"
+
+msgid "plugins.generic.pfl.label.editorAndBoard"
+msgstr "<a href=\"{$url}\">Szerkesztőség</a>"
+
+msgid "plugins.generic.pfl.label.academicSociety"
+msgstr "Tudományos szervezet"
+
+msgid "plugins.generic.pfl.label.publisher"
+msgstr "Kiadó"
+
+msgid "plugins.generic.pfl.label.informationFooter"
+msgstr "Hogy többet megtudjon ezekről a publikációs adatokról, kattintson"
+
+msgid "plugins.generic.pfl.label.informationIcon"
+msgstr "Publikáció-adat információs oldal."
+
+msgid "plugins.generic.pfl.label.notAvailable"
+msgstr "N/A"
+
+msgid "plugins.generic.pfl.label.yes"
+msgstr "Igen"
+
+msgid "plugins.generic.pfl.label.no"
+msgstr "Nem"
+
+msgid "plugins.generic.pfl.label.publicationFacts"
+msgstr "Publication Facts"
+
+msgid "plugins.generic.pfl.label.thisArticle"
+msgstr "Ez a cikk"
+
+msgid "plugins.generic.pfl.label.otherArticles"
+msgstr "Más cikkek"
+
+msgid "plugins.generic.pfl.label.dataAvailability"
+msgstr "Adatok elérhetősége"

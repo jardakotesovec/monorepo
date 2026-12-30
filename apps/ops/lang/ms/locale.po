@@ -1,0 +1,849 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ms\n"
+
+msgid "about.authorGuidelines"
+msgstr "Garis Panduan Pengarang"
+
+msgid "about.contact"
+msgstr "Kenalan"
+
+msgid "about.copyrightNotice"
+msgstr "Notis Hak Cipta"
+
+msgid "about.editorialPolicies"
+msgstr "Polisi Editorial"
+
+msgid "about.focusAndScope"
+msgstr "Fokus dan Skop"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Log masuk"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Buat penyerahan baharu"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Daftar"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} atau {$register} untuk membuat penyerahan."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} atau {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Buat penyerahan baharu ke bahagian <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "Lihat penyerahan belum selesai anda"
+
+msgid "about.openAccessPolicy"
+msgstr "Dasar Akses Terbuka"
+
+msgid "about.privacyStatement"
+msgstr "Kenyataan Privasi"
+
+msgid "about.publicationFrequency"
+msgstr "Kekerapan Penerbitan"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Senarai Semak Penyediaan Penyerahan"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Sebagai sebahagian daripada proses penyerahan, pengarang dikehendaki menyemak pematuhan penyerahan mereka dengan semua perkara berikut, dan penyerahan boleh dikembalikan kepada pengarang yang tidak mematuhi garis panduan ini."
+
+msgid "about.submissions"
+msgstr "Penyerahan"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Laluan URL hanya boleh merangkumi huruf, angka dan watak _ dan -. Ia mesti bermula dan diakhiri dengan huruf atau angka."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Laluan URL diperlukan."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Tajuk diperlukan."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Tempat yang ditanda mungkin tidak lengkap."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>PERHATIAN!</h4>\n<p>Sistem tidak dapat menulis ganti fail konfigurasi secara automatik. Untuk menggunakan perubahan konfigurasi anda, anda mesti membuka <tt>config.inc.php</tt> dalam penyunting teks yang sesuai dan menggantikan kandungannya dengan kandungan medan teks di bawah.</p>"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Bahagian ini tidak lagi menerima serahan."
+
+msgid "archive.archivesPageNumber"
+msgstr "Arkib - Halaman {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Abstrak"
+
+msgid "article.authors"
+msgstr "Pengarang"
+
+msgid "article.details"
+msgstr "Butiran"
+
+msgid "article.metadata"
+msgstr "Metadata"
+
+msgid "article.subject"
+msgstr "Kata kunci"
+
+msgid "author.submit"
+msgstr "Penyerahan Baharu"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} Item"
+
+msgid "catalog.category.heading"
+msgstr "Semua Item"
+
+msgid "common.homePageHeader.altText"
+msgstr "Tajuk Laman Web"
+
+msgid "common.payment"
+msgstr "Bayaran"
+
+msgid "common.payments"
+msgstr "Bayaran"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Analisis Data"
+
+msgid "default.genres.dataSet"
+msgstr "Set Data"
+
+msgid "default.genres.researchInstrument"
+msgstr "Instrumen Penyelidikan"
+
+msgid "default.genres.researchMaterials"
+msgstr "Bahan Penyelidikan"
+
+msgid "default.genres.researchResults"
+msgstr "Hasil Penyelidikan"
+
+msgid "default.genres.sourceTexts"
+msgstr "Sumber Teks"
+
+msgid "default.genres.transcripts"
+msgstr "Transkrip"
+
+msgid "default.groups.abbrev.editor"
+msgstr "JE"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "MLang"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Pengulas"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Pengurus Langganan"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Pengulas"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Pengurus Langganan"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Tetapkan DOI {$pubId} kepada {$pubObjectType} ini"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI {$pubId} telah ditetapkan. Untuk mengedit DOI, lawati <a href=\"{$doiManagementLink}\">halaman Pengurusan DOI</a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI tidak boleh diberikan kerana akhiran tersuai tiada."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI {$pubId} tidak boleh diberikan kerana ia mengandungi corak yang tidak dapat diselesaikan."
+
+msgid "doi.editor.assigned"
+msgstr "DOI diberikan kepada {$pubObjectType} ini."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Apa yang anda lihat ialah pratonton DOI. Pilih kotak semak dan simpan borang untuk menetapkan DOI."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Kosong"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Adakah anda pasti mahu memadamkan DOI sedia ada?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI tidak boleh diberikan kerana akhiran tersuai tiada."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Tugaskan"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI mesti bermula dengan {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "galley"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Akhiran DOI yang diberikan sudah digunakan untuk item lain yang diterbitkan. Sila masukkan akhiran DOI unik untuk setiap item."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI mesti bermula dengan {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI tidak boleh diberikan kerana ia mengandungi corak yang tidak dapat diselesaikan."
+
+msgid "doi.editor.preview.objects"
+msgstr "Item"
+
+msgid "doi.editor.preview.publication"
+msgstr "DOI untuk penerbitan ini ialah {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "DOI belum diberikan kepada penerbitan ini."
+
+msgid "doi.manager.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "menugaskan semula DOI"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Adakah anda pasti mahu memadamkan semua DOI sedia ada?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Jika anda menukar konfigurasi DOI anda, DOI yang telah ditetapkan tidak akan terjejas. Setelah konfigurasi DOI disimpan, gunakan butang ini untuk mengosongkan semua DOI sedia ada supaya tetapan baharu akan berkuat kuasa dengan objek sedia ada."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Sila masukkan corak akhiran DOI untuk galley."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "untuk galley"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Sila pilih objek penerbitan yang akan diberikan Pengecam Objek Digital (DOI):"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Gambar muka depan"
+
+msgid "editor.issues.pages"
+msgstr "Muka surat"
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Sebarang fail yang telah dimuat naik ke mana-mana peringkat penyerahan boleh ditambah ke penyenaraian Proofreading dengan menyemak kotak semak Sertakan di bawah dan menekan Carian: semua fail yang ada akan disenaraikan dan boleh dipilih untuk dimasukkan."
+
+msgid "editor.submissionArchive"
+msgstr "Arkib Penyerahan"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Jumlah bayaran"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Mata wang amaun pembayaran, seperti USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Nama jenis pembayaran"
+
+msgid "emails.announcement.body"
+msgstr "<b> {$announcementTitle} </b> <br />\n<br />\n{$announcementSummary} <br />\n<br />\nLawati laman web kami untuk membaca <a href=\"{$announcementUrl}\"> pengumuman penuh </a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Galley Selesai"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Penyerahan {$submissionId} sedia untuk pengeluaran di {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Kami telah menerima permintaan untuk menetapkan semula kata laluan anda untuk laman web {$siteTitle}. <br />\n<br />\nSekiranya anda tidak membuat permintaan ini, abaikan e-mel ini dan kata laluan anda tidak akan diubah. Sekiranya anda ingin menetapkan semula kata laluan anda, klik pada URL di bawah. <br />\n<br />\nTetapkan semula kata laluan saya: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a> <br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Pengesahan Tetapan Semula Kata Laluan"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Pengesahan penyerahan"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName} <br />\n<br />\nAnda telah membuat akaun dengan {$contextName}, tetapi sebelum anda dapat menggunakannya, anda perlu mengesahkan akaun e-mel anda. Untuk melakukannya, ikuti pautan di bawah: <br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a> <br />\n<br />\nTerima kasih, <br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Sahkan Akaun Anda"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName} <br />\n<br />\nAnda telah membuat akaun dengan {$siteTitle}, tetapi sebelum anda dapat menggunakannya, anda perlu mengesahkan akaun e-mel anda. Untuk melakukannya, ikuti pautan di bawah: <br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a> <br />\n<br />\nTerima kasih, <br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Sahkan Akaun Anda"
+
+msgid "grid.action.addGalley"
+msgstr "Tambah galley"
+
+msgid "grid.action.approveProof"
+msgstr "Luluskan bukti ini untuk disertakan dalam galley."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Bukti ini telah diluluskan untuk dimasukkan ke dalam galley."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p> Luluskan galley ini untuk penerbitan. </p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p> Buang kelulusan galley ini. </p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Kelulusan Galley"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Diluluskan"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Menunggu Kelulusan"
+
+msgid "grid.genres.title.short"
+msgstr "Komponen"
+
+msgid "help.goToEditPage"
+msgstr "Sunting {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Kembali ke Hasil Carian"
+
+msgid "log.editor.archived"
+msgstr "Penyerahan {$submissionId} telah diarkibkan."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} telah ditetapkan sebagai editor untuk penyerahan {$submissionId}."
+
+msgid "log.editor.restored"
+msgstr "Penyerahan {$submissionId} telah dipulihkan ke barisan."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} telah ditugaskan {$proofreaderName} untuk proofread penyerahan {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} telah menyerahkan {$submissionId} untuk penjadualan."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} telah menerima ulasan pusingan {$round} untuk penyerahan {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} telah menolak ulasan pusingan {$round} untuk penyerahan {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "Tarikh tamat tempoh untuk pusingan ulasan {$round} penyerahan {$submissionId} oleh {$reviewerName} telah ditetapkan menjadi {$reviewDueDate}."
+
+msgid "mailable.layoutComplete.name"
+msgstr "Galleys Lengkap"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Versi Baharu Dibuat"
+
+msgid "manager.language.forms"
+msgstr "Borang"
+
+msgid "manager.language.submissions"
+msgstr "Penyerahan"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Pautan ini hanya akan dipaparkan jika anda telah mengisi maklumat Kenalan di bawah Tetapan > Kenalan."
+
+msgid "manager.people.allUsers"
+msgstr "Semua Pengguna Yang Terdaftar"
+
+msgid "manager.people.confirmDisable"
+msgstr "Nyahdayakan pengguna ini? Ini akan mengelakkan pengguna log masuk ke dalam sistem.\n\nAnda mempunyai pilihan untuk memberi alasan kepada pengguna untuk menyahdayakan akaun mereka."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Daftarkan Pengguna Sedia Ada"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Pilih pengguna (atau beberapa) untuk bergabung ke akaun pengguna lain (mis., Apabila seseorang mempunyai dua akaun pengguna). Akaun yang dipilih terlebih dahulu akan dihapus dan setiap penyerahan, tugasan, dan lain-lain akan dikaitkan dengan akaun kedua."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Pilih pengguna yang akan dikaitkan dengan kewibawaan pengguna sebelumnya, penyuntingan tugas, dll."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Tidak memerlukan abstrak"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Adakah anda pasti mahu memadamkan bahagian ini secara kekal?"
+
+msgid "manager.sections.create"
+msgstr "Buat Bahagian"
+
+msgid "manager.sections.policy"
+msgstr "Polisi Bahagian"
+
+msgid "manager.sections.wordCount"
+msgstr "Kiraan Perkataan"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "Hadkan jumlah perkataan abstrak untuk bahagian ini (0 tanpa had)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Kandungan"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Tambah Mengenai Item"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Tambah Item Senarai Semak"
+
+msgid "manager.setup.addItem"
+msgstr "Tambah Item"
+
+msgid "manager.setup.addNavItem"
+msgstr "Tambah Item"
+
+msgid "manager.setup.addSponsor"
+msgstr "Tambah Organisasi Penaja"
+
+msgid "manager.setup.announcements"
+msgstr "Pengumuman"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Pengenalan"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Masukkan maklumat yang anda ingin tampilkan di halaman pengumuman anda."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Langkah 5. Mengubahsuai Pandangan"
+
+msgid "manager.setup.details"
+msgstr "Perincian"
+
+msgid "manager.setup.discipline"
+msgstr "Disiplin Akademik dan Sub-Disiplin"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(Cth, Sejarah; Pendidikan; Sosiologi; Psikologi; Pengajian Budaya; Undang-undang)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Keputusan Editor"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Alamat e-mel untuk mesej yang tidak dihantar"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Sebarang e-mel yang tidak dihantar akan menghasilkan mesej ralat ke alamat ini."
+
+msgid "manager.setup.emailSignature"
+msgstr "Tandatangan"
+
+msgid "manager.setup.emails"
+msgstr "Pengenalpastian E-mel"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Dayakan pengumuman"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Fokus dan skop"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Bagi Pengarang Mengindeks Hasil Kerja mereka"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "E-mel hubungan utama diperlukan."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Nama kenalan utama diperlukan."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Jumlah pengulas setiap penyerahan diperlukan."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "E-mel sokongan diperlukan."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Nama sokongan diperlukan."
+
+msgid "manager.setup.generalInformation"
+msgstr "Maklumat Am"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Langkah 1. Melengkapkan Perincian"
+
+msgid "manager.setup.guidelines"
+msgstr "Garis Panduan"
+
+msgid "manager.setup.information"
+msgstr "Maklumat"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Untuk Pengarang"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Untuk Pustakawan"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Untuk Pembaca"
+
+msgid "manager.setup.institution"
+msgstr "Institusi"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Item setiap halaman"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Hadkan jumlah item (misalnya, penyerahan, pengguna, atau tugas penyuntingan) untuk ditunjukkan dalam senarai sebelum menunjukkan item berikutnya di halaman lain."
+
+msgid "manager.setup.labelName"
+msgstr "Nama label"
+
+msgid "manager.setup.lists"
+msgstr "Senarai"
+
+msgid "manager.setup.look"
+msgstr "Tampilan"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Pengurusan Langkah-langkah Editorial Asas"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Penetapan Pengurusan dan Penerbitan"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Tidak ada fail gambar yang dimuat naik."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Tidak ada lembaran gaya yang dimuat naik."
+
+msgid "manager.setup.note"
+msgstr "Catatan"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Paparan di Laman Utama"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Berapa banyak pengumuman untuk dipaparkan di laman utama. Biarkan kosong ini untuk memaparkan tiada."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Pautan halaman"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Hadkan jumlah pautan untuk dipaparkan ke halaman berikutnya dalam senarai."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN dalam talian"
+
+msgid "manager.setup.policies"
+msgstr "Polisi"
+
+msgid "manager.setup.printIssn"
+msgstr "Cetak ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Arahan Pembuktian"
+
+msgid "manager.setup.publisher"
+msgstr "Penerbit"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Pautan Rujukan"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Pengguna mesti didaftarkan dan log masuk untuk melihat kandungan akses terbuka."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Garis Panduan Ulasan"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Peringatan E-mel Automatik"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Hadkan Akses Fail"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Pengulas tidak akan diberi akses ke fail penyerahan sehingga mereka bersetuju untuk mengulas."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Akses Pengulas satu klik"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Sertakan pautan selamat dalam jemputan e-mel kepada pengulas."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Carian Pengindeksan"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Bantu enjin carian seperti Google menemui dan memaparkan laman web anda. Anda digalakkan untuk menghantar <a href=\"{$sitemapUrl}\" target=\"_blank\">sitemap</a> anda."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Bahagian dan Editor Bahagian"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Sentiasa tunjukkan pautan galley dan tunjukkan akses terhad."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Akses Laman"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(Cth. Fotosintesis; Lubang Hitam; Masalah Peta Empat Warna; Teori Bayesian)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Kata kunci"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Berikan contoh kata kunci atau topik sebagai panduan bagi pengarang"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Garis panduan penyerahan"
+
+msgid "manager.setup.submissions.description"
+msgstr "Garis panduan pengarang, hak cipta, dan pengindeksan (termasuk pendaftaran)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(Cth, Pertanyaan Sejarah; Kuasi-Eksperimental; Analisis Sastera; Tinjauan / Temu ramah)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Jenis (Kaedah/Pendekatan)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Berikan contoh jenis, kaedah, dan pendekatan penyelidikan yang relevan untuk bidang ini"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Gambar tajuk"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Teks tajuk"
+
+msgid "manager.setup.userRegistration"
+msgstr "Pendaftaran Pengguna"
+
+msgid "navigation.infoForAuthors"
+msgstr "Untuk Pengarang"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Maklumat Untuk Pengarang"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Untuk Pustakawan"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Maklumat Untuk Pustakawan"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Menunggu kelulusan."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Tetapkan pengguna untuk mencipta galley menggunakan pautan Tugaskan dalam "
+"senarai Peserta."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Menunggu Galley."
+
+msgid "notification.type.editing"
+msgstr "Menyunting Peristiwa"
+
+msgid "notification.type.public"
+msgstr "Pengumuman Umum"
+
+msgid "notification.type.reviewing"
+msgstr "Mengulas Peristiwa"
+
+msgid "notification.type.site"
+msgstr "Peristiwa Laman"
+
+msgid "notification.type.submissions"
+msgstr "Peristiwa Penyerahan"
+
+msgid "notification.type.userComment"
+msgstr "Pembaca telah membuat komen mengenai \"{$title}\""
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Tidak aktif)"
+
+msgid "publication.publicationDate"
+msgstr "Tarikh penerbitan"
+
+msgid "publication.publishedIn"
+msgstr "Diterbitkan dalam <a href=\"{$issueUrl}\"> {$issueName} </a>."
+
+msgid "publication.scheduledIn"
+msgstr "Dijadualkan untuk penerbitan di <a href=\"{$issueUrl}\">{$issueName} </a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "Cadangan"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Semak semula Langkah"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Pilih cadangan dan serahkan ulasan untuk melengkapkan proses. Anda mesti memasukkan ulasan atau memuat naik fail sebelum memilih cadangan."
+
+msgid "search.authorDetails"
+msgstr "Perincian Pengarang"
+
+msgid "search.results.orderBy"
+msgstr "Susun hasil carian mengikut"
+
+msgid "search.results.orderBy.author"
+msgstr "Pengarang"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Populariti (Sepanjang Masa)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Populariti (Bulan Lalu)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Perkaitan"
+
+msgid "search.results.orderDir.asc"
+msgstr "Menaik"
+
+msgid "search.results.orderDir.desc"
+msgstr "Menurun"
+
+msgid "section.abbreviation"
+msgstr "Singkatan"
+
+msgid "section.any"
+msgstr "Mana-mana Bahagian"
+
+msgid "section.section"
+msgstr "Bahagian"
+
+msgid "section.title"
+msgstr "Tajuk bahagian"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Penyerahan Diterbitkan"
+
+msgid "stats.publications.abstracts"
+msgstr "Abstrak"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Jumlah paparan abstrak mengikut tarikh"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Jumlah paparan fail mengikut tarikh"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Untuk pengarang dan editor"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Untuk editor sahaja"
+
+msgid "submission.complete"
+msgstr "Diluluskan"
+
+msgid "submission.copyediting"
+msgstr "Copyediting"
+
+msgid "submission.dashboard.view.published"
+msgstr "Diterbitkan"
+
+msgid "submission.forTheEditors"
+msgstr "Untuk Pembaca"
+
+msgid "submission.incomplete"
+msgstr "Menunggu Kelulusan"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "URL kandungan yang dihoskan dari jarak jauh"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Galley ini akan tersedia di laman web yang berasingan."
+
+msgid "submission.pageProofs"
+msgstr "Proofreading"
+
+msgid "submission.queries.production"
+msgstr "Perbincangan Produksi"
+
+msgid "submission.round"
+msgstr "Pusingan&nbsp;{$round}"
+
+msgid "submission.sectionNotFound"
+msgstr "Bahagian untuk penyerahan ini tidak ditemui."
+
+msgid "submission.sectionOptions"
+msgstr "Pilihan Bahagian"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Hanya kakitangan editorial dibenarkan menghantar ke bahagian ini."
+
+msgid "submission.stage.published"
+msgstr "Diterbitkan"
+
+msgid "submission.status.published"
+msgstr "Diterbitkan"
+
+msgid "submission.status.scheduled"
+msgstr "Dijadualkan"
+
+msgid "submission.submit.contributorRole"
+msgstr "Peranan penyumbang"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Mulakan Penyerahan Baru di"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Penyerahan Baru"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Kenyataan Privasi"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Senarai Semak Penyerahan"
+
+msgid "submission.submit.userGroup"
+msgstr "Serahkan dalam peranan saya sebagai ..."
+
+msgid "submissions.queuedReview"
+msgstr "Dalam Ulasan"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Galley yang diminta tidak dapat dijumpai."
+
+msgid "user.profile.profileImage"
+msgstr "Gambar Profil"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Anda mesti bersetuju dengan kenyataan privasi laman web ini."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Kata laluan yang anda masukkan tidak cukup panjang."
+
+msgid "user.register.otherContextRoles"
+msgstr "Minta peranan berikut."
+
+msgid "user.register.privacyStatement"
+msgstr "Kenyataan Privasi"
+
+msgid "user.register.reviewerInterests"
+msgstr "Kenal pasti bidang ulasan (bidang substantif dan kaedah penyelidikan):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Ya, minta peranan {$userGroup}."
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Penyerahan awal selesai."
+
+msgid "section.sections"
+msgstr "Bahagian"
+
+msgid "archive.archives"
+msgstr "Arkib"

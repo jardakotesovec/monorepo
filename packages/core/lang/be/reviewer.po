@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: be\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "reviewer.submission.guidelines"
+msgstr "Інструкцыя для рэцэнзентаў"
+
+msgid "reviewer.submission.reviewRound.general"
+msgstr "Агульная інфармацыя"

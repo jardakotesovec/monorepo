@@ -1,0 +1,110 @@
+msgid ""
+msgstr ""
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Abstract"
+
+msgid "article.authors"
+msgstr "Författare"
+
+msgid "article.details"
+msgstr "Detaljer"
+
+msgid "article.metadata"
+msgstr "Metadata"
+
+msgid "article.subject"
+msgstr "Nyckelord"
+
+msgid "common.payment"
+msgstr "Betalning"
+
+msgid "editor.article.coverImage"
+msgstr "Omslagsbild"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Formulär"
+
+msgid "manager.language.submissions"
+msgstr "Skicka in bidrag"
+
+msgid "manager.language.ui"
+msgstr "Gränssnitt"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Användare måste vara registrerade och inloggade för att se open access-"
+"innehållet."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inaktiv)"
+
+msgid "publication.journalIdentity"
+msgstr "Pressens identitet"
+
+msgid "publication.publicationDate"
+msgstr "Publiceringsdatum"
+
+msgid "publication.publicationSettings"
+msgstr "Metadata"
+
+msgid "reviewer.article.recommendation"
+msgstr "Rekommendation"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Steg för granskning"
+
+msgid "search.allJournals"
+msgstr "Alla pressar"
+
+msgid "search.authorDetails"
+msgstr "Författardetaljer"
+
+msgid "search.results.orderBy"
+msgstr "Sortera resultat efter"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "För författare och redaktör"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Endast för redaktör"
+
+msgid "submission.copyediting"
+msgstr "Manusredigering"
+
+msgid "submission.logType.review"
+msgstr "Granskning"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Checklista för bidrag"
+
+msgid "submissions.published"
+msgstr "Publicerad"
+
+msgid "user.profile.profileImage"
+msgstr "Profilbild"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Du måste godkänna webbplatsens integritetspolicy."
+
+msgid "editor.issues.pages"
+msgstr "Sidor"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Den här länken visas bara om du har fyllt i kontaktinformationen under Inställningar > Kontakt."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Formulären för sakkunniggranskning som skapas här kommer att visas för "
+"granskare i stället för standardformuläret som består av två fritextrutor, "
+"\"till författare och redaktör\" och \"till redaktör\". Granskningsformulär "
+"kan vara gjorda för en specifik typ av press, och redaktörer har möjlighet "
+"att välja vilket formulär som ska användas. I samtliga fall kan redaktörer "
+"välja att inkludera utlåtanden i kommunikation med författaren."

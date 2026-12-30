@@ -1,0 +1,45 @@
+msgid ""
+msgstr ""
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "invitation.role.dateStart"
+msgstr "Tanggal Mulai"
+
+msgid "userInvitation.roleTable.role"
+msgstr "Peran"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "Tanggal Mulai"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "Tanggal Berakhir"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "Simpan dan lanjutkan"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "Simpan dan lanjutkan"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "Simpan dan lanjutkan"
+
+msgid "acceptInvitation.privacyStatement.btn"
+msgstr "Pernyataan Privasi"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "Rincian Pengguna"
+
+msgid "acceptInvitation.modal.button"
+msgstr "Lihat Semua Pengiriman"
+
+msgid "invitation.tableHeader.name"
+msgstr "Nama"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "Kembali"
+
+msgid "acceptInvitation.privacyConsent"
+msgstr "Pernyataan Privasi"

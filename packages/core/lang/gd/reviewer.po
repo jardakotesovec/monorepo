@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Language: gd\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "reviewer.submission.reviewerGuidelines"
+msgstr "Stiùireadh do lèirmheasaichean"
+
+
+msgid "reviewer.submission.competingInterests"
+msgstr "Còmhstri ùidhean"
+
+msgid "reviewer.submission.reviewRound.metadata.keywords"
+msgstr "Faclan-luirg"
+
+msgid "reviewer.submission.reviewRound.general"
+msgstr "Fiosrachadh coitcheann"
+
+msgid "reviewer.complete"
+msgstr "Chaidh an lèirmheas a chur"
+
+msgid "openReview.sortByReviewRound"
+msgstr "A’ chuairt lèirmheis"
+
+msgid "openReview.roundStatusInProgress"
+msgstr "A’ dol air adhart"

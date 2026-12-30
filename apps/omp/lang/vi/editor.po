@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "editor.submissionArchive"
+msgstr "Lưu trữ bài gửi"
+
+msgid "editor.monograph.copyediting.personalMessageToUser"
+msgstr "Tin nhắn cho người dùng"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Phân công cho"

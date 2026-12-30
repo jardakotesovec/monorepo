@@ -1,0 +1,111 @@
+msgid ""
+msgstr ""
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.description"
+msgstr "Popis"
+
+msgid "common.abstract"
+msgstr "Abstrakt"
+
+msgid "common.action"
+msgstr "Akcia"
+
+msgid "common.add"
+msgstr "Pridať"
+
+msgid "common.assign"
+msgstr "Priradiť"
+
+msgid "common.create"
+msgstr "Vytvoriť"
+
+msgid "common.default"
+msgstr "Predvolené"
+
+msgid "common.delete"
+msgstr "Zmazať"
+
+msgid "common.description"
+msgstr "Popis"
+
+msgid "common.details"
+msgstr "Detaily"
+
+msgid "common.edit"
+msgstr "Editovať"
+
+msgid "common.enable"
+msgstr "Povoliť"
+
+msgid "common.itemsPerPage"
+msgstr "Položiek na stránku"
+
+msgid "common.keywords"
+msgstr "Kľúčové slová"
+
+msgid "common.notes"
+msgstr "Poznámky"
+
+msgid "common.options"
+msgstr "Možnosti"
+
+msgid "common.remove"
+msgstr "Odstrániť"
+
+msgid "common.title"
+msgstr "Názov"
+
+msgid "common.type"
+msgstr "Typ"
+
+msgid "common.user"
+msgstr "Užívateľ"
+
+msgid "help.toc"
+msgstr "Obsah"
+
+msgid "icon.delete.alt"
+msgstr "Zmazať"
+
+msgid "icon.edit.alt"
+msgstr "Editovať"
+
+msgid "navigation.archives"
+msgstr "Archívy"
+
+msgid "navigation.infoForReaders"
+msgstr "Pre čitateľov"
+
+msgid "navigation.submissions"
+msgstr "Príspevky"
+
+msgid "navigation.user"
+msgstr "Užívateľ"
+
+msgid "search.author"
+msgstr "Podľa autora"
+
+msgid "search.abstract"
+msgstr "Abstrakt"
+
+msgid "search.date"
+msgstr "Dátum zverejnenia"
+
+msgid "search.deleteFilter"
+msgstr "Zmazať"
+
+msgid "search.title"
+msgstr "Názov"
+
+msgid "context.path"
+msgstr "Cesta"
+
+msgid "reviewer.submission.reviewSchedule"
+msgstr "Plán recenzie"
+
+msgid "reviewer.submission.reviewRequestDate"
+msgstr "Požiadavky editora"

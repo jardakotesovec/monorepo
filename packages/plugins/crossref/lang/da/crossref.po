@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName"
+msgstr "Deponents navn"
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail"
+msgstr "Deponents e-mail"
+
+msgid "plugins.importexport.crossref.settings.form.depositorNameRequired"
+msgstr "Indsæt deponentnavn."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmailRequired"
+msgstr "Indsæt deponent-e-mail."
+
+msgid "plugins.importexport.crossref.settings.form.username"
+msgstr "Brugernavn"
+
+msgid "plugins.importexport.crossref.settings.form.testMode.description"
+msgstr ""
+"Brug Crossref test-API (testmiljø) til DOI-deponeringen. Glem ikke at fjerne "
+"denne mulighed i forbindelse med produktionen."
+
+msgid "plugins.generic.crossref.registrationAgency.name"
+msgstr "Crossref"
+
+msgid "plugins.generic.crossref.description"
+msgstr "Håndterer deponering og eksport af Crossref metadata"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName.description"
+msgstr ""
+"Navnet på den organisation, der registrerer DOI'erne. Dette inkluderes i de "
+"deponerede metadata og bruges til at betegne hvem, der indsendte "
+"deponeringen."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail.description"
+msgstr ""
+"E-mail adressen på den person, der er ansvarlig for at registrere indhold "
+"hos Crossref. Denne inkluderes i de deponerede metadata og bruges til at "
+"sende en e-mail med bekræftelse på deponeringen."
+
+msgid "plugins.generic.crossref.successMessage"
+msgstr ""
+"Metadata for dette element er blevet deponeret hos Crossref. For at se "
+"yderligere detaljer, bedes du finde indsendelsen i <a href=\"https://doi."
+"crossref.org/servlet/submissionAdmin?sf=detail&submissionID={$submissionId}\""
+">Crossref admin panelet</a>."

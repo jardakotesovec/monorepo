@@ -1,0 +1,52 @@
+# Jurayev Tuychi <jurayevtuychi@gmail.com>, 2022.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uz_UZ@cyrillic\n"
+"Language-Team: Uzbek <http://translate.pkp.sfu.ca/projects/ojs/author/uz_UZ@cyrillic/>\n"
+"Last-Translator: Jurayev Tuychi <jurayevtuychi@gmail.com>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2022-05-10 10:56+0000\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 3.9.1\n"
+
+msgid "submission.changeComments"
+msgstr "...ga oʻzgartirish"
+
+msgid "submissions.queuedEditing"
+msgstr "Tahrirlashda"
+
+msgid "submission.indexingInformation"
+msgstr "Indekslash ma'lumotlari"
+
+msgid "submission.titleAndAbstract"
+msgstr "Sarlavha va Annotatsiya"
+
+msgid "submission.status.review"
+msgstr "Taqrizda"
+
+msgid "submission.status.unassigned"
+msgstr "Tayinlanmagan"
+
+msgid "submission.wizard.title"
+msgstr "So'rov yuborish"
+
+msgid "category.coverImage"
+msgstr "Muqova rasmi"
+
+msgid "submission.submissionFile"
+msgstr ""
+
+msgid "reviewer.competingInterests"
+msgstr ""
+
+msgid "publication.required.reviewStage"
+msgstr ""
+
+msgid "workflow.review.externalReview"
+msgstr "Taqriz"
+
+msgid "editor.submission.decision.promoteFiles.externalReview"
+msgstr ""

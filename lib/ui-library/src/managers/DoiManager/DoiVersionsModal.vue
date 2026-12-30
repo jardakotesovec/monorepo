@@ -45,7 +45,7 @@ import DoiEditingButtons from './DoiEditingButtons.vue';
 import DoiTable from './DoiTable.vue';
 import {useDoiEditing} from './useDoiEditing.js';
 
-/** The DOIs of all versions of a submission, in a journal that gives each version its own */
+/** The DOIs of all versions of a submission, in a context that gives each version its own */
 const props = defineProps({
 	/** From doiItems.js */
 	versions: {type: Array, required: true},

@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en\n"
+
+msgid "orcid.verify.sendSubmissionToOrcid.soon"
+msgstr "Your article will be added to your ORCID record in a few minutes."
+
+msgid "submission.event.orcid.workSent"
+msgstr "The article was added to the ORCID record of {$contributorName}."
+
+msgid "submission.event.orcid.workFailed"
+msgstr "The article could not be sent to the ORCID record of {$contributorName}. {$reason}"

@@ -1,0 +1,29 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.onix30.displayName"
+msgstr "ONIX 3.0 Monograph Export Plugin"
+
+msgid "plugins.importexport.onix30.description"
+msgstr "Export monograph metadata in the ONIX 3.0 format"
+
+msgid "plugins.importexport.onix30.pressMissingFields"
+msgstr ""
+"This press is missing some required information.  Please go to <a href="
+"\"{$url}\">Press Settings</a> and fill in the missing details."
+
+msgid "plugins.importexport.onix30.nothingToExport"
+msgstr "None of these books has a publication format, so there is nothing to export."
+
+msgid "plugins.importexport.onix30.withoutFormats"
+msgstr "The book has no publication format, so it is not in the file."
+
+msgid "plugins.importexport.onix30.export.warning.publisherNotStamped"
+msgstr "No publisher is recorded for \"{$title}\", so the press name is used as the publisher. To record a publisher, use the command omp:identity."
+
+msgid "plugins.importexport.onix30.exportSubmissions"
+msgstr "Export Submissions"

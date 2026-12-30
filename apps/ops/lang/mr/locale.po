@@ -1,0 +1,864 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: mr\n"
+
+msgid "about.authorGuidelines"
+msgstr "लेखकांसाठी मार्गदर्शक तत्त्वे"
+
+msgid "about.contact"
+msgstr "संपर्क"
+
+msgid "about.copyrightNotice"
+msgstr "स्वामित्वाधिकारासंबंधी (कॉपीराईट) सूचना"
+
+msgid "about.editorialPolicies"
+msgstr "संपादकीय धोरणे"
+
+msgid "about.focusAndScope"
+msgstr "लक्ष्य आणि व्याप्ती"
+
+msgid "about.onlineSubmissions.login"
+msgstr "लॉग-इन"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "नवीन सादरीकरण करा"
+
+msgid "about.onlineSubmissions.register"
+msgstr "नोंदणी करा"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "सादरीकरणासाठी {$login} किंवा {$register} करा."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} किंवा {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "<a href=\"{$url}\">{$name}</a> विभागात नवीन सादरीकरण करा."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "तुमची अनिर्णित सादरीकरणे पहा"
+
+msgid "about.openAccessPolicy"
+msgstr "मुक्त उपलब्धतेसंबंधी धोरण"
+
+msgid "about.privacyStatement"
+msgstr "गोपनीयता विधान"
+
+msgid "about.publicationFrequency"
+msgstr "प्रकाशनाची वारंवारता/ कालचक्र"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "सादरीकरणापूर्वीच्या तयारीची यादी"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "सादरीकरणप्रक्रियेचा एक भाग म्हणून, लेखकांनी त्यांच्या सादरीकरणासाठी खालील सर्व बाबींची पुर्तता केली असल्याची खात्री करणे आवश्यक आहे आणि या मार्गदर्शक तत्त्वांचे पालन न करणाऱ्या लेखकांची सादरीकरणे परतवली जाऊ शकतात."
+
+msgid "about.submissions"
+msgstr "सादरीकरणे"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "स्थानमार्ग (path) लिहिताना फक्त अक्षरे, संख्या आणि फक्त '_' तसेच '-' याच चिन्हांचा समावेश केला जाऊ शकतो. शिवाय त्याची सुरुवात आणि शेवट अक्षर किंवा आकड्यानेच झाली पाहिजे."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "स्थानमार्गाची नोंद (path) आवश्यक आहे."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "शीर्षक आवश्यक आहे."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "निवडलेले लोकॅल्स अपूर्ण असू शकतात."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>सूचना!</h4>\n<p>ही प्रणाली कॉन्फिगरेशन फाईल आपोआप बदलू (ओव्हरराईट करू) शकत नाही. तुम्हाला कॉन्फिगरेशन बदल लागू करण्यासाठी <tt>config.inc.php</tt> ही फाईल टेक्स्ट एडिटरसारख्या आज्ञावली वापरुन त्यातील मजकूर हवा तसा बदलणे आवश्यक असते. </p>"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "या विभागात यापुढे सादरीकरणांचा स्वीकार थांबवला आहे."
+
+msgid "archive.archivesPageNumber"
+msgstr "संग्रह - पृष्ठ {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "गोषवारा"
+
+msgid "article.authors"
+msgstr "लेखक"
+
+msgid "article.details"
+msgstr "विवरण"
+
+msgid "article.metadata"
+msgstr "प्राथमिक माहिती (मेटाडेटा)"
+
+msgid "article.subject"
+msgstr "शोधशब्द"
+
+msgid "author.submit"
+msgstr "नवे सादरीकरण"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} लेख"
+
+msgid "catalog.category.heading"
+msgstr "सगळे लेख"
+
+msgid "common.homePageHeader.altText"
+msgstr "मुख्यपृष्ठ शीर्ष (हेडर)"
+
+msgid "common.payment"
+msgstr "शुल्क भरणा"
+
+msgid "common.payments"
+msgstr "शुल्कांचा भरणा"
+
+msgid "default.genres.dataAnalysis"
+msgstr "विदा (डेटा) विश्लेषण"
+
+msgid "default.genres.dataSet"
+msgstr "विदा (डेटा) संच"
+
+msgid "default.genres.researchInstrument"
+msgstr "संशोधन साधने"
+
+msgid "default.genres.researchMaterials"
+msgstr "संशोधन सामग्री"
+
+msgid "default.genres.researchResults"
+msgstr "संशोधन निष्पत्ती"
+
+msgid "default.genres.sourceTexts"
+msgstr "मजकूराचा स्रोत"
+
+msgid "default.groups.abbrev.editor"
+msgstr "JE"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "SubM"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "समीक्षक"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "वर्गणी/सदस्यता व्यवस्थापक"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "समीक्षक"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "वर्गणी/सदस्यता व्यवस्थापक मंडळ"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "या {$pubObjectType} ला DOI {$pubId} द्या"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI {$pubId} दिला गेला आहे. DOI मध्ये फेरफार करण्यासाठी, <a href=\"{$doiManagementLink}\">DOI व्यवस्थापन पृष्ठा</a> ला भेट द्या."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI देणे शक्य नाही कारण सानुकूल प्रत्यय (suffix) अस्तित्त्वात नाही."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI {$pubId} देणे शक्य नाही कारण त्याच्या प्रारूपाची योग्य उकल केलेली नाही."
+
+msgid "doi.editor.assigned"
+msgstr "DOI या {$pubObjectType} ला दिला आहे."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "तुम्ही जे पाहत आहात ते DOI चे पूर्वावलोकन आहे. चेकबॉक्स निवडा आणि DOI देण्यासाठी फॉर्म सेव्ह करा."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "मोकळा करा"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "तुम्ही खात्रीपूर्वक विद्यमान DOI हटवू इच्छिता का?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "सानुकूल प्रत्यय प्रारूपातील (suffix pattern) माहिती उपलब्ध नसल्यामुळे DOI दिले जाऊ शकत नाही."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "निर्दिष्ट करा"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI {$prefix} ने सुरू होणे आवश्यक आहे."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "कच्चे मुद्रित (गॅली)"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "दिलेला DOI प्रत्यय (suffix) दुसऱ्या प्रकाशित लेखासाठी पूर्वीपासूनच वापरात आहे. कृपया प्रत्येक मजकूरासाठी एकमेव DOI प्रत्यय नोंदवा."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI ची सुरुवात {$doiPrefix} ने होणे आवश्यक आहे."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI दिला जाऊ शकत नाही कारण त्यामध्ये निराकरण न झालेले प्रारूप (पॅटर्न) वापरले आहे."
+
+msgid "doi.editor.preview.objects"
+msgstr "लेखन (Item)"
+
+msgid "doi.editor.preview.publication"
+msgstr "या प्रकाशनासाठी DOI {$doi} असेल."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "या प्रकाशनासाठी DOI दिला गेलेला नाही."
+
+msgid "doi.manager.displayName"
+msgstr "DOIs"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "DOI पुन्हा नव्याने द्या"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "तुम्ही खात्रीपूर्वक सर्व विद्यमान DOI ना हटवू इच्छिता ना?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "तुम्ही तुमचे DOI कॉन्फिगरेशन बदलल्यास, यापूर्वी दिलेले DOI बदलणार नाहीत. DOI कॉन्फिगरेशन सेव्ह केल्यावर, अस्तित्वात असलेले सगळे DOI नव्या कॉन्फिगरेशननुसार आणण्यासाठी हे बटण वापरा."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "कृपया कच्च्या मुद्रितांसाठी DOI प्रत्यय प्रारूपाची (suffix pattern) नोंद करा."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "कच्च्या मुद्रितांसाठी"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "कृपया डिजीटल ऑब्जेक्ट आयडेंटिफायर्स (DOI) दिलेला प्रकाशनयोग्य मजकूर निवडा :"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "मुखपृष्ठप्रतिमा"
+
+msgid "editor.issues.pages"
+msgstr "पृष्ठे"
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "{$title} हे सादरीकरण नाकारले जाऊन संग्रहीत केले गेले आहे. तुम्ही वगळलेल्या पर्यायांव्यतिरिक्त इतर सगळ्या सूचना पाठवल्या गेल्या आहेत."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "सादर केलेल्या आणि कोणत्याही टप्प्यावर पोहोचलेल्या फाईल्स मुद्रण दोष शुद्धी (प्रूफरीडिंग) सूचीमध्ये चेकबॉक्स चेक करून समाविष्ट करता येतात. 'शोधा' वर क्लिक करून सर्व उपलब्ध फाईल्स सूचीबद्ध केल्या जातील आणि समावेशासाठी निवडता येतील."
+
+msgid "editor.submissionArchive"
+msgstr "सादरीकरण संग्रह"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "देय रक्कम"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "देय रकमेचे चलन, जसे की रुपये"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "रक्कम भरणा करायच्या (पेमेंट) प्रकाराचे नाव"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\n<a href=\"{$announcementUrl}\">संपूर्ण सूचना</a> वाचण्यासाठी आमच्या संकेतस्थळाला भेट द्या."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "कच्ची मुद्रिते (गॅली) तयार झाली"
+
+msgid "emails.layoutRequest.subject"
+msgstr "{$submissionId} सादरीकरण {$contextAcronym} येथे प्रकाशनासाठी तयार आहे"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "आम्हाला {$siteTitle} या संकेतस्थळावर तुमचा संकेतशब्द (पासवर्ड) नव्याने नोंदण्यासंबंधीची (रिसेट) विनंती पोहोचली आहे.<br />\n<br />\nतुम्ही ही विनंती केली नसेल, तर कृपया या ई-मेलकडे दुर्लक्ष करा, तुमचा संकेतशब्द (पासवर्ड) बदलला जाणार नाही. मात्र तुम्हाला तुमचा संकेतशब्द (पासवर्ड) नव्याने नोंदवायचा (रिसेट) असल्यास, खालील URL वर क्लिक करा. <br />\n<br />\nमाझा संकेतशब्द (पासवर्ड) नव्याने नोंदवा (रिसेट): <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "संकेतशब्द (पासवर्ड) नव्याने नोंदल्याचा (रिसेट) दुजोरा"
+
+msgid "emails.submissionAck.body"
+msgstr "<p>प्रिय {$recipientName},</p><p>{$contextName} ला सादरीकरण केल्याबद्दल धन्यवाद. आम्हाला तुमचे सादरीकरण, \"{$submissionTitle}\" पोहोचले आहे आणि आमच्या संपादकीय गटातील एक सदस्य लवकरच ते पाहील. प्रारंभिक निर्णय झाल्यावर तुम्हाला एक ई-मेल पाठवला जाईल. अधिक माहितीसाठी आम्ही तुमच्याशी संपर्क साधू शकता.</p><p>तुम्ही तुमचे सादरीकरण खालील ठिकाणी पाहू शकता आणि संपादकीय प्रक्रियेद्वारे त्याच्या प्रगतीचा आढावा घेऊ शकता :</p><p>सादरीकरणाचा URL: <a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a></p><p>जर तुम्ही लॉग-आउट केले असेल, तर तुम्ही {$recipientUsername} वापरकर्तानावाने पुन्हा लॉग-इन करू शकता.</p><p>जर तुमचे काही प्रश्न असतील, तर कृपया तुमच्या <a href=\"{$authorSubmissionUrl}\">सादरीकरणाच्या (सबमिशन) डॅशबोर्ड</a> वरून माझ्याशी संपर्क साधा.</p><p>तुमच्या संशोधन प्रकाशनासाठी {$contextName} ला विचारात घेतल्याबद्दल धन्यवाद.</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "सादरीकरणाच्या खात्रीसाठी"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nतुम्ही {$contextName} करता खाते तयार केले आहे, परंतु त्याचा वापर सुरू करण्यापूर्वी, तुम्हाला तुमचे ई-मेल खाते वैध (validate) करणे आवश्यक आहे. त्याकरता फक्त खालील दुवा (लिंक) क्लिक करा :<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nधन्यवाद,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "संकेतशब्द (पासवर्ड)"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nतुम्ही {$siteTitle} वर खाते तयार केले आहे, परंतु त्याचा वापर सुरू करण्यापूर्वी, तुम्हाला तुमचे ई-मेल खाते वैध करणे आवश्यक आहे. त्याकरता फक्त खालील दुवा (लिंक) क्लिक करा :<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nधन्यवाद,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "तुमचे खाते वैध (validate) असल्याचे सिद्ध करा"
+
+msgid "grid.action.addGalley"
+msgstr "कच्चे मुद्रित संकलित करा"
+
+msgid "grid.action.approveProof"
+msgstr "हे मुद्रण दोष शोधन झालेले (प्रूफरीड) स्वरूप कच्च्या मुद्रिता (गॅली) मध्ये समावेश करण्यासाठी मंजूर करा."
+
+msgid "grid.action.pageProofApproved"
+msgstr "हे मुद्रण दोष शोधन झालेले (प्रूफरीड) स्वरूप कच्च्या मुद्रिता (गॅली) मध्ये समावेश करण्यासाठी मान्यता देण्यात आली आहे."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>या कच्च्या मुद्रिताच्या (गॅली) प्रकाशनाला अनुमती द्या.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>या कच्च्या मुद्रितासाठी (गॅली) दिलेली अनुमती हटवा.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "कच्च्या मुद्रितासाठी (गॅली) अनुमती"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "अनुमती दिली"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "अनुमतीच्या प्रतीक्षेत"
+
+msgid "grid.genres.title.short"
+msgstr "घटक"
+
+msgid "help.goToEditPage"
+msgstr "{$sectionTitle} संपादित करा"
+
+msgid "help.searchReturnResults"
+msgstr "शोधलेल्या यादीवर परत जा"
+
+msgid "log.editor.archived"
+msgstr "{$submissionId} हे सादरीकरण संग्रहित केले गेले आहे."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} यांना {$submissionId} या सादरीकरणासाठी संपादक म्हणून नियुक्त केले आहे."
+
+msgid "log.editor.restored"
+msgstr "{$submissionId} हे सादरीकरण प्रतीक्षाक्रमात पुनर्स्थापित केले गेले आहे."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} ने {$submissionId} या सादरीकरणाच्या मुद्रित लेखन तपासणीसाठी (प्रूफरीड) {$proofreaderName} ला नियुक्त केले आहे."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} ने प्रकाशन क्रम लावण्यासाठी (शेड्युलिंग) {$submissionId} हे सादरीकरण सादर केले आहे."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} ने {$submissionId} च्या सादरीकरणासाठी {$round} या फेरीत समीक्षण करण्याचे स्वीकारले आहे."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} ने सादरीकरण {$submissionId} साठीचे {$round} या फेरीत समीक्षण करण्याचे नाकारले आहे."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "{$reviewerName} द्वारे होणार्‍या {$submissionId} सादरीकरणाच्या {$round} या फेरीच्या समीक्षणासाठीची अंतिम तारीख {$reviewDueDate} वर सेट केली गेली आहे."
+
+msgid "mailable.layoutComplete.name"
+msgstr "कच्च्या मुद्रितांचे (गॅली) काम पूर्ण"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "नवे प्रारूप तयार केले"
+
+msgid "manager.language.forms"
+msgstr "फॉर्म्स"
+
+msgid "manager.language.submissions"
+msgstr "सादरीकरणे"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "तुम्ही सेटिंग्ज > संपर्क अंतर्गत संपर्क माहिती भरली असेल तरच हा दुवा (link) प्रदर्शित होईल."
+
+msgid "manager.people.allUsers"
+msgstr "नोंदणी केलेले सगळे वापरकर्ते"
+
+msgid "manager.people.confirmDisable"
+msgstr "हा वापरकर्ता अकार्यान्वित (disable) करायचा का? यामुळे वापरकर्त्यास प्रणालीमध्ये लॉग-इन करता येणार नाही.\n\nवापरकर्त्याला त्यांचे खाते अकार्यान्वित (disable) करण्याचे कारण द्यायचे की नाही हे ठरवण्याचा पर्याय तुमच्याकडे असेल."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "अस्तित्वात असलेल्या वापरकर्त्याची नोंदणी करा"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "दुसऱ्या वापरकर्ता खात्यात विलीन करण्यासाठी एक (किंवा अनेक) वापरकर्ता निवडा (उदा. एखाद्याकडे दोन वापरकर्ता खाती असल्यास). प्रथम निवडलेले खाते हटवले जाईल आणि सादरीकरण, कामासाठी नेमणूक इ.चे श्रेय दुसऱ्या खात्याला दिले जाईल."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "पूर्वीच्या वापरकर्त्यांच्या खात्यातले लेखकत्व, संपादनासाठी नेमणूक इ.चे श्रेय हस्तांतरित करण्यासाठी योग्य असे वापरकर्ता खाते निवडा."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "गोषवार्‍याची गरज नाही"
+
+msgid "manager.sections.confirmDelete"
+msgstr "तुम्ही हा विभाग खात्रीपूर्वक कायमचा हटवू इच्छिता ना?"
+
+msgid "manager.sections.create"
+msgstr "विभाग निर्माण करा"
+
+msgid "manager.sections.policy"
+msgstr "विभागाचे धोरण"
+
+msgid "manager.sections.wordCount"
+msgstr "शब्द संख्या"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "या विभागासाठी गोषवार्‍याची शब्द संख्या मर्यादित करा (अमर्यादेसाठी 0)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "मजकूर"
+
+msgid "manager.setup.addAboutItem"
+msgstr "(आमच्या) बद्दल (About) चे कलम जोडा"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "पर्यायांच्या यादीचे (चेकलिस्ट) कलम जोडा"
+
+msgid "manager.setup.addItem"
+msgstr "कलम जोडा"
+
+msgid "manager.setup.addNavItem"
+msgstr "कलमाला जोड द्या"
+
+msgid "manager.setup.addSponsor"
+msgstr "प्रायोजक संस्थेचे नाव जोडा"
+
+msgid "manager.setup.announcements"
+msgstr "निवेदने"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "प्रस्तावना"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "तुम्हाला तुमच्या निवेदन पृष्ठावर प्रदर्शित करायच्या योग्य अशा माहितीची नोंद करा."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "टप्पा 5. वापरकर्तानुकूल स्वरूप बदल"
+
+msgid "manager.setup.details"
+msgstr "तपशील"
+
+msgid "manager.setup.discipline"
+msgstr "शैक्षणिक ज्ञानशाखा आणि उपशाखा"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(उदा., इतिहास; शिक्षण; समाजशास्त्र; मानसशास्त्र; सांस्कृतिक अभ्यास; कायदा)"
+
+msgid "manager.setup.editorDecision"
+msgstr "संपादकाचा निर्णय"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "चुकीचा पत्ता"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "न पोहोचलेल्या ई-मेलबद्दल या पत्त्यावर त्रुटी संदेश (error message) येईल."
+
+msgid "manager.setup.emailSignature"
+msgstr "ई-मेल स्वाक्षरी"
+
+msgid "manager.setup.emails"
+msgstr "ई-मेल ओळख"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "निवेदन प्रक्रिया कार्यान्वित (enable) करा"
+
+msgid "manager.setup.focusAndScope"
+msgstr "लक्ष्य आणि व्याप्ती"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "लेखकांना त्यांचे लिखाण सूचीबद्ध करण्यासाठी"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "प्रमुख संपर्क लेखकाचा ई-मेल आवश्यक आहे."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "प्रमुख संपर्क लेखकाचे नाव आवश्यक आहे."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "प्रत्येक सादरीकरणासाठी समीक्षकांची संख्या आवश्यक आहे."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "आधारासाठी ई-मेल आवश्यक आहे."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "आधारासाठी नाव आवश्यक आहे."
+
+msgid "manager.setup.generalInformation"
+msgstr "सर्वसाधारण माहिती"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "टप्पा 1. तपशील मिळवणे"
+
+msgid "manager.setup.guidelines"
+msgstr "मार्गदर्शक सूचना"
+
+msgid "manager.setup.information"
+msgstr "माहिती"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "लेखकांसाठी"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "ग्रंथपालांसाठी"
+
+msgid "manager.setup.information.forReaders"
+msgstr "वाचकांसाठी"
+
+msgid "manager.setup.institution"
+msgstr "संस्था"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "प्रत्येक पानावरचे मुद्दे"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "अन्य पृष्ठावर पुढील माहिती दाखवण्यापूर्वी यादीमध्ये किती कलमे (उदाहरणार्थ, सादरीकरण, वापरकर्ते किंवा संपादन कार्ये) असावीत यावर मर्यादा घाला."
+
+msgid "manager.setup.labelName"
+msgstr "लेबलचे नाव"
+
+msgid "manager.setup.lists"
+msgstr "याद्या"
+
+msgid "manager.setup.look"
+msgstr "दृष्य"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "मूलभूत संपादकीय टप्प्यांचे व्यवस्थापन"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "व्यवस्थापन आणि प्रकाशनाचे नियोजन (सेटअप)"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "प्रतिमा फाईल संक्रमित (अपलोड) केलेली नाही."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "शैली पत्रक (स्टाईल शीट) संक्रमित (अपलोड) केलेले नाही."
+
+msgid "manager.setup.note"
+msgstr "टीप"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "मुख्यपृष्ठावर प्रदर्शित करा"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "मुख्यपृष्ठावर किती निवेदने प्रदर्शित करायची आहेत? काहीही न प्रदर्शित करण्यासाठी हे रिक्त ठेवा."
+
+msgid "manager.setup.numPageLinks"
+msgstr "पृष्ठांचे दुवे (लिंक्स)"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "पुढील पृष्ठे प्रदर्शित करण्यासाठी यादीतील दुव्यांची (लिंक्स) संख्या मर्यादित करा."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ऑनलाइन आवृत्तीचा ISSN"
+
+msgid "manager.setup.policies"
+msgstr "धोरणे"
+
+msgid "manager.setup.printIssn"
+msgstr "छापील आवृत्तीचा ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "मुद्रित शोधन (प्रूफिंग) सूचना"
+
+msgid "manager.setup.publisher"
+msgstr "प्रकाशक"
+
+msgid "manager.setup.referenceLinking"
+msgstr "संदर्भ जोडणी"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "वापरकर्ते नोंदणीकृत असणे आणि मुक्त उपलब्ध लेखन वाचण्यासाठी त्यांनी लॉग-इन करणे आवश्यक आहे."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "समीक्षणासाठी मार्गदर्शक तत्त्वे / मार्गदर्शक तत्त्वांचा आढावा"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "स्वनियंत्रित ई-मेल स्मरणपत्रे"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "फाईलची उपलब्धता प्रतिबंधित करा"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "सादरीकरणाचे समीक्षण करण्याच्या सहमतीशिवाय समीक्षकांना सादरीकरणाची फाईल पहाता येणार नाही."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "एका क्लिकवर समीक्षकांना फाईल पहाण्याची संधी"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "ई-मेलने पाठवलेल्या आमंत्रणात समीक्षकांसाठी एक सुरक्षित दुवा (लिंक) समाविष्ट करा."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "शोधसूची"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "गुगलसारख्या शोध इंजिनांना तुमचे संकेतस्थळ शोधण्यास आणि त्यावरील माहिती प्रदान करण्यास मदत करा. तुम्हाला तुमचे <a href=\"{$sitemapUrl}\" target=\"_blank\">संकेतस्थळ आराखडा (साइटमॅप)</a> सादर करण्यासाठी प्रोत्साहित केले जात आहे."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "विभाग आणि विभागांचे संपादक"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "नेहमीच गॅलीला दुव्याने (लिंक) जोडा आणि प्रतिबंधित उपलब्धता सूचित करा."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "संकेतस्थळ प्रवेश"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(उदा., संत साहित्य; ग्रामीण साहित्य; प्रकाशसंश्लेषण; कृष्णविवर; बायेसियन सिद्धांत)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "शोधशब्द"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "लेखकांसाठी मार्गदर्शक म्हणून शोधशब्द किंवा विषयांची उदाहरणे द्या"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "सादरीकरणासाठी मार्गदर्शक तत्त्वे"
+
+msgid "manager.setup.submissions.description"
+msgstr "लेखकांसाठी मार्गदर्शक तत्त्वे, स्वामित्वधिकार (कॉपीराईट) आणि सूचीकरण (नोंदणीसह)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(उदा., ऐतिहासिक तपास; अर्ध-प्रायोगिक; साहित्यिक विश्लेषण; सर्वेक्षण/मुलाखत)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "प्रकार (पद्धत/दृष्टिकोन)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "या विषयासाठी संबंधित संशोधन प्रकार, पद्धती आणि दृष्टिकोनांची उदाहरणे द्या"
+
+msgid "manager.setup.useImageTitle"
+msgstr "शिर्षक प्रतिमा"
+
+msgid "manager.setup.useTextTitle"
+msgstr "शीर्षकाचा मजकूर"
+
+msgid "manager.setup.userRegistration"
+msgstr "वापरकर्त्याची नोंदणी"
+
+msgid "navigation.infoForAuthors"
+msgstr "लेखकांकरता"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "लेखकांसाठी सूचना"
+
+msgid "navigation.infoForLibrarians"
+msgstr "ग्रंथपालांकरता"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "ग्रंथपालांसाठी सूचना"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "अनुमतीच्या प्रतीक्षेत."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"नेमणूक करण्यासाठीची (असाइन) दुवा (लिंक) वापरून कच्ची मुद्रिते (गॅली) तयार "
+"करण्यासाठी सहभागींच्या सूचीमधून एकाला नियुक्त करा."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "कच्च्या मुद्रितांच्या (गॅली) प्रतीक्षेत."
+
+msgid "notification.type.editing"
+msgstr "संपादन उपक्रम"
+
+msgid "notification.type.public"
+msgstr "जाहीर निवेदने"
+
+msgid "notification.type.reviewing"
+msgstr "उपक्रमांचा आढावा"
+
+msgid "notification.type.site"
+msgstr "संकेतस्थळावरील उपक्रम"
+
+msgid "notification.type.submissions"
+msgstr "सादरीकरण उपक्रम"
+
+msgid "notification.type.userComment"
+msgstr "एका वाचकाने \"{$title}\" वर अभिप्राय नोंदवला आहे"
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (निष्क्रिय)"
+
+msgid "publication.publishedIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a> मध्ये प्रकाशित."
+
+msgid "publication.scheduledIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a> मध्ये प्रकाशनासाठी अनुसूचीत (शेड्यूल) केले आहे."
+
+msgid "reviewer.article.recommendation"
+msgstr "शिफारस"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "टप्प्यांचा आढावा घ्या"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "खालीलपैकी एक शिफारस निवडून समीक्षण प्रक्रिया पूर्ण करा. शिफारसीपूर्वी तुम्ही समीक्षणाच्या नोंदी करणे किंवा फाईल संक्रमित (अपलोड) करणे आवश्यक आहे."
+
+msgid "search.authorDetails"
+msgstr "लेखकाचा तपशील"
+
+msgid "search.results.orderBy"
+msgstr "यादीचा अनुक्रम याप्रमाणे"
+
+msgid "search.results.orderBy.author"
+msgstr "लेखकानुसार"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "लोकप्रियतेनुसार (एकूण)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "लोकप्रियतेनुसार (गेल्या महिन्यातल्या)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "समर्पकतेनुसार"
+
+msgid "search.results.orderDir.asc"
+msgstr "चढत्या क्रमाने"
+
+msgid "search.results.orderDir.desc"
+msgstr "उतरत्या क्रमाने"
+
+msgid "section.abbreviation"
+msgstr "संक्षेप"
+
+msgid "section.any"
+msgstr "कोणताही विभाग"
+
+msgid "section.section"
+msgstr "विभाग"
+
+msgid "section.title"
+msgstr "विभागाचे शिर्षक"
+
+msgid "stats.name.submissionsPublished"
+msgstr "सादरीकरणे प्रकाशित झाली"
+
+msgid "stats.publications.abstracts"
+msgstr "गोषवारे"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "तारखेगणिक गोषवार्‍याच्या पानाला भेट देणार्‍यांची एकूण संख्या"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "तारखेगणिक फाईल बघणार्‍यांची एकूण संख्या"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "लेखक आणि संपादकाकरता"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "केवळ संपादकाकरता"
+
+msgid "submission.complete"
+msgstr "स्वीकृत"
+
+msgid "submission.copyediting"
+msgstr "कॉपीएडिट करणे (Copyediting)"
+
+msgid "submission.dashboard.view.published"
+msgstr "प्रकाशित"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "प्रकाशनासाठी नियोजित"
+
+msgid "submission.forTheEditors"
+msgstr "वाचकांसाठी"
+
+msgid "submission.incomplete"
+msgstr "स्वीकृतीच्या प्रतिक्षेत"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "इतरत्र असलेल्या मजकूराचा URL"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "हे कच्चे मुद्रित (गॅली) वेगळ्या संकेतस्थळावर उपलब्ध असेल."
+
+msgid "submission.pageProofs"
+msgstr "मुद्रण दोष शोधन (प्रूफरीड)"
+
+msgid "submission.queries.production"
+msgstr "प्रकाशनासंबंधी विचारविनिमय"
+
+msgid "submission.round"
+msgstr "फेरी&nbsp;{$round}"
+
+msgid "submission.sectionNotFound"
+msgstr "या सादरीकरणासाठी या नियतकालिकात योग्य विभाग नाही."
+
+msgid "submission.sectionOptions"
+msgstr "विभागाची निवड"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "केवळ संपादकीय कर्मचारीवृंदाला या विभागात लेखन सादर करायची परवानगी आहे."
+
+msgid "submission.stage.published"
+msgstr "प्रकाशित झालेले"
+
+msgid "submission.status.published"
+msgstr "प्रकाशित झालेले"
+
+msgid "submission.status.scheduled"
+msgstr "अनुसूचीत केले (शेड्यूल्ड)"
+
+msgid "submission.submit.contributorRole"
+msgstr "सहभागी लेखकाचे योगदान"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "यामध्ये नवीन सादरीकरणाची सुरूवात करा"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "नवीन सादरीकरण"
+
+msgid "submission.submit.privacyStatement"
+msgstr "गोपनीयता विधान"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "सादरीकरणादरम्यान करावयाच्या कामांची यादी (चेकलिस्ट)"
+
+msgid "submission.submit.userGroup"
+msgstr "या भूमिकेतून सादर करतो..."
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "तुमच्या सादरीकरणाचे मूल्यमापन करताना आधारभूत ठरेल अशी कोणतीही माहिती आमच्या संपादकीय कर्मचाऱ्यांसाठी जोडा."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "<strong>{$title}</strong> हे सादरीकरण संपादकीय समीक्षणासाठी <strong>{$context}</strong> वर सादर केले जाईल. तुम्ही ही सादरीकरण प्रक्रिया नक्की पूर्ण करू इच्छिता ना?"
+
+msgid "submissions.queuedReview"
+msgstr "समीक्षणाच्या टप्प्यात"
+
+msgid "user.authorization.representationNotFound"
+msgstr "कच्चे मुद्रित (गॅली) सापडले नाही."
+
+msgid "user.profile.profileImage"
+msgstr "संक्षिप्त परिचय पृष्ठावरील प्रतिमा"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "या संकेतस्थळाच्या गोपनीयता विधानाला तुमची संमती आवश्यक आहे."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "तुम्ही नोंद केलेला पासवर्ड पुरेशा लांबीचा नाही."
+
+msgid "user.register.otherContextRoles"
+msgstr "खालील भूमिका वठवण्याची इच्छा."
+
+msgid "user.register.privacyStatement"
+msgstr "गोपनीयता विधान"
+
+msgid "user.register.reviewerInterests"
+msgstr "समीक्षणाकरता विषयांची निवड करा (मुख्य विषय आणि संशोधन पद्धती) :"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "होय, {$userGroup} ही भूमिका चालेल."
+
+msgid "submission.event.submissionSubmitted"
+msgstr "प्रारंभिक सादरीकरण पूर्ण झाले."
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>प्रिय {$recipientName},</p><p>खालील सादरीकरणासाठी अद्याप कोणताही संपादक नियुक्त केला गेलेला नाही.</p><p><a href=\"{$submissionUrl}\">\"{$submissionTitle}\"</a><br />{$authors}</p><p><b>Abstract</b></p>{$submissionAbstract}<p>कृपया वरील शीर्षकावर क्लिक करून, सहभागी संपादकांपैकी एकाची नियुक्ती करा जो या सादरीकरणाच्या वाटचालीची जबाबदारी घेईल.</p><hr><p>हा <a href=\"{$contextUrl}\">{$contextName}</a> तर्फे मानवी नियंत्रणाशिवाय पाठवलेला ई-मेल आहे.</p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "नव्या सादरीकरणासाठी एक संपादक नियुक्त करणे आवश्यक : \"{$submissionTitle}\""
+
+msgid "section.sections"
+msgstr "विभाग"
+
+msgid "archive.archives"
+msgstr "संग्रह"

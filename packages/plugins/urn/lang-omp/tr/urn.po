@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Bu eklenti, Değişmeyen Kaynak Adlarının OMP'deki yazılara, bölümlere, yayın biçimlerine ve dosyalara atanmasını sağlar."
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Yazılar"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Bölümler"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Yayın Biçimleri"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Dosyalar"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "URN son eklerini oluşturmak için aşağıda girilen modeli kullanın. Yayınevinin baş harfleri için %p, yazı kimliği için% m, bölüm kimliği için %c, yayın biçimi kimliği için %f, dosya kimliği için %s ve \"Özel Tanımlayıcı\" için %x kullanın."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "yazılar için"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.chapters"
+msgstr "bölümler için"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "yayın biçimleri için"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.files"
+msgstr "dosyalar için"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Lütfen kitaplar için URN son ek modelini girin."
+
+msgid "plugins.pubIds.urn.manager.settings.urnChapterSuffixPatternRequired"
+msgstr "Lütfen bölümler için URN son ek modelini girin."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Lütfen yayın biçimleri için URN son ek modelini girin."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSubmissionFileSuffixPatternRequired"
+msgstr "Lütfen dosyalar için URN son ek modelini girin."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "Kitaplar için %p.% m<br /> Bölümler için %p.%m.c%c<br /> Yayın biçimleri için %p.%m.%f<br /> Dosyalar için %p.%m.%s kullanın."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "URN modelinin bir veya daha fazla bölümünde veri eksik olduğundan bir URN oluşturamazsınız. Yayını bir sayıya atamanız, bir yayıncı kimliği ayarlamanız veya sayfa numaraları girmeniz gerekebilir."

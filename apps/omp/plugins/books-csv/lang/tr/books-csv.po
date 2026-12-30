@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.csv.displayName"
+msgstr "Sekmeyle Sınırlandırılmış İçerik İçe Aktarma Eklentisi"
+
+msgid "plugins.importexport.csv.description"
+msgstr "Gönderimleri sekmeyle ayrılmış verilerden yayınevlerine aktarın."
+
+msgid "plugins.importexport.csv.noSeries"
+msgstr "{$seriesPath} dizi yolu mevcut değil. Bu gönderiye eklenemiyor."
+
+msgid "plugins.importexport.csv.invalidAuthor"
+msgstr "\"{$author}\" yazarı geçersiz biçimde olduğu için atlandı."

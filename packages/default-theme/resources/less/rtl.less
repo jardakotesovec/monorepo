@@ -1,0 +1,126 @@
+// Stylesheet for flipping content to RTL (e.g. for Arabic, Persian and Hebrew).
+body[dir="rtl"] {
+	direction: rtl;
+	unicode-bidi: embed;
+
+	// Layout
+	@media(min-width: @screen-tablet) {
+
+		.pkp_structure_main {
+
+			&:before {
+				left: auto;
+				right: 0;
+			}
+
+			&:after {
+				left: auto;
+				right: @screen-tablet-container;
+			}
+		}
+	}
+
+	@media(min-width: @screen-desktop) {
+
+		.pkp_structure_main {
+			float: right;
+
+			&:after {
+				left: auto;
+				right: @screen-desktop-container - @sidebar-width;
+			}
+		}
+
+		.pkp_structure_sidebar {
+			float: left;
+		}
+
+		.pkp_navigation_search_wrapper {
+			float: left;
+			text-align: left;
+		}
+	}
+
+	@media(min-width: @screen-lg-desktop) {
+
+		.pkp_structure_main {
+
+			&:after {
+				left: auto;
+				right: @screen-lg-desktop-container - @sidebar-width;
+			}
+		}
+	}
+
+	// Header
+	@media(min-width: @screen-desktop) {
+
+		.pkp_site_name {
+			text-align: right;
+		}
+	}
+
+	.pkp_navigation_primary {
+
+		ul {
+			text-align: right;
+		}
+	}
+
+	.pkp_navigation_user {
+		text-align: left;
+
+		li {
+			text-align: right;
+		}
+	}
+
+	// Utils
+	.pkp_screen_reader,
+	.cmp_skip_to_content a,
+	.pkp_page_index .journals h2,
+	.pkp_page_index .presses h2,
+	.pkp_page_index .servers h2,
+	.pkp_page_index .cmp_announcements h2,
+	.page_register .context_optin .roles legend {
+		left: auto;
+		right: -2000px;
+
+		&:focus {
+			right: 50%;
+		}
+	}
+
+	// Announcement summary
+	.obj_announcement_summary {
+
+		.date:before {
+			margin-right: 0;
+			margin-left: 0.5em;
+		}
+	}
+}
+
+// Text in another language than the page is read in its own direction, but stays on the side of the page.
+body[dir="rtl"] div[dir="ltr"] {
+	text-align: right;
+
+	ul,
+	ol {
+		direction: rtl;
+	}
+}
+
+body[dir="ltr"] div[dir="rtl"] {
+	text-align: left;
+
+	ul,
+	ol {
+		direction: ltr;
+	}
+}
+
+// The points of a list are on this side too. Each line begins in the direction of its first word.
+body div[dir] li {
+	unicode-bidi: plaintext;
+}

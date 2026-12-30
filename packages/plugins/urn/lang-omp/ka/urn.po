@@ -1,0 +1,16 @@
+msgid ""
+msgstr ""
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "ფაილები"
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr ""
+"თქვენ არ შეგიძლიათ URN-ის გენერირება, ვინაიდან URN-ის შაბლონის ერთ, ან "
+"რამდენიმე ნაწილში არ არის საკმარისი მონაცემები. საჭირო იქნება პუბლიკაციის "
+"კონკრეტულ გამოცემაზე მინიჭება, გამომცემლის ID-ის განსაზღვრა, ან გვერდის "
+"ნომრების შეტანა."

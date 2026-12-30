@@ -1,0 +1,19 @@
+msgid ""
+msgstr ""
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.csv.displayName"
+msgstr "Табуляция менен бөлүнгөн мазмунду импорттоо плагини"
+
+msgid "plugins.importexport.csv.description"
+msgstr ""
+"Табуляция менен бөлүнгөн маалыматтардан басмаларга материалдарды импорттоо."
+
+msgid "plugins.importexport.csv.noSeries"
+msgstr "{$seriesPath} серия жолу жок. Аны бул материалга кошуу мүмкүн эмес."
+
+msgid "plugins.importexport.csv.invalidAuthor"
+msgstr "\"{$author}\" автору жараксыз форматта болгондуктан өткөрүп жиберилди."

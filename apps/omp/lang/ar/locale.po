@@ -1,0 +1,251 @@
+# bouziani tayeb <t.bouziani@gmail.com>, 2022.
+# Express2120+ <mirouxmmp111@gmail.com>, 2025.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-08-23 16:03+0000\n"
+"Last-Translator: Express2120+ <mirouxmmp111@gmail.com>\n"
+"Language-Team: Arabic <http://translate.pkp.sfu.ca/projects/omp/locale/ar/>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "common.payments"
+msgstr "المدفوعات"
+
+msgid "monograph.coverImage"
+msgstr "صورة الغلاف"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "رابط المحتوى المستضاف خارجياً"
+
+msgid "grid.catalogEntry.isNotAvailable"
+msgstr "غير متوافرة"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "مصادقة التنسيق"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "موافق عليه"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "ينتظر الموافقة"
+
+msgid "grid.catalogEntry.dateRole"
+msgstr "الدور"
+
+msgid "grid.catalogEntry.representativeRole"
+msgstr "الدور"
+
+msgid "grid.catalogEntry.representativeName"
+msgstr "الاسم"
+
+msgid "series.path"
+msgstr "المسار"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "ISSN في الإنترنت"
+
+msgid "catalog.parentCategory"
+msgstr "الفئة الأعلى"
+
+msgid "common.homePageHeader.altText"
+msgstr "رأس الصفحة الرئيسية"
+
+msgid "navigation.infoForAuthors"
+msgstr "للمؤلفين"
+
+msgid "navigation.infoForLibrarians"
+msgstr "لأمناء المكتبات"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "معلومات للمؤلفين"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "معلومات لأمناء المكتبات"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "قدم مقترحاً"
+
+msgid "user.noRoles.regReviewer"
+msgstr "سجل بصفة محكم"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr "التسجيل بصفة محكم: تسجيل المحكم معطل حالياً."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "نعم، أطلب دور {$userGroup}."
+
+msgid "user.register.otherContextRoles"
+msgstr "أطلب الأدوار الآتية."
+
+msgid "user.register.privacyStatement"
+msgstr "بيان الخصوصية"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "كلمة المرور التي أدخلتها ليست طويلة بما يكفي."
+
+msgid "user.register.reviewerDescription"
+msgstr "راغبٌ في إجراء تحكيم مناظر لطلبات النشر في الموقع."
+
+msgid "user.register.reviewerInterests"
+msgstr "عرِّف إهتمامات التحكيم (مجالاته الثابتة وطرق البحث):"
+
+msgid "user.register.form.userGroupRequired"
+msgstr "لا بد من اختيار دور واحد على الأقل."
+
+msgid "about.editorialPolicies"
+msgstr "سياسات التحرير"
+
+msgid "about.focusAndScope"
+msgstr "التركيز ومجال العمل"
+
+msgid "about.submissions"
+msgstr "طلبات النشر"
+
+msgid "about.onlineSubmissions.login"
+msgstr "إذهب إلى صفحة الولوج"
+
+msgid "about.onlineSubmissions.register"
+msgstr "سجّل"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} أو {$register} لتقديم طلبات النشر."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} أو {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "قدم طلباً جديداً"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "عاين طلباتك التي قيد الانتظار"
+
+msgid "about.authorGuidelines"
+msgstr "إرشادات المؤلف"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "متطلبات تحضير طلب النشر"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"كجزء من عملية تقديم طلب النشر، على المؤلفين التأكد من كون طلباتهم مستوفية "
+"لجميع الفقرات الآتية، وعليه، فقد تُرد الطلبات التي لا تلبي تلك الضوابط."
+
+msgid "about.copyrightNotice"
+msgstr "بيان الحقوق الفكرية"
+
+msgid "about.privacyStatement"
+msgstr "بيان الخصوصية"
+
+msgid "about.reviewPolicy"
+msgstr "عملية التحكيم المناظر"
+
+msgid "about.publicationFrequency"
+msgstr "معدل النشر"
+
+msgid "about.openAccessPolicy"
+msgstr "سياسة الوصول المفتوح"
+
+msgid "help.searchReturnResults"
+msgstr "العودة إلى نتائج البحث"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"تأريخ استيجاب التحكيم للجولة {$round} من تحكيم المؤلَّف {$submissionId} من قبل "
+"{$reviewerName}تم ضبطها إلى {$reviewDueDate}."
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"المحكم {$reviewerName} إعتذر خلال الجولة {$round} من تحكيم المؤلَّف "
+"{$submissionId}."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"المحكم {$reviewerName} وافق خلال الجولة {$round} لتحكيم المؤلَّف "
+"{$submissionId}."
+
+msgid "log.editor.archived"
+msgstr "المؤلَّف {$submissionId} قد تم حفظه."
+
+msgid "log.editor.restored"
+msgstr "المؤلَّف {$submissionId} قد تمت استعادته إلى طابور التحرير."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} قد تم تعيينه كمحرر لطلب النشر {$submissionId}."
+
+msgid "log.proofread.assign"
+msgstr ""
+"{$assignerName} قد عين {$proofreaderName} لمهمة القراءة التصحيحية للمؤلَّف "
+"{$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} قد قدم {$submissionId} للجدولة."
+
+msgid "notification.removedSubmission"
+msgstr "طلب النشر المحذوف."
+
+msgid "notification.type.editing"
+msgstr "أحداث التحرير"
+
+msgid "notification.type.reviewing"
+msgstr "أحداث التحكيم"
+
+msgid "notification.type.site"
+msgstr "أحداث الموقع"
+
+msgid "notification.type.submissions"
+msgstr "أحداث طلب النشر"
+
+msgid "notification.type.public"
+msgstr "إشعارات عامة"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "بانتظار الموافقة."
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr "ليس لديك صلاحية الوصول إلى مهمة التحكيم هذه."
+
+msgid "payment.directSales.notAvailable"
+msgstr "غير متوافرة"
+
+msgid "submission.pdf.download"
+msgstr "تنزيل هذا الملف"
+
+msgid "catalog.coverImageTitle"
+msgstr "صورة الغلاف"
+
+msgid "search.results.orderBy.article"
+msgstr "عنوان المؤلَّف"
+
+msgid "search.results.orderBy.author"
+msgstr "المؤلف"
+
+msgid "search.results.orderBy.date"
+msgstr "تاريخ الإصدار"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "الشعبية (لأي وقت)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "الشعبية (خلال الشهر الماضي)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "مدى الصلة"
+
+msgid "search.results.orderDir.asc"
+msgstr "تصاعدياً"
+
+msgid "search.results.orderDir.desc"
+msgstr "تنازلياً"
+
+msgid "about.contact"
+msgstr "عنوان الاتصال"
+
+msgid "reviewer.submission.abstract"
+msgstr "الوصف"

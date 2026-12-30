@@ -1,0 +1,76 @@
+msgid ""
+msgstr ""
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Επιλέξτε τα αντικείμενα στα οποία πρέπει να εκχωρηθούν τα URN."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Επιλέξτε τα αντικείμενα δημοσίευσης στα οποία θα έχουν εκχωρηθεί Uniform "
+"Resource Names (URN):"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "Πρόθεμα URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"Το πρόθεμα URN είναι η επιδιόρθωση, που δεν αλλάζει ποτέ μέρος του URN (e.g. "
+"\"urn:nbn:de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "URN Επίθημα"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Χρησιμοποιήστε προεπιλεγμένα μοτίβα."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Εισαγάγετε ένα μεμονωμένο επίθημα URN για κάθε δημοσιευμένο στοιχείο. Θα "
+"βρείτε ένα πρόσθετο πεδίο εισαγωγής URN στη σελίδα μεταδεδομένων κάθε "
+"στοιχείου."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Ελέγξτε τον αριθμό"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Ο αριθμός ελέγχου θα υπολογιστεί αυτόματα και θα προστεθεί στο τέλος, ως το "
+"τελευταίο ψηφίο ενός URN."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "Διεύθυνση URL επίλυσης"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(π.χ. http://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Εκ νέου εκχώρηση URNs"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Εάν αλλάξετε τη διαμόρφωση URN, τα URN που έχουν ήδη εκχωρηθεί δεν θα "
+"επηρεαστούν. Μόλις αποθηκευτεί η διαμόρφωση URN, χρησιμοποιήστε αυτό το "
+"κουμπί για να διαγράψετε όλα τα υπάρχοντα URN, έτσι ώστε οι νέες ρυθμίσεις "
+"να εφαρμοστούν με υπάρχοντα αντικείμενα."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Είστε βέβαιοι ότι θέλετε να διαγράψετε όλα τα υπάρχοντα URNs?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "Το URN δεν μπορεί να εκχωρηθεί επειδή λείπει το προσαρμοσμένο επίθημα."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Προσθήκη αριθμού ελέγχου"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "Το URN πρέπει να ξεκινά με {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "Το μοτίβο του προθέματος URN πρέπει να έχει τη μορφή \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;."

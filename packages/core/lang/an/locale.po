@@ -1,0 +1,79 @@
+# Juan Pablo Martínez <juanpabl@gmail.com>, 2025.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-09-24 06:15+0000\n"
+"Last-Translator: Juan Pablo Martínez <juanpabl@gmail.com>\n"
+"Language-Team: Aragonese <http://translate.pkp.sfu.ca/projects/ojs/locale/an/"
+">\n"
+"Language: an\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Chestor/a de subscripcions"
+
+msgid "payment.paid"
+msgstr "Pagau"
+
+msgid "payment.unpaid"
+msgstr "No pagau"
+
+msgid "payment.waived"
+msgstr "No exichiu"
+
+msgid "payment.waive"
+msgstr "Renunciar"
+
+msgid "payment.type.publication"
+msgstr "Cuota de publicación"
+
+msgid "payment.requestPublicationFee"
+msgstr "Solicitar taxa de publicación ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Replene los campos obligatorios."
+
+msgid "notification.type.newAnnouncement"
+msgstr "S'ha creau un nuevo aviso."
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Evento de ninvio"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Reninviar pa revisión"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Reninviar a unatra publicación"
+
+msgid "reviewer.article.decision.decline"
+msgstr "No publicable"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Veyer comentarios"
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Directrices sobre conflictos d'intereses"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Aceptar este ninvio"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Publicable con modificacions"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Lo/a editor/a {$editorName} ha fixau la recomendación pa la tongada de "
+"revisión {$round} d'o ninvio {$submissionId} en nombre d'o revisor/a "
+"{$reviewerName}."
+
+msgid "payment.payNow"
+msgstr "Pagar agora"
+
+msgid "payment.paymentReceived"
+msgstr "Pago recibiu"

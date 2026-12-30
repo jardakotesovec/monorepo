@@ -1,0 +1,441 @@
+# IgorVeha <igor.veha@gmail.com>, 2022.
+# Petro Bilous <petrobilous@ukr.net>, 2023, 2024, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:37+00:00\n"
+"PO-Revision-Date: 2025-09-05 20:33+0000\n"
+"Last-Translator: Petro Bilous <petrobilous@ukr.net>\n"
+"Language-Team: Ukrainian <http://translate.pkp.sfu.ca/projects/ojs/locale/uk/"
+">\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Ручний метод оплати"
+
+msgid "payment.manual.instructions"
+msgstr "Інструкції щодо здійснення ручних платежів"
+
+#~ msgid "common.publishedSubmission"
+#~ msgstr "Стаття"
+
+#~ msgid "common.publishedSubmissions"
+#~ msgstr "Статті"
+
+#~ msgid "manager.setup.lockssDescription"
+#~ msgstr ""
+#~ "Open Journal Systems підтримує систему <a href=\"http://www.lockss.org/\" "
+#~ "target=\"_blank\">LOCKSS</a> (Lots of Copies Keep Stuff Safe) для "
+#~ "захищеного та надійного архівування журналу. LOCKSS - це програмний засіб "
+#~ "з відкритим вихідним кодом, розроблений Бібліотекою Стенфордського "
+#~ "університету, який дозволяє бібліотекам забезпечувати збереження окремих "
+#~ "веб-журналів, регулярно перевіряючи веб-сайти зареєстрованих журналів на "
+#~ "наявність нового опублікованого контенту та архівуючи його. Кожен архів "
+#~ "постійно перевіряється на відповідність з іншими; якщо контент "
+#~ "виявляється пошкодженим або втраченим, інші архіви використовуються для "
+#~ "його відновлення.\n"
+#~ "<br /><br />\n"
+#~ "Встановлення підтримки LOCKSS для Open Journal Systems не повинно "
+#~ "здійснюватись до того часу, доки видавничий процес не розгорнутий "
+#~ "повністю. Коли це станеться, зробіть два наступні кроки:"
+
+#~ msgid "manager.setup.clockssDescription"
+#~ msgstr ""
+#~ "Open Journal Systems підтримує систему <a href=\"http://clockss.org/\" "
+#~ "target=\"_blank\">CLOCKSS</a> (Controlled Lots of Copies Keep Stuff "
+#~ "Safe), щоб впевнитись у постійній та безпечній архівації журналу.  "
+#~ "CLOCKSS заснована на відкритому програмному забезпеченні LOCKSS, , "
+#~ "розроблений Бібліотекою Стенфордського університету, який дозволяє "
+#~ "бібліотекам забезпечувати збереження окремих веб-журналів, регулярно "
+#~ "перевіряючи веб-сайти зареєстрованих журналів на наявність нового "
+#~ "опублікованого контенту та архівуючи його. Кожен архів постійно "
+#~ "перевіряється на відповідність з іншими; якщо контент виявляється "
+#~ "пошкодженим або втраченим, інші архіви використовуються для його "
+#~ "відновлення.\n"
+#~ "<br /><br />\n"
+#~ "Встановлення підтримки LOCKSS для Open Journal Systems не повинно "
+#~ "здійснюватись до того часу, доки видавничий процес не розгорнутий "
+#~ "повністю."
+
+#~ msgid "manager.setup.porticoDescription"
+#~ msgstr ""
+#~ "Portico - це некомерційний сервіс, призначений для збереження цифрових "
+#~ "публікацій, у тому числі електронних журналів, книг та оцифрованих "
+#~ "історичних колекцій. Якщо ваш журнал підписав контракт з Portico, "
+#~ "увімкніть тут необхідні налаштування:"
+
+#~ msgid "manager.setup.authorCopyrightNotice.sample"
+#~ msgstr ""
+#~ "<h3>Запропоноване Положення про авторські права Creative Commons</h3>\n"
+#~ "<h4>1. Політика, яка рекомендується журналам, що пропонують відкритий "
+#~ "доступ</h4>\n"
+#~ "Автори, які подають матеріали до цього журналу, погоджуються з наступними "
+#~ "положеннями:\n"
+#~ "<ol type=\"a\">\n"
+#~ "\t<li>Автори залишають за собою право на авторство своєї роботи та "
+#~ "передають журналу право її першої публікації на умовах ліцензії <a target="
+#~ "\"_new\" href=\"http://creativecommons.org/licenses/by/3.0/\">Creative "
+#~ "Commons Attribution License</a>, котра дозволяє іншим особам вільно "
+#~ "розповсюджувати опубліковану роботу з обов'язковим посиланням на авторів "
+#~ "оригінальної роботи та першу публікацію роботи у цьому журналі.</li>\n"
+#~ "\t<li>Автори мають право укладати самостійні додаткові угоди щодо "
+#~ "неексклюзивного розповсюдження роботи у тому вигляді, в якому вона була "
+#~ "опублікована цим журналом (наприклад, розміщувати роботу в електронному "
+#~ "сховищі установи або публікувати у складі монографії), за умови "
+#~ "збереження посилання на першу публікацію роботи у цьому журналі.</li>\n"
+#~ "\t<li>Політика журналу дозволяє і заохочує розміщення авторами в мережі "
+#~ "Інтернет (наприклад, у сховищах установ або на особистих веб-сайтах) "
+#~ "рукопису роботи, як до подання цього рукопису до редакції, так і під час "
+#~ "його редакційного опрацювання, оскільки це сприяє виникненню продуктивної "
+#~ "наукової дискусії та позитивно позначається на оперативності та динаміці "
+#~ "цитування опублікованої роботи (див. <a target=\"_new\" href=\"http://"
+#~ "opcit.eprints.org/oacitation-biblio.html\">The Effect of Open Access</a>)."
+#~ "</li>\n"
+#~ "</ol>\n"
+#~ "\n"
+#~ "<h4>Політика, яка рекомендується журналам, що пропонують відкритий доступ "
+#~ "з затримкою</h4>\n"
+#~ "Автори, які подають матеріали до цього журналу, погоджуються з наступними "
+#~ "положеннями:\n"
+#~ "<ol type=\"a\">\n"
+#~ "\t<li>Автори залишають за собою право на авторство своєї роботи та "
+#~ "передають журналу право її першої публікації, яка через [ВКАЖІТЬ ПЕРІОД "
+#~ "ЧАСУ] з дати публікації автоматично стає доступною на умовах ліцензії <a "
+#~ "target=\"_new\" href=\"http://creativecommons.org/licenses/by/3.0/"
+#~ "\">Creative Commons Attribution License</a>, котра дозволяє іншим особам "
+#~ "вільно розповсюджувати опубліковану роботу з обов'язковим посиланням на "
+#~ "авторів оригінальної роботи та першу публікацію роботи у цьому журналі.</"
+#~ "li>\n"
+#~ "\t<li>Автори мають право укладати самостійні додаткові угоди щодо "
+#~ "неексклюзивного розповсюдження роботи у тому вигляді, в якому вона була "
+#~ "опублікована цим журналом (наприклад, розміщувати роботу в електронному "
+#~ "сховищі установи або публікувати у складі монографії), за умови "
+#~ "збереження посилання на першу публікацію роботи у цьому журналі.</li>\n"
+#~ "\t<li>Політика журналу дозволяє і заохочує розміщення авторами в мережі "
+#~ "Інтернет (наприклад, у сховищах установ або на особистих веб-сайтах) "
+#~ "рукопису роботи, як до подання цього рукопису до редакції, так і під час "
+#~ "його редакційного опрацювання, оскільки це сприяє виникненню продуктивної "
+#~ "наукової дискусії та позитивно позначається на оперативності та динаміці "
+#~ "цитування опублікованої роботи (див. <a target=\"_new\" href=\"http://"
+#~ "opcit.eprints.org/oacitation-biblio.html\">The Effect of Open Access</a>)."
+#~ "</li>\n"
+#~ "</ol>"
+
+#~ msgid "manager.setup.subjectClassificationDescription"
+#~ msgstr ""
+#~ "В журналі використовуватиметься доступна у веб-середовищі класифікаційна "
+#~ "система.<br />\n"
+#~ "Назва класифікаційної системи"
+
+#~ msgid "manager.setup.registerJournalForIndexingDescription"
+#~ msgstr ""
+#~ "Для того, щоб контент цього журналу відображався в глобальній "
+#~ "розподіленій системі, що індексує наукові бази даних, будь ласка, "
+#~ "прочитайте, <a href=\"http://www.oclc.org/oaister/contribute.en.html\" "
+#~ "target=\"_blank\">як стати постачальником даних</a>, та зареєструйте свій "
+#~ "журнал у офіційному <a href=\"http://www.openarchives.org/data/"
+#~ "registerasprovider.html\" target=\"_blank\">реєстрі відкритих архівів</"
+#~ "a>. Щоб зареєструватися, Вам потрібно вказати базовий URL свого сховища: "
+#~ "<span class=\"highlight\">{$oaiUrl}</span>.  Після цього Ви можете "
+#~ "зареєструвати свій журнал також у <a href=\"http://gita.grainger.uiuc.edu/"
+#~ "registry/\" target=\"_blank\">UIUC OAI registry</a> та <a href=\"http://"
+#~ "www.oclc.org/oaister\" target=\"_blank\">OAIster</a>.\n"
+#~ "<br /><br />\n"
+#~ "Зауважте, якщо сайт вже зареєстрований адміністратором у цих системах, "
+#~ "Ваш журнал буде індексуватись автоматично, окремо реєструвати його "
+#~ "непотрібно."
+
+#~ msgid "about.onlineSubmissions"
+#~ msgstr "Подання статей"
+
+#~ msgid "about.authorSelfArchive"
+#~ msgstr "Депонування робіт у відкритих архівах"
+
+#~ msgid "gifts.buyer"
+#~ msgstr "Від"
+
+#~ msgid "gifts.buyerDescription"
+#~ msgstr "Від кого цей подарунок?"
+
+#~ msgid "gifts.recipient"
+#~ msgstr "Для"
+
+#~ msgid "gifts.recipientDescription"
+#~ msgstr "Для кого цей подарунок?"
+
+#~ msgid "gifts.thankYou"
+#~ msgstr "Дякую"
+
+#~ msgid "gifts.thankYouMessage"
+#~ msgstr ""
+#~ "Процес придбання подарунку завершений. Коли Ваш платіж буде оброблений, "
+#~ "Ви отримаєте копію листа з подарунком, надіслану адресату."
+
+#~ msgid "gifts.purchaseGiftIndividualSubscription"
+#~ msgstr "Подарункова передплата"
+
+#~ msgid "gifts.subscriptionFormIntroduction"
+#~ msgstr ""
+#~ "Будь ласка, заповніть форму нижче. Надана контактна інформація та Ваша "
+#~ "супровідна записка до подарунку будуть включені до листа отримувачу, щоб "
+#~ "інформувати його про нову подарункову передплату (Ви також отримаєте "
+#~ "копію цього листа)."
+
+#~ msgid "gifts.details"
+#~ msgstr "Інформація про подарунок"
+
+#~ msgid "gifts.detailsDescription"
+#~ msgstr ""
+#~ "Будь ласка, оберіть один з подарунків нижче та напишіть особисте "
+#~ "повідомлення, яке буде відправлено отримувачу (Ви також отримаєте копію "
+#~ "цього листа)."
+
+#~ msgid "gifts.gift"
+#~ msgstr "Подарунок"
+
+#~ msgid "gifts.noteTitle"
+#~ msgstr "Заголовок"
+
+#~ msgid "gifts.note"
+#~ msgstr "Супровідна записка до подарунку"
+
+#~ msgid "gifts.noteTitleRequired"
+#~ msgstr "Будь ласка, вкажіть заголовок своєї супровідної записки."
+
+#~ msgid "gifts.noteRequired"
+#~ msgstr "Будь ласка, напишіть особисте повідомлення."
+
+#~ msgid "gifts.localeRequired"
+#~ msgstr "Будь ласка, оберіть мову Вашого особистого повідомлення."
+
+#~ msgid "gifts.myGifts"
+#~ msgstr "Мої подарунки"
+
+#~ msgid "gifts.manageMyGifts"
+#~ msgstr "Керувати моїми подарунками"
+
+#~ msgid "gifts.redeemGift"
+#~ msgstr "Активувати подарунок"
+
+#~ msgid "gifts.status.notRedeemed"
+#~ msgstr "Доступний"
+
+#~ msgid "gifts.status.redeemed"
+#~ msgstr "Активований"
+
+#~ msgid "gifts.status.redeemGift"
+#~ msgstr "Активувати подарунок"
+
+#~ msgid "gifts.subscriptions"
+#~ msgstr "Передплати"
+
+#~ msgid "gifts.subscriptionsDescription"
+#~ msgstr ""
+#~ "Ваша поточна передплата (якщо така є) буде замінена активованою тут "
+#~ "подарунковою передплатою. Передплата розпочнеться з дня активації і буде "
+#~ "активною протягом стандартного терміну передплати відповідного типу."
+
+#~ msgid "gifts.purchaseGiftSubscription"
+#~ msgstr "Купити подарункову передплату"
+
+#~ msgid "gifts.giftSubscriptionsAvailable"
+#~ msgstr ""
+#~ "Також доступні подарункові передплати. Подарункові передплати можуть бути "
+#~ "активовані у будь-який час. Придбання передплати у подарунок - це чудовий "
+#~ "спосіб підтримати цей журнал."
+
+#~ msgid "gifts.noSubscriptions"
+#~ msgstr "Немає подарункових передплат"
+
+#~ msgid "gifts.giftRedeemed"
+#~ msgstr "Подарунок був успішно активований."
+
+#~ msgid "gifts.noGiftToRedeem"
+#~ msgstr "Цей подарунок не доступний для активації."
+
+#~ msgid "gifts.giftAlreadyRedeemed"
+#~ msgstr "Цей подарунок вже був активований."
+
+#~ msgid "gifts.giftNotValid"
+#~ msgstr "Цей подарунок недійсний, він не може бути активований."
+
+#~ msgid "gifts.subscriptionTypeNotValid"
+#~ msgstr ""
+#~ "Тип передплати для цього подарунку недійсний. Будь ласка, сконтактуйте з "
+#~ "менеджером передплати."
+
+#~ msgid "gifts.subscriptionNonExpiring"
+#~ msgstr ""
+#~ "Подарунок не був активований, оскільки Ви вже маєте безстрокову "
+#~ "передплату на цей журнал."
+
+#~ msgid "payment.type.gift"
+#~ msgstr "Подарунок"
+
+#~ msgid "payment.type.gift.subscription"
+#~ msgstr "Передплата"
+
+#~ msgid "log.review.reviewReinitiated"
+#~ msgstr ""
+#~ "Був повторно розпочатий {$round} раунд рецензування подання "
+#~ "{$submissionId} фахівцем {$reviewerName}."
+
+#~ msgid "log.review.reviewCleared"
+#~ msgstr ""
+#~ "Були скасовані дані про {$round} раунд рецензування подання "
+#~ "{$submissionId} фахівцем {$reviewerName}."
+
+#~ msgid "rt.admin.settings"
+#~ msgstr "Налаштування інструментів читання"
+
+#~ msgid "rt.admin.settings.description"
+#~ msgstr ""
+#~ "Інструменти читання з'являються на панелі поруч з опублікованими "
+#~ "об'єктами індексованих розділів журналу. Інструментарій читання "
+#~ "складається з двох наборів: поданого нижче набору інструментів, які "
+#~ "допомагають працювати з опублікованими об'єктами, а також впорядкованого "
+#~ "за галузями знань набору інструментів, які надають доступ до споріднених "
+#~ "об'єктів."
+
+#~ msgid "rt.admin.settings.enableReadingTools"
+#~ msgstr "Включити інструментарій читання для визначених розділів журналу."
+
+#~ msgid "rt.admin.settings.relatedItems"
+#~ msgstr "Галузь"
+
+#~ msgid "rt.admin.settings.relatedItemsLink"
+#~ msgstr ""
+#~ "Для перегляду, додавання, коригування або видалення пунктів списку "
+#~ "споріднених об'єктів для кожної з галузей знань, див. <a href="
+#~ "\"{$relatedItemsLink}\" class=\"action\">Набори споріднених об'єктів</a>."
+
+#~ msgid "rt.admin.options"
+#~ msgstr "Інструменти читання статей"
+
+#~ msgid "rt.admin.relatedItems"
+#~ msgstr "Інструменти пошуку споріднених об'єктів"
+
+#~ msgid "rt.admin.settings.addComment"
+#~ msgstr ""
+#~ "Додати коментар (дозволяє читачам надсилати коментарі, які менеджер "
+#~ "журналу може видаляти)."
+
+#~ msgid "rt.admin.settings.addComment.authenticated"
+#~ msgstr ""
+#~ "Коментарі приймаються лише від зареєстрованих користувачів, анонімність "
+#~ "не дозволяється."
+
+#~ msgid "rt.admin.settings.addComment.anonymous"
+#~ msgstr ""
+#~ "Коментарі приймаються лише від зареєстрованих користувачів, анонімність "
+#~ "дозволяється."
+
+#~ msgid "rt.admin.settings.addComment.unauthenticated"
+#~ msgstr ""
+#~ "Незареєстровані користувачі можуть надсилати коментарі, анонімність "
+#~ "дозволяється."
+
+#~ msgid "rt.admin.validateUrls.description"
+#~ msgstr ""
+#~ "Нижче відображені адреси URL пошукових сайтів, які, ймовірно, не є "
+#~ "коректними.<br />\n"
+#~ "Оскільки цей тест не дає 100% гарантії, вам потрібно вручну перевірити "
+#~ "всі адреси URL, які були помічені як некоректні.<br />\n"
+#~ "Негативні результати перевірки можуть бути пов'язані з тим, що сайт "
+#~ "вимагає надсилання даних у формі."
+
+#~ msgid "rt.metadata.dublinCore.primaryAuthor"
+#~ msgstr "Автор"
+
+#~ msgid "rt.metadata.pkp.primaryAuthor"
+#~ msgstr "Ім'я автора, місце роботи, держава"
+
+#~ msgid "rt.metadata.pkp.peerReviewed"
+#~ msgstr "Рецензована стаття"
+
+#~ msgid "rt.beNotifiedWhen"
+#~ msgstr "Повідомити, коли..."
+
+#~ msgid "rt.thisJournal"
+#~ msgstr "Пошук у цьому журналі"
+
+#~ msgid "rt.context.authorTermsDescription"
+#~ msgstr ""
+#~ "Якщо авторів статті декілька, залиште всі імена відміченими, щоб знайти "
+#~ "роботи, написані саме у цьому співавторстві, або шукайте роботи "
+#~ "співавторів послідовно, відмічаючи для кожного пошуку лише одне ім'я. Щоб "
+#~ "більше дізнатися про джерело, у якому Ви проводите пошук, натисніть "
+#~ "відповідне посилання \"Про нас\". Ці джерела були вибрані через їх "
+#~ "релевантність та відкритість (безкоштовність) їх змісту."
+
+msgid "reader.purchasePrice"
+msgstr "({$price} {$currency})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Менеджер передплати"
+
+msgid "payment.paid"
+msgstr "Сплачено"
+
+msgid "payment.unpaid"
+msgstr "Неоплачений"
+
+msgid "payment.waived"
+msgstr "Відмовлено"
+
+msgid "payment.waive"
+msgstr "Запит на виключення"
+
+msgid "payment.type.publication"
+msgstr "Плата за публікацію статті"
+
+msgid "payment.requestPublicationFee"
+msgstr "Зробити запит на оплату публікації ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Будь ласка, заповніть обов'язкові поля."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Створений новий анонс."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Керівництво щодо конфлікту інтересів"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Подія з поданням"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Прийняти подання"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Необхідні виправлення"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Необхідне додаткове рецензування"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "До іншого видання/у інший розділ"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Відхилити подання"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Див. коментарі"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Рекомендація {$round} раунду рецензування подання {$submissionId} була "
+"визначена редактором {$editorName} від імені рецензента {$reviewerName}."
+
+msgid "payment.payNow"
+msgstr "Сплатити зараз"
+
+msgid "payment.paymentReceived"
+msgstr "Платіж отримано"

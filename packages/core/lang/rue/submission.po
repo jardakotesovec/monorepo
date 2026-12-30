@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Language: rue\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "metadata.property.displayName.date"
+msgstr "Даты публикациі"
+
+msgid "metadata.property.displayName.title"
+msgstr "Наголовок"
+
+msgid "metadata.property.displayName.abstract"
+msgstr "Резуме"
+
+msgid "submission.changeComments"
+msgstr "Замін на"
+
+msgid "submission.citations.structured.label.title"
+msgstr "Наголовок"
+
+msgid "submission.citations.structured.label.date"
+msgstr "Даты публикациі"
+
+msgid "submission.dataCitations.title"
+msgstr "Наголовок"
+
+msgid "submission.dataCitations.label.title"
+msgstr "Наголовок"
+
+msgid "submission.history.submissionEventLog"
+msgstr "Реєстр подій"
+
+msgid "submissions.queuedEditing"
+msgstr "В едициі"
+
+msgid "submission.indexingInformation"
+msgstr "Інформация о індексуваню"
+
+msgid "submission.submit.form.subjectsRequired"
+msgstr "Прошу ввести тему."
+
+msgid "submission.status.review"
+msgstr "В рецензиі"
+
+msgid "submission.status.unassigned"
+msgstr "Неприписане"
+
+msgid "editor.submission.decision.accept"
+msgstr "Заакцептуй текст"
+
+msgid "editor.submission.decision.decline"
+msgstr "Одмшмар текст"
+
+msgid "editor.submission.decision.resubmit"
+msgstr "Вымагат ся поправок і новой рецензиі"
+
+msgid "submission.supplementary.creator"
+msgstr "Творця (або властитель) файля"
+
+msgid "submission.list.reviewComplete"
+msgstr "Высланы рецензиі"
+
+msgid "category.coverImage"
+msgstr "Образ окладинкы"
+
+msgid "submission.submit.selectPrincipalContact"
+msgstr "Головна особа до кореспонденциі з редакцийом."
+
+msgid "submission.submissionFile"
+msgstr "Файль з текстом"

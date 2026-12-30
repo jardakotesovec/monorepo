@@ -1,0 +1,30 @@
+# Stefan Schneider <mail@stefan-schneider.at>, 2023.
+# Germán Huélamo Bautista <germanhuelamo@gmail.com>, 2023, 2024.
+# Jean-Blaise Claivaz <jean-blaise.claivaz@unige.ch>, 2025, 2026.
+# Stéphanie Louison <stephanie.louison@u-bordeaux-montaigne.fr>, 2026.
+# Gwenn Dossmann Ritter <gwenn.dossmann@openedition.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:49+00:00\n"
+"PO-Revision-Date: 2026-10-08 14:02+0000\n"
+"Last-Translator: Jean-Blaise Claivaz <jean-blaise.claivaz@unige.ch>\n"
+"Language-Team: French <http://translate.pkp.sfu.ca/projects/pkp-lib/grid/fr/>"
+"\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+#~ msgid "grid.genres.title"
+#~ msgstr "Genres"
+
+#~ msgid "grid.genres.description"
+#~ msgstr ""
+#~ "Ces genres sont utilisés pour nommer les fichiers et sont présentés dans "
+#~ "un menu déroulant au moment de télécharger les fichiers. Les genres "
+#~ "désignés par les symboles ## permettent à l'utilisateur d'associer le "
+#~ "fichier au livre complet 99Z ou à un chapitre particulier (ex.: 02)."

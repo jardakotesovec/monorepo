@@ -1,0 +1,50 @@
+msgid ""
+msgstr ""
+"Language: is\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName.description"
+msgstr ""
+"Heiti stofnunarinnar sem skráir DOI-auðkennin. Það er haft með í innsendum "
+"lýsigögnum og notað til að skrá hver skilaði inn gögnunum."
+
+msgid "plugins.generic.crossref.description"
+msgstr "Sér um útflutning og skráningu Crossref-lýsigagna"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName"
+msgstr "Nafn skilaaðila"
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail"
+msgstr "Netfang skilaaðila"
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail.description"
+msgstr ""
+"Netfang þess einstaklings sem ber ábyrgð á skráningu efnis hjá Crossref. Það "
+"er haft með í innsendum lýsigögnum og notað þegar staðfestingarpóstur vegna "
+"skila er sendur."
+
+msgid "plugins.importexport.crossref.settings.form.depositorNameRequired"
+msgstr "Skráið nafn skilaaðila."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmailRequired"
+msgstr "Skráið tölvupóst skilaaðila."
+
+msgid "plugins.importexport.crossref.settings.form.username"
+msgstr "Notandanafn"
+
+msgid "plugins.generic.crossref.registrationAgency.name"
+msgstr "Crossref"
+
+msgid "plugins.generic.crossref.successMessage"
+msgstr ""
+"Lýsigögnum fyrir þetta atriði hefur verið skilað inn til Crossref. Nánari "
+"upplýsingar má sjá í innsendingunni á <a href=\"https://doi.crossref.org/"
+"servlet/submissionAdmin?sf=detail&submissionID={$submissionId}\">stjórnborði "
+"Crossref</a>."
+
+msgid "plugins.importexport.crossref.settings.form.testMode.description"
+msgstr ""
+"Nota Crossref-prófunar-API (prófunarumhverfi) fyrir DOI-skilin. Vinsamlegast "
+"mundu að fjarlægja þennan valkost í raunumhverfi."

@@ -1,0 +1,11 @@
+{
+    "name": "subscriptions-report",
+    "apps": ["ojs"],
+    "title": "plugins.reports.subscriptions.displayName",
+    "description": "plugins.reports.subscriptions.description",
+    "version": "2.0.0",
+    "namespace": "SubscriptionsReport\\",
+    "provider": "SubscriptionsReportPlugin",
+    "settingsName": "subscriptionreportplugin",
+    "enabledByDefault": true
+}

@@ -1,7 +1,0 @@
-{
-    "name": "buoy",
-    "title": "Buoy",
-    "version": "1.0.0",
-    "namespace": "Buoy\\",
-    "provider": "BuoyPlugin"
-}

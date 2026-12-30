@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: zh_Hant\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "editor.submissionArchive"
+msgstr "投稿典藏"
+
+msgid "editor.submissions.assignedTo"
+msgstr "分配至編輯"

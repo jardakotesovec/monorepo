@@ -1,0 +1,555 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ca_ES\n"
+"Language-Team: Catalan <http://translate.pkp.sfu.ca/projects/ojs/emails/ca_ES/>\n"
+"Last-Translator: Jordi LC <jordi.lacruz@uab.cat>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2021-03-20 13:12+0000\n"
+"POT-Creation-Date: 2019-12-02T16:17:18-08:00\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"X-Generator: Weblate 3.9.1\n"
+
+#, fuzzy
+msgid "emails.submissionAck.subject"
+msgstr "Justificant de recepció de la tramesa"
+
+#, fuzzy
+msgid "emails.submissionAck.body"
+msgstr ""
+"Benvolgut/uda {$recipientName},<br />\n"
+"<br />\n"
+"Gràcies per haver tramès el manuscrit &quot;{$submissionTitle}&quot; a {$contextName}. Gràcies al sistema de gestió de revistes en línia que utilitzem, en podreu seguir el progrés durant el procés editorial iniciant la sessió al lloc web de la revista:<br />\n"
+"<br />\n"
+"URL del manuscrit: <a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a><br />\n"
+"Nom d'usuari: {$recipientUsername}<br />\n"
+"<br />\n"
+"Si teniu qualsevol dubte o consulta, no dubteu a fer-me-la arribar. Us agraeixo que hàgiu tingut en compte aquesta revista com a mitjà per a difondre la vostra obra.<br />\n"
+"<br />\n"
+"{$contextSignature}"
+
+msgid "emails.submissionAck.description"
+msgstr ""
+
+#, fuzzy
+msgid "emails.reviewAck.subject"
+msgstr "Justificant de recepció de la revisió de l'article"
+
+#, fuzzy
+msgid "emails.reviewAck.body"
+msgstr ""
+"Benvolgut/uda {$recipientName},<br />\n"
+"<br />\n"
+"Us agraïm que hàgiu revisat la tramesa &quot;{$submissionTitle}&quot; per a {$contextName}. Valorem la vostra contribució a la qualitat de les obres que publiquem."
+
+msgid "emails.decision.notifyReviewers.subject"
+msgstr ""
+
+msgid "emails.decision.notifyReviewers.body"
+msgstr ""
+
+msgid "emails.decision.notifyOtherAuthors.subject"
+msgstr ""
+
+msgid "emails.decision.notifyOtherAuthors.body"
+msgstr ""
+
+#, fuzzy
+msgid "emails.editorDecisionSendToExternal.subject"
+msgstr "Decisió de l'editor/a"
+
+#, fuzzy
+msgid "emails.editorDecisionSendToExternal.body"
+msgstr ""
+"{$authors}:<br />\n"
+"<br />\n"
+"Hem arribat a una decisió respecte a la seva tramesa per a {$contextName}, &quot;{$submissionTitle}&quot;.<br />\n"
+"<br />\n"
+"La nostra decisió és: Enviar a revisió<br />\n"
+"<br />\n"
+"URL de la tramesa: {$submissionUrl}"
+
+#, fuzzy
+msgid "emails.editorDecisionSendToProduction.subject"
+msgstr "Decisió de l'editor/a"
+
+#, fuzzy
+msgid "emails.editorDecisionSendToProduction.body"
+msgstr ""
+"{$authors}:<br />\n"
+"<br />\n"
+"L'edició de la vostra tramesa, &quot;{$submissionTitle},&quot; s'ha completat. Ja està llesta per passar a producció.<br />\n"
+"<br />\n"
+"URL de la tramesa: {$submissionUrl}"
+
+#, fuzzy
+msgid "emails.editorDecisionRevisions.subject"
+msgstr "Decisió de l'editor/a"
+
+#, fuzzy
+msgid "emails.editorDecisionRevisions.body"
+msgstr ""
+"{$authors}:<br />\n"
+"<br />\n"
+"Hem arribat a una decisió respecte a la vostra tramesa per a {$contextName}, &quot;{$submissionTitle}&quot;.<br />\n"
+"<br />\n"
+"La nostra decisió és: Necessita revisions"
+
+#, fuzzy
+msgid "emails.editorDecisionResubmit.subject"
+msgstr "Decisió de l'editor/a"
+
+#, fuzzy
+msgid "emails.editorDecisionResubmit.body"
+msgstr ""
+"{$authors}:<br />\n"
+"<br />\n"
+"Hem arribat a una decisió respecte a la vostra tramesa pera a {$contextName}, &quot;{$submissionTitle}&quot;.<br />\n"
+"<br />\n"
+"La nostra decisió és: Tornar a enviar a revisió"
+
+#, fuzzy
+msgid "emails.editorDecisionDecline.subject"
+msgstr "Decisió de l'editor/a"
+
+#, fuzzy
+msgid "emails.editorDecisionDecline.body"
+msgstr ""
+"{$authors}:<br />\n"
+"<br />\n"
+"Hem arribat a una decisió respecte a la vostra tramesa per a {$contextName}, &quot;{$submissionTitle}&quot;.<br />\n"
+"<br />\n"
+"La nostra decisió és: Rebutjar la tramesa"
+
+msgid "emails.editorRecommendation.subject"
+msgstr "Recomanació de l'editor/a"
+
+#, fuzzy
+msgid "emails.editorRecommendation.body"
+msgstr ""
+"{$editors}:<br />\n"
+"<br />\n"
+"La recomanació respecte a la tramesa {$contextName}, &quot;{$submissionTitle}&quot; és: {$recommendation}"
+
+#, fuzzy
+msgid "emails.copyeditRequest.subject"
+msgstr "Sol·licitud de correcció"
+
+#, fuzzy
+msgid "emails.copyeditRequest.body"
+msgstr ""
+"{$recipientName}:<br />\n"
+"<br />\n"
+"M'agradaria demanar-vos que us encarreguéssiu de la revisió de &quot;{$submissionTitle}&quot; per a {$contextName}. Per fer-ho , hauríeu de seguir els passos següents:<br />\n"
+"1. Feu clic a l'URL de la tramesa que trobareu al final d'aquest missatge.<br />\n"
+"2. Obriu tots els arxius disponibles a \"Arxius esborrany\" i feu la correcció afegint els comentaris que necessiteu a \"Discussions de correcció\".<br />\n"
+"3. Guardeu els arxius corregits i carregueu-los en el panell \"Corregit\".<br />\n"
+"4. Notifiqueu a l'editor/a que tots els arxius estan llestos i que el procés de producció pot començar.<br />\n"
+"<br />\n"
+"{$contextName} URL: <a href=\"{$contextUrl}\">{$contextUrl}</a><br />\n"
+"URL de la tramesa: <a href=\"{$submissionUrl}\">{$submissionUrl}</a><br />\n"
+"Nom d'usuari/ària: {$recipientUsername}"
+
+msgid "emails.editorDecisionNewReviewRound.subject"
+msgstr ""
+
+msgid "emails.editorDecisionNewReviewRound.body"
+msgstr ""
+
+msgid "emails.editorDecisionRevertDecline.subject"
+msgstr ""
+
+msgid "emails.editorDecisionRevertDecline.body"
+msgstr ""
+
+msgid "emails.editorDecisionRevertInitialDecline.subject"
+msgstr ""
+
+msgid "emails.editorDecisionRevertInitialDecline.body"
+msgstr ""
+
+#, fuzzy
+msgid "emails.editorDecisionInitialDecline.subject"
+msgstr "Decisió de l'editor/a"
+
+#, fuzzy
+msgid "emails.editorDecisionInitialDecline.body"
+msgstr ""
+"\n"
+"\t\t\t{$authors}:<br />\n"
+"<br />\n"
+"Hem arribat a una decisió respecte a la vostra tramesa per a {$contextName}, &quot;{$submissionTitle}&quot;.<br />\n"
+"<br />\n"
+"La nostra decisió és: Rebutjar la tramesa"
+
+msgid "emails.editorialReminder.subject"
+msgstr ""
+
+msgid "emails.editorialReminder.body"
+msgstr ""
+
+msgid "discussion.notification.description"
+msgstr ""
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromProduction.subject"
+msgstr ""
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromProduction.body"
+msgstr ""
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromCopyediting.subject"
+msgstr ""
+
+#, fuzzy
+msgid "emails.editorDecisionBackFromCopyediting.body"
+msgstr ""
+
+msgid "emails.editorDecisionCancelReviewRound.subject"
+msgstr ""
+
+msgid "emails.editorDecisionCancelReviewRound.body"
+msgstr ""
+
+msgid "emails.reviewResendRequest.subject"
+msgstr ""
+
+msgid "emails.reviewResendRequest.body"
+msgstr ""
+
+msgid "emails.footer.unsubscribe"
+msgstr ""
+
+msgid "emails.footer.unsubscribe.discussion"
+msgstr ""
+
+msgid "emails.footer.unsubscribe.automated"
+msgstr ""
+
+msgid "emailTemplate.variable.unsubscribe"
+msgstr ""
+
+msgid "emails.discussion.subject"
+msgstr "Missatge sobre {$contextName}"
+
+msgid "emails.discussion.body"
+msgstr "Introduïu el vostre missatge."
+
+msgid "emails.versionCreated.subject"
+msgstr ""
+
+msgid "emails.versionCreated.body"
+msgstr ""
+
+msgid "emails.reviewComplete.subject"
+msgstr ""
+
+msgid "emails.reviewComplete.body"
+msgstr ""
+
+msgid "emails.reviewEdit.subject"
+msgstr ""
+
+msgid "emails.reviewEdit.body"
+msgstr ""
+
+#, fuzzy
+msgid "emails.reviewConfirm.subject"
+msgstr "Accepto la revisió"
+
+#, fuzzy
+msgid "emails.reviewConfirm.body"
+msgstr ""
+"Benvolgut/uda {$recipientName},<br />\n"
+"<br />\n"
+"Accepto revisar la tramesa &quot;{$submissionTitle}&quot; per a {$contextName}, i us agraeixo que m'hàgiu tingut en compte per a aquesta tasca. La meva intenció és tenir-la acabada per a la data de venciment prevista ({$reviewDueDate}), o abans si és possible.<br />\n"
+"<br />\n"
+"{$senderName}"
+
+msgid "emails.submissionSavedForLater.subject"
+msgstr ""
+
+msgid "emails.submissionSavedForLater.body"
+msgstr ""
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr ""
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr ""
+
+msgid "emails.submissionAckNotUser.description"
+msgstr ""
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Confirmació de tramesa"
+
+#, fuzzy
+msgid "emails.submissionAckNotAuthor.body"
+msgstr ""
+"Hola,<br />\n"
+"<br />\n"
+"{$submitterName} ha tramès el manuscrit «{$submissionTitle}» a {$contextName}. <br />\n"
+"<br />\n"
+"Si teniu cap pregunta, contacteu amb mi. Gràcies per tenir en compte aquesta publicació per desenvolupar la vostra feina.<br />\n"
+"<br />\n"
+"{$contextSignature}"
+
+msgid "emails.manualPaymentNotification.subject"
+msgstr "Notificació de pagament manual"
+
+#, fuzzy
+#~ msgid "emails.reviewAck.description"
+#~ msgstr "Aquest missatge de correu electrònic té un editor de secció com a remitent i s'envia al revisor per a confirmar-li la recepció d'una revisió completada i agrair-li la seva contribució."
+
+msgid "emails.orcidRequestAuthorAuthorization.description"
+msgstr "Aquesta plantilla de correu electrònic s'utilitza per demanar accés de registre ORCID als autors/es."
+
+msgid "emails.orcidRequestAuthorAuthorization.subject"
+msgstr "Sol·licitant accés de registre ORCID"
+
+msgid "emails.orcidCollectAuthorId.description"
+msgstr "Aquesta plantilla de correu electrònic s'utilitza per recopilar els identificadors ORCID dels autors/es."
+
+msgid "emails.orcidCollectAuthorId.subject"
+msgstr "ORCID de tramesa"
+
+msgid "emails.orcidRequestAuthorAuthorization.body"
+msgstr ""
+"Benvolgut/da {$recipientName},<br>\n"
+"<br>\n"
+"Us han afegit com a autor/a de l'article \"{$submissionTitle}\" per a {$contextName}.\n"
+"<br>\n"
+"<br>\n"
+"Us demanem que ens permeteu afegir el vostre iD ORCID a aquesta tramesa i també afegir l'esmentada tramesa al vostre perfil ORCID en la publicació.<br>\n"
+"Visiteu l'enllaç del lloc web oficial d'ORCID, inicieu la sessió amb el vostre perfil i autoritzeu l'accés seguint les instruccions següents.<br>\n"
+"<a href=\"{$authorOrcidUrl}\"><img id=\"orcid-id-logo\" src=\"https://info.orcid.org/wp-content/uploads/2020/12/ORCIDiD_icon16x16.png\" width='16' height='16' alt=\"ORCID iD icon\" style=\"display: block; margin: 0 .5em 0 0; padding: 0; float: left;\"/>Registrar o connectar el vostre iD ORCID</a><br/>\n"
+"<br>\n"
+"<br>\n"
+"<a href=\"{$orcidAboutUrl}\">Mes informació sobre ORCID a {$contextName}</a><br/>\n"
+"<br>\n"
+"Si teniu qualsevol pregunta no dubteu a contactar-me.<br>\n"
+"<br>\n"
+"{$contextSignature}<br>\n"
+""
+
+msgid "emails.orcidCollectAuthorId.body"
+msgstr ""
+"Benvolgut/da {$recipientName},<br/>\n"
+"<br/>\n"
+"Us han afegit com a autor/a d'un article per a {$contextName}.<br/>\n"
+"Per confirmar la vostra autoria, afegiu el vostre iD ORCID a aquesta tramesa a través de l'enllaç que apareix a continuació.<br/>\n"
+"<br/>\n"
+"<a href=\"{$authorOrcidUrl}\"><img id=\"orcid-id-logo\" src=\"https://info.orcid.org/wp-content/uploads/2020/12/ORCIDiD_icon16x16.png\" width='16' height='16' alt=\"ORCID iD icon\" style=\"display: block; margin: 0 .5em 0 0; padding: 0; float: left;\"/>Registrar o connectar el vostre iD ORCID</a><br/>\n"
+"<br/>\n"
+"<br>\n"
+"<a href=\"{$orcidAboutUrl}\">Més informació sobre ORCID a {$contextName}</a><br/>\n"
+"<br/>\n"
+"Si teniu qualsevol pregunta no dubteu a contactar-me.<br/>\n"
+"<br/>\n"
+"{$contextSignature}<br/>\n"
+""
+
+msgid "emailTemplate.variable.authorOrcidUrl"
+msgstr "Enllaç d'autorització d' ORCID OAuth"
+
+msgid "emailTemplate.variable.orcidAboutUrl"
+msgstr "URL de la pàgina sobre ORCID"
+
+msgid "emails.emailLink.description"
+msgstr "Aquesta plantilla de missatge de correu electrònic ofereix als lectors registrats l'oportunitat d'enviar informació sobre un article a algú que hi pugui estar interessat. Aquesta plantilla està disponible a les eines de lectura si l'administrador de la revista l'ha habilitada a la pàgina d'administració d'aquestes eines."
+
+#~ msgid "emails.submissionComment.subject"
+#~ msgstr "Comentari de la tramesa"
+
+#~ msgid "emails.submissionComment.body"
+#~ msgstr ""
+#~ "Benvolgut/uda {$name},<br />\n"
+#~ "<br />\n"
+#~ "{$commentName} ha afegit un comentari a la tramesa &quot;{$submissionTitle}&quot; per a la revista {$contextName}:<br />\n"
+#~ "<br />\n"
+#~ "{$comments}"
+
+#~ msgid "emails.submissionComment.description"
+#~ msgstr "Aquest missatge de correu electrònic notifica la publicació d'un nou comentari a les diverses persones involucrades en el procés editorial d'una tramesa."
+
+#~ msgid "emails.submissionDecisionReviewers.subject"
+#~ msgstr "Decisió sobre \"{$submissionTitle}\""
+
+#~ msgid "emails.submissionDecisionReviewers.body"
+#~ msgstr ""
+#~ "Com a membre del grup de revisors de la tramesa &quot;{$submissionTitle}&quot; per a la revista {$contextName}, us faig arribar les revisions i la decisió de l'editor enviats a l'autor d'aquesta obra.<br />\n"
+#~ "<br />\n"
+#~ "Gràcies una vegada més per la vostra important contribució a aquest procés.<br />\n"
+#~ "<br />\n"
+#~ "{$signature}<br />\n"
+#~ "<br />\n"
+#~ "{$comments}"
+
+#~ msgid "emails.submissionDecisionReviewers.description"
+#~ msgstr "Aquest missatge de correu electrònic notifica als revisors d'una tramesa que s'ha completat el procés de revisió. Inclou informació sobre l'article i la decisió presa, i agraeix als revisors la seva contribució."
+
+#~ msgid "emails.layoutAck.subject"
+#~ msgstr "Justificant de recepció de les galerades"
+
+#~ msgid "emails.layoutAck.body"
+#~ msgstr ""
+#~ "Benvolgut/uda {$recipientName},<br />\n"
+#~ "<br />\n"
+#~ "Gràcies per haver preparat les galerades del manuscrit &quot;{$submissionTitle}&quot; per a {$contextName}. Aquesta tasca és una contribució molt important al procés de publicació.<br />\n"
+#~ "<br />\n"
+#~ "{$signature}"
+
+#~ msgid "emails.layoutAck.description"
+#~ msgstr "Aquest missatge de correu electrònic té l'editor de secció com a remitent i s'envia al maquetista per a notificar-li que ha completat el procés de maquetació i agrair-li la seva contribució."
+
+#~ msgid "emails.proofreadAuthorRequest.subject"
+#~ msgstr "Sol·licitud de correcció de proves (autor)"
+
+#~ msgid "emails.proofreadAuthorRequest.body"
+#~ msgstr ""
+#~ "Benvolgut/uda {$authors},<br />\n"
+#~ "<br />\n"
+#~ "Us volem demanar que us encarregueu de la correcció de proves de la vostra tramesa &quot;{$submissionTitle}&quot; per a {$contextName} seguint els passos següents:<br />\n"
+#~ "<br />\n"
+#~ "1. Feu clic a l'URL de la tramesa que trobareu més avall en aquest missatge.<br />\n"
+#~ "2. Inicieu la sessió a la revista i consulteu les INSTRUCCIONS PER A LA CORRECCIÓ DE PROVES.<br />\n"
+#~ "3. Feu clic a VISUALITZA LA PROVA a la secció de maquetació i corregiu les galerades en un dels formats utilitzats o en més d'un.<br />\n"
+#~ "4. Introduïu les correccions (tipogràfiques i de format) a Correccions de proves.<br />\n"
+#~ "5. Deseu les correccions i envieu-les per correu electrònic al maquetista i el corrector de proves.<br />\n"
+#~ "6. Envieu el missatge de correu electrònic COMPLET a l'editor.<br />\n"
+#~ "<br />\n"
+#~ "URL de la tramesa: {$submissionUrl}<br />\n"
+#~ "<br />\n"
+#~ "{$signature}"
+
+#~ msgid "emails.proofreadAuthorRequest.description"
+#~ msgstr "Aquest missatge de correu electrònic té l'editor de secció com a remitent i s'envia a l'autor per a notificar-li que les galerades d'un article ja són a punt per a fer-hi la correcció de proves. Proporciona informació sobre l'article i com s'hi ha d'accedir."
+
+#~ msgid "emails.proofreadAuthorComplete.subject"
+#~ msgstr "Correcció de proves completada (autor)"
+
+#~ msgid "emails.proofreadAuthorComplete.body"
+#~ msgstr ""
+#~ "Benvolgut/uda {$recipientName},<br />\n"
+#~ "<br />\n"
+#~ "He acabat la correcció de proves de les galerades per al meu manuscrit &quot;{$submissionTitle}&quot; per a {$contextName}. Així, doncs, les galerades ja són a punt perquè el corrector i el maquetista hi facin les correccions finals.<br />\n"
+#~ "<br />\n"
+#~ "{$authors}"
+
+#~ msgid "emails.proofreadAuthorComplete.description"
+#~ msgstr "Aquest missatge de correu electrònic té l'autor com a remitent i s'envia al corrector de proves i a l'editor per a notificar-los que s'ha completat la ronda de correcció de proves i que en trobaran més detalls als comentaris de l'article."
+
+#~ msgid "emails.proofreadAuthorAck.subject"
+#~ msgstr "Justificant de recepció de la correcció de proves (autor)"
+
+#~ msgid "emails.proofreadAuthorAck.body"
+#~ msgstr ""
+#~ "Benvolgut/uda {$authors},<br />\n"
+#~ "<br />\n"
+#~ "Gràcies per haver fet la correcció de proves per a les galerades del vostre manuscrit &quot;{$submissionTitle}&quot; per a {$contextName}. Confiem publicar el vostre article ben aviat.<br />\n"
+#~ "<br />\n"
+#~ "Noteu que si us subscriviu al nostre sistema de notificacions rebreu un missatge de correu electrònic amb el sumari de la revista tan aviat com aquesta es publiqui. Si teniu qualsevol consulta, no dubteu a fer-me-la arribar.<br />\n"
+#~ "<br />\n"
+#~ "{$signature}"
+
+#~ msgid "emails.proofreadAuthorAck.description"
+#~ msgstr "Aquest missatge de correu electrònic té l'editor de secció com a remitent i s'envia a l'autor per a notificar-li que ha completat la ronda inicial de correcció de proves i agrair-li la seva contribució."
+
+#~ msgid "emails.proofreadRequest.subject"
+#~ msgstr "Sol·licitud de correcció de proves"
+
+#~ msgid "emails.proofreadRequest.body"
+#~ msgstr ""
+#~ "Benvolgut/uda {$proofreaderName},<br />\n"
+#~ "<br />\n"
+#~ "Us volem demanar que us encarregueu de la correcció de proves de la tramesa &quot;{$submissionTitle}&quot; per a {$contextName} seguint els passos següents:<br />\n"
+#~ "<br />\n"
+#~ "1. Feu clic a l'URL de la tramesa que trobareu més avall en aquest missatge.<br />\n"
+#~ "2. Inicieu la sessió a la revista i consulteu les INSTRUCCIONS PER A LA CORRECCIÓ DE PROVES.<br />\n"
+#~ "3. Feu clic a VISUALITZA LA PROVA a la secció de maquetació i corregiu les galerades en un dels formats utilitzats o en més d'un.<br />\n"
+#~ "4. Introduïu les correccions (tipogràfiques i de format) a Correccions de proves.<br />\n"
+#~ "5. Deseu les correccions i envieu-les per correu electrònic al maquetista.<br />\n"
+#~ "6. Envieu el missatge de correu electrònic COMPLET a l'editor.<br />\n"
+#~ "<br />\n"
+#~ "URL del manuscrit: {$submissionUrl}<br />\n"
+#~ "Nom d'usuari: {$proofreaderUsername}<br />\n"
+#~ "<br />\n"
+#~ "Si no esteu disponible per a encarregar-vos d'aquesta tasca o si teniu cap dubte o consulta, no dubteu a fer-m'ho saber.<br />\n"
+#~ "<br />\n"
+#~ "Gràcies per la vostra contribució a aquesta revista.<br />\n"
+#~ "<br />\n"
+#~ "{$signature}"
+
+#~ msgid "emails.proofreadRequest.description"
+#~ msgstr "Aquest missatge de correu electrònic té l'editor de secció com a remitent i s'envia al corrector de proves per a sol·licitar-li que s'encarregui de la correcció de proves de les galerades per a un article. Proporciona informació sobre l'article i com s'hi accedeix."
+
+#~ msgid "emails.proofreadComplete.subject"
+#~ msgstr "Correcció de proves completada"
+
+#~ msgid "emails.proofreadComplete.body"
+#~ msgstr ""
+#~ "Benvolgut/uda {$recipientName},<br />\n"
+#~ "<br />\n"
+#~ "He acabat la correcció de proves de les galerades per al manuscrit &quot;{$submissionTitle}&quot; per a {$contextName}. Així, doncs, les galerades ja són a punt perquè el maquetista hi faci les correccions finals.<br />\n"
+#~ "<br />\n"
+#~ "{$proofreaderName}"
+
+#~ msgid "emails.proofreadComplete.description"
+#~ msgstr "Aquest missatge de correu electrònic té el corrector de proves com a remitent i s'envia a l'editor de secció per a notificar-li que s'ha completat el procés de correcció de proves."
+
+#~ msgid "emails.proofreadAck.subject"
+#~ msgstr "Justificant de recepció de la correcció de proves"
+
+#~ msgid "emails.proofreadAck.body"
+#~ msgstr ""
+#~ "Benvolgut/uda {$proofreaderName},<br />\n"
+#~ "<br />\n"
+#~ "Gràcies per haver fet la correcció de proves de les galerades per al manuscrit &quot;{$submissionTitle}&quot; per a {$contextName}. La vostra tasca és una contribució molt important a la qualitat d'aquesta revista.<br />\n"
+#~ "<br />\n"
+#~ "{$signature}"
+
+#~ msgid "emails.proofreadAck.description"
+#~ msgstr "Aquest missatge de correu electrònic té l'editor de secció com a remitent i s'envia al corrector de proves per a notificar-li que ha completat el procés correcció de proves i agrair-li la seva contribució."
+
+#~ msgid "emails.proofreadLayoutComplete.subject"
+#~ msgstr "Correcció de proves completada (maquetista)"
+
+#~ msgid "emails.proofreadLayoutComplete.body"
+#~ msgstr ""
+#~ "Benvolgut/uda {$recipientName},<br />\n"
+#~ "<br />\n"
+#~ "He acabat la correcció posterior a la correcció de proves de les galerades per al manuscrit &quot;{$submissionTitle}&quot; per a {$contextName}. Així, doncs, aquest article ja es pot publicar.<br />\n"
+#~ "<br />\n"
+#~ "{$recipientName}"
+
+#~ msgid "emails.proofreadLayoutComplete.description"
+#~ msgstr "Aquest missatge de correu electrònic té el maquetista com a remitent i s'envia a l'editor de secció per a notificar-li que s'ha completat l'etapa final del procés de correcció de proves i que l'article ja es pot publicar."
+
+#~ msgid "emails.proofreadLayoutAck.subject"
+#~ msgstr "Justificant de recepció de la correcció de proves (maquetista)"
+
+#~ msgid "emails.proofreadLayoutAck.body"
+#~ msgstr ""
+#~ "Benvolgut/uda {$recipientName},<br />\n"
+#~ "<br />\n"
+#~ "Gràcies per haver completat el procés de correcció de proves per a les galerades associades amb el manuscrit &quot;{$submissionTitle}&quot; per a {$contextName}. La vostra tasca és una contribució molt important a la qualitat d'aquesta revista.<br />\n"
+#~ "<br />\n"
+#~ "{$signature}"
+
+#~ msgid "emails.proofreadLayoutAck.description"
+#~ msgstr "Aquest missatge de correu electrònic té l'editor de secció com a remitent i s'envia al maquetista per a notificar-li que ha completat l'etapa final de la correcció de proves i agrair-li la seva contribució."
+
+#~ msgid "emails.editorDecisionBackToSubmission.subject"
+#~ msgstr "La vostra tramesa ha estat retornada a revisió editorial"
+
+#~ msgid "emails.editorDecisionBackToCopyediting.subject"
+#~ msgstr "La vostra tramesa ha estat retornada a correcció"
+
+msgid "emails.reviewRemindAuto.subject"
+msgstr "Recordatori perquè completeu la revisió"

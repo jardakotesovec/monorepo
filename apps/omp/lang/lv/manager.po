@@ -1,0 +1,439 @@
+msgid ""
+msgstr ""
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "Lūdzu, pārliecinieties, ka esat izvēlējies derīgu recenzijas veidlapu."
+
+msgid "manager.series.open"
+msgstr "Materiālu iesniegšana atvērta"
+
+msgid "manager.series.readingTools"
+msgstr "Lasīšanas rīki"
+
+msgid "manager.series.submissionReview"
+msgstr "Netiks zinātniski recenzēts"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "Kopsavilkumi nav nepieciešami"
+
+msgid "manager.users.currentRoles"
+msgstr "Pašreizējās lomas"
+
+msgid "manager.people.allUsers"
+msgstr "Visi reģistrētie lietotāji"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Esoša lietotāja reģistrācija"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"Izvēlieties lietotāju, kuram piešķirt iepriekšējā lietotāja autortiesības, "
+"rediģēšanas uzdevumus utt."
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"Atslēgt šo lietotāju? Tas neļaus lietotājam pieteikties sistēmā.\n"
+"\n"
+"Pēc izvēles varat lietotājam norādīt iemeslu, kāpēc viņa konts ir atspējots."
+
+msgid "manager.system.archiving"
+msgstr "Arhivēšana"
+
+msgid "manager.system.reviewForms"
+msgstr "Recenzijas veidlapas"
+
+msgid "manager.system.readingTools"
+msgstr "Lasīšanas rīki"
+
+msgid "manager.system.payments"
+msgstr "Maksājumi"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Saturs"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Pievienot informāciju"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Pievienot kontrolsaraksta elementu"
+
+msgid "manager.setup.addItem"
+msgstr "Pievienot elementu"
+
+msgid "manager.setup.addNavItem"
+msgstr "Pievienot elementu"
+
+msgid "manager.setup.addSponsor"
+msgstr "Pievienot sponsorējošo organizāciju"
+
+msgid "manager.setup.announcements"
+msgstr "Paziņojumi"
+
+msgid "manager.setup.copyediting"
+msgstr "Literārie redaktori"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "Literārās rediģēšanas instrukcijas"
+
+msgid "manager.setup.coverage"
+msgstr "Aptvērums"
+
+msgid "manager.setup.details"
+msgstr "Sīkāka informācija"
+
+msgid "manager.setup.discipline"
+msgstr "Akadēmiskā nozare un apakšnozares"
+
+msgid "manager.setup.disciplineExamples"
+msgstr ""
+"(piemēram, vēsture, izglītība, socioloģija, psiholoģija, kultūras studijas, "
+"jurisprudence)"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "Pēc literārās rediģēšanas posma sasniegšanas"
+
+msgid "manager.setup.editorDecision"
+msgstr "Redaktora lēmums"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Atlēciena (bounce) adrese"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr ""
+"Jebkuri nepiegādātie e-pasta ziņojumi ar kļūdas ziņojumu tiks nosūtīti uz šo "
+"adresi."
+
+msgid "manager.setup.emails"
+msgstr "E-pasta identifikācija"
+
+msgid "manager.setup.emailSignature"
+msgstr "Paraksts"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Ieslēgt paziņojumus"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Rādīt mājaslapā"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"Cik daudz paziņojumu parādīt sākumlapā. Atstājiet tukšu, lai nerādītu "
+"nevienu."
+
+msgid "manager.setup.focusScope"
+msgstr "Mērķis un darbības joma"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Autoriem savu darbu indeksēšanai"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Nepieciešams norādīt primāro kontaktinformācijas e-pasta adresi."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Nepieciešams norādīt primāro kontaktpersonas vārdu."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Nepieciešams recenzentu skaits uz vienu iesniegto materiālu."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Jānorāda atbalsta e-pasta adrese."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Jānorāda atbalsta personas vārds."
+
+msgid "manager.setup.generalInformation"
+msgstr "Pamatinformācija"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "1. solis. Sīkāka informācijas apkopošana"
+
+msgid "manager.setup.guidelines"
+msgstr "Vadlīnijas"
+
+msgid "manager.setup.information"
+msgstr "Informācija"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Autoriem"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Bibliotekāriem"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Lasītājiem"
+
+msgid "manager.setup.institution"
+msgstr "Institūcija"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Vienības lapā"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"Ierobežojiet elementu (piemēram, manuskriptu, lietotāju vai rediģēšanas "
+"uzdevumu) skaitu, kas tiks parādīti sarakstā pirms nākamo elementu "
+"parādīšanas citā lapā."
+
+msgid "manager.setup.layoutAndGalleys"
+msgstr "Maketētāji"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "Maketa instrukcijas"
+
+msgid "manager.setup.lists"
+msgstr "Saraksti"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"Piekļuve un drošība, plānošana, paziņojumi, literārā rediģēšana, maketēšana "
+"un korektūra."
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Pamata redakcijas soļu pārvaldība"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Pārvaldības un publicēšanas iestatīšana"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Nav augšupielādēts neviens attēla fails."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Nav augšupielādēta neviena stila lapa."
+
+msgid "manager.setup.note"
+msgstr "Piezīme"
+
+msgid "manager.setup.numPageLinks"
+msgstr "Lapas saites"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Ierobežojiet sarakstā uz nākamajām lapām rādāmo saišu skaitu."
+
+msgid "manager.setup.onlineIssn"
+msgstr "Tiešsaistes ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Noteikumi"
+
+msgid "manager.setup.policies.description"
+msgstr ""
+"Mērķis, recenzēšana, sadaļas, privātums, drošība un papildu informācija par "
+"elementiem."
+
+msgid "manager.setup.printIssn"
+msgstr "Drukāta izdevuma ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Pārbaudes instrukcijas"
+
+msgid "manager.setup.proofreading"
+msgstr "Korektori"
+
+msgid "manager.setup.publisher"
+msgstr "Izdevējs"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Atsauces sasaiste"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr ""
+"Lietotājiem jābūt reģistrētiem un jāpieslēdzas, lai skatītu brīvpieejas "
+"saturu."
+
+msgid "manager.setup.reviewOptions"
+msgstr "Recenzēšanas iespējas"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Automātiski e-pasta atgādinājumi"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"Pēc katras recenzijas redaktori vērtēs recenzentus pēc piecu ballu skalas."
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Failu piekļuves ierobežošana"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "Recenzenta piekļuve"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Recenzenta viena klikšķa piekļuve"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Iekļaut drošu saiti e-pasta uzaicinājumā recenzentiem."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "Recenzentu reitingi"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "Recenzentu atgādinājumi"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "Recenzēšanas politika"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Meklēšanas indeksēšana"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"Palīdziet meklētājprogrammām, piemēram, Google, atklāt un parādīt jūsu "
+"vietni. Aicinām iesniegt savu <a href=\"{$sitemapUrl}\" target=\"_blank"
+"\">vietni</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Sadaļas un sadaļu redaktori"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Vienmēr rādīt saliktņa saites un norādi par ierobežotu piekļuvi."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Piekļuve vietnei"
+
+msgid "manager.setup.subjectExamples"
+msgstr ""
+"(piem., fotosintēze; melnie caurumi; četru krāsu kartes problēma; Beijesa "
+"teorēma)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Atslēgvārdi"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Sniedziet atslēgvārdu vai tēmu piemērus kā vadlīnijas autoriem"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Iesniegšanas vadlīnijas"
+
+msgid "manager.setup.submissions.description"
+msgstr ""
+"Vadlīnijas autoriem, autortiesības un indeksēšana (tostarp reģistrācija)."
+
+msgid "manager.setup.typeExamples"
+msgstr ""
+"(piem., vēsturiskais pētījums; kvazieksperiments; literatūras analīze; "
+"aptauja/intervija)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Veids (metode/pieeja)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr ""
+"Sniedziet piemērus par attiecīgajiem pētījumu veidiem, metodēm un pieejām "
+"šajā jomā"
+
+msgid "manager.setup.userRegistration"
+msgstr "Lietotāja reģistrācija"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Virsraksta teksts"
+
+msgid "manager.setup.publicationFormat.code"
+msgstr "Formāts"
+
+msgid "manager.setup.reviewForms"
+msgstr "Recenzijas veidlapas"
+
+msgid "manager.setup.currentRoles"
+msgstr "Pašreizējās lomas"
+
+msgid "manager.setup.files"
+msgstr "Datnes"
+
+msgid "grid.genres.title.short"
+msgstr "Sastāvdaļas"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Kopējais failu skatījumu skaits pa datumiem"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Maksājuma veida nosaukums"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Maksājuma summa"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Maksājuma summas valūta, piemēram, EUR"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.explainDois"
+msgstr ""
+"Lūdzu, atlasiet publicēšanas objektus, kuriem tiks piešķirti digitālo "
+"objektu identifikatori (DOI):"
+
+msgid "doi.manager.settings.enableSubmissionFileDoi"
+msgstr "Datnes"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "DOI atkārtota piešķiršana"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Vai tiešām vēlaties dzēst visus esošos DOI?"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI jāsākas ar {$prefix}."
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Piešķirt"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI nevar piešķirt, jo trūkst pielāgotā sufiksa."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI nevar piešķirt, jo tajā ir neatrisināms modelis."
+
+msgid "doi.editor.canBeAssigned"
+msgstr ""
+"Tas, ko redzat, ir DOI priekšskatījums. Atlasiet izvēles rūtiņu un "
+"saglabājiet formu, lai piešķirtu DOI."
+
+msgid "doi.editor.assigned"
+msgstr "DOI tiek piešķirts šim {$pubObjectType}."
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr ""
+"Dotais DOI sufikss jau tiek izmantots citam publicētam elementam. Lūdzu, "
+"ievadiet unikālu DOI sufiksu katrai vienībai."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Notīrīt"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Vai tiešām vēlaties dzēst esošo DOI?"
+
+msgid "doi.editor.assignDoi"
+msgstr "Piešķirt DOI {$pubId} šim {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI nevar piešķirt, jo trūkst pielāgotā sufiksa."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI {$pubId} nevar piešķirt, jo tas satur neatrisinātu modeli."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI jāsākas ar {$doiPrefix}."
+
+msgid "doi.editor.preview.publication"
+msgstr "Šīs publikācijas DOI būs {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "DOI šai publikācijai nav piešķirts."
+
+msgid "doi.editor.preview.objects"
+msgstr "Vienība"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Saliktņi gatavi"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Izveidota jauna versija"

@@ -1,0 +1,311 @@
+msgid ""
+msgstr ""
+"Language: cnr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "Molimo odaberite valjani recenzijski obrazac."
+
+msgid "manager.series.open"
+msgstr "Otvoreno za prijave"
+
+msgid "manager.series.readingTools"
+msgstr "Alati za čitanje"
+
+msgid "manager.series.submissionReview"
+msgstr "Ne prolaze kroz recenzijski postupak"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "Nije potreban apstrakt"
+
+msgid "manager.people.allUsers"
+msgstr "Svi upisani korisnici"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Upiši postojećeg korisnika"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"Odaberite korisnika kojem će se pripisati autorstva, urednička zaduženja itd."
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"Da li želite da onemogućite ovog korisnika? Ovo će spriječiti korisnika da "
+"se prijavi u sistem.\n"
+"\n"
+"Opciono možete proslijediti korisniku razlog zašto ste mu onemogućili nalog."
+
+msgid "manager.system.archiving"
+msgstr "Arhiviranje"
+
+msgid "manager.system.readingTools"
+msgstr "Alati za čitanje"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Sadržaj"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Dodaj stavku \"Kontrolna lista\""
+
+msgid "manager.setup.addItem"
+msgstr "Dodaj stavku"
+
+msgid "manager.setup.addNavItem"
+msgstr "Dodaj stavke"
+
+msgid "manager.setup.addSponsor"
+msgstr "Dodaj organizaciju podrške"
+
+msgid "manager.setup.announcements"
+msgstr "Obavještenja"
+
+msgid "manager.setup.copyediting"
+msgstr "Lektori"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "Uputstva za lekturu"
+
+msgid "manager.setup.details"
+msgstr "Detalji"
+
+msgid "manager.setup.discipline"
+msgstr "Akademska disciplina i poddiscipline"
+
+msgid "manager.setup.disciplineExamples"
+msgstr ""
+"(npr. Istorija; Obrazovanje; Sociologija; Psihologija; Studije kulture; "
+"Pravo)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Odluka urednika"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Adresa za vraćene poruke"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Sve neisporučene poruke će se vratiti na ovu adresu."
+
+msgid "manager.setup.emails"
+msgstr "Email identifikacija"
+
+msgid "manager.setup.emailSignature"
+msgstr "Potpis"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Omogući obavijesti"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Prikaži na naslovnoj stranici"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"Koliko obavijesti prikazati na naslovnoj stranici. Ostaviti prazno da se "
+"obavijesti ne bi prikazivale."
+
+msgid "manager.setup.focusScope"
+msgstr "Fokus i područje djelovanja"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Autorsko indeksiranje radova"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Primarna e-pošta je obavezna."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Primarno ime (kontakta) je obavezno."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Broj recenzenata po prijavi je obavezan."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "E-pošta podrške je obavezna."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Ime podrške je obavezno."
+
+msgid "manager.setup.generalInformation"
+msgstr "Opšte informacije"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Korak 1. Ulazak u detalje"
+
+msgid "manager.setup.guidelines"
+msgstr "Smjernice"
+
+msgid "manager.setup.information"
+msgstr "Informacije"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Za autore"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Za bibliotekare"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Za čitaoce"
+
+msgid "manager.setup.institution"
+msgstr "Institucijа"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Stavki po strani"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "Uputstva za prelom"
+
+msgid "manager.setup.lists"
+msgstr "Liste"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"Pristup i bezbjednost, planiranje objavljivanja, obavještenja, korektura, "
+"izgled i finalne kopije."
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Upravljanje i osnovni koraci uređivanja"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Postavljanje upravljanja i objavljivanja"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Nije postavljen fajl slike na server."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Stilska stranica nije postavljena."
+
+msgid "manager.setup.note"
+msgstr "Napomena"
+
+msgid "manager.setup.numPageLinks"
+msgstr "Veze stranica"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Ograničenje broja poveznica za prikaz sljedećih stranica na popisu."
+
+msgid "manager.setup.onlineIssn"
+msgstr "Onlajn ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Uređivačka politika"
+
+msgid "manager.setup.printIssn"
+msgstr "Štampani ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Uputstva za korekturu"
+
+msgid "manager.setup.proofreading"
+msgstr "Korektori"
+
+msgid "manager.setup.publisher"
+msgstr "Izdavač"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Povezivanje referenci"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr ""
+"Korisnici moraju biti registrovani i prijavljeni da bi pristupili sadržaju "
+"otvorenog pristupa."
+
+msgid "manager.setup.reviewOptions"
+msgstr "Opcije recenzije"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Automatski podśetnici imejlom"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"Urednici će bodovati kvalitet recenzenata na skali od 1-5 nakon svake "
+"recenzije."
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Ograničenje pristupa fajlu"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "Pristup za recenzente"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Pristup za recenzenta putem jednog klika"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Dodajte sigurnu poveznicu u e-mail pozivu recenzentima."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "Ocjena rada recenzenata"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "Podśetnici za recenzente"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "Politika recenzije"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Indeksiranje pretraživačima"
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Sekcije i urednici sekcija"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Uvjek pokaži veze prem finalnim kopijama i ukaži na ograničen pristup."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Ograničenja pristupa stranici"
+
+msgid "manager.setup.subjectExamples"
+msgstr ""
+"(npr. Fotosinteza; Crne rupe; Problem četvorobojne mape; Bajezianska teorija)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Ključne riječi"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Napišite primere ključnih riječi ili tema kao smjernice za autore"
+
+msgid "manager.setup.submissions.description"
+msgstr ""
+"Uputsvo autorima, autorska prava i indeksiranje (uključujući registraciju)."
+
+msgid "manager.setup.typeExamples"
+msgstr ""
+"(npr., Istorijsko istraživanje; Kvazieksperimentalno; Literarna analiza; "
+"Anketa/intervju)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Tip (Metoda/Pristup)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr ""
+"Napišite primjere relevantnih tipova istraživanja, metoda i pristupa ovom "
+"polju"
+
+msgid "manager.setup.userRegistration"
+msgstr "Registracija korisnika"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Tekst naslova"
+
+msgid "manager.setup.publicationFormat.code"
+msgstr "Format"
+
+msgid "grid.genres.title.short"
+msgstr "Komponente"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Ukupno pregleda failova po datumu"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.explainDois"
+msgstr ""
+"Odaberite objekte kojima će biti dodijeljeni Digital Object Identifiers "
+"(DOI):"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Prelom završen"

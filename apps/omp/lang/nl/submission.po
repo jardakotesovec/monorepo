@@ -1,0 +1,202 @@
+msgid ""
+msgstr ""
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.copyedit"
+msgstr "Tekstredactie"
+
+msgid "submission.round"
+msgstr "Ronde {$round}"
+
+msgid "submissions.queuedReview"
+msgstr "In afwachting van review"
+
+msgid "submission.metadata"
+msgstr "Metadata inzending"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Begin een nieuwe inzending in"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Nieuwe inzending"
+
+msgid "submission.submit.upload"
+msgstr "Inzending laden"
+
+#, fuzzy
+msgid "submission.submit.privacyStatement"
+msgstr "Privacyverklaring"
+
+msgid "submission.submit.contributorRole"
+msgstr "Rol van de bijdrager"
+
+msgid "submission.submit.submissionFile"
+msgstr "In te sturen bestand"
+
+msgid "submission.submit.confirmation"
+msgstr "Bevestiging"
+
+msgid "submission.submit.nextSteps"
+msgstr "Volgende stappen"
+
+msgid "submission.submit.generalInformation"
+msgstr "Algemene informatie"
+
+msgid "submission.submit.userGroup"
+msgstr "Stuur in als..."
+
+msgid "submission.complete"
+msgstr "Geaccepteerd"
+
+msgid "submission.incomplete"
+msgstr "In afwachting van goedkeuring"
+
+msgid "submission.catalogEntry.viewSubmission"
+msgstr "Inzending bekijken"
+
+msgid "submission.dependentFiles"
+msgstr "Secundaire bestanden"
+
+msgid "submission.list.saveFeatureOrder"
+msgstr "Bewaar volgorde"
+
+msgid "publication.required.issue"
+msgstr ""
+"De publicatie moet aan een nummer worden toegewezen voordat deze kan worden "
+"gepubliceerd."
+
+msgid "publication.publishedIn"
+msgstr "Gepubliceerd in <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Gepland voor publicatie in <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "submission.publication"
+msgstr "Publicatie"
+
+msgid "publication.status.published"
+msgstr "Gepubliceerd"
+
+msgid "submission.status.scheduled"
+msgstr "Ingepland"
+
+msgid "publication.status.unscheduled"
+msgstr "Niet ingepland"
+
+msgid "submission.publications"
+msgstr "Publicaties"
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr ""
+"Het copyrightjaar zal automatisch aangepast worden op basis van de "
+"publicatiedatum."
+
+msgid "publication.datePublished"
+msgstr "Datum van publicatie"
+
+msgid "publication.editDisabled"
+msgstr "Deze versie is gepubliceerd en kan niet worden aangepast."
+
+msgid "publication.event.published"
+msgstr "Deze inzending is gepubliceerd."
+
+msgid "publication.event.scheduled"
+msgstr "Deze inzending is ingepland voor publicatie."
+
+msgid "publication.event.unpublished"
+msgstr "Deze inzending is ongepubliceerd."
+
+msgid "publication.event.versionPublished"
+msgstr "Een nieuwe versie is gepubliceerd."
+
+msgid "publication.event.versionScheduled"
+msgstr "Een nieuwe versie is ingepland voor publicatie."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Een versie is verwijderd van publicatie."
+
+msgid "publication.invalidSubmission"
+msgstr "De inzending voor deze publicatie kon niet worden gevonden."
+
+msgid "publication.publish"
+msgstr "Publiceer"
+
+msgid "publication.publish.requirements"
+msgstr ""
+"Aan de volgende vereisten moet voldaan worden voordat dit gepubliceerd kan "
+"worden."
+
+msgid "publication.required.declined"
+msgstr "Een afgewezen inzending kan niet worden gepubliceerd."
+
+msgid "submission.license.description"
+msgstr ""
+"De licentie zal automatisch op <a href='{$licenseUrl}' "
+"target='_blank'>{$licenseName}</a> gezet worden bij publicatie."
+
+msgid "submission.copyrightHolder.description"
+msgstr ""
+"Copyright zal bij publicatie automatisch toegewezen worden aan {$copyright}."
+
+msgid "submission.copyrightOther.description"
+msgstr ""
+"Wijs copyright voor gepubliceerde inzendingen aan de volgende partij toe."
+
+msgid "publication.unpublish"
+msgstr "Depubliceer"
+
+msgid "publication.unpublish.confirm"
+msgstr "Weet U zeker dat dit niet gepubliceerd moet worden?"
+
+msgid "publication.unschedule.confirm"
+msgstr "Weet U zeker dat U dit niet voor publicatie in wilt plannen?"
+
+msgid "publication.version.details"
+msgstr "Publicatiedetails voor versie {$version}"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "Productie-discussies"
+
+msgid "chapter.volume"
+msgstr "Volume"
+
+msgid "editor.submission.decision.backToReview"
+msgstr "Terug naar Review"
+
+msgid "editor.submission.decision.backToReview.description"
+msgstr ""
+"Draai de beslissing om deze inzening te accepteren terug en stuur deze terug "
+"naar de reviewfase."
+
+msgid "editor.submission.decision.backToReview.log"
+msgstr ""
+"{$editorName} draaide de beslissing om deze inzending te accepteren terug en "
+"zond het terug naar de reviewfase."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "Stuur terug naar Review"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed.description"
+msgstr "De inzending, {$title}, is teruggestuurd naar de reviewfase."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.notifyAuthorsDescription"
+msgstr ""
+"Stuur een mail naar de auteurs om hen te laten weten dat hun inzending "
+"teruggezonden is naar de reviewfase. Leg uit waarom deze beslissing gemaakt "
+"was en informeer de auteurs of verdere reviewstappen genomen zullen worden."
+
+msgid "publication.chapter.licenseUrl"
+msgstr "Licentie URL"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Initiële inzending voltooid."
+
+msgid "reviewer.submission.abstract"
+msgstr "Beschrijving"

@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: ps\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "api.publications.403.submissionsDidNotMatch"
+msgstr "غوښتل شوې مقاله، ، دلته نه ده ثبت شوې."
+
+msgid "api.submission.400.inactiveSection"
+msgstr "دا برخه نورې سپارښتنې نه مني."

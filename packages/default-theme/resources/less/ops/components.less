@@ -1,0 +1,21 @@
+// What only a server has, or shows in another way.
+.cmp_preprint_list {
+	&:extend(.pkp_unstyled_list);
+
+	> li {
+		.pkp_helpers_clear();
+		margin-bottom: @triple;
+	}
+}
+
+.highlights {
+	margin-bottom: @double;
+
+	@media(min-width: @screen-phone) {
+		margin-bottom: @triple;
+	}
+}
+
+.pkp_structure_main .page .about_section .description p:last-child {
+	margin-bottom: @triple;
+}

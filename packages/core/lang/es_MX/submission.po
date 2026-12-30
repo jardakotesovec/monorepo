@@ -1,0 +1,106 @@
+# Dago Salas <dago.salas@gmail.com>, 2022.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: es_MX\n"
+"Language-Team: Spanish (Mexico) <http://translate.pkp.sfu.ca/projects/ojs/author/es_MX/>\n"
+"Last-Translator: Dago Salas <dago.salas@gmail.com>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2022-08-15 22:14+0000\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.13.1\n"
+
+msgid "metadata.property.displayName.date"
+msgstr "Fecha de publicación"
+
+msgid "metadata.property.displayName.issue"
+msgstr "Número"
+
+msgid "metadata.property.displayName.title"
+msgstr "Título"
+
+msgid "metadata.property.displayName.abstract"
+msgstr "Resumen"
+
+msgid "submission.changeComments"
+msgstr "Cambiar a"
+
+msgid "submission.citations.structured.label.title"
+msgstr "Título"
+
+msgid "submission.citations.structured.label.date"
+msgstr "Fecha de publicación"
+
+msgid "submission.citations.structured.label.issue"
+msgstr "Número"
+
+msgid "submission.dataCitations.title"
+msgstr "Título"
+
+msgid "submission.dataCitations.label.title"
+msgstr "Título"
+
+msgid "submission.history.submissionEventLog"
+msgstr "Registro de eventos"
+
+msgid "submission.informationCenter.metadata"
+msgstr "Metadatos"
+
+msgid "submissions.queuedEditing"
+msgstr "En edición"
+
+msgid "submission.indexingInformation"
+msgstr "Información de indexación"
+
+msgid "submission.titleAndAbstract"
+msgstr "Título y resumen"
+
+msgid "submission.submit.form.subjectsRequired"
+msgstr "Introduzca un tema."
+
+msgid "submission.status.review"
+msgstr "En revisión"
+
+msgid "submission.status.unassigned"
+msgstr "Sin asignar"
+
+msgid "submission.status.published"
+msgstr "Publicado"
+
+msgid "submission.supplementary.creator"
+msgstr "Creador/a (o propietario/a) del archivo"
+
+msgid "category.coverImage"
+msgstr "Imagen de portada"
+
+msgid "submission.submit.selectPrincipalContact"
+msgstr "Contacto principal para la correspondencia editorial."
+
+msgid "submission.submissionFile"
+msgstr "Archivo de envío"
+
+msgid "submission.dashboard.view.published"
+msgstr "Publicado"
+
+msgid "submission.dashboard.view.reviewAssignments.published"
+msgstr "Publicado"
+
+msgid "submission.stage.published"
+msgstr "Publicado"
+
+msgid "reviewer.competingInterests"
+msgstr ""
+
+msgid "publication.required.reviewStage"
+msgstr "El envío debe estar en las fases de \"corrección\" o de \"producción\" antes de poder ser publicado."
+
+#~ msgid "submission.submit.submissionChecklistDescription"
+#~ msgstr "Debe leer y verificar que ha completado los siguientes requisitos antes de continuar."
+
+msgid "workflow.review.externalReview"
+msgstr "Revisión"
+
+msgid "editor.submission.decision.promoteFiles.externalReview"
+msgstr "Seleccione los archivos que deben ser enviados a la etapa de revisión."

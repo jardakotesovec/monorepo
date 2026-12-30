@@ -1,0 +1,92 @@
+msgid ""
+msgstr ""
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "Kontakt"
+
+msgid "article.abstract"
+msgstr "Sisukokkuvõte"
+
+msgid "article.authors"
+msgstr "Autorid"
+
+msgid "article.details"
+msgstr "Üksikasjad"
+
+msgid "article.metadata"
+msgstr "Metaandmed"
+
+msgid "article.subject"
+msgstr "Märksõnad"
+
+msgid "common.payment"
+msgstr "Makse"
+
+msgid "editor.article.coverImage"
+msgstr "Kaanepilt"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Vormid"
+
+msgid "manager.language.submissions"
+msgstr "Esitatud kaastööd"
+
+msgid "manager.language.ui"
+msgstr "Kasutajaliides"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Kasutajad peavad registreeruma ja sisse logima, et vaadata vaba "
+"juurdepääsuga sisu."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Mitteaktiivne)"
+
+msgid "publication.publicationDate"
+msgstr "Avaldamiskuupäev"
+
+msgid "reviewer.article.recommendation"
+msgstr "Soovitus"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Retsensiooni etapid"
+
+msgid "search.authorDetails"
+msgstr "Autori üksikasjad"
+
+msgid "search.results.orderBy"
+msgstr "Tulemuste järjestamine"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Autorile ja toimetajale"
+
+msgid "submission.copyediting"
+msgstr "Toimetamine"
+
+msgid "submission.logType.review"
+msgstr "Retsensioon"
+
+msgid "submission.preview"
+msgstr "Eelvaade"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Esitamise kontrollnimekiri"
+
+msgid "submissions.published"
+msgstr "Avaldatud"
+
+msgid "user.profile.profileImage"
+msgstr "Profiilipilt"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Peate nõustuma selle saidi privaatsusavaldusega."
+
+msgid "editor.issues.pages"
+msgstr "Leheküljed"

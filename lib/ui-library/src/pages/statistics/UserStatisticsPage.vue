@@ -27,6 +27,7 @@ import ItemTable from '@/components/ItemTable/ItemTable.vue';
 import {useFetch} from '@/composables/useFetch';
 import {useLocalize} from '@/composables/useLocalize';
 import {useUrl} from '@/composables/useUrl';
+import {useRoleLevels} from '@/managers/UserGroupManager/roleLevels.js';
 import {useReports} from './useReports.js';
 
 const {t} = useLocalize();
@@ -39,15 +40,7 @@ const userReport = computed(() =>
 const {data, isLoading, fetch} = useFetch(useUrl('statistics/users').apiUrl);
 fetch();
 
-const names = {
-	manager: t('user.role.manager'),
-	sectionEditor: t('user.role.subEditor'),
-	reviewer: t('user.role.reviewer'),
-	assistant: t('user.role.assistant'),
-	author: t('user.role.author'),
-	reader: t('user.role.reader'),
-	subscriptionManager: t('user.role.subscriptionManager'),
-};
+const {getLevelName} = useRoleLevels();
 const rows = computed(() => {
 	if (!data.value) {
 		return [];
@@ -55,7 +48,11 @@ const rows = computed(() => {
 	const {total, roles} = data.value.data;
 	return [
 		{id: 'total', name: t('stats.allUsers'), count: total},
-		...roles.map(({role, count}) => ({id: role, name: names[role], count})),
+		...roles.map(({role, count}) => ({
+			id: role,
+			name: getLevelName(role),
+			count,
+		})),
 	];
 });
 </script>

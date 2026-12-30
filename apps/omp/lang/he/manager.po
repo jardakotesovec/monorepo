@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.people.allUsers"
+msgstr "כל המשתמשים הרשומים"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "בחר משתמש למי לייחס את מחברי המשתמש הקודם, משימות עריכה וכו '."
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"להשבית משתמש זה? פעולה זו תמנע מהמשתמש להיכנס למערכת.\n"
+"\n"
+"באפשרותך לספק למשתמש סיבה להשבתת חשבונו."
+
+msgid "manager.setup.announcements"
+msgstr "הודעות"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "הוראות עריכה לשונית"
+
+msgid "manager.setup.coverage"
+msgstr "כיסוי"
+
+msgid "manager.setup.details"
+msgstr "פרטים"
+
+msgid "manager.setup.editorDecision"
+msgstr "החלטת העורך"
+
+msgid "manager.setup.focusScope"
+msgstr "מיקוד והיקף"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "למחברים"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "לספרנים"
+
+msgid "manager.setup.information.forReaders"
+msgstr "לקוראים"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "פריטים בעמוד"
+
+msgid "manager.setup.layoutAndGalleys"
+msgstr "מעמדים"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "הוראות סידור"
+
+msgid "manager.setup.layoutTemplates.title"
+msgstr "כותר"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "הוראות הגהה"
+
+msgid "manager.setup.publisher"
+msgstr "מוציא לאור"
+
+msgid "manager.setup.referenceLinking"
+msgstr "קישור הפניות"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "מילות מפתח"
+
+msgid "manager.setup.publicationFormat.code"
+msgstr "תבנית"

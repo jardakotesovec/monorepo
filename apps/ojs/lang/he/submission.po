@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.title"
+msgstr "כותרת המאמר"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "הגשה חדשה"
+
+msgid "submission.incomplete"
+msgstr "ממתין לאישור"
+
+msgid "submission.submit.privacyStatement"
+msgstr "הצהרת פרטיות"
+
+msgid "publication.publicationDate"
+msgstr "תאריך פרסום"
+
+msgid "publication.status.published"
+msgstr "פורסם"
+
+msgid "publication.datePublished"
+msgstr "תאריך פירסום"
+
+msgid "submission.submit.form.authorRequired"
+msgstr "דרוש לפחות מחבר אחד."
+
+msgid "submission.submit.form.titleRequired"
+msgstr "אנא הכנס את כותרת המאמר שלך."

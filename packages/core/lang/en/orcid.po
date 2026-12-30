@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en\n"
+
+msgid "orcid.notInUse"
+msgstr "ORCID is not in use here at the moment."
+
+msgid "orcid.unreachable"
+msgstr "ORCID did not answer. Please try again in a few minutes."
+
+msgid "orcid.connect.done"
+msgstr "Your ORCID iD is connected."
+
+msgid "orcid.connect.connected"
+msgstr "Your account will have this confirmed ORCID iD:"
+
+msgid "orcid.connect.ownOnly"
+msgstr "Only the person who has the account can connect an ORCID iD with it."
+
+msgid "orcid.request.alreadyVerified"
+msgstr "This contributor has confirmed the ORCID iD already."
+
+msgid "orcid.verify.review.success"
+msgstr "Your ORCID iD has been confirmed. Your reviews will be added to your ORCID record in a few minutes."
+
+msgid "orcid.deposit.notPossible"
+msgstr "Nothing can be sent to ORCID: this needs the member API of ORCID, a confirmed ORCID iD, and the permission of the person to add to the record."
+
+msgid "orcid.deposit.requested"
+msgstr "It is being sent to ORCID. The activity log will say what came of it."
+
+msgid "orcid.deposit.accessLost"
+msgstr "The person has taken back the permission to change the ORCID record. Ask for it again if it is needed."
+
+msgid "orcid.deposit.gone"
+msgstr "It was deleted from the ORCID record, so it is not updated there any more."
+
+msgid "orcid.deposit.refused"
+msgstr "ORCID did not accept it: {$reason}"
+
+msgid "orcid.deposit.unreachable"
+msgstr "ORCID did not answer, although it was tried several times."
+
+msgid "submission.event.orcid.reviewSent"
+msgstr "A review was added to the ORCID record of the reviewer."
+
+msgid "submission.event.orcid.reviewFailed"
+msgstr "A review could not be sent to the ORCID record of the reviewer. {$reason}"
+
+msgid "orcid.verify.otherOrcid"
+msgstr "You are signed in at ORCID with {$orcid}, but this link is for somebody who has confirmed another iD. Sign out at ORCID, open the link again and sign in with the right one."
+
+msgid "orcid.deposit.settingsMissing"
+msgstr "These settings have to be filled in first: {$settings}."

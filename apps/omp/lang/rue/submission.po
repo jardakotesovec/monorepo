@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: rue\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.copyedit"
+msgstr "Коректа тексту"
+
+msgid "submission.round"
+msgstr "Етап&nbsp;{$round}"
+
+msgid "submissions.queuedReview"
+msgstr "В рецензиі"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Нове зголошыня"
+
+msgid "submission.submit.upload"
+msgstr "Перешлий зголошыня"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Політыка приватности"
+
+msgid "submission.submit.submissionFile"
+msgstr "Файль з текстом"
+
+msgid "submission.submit.nextSteps"
+msgstr "Слідуючы крокы"

@@ -1,0 +1,208 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Weblate\n"
+
+msgid "submission.workflowType.change"
+msgstr "Thay đổi"
+
+msgid "submission.artwork.permissions"
+msgstr "Quyền"
+
+msgid "submission.copyedit"
+msgstr "Biên tập"
+
+msgid "submission.round"
+msgstr "Vòng&nbsp;{$round}"
+
+msgid "submissions.queuedReview"
+msgstr "Đang Phản biện"
+
+msgid "submission.metadata"
+msgstr "Metadata bài nộp"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Bắt đầu một bài gửi mới"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Bài gửi mới"
+
+msgid "submission.submit.upload"
+msgstr "Tải lên tập tin bài gửi"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Cam kết bảo mật"
+
+msgid "submission.submit.contributorRole"
+msgstr "Vai trò của người đóng góp"
+
+msgid "submission.submit.confirmation"
+msgstr "Xác nhận"
+
+msgid "submission.submit.nextSteps"
+msgstr "Bước tiếp theo"
+
+msgid "submission.submit.generalInformation"
+msgstr "Thông tin chung"
+
+msgid "submission.submit.userGroup"
+msgstr "Gửi trong vai trò như là ..."
+
+msgid "submission.complete"
+msgstr "Đã phê duyệt"
+
+msgid "submission.incomplete"
+msgstr "Chờ phê duyệt"
+
+msgid "submission.catalogEntry.viewSubmission"
+msgstr "Xem bài nộp"
+
+msgid "submission.dependentFiles"
+msgstr "Tệp phụ thuộc"
+
+msgid "submission.list.saveFeatureOrder"
+msgstr "Lưu thứ tự"
+
+msgid "publication.required.issue"
+msgstr ""
+"Ấn phẩm phải được chỉ định cho một số phát hành trước khi nó có thể được "
+"công bố."
+
+msgid "publication.publishedIn"
+msgstr "Đã xuất bản trong <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Dự kiến xuất bản trong <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "submission.publication"
+msgstr "Xuất bản"
+
+msgid "publication.status.published"
+msgstr "Đã xuất bản"
+
+msgid "submission.status.scheduled"
+msgstr "Đã lên lịch"
+
+msgid "publication.status.unscheduled"
+msgstr "Huỷ lên lịch"
+
+msgid "submission.publications"
+msgstr "Ấn phẩm"
+
+msgid "publication.copyrightYearBasis.issueDescription"
+msgstr ""
+"Năm bản quyền sẽ được đặt tự động khi điều này được xuất bản trong một Số."
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr "Năm bản quyền sẽ được đặt tự động dựa trên ngày xuất bản."
+
+msgid "publication.datePublished"
+msgstr "Ngày Xuất bản"
+
+msgid "publication.editDisabled"
+msgstr "Phiên bản này đã được xuất bản và không thể chỉnh sửa."
+
+msgid "publication.event.published"
+msgstr "Bài gửi đã được xuất bản."
+
+msgid "publication.event.scheduled"
+msgstr "Bài gửi đã được lên lịch để xuất bản."
+
+msgid "publication.event.unpublished"
+msgstr "Bài gửi chưa được xuất bản."
+
+msgid "publication.event.versionPublished"
+msgstr "Một phiên bản mới đã được xuất bản."
+
+msgid "publication.event.versionScheduled"
+msgstr "Một phiên bản mới đã được lên lịch để xuất bản."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Một phiên bản đã bị xóa từ mục xuất bản."
+
+msgid "publication.invalidSubmission"
+msgstr "Bài gửi cho ấn phẩm này không thể được tìm thấy."
+
+msgid "publication.publish"
+msgstr "Xuất bản"
+
+msgid "publication.publish.requirements"
+msgstr ""
+"Các yêu cầu sau phải được đáp ứng trước khi bài này có thể được xuất bản."
+
+msgid "publication.required.declined"
+msgstr "Không thể xuất bản một bài bị từ chối."
+
+msgid "submission.license.description"
+msgstr ""
+"Giấy phép sẽ được đặt tự động thành <a href='{$licenseUrl}' target='_blank'> "
+"{$licenseName} </a> khi giấy phép này được xuất bản."
+
+msgid "submission.copyrightHolder.description"
+msgstr ""
+"Bản quyền sẽ tự động được chỉ định cho {$copyright} khi tài liệu này được "
+"xuất bản."
+
+msgid "submission.copyrightOther.description"
+msgstr "Chuyển nhượng bản quyền cho các bài đã xuất bản cho bên sau."
+
+msgid "publication.unpublish"
+msgstr "Hủy xuất bản"
+
+msgid "publication.unpublish.confirm"
+msgstr "Bạn có chắc chắn rằng bạn không muốn xuất bản?"
+
+msgid "publication.unschedule.confirm"
+msgstr "Bạn có chắc chắn rằng bạn không muốn lên lịch xuất bản?"
+
+msgid "publication.version.details"
+msgstr "Chi tiết xuất bản cho phiên bản {$version}"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "Thảo luận về sản xuất"
+
+msgid "chapter.volume"
+msgstr "Tập"
+
+msgid "editor.submission.decision.backToReview"
+msgstr "Quay lại đánh giá"
+
+msgid "editor.submission.decision.backToReview.description"
+msgstr ""
+"Hủy bỏ quyết định chấp nhận nội dung gửi này và gửi nó trở lại giai đoạn xem "
+"xét."
+
+msgid "editor.submission.decision.backToReview.log"
+msgstr ""
+"{$editorName} đã hủy bỏ quyết định chấp nhận nội dung gửi này và gửi nó trở "
+"lại giai đoạn xem xét."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "Gửi lại để xem xét"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed.description"
+msgstr "Bài gửi {$title} đã được gửi trở lại giai đoạn xem xét."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.notifyAuthorsDescription"
+msgstr ""
+"Gửi email cho các tác giả để cho họ biết rằng bài nộp của họ đang được gửi "
+"trở lại giai đoạn xem xét. Giải thích lý do tại sao quyết định này được đưa "
+"ra và thông báo cho tác giả về những gì sẽ được thực hiện xem xét thêm."
+
+msgid "publication.chapter.licenseUrl"
+msgstr "URL giấy phép"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Hoàn thành nộp bài ban đầu."
+
+msgid "about.contact"
+msgstr "Liên hệ"
+
+msgid "reviewer.submission.abstract"
+msgstr "Mô tả"

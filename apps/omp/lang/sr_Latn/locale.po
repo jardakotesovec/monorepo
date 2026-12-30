@@ -1,0 +1,257 @@
+msgid ""
+msgstr ""
+"Language: sr_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "Plaćanja"
+
+msgid "monograph.publicationFormat"
+msgstr "Format"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "Otvoren pristup"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "URL za sadržaj na udaljenom serveru"
+
+msgid "grid.catalogEntry.isNotAvailable"
+msgstr "Nije dostupno"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Odobrenje formata"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Odobreno"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Čeka se odobrenje"
+
+msgid "grid.catalogEntry.dateValue"
+msgstr "Datum"
+
+msgid "grid.catalogEntry.dateRole"
+msgstr "Uloga"
+
+msgid "grid.catalogEntry.representativeRole"
+msgstr "Uloga"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "Telefon"
+
+msgid "series.path"
+msgstr "Putanja"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "Onlajn ISSN"
+
+msgid "catalog.manage.series.printIssn"
+msgstr "Štampani ISSN"
+
+msgid "catalog.published"
+msgstr "Objavljeno"
+
+msgid "catalog.categories"
+msgstr "Kategorije"
+
+msgid "catalog.parentCategory"
+msgstr "Nadređena kategorija"
+
+msgid "common.moreInfo"
+msgstr "Više informacija"
+
+msgid "common.homePageHeader.altText"
+msgstr "Zaglavlje naslovne strane"
+
+msgid "navigation.catalog.administration.categories"
+msgstr "Kategorije"
+
+msgid "navigation.infoForAuthors"
+msgstr "Za autore"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Za bibliotekare"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Informacije za autore"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Informacije za bibliotekare"
+
+msgid "navigation.published"
+msgstr "Objavljeno"
+
+msgid "user.noRoles.regReviewer"
+msgstr "Registrujte se kao recenzent"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr ""
+"Registracija kao recenzent: Registracija recenzenata trenutno je onemogućena."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Da, zahtevam ulogu {$userGroup}."
+
+msgid "user.register.otherContextRoles"
+msgstr "Zahtevaj sledeće uloge."
+
+msgid "user.register.privacyStatement"
+msgstr "Izjava o privatnosti"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Lozinka koju ste uneli nije dovoljno duga."
+
+msgid "user.register.reviewerInterests"
+msgstr ""
+"Navedite oblasti stručnosti i interesovanja za recenziranje (tematske "
+"oblasti i istraživačke metode):"
+
+msgid "user.register.form.userGroupRequired"
+msgstr "Barem jedna uloga mora biti označena."
+
+msgid "about.editorialPolicies"
+msgstr "Uređivačka politika"
+
+msgid "about.focusAndScope"
+msgstr "Fokus i područje delovanja"
+
+msgid "about.submissions"
+msgstr "Prijave priloga"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Prijavite se"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Registracija"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} ili {$register} da pošaljete rad."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} ili {$viewSubmissions}."
+
+msgid "about.authorGuidelines"
+msgstr "Smernice za autore"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Uslovi za predaju priloga"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Kao deo postupka prijave priloga, autori su dužni potvrditi skladnost "
+"priloga koji prijavljuju sa svim sledećim stavkama. Autorima koji se ne "
+"pridržavaju ovih smernica prijave mogu biti vraćene."
+
+msgid "about.copyrightNotice"
+msgstr "Autorska prava"
+
+msgid "about.privacyStatement"
+msgstr "Izjava o privatnosti"
+
+msgid "about.reviewPolicy"
+msgstr "Recenzentski postupak"
+
+msgid "about.publicationFrequency"
+msgstr "Učestalost izdavanja"
+
+msgid "about.openAccessPolicy"
+msgstr "Otvoreni pristup"
+
+msgid "help.searchReturnResults"
+msgstr "Povratak na rezultate pretraživanja"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"Krajnji rok za {$round}. krug recenzije za prilog {$submissionId} za "
+"recenzenta {$reviewerName} je promenjen na {$reviewDueDate}."
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"{$reviewerName} je odbio izradu {$round}. kruga recenzije za prilog "
+"{$submissionId}."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"{$reviewerName} je prihvatio izradu {$round}. kruga recenzije za prilog "
+"{$submissionId}."
+
+msgid "log.editor.archived"
+msgstr "Prijava {$submissionId} je arhivirana."
+
+msgid "log.editor.restored"
+msgstr "Rad {$submissionId} je vraćen u uređivački postupak."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} je dodeljen kao urednik prloga {$submissionId}."
+
+msgid "log.proofread.assign"
+msgstr ""
+"Коректура прилога {$submissionId} dodeljena je {$proofreaderName} od strane "
+"{$assignerName}."
+
+msgid "log.proofread.complete"
+msgstr ""
+"{$proofreaderName} je postavio prilog {$submissionId} u plan za izdavanje."
+
+msgid "notification.removedSubmission"
+msgstr "Obrisana predaja."
+
+msgid "notification.type.editing"
+msgstr "Događaji u redakciji"
+
+msgid "notification.type.reviewing"
+msgstr "Događaji u čitalačkom delu"
+
+msgid "notification.type.site"
+msgstr "Događaji na sajtu"
+
+msgid "notification.type.submissions"
+msgstr "Događaji u delu za predaje"
+
+msgid "notification.type.public"
+msgstr "Javna obaveštenja"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Čeka se odobrenje."
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr "Pristup ovoj dodeli recenzije vam nije dozvoljen."
+
+msgid "payment.directSales.approved"
+msgstr "Odobreno"
+
+msgid "payment.directSales.notAvailable"
+msgstr "Nije dostupno"
+
+msgid "payment.directSales.openAccess"
+msgstr "Otvoren pristup"
+
+msgid "submission.pdf.download"
+msgstr "Preuzmi ovaj PDF fajl"
+
+msgid "search.results.orderBy.article"
+msgstr "Naslov članka"
+
+msgid "search.results.orderBy.author"
+msgstr "Autor"
+
+msgid "search.results.orderBy.date"
+msgstr "Dan objavljivanja"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Popularnost (sve vreme)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Popularnost (poslednji mesec)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relevantnost"
+
+msgid "search.results.orderDir.asc"
+msgstr "Rastući"
+
+msgid "search.results.orderDir.desc"
+msgstr "Opadajući"

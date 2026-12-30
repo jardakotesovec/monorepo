@@ -1,0 +1,9 @@
+msgid ""
+msgstr ""
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.crossref.registrationIntro"
+msgstr "<p>Si vous souhaitez utiliser ce plugiciel afin d'enregistrer des DOI directement avec <a href=\"http://www.crossref.org/\">Crossref</a>, vous devez ajouter vos <a href=\"https://www.crossref.org/documentation/member-setup/account-credentials/\">identifiants Crossref</a> dans les champs utilisateurs et mot de passe ci-dessous.</p><p>Selon votre type d'adhésion à Crossref, il y a 2 façons d'entrer votre nom d'utilisateur et votre mot de passe : </p><ul><li>Si vous utilisez un compte organisationnel, ajouter votre <a href=\"https://www.crossref.org/documentation/member-setup/account-credentials/#00376\">nom d'utilisateur et mot de passe partagés</a></li><li>Si vous utilisez un <a href=\"https://www.crossref.org/documentation/member-setup/account-credentials/#00368\">compte personnel</a>, inscrivez votre adresse courriel et le rôle dans le champ nom d'utilisateur. Le nom d'utilisateur doit ressembler à cela : email@example.com/role</li><li>Si vous ne connaissez pas ou n'avait pas accès à vos identifiants Crossref, contactez le <a href=\"https://support.crossref.org/\">service de soutien Crossref</a>. Sans identifiants, vous pouvez tout de même exporter les métadonnées dans le format XML de Crossref, mais vous ne pourrez pas enregistrer vos DOI avec Crossref à partir d'OPS.</li></ul>"

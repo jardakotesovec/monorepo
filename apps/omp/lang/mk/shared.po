@@ -1,0 +1,108 @@
+msgid ""
+msgstr ""
+"Language: mk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Апстракт"
+
+msgid "article.authors"
+msgstr "Автори"
+
+msgid "article.details"
+msgstr "Детали"
+
+msgid "article.metadata"
+msgstr "Метаподатоци"
+
+msgid "article.subject"
+msgstr "Клучни зборови"
+
+msgid "common.payment"
+msgstr "Наплата"
+
+msgid "editor.article.coverImage"
+msgstr "Насловна слика"
+
+msgid "journal.issn"
+msgstr "ИССН"
+
+msgid "manager.language.forms"
+msgstr "Формулари"
+
+msgid "manager.language.submissions"
+msgstr "Поднесоци"
+
+msgid "manager.language.ui"
+msgstr "УИ"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Корисниците мора да бидат регистрирани и да се најават за да ја видат "
+"содржината со отворен пристап."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (неактивно)"
+
+msgid "publication.journalIdentity"
+msgstr "Идентитет на изданието"
+
+msgid "publication.publicationSettings"
+msgstr "Внес во каталог"
+
+msgid "reviewer.article.recommendation"
+msgstr "Препорака"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Прегледај чекори"
+
+msgid "search.allJournals"
+msgstr "Сите изданија"
+
+msgid "search.authorDetails"
+msgstr "Детали за авторот"
+
+msgid "search.results.orderBy"
+msgstr "Подреди ги резултатите според"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "За авторот и за уредникот"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Само за уредникот"
+
+msgid "submission.copyediting"
+msgstr "Техничко уредување"
+
+msgid "submission.logType.review"
+msgstr "Рецензија"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Листа за поднесување"
+
+msgid "submissions.published"
+msgstr "Објавено"
+
+msgid "user.profile.profileImage"
+msgstr "Слика на профил"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Мора да се согласите со изјавата за приватност на оваа веб-страница."
+
+msgid "editor.issues.pages"
+msgstr "Страни"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Овој линк ќе биде прикажан само доколку ги имате пополнето информациите за контак во Поставки > Контакт."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Формуларите за заедничко рецензирање создадени тука ќе им бидат целосно "
+"прикажани на рецензентите, наместо предодредениот формат кои се состои од "
+"две полиња, првото „за авторот и за уредникот“, а второто „за уредникот“. "
+"Форматите за рецензија можат да се креираат одделно за секоја секција, а "
+"уредниците имаат опција да изберат која форма ќе му ја доделат на "
+"рецензентот. Во секој случај, уредниците ќе имаат опција да изберат форамт "
+"за рецензирање во согласнст со авторот."

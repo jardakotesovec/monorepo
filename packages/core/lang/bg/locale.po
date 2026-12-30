@@ -1,0 +1,89 @@
+# Cyril Kamburov <cc@intermedia.bg>, 2021, 2022, 2023, 2024, 2025.
+# Albena Vassileva <albena.ava@gmail.com>, 2022.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-03-05 20:25+0000\n"
+"Last-Translator: Cyril Kamburov <cc@intermedia.bg>\n"
+"Language-Team: Bulgarian <http://translate.pkp.sfu.ca/projects/ojs/locale/bg/"
+">\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Ръчно плащане на такса"
+
+msgid "payment.manual.instructions"
+msgstr "Инструкции за ръчно плащане на такса"
+
+#~ msgid "category.category"
+#~ msgstr "Категории"
+
+msgid "reader.purchasePrice"
+msgstr "Цена ({$price} {$currency} )"
+
+msgid "user.role.subscriptionManager"
+msgstr "Мениджър на абонаментите"
+
+msgid "payment.paid"
+msgstr "Платено"
+
+msgid "payment.unpaid"
+msgstr "Неплатено"
+
+msgid "payment.waived"
+msgstr "Отменено"
+
+msgid "payment.waive"
+msgstr "Отмени плащане"
+
+msgid "payment.type.publication"
+msgstr "Такса за публикация"
+
+msgid "payment.requestPublicationFee"
+msgstr "Искане за такса за публикация ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Моля, попълнете задължителните полета."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Създадено е ново съобщение."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Ръководство за полълване на Декларация за конфликт на интереси"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Събитие при подаване на информация"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Приемане на изпратените материали"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Необходима е доработка и ревизия"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Повторно изпращане за рецензия"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Повторно изпращане на друго място"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Отказ за публикуване на изпратените материали"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Виж коментарите"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Препоръката за етап {$round} за рецензия на изпратени материали с "
+"идентификатор {$submissionId} е поставена от редактора {$editorName}, от "
+"името на рецензент {$reviewerName}."
+
+msgid "payment.payNow"
+msgstr "Платете сега"
+
+msgid "payment.paymentReceived"
+msgstr "Плащането е получено"

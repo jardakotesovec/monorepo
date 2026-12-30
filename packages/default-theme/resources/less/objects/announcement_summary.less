@@ -1,0 +1,60 @@
+// Styles applying to the summary view of an announcement.
+.obj_announcement_summary {
+
+	h2,
+	h3,
+	h4 {
+		margin: 0;
+		font-size: @font-base;
+		line-height: @line-base;
+
+		a {
+			text-decoration: none;
+		}
+	}
+
+	.date {
+		font-size: @font-sml;
+		line-height: @line-base-large;
+		color: @text-light;
+
+		&:before {
+			.fa();
+			content: @icon-calendar;
+			margin-right: 0.5em;
+			font-size: @font-base;
+			color: @bg-shade;
+		}
+	}
+
+	.summary {
+		font-size: @font-sml;
+		line-height: @line-sml;
+		margin-top: @base;
+
+		p:first-child {
+			margin-top: 0;
+		}
+
+		> p:last-child {
+			margin-bottom: 0;
+		}
+
+		// A text in another language has an element around it, but it is not the end: "Read More" comes after it.
+		> [lang] > p:last-child {
+			margin-bottom: @line-base;
+		}
+	}
+
+	.read_more {
+		.cmp_button_text(@icon-chevron-right);
+	}
+}
+
+@media (min-width: @screen-tablet) {
+	.obj_announcement_summary_has_image {
+		display: grid;
+		grid-template-columns: 33% auto;
+		gap: @triple;
+	}
+}

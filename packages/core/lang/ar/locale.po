@@ -1,0 +1,96 @@
+# M. Ali <vorteem@gmail.com>, 2021, 2022, 2023.
+# Salam Al-Khammasi <salam.alshemmari@uokufa.edu.iq>, 2022, 2023, 2025.
+# "M. Ali" <vorteem@gmail.com>, 2025.
+# adams smithes <damya@ruincuit.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:16+00:00\n"
+"PO-Revision-Date: 2025-10-01 16:52+0000\n"
+"Last-Translator: \"M. Ali\" <vorteem@gmail.com>\n"
+"Language-Team: Arabic <http://translate.pkp.sfu.ca/projects/ojs/locale/ar/>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "دفع الرسوم يدوياً"
+
+msgid "payment.manual.instructions"
+msgstr "تعليمات الدفع اليدوي"
+
+#~ msgid "submission.layout.publicGalleyId"
+#~ msgstr "معرَّف لوح الطباعة العام"
+
+#~ msgid "category.category"
+#~ msgstr "الفئات"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "مدير الاشتراكات"
+
+msgid "payment.paid"
+msgstr "مدفوع"
+
+msgid "payment.unpaid"
+msgstr "غير مدفوع"
+
+msgid "payment.waived"
+msgstr "مخصوم"
+
+msgid "payment.waive"
+msgstr "الخصم"
+
+msgid "payment.type.publication"
+msgstr "رسوم النشر"
+
+msgid "payment.requestPublicationFee"
+msgstr "رسوم طلب النشر ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "لطفاً، عليك بإملاء الحقول المطلوبة."
+
+msgid "notification.type.newAnnouncement"
+msgstr "تم إنشاء إعلان جديد."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "إرشادات الفوائد التنافسية"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "حالة طلب النشر"
+
+msgid "reviewer.article.decision.accept"
+msgstr "إقبل التقديم"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "التنقيحات مطلوبة"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "أعد التقديم للتحكيم"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "أعد التقديم في مكان آخر"
+
+msgid "reviewer.article.decision.decline"
+msgstr "أرفض طلب النشر"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "أنظر الملاحظات"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"تم وضع التوصية في الجولة {$round} من تحكيم المؤلَّف {$submissionId} من قبل "
+"المحرر {$editorName}، نيابة عن المحكم {$reviewerName}."
+
+msgid "payment.payNow"
+msgstr "إدفع الآن"
+
+msgid "payment.paymentReceived"
+msgstr "تم تلقي المبلغ"

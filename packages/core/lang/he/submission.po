@@ -1,0 +1,167 @@
+# 全名 <ytissona@bgu.ac.il>, 2025.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-11-18 00:33+0000\n"
+"Last-Translator: 全名 <ytissona@bgu.ac.il>\n"
+"Language-Team: Hebrew <http://translate.pkp.sfu.ca/projects/pkp-lib/"
+"submission/he/>\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
+"n % 10 == 0) ? 2 : 3));\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "submission.authors.label"
+msgstr "מחברים"
+
+msgid "metadata.property.displayName.author"
+msgstr "מחברים"
+
+msgid "metadata.property.displayName.date"
+msgstr "תאריך פרסום"
+
+msgid "metadata.property.displayName.issue"
+msgstr "גיליון"
+
+msgid "metadata.property.displayName.title"
+msgstr "כותר"
+
+msgid "metadata.property.displayName.abstract"
+msgstr "תקציר"
+
+msgid "submission.authors"
+msgstr "מחברים"
+
+msgid "submission.addFile"
+msgstr "העלה קובץ"
+
+msgid "submission.changeComments"
+msgstr "שנה ל"
+
+msgid "submission.changeFile"
+msgstr "שנה קובץ"
+
+msgid "submission.citations.structured.label.title"
+msgstr "כותר"
+
+msgid "submission.citations.structured.label.date"
+msgstr "תאריך פרסום"
+
+msgid "submission.citations.structured.label.issue"
+msgstr "גיליון"
+
+msgid "submission.dataCitations.title"
+msgstr "כותר"
+
+msgid "submission.dataCitations.label.title"
+msgstr "כותר"
+
+msgid "submission.dataCitations.label.year"
+msgstr "שנה"
+
+msgid "submission.comments.noComments"
+msgstr "אין תגובות"
+
+msgid "submission.comments.subject"
+msgstr "נושא"
+
+msgid "submission.history.submissionEventLog"
+msgstr "יומן אירועים"
+
+msgid "submission.submissionFile"
+msgstr "קובץ הגשה"
+
+msgid "submission.howToCite"
+msgstr "כיצד לצטט"
+
+msgid "submissions.active"
+msgstr "פעיל"
+
+msgid "submissions.noSubmissions"
+msgstr "אין הגשות"
+
+msgid "submissions.queuedEditing"
+msgstr "בעריכה"
+
+msgid "submission.indexingInformation"
+msgstr "מידע על יצירת אינדקס"
+
+msgid "submission.submit.form.subjectsRequired"
+msgstr "אנא הכנס נושא."
+
+msgid "workflow.attachUploadedFiles"
+msgstr "צרף קבצים שהועלו במהלך תהליך ההגשה, כגון גירסאות קודמות."
+
+msgid "submission.status.review"
+msgstr "בסקירה"
+
+msgid "submission.status.unassigned"
+msgstr "לא הוקצה"
+
+msgid "submission.status.published"
+msgstr "פורסם"
+
+msgid "submission.upload.finalDraft"
+msgstr "העלה קובץ"
+
+msgid "editor.submission.decision.accept"
+msgstr "אשר הגשה"
+
+msgid "editor.submission.decision.decline"
+msgstr "דחיית הגשה"
+
+msgid "editor.submission.decision.resubmit"
+msgstr "שלח מחדש לסקירה"
+
+msgid "submission.description"
+msgstr "תיאור"
+
+msgid "submission.supplementary.creator"
+msgstr "יוצר (או בעלים) של הקובץ"
+
+msgid "submission.supplementary.subject"
+msgstr "נושא"
+
+msgid "submission.supplementary.publisher"
+msgstr "מוציא לאור"
+
+msgid "submission.query.subject"
+msgstr "נושא"
+
+msgid "submission.list.reviewComplete"
+msgstr "הסקירה נשלחה"
+
+msgid "submission.wizard.title"
+msgstr "הגשה לפרסום"
+
+msgid "submission.submit.selectPrincipalContact"
+msgstr "איש קשר ראשי לתכתובת עריכה."
+
+msgid "submission.dashboard.view.published"
+msgstr "פורסם"
+
+msgid "submission.dashboard.view.reviewAssignments.published"
+msgstr "פורסם"
+
+msgid "submission.stage.published"
+msgstr "פורסם"
+
+msgid "author.competingInterests"
+msgstr "ניגודי אינטרסים"
+
+msgid "reviewer.competingInterests"
+msgstr "ניגודי אינטרסים"
+
+msgid "fileManager.upload.file"
+msgstr "העלה קובץ"
+
+msgid "fileManager.upload.confirm"
+msgstr "לאשר"
+
+msgid "publication.access"
+msgstr "גישה"
+
+msgid "publication.reviewRound.optionNoDate"
+msgstr "עגול {$round}"

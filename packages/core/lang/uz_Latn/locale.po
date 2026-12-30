@@ -1,0 +1,90 @@
+# Ruslan Shodmonov <belovedspy1209@gmail.com>, 2021.
+# OBIDJON ABDULLOYEV <obidjon1987@mail.ru>, 2022.
+# Mironshoh Sattorov <s.mironshoh23@gmail.com>, 2022.
+# Темирбулатович <diac.96@mail.ru>, 2023.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-10-22 04:09+0000\n"
+"Last-Translator: Темирбулатович <diac.96@mail.ru>\n"
+"Language-Team: Uzbek (latin) <http://translate.pkp.sfu.ca/projects/ojs/"
+"locale/uz_Latn/>\n"
+"Language: uz@latin\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.13.1\n"
+
+msgid "payment.manual"
+msgstr "Qo'lda to'lovni to'lash"
+
+msgid "payment.manual.instructions"
+msgstr "Qo'lda to'lash bo'yicha ko'rsatmalar"
+
+#~ msgid "category.category"
+#~ msgstr "Kategoriyalar"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Obuna menejeri"
+
+msgid "payment.paid"
+msgstr "To'langan"
+
+msgid "payment.unpaid"
+msgstr "To'lanmagan"
+
+msgid "payment.waived"
+msgstr "Bekor qilingan"
+
+msgid "payment.waive"
+msgstr "Bekor qilish"
+
+msgid "payment.type.publication"
+msgstr "Nashr narxi"
+
+msgid "payment.requestPublicationFee"
+msgstr "Nashr qilish haqini so'rash ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Iltimos, kerakli maydonlarni to'ldiring."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Yangi e'lon e'lon qilindi."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Raqobatbardosh qiziqishlar bo'yicha ko'rsatmalar"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Taqdim etish hodisasi"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Arizani qabul qiling"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Tuzatishlar talab qilinadi"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Qayta ko'rib chiqish uchun yuboring"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Boshqa joyga qayta topshirish"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Yuborishni rad etish"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Sharhlarga qarang"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Taklifni {$submissionId} ko'rib chiqish uchun {$round} turidagi tavsiyanomani "
+"{$editorName} muharriri, {$reviewerName} sharhlovchisi tomonidan qo'ydi."
+
+msgid "payment.payNow"
+msgstr "Hozir to'lang"
+
+msgid "payment.paymentReceived"
+msgstr "To'lov qabul qilindi"

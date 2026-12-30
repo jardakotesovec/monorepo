@@ -1,0 +1,32 @@
+# Bùi Văn Khôi <buivankhoi@gmail.com>, 2022.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-03-16 18:38+0000\n"
+"Last-Translator: Bùi Văn Khôi <buivankhoi@gmail.com>\n"
+"Language-Team: Vietnamese <http://translate.pkp.sfu.ca/projects/ojs/"
+"importexport-native/vi_VN/>\n"
+"Language: vi_VN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 3.9.1\n"
+
+msgid "plugins.importexport.native.displayName"
+msgstr "Plugin XML gốc"
+
+msgid "plugins.importexport.native.description"
+msgstr ""
+"Nhập và xuất các bài báo và các số xuất bản theo định dạng XML gốc của OJS."
+
+msgid "plugins.importexport.native.exportSubmissions"
+msgstr "Xuất các bài báo"
+
+msgid "plugins.importexport.native.exportIssues"
+msgstr "Xuất các số"
+
+msgid "plugins.importexport.native.import.error.issueIdentificationDuplicate"
+msgstr ""
+"Số xuất bản hiện tại với id {$issueId} phù hợp với nhận dạng số xuất bản đã "
+"cho \"{$issueIdentification}\".  Số xuất bản này sẽ không được sửa đổi, "
+"nhưng các bài báo có thể được thêm vào."

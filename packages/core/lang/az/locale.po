@@ -1,0 +1,84 @@
+# Osman Durmaz <osmandurmaz@hotmail.de>, 2023, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-14 15:48+0000\n"
+"Last-Translator: Osman Durmaz <osmandurmaz@hotmail.de>\n"
+"Language-Team: Azerbaijani <http://translate.pkp.sfu.ca/projects/ojs/locale/"
+"az/>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Manuel ödəmə"
+
+msgid "payment.manual.instructions"
+msgstr "Manuel ödəmə ayarları"
+
+msgid "reader.purchasePrice"
+msgstr "({$price} {$currency})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Abunə idarəçisi"
+
+msgid "payment.unpaid"
+msgstr "Ödənməyib"
+
+msgid "payment.paid"
+msgstr "Ödəniş"
+
+msgid "payment.type.publication"
+msgstr "Nəşr ödənişləri"
+
+msgid "payment.waive"
+msgstr "İmtina et"
+
+msgid "payment.requestPublicationFee"
+msgstr "Nəşr ödənişi: ( {$feeAmount}"
+
+msgid "payment.waived"
+msgstr "Ödənişdən azaddır"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Zəhmət olmasa lazimi yerləri doldurun."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Yeni elan yaradıldı."
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Məqalə vəziyyəti"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Dərc edilə bilməz"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Düzəlişlərdən sonra incələnməsi lazımdır"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Dərc olunmaması daha uyğundur"
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Mənfəət ziddiyyət bələdçisi"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Nəşrə uyğundur"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Başqa bir rəyçiyə göndər"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Düzəlişlər edildikdən sonra nəşr edilə bilər"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Redaktor {$editorName}, {$submissionId} nömrəli məqalənin {$round}. turdakı "
+"dəyərləndirməsi üçün {$reviewerName} adlı rəyçini tövsiyə etdi."
+
+msgid "payment.payNow"
+msgstr "İndi ödə"
+
+msgid "payment.paymentReceived"
+msgstr "Ödəniş alındı"

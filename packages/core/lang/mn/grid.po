@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: mn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "grid.action.delete"
+msgstr "Устгах"
+
+msgid "grid.action.remove"
+msgstr "Устгах"
+
+msgid "grid.action.edit"
+msgstr "Засварлах"
+
+msgid "grid.action.moreInformation"
+msgstr "Дэлгэрэнгүй"
+
+msgid "grid.action.addAuthor"
+msgstr "Зохиогч нэмэх"
+
+msgid "grid.action.deleteAuthor"
+msgstr "Зохиогч устгах"
+
+msgid "grid.action.saveOrdering"
+msgstr "Эрэмбэ хадгалах"
+
+msgid "grid.action.enable"
+msgstr "Идэвхжүүлэх"
+
+msgid "grid.action.preview"
+msgstr "Урьдчилан харах"
+
+msgid "grid.columns.institution"
+msgstr "Байгууллага"
+
+msgid "grid.reviewForm.title"
+msgstr "Хяналтын маягтууд"
+
+msgid "grid.libraryFiles.column.files"
+msgstr "Файлууд"
+
+msgid "grid.submissionChecklist.title"
+msgstr "Илгээлтийн хяналтын хуудас"
+
+msgid "contributor.listPanel.preview"
+msgstr "Урьдчилан харах"
+
+msgid "contributor.listPanel.preview.format"
+msgstr "Формат"
+
+msgid "grid.roles.currentRoles"
+msgstr "Одоогийн үүрэгүүд"
+
+msgid "grid.user.selectUser"
+msgstr "Хэрэглэгч сонгох"
+
+msgid "grid.user.mergeUsers"
+msgstr "Хэрэглэгчдийг нэгтгэх"
+
+msgid "grid.user.mergeUsers.mergeUser"
+msgstr "Хэрэглэгчийг нэгтгэх"
+
+msgid "grid.user.mergeUsers.allUsers"
+msgstr "Бүх бүртгэлтэй хэрэглэгчид"
+
+msgid "grid.publication.itemSubmissionId"
+msgstr "Илгээлтийн ID"
+
+msgid "author.users.contributor.name"
+msgstr "Нэр"
+
+msgid "author.users.contributor.role"
+msgstr "Үүрэг"

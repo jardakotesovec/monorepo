@@ -68,7 +68,7 @@ const agency = computed(() => {
 	const field = settingsFormStore.form.fields.find(
 		({name}) => name === 'registrationAgency',
 	);
-	return settings.value.registrationAgencies.find(
+	return settings.value.registrationAgencies?.find(
 		({name}) => name === field?.value,
 	);
 });

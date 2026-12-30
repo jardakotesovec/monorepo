@@ -58,8 +58,9 @@ const isChanged = computed(() => builtFormStore.isReady && hasStateChanged());
 watch(isChanged, (value) => emit('changed', value));
 
 async function onSuccess(saved, meta) {
-	// Whoever hears of it may leave the page.
+	// Whoever hears of it may leave the page, or take the form away before the watcher above runs.
 	setInitialState();
+	emit('changed', false);
 	emit('success', saved, meta);
 	// The form takes over what the API made of the values.
 	await nextTick();

@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: gd\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.settings"
+msgstr "Roghainnean"
+
+msgid "admin.settings.about"
+msgstr "Mun làrach"
+
+msgid "admin.version.moreInfo"
+msgstr "Barrachd fiosrachaidh"
+
+msgid "admin.cli.tool.jobs.pagination.current"
+msgstr "An tè làithreach"

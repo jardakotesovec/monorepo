@@ -1,0 +1,32 @@
+msgid ""
+msgstr ""
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.crossref.settings.form.testMode.description"
+msgstr ""
+"Gunakan API ujian Crossref (persekitaran ujian) untuk deposit DOI. Sila "
+"jangan lupa untuk mengalih keluar pilihan ini untuk pengeluaran."
+
+msgid "plugins.importexport.crossref.settings.form.username"
+msgstr "Nama pengguna"
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmailRequired"
+msgstr "Sila masukkan e-mel pendeposit."
+
+msgid "plugins.importexport.crossref.settings.form.depositorNameRequired"
+msgstr "Sila masukkan nama pendeposit."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail"
+msgstr "E-mel pendeposit"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName"
+msgstr "Nama pendeposit"
+
+msgid "plugins.generic.crossref.description"
+msgstr "Mengendalikan mendeposit dan mengeksport metadata Crossref"
+
+msgid "plugins.generic.crossref.registrationAgency.name"
+msgstr "Crossref"

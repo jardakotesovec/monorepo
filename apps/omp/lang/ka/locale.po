@@ -1,0 +1,260 @@
+msgid ""
+msgstr ""
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "გადახდები"
+
+msgid "monograph.coverImage"
+msgstr "ყდის სურათი"
+
+msgid "monograph.publicationFormat"
+msgstr "ფორმატი"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "ღია წვდომა"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "შიგთავსის URL, რომელიც გარე წყაროზეა"
+
+msgid "grid.catalogEntry.isNotAvailable"
+msgstr "მიუწვდომელი"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "ფორმატი მიღებულია"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "დადასტურებული"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "ელოდება დადასტურებას"
+
+msgid "grid.catalogEntry.dateValue"
+msgstr "თარიღი"
+
+msgid "grid.catalogEntry.representativeName"
+msgstr "სახელი"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "ტელეფონი"
+
+msgid "series.path"
+msgstr "მდებარეობა"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "ონლაინ ISSN"
+
+msgid "catalog.manage.series.printIssn"
+msgstr "ბეჭდვითი ISSN"
+
+msgid "catalog.categories"
+msgstr "კატეგორიები"
+
+msgid "catalog.parentCategory"
+msgstr "მშობელი კატეგორია"
+
+msgid "common.moreInfo"
+msgstr "Მეტი ინფორმაცია"
+
+msgid "common.homePageHeader.altText"
+msgstr "მთავარი გვერდის სათაური"
+
+msgid "navigation.catalog.administration.categories"
+msgstr "კატეგორიები"
+
+msgid "navigation.infoForAuthors"
+msgstr "ავტორებისთვის"
+
+msgid "navigation.infoForLibrarians"
+msgstr "ბიბლიოთეკებისთვის"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "ინფორმაცია ავტორებისთვის"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "ინფორმაცია ბიბლიოთეკებისთვის"
+
+msgid "user.noRoles.submitMonograph"
+msgstr "წინადადება წარდგინება"
+
+msgid "user.noRoles.regReviewer"
+msgstr "დარეგისტრირდით როგორც რეცენზენტი"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr ""
+"რეცენზენტად დარეგისტრირება: მიმომხილველის რეგისტრაცია ამჟამად გამორთულია."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "დიახ, მოითხოვეთ {$userGroup} როლი."
+
+msgid "user.register.otherContextRoles"
+msgstr "მოითხოვეთ შემდეგი როლები."
+
+msgid "user.register.privacyStatement"
+msgstr "კონფიდენციალურობის განცხადება"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "თქვენს მიერ შეყვანილი პაროლი არ არის საკმარისად გრძელი."
+
+msgid "user.register.reviewerDescription"
+msgstr "სურვილი აქვთ ჩაატარონ ვებსაიტზე წარდგინებათა თანმიმდევრული მიმოხილვა."
+
+msgid "user.register.reviewerInterests"
+msgstr ""
+"ინტერესების განხილვის იდენტიფიცირება (არსებითი სფეროები და კვლევის მეთოდები):"
+
+msgid "user.register.form.userGroupRequired"
+msgstr "მინიმუმ ერთი როლი უნდა იყოს შერჩეული."
+
+msgid "about.editorialPolicies"
+msgstr "გამომცემლობის პოლიტიკა"
+
+msgid "about.submissions"
+msgstr "მასალების გაგზავნა"
+
+msgid "about.onlineSubmissions.login"
+msgstr "შესვლა"
+
+msgid "about.onlineSubmissions.register"
+msgstr "რეგისტრაცია"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "მასალების გასაგზავნად საჭიროა {$login}, ან {$register}."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission}, ან {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "ახალი შენატანი"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "ადრე გაგზავნილი მასალების ნახვა"
+
+msgid "about.authorGuidelines"
+msgstr "ავტორის სახელმძღვანელო"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "მასალის გაგზავნის მომზადების საკონტროლო სია"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"გაგზავნის პროცესის ერთ-ერთი ეტაპი არის ავტორის მხრიდან მასალის შესაბამისობის "
+"შემოწმება ყველა შემდეგ პუნქტთან, მასალები შეიძლება უკან დაუბრუნდეს ავტორს, "
+"თუ ისინი არ შეესაბამება ამ მოთხოვნებს."
+
+msgid "about.copyrightNotice"
+msgstr "საავტორო უფლებების შესახებ"
+
+msgid "about.privacyStatement"
+msgstr "კონფიდენციალურობის განცხადება"
+
+msgid "about.reviewPolicy"
+msgstr "რეცენზირების პროცესი"
+
+msgid "about.publicationFrequency"
+msgstr "გამოცემის პერიოდულობა"
+
+msgid "about.openAccessPolicy"
+msgstr "ღია წვდომის პოლიტიკა"
+
+msgid "help.searchReturnResults"
+msgstr "ძიების შედეგებზე დაბრუნება"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"რეცენზიის შესრულების ვადა {$round} რაუნდის ფარგლებში მასალის {$submissionId} "
+"რეცენზირებისათვის რეცენზენტის {$reviewerName} დადგენილია შემდეგი: {$reviewDueDate}."
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"რეცენზენტმა {$reviewerName} უარი თქვა რეცენზირებაზე {$round} რუნდზე "
+"მასალისათვის რეცენზენტის {$submissionId} დავალებით."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"რეცენზენტი {$reviewerName} დაეთანხმა რეცენზირებაზე {$round} რაუნდზე "
+"მასალისათვის {$submissionId}."
+
+msgid "log.editor.archived"
+msgstr "მასალა {$submissionId} დაარქივდა."
+
+msgid "log.editor.restored"
+msgstr "მასალა {$submissionId} აღდგენილია არქივიდან რედაქტირების რიგში."
+
+msgid "log.editor.editorAssigned"
+msgstr "რედაქტორი {$editorName} დინიშნა მასალის {$submissionId} რედაქტორად."
+
+msgid "log.proofread.assign"
+msgstr ""
+"მომხმარებელმა {$assignerName} დანიშნა მომხმარებელი {$proofreaderName} "
+"მასალის {$submissionId} კორექტორად."
+
+msgid "log.proofread.complete"
+msgstr ""
+"კორექტორმა {$proofreaderName} გადაგზავნა მასალა {$submissionId} გამოცემაში "
+"განსათავსებლად."
+
+msgid "notification.removedSubmission"
+msgstr "წარდგენა წაიშალა."
+
+msgid "notification.type.editing"
+msgstr "ჩასწორების ღონისძიებები"
+
+msgid "notification.type.reviewing"
+msgstr "რეცეზნირების ღონისძიებები"
+
+msgid "notification.type.site"
+msgstr "საიტის ღონისძიებები"
+
+msgid "notification.type.submissions"
+msgstr "შეტანის ღონისძიებები"
+
+msgid "notification.type.public"
+msgstr "საჯარო განცხადებები"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "დადასტურების მოლოდინში."
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr "თქვენ არ გაქვთ ამ მიმოხილვის დავალებაზე წვდომის ნებართვა."
+
+msgid "payment.directSales.notAvailable"
+msgstr "მიუწვდომელი"
+
+msgid "payment.directSales.openAccess"
+msgstr "ღია წვდომა"
+
+msgid "submission.pdf.download"
+msgstr "ამ PDF-ფაილის ჩამოტვირთვა"
+
+msgid "catalog.coverImageTitle"
+msgstr "ყდის სურათი"
+
+msgid "search.results.orderBy.article"
+msgstr "სტატიის სათაური"
+
+msgid "search.results.orderBy.author"
+msgstr "ავტორი"
+
+msgid "search.results.orderBy.date"
+msgstr "გამოქვეყნების თარიღი"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "პოპულარობა (მთლიანად)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "პოპულარობა (ბოლო თვე)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "შესაბამისობა"
+
+msgid "search.results.orderDir.asc"
+msgstr "ზრდადობით"
+
+msgid "search.results.orderDir.desc"
+msgstr "კლებადობით"

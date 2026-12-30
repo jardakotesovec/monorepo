@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "To'lovlar"
+
+msgid "monograph.coverImage"
+msgstr "Muqova rasmi"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "Ochiq kirish"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Formatni tasdiqlash"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Tasdiqlash kutilmoqda"
+
+msgid "common.homePageHeader.altText"
+msgstr "Bosh sahifa sarlavhasi"
+
+msgid "navigation.infoForAuthors"
+msgstr "Mualliflar uchun"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Kutubxonachilar uchun"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Mualliflar uchun ma'lumot"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Kutubxonachilar uchun ma'lumot"
+
+msgid "user.register.privacyStatement"
+msgstr "Maxfiylik bayonoti"
+
+msgid "about.privacyStatement"
+msgstr "Maxfiylik bayonoti"
+
+msgid "payment.directSales.openAccess"
+msgstr "Ochiq kirish"
+
+msgid "catalog.coverImageTitle"
+msgstr "Muqova rasmi"
+
+msgid "search.results.orderBy.article"
+msgstr "Maqola nomi"

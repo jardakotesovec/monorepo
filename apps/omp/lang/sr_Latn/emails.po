@@ -1,0 +1,106 @@
+msgid ""
+msgstr ""
+"Language: sr_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Potvrda o promeni lozinke"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr ""
+"Primili smo zahtev za resetovanje vaše lozinke za veb-sajt {$siteTitle}.<br "
+"/>\n"
+"<br />\n"
+"Ako niste vi poslali ovaj zahtev, zanemarite ovaj mejl i vaša lozinka neće "
+"biti promenjena. Ako želite da resetujete lozinku, kliknite na donji URL.<br "
+"/>\n"
+"<br />\n"
+"Resetuj moju lozinku: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n"
+"<br />\n"
+"{$siteContactName}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Potvrdite svoj nalog"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Potvrdite svoj nalog"
+
+msgid "emails.userValidateSite.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"Kreirali ste nalog na sajtu {$siteTitle}, ali pre nego što počnete da ga "
+"koristite, potrebno je da verifikujete svoju adresu e-pošte. Da biste to "
+"uradili, jednostavno pratite donji link:<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"Hvala,<br />\n"
+"{$siteSignature}"
+
+msgid "emails.reviewerRegister.subject"
+msgstr "Registracija u ulozi recenzenta za {$contextName}"
+
+msgid "emails.reviewRequestSubsequent.subject"
+msgstr "Zahtev za recenziju revidiranog podneska"
+
+msgid "emails.reviewRequestSubsequent.body"
+msgstr ""
+"<p>Poštovani/a {$recipientName},</p><p>Hvala Vam na recenziji rada <a href=\""
+"{$reviewAssignmentUrl}\">{$submissionTitle}</a>. Autori su razmotrili "
+"komentare recenzenata i dostavili revidiranu verziju svog podneska. Ovim "
+"putem Vas molimo da obavite drugu rundu recenzije ovog podneska.</p><p>Ako "
+"ste u mogućnosti da recenzirate ovaj podnesak, rok za dostavljanje recenzije "
+"je {$reviewDueDate}. Možete <a href=\"{$reviewAssignmentUrl}\">pratiti "
+"korake recenzije</a> kako biste pregledali podnesak, otpremili fajlove i "
+"poslali komentare recenzije.</p><p><a href=\"{$reviewAssignmentUrl}\""
+">{$submissionTitle}</a></p><p><b>Apstrakt</b></p>{$submissionAbstract}"
+"<p>Molimo Vas da <a href=\"{$reviewAssignmentUrl}\">prihvatite ili odbijete</"
+"a> recenziranje do <b>{$responseDueDate}</b>.</p><p>Slobodno me "
+"kontaktirajte ako imate bilo kakva pitanja u vezi sa podneskom ili procesom "
+"recenzije.</p><p>Hvala Vam na razmatranju ovog zahteva. Vaša pomoć je veoma "
+"cenjena.</p><p>Srdačan pozdrav,</p>{$signature}"
+
+msgid "emails.reviewCancel.subject"
+msgstr "Zahtev za recenziju odbijen"
+
+msgid "emails.reviewReinstate.subject"
+msgstr "Možete li i dalje da recenzirate nešto za {$contextName}?"
+
+msgid "emails.reviewDecline.subject"
+msgstr "Nije moguće recenzirati"
+
+msgid "emails.reviewRemind.subject"
+msgstr "Podsetnik da završite svoju recenziju"
+
+msgid "emails.editorDecisionAccept.subject"
+msgstr "Vaš podnesak je prihvaćen u {$contextName}"
+
+msgid "emails.editorDecisionSkipReview.subject"
+msgstr "Vaš podnesak je poslat na lekturu"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Rad {$submissionId} je spreman za produkciju u {$contextAcronym}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Prelomi su dovršeni"
+
+msgid "emails.revisedVersionNotify.subject"
+msgstr "Ažurirana verzija je otpremljena"
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "Urednička aktivnost za {$month}, {$year}"
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.announcement.body"
+msgstr ""
+"<b>{$announcementTitle}</b><br />\n"
+"<br />\n"
+"{$announcementSummary}<br />\n"
+"<br />\n"
+"Posetite naš veb-sajt da biste pročitali <a href=\"{$announcementUrl}\">celu "
+"objavu</a>."

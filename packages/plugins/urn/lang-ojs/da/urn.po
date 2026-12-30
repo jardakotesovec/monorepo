@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Denne plugin gør det muligt at tildele Uniform Resource Names til numre, artikler og publiceringsfiler (satsskibe) i OJS."
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Numre"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Artikler"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Publiceringsversioner"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Anvend nedenstående mønster når URN-suffikset skal genereres. Brug %j til tidsskriftinitialer, %v til årgang, %i til nummer, %Y til år, %a til OJS-artiklens ID, %g til OJS-publiceringsfilens ID (satsskibes ID), %p til sidenummer %x til \"Custom Identifier\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "til numre"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "til artikler"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "til publiceringsversioner"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Indsæt URN-suffiksmønsteret til numre."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Angiv URN-suffiksmønster for artikler."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Indsæt URN-suffiksmønsteret til publiceringsfiler."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%j.v%vi%i til numre<br />%j.v%vi%i.%a til artikler<br />%j.v%vi%i.%a.g%g til publiceringsversioner."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr "Du kan ikke generere en URN, før denne publikation er blevet tildelt et nummer."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Du kan ikke generere en URN, fordi en eller flere dele af URN-mønsteret mangler data. Det kan være nødvendigt, at du tildeler publikationen til et nummer, indsætter et udgiver-ID eller indtaster sidenumre."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Fjern nummerelementers URN'er"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Er du sikker på, at du vil slette de eksisterende nummerelementers URN'er?"

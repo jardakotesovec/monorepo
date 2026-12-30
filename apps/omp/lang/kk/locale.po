@@ -1,0 +1,230 @@
+msgid ""
+msgstr ""
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "common.payments"
+msgstr "Төлем"
+
+msgid "monograph.coverImage"
+msgstr "Мұқаба суреті"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "Өзге ресурста орналастырылған мағлұматтың URL мекенжайы"
+
+msgid "grid.catalogEntry.isNotAvailable"
+msgstr "Қолжетімсіз"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Пішімді растау"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Одобрен"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Ожидает одобрения"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "Телефон"
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "ISSN онлайн-версии"
+
+msgid "catalog.parentCategory"
+msgstr "ата-аналар санаты"
+
+msgid "common.homePageHeader.altText"
+msgstr "Басты бет атауы"
+
+#, fuzzy
+msgid "navigation.infoForAuthors"
+msgstr "Авторлар үшін"
+
+#, fuzzy
+msgid "navigation.infoForLibrarians"
+msgstr "Кітапханалар үшін"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Авторларға арналған ақпарат"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Кітапханаларға арналған ақпарат"
+
+msgid "user.noRoles.regReviewer"
+msgstr "Рецензент ретінде тіркелу"
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr "Рецензент ретінде тіркелу."
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "\"{$userGroup}\" рөлін сұрау."
+
+msgid "user.register.otherContextRoles"
+msgstr "Келесі рөлдерді сұрау."
+
+msgid "user.register.privacyStatement"
+msgstr "Құпиялық туралы мәлімдеме"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Сіз енгізген құпия сөз тым қысқа."
+
+msgid "user.register.reviewerDescription"
+msgstr "Мен осы сайттың материалдарын рецензиялауға келісемін."
+
+msgid "user.register.reviewerInterests"
+msgstr ""
+"Рецензент ретінде өз қызығушылықтарыңызды көрсетіңіз (негізгі тақырыптар, "
+"зерттеу әдістері):"
+
+msgid "user.register.form.userGroupRequired"
+msgstr "Кем дегенде бір рөлді таңдау керек."
+
+msgid "about.editorialPolicies"
+msgstr "Редакциялық саясат"
+
+msgid "about.submissions"
+msgstr "Материалдарды жіберу"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Кіру"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Тіркелу"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Материалды жіберу үшін сізге {$login} немесе {$register} қажет."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} немесе {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Жаңа материал жіберіңіз"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "бұрын жіберілген материалдарды қарау"
+
+msgid "about.authorGuidelines"
+msgstr "Авторларға арналған нұсқаулық"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Материалды редакцияға жіберер алдындағы дайындық тізімі"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Жіберу процесінің бөлігі ретінде авторлар олардың ұсыныстары келесі "
+"тармақтардың барлығына сәйкес келетінін тексеруі керек, ал егер олар осы "
+"талаптарға сәйкес келмесе, авторларға қайтарылуы мүмкін."
+
+msgid "about.copyrightNotice"
+msgstr "Авторлық құқықты беру шарттары"
+
+msgid "about.privacyStatement"
+msgstr "Құпиялық туралы мәлімдеме"
+
+msgid "about.reviewPolicy"
+msgstr "Рецензиялау процесі"
+
+msgid "about.publicationFrequency"
+msgstr "Жариялау жиілігі"
+
+msgid "about.openAccessPolicy"
+msgstr "Қол жетімділік саясаты"
+
+msgid "help.searchReturnResults"
+msgstr "Іздеу нәтижелеріне оралу"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"{$reviewerName} шолушысының {$submissionId} материалын қараудың {$round} "
+"раундында қараудың соңғы мерзімі {$reviewDueDate} деп белгіленді."
+
+#, fuzzy
+msgid "log.review.reviewDeclined"
+msgstr ""
+"{$reviewerName} шолушысы {$submissionId} материалына {$round} шолу кезеңін "
+"қараудан бас тартты."
+
+#, fuzzy
+msgid "log.review.reviewAccepted"
+msgstr ""
+"{$reviewerName} шолушысы {$submissionId} материалына {$round} шолу кезеңін "
+"қарауға келісті."
+
+msgid "log.editor.archived"
+msgstr "{$submissionId} мұрағатқа көшірілді."
+
+msgid "log.editor.restored"
+msgstr "{$submissionId} материалы мұрағаттан кезекке қалпына келтірілді."
+
+msgid "log.editor.editorAssigned"
+msgstr ""
+"{$editorName} редакторы {$submissionId} жіберу редакторы болып тағайындалды."
+
+msgid "log.proofread.assign"
+msgstr ""
+"{$assignerName} пайдаланушысы {$proofreaderName} пайдаланушысын жіберуді "
+"тексеруші ретінде тағайындады {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr ""
+"{$proofreaderName} корректоры басылымға орналастыру үшін {$submissionId} "
+"сайтына материал жіберді."
+
+msgid "notification.removedSubmission"
+msgstr "Материал өшірілген."
+
+msgid "notification.type.editing"
+msgstr "Оқиғаларды өңдеу"
+
+msgid "notification.type.reviewing"
+msgstr "Рецензиялау оқиғалары"
+
+msgid "notification.type.site"
+msgstr "Сайт оқиғалары"
+
+msgid "notification.type.submissions"
+msgstr "Жіберу процесінің оқиғалары"
+
+msgid "notification.type.public"
+msgstr "Хабарландырулар"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Ожидает одобрения."
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr "Бұл тексеру тапсырмасына кіруге рұқсатыңыз жоқ."
+
+msgid "payment.directSales.notAvailable"
+msgstr "Қолжетімсіз"
+
+msgid "submission.pdf.download"
+msgstr "Бұл PDF файлын жүктеңіз"
+
+msgid "catalog.coverImageTitle"
+msgstr "Мұқаба суреті"
+
+msgid "search.results.orderBy.article"
+msgstr "Мақала атауы"
+
+msgid "search.results.orderBy.author"
+msgstr "Автор"
+
+msgid "search.results.orderBy.date"
+msgstr "Жарияланған уақыты"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Көп қарастырылған (барлық уақыт аралығында)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Көп қарастырылған (соңғы айда)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Өзектілігі"
+
+msgid "search.results.orderDir.asc"
+msgstr "Өсу реті бойынша"
+
+msgid "search.results.orderDir.desc"
+msgstr "Кему реті бойынша"

@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2020-04-15 09:20-0700\n"
+"PO-Revision-Date: 2020-04-27 23:09+0000\n"
+"Last-Translator: Dr. Tina Porwal <editor@granthaalayah.com>\n"
+"Language-Team: Hindi <http://translate.pkp.sfu.ca/projects/ojs/default/hi/>\n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 3.9.1\n"
+
+msgid "default.genres.other"
+msgstr "अन्य"
+
+# (pofilter) brackets: Added '(', ')'
+# (pofilter) endpunc: Different punctuation at the end
+#~ msgid "default.contextSettings.checklist.notPreviouslyPublished"
+#~ msgstr ""
+#~ "प्रस्तुत पहले प्रकाशित नहीं किया गया है, और न ही विचार के लिए एक अन्य जर्नल से पहले है "
+#~ "(या संपादक को टिप्पणियाँ में एक स्पष्टीकरण प्रदान किया गया है)."
+
+# (pofilter) doublespacing: Different use of double spaces
+# (pofilter) endpunc: Different punctuation at the end
+#~ msgid "default.contextSettings.checklist.fileFormat"
+#~ msgstr "सबमिशन फ़ाइल ओपन ऑफिस, माइक्रोसॉफ्ट  वर्ड या RTF डॉक्यूमेंट फाइल फॉर्मेट में है."
+
+# (pofilter) doublespacing: Different use of double spaces
+# (pofilter) endpunc: Different punctuation at the end
+#~ msgid "default.contextSettings.checklist.addressesLinked"
+#~ msgstr "जहां उपलब्ध है, संदर्भ के लिए यूआरएल  प्रदान किए गए हैं."
+
+# (pofilter) brackets: Added '(', ')'
+# (pofilter) endpunc: Different punctuation at the end
+#~ msgid "default.contextSettings.checklist.submissionAppearance"
+#~ msgstr ""
+#~ "पाठ एकल-स्थान है; 12-बिंदु फ़ॉन्ट का उपयोग करता है;; employs italics, rather "
+#~ "than underlining (URL पते को छोड़कर) ; और सभी चित्र, आंकड़े और तालिकाओं को अंत के "
+#~ "बजाय उपयुक्त बिंदुओं पर पाठ के भीतर रखा गया है."
+
+# (pofilter) endpunc: Different punctuation at the end
+#~ msgid "default.contextSettings.checklist.bibliographicRequirements"
+#~ msgstr ""
+#~ "यह लेख लेखक के दिशानिर्देशों में उल्लिखित शैलीगत और ग्रंथ सूची संबंधी आवश्यकताओं का पालन "
+#~ "करता है."

@@ -1,0 +1,279 @@
+msgid ""
+msgstr ""
+"Language: sr_Cyrl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "Проверите да ли сте одабрали исправан рецензентски образац."
+
+msgid "manager.series.open"
+msgstr "Отворене пријаве"
+
+msgid "manager.series.submissionReview"
+msgstr "Неће бити стручно рецензирано"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "Није потребан апстракт"
+
+msgid "manager.settings"
+msgstr "Подешавања"
+
+msgid "manager.users.currentRoles"
+msgstr "Тренутне улоге"
+
+msgid "manager.people.allUsers"
+msgstr "Сви уписани корисници"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Упиши постојећег корисника"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"Одабери корисника којем ће се приписати ауторства, задужења и остварени "
+"радови претходног корисника."
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"Да ли желите да онемогућите овог корисника? Ово ће спречити корисника да се "
+"пријави у систем.\n"
+"\n"
+"Опционо можете проследити кориснику разлог зашто сте му онемогућили налог."
+
+msgid "manager.system.archiving"
+msgstr "Архивирање"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Садржај"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Додај елемент \"Контролна листа\""
+
+msgid "manager.setup.addItem"
+msgstr "Додај елемент"
+
+msgid "manager.setup.addNavItem"
+msgstr "Додај елемент"
+
+msgid "manager.setup.addSponsor"
+msgstr "Додај организацију подршке"
+
+msgid "manager.setup.announcements"
+msgstr "Обавештења"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "Упутства за лектуру"
+
+msgid "manager.setup.coverage"
+msgstr "Покривеност"
+
+msgid "manager.setup.details"
+msgstr "Детаљи"
+
+msgid "manager.setup.discipline"
+msgstr "Академска дисциплина и поддисциплине"
+
+msgid "manager.setup.disciplineExamples"
+msgstr ""
+"(нпр. Историја; Образовање; Социологија; Психологија; Студије културе; Право)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Одлука уредника"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Адреса за враћене поруке"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Све неиуспоручене поруке ће се вратити на ову адресу"
+
+msgid "manager.setup.emails"
+msgstr "Емаил идентификација"
+
+msgid "manager.setup.emailSignature"
+msgstr "Потпис"
+
+msgid "manager.setup.focusScope"
+msgstr "Фокус и подручје деловањa"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "За ауторе да индексирају свој рад"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Потребна је примарна контакт е-адреса."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Потребно је примарно име за контакт."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Потреббна је е-адреса особе за техничку подршку."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Потребно је име особе за техничку подршку."
+
+msgid "manager.setup.generalInformation"
+msgstr "Опште информације"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Корак 1.  Идемо у детаље"
+
+msgid "manager.setup.guidelines"
+msgstr "Смернице"
+
+msgid "manager.setup.information"
+msgstr "Информације"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "За ауторе"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "За библиотекаре"
+
+msgid "manager.setup.information.forReaders"
+msgstr "За читаоце"
+
+msgid "manager.setup.institution"
+msgstr "Институција"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Ставки по страни"
+
+msgid "manager.setup.layoutAndGalleys"
+msgstr "Графички уредници"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "Упутства за прелом"
+
+msgid "manager.setup.lists"
+msgstr "Листе"
+
+msgid "manager.setup.settings"
+msgstr "Подешавања"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"Приступ и безбедност, планирање објављивања, обавештења, коректура, изглед и "
+"финалне копије."
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Управљање и основни кораци уређивања"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Управљање и подешавање објављивања"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Није постављен на сервер фајл слике."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Нема постављених страница стила."
+
+msgid "manager.setup.note"
+msgstr "Напомена"
+
+msgid "manager.setup.numPageLinks"
+msgstr "Везе страница"
+
+msgid "manager.setup.onlineIssn"
+msgstr "Онлајн ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Политике"
+
+msgid "manager.setup.printIssn"
+msgstr "Штампани ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Финалне инструкције"
+
+msgid "manager.setup.publisher"
+msgstr "Издвач"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Повезивање референци"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr ""
+"Корисници морају бити регистровани и пријављени да би приступили садржају "
+"отвореног приступа."
+
+msgid "manager.setup.reviewOptions"
+msgstr "Опције за рецензију"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Аутоматски подсетници имејлом"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"Уредници ће бодовати квалитет рецензената на скали од 1-5 након сваке "
+"рецензије."
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "Рецензентов приступ"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Укључи приступ рецензента једним кликом."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "Бодовања рецензента"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "Подсетници за рецензенте"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "Политика рецензије"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Иидексирање претраживачима"
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Секције и уредници секција"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Увек покажи везе прем финалним копијама и укажи на ограничен приступ."
+
+msgid "manager.setup.subjectExamples"
+msgstr ""
+"(нпр. Фотосинтеза; Црне рупе; Проблем четверобојне мапе; Бајезианска теорија)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Кључне речи"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Напишите примере кључних речи или тема као смернице за ауторе."
+
+msgid "manager.setup.submissions.description"
+msgstr ""
+"Упутсво ауторима, ауторска права и индексирање (уклјучујући регистрацију)."
+
+msgid "manager.setup.typeExamples"
+msgstr ""
+"(нпр., Историјско истраживање; Квазиекспериментално; Литерарна анализа; "
+"АНкета/интервју)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Тип (метод/приступ)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr ""
+"Напишите примере релевантних типова истраживања, метода и приступа овом пољу"
+
+msgid "manager.setup.userRegistration"
+msgstr "Регистрација корисника"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Текст наслова"
+
+msgid "manager.setup.publicationFormat.code"
+msgstr "Формат"
+
+msgid "manager.setup.currentRoles"
+msgstr "Тренутне улоге"
+
+msgid "manager.setup.files"
+msgstr "Фајлови"
+
+msgid "grid.genres.title.short"
+msgstr "Компоненте"
+
+msgid "doi.manager.settings.enableSubmissionFileDoi"
+msgstr "Фајлови"

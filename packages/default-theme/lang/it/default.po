@@ -1,0 +1,128 @@
+msgid ""
+msgstr ""
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.paymethod.manual.purchase.fee"
+msgstr "Tariffa"
+
+msgid "plugins.paymethod.manual.purchase.title"
+msgstr "Titolo"
+
+msgid "plugins.paymethod.manual.sendNotificationOfPayment"
+msgstr "Invia notifica di pagamento"
+
+msgid "plugins.themes.default.name"
+msgstr "Tema di default"
+
+msgid "plugins.themes.default.description"
+msgstr "Questo tema è il tema di default."
+
+msgid "plugins.themes.default.option.typography.label"
+msgstr "I fonts"
+
+msgid "plugins.themes.default.option.typography.description.ojs"
+msgstr "Scegli una combinazione di font the vada bene per questa rivista."
+
+msgid "plugins.themes.default.option.typography.description.omp"
+msgstr ""
+"Scegli una combinazione di caratteri che si adatti a questa pubblicazione."
+
+msgid "plugins.themes.default.option.typography.description.ops"
+msgstr "Scegli una combinazione di forn the vadano bene per questa rivista."
+
+msgid "plugins.themes.default.option.typography.notoSans"
+msgstr ""
+"Noto Sans: Un font digital-native font fatto da Google con un esteso "
+"supporto linguistico."
+
+msgid "plugins.themes.default.option.typography.notoSerif"
+msgstr "Noto Serif: Una variante serif delle fonts native di Google."
+
+msgid "plugins.themes.default.option.typography.notoSerif_notoSans"
+msgstr ""
+"Noto Serif/Noto Sans: Una coppia complementare con testate serif e corpo "
+"sans-serif."
+
+msgid "plugins.themes.default.option.typography.notoSans_notoSerif"
+msgstr ""
+"Noto Sans/Noto Serif: Una coppia complementare con testate sans-serif e "
+"corpo serif."
+
+msgid "plugins.themes.default.option.typography.lato"
+msgstr "Lato: un popolare font sans-serif."
+
+msgid "plugins.themes.default.option.typography.lora"
+msgstr "Lora: un carattere serif ampio, ottimo per la lettura online."
+
+msgid "plugins.themes.default.option.typography.lora_openSans"
+msgstr ""
+"Lora/Open Sans: Una coppia complementare con testate serif e corpo sans-"
+"serif."
+
+msgid "plugins.themes.default.option.colour.label"
+msgstr "Colore"
+
+msgid "plugins.themes.default.option.colour.description"
+msgstr "Scegli un colore per l'intestazione."
+
+msgid "plugins.themes.default.option.showDescriptionInJournalIndex.option"
+msgstr "Mostra il sommario della rivista nella homepage."
+
+msgid "plugins.themes.default.option.useHomepageImageAsHeader.label"
+msgstr "Immagine di sfondo dell'intestazione"
+
+msgid "plugins.themes.default.option.useHomepageImageAsHeader.description"
+msgstr ""
+"Quando l'immagine della pagina di inizio è stata caricata, visualizzarla "
+"nello sfondo dell'intestazione anziché nella sua posizione abituale sulla "
+"pagina di inizio."
+
+msgid "plugins.themes.default.option.useHomepageImageAsHeader.option"
+msgstr ""
+"Visualizza l'immagine della pagina di inizio come sfondo dell'intestazione."
+
+msgid "plugins.themes.default.option.showCatalogSeriesListing.label"
+msgstr "Mostra le serie"
+
+msgid "plugins.themes.default.option.showCatalogSeriesListing.option"
+msgstr ""
+"Aggiungi l'elenco dei collegamenti a tutte le serie della stampa nella "
+"pagina del catalogo"
+
+msgid "plugins.themes.default.option.showDescriptionInPressIndex.option"
+msgstr "Mostra il sommario della press sulla homepage."
+
+msgid "plugins.themes.default.option.displayStats.label"
+msgstr "Opzioni di visualizzazione delle statistiche d'uso"
+
+msgid "plugins.themes.default.option.displayStats.none"
+msgstr ""
+"Non mostrare il grafico delle statistiche d'uso della proposta per il "
+"lettore."
+
+msgid "plugins.themes.default.option.displayStats.bar"
+msgstr "Usa il grafico a barre per la visualizzazione delle statistiche d'uso."
+
+msgid "plugins.themes.default.option.displayStats.line"
+msgstr "Usa il grafico a linee per la visualizzazione delle statistiche d'uso."
+
+msgid "plugins.themes.default.displayStats.monthInitials"
+msgstr "Gen Feb Mar Apr Mag Giu Lug Ago Set Ott Nov Dic"
+
+msgid "plugins.themes.default.displayStats.downloads"
+msgstr "Downloads"
+
+msgid "plugins.themes.default.displayStats.noStats"
+msgstr "La data di download non è ancora disponibile."
+
+msgid "plugins.themes.default.displayStats.lastYear"
+msgstr "Ultimi 12 mesi"
+
+msgid "plugins.themes.default.nextSlide"
+msgstr "Slide successiva"
+
+msgid "plugins.themes.default.prevSlide"
+msgstr "Slide precedente"

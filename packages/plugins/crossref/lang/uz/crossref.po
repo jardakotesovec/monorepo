@@ -1,0 +1,52 @@
+msgid ""
+msgstr ""
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName"
+msgstr "Omonatchi nomi"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName.description"
+msgstr ""
+"DOIlarni ro'yxatdan o'tkazuvchi tashkilotning nomi. U depozitga qo'yilgan "
+"metama'lumotlarga qo'shiladi va depozitni kim topshirganligini yozish uchun "
+"ishlatiladi."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail"
+msgstr "Depositor emaili"
+
+msgid "plugins.importexport.crossref.settings.form.depositorNameRequired"
+msgstr "Iltimos, depozitchi nomini kiriting."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmailRequired"
+msgstr "Iltimos, depozitor emailini kiriting."
+
+msgid "plugins.importexport.crossref.settings.form.username"
+msgstr "Foydalanuvchi nomi"
+
+msgid "plugins.generic.crossref.registrationAgency.name"
+msgstr "Crossref"
+
+msgid "plugins.generic.crossref.description"
+msgstr ""
+"Crossref metama'lumotlarini saqlash va eksport qilish bilan shug'ullanadi"
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail.description"
+msgstr ""
+"Crossref bilan kontentni ro'yxatdan o'tkazish uchun mas'ul shaxsning "
+"elektron pochta manzili. U depozitga qo'yilgan metama'lumotlarga kiritilgan "
+"va depozitni tasdiqlash elektron pochta xabarini yuborishda foydalaniladi."
+
+msgid "plugins.generic.crossref.successMessage"
+msgstr ""
+"Ushbu element uchun meta-maʼlumotlar Crossrefga saqlangan. Batafsil "
+"maʼlumotlarni koʻrish uchun <a href=\"https://doi.crossref.org/servlet/"
+"submissionAdmin?sf=detail&submissionID={$submissionId}\">Crossref "
+"administrator paneli</a>dagi taqdimnomaga qarang."
+
+msgid "plugins.importexport.crossref.settings.form.testMode.description"
+msgstr ""
+"DOI depoziti uchun Crossref test API (sinov muhiti) dan foydalaning. "
+"Iltimos, ishlab chiqarishda ushbu parametrni olib tashlashni unutmang."

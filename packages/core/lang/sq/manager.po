@@ -1,0 +1,70 @@
+# Rudin Dakli <rdakli@gmail.com>, 2023.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sq\n"
+"Language-Team: Albanian <http://translate.pkp.sfu.ca/projects/ojs/manager/sq/>\n"
+"Last-Translator: Rudin Dakli <rdakli@gmail.com>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2023-02-21 17:56+0000\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.13.1\n"
+
+msgid "manager.statistics.counterR5Report.settings.itemId"
+msgstr "ID e Punimit"
+
+msgid "manager.setup.copyrightNotice"
+msgstr "Shënim i Copyright"
+
+msgid "manager.setup.authorGuidelines"
+msgstr "Udhëzime për Autorin"
+
+msgid "manager.setup.openAccessPolicy"
+msgstr "Politika e Aksesit të Hapur"
+
+msgid "manager.setup.privacyStatement"
+msgstr "Deklarata e Privacisë"
+
+msgid "manager.setup.masthead"
+msgstr ""
+
+msgid "plugins.importexport.common.validation"
+msgstr ""
+
+msgid "manager.setup.competingInterests.requireAuthors"
+msgstr ""
+
+msgid "manager.setup.reviewOptions.automatedRemindersDisabled"
+msgstr ""
+
+msgid "manager.subscriptionPolicies.expiryRemindersDisabled"
+msgstr ""
+
+msgid "manager.subscriptionPolicies.openAccessNotificationDisabled"
+msgstr ""
+
+msgid "manager.payment.amount"
+msgstr ""
+
+msgid "manager.payment.details"
+msgstr ""
+
+msgid "manager.payment.noPayments"
+msgstr ""
+
+msgid "manager.payment.paymentId"
+msgstr ""
+
+msgid "manager.payment.paymentMethod"
+msgstr ""
+
+msgid "manager.payment.paymentType"
+msgstr ""
+
+msgid "plugins.importexport.common.settings.form.password"
+msgstr ""
+
+msgid "stats.file.type.suppFile"
+msgstr "Skedar shtesë"

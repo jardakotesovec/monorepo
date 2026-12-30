@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "სავადებულო სათაური."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "სავალდებულო მდებარეობა."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"მდებარეობა შეიცავს მხოლოდ ასოებს, ციფრებს, სიმბოლოებს _ და -. მდებარეობა "
+"უნდა იწყებოდეს ასოთი, ან ციფრით."

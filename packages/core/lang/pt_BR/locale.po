@@ -1,0 +1,111 @@
+# Diego José Macêdo <diegojmacedo@gmail.com>, 2022, 2023.
+# Lívia Carolina Gouvêa de Faria <livia@mail.mayfirst.org>, 2023.
+# Alex Mendonça <alex.mendonca@scielo.org>, 2023.
+# Daniel Caixeta <daniel.caixeta@inep.gov.br>, 2023.
+# Rodrigo Emmanuel Santana Borges <rodrigo@borges.net.br>, 2025.
+# Carolina Miki Tanigushi <carolina.tanigushi@scielo.org>, 2025.
+# Pedro Felipe de Oliveira Rocha <pedrofelipe.roc@gmail.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-09-30T11:58:43-07:00\n"
+"PO-Revision-Date: 2025-10-14 20:08+0000\n"
+"Last-Translator: Pedro Felipe de Oliveira Rocha <pedrofelipe.roc@gmail.com>\n"
+"Language-Team: Portuguese (Brazil) <http://translate.pkp.sfu.ca/projects/ojs/"
+"locale/pt_BR/>\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Controle de pagamento manual"
+
+msgid "payment.manual.instructions"
+msgstr "Configurações para controle de pagamento"
+
+#~ msgid "about.onlineSubmissions"
+#~ msgstr "Submissões Online"
+
+#~ msgid "installer.ojsInstallation"
+#~ msgstr "Instalação do sistema"
+
+#~ msgid "plugins.categories.implicitAuth"
+#~ msgstr "Plugins de Autenticação Implícita"
+
+#~ msgid "plugins.categories.implicitAuth.description"
+#~ msgstr ""
+#~ "Plugins de Autenticação Implícita implementam suporte para autenticação "
+#~ "de usuários baseada nos cabeçalhos HTTP."
+
+#~ msgid "category.category"
+#~ msgstr "Categorias"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Gerente de Assinaturas"
+
+msgid "payment.paid"
+msgstr "Pago"
+
+msgid "payment.unpaid"
+msgstr "Não pago"
+
+msgid "payment.waived"
+msgstr "Dispensado"
+
+msgid "payment.waive"
+msgstr "Isenção de Taxa"
+
+msgid "payment.type.publication"
+msgstr "Taxa de Publicação"
+
+msgid "payment.requestPublicationFee"
+msgstr "Solicitar taxa de publicação ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Preencha os campos obrigatórios."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Uma nova notícia foi publicada."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Diretrizes para Conflito de Interesses"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Evento da submissão"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Aceitar"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Correções obrigatórias"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Submeter novamente para avaliação"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Submeter a outra revista"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Rejeitar"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Ver comentários"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"O editor {$editorName} definiu a recomendação em nome do avaliador "
+"{$reviewerName}, para a rodada {$round} de avaliação da submissão "
+"{$submissionId}."
+
+msgid "payment.payNow"
+msgstr "Pagar agora"
+
+msgid "payment.paymentReceived"
+msgstr "Pagamento recebido"

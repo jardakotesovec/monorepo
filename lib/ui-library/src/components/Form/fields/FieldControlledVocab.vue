@@ -13,6 +13,7 @@
 import {computed, ref, watch} from 'vue';
 import FieldBaseAutosuggest from './FieldBaseAutosuggest.vue';
 import {useFetch} from '@/composables/useFetch';
+import {findTerms, toItem} from './vocabularyTerms.js';
 
 /**
  * Terms such as keywords, `{name, identifier, …}`: from a vocabulary of the API, or
@@ -37,26 +38,7 @@ const {data, fetch} = useFetch(() => props.apiUrl, {
 watch(search, (text) => text && fetch());
 
 /** The first one is chosen when the field is left, so there are none without a text. */
-const suggestions = computed(() => {
-	const text = search.value.toLowerCase();
-	if (!text) {
-		return [];
-	}
-	// What was found before is narrowed down until there is an answer.
-	return (data.value?.data ?? [])
-		.map(toItem)
-		.filter(
-			({label, identifier}) =>
-				label !== search.value &&
-				[label, identifier].some((part) => part?.toLowerCase().includes(text)),
-		);
-});
-
-/** The API has terms without an identifier as text only. */
-function toItem(term) {
-	const value = typeof term === 'string' ? {name: term} : term;
-	const {name, label, identifier, ...extraItems} = value;
-
-	return {value, label: label ?? name, identifier, extraItems};
-}
+const suggestions = computed(() =>
+	search.value ? findTerms(data.value?.data ?? [], search.value) : [],
+);
 </script>

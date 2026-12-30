@@ -1,0 +1,89 @@
+# Ga Ja Poh <gajapo2932@decorbuz.com>, 2021.
+# Studiorimau <studiorimau@gmail.com>, 2021.
+# Muhd Muaz <muazhero61@yahoo.com>, 2021.
+# Mohamad Shabilullah <shabilhamid91@gmail.com>, 2022, 2023.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-03-25 01:21+0000\n"
+"Last-Translator: Mohamad Shabilullah <shabilhamid91@gmail.com>\n"
+"Language-Team: Malay <http://translate.pkp.sfu.ca/projects/ojs/locale/ms/>\n"
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 4.13.1\n"
+
+msgid "payment.manual"
+msgstr "Pembayaran Yuran Manual"
+
+msgid "payment.manual.instructions"
+msgstr "Arahan Pembayaran Manual"
+
+#~ msgid "category.category"
+#~ msgstr "Kategori"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Pengurus Langganan"
+
+msgid "payment.paid"
+msgstr "Dibayar"
+
+msgid "payment.unpaid"
+msgstr "Belum dibayar"
+
+msgid "payment.waived"
+msgstr "Dikecualikan"
+
+msgid "payment.waive"
+msgstr "Pengecualian"
+
+msgid "payment.type.publication"
+msgstr "Yuran Penerbitan"
+
+msgid "payment.requestPublicationFee"
+msgstr "Meminta yuran penerbitan ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Sila isi medan yang diperlukan."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Pengumuman baharu telah dicipta."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Garis Panduan Konflik Kepentingan"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Peristiwa penyerahan"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Terima Penyerahan"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Semakan Diperlukan"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Serah semula untuk Ulasan"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Serah semula ke tempat lain"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Tolak Penyerahan"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Lihat Komen"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Cadangan untuk {$round} ulasan penyerahan {$submissionId} telah ditetapkan "
+"oleh editor, {$editorName}, bagi pihak pengulas, {$reviewerName}."
+
+msgid "payment.payNow"
+msgstr "Bayar Sekarang"
+
+msgid "payment.paymentReceived"
+msgstr "Bayaran Diterima"

@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "وارد کردن عنوان ضروری است."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "وارد کردن مسیر الزامی است."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"مسیر فقط می‌تواند شامل حروف، اعداد و کاراکترها باشد. باید با یک حرف یا عدد "
+"شروع و پایان یابد."

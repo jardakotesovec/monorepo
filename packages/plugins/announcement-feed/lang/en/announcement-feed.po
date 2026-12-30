@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.announcementfeed.displayName"
+msgstr "Announcement feeds"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "On all pages"
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr "On the home page and the pages of announcements"
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "On the pages of announcements"
+
+msgid "plugins.generic.announcementfeed.settings.displayPage"
+msgstr "Links in the head of pages, where browsers and feed readers find them"
+
+msgid "plugins.generic.announcementfeed.settings.recentItems"
+msgstr "Number of announcements in the feeds"
+
+msgid "plugins.generic.announcementfeed.description"
+msgstr "Programs of readers and other sites can follow the announcements, as Atom and RSS."

@@ -1,0 +1,92 @@
+# Ramli Baharuddin <ramli.baharuddin@relawanjurnal.id>, 2021, 2022, 2023.
+# Sam Idoeb <idoebsam@gmail.com>, 2022.
+# Zahid Rizky Fakhri <zahidrizkyfakhri@gmail.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:25+00:00\n"
+"PO-Revision-Date: 2025-05-02 14:24+0000\n"
+"Last-Translator: Zahid Rizky Fakhri <zahidrizkyfakhri@gmail.com>\n"
+"Language-Team: Indonesian <http://translate.pkp.sfu.ca/projects/ojs/locale/"
+"id/>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Pembayaran Biaya Secara Manual"
+
+msgid "payment.manual.instructions"
+msgstr "Intruksi Pembayaran Secara Manual"
+
+#~ msgid "category.category"
+#~ msgstr "Kategori"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Manajer Langganan"
+
+msgid "payment.paid"
+msgstr "Lunas"
+
+msgid "payment.unpaid"
+msgstr "Belum terbayar"
+
+msgid "payment.waived"
+msgstr "Bebas Biaya"
+
+msgid "payment.waive"
+msgstr "Gratiskan"
+
+msgid "payment.type.publication"
+msgstr "Biaya Publikasi"
+
+msgid "payment.requestPublicationFee"
+msgstr "Ajukan permintaan biaya publikasi ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Isilah kolom berikut."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Ada pengumuman baru."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Panduan Konflik Kepentingan"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Penyerahan Naskah"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Terima Naskah"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Perlu Revisi"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Kirim Ulang untuk Review"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Kirim Ulang di Lain Tempat"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Tolak Naskah"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Lihat Komentar"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Rekomendasi untuk ronde {$round} review naskah {$submissionId} telah "
+"ditetapkan oleh editor, {$editorName}, atas nama reviewer, {$reviewerName}."
+
+msgid "payment.payNow"
+msgstr "Bayar Sekarang"
+
+msgid "payment.paymentReceived"
+msgstr "Pembayaran Diterima"

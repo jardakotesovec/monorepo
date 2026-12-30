@@ -1,0 +1,715 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+
+msgid "about.authorGuidelines"
+msgstr "लेखक दिशानिर्देश"
+
+msgid "about.contact"
+msgstr "संपर्क करें"
+
+msgid "about.copyrightNotice"
+msgstr "सर्वाधिकार सूचना"
+
+msgid "about.editorialPolicies"
+msgstr "संपादकीय नीतियां"
+
+msgid "about.focusAndScope"
+msgstr "फोकस और स्कोप"
+
+msgid "about.onlineSubmissions.login"
+msgstr "लॉग इन करें"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "एक नया सबमिशन करें"
+
+msgid "about.onlineSubmissions.register"
+msgstr "रजिस्टर करें"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "सबमिशन करने के लिए {$login} या {$register}।"
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} या {$viewSubmissions}।"
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "<a href=\"{$url}\">{$name}</a> अनुभाग में एक नया सबमिशन करें।"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "अपना अपूर्ण सबमिशन्स देखें"
+
+msgid "about.openAccessPolicy"
+msgstr "ओपन एक्सेस नीति"
+
+msgid "about.privacyStatement"
+msgstr "गोपनीयता वाले कथन"
+
+msgid "about.publicationFrequency"
+msgstr "प्रकाशन की आवृत्ति"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "सबमिशन तैयारी चेकलिस्ट"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "प्रस्तुत करने की प्रक्रिया के हिस्से के रूप में, लेखकों को निम्नलिखित सभी वस्तुओं के साथ अपने सबमिशन के अनुपालन की जांच करना आवश्यक है, और सबमिशन्स उन लेखकों को वापस की जा सकती हैं जो इन दिशानिर्देशों का पालन नहीं करते हैं।"
+
+msgid "about.submissions"
+msgstr "सबमिशन्स"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "पथ में केवल अक्षर, संख्या और अक्षर _ और - शामिल हो सकते हैं। यह एक पत्र या संख्या के साथ शुरू और समाप्त होना चाहिए।"
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "एक पथ की आवश्यकता है।"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "शीर्षक आवश्यक है।"
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "चिह्नित लोकेल अपूर्ण हो सकते हैं।"
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>नोट!</h4>\n<p>सिस्टम कॉन्फ़िगरेशन फ़ाइल को स्वचालित रूप से अधिलेखित नहीं कर सकता है। अपने कॉन्फ़िगरेशन परिवर्तनों को लागू करने के लिए आपको उपयुक्त टेक्स्ट एडिटर में  <tt>config.inc.php</tt> खोलना होगा और इसकी सामग्री को नीचे दिए गए टेक्स्ट फ़ील्ड की सामग्री से बदलना होगा।</p>"
+
+msgid "article.abstract"
+msgstr "सार"
+
+msgid "article.authors"
+msgstr "लेखक"
+
+msgid "article.details"
+msgstr "विवरण"
+
+msgid "article.metadata"
+msgstr "मेटाडाटा"
+
+msgid "article.subject"
+msgstr "संकेत शब्द"
+
+msgid "author.submit"
+msgstr "नई सबमिशन"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} आइटम"
+
+msgid "catalog.category.heading"
+msgstr "सभी आइटम"
+
+msgid "common.homePageHeader.altText"
+msgstr "मुख पृष्ठ का शीर्ष लेख"
+
+msgid "common.payment"
+msgstr "भुगतान"
+
+msgid "common.payments"
+msgstr "भुगतान"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "default.genres.dataAnalysis"
+msgstr "डेटा विश्लेषण"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "default.genres.dataSet"
+msgstr "डाटा सेट"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "default.genres.researchInstrument"
+msgstr "शोध उपकरण"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "default.genres.researchMaterials"
+msgstr "शोध सामग्री"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "default.genres.researchResults"
+msgstr "शोध परिणाम"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "default.genres.sourceTexts"
+msgstr "स्रोत पाठ"
+
+msgid "default.genres.transcripts"
+msgstr "प्रतिलिपि"
+
+msgid "default.groups.abbrev.editor"
+msgstr "JE"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "SubM"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "समीक्षक"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "सदस्यता प्रबंधक"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "समीक्षको"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "सदस्यता प्रबंधकों"
+
+msgid "editor.article.coverImage"
+msgstr "आवरण छवि"
+
+msgid "editor.issues.pages"
+msgstr "पृष्ठ"
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "जो भी फाइलें पहले से ही किसी भी सबमिशन स्टेज पर अपलोड की गई हैं, उन्हें नीचे दिए गए चेकबॉक्स को चेक करके और खोज पर क्लिक करके प्रूफ़रीडिंग लिस्टिंग में जोड़ा जा सकता है: सभी उपलब्ध फ़ाइलों को सूचीबद्ध किया जाएगा और उन्हें शामिल किए जाने के लिए चुना जा सकता है।"
+
+msgid "editor.submissionArchive"
+msgstr "सबमिशन पुरालेख"
+
+msgid "emails.layoutComplete.subject"
+msgstr "गैलीज़ पूर्ण"
+
+msgid "emails.layoutRequest.subject"
+msgstr "अनुरोध गैलीज़"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "हमें {$siteTitle} वेब साइट के लिए आपका पासवर्ड रीसेट करने का अनुरोध मिला है.<br />\n<br />\nयदि आपने यह अनुरोध नहीं किया है, तो कृपया इस ईमेल को अनदेखा करें और आपका पासवर्ड परिवर्तित नहीं किया जाएगा। यदि आप अपना पासवर्ड रीसेट करना चाहते हैं, तो नीचे दिए गए URL पर क्लिक करें.<br />\n<br />\nReset my password: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "पासवर्ड रीसेट पुष्टि"
+
+# (pofilter) brackets: Added '(', ')'
+# (pofilter) endpunc: Different punctuation at the end
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "सबमिशन स्वीकृति"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nआपने {$contextName} के साथ एक खाता बनाया है, लेकिन इससे पहले कि आप इसका उपयोग शुरू कर सकें, आपको अपने ईमेल खाते को मान्य करना होगा। ऐसा करने के लिए, बस नीचे दिए गए लिंक का पालन करें:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nThank you,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "अपना खाता मान्य करें"
+
+msgid "grid.action.addGalley"
+msgstr "गैली जोड़ें"
+
+msgid "grid.action.approveProof"
+msgstr "गैली में शामिल करने के लिए इस प्रमाण को स्वीकार करें ।"
+
+msgid "grid.action.pageProofApproved"
+msgstr "इस प्रमाण को गैली में शामिल करने के लिए मंजूरी दे दी गई है ।"
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p> प्रकाशन के लिए इस गैली को स्वीकृत करें। </p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p> इस गैली का अनुमोदन हटाएँ। </p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "गैली अनुमोदन"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "स्वीकृत"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "अनुमोदन का इंतजार।"
+
+msgid "grid.genres.title.short"
+msgstr "अवयव"
+
+msgid "help.goToEditPage"
+msgstr "{$sectionTitle} संपादित करें"
+
+msgid "help.searchReturnResults"
+msgstr "खोज परिणामों पर वापस लौटें"
+
+msgid "log.editor.archived"
+msgstr "सबमिशन {$submissionId} को संग्रहीत किया गया है।"
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} को सबमिशन करने के लिए {$submissionId} संपादक के रूप में सौंपा गया है।"
+
+msgid "log.editor.restored"
+msgstr "प्रस्तुत लेख को  {$submissionId} कतार में बहाल किया गया है।"
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} ने {$proofreaderName} को प्रूफ़रीड सबमिशन {$submissionId} करने के लिए असाइन किया है।"
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} शेड्यूलिंग के लिए {$submissionId} जमा किया है।"
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} ने {$submissionId} के लिए दौर {$round} समीक्षा को स्वीकार कर लिया है।"
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} ने सबमिशन {$submissionId} के लिए राउंड {$round} रिव्यू को अस्वीकार कर दिया है।"
+
+msgid "log.review.reviewDueDateSet"
+msgstr "{$round} सबमिशन {$submissionId} की समीक्षा {$reviewerName} द्वारा {$reviewDueDate} के लिए नियत तिथि निर्धारित की गई है।"
+
+msgid "manager.language.forms"
+msgstr "फार्म"
+
+msgid "manager.language.submissions"
+msgstr "सबमिशन्स"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.people.allUsers"
+msgstr "सभी नामांकित उपयोगकर्ता"
+
+msgid "manager.people.confirmDisable"
+msgstr "इस उपयोगकर्ता को अक्षम करें? यह उपयोगकर्ता को सिस्टम में लॉग इन करने से रोकेगा।\n\nआप वैकल्पिक रूप से उपयोगकर्ता को उनके खाते को अक्षम करने का कारण प्रदान कर सकते हैं।"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "मौजूदा उपयोगकर्ता का नामांकन करें"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "किसी अन्य उपयोगकर्ता खाते में विलय करने के लिए एक उपयोगकर्ता (या कई) का चयन करें (जैसे, जब किसी के पास दो उपयोगकर्ता खाते हों)। पहले चुने गए खाते (खातों) को हटा दिया जाएगा और किसी भी प्रस्तुतियाँ, असाइनमेंट आदि को दूसरे खाते के लिए जिम्मेदार ठहराया जाएगा।"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "एक उपयोगकर्ता का चयन करें, जिसे पिछले उपयोगकर्ताओं के प्राधिकरण, संपादन असाइनमेंट आदि का श्रेय दिया जाता है।"
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "सार की आवश्यकता नहीं है"
+
+# (pofilter) endpunc: Different punctuation at the end
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.sections.confirmDelete"
+msgstr "क्या आप वाकई इस अनुभाग को स्थायी रूप से हटाना चाहते हैं??"
+
+msgid "manager.sections.create"
+msgstr "अनुभाग बनाएँ"
+
+msgid "manager.sections.policy"
+msgstr "अनुभाग नीति"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.sections.wordCount"
+msgstr "शब्द गणना"
+
+# (pofilter) brackets: Added '(', ')'
+msgid "manager.sections.wordCountInstructions"
+msgstr "इस सेक्शन के लिए सीमित सार शब्द मायने रखता है (बिना सीमा के 0)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "सामग्री"
+
+msgid "manager.setup.addAboutItem"
+msgstr "आइटम के बारे में जोड़ें"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "चेकलिस्ट आइटम जोड़ें"
+
+msgid "manager.setup.addItem"
+msgstr "आइटम जोड़ें"
+
+msgid "manager.setup.addNavItem"
+msgstr "आइटम जोडें"
+
+msgid "manager.setup.addSponsor"
+msgstr "प्रायोजन संगठन जोड़ें"
+
+msgid "manager.setup.announcements"
+msgstr "घोषणाएँ"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "प्रस्तावना"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "कोई भी जानकारी दर्ज करें जिसे आप अपने घोषणा पृष्ठ पर दिखाना चाहते हैं।"
+
+msgid "manager.setup.customizingTheLook"
+msgstr "चरण 5. लुक को कस्टमाइज करना"
+
+msgid "manager.setup.details"
+msgstr "विवरण"
+
+msgid "manager.setup.discipline"
+msgstr "अकादमिक अनुशासन और उप-अनुशासन"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(जैसे, इतिहास; शिक्षा; समाजशास्त्र; मनोविज्ञान; सांस्कृतिक अध्ययन; कानून)"
+
+msgid "manager.setup.editorDecision"
+msgstr "संपादक का निर्णय"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "बाउंस पता"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "कोई भी अपरिवर्तनीय ईमेल इस पते पर एक त्रुटि संदेश देगा।"
+
+msgid "manager.setup.emailSignature"
+msgstr "हस्ताक्षर"
+
+msgid "manager.setup.emails"
+msgstr "ईमेल पहचान"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "घोषणाएँ सक्षम करें"
+
+msgid "manager.setup.focusAndScope"
+msgstr "फोकस और स्कोप"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "लेखकों के लिए उनके कार्य को अनुक्रमित करना"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "प्राथमिक संपर्क ईमेल की आवश्यकता है।"
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "प्राथमिक संपर्क नाम की आवश्यकता है।"
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "प्रति प्रस्तुत समीक्षकों की संख्या की आवश्यकता है।"
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "समर्थन ईमेल की आवश्यकता है।"
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "समर्थन नाम की आवश्यकता है।"
+
+msgid "manager.setup.generalInformation"
+msgstr "सामान्य जानकारी"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "चरण 1. विवरण नीचे हो रही है"
+
+msgid "manager.setup.guidelines"
+msgstr "दिशा-निर्देश"
+
+msgid "manager.setup.information"
+msgstr "जानकारी"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "लेखकों के लिए"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "लाइब्रेरियन के लिए"
+
+msgid "manager.setup.information.forReaders"
+msgstr "पाठकों के लिए"
+
+msgid "manager.setup.institution"
+msgstr "संस्थान"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "आइटम प्रति पेज"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "किसी पृष्ठ में बाद के आइटम दिखाने से पहले सूची में दिखाने के लिए मदों की संख्या (उदाहरण के लिए, सबमिशन्स, उपयोगकर्ता या संपादन कार्य) को सीमित करें।"
+
+msgid "manager.setup.labelName"
+msgstr "लेबल का नाम"
+
+msgid "manager.setup.lists"
+msgstr "सूचियाँ"
+
+msgid "manager.setup.look"
+msgstr "देखो"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "बुनियादी संपादकीय चरणों का प्रबंधन"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "प्रबंधन और प्रकाशन सेटअप"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "कोई छवि फ़ाइल अपलोड नहीं की गई।"
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "कोई शैली पत्रक अपलोड नहीं किया गया।"
+
+msgid "manager.setup.note"
+msgstr "सुचना"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "मुखपृष्ठ पर प्रदर्शित करें"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "मुखपृष्ठ पर प्रदर्शित करने के लिए कितनी घोषणाएँ हैं। कोई भी प्रदर्शित करने के लिए इसे खाली छोड़ दें।"
+
+msgid "manager.setup.numPageLinks"
+msgstr "पृष्ठ लिंक"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "किसी सूची में बाद के पृष्ठों को प्रदर्शित करने के लिए लिंक की संख्या को सीमित करें।"
+
+msgid "manager.setup.onlineIssn"
+msgstr "ऑनलाइन ISSN"
+
+msgid "manager.setup.policies"
+msgstr "नीतियाँ"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN प्रिंट करें"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "प्रूफिंग निर्देश"
+
+msgid "manager.setup.publisher"
+msgstr "प्रकाशक"
+
+msgid "manager.setup.referenceLinking"
+msgstr "संदर्भ लिंकिंग"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "ओपन एक्सेस सामग्री देखने के लिए उपयोगकर्ताओं को पंजीकृत होना चाहिए और लॉग इन करना चाहिए।"
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "दिशानिर्देशों की समीक्षा करें"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "स्वचालित ईमेल स्मरणपत्र"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "फ़ाइल एक्सेस को प्रतिबंधित करें"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "समीक्षकों को सबमिशन फ़ाइल तक पहुंच नहीं दी जाएगी, जब तक कि वे इसकी समीक्षा करने के लिए सहमत न हों।"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "एक-क्लिक समीक्षक पहुंच"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "समीक्षकों को ईमेल आमंत्रण में एक सुरक्षित लिंक शामिल करें।"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "इंडेक्स खोज"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "गूगल जैसे खोज इंजनों को अपनी साइट खोजने और प्रदर्शित करने में मदद करें। आपको अपने <a href='{$sitemapUrl}' target='_blank'>sitemap</a> प्रस्तुत करने के लिए प्रोत्साहित किया जाता है।"
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "अनुभाग और अनुभाग संपादक"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "हमेशा गैली लिंक दिखाएं और प्रतिबंधित पहुंच का संकेत दें।"
+
+msgid "manager.setup.siteAccess.view"
+msgstr "साइट का उपयोग"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(जैसे, प्रकाश संश्लेषण; ब्लैक होल; फोर-कलर मैप प्रॉब्लम; बेज़ियन थ्योरी)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "संकेत शब्द"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "लेखकों के लिए एक गाइड के रूप में संकेत शब्द या विषयों के उदाहरण प्रदान करें"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "जमा करने के निर्देश"
+
+msgid "manager.setup.submissions.description"
+msgstr "लेखक के दिशानिर्देश, कॉपीराइट और अनुक्रमण (पंजीकरण सहित)।"
+
+msgid "manager.setup.typeExamples"
+msgstr "(जैसे, ऐतिहासिक पूछताछ; अर्ध-प्रायोगिक; साहित्यिक विश्लेषण; सर्वेक्षण / साक्षात्कार)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "प्रकार (विधि / दृष्टिकोण)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "इस क्षेत्र के लिए प्रासंगिक अनुसंधान प्रकारों, विधियों और दृष्टिकोणों के उदाहरण प्रदान करें"
+
+msgid "manager.setup.useImageTitle"
+msgstr "शीर्षक छवि"
+
+msgid "manager.setup.useTextTitle"
+msgstr "शीर्षक पाठ"
+
+msgid "manager.setup.userRegistration"
+msgstr "उपयोगकर्ता का पंजीकरण"
+
+msgid "navigation.infoForAuthors"
+msgstr "लेखकों के लिए"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "लेखकों के लिए सूचना"
+
+msgid "navigation.infoForLibrarians"
+msgstr "लाइब्रेरियन के लिए"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "लाइब्रेरियन के लिए सूचना"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "अनुमोदन का इंतजार।"
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"प्रतिभागियों की सूची में असाइन लिंक का उपयोग करके एक उपयोगकर्ता को गैलिस बनाने के लिए "
+"असाइन करें।"
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "गैलिस का इंतजार।"
+
+msgid "notification.type.editing"
+msgstr "संपादन कार्यक्रम"
+
+msgid "notification.type.public"
+msgstr "सार्वजनिक घोषणाएँ"
+
+msgid "notification.type.reviewing"
+msgstr "आयोजन की समीक्षा करना"
+
+msgid "notification.type.site"
+msgstr "साइट आयोजन"
+
+msgid "notification.type.submissions"
+msgstr "सबमिशन आयोजन"
+
+msgid "notification.type.userComment"
+msgstr "एक पाठक ने \"{$title}\" पर एक टिप्पणी की है"
+
+msgid "publication.publishedIn"
+msgstr "में प्रकाशित <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "में प्रकाशन के लिए निर्धारित <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "सिफ़ारिश करना"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "स्टेप्स की समीक्षा करें"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "एक सिफारिश का चयन करें और प्रक्रिया को पूरा करने के लिए समीक्षा सबमिट करें। सिफारिश का चयन करने से पहले आपको एक समीक्षा दर्ज करनी चाहिए या एक फ़ाइल अपलोड करनी चाहिए।"
+
+msgid "search.authorDetails"
+msgstr "लेखक का विवरण"
+
+msgid "search.results.orderBy"
+msgstr "द्वारा आदेश परिणाम"
+
+msgid "search.results.orderBy.author"
+msgstr "लेखक"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "लोकप्रियता (सभी समय)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "लोकप्रियता (अंतिम माह)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "प्रासंगिकता"
+
+msgid "search.results.orderDir.asc"
+msgstr "आरोही"
+
+msgid "search.results.orderDir.desc"
+msgstr "अवरोही"
+
+msgid "section.abbreviation"
+msgstr "संक्षिप्तीकरण"
+
+msgid "section.any"
+msgstr "कोई खंड"
+
+msgid "section.section"
+msgstr "खंड"
+
+msgid "section.title"
+msgstr "खंड शीर्षक"
+
+msgid "stats.publications.abstracts"
+msgstr "सार"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "तारीख तक कुल सार दृश्य"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "तारीख तक कुल फ़ाइल दृश्य"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "लेखक और संपादक के लिए"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "संपादक के लिए"
+
+msgid "submission.complete"
+msgstr "स्वीकृत"
+
+msgid "submission.copyediting"
+msgstr "प्रतिलिपि संपादन"
+
+msgid "submission.dashboard.view.published"
+msgstr "प्रकाशित"
+
+msgid "submission.forTheEditors"
+msgstr "पाठकों के लिए"
+
+msgid "submission.incomplete"
+msgstr "स्वीकृति का इंतजार"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "दूरस्थ रूप से होस्ट की गई सामग्री का URL"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "यह गैली एक अलग वेबसाइट पर उपलब्ध होगी।"
+
+msgid "submission.pageProofs"
+msgstr "प्रूफ़रीडिंग"
+
+msgid "submission.round"
+msgstr "दौर&nbsp;{$round}"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "submission.sectionOptions"
+msgstr "अनुभाग विकल्प"
+
+msgid "submission.stage.published"
+msgstr "प्रकाशित"
+
+msgid "submission.status.published"
+msgstr "प्रकाशित"
+
+msgid "submission.submit.contributorRole"
+msgstr "योगदानकर्ता की भूमिका"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "में एक नया सबमिशन शुरू करें"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "नई सबमिशन"
+
+msgid "submission.submit.privacyStatement"
+msgstr "गोपनीयता वाले कथन"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "सबमिशन चेकलिस्ट"
+
+msgid "submission.submit.userGroup"
+msgstr "मेरी भूमिका में प्रस्तुत करें..."
+
+msgid "submissions.queuedReview"
+msgstr "समीक्षा में"
+
+msgid "user.authorization.representationNotFound"
+msgstr "अनुरोधित गैली प्रूफ़ नहीं मिली।"
+
+msgid "user.profile.profileImage"
+msgstr "प्रोफ़ाइल छवि"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "आपको इस साइट के गोपनीयता कथन के लिए सहमति देनी होगी।"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "आपके द्वारा दर्ज किया गया पासवर्ड लंबा नहीं है।"
+
+msgid "user.register.otherContextRoles"
+msgstr "निम्नलिखित भूमिकाओं का अनुरोध करें।"
+
+msgid "user.register.privacyStatement"
+msgstr "गोपनीयता वाले कथन"
+
+msgid "user.register.reviewerInterests"
+msgstr "समीक्षा संबंधी रुचियों (मूल क्षेत्रों और शोध विधियों) की पहचान करें:"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "हां, {$userGroup} भूमिका का अनुरोध करें।"
+
+msgid "section.sections"
+msgstr "खंड"

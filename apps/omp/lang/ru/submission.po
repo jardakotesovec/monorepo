@@ -1,0 +1,633 @@
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-17 16:58+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Russian <http://translate.pkp.sfu.ca/projects/omp/submission/"
+"ru/>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "submission.upload.selectComponent"
+msgstr "Выбрать компонент"
+
+msgid "submission.title"
+msgstr "Название книги"
+
+msgid "submission.select"
+msgstr "Выбрать Подачу"
+
+msgid "submission.synopsis"
+msgstr "Краткое описание"
+
+msgid "submission.workflowType"
+msgstr "Тип подачи"
+
+msgid "submission.workflowType.description"
+msgstr ""
+"Монография это издание под авторством одного или нескольких авторов в целом. "
+"Редактируемое издание имеет различных авторов для каждой главы (с "
+"последующим вводом деталей для каждой главы.)"
+
+msgid "submission.workflowType.editedVolume.label"
+msgstr "Редактируемое издание (том)"
+
+msgid "submission.workflowType.editedVolume"
+msgstr "Редактируемое издание: Авторы ассоциированы с их главами."
+
+msgid "submission.workflowType.authoredWork"
+msgstr "Монография: Авторы ассоциированы с книгой в целом."
+
+msgid "submission.workflowType.change"
+msgstr "Изменить"
+
+msgid "submission.editorName"
+msgstr "{$editorName} (под ред.)"
+
+msgid "submission.monograph"
+msgstr "Монография"
+
+msgid "submission.published"
+msgstr "Готово к печати"
+
+msgid "submission.fairCopy"
+msgstr "Чистовик"
+
+msgid "submission.authorListSeparator"
+msgstr "; "
+
+msgid "submission.artwork.permissions"
+msgstr "Разрешения"
+
+msgid "submission.chapter"
+msgstr "Глава"
+
+msgid "submission.chapters"
+msgstr "Главы"
+
+msgid "submission.chapter.addChapter"
+msgstr "Добавить главу"
+
+msgid "submission.chapter.editChapter"
+msgstr "Редактировать главу"
+
+msgid "submission.chapter.pages"
+msgstr "Страницы"
+
+msgid "submission.copyedit"
+msgstr "Корректура"
+
+msgid "submission.publicationFormats"
+msgstr "Форматы публикации"
+
+msgid "submission.proofs"
+msgstr "Гранки"
+
+msgid "submission.download"
+msgstr "Загрузить"
+
+msgid "submission.sharing"
+msgstr "Поделиться этим"
+
+msgid "manuscript.submission"
+msgstr "Подача рукописи"
+
+msgid "submission.round"
+msgstr "Раунд&nbsp;{$round}"
+
+msgid "submissions.queuedReview"
+msgstr "На рецензии"
+
+msgid "manuscript.submissions"
+msgstr "Подачи рукописи"
+
+msgid "submission.metadata"
+msgstr "Метаданные"
+
+msgid "submission.supportingAgencies"
+msgstr "Поддерживающие агенства"
+
+msgid "grid.action.addChapter"
+msgstr "Создать новую главу"
+
+msgid "grid.action.editChapter"
+msgstr "Править эту главу"
+
+msgid "grid.action.deleteChapter"
+msgstr "Удалить эту главу"
+
+msgid "submission.submit"
+msgstr "Начать новую подачу книги"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Начать новую подачу в"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Новая подача"
+
+msgid "submission.submit.upload"
+msgstr "Загрузить подачу"
+
+msgid "author.volumeEditor"
+msgstr "Редактор тома"
+
+msgid "author.isVolumeEditor"
+msgstr "Обозначьте этого автора как редактора этого издания."
+
+msgid "submission.submit.seriesPosition"
+msgstr "Место серии"
+
+msgid "submission.submit.seriesPosition.description"
+msgstr "Примеры: Книга 2, Том 2"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Заявление о конфиденциальности"
+
+msgid "submission.submit.contributorRole"
+msgstr "Роль участника"
+
+msgid "submission.submit.submissionFile"
+msgstr "Файл подачи"
+
+msgid "submission.submit.prepare"
+msgstr "Подготовка"
+
+msgid "submission.submit.catalog"
+msgstr "Каталог"
+
+msgid "submission.submit.metadata"
+msgstr "Метаданные"
+
+msgid "submission.submit.finishingUp"
+msgstr "Завершить"
+
+msgid "submission.submit.confirmation"
+msgstr "Подтверждение"
+
+msgid "submission.submit.nextSteps"
+msgstr "Следующие шаги"
+
+msgid "submission.submit.coverNote"
+msgstr "Сопроводительные заметки для Редактора"
+
+msgid "submission.submit.generalInformation"
+msgstr "Общая информация"
+
+msgid "submission.submit.whatNext.description"
+msgstr ""
+"Издательство проинформировано о Вашей подаче, и Вам отправлено email "
+"сообщение об этом. С Вами свяжутся как только редактор проверит подачу."
+
+msgid "submission.submit.checklistErrors"
+msgstr ""
+"Пожалуйста прочтите и отметьте пункты в списке подачи.  Количество не "
+"отмеченных позиций  - {$itemsRemaining} ."
+
+msgid "submission.submit.placement"
+msgstr "Размещение подачи"
+
+msgid "submission.submit.userGroup"
+msgstr "Послать от меня в роли..."
+
+msgid "submission.submit.noContext"
+msgstr "Издание этой подачи не может быть найдено."
+
+msgid "grid.chapters.title"
+msgstr "Главы"
+
+msgid "grid.copyediting.deleteCopyeditorResponse"
+msgstr "Удалить загрузку корректора"
+
+msgid "submission.complete"
+msgstr "Утверждено"
+
+msgid "submission.incomplete"
+msgstr "Ожидает утверждения"
+
+msgid "submission.editCatalogEntry"
+msgstr "Запись в каталоге"
+
+msgid "submission.catalogEntry.new"
+msgstr "Добавить запись в каталог"
+
+msgid "submission.catalogEntry.add"
+msgstr "Добавить выделенное в каталог"
+
+msgid "submission.catalogEntry.select"
+msgstr "Выбрать монографии для добавления в каталог"
+
+msgid "submission.catalogEntry.selectionMissing"
+msgstr "Вы должны выбрать хотя бы одну монографию для добавления в каталог."
+
+msgid "submission.catalogEntry.confirm"
+msgstr "Добавить эту книгу в публичный каталог"
+
+msgid "submission.catalogEntry.confirm.required"
+msgstr "Пожалуйста, подтвердите, что подача готова для размещения в каталоге."
+
+msgid "submission.catalogEntry.isAvailable"
+msgstr "Эта монография готова к размещению в публичном каталоге."
+
+msgid "submission.catalogEntry.viewSubmission"
+msgstr "Просмотр подачи"
+
+msgid "submission.catalogEntry.chapterPublicationDates"
+msgstr "Даты публикации"
+
+msgid "submission.catalogEntry.disableChapterPublicationDates"
+msgstr "Все главы будут использовать дату публикации монографии."
+
+msgid "submission.catalogEntry.enableChapterPublicationDates"
+msgstr "Каждая глава может иметь свою дату публикации."
+
+msgid "submission.catalogEntry.monographMetadata"
+msgstr "Монография"
+
+msgid "submission.catalogEntry.catalogMetadata"
+msgstr "Каталог"
+
+msgid "submission.catalogEntry.publicationMetadata"
+msgstr "Формат публикации"
+
+msgid "submission.event.metadataPublished"
+msgstr "Метаданные монографии утверждены к публикации."
+
+msgid "submission.event.metadataUnpublished"
+msgstr "Метаданные монографии больше не опубликованы."
+
+msgid "submission.event.publicationFormatMadeAvailable"
+msgstr "Формат публикации \"{$publicationFormatName}\" сделан доступным."
+
+msgid "submission.event.publicationFormatMadeUnavailable"
+msgstr "Формат публикации \"{$publicationFormatName}\" более не доступен."
+
+msgid "submission.event.publicationFormatPublished"
+msgstr ""
+"Формат публикации \"{$publicationFormatName}\" утвержден к опубликованию."
+
+msgid "submission.event.publicationFormatUnpublished"
+msgstr "Формат публикации \"{$publicationFormatName}\" больше не опубликован."
+
+msgid "submission.event.catalogMetadataUpdated"
+msgstr "Метаданные каталога были обновлены."
+
+msgid "submission.event.publicationMetadataUpdated"
+msgstr "Метаданные формата публикации  \"{$publicationFormatName}\" были обновлены."
+
+msgid "submission.event.publicationFormatCreated"
+msgstr "Формат публикации  \"{$publicationFormatName}\" был создан."
+
+msgid "submission.event.publicationFormatRemoved"
+msgstr "Формат публикации  \"{$publicationFormatName}\" был удален."
+
+msgid "editor.submission.decision.sendExternalReview"
+msgstr "Послать на внешнее рецензирование"
+
+msgid "workflow.review.externalReview"
+msgstr "Внешнее рецензирование"
+
+msgid "submission.upload.fileContents"
+msgstr "Компонент подачи"
+
+msgid "submission.dependentFiles"
+msgstr "Зависимые файлы"
+
+msgid "submission.metadataDescription"
+msgstr ""
+"Эти спецификации основаны на наборе метаданных Dublin Core - международном "
+"стандарте описания контента изданий."
+
+msgid "section.any"
+msgstr "Любые Серии"
+
+msgid "submission.list.monographs"
+msgstr "Монографии"
+
+msgid "submission.list.countMonographs"
+msgstr "{$count} монографий(и/я)"
+
+msgid "submission.list.itemsOfTotalMonographs"
+msgstr "{$count} из {$total} монографий(и/я)"
+
+msgid "submission.list.orderFeatures"
+msgstr "Порядок признаков"
+
+msgid "submission.list.orderingFeatures"
+msgstr ""
+"Перетащите или используйте стрелки вверх и вниз для смены порядка объектов "
+"на домашней странице."
+
+msgid "submission.list.orderingFeaturesSection"
+msgstr ""
+"Перетащите или используйте стрелки вверх и вниз для смены порядка объектов в "
+"{$title}."
+
+msgid "submission.list.saveFeatureOrder"
+msgstr "Сохранить порядок"
+
+msgid "submission.list.viewEntry"
+msgstr "Просмотр пункта"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} Названий(е/я)"
+
+msgid "publication.catalogEntry"
+msgstr "Пункт каталога"
+
+msgid "publication.catalogEntry.success"
+msgstr "Детали пункта каталога были обновлены."
+
+msgid "publication.pressIdentity"
+msgstr "Идентификация издательства"
+
+msgid "publication.invalidSeries"
+msgstr "Серия данной публикации не найдена."
+
+msgid "publication.inactiveSeries"
+msgstr "{$series} (неактивно)"
+
+msgid "publication.required.issue"
+msgstr "Публикация должна входить в выпуск перед опубликованием."
+
+msgid "publication.publishedIn"
+msgstr "Опубликовано в  <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.publish.confirmation"
+msgstr ""
+"Требования к публикации выполнены. Вы уверены что хотите сделать этот пункт "
+"каталог публичным?"
+
+msgid "publication.scheduledIn"
+msgstr ""
+"Запланировано к опубликованию в  <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "submission.publication"
+msgstr "Публикация"
+
+msgid "publication.status.published"
+msgstr "Опубликовано"
+
+msgid "submission.status.scheduled"
+msgstr "Запланирован"
+
+msgid "publication.status.unscheduled"
+msgstr "Снято с плана"
+
+msgid "submission.publications"
+msgstr "Публикации"
+
+msgid "publication.copyrightYearBasis.issueDescription"
+msgstr "Год копирайта будет задан автоматически при публикации выпуска."
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr ""
+"Год копирайта будет проставлен автоматически, исходя из даты публикации."
+
+msgid "publication.datePublished"
+msgstr "Дата публикации"
+
+msgid "publication.editDisabled"
+msgstr "Эта версия была опубликована, её нельзя отредактировать."
+
+msgid "publication.event.published"
+msgstr "Материал был опубликован."
+
+msgid "publication.event.scheduled"
+msgstr "Материал запланирован к публикации."
+
+msgid "publication.event.unpublished"
+msgstr "Материал был снят с публикации."
+
+msgid "publication.event.versionPublished"
+msgstr "Опубликована новая версия."
+
+msgid "publication.event.versionScheduled"
+msgstr "Новая версия запланирована к публикации."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Версия была убрана с публикации."
+
+msgid "publication.invalidSubmission"
+msgstr "Материал для этой публикации не удаётся найти."
+
+msgid "publication.publish"
+msgstr "Опубликовать"
+
+msgid "publication.publish.requirements"
+msgstr "Перед публикацией необходимо выполнить следующие требования."
+
+msgid "publication.required.declined"
+msgstr "Отклонённый материал нельзя опубликовать."
+
+msgid "submission.license.description"
+msgstr ""
+"Автоматически при публикации будет назначена лицензия <a "
+"href='{$licenseUrl}' target='_blank'>{$licenseName}</a>."
+
+msgid "submission.copyrightHolder.description"
+msgstr ""
+"Автоматически при публикации будет проставлено авторское право {$copyright}."
+
+msgid "submission.copyrightOther.description"
+msgstr ""
+"Проставить авторское право на опубликованных материалах с указанием "
+"следующей формулировки."
+
+msgid "publication.unpublish"
+msgstr "Снять с публикации"
+
+msgid "publication.unpublish.confirm"
+msgstr "Вы уверены, что не хотите публиковать этот материал?"
+
+msgid "publication.unschedule.confirm"
+msgstr "Вы уверены, что не хотите запланировать этот материал к публикации?"
+
+msgid "publication.version.details"
+msgstr "Информация о публикации для версии {$version}"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "Обсуждения публикации"
+
+msgid "publication.chapter.landingPage"
+msgstr "Страница главы"
+
+msgid "publication.chapter.hasLandingPage"
+msgstr ""
+"Показывать эту главу на отдельной странице и ссылаться на неё из оглавления "
+"книги."
+
+msgid "publication.publish.success"
+msgstr "Статус публикации успешно изменён."
+
+msgid "chapter.volume"
+msgstr "Том"
+
+msgid "submission.withoutChapter"
+msgstr "{$name}: без этой главы"
+
+msgid "submission.chapterCreated"
+msgstr " Глава создана"
+
+msgid "chapter.pages"
+msgstr "Страницы"
+
+msgid "editor.submission.decision.sendInternalReview.description"
+msgstr "Этот материал готов к отправке на внутреннее рецензирование."
+
+msgid "editor.submission.decision.sendInternalReview.log"
+msgstr ""
+"{$editorName} направил(а) этот материал на этап внутреннего рецензирования."
+
+msgid "editor.submission.decision.sendInternalReview.completed"
+msgstr "Направлено на внутреннее рецензирование"
+
+msgid "editor.submission.decision.sendInternalReview.completed.description"
+msgstr ""
+"Материал «{$title}» направлен на этап внутреннего рецензирования. Автор "
+"уведомлён, если вы не решили пропустить это письмо."
+
+msgid "editor.submission.decision.sendInternalReview.notifyAuthorsDescription"
+msgstr ""
+"Отправьте авторам письмо, чтобы сообщить, что этот материал будет направлен "
+"на внутреннее рецензирование. По возможности сообщите авторам, сколько может "
+"занять процесс внутреннего рецензирования и когда им ждать следующего ответа "
+"от редакторов."
+
+msgid "editor.submission.decision.promoteFiles.internalReview"
+msgstr ""
+"Выберите файлы, которые следует отправить на этап внутреннего рецензирования."
+
+msgid "editor.submission.decision.sendExternalReview.log"
+msgstr ""
+"{$editorName} направил(а) этот материал на этап внешнего рецензирования."
+
+msgid "editor.submission.decision.sendExternalReview.completed"
+msgstr "Направлено на внешнее рецензирование"
+
+msgid "editor.submission.decision.sendExternalReview.completed.description"
+msgstr "Материал «{$title}» направлен на этап внешнего рецензирования."
+
+msgid "editor.submission.decision.backToReview"
+msgstr "Вернуть на рецензирование"
+
+msgid "editor.submission.decision.backToReview.description"
+msgstr ""
+"Отменить решение о принятии этого материала и вернуть его на этап "
+"рецензирования."
+
+msgid "editor.submission.decision.backToReview.log"
+msgstr ""
+"{$editorName} отменил(а) решение о принятии этого материала и вернул(а) его "
+"на этап рецензирования."
+
+msgid "editor.submission.decision.sendExternalReview.notifyAuthorsDescription"
+msgstr ""
+"Отправьте авторам письмо, чтобы сообщить, что этот материал будет направлен "
+"на рецензирование. По возможности сообщите авторам, сколько может занять "
+"процесс рецензирования и когда им ждать следующего ответа от редакторов."
+
+msgid "editor.submission.recommend.sendExternalReview"
+msgstr "Рекомендовать отправку на внешнее рецензирование"
+
+msgid "editor.submission.recommend.sendExternalReview.description"
+msgstr "Рекомендовать направить этот материал на этап внешнего рецензирования."
+
+msgid "editor.submission.recommend.sendExternalReview.log"
+msgstr ""
+"{$editorName} рекомендовал(а) направить этот материал на этап внешнего "
+"рецензирования."
+
+msgid "doi.submission.incorrectContext"
+msgstr ""
+"Не удалось создать DOI для следующего материала: {$pubObjectTitle}. Он "
+"отсутствует в контексте текущего издательства."
+
+msgid "publication.chapter.licenseUrl"
+msgstr "URL лицензии"
+
+msgid "publication.chapterDefaultLicenseURL"
+msgstr "URL лицензии главы по умолчанию"
+
+msgid "submission.copyright.description"
+msgstr ""
+"Пожалуйста, ознакомьтесь с условиями авторского права для материалов, "
+"направляемых в это издательство."
+
+msgid "submission.wizard.notAllowed.description"
+msgstr ""
+"Вы не можете отправлять материалы в это издательство, так как авторы должны "
+"регистрироваться сотрудниками редакции. Если вы считаете, что это ошибка, "
+"свяжитесь с <a href='mailto:{$email}'>{$name}</a>."
+
+msgid "submission.wizard.sectionClosed.message"
+msgstr ""
+"{$contextName} не принимает материалы в серию «{$section}». Если вам нужна "
+"помощь в восстановлении вашего материала, свяжитесь с <a "
+"href='mailto:{$email}'>{$name}</a>."
+
+msgid "submission.sectionNotFound"
+msgstr "Серия этого материала не найдена."
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Отправлять материалы в эту серию могут только сотрудники редакции."
+
+msgid "submission.wizard.submitting.monograph"
+msgstr "Отправка <strong>монографии</strong>."
+
+msgid "submission.wizard.submitting.monographInLanguage"
+msgstr ""
+"Отправка <strong>монографии</strong> на языке: <strong>{$language}</strong>."
+
+msgid "submission.wizard.submitting.editedVolume"
+msgstr "Отправка <strong>сборника под редакцией</strong>."
+
+msgid "submission.wizard.submitting.editedVolumeInLanguage"
+msgstr ""
+"Отправка <strong>сборника под редакцией</strong> на языке: "
+"<strong>{$language}</strong>."
+
+msgid "submission.wizard.chapters.description"
+msgstr ""
+"Укажите все главы этого материала. Если вы отправляете сборник под "
+"редакцией, убедитесь, что для каждой главы указаны её авторы."
+
+msgid "submission.dashboard.view.reviewInternal"
+msgstr "Все на внутреннем рецензировании"
+
+msgid "submission.stage.externalReviewWithRound"
+msgstr "Внешнее рецензирование (раунд {$round})"
+
+msgid "publication.chapter.landingPage.doi.description"
+msgstr ""
+"(Эта глава всегда будет показываться на отдельной странице, так как у неё "
+"есть DOI.)"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "Возвращено на рецензирование"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed.description"
+msgstr "Материал «{$title}» возвращён на этап рецензирования."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.notifyAuthorsDescription"
+msgstr ""
+"Отправьте авторам письмо, чтобы сообщить, что их материал возвращается на "
+"этап рецензирования. Объясните, почему было принято это решение, и сообщите "
+"автору, какое дополнительное рецензирование будет проведено."
+
+msgid "submission.stage.internalReviewWithRound"
+msgstr "Внутреннее рецензирование (раунд {$round})"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Первоначальная отправка материала завершена."
+
+msgid "reviewer.submission.abstract"
+msgstr "Описание"

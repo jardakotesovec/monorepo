@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "editor.submissionArchive"
+msgstr "Материалдар мұрағаты"
+
+msgid "editor.monograph.recommendation"
+msgstr "Ұсыныс"
+
+msgid "editor.monograph.copyediting.personalMessageToUser"
+msgstr "Қолданушыға хабарлама"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Редщаторға бекітілген"

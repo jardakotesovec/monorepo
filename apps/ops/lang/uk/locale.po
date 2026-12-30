@@ -1,0 +1,1673 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+
+msgid "about.aboutContext"
+msgstr "Про Сервер"
+
+msgid "about.aboutSoftware"
+msgstr "Про системи Open Preprint"
+
+msgid "about.aboutThisPublishingSystem"
+msgstr "Більше інформації про систему, Платформу та Воркфлоу від OPS/PKP."
+
+msgid "about.aboutThisPublishingSystem.altText"
+msgstr "Перегляд OPS процесу виконання та публікації"
+
+msgid "about.authorGuidelines"
+msgstr "Керівництво для авторів"
+
+msgid "about.contact"
+msgstr "Контакти"
+
+msgid "about.copyrightNotice"
+msgstr "Положення про авторські права"
+
+msgid "about.editorialPolicies"
+msgstr "Редакційна політика"
+
+msgid "about.focusAndScope"
+msgstr "Галузь та проблематика"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Увійдіть на сайт"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Подати новий матеріал"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Зареєструватися"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Для того, щоб мати можливість подавати статті до журналу та перевіряти поточний статус своїх матеріалів необхідно увійти на сайт як зареєстрований користувач."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} або {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Зробіть нове подання в розділі <a href=\"{$url}\"> {$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "переглянути раніше подані матеріали"
+
+msgid "about.openAccessPolicy"
+msgstr "Політика відкритого доступу"
+
+msgid "about.privacyStatement"
+msgstr "Положення про конфіденційність"
+
+msgid "about.publicationFrequency"
+msgstr "Періодичність публікації"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Вимоги до подання"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "У рамках процесу подачі автори повинні перевірити відповідність своїх матеріалів усім наведеним нижче пунктам, і матеріали можуть бути повернуті авторам, які не дотримуються цих вказівок."
+
+msgid "about.submissions"
+msgstr "Подання"
+
+msgid "admin.contexts.contextDescription"
+msgstr "Опис серверу"
+
+msgid "admin.contexts.create"
+msgstr "Створити Сервер"
+
+msgid "admin.contexts.enableContextInstructions"
+msgstr "Включити препринт сервер для публікації на сайті"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Шлях може містити лише літери, цифри, дефіси та символи підкреслення; він повинен починатися та закінчуватися символом літери або цифри."
+
+msgid "admin.contexts.form.pathExists"
+msgstr "Шлях, який Ви надали, вже використовується сервером."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Необхідний шлях."
+
+msgid "admin.contexts.form.primaryLocaleNotSupported"
+msgstr "Основна локаль повинна бути однією з підтримуваних сервером."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Необхідна назва."
+
+msgid "admin.hostedContexts"
+msgstr "Хостинг Серверів"
+
+msgid "admin.languages.confirmDisable"
+msgstr "Ви дійсно бажаєте вимкнути цю локаль? Це може призвести до наслідків на усіх серверах, які використовують цю локаль."
+
+msgid "admin.languages.confirmUninstall"
+msgstr "Ви дійсно хочете деінсталювати цю локаль? Це може призвести до наслідків на усіх серверах, які використовують цю локаль."
+
+msgid "admin.languages.installNewLocalesInstructions"
+msgstr "Оберіть будь-які додаткові локалі щоб інсталювати на цій системі. Локалі повинні бути інстальовані перед використанням на серверах. Дивись документацію на OPS щоб додати нову мову."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Позначені локалізації можуть бути неповними."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>УВАГА!</h4>\n<p>Система не може автоматично перейменувати файл конфігурації. Для застосування змін конфігурації Ви повинні відкрити <tt>config.inc.php</tt> у текстовому редакторі та замінити його зміст змістом текстового поля, наведеного нижче.</p>"
+
+msgid "admin.settings.disableBulkEmailRoles.contextDisabled"
+msgstr "Можливість надсилання масових поштових повідомлень відключена для цього серверу. Активувати цю можливість можна у <a href=\"{$siteSettingsUrl}\">Admin > Налаштуваннях Сайту</a>."
+
+msgid "admin.settings.disableBulkEmailRoles.description"
+msgstr "Сервер менеджер не зможе відсилати масові поштові повідомлення на будь-які ролі, обрані нижче. Використовуйте ці налаштування щоб обмежити навантаження на пошту. Наприклад, може бути більш безпечно вимкнути масові надсилання поштових повідомлень читачам, авторам та іншим великим групам, які не давали згоди на отримання таких листів.<br><br>Масові поштові повідомлення можна вимкнути повністю для цього серверу у <a href=\"{$siteSettingsUrl}\">Admin > Налаштуваннях Сайту Settings</a>."
+
+msgid "admin.settings.enableBulkEmails.description"
+msgstr "Оберіть сервери, які повинні бути дозволеними для відправляння масових поштових повідомлень. Коли ця можливість активна, мененджер серверів зможе відправляти імейли усім зареєстрованим користвачам через їхні сервери.<br><br>Неправильне використання цієї можливості для відправляння великої кількості листів може викликати спрацювання антиспам рішень, а у деяких юрисдикціях може стати джерелом потрапляння Вашого серверу в спамл-ліст. Шукайте технічні поради перед активацією цієї можливості та вирішуйте спільно з менеджерами серверів, щоб впевнитись у коректності використання цього функціоналу.<br><br>Подальші обмеження цього функціоналу можуть бути активовані для кожного серверу шляхом відвідування налаштувань через візард зі списку <a href=\"{$hostedContextsUrl}\">Серверів на хостингу</a>."
+
+msgid "admin.settings.redirect"
+msgstr "Перенаправлення Серверу"
+
+msgid "admin.settings.redirectInstructions"
+msgstr "Запити до головного сайту будуть перенаправлені на цей сервер. Це може стати в нагоді, якщо сайт хоститься на одному сервері."
+
+msgid "admin.settings.statistics.geo.description"
+msgstr "Оберіть тип статистики щодо географії використання, яка може бути зібрана серверами цього сайту. Більш детальна географічна статистика може значно збільшити розмір бази даних та, у деяких випадках, може впливати на конфіденційність відвідувачів. Кожен сервер може конфігурувати ці налаштування окремо, але сервер ніколи не збирає більш детальних даних, ніж сконфігуровані тут. Наприклад, якщо сайт тільки підтримує країну та регіон, сервер може обирати країну або регіон або тільки країну. Сервер тоді не буде мати можливість відслідкувати скраїну, регіон та місто."
+
+msgid "admin.settings.statistics.institutions.description"
+msgstr "Увімкнути організаційну статистику. Якщо Ви бажаєте, на цьому сайті буде можливо збирати статистику використання за організаціями. Серверам для користування цією можливістю буде треба додати організацію, її IP-адреси. Увімкнення організаційної статистики може значно збільшити розміри Вашої бази даних."
+
+msgid "admin.settings.statistics.sushi.public.description"
+msgstr "Чи зробити ендпойнти SUSHI API публічно доступними для усіх серверів на цьому сайті. Якщо Ви активуєте публічне API, кожен сервер зможе перевизначити це значення для забезпечення конфіденційності своїх статистичних даних. Однак, якщо Ви відключите публічне API, сервери не зможуть робити свої API публічними."
+
+msgid "admin.settings.statistics.sushiPlatform.isSiteSushiPlatform"
+msgstr "Використовуйте цей сайт як платформу для усіх серверів."
+
+msgid "admin.siteManagement.description"
+msgstr "Додати, редагувати або видаляти препринти серверів з цього сайту та керувати загальними налаштуваннями сайту."
+
+msgid "admin.systemConfiguration"
+msgstr "Конфігурація OPS"
+
+msgid "api.emailTemplates.403.notAllowedChangeContext"
+msgstr "Ви не маєте дозволу переміщувати цей шаблон електронної пошти на інший сервер."
+
+msgid "api.emails.403.disabled"
+msgstr "Для цього сервера не ввімкнено функцію сповіщення електронною поштою."
+
+msgid "api.publications.403.submissionsDidNotMatch"
+msgstr "Версія, яку ви запитували, не є частиною цього подання."
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Цей розділ більше не отримує подань."
+
+msgid "api.submissions.403.cantChangeContext"
+msgstr "Ви не можете змінити сервер подання."
+
+msgid "archive.archives"
+msgstr "Архіви"
+
+msgid "archive.archivesPageNumber"
+msgstr "Архіви - Сторінка {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Анотація"
+
+msgid "article.articles"
+msgstr "Препринти"
+
+msgid "article.authors"
+msgstr "Автор(и)"
+
+msgid "article.details"
+msgstr "Подробиці"
+
+msgid "article.metadata"
+msgstr "Метадані"
+
+msgid "article.subject"
+msgstr "Ключові слова"
+
+msgid "author.submit"
+msgstr "Нове подання"
+
+msgid "author.submit.notAccepting"
+msgstr "Цей сервер не приймає контент в даний час."
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} Пункти"
+
+msgid "catalog.category.heading"
+msgstr "Всі пункти"
+
+msgid "catalog.sortBy"
+msgstr "Упорядкувати препринти"
+
+msgid "catalog.sortBy.categoryDescription"
+msgstr "Обрати як упорядкувати препринти у цій категорії."
+
+msgid "common.homePageHeader.altText"
+msgstr "Заголовок головної сторінки"
+
+msgid "common.payment"
+msgstr "Платіж"
+
+msgid "common.payments"
+msgstr "Платежі"
+
+msgid "common.publication"
+msgstr "Препринт"
+
+msgid "common.publications"
+msgstr "Препринти"
+
+msgid "common.software"
+msgstr "Системи Open Preprint"
+
+msgid "context.context"
+msgstr "Сервер"
+
+msgid "context.contexts"
+msgstr "Сервери"
+
+msgid "context.current"
+msgstr "Поточний сервер:"
+
+msgid "context.select"
+msgstr "Переключитись на інший сервер:"
+
+msgid "default.contextSettings.authorGuidelines"
+msgstr "<p>Дослідникам пропонується надіслати препринт для розміщення на цьому сервері. Усі препринти будуть модеровані, щоб визначити, чи відповідають вони цілям і масштабам цього сервера. Ті, які вважаються підходящими, буде опубліковано, а автора буде повідомлено.</p><p>Перед тим, як подати препринт, автори несуть відповідальність за отримання дозволу на спільний доступ до будь-якого матеріалу, включеного до препринта, наприклад фотографій, документів і наборів даних. Усі автори, зазначені на препринті, повинні дати згоду на ідентифікацію як автора. У відповідних випадках дослідження має бути схвалено відповідним комітетом з етики відповідно до юридичних вимог країни дослідження.</p><p> Якщо ви переконаєтеся, що ваш препринт відповідає цьому стандарту, дотримуйтесь контрольного списку нижче, щоб підготувати свою заявку.</p>"
+
+msgid "default.contextSettings.checklist"
+msgstr "<p>Усі подання мають відповідати наведеним нижче вимогам.</p><ul><li>Це подання відповідає вимогам, викладеним у <a href=\"{$submissionGuidelinesUrl}\">Рекомендаціях для авторів</a>.</li><li>Це подання раніше не публікувалося.</li><li>Усі посилання перевірено на точність і повноту.</li><li>Усі таблиці та малюнки пронумеровано та позначено.</li><li>Отримано дозвіл на публікацію всіх фотографій, наборів даних та інших матеріалів, наданих із цим препринтом.</li></ul>"
+
+msgid "default.contextSettings.forAuthors"
+msgstr "Зацікавлені в надсиланні на цей сервер? Ми рекомендуємо вам переглянути політику на сторінці <a href=\"{$indexUrl}/{$contextPath}/about\">Про</a>, а також <a href=\"{$indexUrl}/{$contextPath}/about/submissions#authorGuidelines\">Правила для авторів</a>. Автори повинні <a href=\"{$indexUrl}/{$contextPath}/user/register\">зареєструватися</a> перед надсиланням або, якщо вже зареєстровані, можуть просто <a href=\"{$indexUrl}/index/login\">увійти</a> та почати процес."
+
+msgid "default.contextSettings.forLibrarians"
+msgstr "Ми заохочуємо бібліотекарів-дослідників внести цей сервер до списку своїх бібліотек. Крім того, можливо, варто зазначити, що система з відкритим вихідним кодом цього сервера підходить для розміщення бібліотек для членів факультету (див. <a href=\"https://pkp.sfu.ca\">Проект громадських знань</a>)."
+
+msgid "default.contextSettings.forReaders"
+msgstr "Ми заохочуємо читачів зареєструватися в службі сповіщень про публікації для цього сервера. Скористайтеся посиланням <a href=\"{$indexUrl}/{$contextPath}/user/register\">Зареєструватися</a> у верхній частині домашньої сторінки. Цей список також дозволяє серверу претендувати на певний рівень підтримки чи читацької аудиторії. Перегляньте <a href=\"{$indexUrl}/{$contextPath}/about/submissions#privacyStatement\">Заяву про конфіденційність</a>, яка запевняє читачів, що їхні ім’я та адреса електронної пошти не використовуватимуться для інших цілей."
+
+msgid "default.contextSettings.openAccessPolicy"
+msgstr "Цей сервер забезпечує миттєвий відкритий доступ до свого вмісту за принципом того, що надання досліджень у вільному доступі для громадськості підтримує більший глобальний обмін знаннями."
+
+msgid "default.contextSettings.privacyStatement"
+msgstr "<p>Імена та адреси електронної пошти, введені на цьому веб-сайті сервера, використовуватимуться виключно для зазначених цілей цього сервера та не будуть доступні для будь-яких інших цілей або будь-якій стороні.</p>"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Аналіз даних"
+
+msgid "default.genres.dataSet"
+msgstr "Набір даних"
+
+msgid "default.genres.preprint"
+msgstr "Текст препринту"
+
+msgid "default.genres.researchInstrument"
+msgstr "Інструментарій досліджень"
+
+msgid "default.genres.researchMaterials"
+msgstr "Матеріали досліджень"
+
+msgid "default.genres.researchResults"
+msgstr "Результати досліджень"
+
+msgid "default.genres.sourceTexts"
+msgstr "Текст джерела"
+
+msgid "default.genres.transcripts"
+msgstr "Стенограми"
+
+msgid "default.groups.abbrev.editor"
+msgstr "РедЖ"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "Рец"
+
+msgid "default.groups.abbrev.manager"
+msgstr "PSM"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "МОD"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "МенП"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Рецензент"
+
+msgid "default.groups.name.manager"
+msgstr "Мененджер серверів препринтів"
+
+msgid "default.groups.name.sectionEditor"
+msgstr "Модератор"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Менеджер передплати"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Рецензенти"
+
+msgid "default.groups.plural.manager"
+msgstr "Менеджери серверів препринтів"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "Модератори"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Менеджери передплати"
+
+msgid "default.submission.step.beforeYouBegin"
+msgstr "<p>Дякуємо, що опублікували препринт на {$contextName}. Вас попросять завантажити файли, визначити співавторів і надати таку інформацію, як назва й анотація.</p><p>Прочитайте наші <a href=\"{$submissionGuidelinesUrl}\" target=\"_blank\">Правила подання</a>, якщо ви ще цього не зробили. Заповнюючи форми, надайте якомога більше деталей, щоб допомогти нашим читачам знайти вашу роботу.</p><p>Після того, як ви почнете, ви можете зберегти свою роботу та повернутися до неї пізніше. Ви зможете переглянути та виправити будь-яку інформацію перед надсиланням.</p>"
+
+msgid "default.submission.step.contributors"
+msgstr "<p>Додайте відомості про всіх учасників цього подання. Доданим сюди співавторам буде надіслано електронний лист із підтвердженням подання.</p><p> Якщо з учасником неможливо зв’язатися електронною поштою, оскільки він повинен залишатися анонімним або не мати облікового запису електронної пошти, не вводьте фальшиву електронну адресу. Ви можете додати інформацію про цього учасника в повідомлення модераторам на наступному етапі процесу подання.</p>"
+
+msgid "default.submission.step.forTheEditors"
+msgstr "<p>Надайте наступну інформацію, щоб допомогти читачам знайти ваш препринт.</p><p>Вводячи такі метадані, як ключові слова, надайте записи, які, на вашу думку, будуть найбільш корисними для читачів, які шукають дослідження, схоже на ваше.</p>"
+
+msgid "default.submission.step.review"
+msgstr "<p>Перевірте інформацію, яку ви ввели, перш ніж завершити надсилання. Ви можете змінити будь-які деталі, які тут відображаються, натиснувши кнопку редагування у верхній частині кожного розділу.</p>"
+
+msgid "default.submission.step.uploadFiles"
+msgstr "<p>Завантажте препринт, яким хочете поділитися. На додаток до основної роботи ви можете завантажити набори даних або інші додаткові файли, які допоможуть дослідникам зрозуміти та оцінити вашу роботу.</p>"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Призначити DOI {$pubId} для цього {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "Призначено DOI {$pubId}. Щоб відредагувати DOI, відвідайте <a href=\"{$doiManagementLink}\">сторінку керування DOI</a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "Не можна призначити DOI, оскільки відсутній індивідуальний суфікс."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "Не можна призначити DOI {$pubId}, оскільки він містить не замінений шаблон."
+
+msgid "doi.editor.assigned"
+msgstr "DOI призначено {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Те, що ви бачите - це попередній перегляд DOI. Установіть прапорець і збережіть форму для призначення DOI."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Очистити"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Ви впевнені, що бажаєте видалити наявний DOI?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "Не можна призначити DOI, оскільки відсутній індивідуальний суфікс."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Призначити"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI має починатися з {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "гранці"
+
+msgid "doi.editor.doiObjectTypeSubmission"
+msgstr "препринт"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Даний суфікс DOI вже використовується для іншого опублікованого елемента. Будь ласка, введіть унікальний суфікс DOI для кожного елемента."
+
+msgid "doi.editor.missingParts"
+msgstr "Ви не можете створити DOI, оскільки в одній або кількох частинах шаблону DOI відсутні дані."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI має починатися з {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "Не можна призначити DOI, оскільки він містить не замінений шаблон."
+
+msgid "doi.editor.preview.objects"
+msgstr "Елемент"
+
+msgid "doi.editor.preview.publication"
+msgstr "DOI для цієї публікацїі буде {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "DOI не було призначено цій публікації."
+
+msgid "doi.manager.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.description"
+msgstr "Будь ласка, налаштуйте плагін DOI, щоб мати можливість керувати та використовувати DOI в OPS:"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "При досягненні продуктивного стану"
+
+msgid "doi.manager.settings.doiObjectsRequired"
+msgstr "Виберіть типи робіт, опублікованих на цьому сервері, яким слід призначити DOI. Більшість серверів препринтів призначають DOI препринтам, але ви також можете призначити DOI для препринтів."
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Перепризначити DOI"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Ви впевнені, що хочете видалити усі існуючі DOI?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Якщо ви зміните свою DOI-конфігурацію, то вона не стосуватиметься DOI які вже були призначені. Після збереження конфігурації DOI використовуйте цю кнопку, щоб видалити усі існуючі DOI для того, щоб нові налаштування вплинули на існуючі об'єкти."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Будь ласка, визначте шаблон суфіксу DOI для гранок."
+
+msgid "doi.manager.settings.doiSuffixPattern"
+msgstr "Введіть спеціальний шаблон суфікса для кожного типу публікації. Спеціальний шаблон суфікса може використовувати наступні символи для створення суфікса:<br><br> <code>%j.%a</code> Препринти<br> <code>%j.%a.g%g</code> Верстки<br><br> Пам’ятайте, що шаблони спеціального суфікса часто призводять до проблем зі створенням і розміщенням DOI. Використовуючи спеціальний шаблон суфікса, ретельно перевірте, чи можуть редактори генерувати DOI, і передайте їх до реєстраційного агентства, наприклад Crossref. "
+
+msgid "doi.manager.settings.doiSuffixPattern.example"
+msgstr "Наприклад, %j.%a може створити такий DOI, як 10.1234/ініціали_сервера.12345"
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "для гранок"
+
+msgid "doi.manager.settings.doiSuffixPattern.submissions"
+msgstr "для препринтів"
+
+msgid "doi.manager.settings.doiVersioning.description"
+msgstr ""
+"Призначити новий DOI кожній версії публікації? Більшість серверів препринтів "
+"захочуть використовувати параметр за замовчуванням (так), щоб переконатися, "
+"що версіям препринтів правильно призначено DOI."
+
+msgid "doi.manager.settings.doiVersioning.no"
+msgstr "Ні, усі версії препринтів повинні мати однаковий DOI."
+
+msgid "doi.manager.settings.doiVersioning.yes"
+msgstr "Так, призначити унікальний DOI кожній версії препринту."
+
+msgid "doi.manager.settings.enableRepresentationDoi"
+msgstr "Препринти версток"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Будь ласка, виберіть об'єкти публікації, яким буде призначено цифрові ідентифікатори об'єктів DOI:"
+
+msgid "doi.manager.settings.galleysWithDescription"
+msgstr "Переддруковані верстки, наприклад опублікований PDF-файл"
+
+msgid "doi.manager.submissionDois"
+msgstr "Препринт DOIs"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "doi.submission.incorrectContext"
+msgstr "Не вдалося створити DOI для такого подання: {$pubObjectTitle}. Він не існує в поточному контексті сервера."
+
+msgid "editor.article.coverImage"
+msgstr "Зображення обкладинки"
+
+msgid "editor.issues.pages"
+msgstr "Сторінки"
+
+msgid "editor.publicIdentificationExistsForTheSameType"
+msgstr "Публічний ідентифікатор '{$publicIdentifier}' вже існує для іншого об'єкту того ж типу. Будь ласка, оберіть унікальні ідентифікатори того ж типу на Вашому сервері."
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "Подання \"{$title}\" було відхилено та надіслано в архіви. Усі сповіщення надіслано, крім тих, які ви вирішили пропустити."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Усі файли, які були вивантажені на будь-якій стадії подання рукопису, можуть бути додані в список для корегування, для чого потрібно поставити галочку \"Включити\" нижче і клікнути на кнопці \"Пошук\": усі доступні файли будуть показані в списку й можуть бути обрані для включення."
+
+msgid "editor.submission.schedulePublication"
+msgstr "Розмістити препринт"
+
+msgid "editor.submissionArchive"
+msgstr "Архів матеріалів"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Призначений Модератор"
+
+msgid "emailTemplate.variable.context.contactEmail"
+msgstr "Адреса електронної пошти основного контакту сервера"
+
+msgid "emailTemplate.variable.context.contactName"
+msgstr "Ім'я головного контакту серверу"
+
+msgid "emailTemplate.variable.context.contextName"
+msgstr "Ім'я серверу"
+
+msgid "emailTemplate.variable.context.contextSignature"
+msgstr "Підпис електронної пошти сервера для автоматизованих електронних листів"
+
+msgid "emailTemplate.variable.context.contextUrl"
+msgstr "URL домашньої сторінки сервера"
+
+msgid "emailTemplate.variable.context.mailingAddress"
+msgstr "Поштова адреса сервера"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Сума платежу"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Валюта суми платежу, наприклад, Долар США"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Назва виду платежу"
+
+msgid "emailTemplate.variable.site.siteTitle"
+msgstr "Назва веб-сайту, якщо розміщено більше ніж один сервер"
+
+msgid "emailTemplate.variable.statisticsReportNotify.publicationStatsLink"
+msgstr "Посилання на сторінку статистики препринтів"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nВідвідайте наш вебсайт, щоб прочитати <a href=\"{$announcementUrl}\">повне оголошення</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.editorAssign.body"
+msgstr "<p>Шановний{$recipientName},</p><p>Препринт призаченоВам для того, щоб провести процес скрінінгу у якості модератора.</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$authors}</p><p><b>Анотація</b></p>{$submissionAbstract}<p>Будь ласка авторизуйтесь для <a href=\"{$submissionUrl}\">перегляду препринту</a>. Використовуйте секцію Дискусій для комунікації з автором, якщо маєте запитання. Будь ласка розміщуйте препринт коли впевнились, що він задовольняє усім вимогам.</p><p>Дякую.</p><p>Усього найкращого,</p>{$contextSignature}"
+
+msgid "emails.editorAssign.subject"
+msgstr "Вас призначено модератором по розміщенню до {$contextName}"
+
+msgid "emails.editorDecisionRevertInitialDecline.body"
+msgstr "<p>Шановний {$recipientName}!</p>\n<p>Рішення відхилити вашу заявку, {$submissionTitle}, було скасовано. \nМодератор детально розгляне ваше подання, перш ніж вирішити, чи варто його відхиляти \nабо опублікуйте подання.</p>\n<p>Іноді рішення про відхилення подання буде випадково записано \nнашу систему і має бути скасовано. Прошу вибачення за плутанину, яку це могло спричинити.</p>\n<p>Ми зв’яжемося з вами, якщо нам знадобиться додаткова допомога.</p>\n<p>Якщо у вас виникнуть запитання, зв’яжіться зі мною за допомогою <a href=\"{$authorSubmissionUrl}\">інформаційної панелі подання</a>.</p>\n<p>З повагою,</p>\n<p>{$signature}</p>\n"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Фінальні гранки зроблено"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Подання {$submissionId} готове до виробництва в {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Ми отримали запит на скидання Вашого пароля для вебсайту {$siteTitle}.<br />\n<br />\nЯкщо Ви не робили цього запиту, будь ласка, проігноруйте цей лист, і Ваш пароль не буде змінено. Якщо Ви бажаєте скинути свій пароль, натисніть на покликання нижче.<br />\n<br />\nСкинути мій пароль: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Підтвердження скидання пароля"
+
+msgid "emails.postedAck.body"
+msgstr "{$recipientName}:<br />\n<br />\nваш препринт, &quot;{$submissionTitle}&quot; було розмміщено онлайн на {$contextName}.<br />\n<br />\nURL препринту: <a href=\"{$submissionUrl}\">{$submissionUrl}</a><br />\n<br />\nЯкщо є питання, звертайтесь до мене.<br />\n<br />\n{$contextSignature}"
+
+msgid "emails.postedAck.subject"
+msgstr "Підтвердження розміщення препринту"
+
+msgid "emails.postedNewVersionAck.body"
+msgstr "<p>Шановний {$recipientName},</p><p>Дякуємо за розміщення нової версії Вашого препринту у {$contextName}. Нова версія вже <a href=\"{$submissionPublishedUrl}\">доступна</a>.</p><p>Якщо маєте запитання, будь ласка зв'яжіться зі мною.</p>{$contextSignature}"
+
+msgid "emails.postedNewVersionAck.subject"
+msgstr "Підтвердження розміщення нової версії"
+
+msgid "emails.statisticsReportNotification.body"
+msgstr "\n{$recipientName}, <br />\n<br />\nВаш звіт щодо коректності препринтів за {$month}, {$year} тепер доступний. Нижче - Ваші ключові статистичні дані за цей місяць.<br />\n<ul>\n\t<li>Нові замовлення за місяць: {$newSubmissions}</li>\n\t<li>Відхилені замовлення за місяць: {$declinedSubmissions}</li>\n\t<li>Прийняті замовлення за місяць: {$acceptedSubmissions}</li>\n\t<li>Усього замовлення у систему: {$totalSubmissions}</li>\n</ul>\nавторизуйтесь на сервері препринтів, щоб переглядати більш детально <a href=\"{$editorialStatsLink}\">тренди</a> and <a href=\"{$publicationStatsLink}\">опубліковані статистичні дані по препринтах</a>. Повна копія трендів за цей місяць додається.<br />\n<br />\nЩиро Ваш,<br />\n{$contextSignature}"
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "Активність на Препринт-сервері за {$month}, {$year}"
+
+msgid "emails.submissionAck.body"
+msgstr "<p>Шановний {$recipientName},</p><p>Дякуємо за замовлення до {$contextName}. Ми отримали Ваш препринт, {$submissionTitle}, та модератор скоро його подивиться. Коли він це зробить, препринт буде опубліковано, або Ви отримаєте повідомлення.</p><p>Ви можете передивлятись ваше замовлення та слідкувати за прогресом його обробки за наступним посиланням:</p><p>URL заявки: <a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a></p><p>Якщо Вас було деавторизовано, Ви можете знов авторизуватись під користувачем {$recipientUsername}.</p><p>Якщо маєте запитання, будь ласка зв'яжіться зі мною через Ваш <a href=\"{$authorSubmissionUrl}\">дашборд заявок</a>.</p><p>Дякую, що вирішили використовувати {$contextName} у якості домівки для Вашої роботи.</p>{$contextSignature}"
+
+msgid "emails.submissionAckCanPost.body"
+msgstr "<p>Шановний {$recipientName},</p><p>Дякую за розміщення у {$contextName}. Це автоматичне повідомлення для інформування про те, що Ваш препринт, {$submissionTitle}, отримано. Як довірений автор, модерація не потрібна, тому запрошуємо до <a href=\"{$authorSubmissionUrl}\">розміщення Вашого препринту</a> коли будете готові.</p><p>Якщо Вас деавторизувало, можете знову авторизуватись під користувачем {$recipientUsername}.</p><p>Дякуємо, що обрали {$contextName} у якості домівки для Вашої роботи.</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.body"
+msgstr "<p>Шановний{$recipientName},</p><p>Ви були вказані як співавтор препринту, завантаженого до {$contextName}. Завантажив його {$submitterName}, надавши наступні деталі:</p><p>{$submissionTitle}<br>{$authorsWithAffiliation}</p><p>Якщо вважаєте будь-які з даних не коректними, або не бажаєте бути згаданим у препринті, будь ласка зв'яжіться зі мною.</p><p>Дякую Вам за те, що вирішили використовувати сервер у якості домівки для Вашої праці.</p><p>Найкращі побажання,</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Підтвердження Розміщення"
+
+msgid "emails.userRegister.body"
+msgstr "{$recipientName}<br />\n<br />\nВи зареєстровані у якості користвача з {$contextName}. Ми включили Ваше ім'я користувача та пароль у цей лист, оскільки вони необхідні для виконання усіх дій на цьому сервері через веб-сайт. У будь-який момент можна запитати видалення з серверу, запитавши це у мене.<br />\n<br />\nКористувач: {$recipientUsername}<br />\nПароль: {$password}<br />\n<br />\nДякую,<br />\n{$signature}"
+
+msgid "emails.userRegister.subject"
+msgstr "Серверна Реєстрація"
+
+msgid "emails.userValidateContext.body"
+msgstr "Вітаємо, {$recipientName}<br />\n<br />\nВи створили обліковий запис на сайті видання {$contextName}, але перш ніж Ви зможете користуватися ним, необхідно підтвердити вказану під час реєстрації email адресу. Щоб зробити це, перейдіть за вказаним нижче посиланням:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nЗ Повагою,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Підтвердіть свій обліковий запис"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nВи створили обліковий запис на вебсайті \"{$siteTitle}\", але перш ніж почати його використовувати, Вам потрібно підтвердити свій обліковий запис електронної пошти. Для цього просто перейдіть за покликанням нижче:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nДякую,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Підтвердіть свій обліковий запис"
+
+msgid "grid.action.addGalley"
+msgstr "Додати гранку"
+
+msgid "grid.action.approveProof"
+msgstr "Схвалити цю правку для включення в гранку."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Ця правка була схвалена для включення в гранку."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Схвалити цю гранку до публікації.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Скасувати схвалення цієї гранки.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Підтвердження гранок"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Підтверджено"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Очікує підтвердження"
+
+msgid "grid.genres.title"
+msgstr "Компоненти Препринту"
+
+msgid "grid.genres.title.short"
+msgstr "Компоненти"
+
+msgid "help.goToEditPage"
+msgstr "Редагувати {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Повернутися до результатів пошуку"
+
+msgid "index.latestPreprints"
+msgstr "Останні Препринти"
+
+msgid "installer.additionalLocalesInstructions"
+msgstr "Оберіть будь-яку додаткову мову системи. Ці мови будуть доступними для використання серверів, які розміщуватимуться на сайті. Додаткові мови можна також інсталювати у будь-який час через адміністративний інтерфейс."
+
+msgid "log.editor.archived"
+msgstr "Подання {$submissionId} було переміщене до архіву."
+
+msgid "log.editor.decision"
+msgstr "Рішення модератора ({$decision})по препринту {$submissionId} було записане {$editorName}."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} був призначений редактором подання {$submissionId}."
+
+msgid "log.editor.recommendation"
+msgstr "Модератор рекомендував ({$decision}) для препринту {$submissionId} і це записано {$editorName}."
+
+msgid "log.editor.restored"
+msgstr "Подання {$submissionId} було відновлено в редакційній черзі."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} призначив фахівця {$proofreaderName} коректором подання {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} надіслав подання {$submissionId} для включення до графіку публікації."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} прийняв {$round} раунд рецензування подання {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} не прийняв {$round} раунд рецензування подання {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "Дата кінцевого терміну {$round} раунду рецензування подання {$submissionId} фахівцем {$reviewerName} була призначена на {$reviewDueDate}."
+
+msgid "mailable.decision.accept.notifyAuthor.description"
+msgstr "Цей електронний лист сповіщає автора про те, що його препринт прийнято для публікації."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.description"
+msgstr "Цей електронний лист сповіщає автора про те, що його препринт відхилено та не буде опубліковано."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Подання відхилено"
+
+msgid "mailable.editorAssigned.description"
+msgstr "Цей електронний лист надсилається модератору, коли він автоматично призначається для подання."
+
+msgid "mailable.editorAssigned.name"
+msgstr "Призначений модератор (авто)"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Фінальні гранки зроблено"
+
+msgid "mailable.postedAck.description"
+msgstr "Цей електронний лист автоматично надсилається автору, коли препринт публікується на сервері онлайн."
+
+msgid "mailable.postedAck.name"
+msgstr "Опублікована подяка"
+
+msgid "mailable.postedNewVersionAck.description"
+msgstr "Цей електронний лист надсилається автору, коли публікується нова версія його препринту."
+
+msgid "mailable.postedNewVersionAck.name"
+msgstr "Нова версія опублікована"
+
+msgid "mailable.publicationVersionNotify.description"
+msgstr "Цей електронний лист автоматично сповіщає призначених модераторів про створення нової версії препринта."
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Створено нову версію"
+
+msgid "mailable.statisticsReportNotify.description"
+msgstr "Цей електронний лист щомісяця автоматично надсилається модераторам і менеджерам серверів, щоб надати їм огляд стану системи."
+
+msgid "mailable.submissionAck.description"
+msgstr "Цей електронний лист автоматично надсилається автору, коли він надсилає заявку, і модератор має її схвалити."
+
+msgid "mailable.submissionAck.name"
+msgstr "Підтвердження подання (очікує на модерацію)"
+
+msgid "mailable.submissionAckCanPost.description"
+msgstr "Цей електронний лист автоматично надсилається автору, коли він надсилає заявку, модерація не потрібна. Автор може негайно розмістити свій препринт."
+
+msgid "mailable.submissionAckCanPost.name"
+msgstr "Підтвердження подання (модерація не потрібна)"
+
+msgid "mailable.validateEmailContext.description"
+msgstr "Цей електронний лист автоматично надсилається новому користувачеві, коли він реєструється на сервері, якщо налаштування вимагають перевірки електронної адреси."
+
+msgid "mailable.validateEmailContext.name"
+msgstr "Підтвердити електронну адресу (реєстрація сервера)"
+
+msgid "manager.dois.filters.workflow"
+msgstr "Робочий процес"
+
+msgid "manager.distribution.publishingMode"
+msgstr "Режим публікації"
+
+msgid "manager.distribution.publishingMode.none"
+msgstr "OPS не використовуватиметься для публікації вмісту сервера в Інтернеті."
+
+msgid "manager.distribution.publishingMode.openAccess"
+msgstr "Сервер надасть відкритий доступ до свого вмісту."
+
+msgid "manager.institutions.noContext"
+msgstr "Не вдалося знайти пошту цієї установи."
+
+msgid "manager.language.confirmDefaultSettingsOverwrite"
+msgstr "Це замінить будь-які налаштування сервера для цієї мови"
+
+msgid "manager.language.forms"
+msgstr "Форми"
+
+msgid "manager.language.submissions"
+msgstr "Подання"
+
+msgid "manager.language.ui"
+msgstr "Інтерфейс"
+
+msgid "manager.manageEmails.description"
+msgstr "Редагувати повідомлення, надіслані в електронних листах із цього сервера препринтів."
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Це покликання відображатиметься, лише якщо ви заповнили розділ \"Контактна інформація\" в \"Налаштування\" > \"Контактна інформація\"."
+
+msgid "manager.payment.options.enablePayments"
+msgstr ""
+"Для цього сервера будуть активовані платежі. Зауважте, що користувачі "
+"повинні будуть увійти в систему, щоб здійснювати платежі."
+
+msgid "manager.people.allUsers"
+msgstr "Всі користувачі, які мають ролі"
+
+msgid "manager.people.confirmDisable"
+msgstr "Деактивувати цього користувача? Після цього користувач не зможе зайти в систему.\n\nЗа бажанням Ви можете повідомити користувачу причину деактивації його облікового запису."
+
+msgid "manager.people.confirmRemove"
+msgstr "Видалити цього користувача з цього сервера? Ця дія скасує реєстрацію користувача з усіх ролей на цьому сервері."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Надати нову роль існуючому користувачу"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Виберіть користувача, якого потрібно включити до облікового запису іншого користувача (наприклад, якщо одна особа має два облікові записи). Перший обраний обліковий запис буде видалений, а його подання, редакційні призначення тощо будуть асоційовані з другим вибраним обліковим записом."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Виберіть користувача, якому слід передати права попереднього користувача (авторство, редакційні призначення тощо)."
+
+msgid "manager.people.noAdministrativeRights"
+msgstr "Вибачте, Ви не маєте адміністративних прав з цим користувачем. Це може бути бо:\t\t<ul>\t\t\t<li>Користувач - адміністратор сайту</li>\t\t\t<li>Користувач активний на серверах, які Вими Ви не керуєте</li>\t\t</ul>\tЦе завдання повинно виконуватись адміністратором."
+
+msgid "manager.publication.library"
+msgstr "Серверна бібліотека препринтів"
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Не вимагати тез"
+
+msgid "manager.sections.alertDelete"
+msgstr "Перш ніж цей розділ можна буде видалити, ви повинні перемістити препринти, опубліковані в ньому, в інший розділ."
+
+msgid "manager.sections.confirmDelete"
+msgstr "Ви впевнені, що хочете остаточно видалити цей розділ?"
+
+msgid "manager.sections.create"
+msgstr "Створити розділ"
+
+msgid "manager.sections.editorRestriction"
+msgstr "Заяви можуть надсилати лише менеджери та модератори."
+
+msgid "manager.sections.policy"
+msgstr "Розділ політик"
+
+msgid "manager.sections.wordCount"
+msgstr "Кількість слів"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "Обмеження кількості слів для цього розділу (0 без обмежень)"
+
+msgid "manager.setup"
+msgstr "Налаштування Серверу"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Зміст"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Додати підрозділ \"Про журнал\""
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Додати пункт вимог"
+
+msgid "manager.setup.addItem"
+msgstr "Додати елемент"
+
+msgid "manager.setup.addNavItem"
+msgstr "Додати елемент"
+
+msgid "manager.setup.addSponsor"
+msgstr "Додати організацію-спонсора"
+
+msgid "manager.setup.announcements"
+msgstr "Анонси"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Вступ"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Додайте будь-яку інформацію, що відображатиметься для читачів, на сторінці \"Анонси\"."
+
+msgid "manager.setup.contextAbout"
+msgstr "Про сервер"
+
+msgid "manager.setup.contextAbout.description"
+msgstr "Додайте будь-яку інформацію про ваш сервер, яка може зацікавити читачів або авторів. Це може включати вашу політику відкритого доступу, фокус і сферу дії сервера, політику модерації та перевірки, повідомлення про авторські права, розкриття інформації про спонсорство, історію сервера та заяву про конфіденційність."
+
+msgid "manager.setup.contextInitials"
+msgstr "Ініціали сервера"
+
+msgid "manager.setup.contextSummary"
+msgstr "Короткий опис сервера"
+
+msgid "manager.setup.contextSummary.description"
+msgstr "Запропонуйте короткий опис вашого сервера, щоб зрозуміти його зміст і призначення."
+
+msgid "manager.setup.contextThumbnail"
+msgstr "Мініатюра сервера"
+
+msgid "manager.setup.contextThumbnail.description"
+msgstr ""
+"Невеликий логотип або зображення сервера, яке можна використовувати в "
+"списках серверів."
+
+msgid "manager.setup.contextTitle"
+msgstr "Назва сервера"
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Крок 5. Налаштування вигляду"
+
+msgid "manager.setup.details"
+msgstr "Подробиці"
+
+msgid "manager.setup.disableSubmissions.description"
+msgstr "Заборонити користувачам надсилати нові препринти на сервер. Надсилання можна вимкнути для окремих розділів сервера на сторінці налаштувань <a href=\"{$url}\">розділів сервера</a>."
+
+msgid "manager.setup.disableSubmissions.notAccepting"
+msgstr "Цей сервер наразі не приймає подання. Відвідайте налаштування робочого процесу, щоб дозволити надсилання."
+
+msgid "manager.setup.disableUserRegistration"
+msgstr "Менеджер сервера зареєструє всі облікові записи користувачів."
+
+msgid "manager.setup.discipline"
+msgstr "Академічні дисципліни та напрямки"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(наприклад, Історія; Освіта; Соціологія; Психологія; Культурологія; Правознавство)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Рішення редактора"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Адреса повернення"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "На цю адресу будуть надсилатися повідомлення про всі недоставлені листи."
+
+msgid "manager.setup.emailBounceAddress.disabled"
+msgstr "Щоб надсилати повідомлення електронної пошти, які неможливо доставити, на адресу відхилення, адміністратор сайту має ввімкнути параметр <code>allow_envelope_sender</code> у файлі конфігурації сайту. Може знадобитися налаштування сервера, як зазначено в документації OPS."
+
+msgid "manager.setup.emailSignature"
+msgstr "Підпис"
+
+msgid "manager.setup.emailSignature.description"
+msgstr "Електронні листи, надіслані автоматично від імені сервера препринтів, матимуть такий підпис."
+
+msgid "manager.setup.emails"
+msgstr "Налаштування листування"
+
+msgid "manager.setup.enableAnnouncements.description"
+msgstr "Оголошення можуть публікуватися, щоб інформувати читачів про новини та події сервера. Опубліковані оголошення відображатимуться на сторінці Оголошення."
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Увімкнути оголошення"
+
+msgid "manager.setup.enableDois.description"
+msgstr "Дозволити призначати цифрові ідентифікатори об’єктів (DOI) творам, опублікованим на цьому сервері."
+
+msgid "manager.setup.enableUserRegistration"
+msgstr "Відвідувачі можуть зареєструвати обліковий запис користувача на сервері."
+
+msgid "manager.setup.focusAndScope"
+msgstr "Галузь та проблематика"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Для авторів щодо індексації їхнього твору"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Необхідно вказати email основної контактної особи."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Необхідно вказати основну контактну особу."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Необхідно вказати кількість рецензентів подання."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Необхідно вказати email контактної особи з технічних питань."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Необхідно вказати контактну особу з технічних питань."
+
+msgid "manager.setup.generalInformation"
+msgstr "Загальна інформація"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Крок 1. Ознайомлення з деталями"
+
+msgid "manager.setup.guidelines"
+msgstr "Керівництва"
+
+msgid "manager.setup.identity"
+msgstr "Сутність на сервері препринтів"
+
+msgid "manager.setup.information"
+msgstr "Інформація"
+
+msgid "manager.setup.information.description"
+msgstr "Короткі описи сервера для бібліотекарів і майбутніх авторів і читачів. Вони стають доступними на бічній панелі сайту після додавання інформаційного блоку."
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Для авторів"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Для бібліотекарів"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Для читачів"
+
+msgid "manager.setup.institution"
+msgstr "Організація"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Елементів на сторінці"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Обмежте кількість елементів (наприклад, відправлень, користувачів або завдань на редагування), які потрібно показати в списку, перш ніж показувати наступні елементи на іншій сторінці."
+
+msgid "manager.setup.journalAbbreviation"
+msgstr "Скорочення сервера"
+
+msgid "manager.setup.labelName"
+msgstr "Назва елементу"
+
+msgid "manager.setup.lists"
+msgstr "Списки"
+
+msgid "manager.setup.look"
+msgstr "Вигляд"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Менеджмент основних кроків редакційної роботи"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Налаштування менеджменту та публікації"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Файл зображення не вивантажено."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Таблицю стилів не вивантажено."
+
+msgid "manager.setup.note"
+msgstr "Примітка"
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.description"
+msgstr "Надішліть копію електронного листа з підтвердженням подання основному контакту цього сервера препринтів."
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.disabled.description"
+msgstr "Для цього сервера препринтів не визначено основного контакта. Основний контакт можна ввести в <a href=\"{$url}\">налаштуваннях сервера препринтів</a>"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Показувати на головній сторінці"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Скільки оголошень показувати на головній сторінці. Залиште цей параметр порожнім, щоб не відображати жодного."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Посилань на сторінки"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Обмежте кількість відображуваних посилань на наступні сторінки в списку."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN онлайнової версії"
+
+msgid "manager.setup.policies"
+msgstr "Політика"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN друкованої версії"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Інструкції з коректури"
+
+msgid "manager.setup.publisher"
+msgstr "Видавець"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Гіперпосилання у пристатейній бібліографії"
+
+msgid "manager.setup.resetPermissions"
+msgstr "Скинути дозволи препринтів"
+
+msgid "manager.setup.resetPermissions.confirm"
+msgstr "Ви впевнені, що бажаєте скинути дані дозволів для всіх препринтів? Цю дію не можна скасувати."
+
+msgid "manager.setup.resetPermissions.description"
+msgstr "Видалити заяву про авторські права та інформацію про ліцензію для кожного опублікованого препринту, повернувши їх до поточних налаштувань сервера за замовчуванням. Це назавжди видалить всю попередню інформацію про авторські права та ліцензії, додану до препринтів. У деяких випадках вам може бути заборонено юридично повторно ліцензувати роботу, опубліковану під іншою ліцензією. Будьте обережні, користуючись цим інструментом, і зверніться до юридичних експертів, якщо ви не впевнені, які права ви маєте на препринти, розміщені на вашому сервері."
+
+msgid "manager.setup.resetPermissions.success"
+msgstr "Дозволи препринту успішно скинуто."
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Користувачі мають бути зареєстровані для перегляду змісту у відкритому доступі."
+
+msgid "manager.setup.restrictSiteAccess"
+msgstr "Користувачі повинні бути зареєстровані та авторизуватися для перегляду сайту сервера."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Керівництво для рецензентів"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Хоча редактор завжди може особисто контактувати з рецензентами по email, можливі також два варіанта налаштування автоматичного розсилання нагадувань (зміст листів-нагадувань можна змінити у розділі \"Шаблони листів\")"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Обмеження доступу до файлів"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Рецензенти будуть мати доступ до рукописів лише після згоди рецензувати їх."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Доступ рецензента в один дотик"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Включіть безпечне посилання в запрошення рецензентам по електронній пошті."
+
+msgid "manager.setup.searchDescription.description"
+msgstr "Надайте короткий опис (50-300 символів) сервера, який пошукові системи можуть відобразити, коли сервер відображається в результатах пошуку."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Індексування пошуковими системами"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Допоможіть пошуковим системам, як-от Google, виявляти та відображати ваш вебсайт. Вам рекомендується надіслати свою <a href=\"{$sitemapUrl}\" target=\"_blank\">мапу вебсайту</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Розділи та редактори розділів"
+
+msgid "manager.setup.selectCountry"
+msgstr "Виберіть країну, де розташований цей сервер, або країну поштової адреси для сервера чи видавця."
+
+msgid "manager.setup.serverAbbreviation"
+msgstr "Скорочення сервера"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Завжди відображати посилання на повні тексти та повідомляти про обмежений доступ."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Доступ до вебсайту"
+
+msgid "manager.setup.siteAccess.viewContent"
+msgstr "Показувати вміст препринтів"
+
+msgid "manager.setup.sponsoringOrganization"
+msgstr "Організація-спонсор"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(наприклад, Фотосинтез; Чорні діри; Проблема чотирьох фарб; Теорема Баєса)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Ключові слова"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Наведіть приклади ключових слів або тематичних рубрик як вказівку для авторів"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Керівництво щодо подання"
+
+msgid "manager.setup.submissions.description"
+msgstr "Інформація для авторів, авторські права та індексування (в тому числі, реєстрація)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(наприклад, Історичний екскурс; Результати експерименту; Огляд літератури; Опитування/Інтерв'ю)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Тип дослідження (методологія/підходи)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Наведіть приклади термінів, які автори можуть застосовувати для характеристики типу дослідження, методології та використаних ними підходів"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Зображення заголовку"
+
+msgid "manager.setup.useStyleSheet"
+msgstr "Стилі Серверу"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Текст заголовку"
+
+msgid "manager.setup.userRegistration"
+msgstr "Реєстрація користувачів"
+
+msgid "manager.setup.workflow.forTheEditorsHelp.description"
+msgstr "Наведене нижче відображається авторам під час кроку «Для читачів», коли їх просять надати такі метадані, як ключові слова, інформацію про ліцензування та інші деталі, щоб допомогти у відкритті та модерації."
+
+msgid "navigation.infoForAuthors"
+msgstr "Для авторів"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Інформація для авторів"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Для бібліотекарів"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Інформація для бібліотекарів"
+
+msgid "navigation.skip.about"
+msgstr "Пропустити Про сервер"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Очікує підтвердження."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Призначити користувача для створення гранок за допомогою посилання \"Додати\""
+" в списку \"Учасники\"."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Очікування версток."
+
+msgid "notification.type.editing"
+msgstr "Події редакційного процесу"
+
+msgid "notification.type.editorAssignmentTask"
+msgstr "Новий препринт завантажено і йому потребується призначити модератора."
+
+msgid "notification.type.public"
+msgstr "Публічні оголошення"
+
+msgid "notification.type.reviewing"
+msgstr "Події процесу рецензування"
+
+msgid "notification.type.site"
+msgstr "Події вебсайту"
+
+msgid "notification.type.submissionSubmitted"
+msgstr "Новий препринт, \"{$title}\", надано."
+
+msgid "notification.type.submissions"
+msgstr "Події з рукописами"
+
+msgid "notification.type.userComment"
+msgstr "Читач залишив коментар на статтю \"{$title}\""
+
+msgid "preprint.entry"
+msgstr "Запис до друку"
+
+msgid "publication.copyrightYearBasis.issueDescription"
+msgstr "Рік авторських прав буде встановлено автоматично, коли це буде опубліковано."
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr "Рік авторських прав буде встановлено автоматично на основі опублікованої дати."
+
+msgid "publication.datePublished"
+msgstr "Дата розміщення"
+
+msgid "publication.editDisabled"
+msgstr "Ця версія була опублікована і не може бути відредагована."
+
+msgid "publication.editorEditWarning"
+msgstr "Попередження: цю версію опубліковано. Її редагування може вплинути на опублікований вміст."
+
+msgid "publication.event.published"
+msgstr "Подання було опубліковано."
+
+msgid "publication.event.scheduled"
+msgstr "Подання було заплановано до публікації."
+
+msgid "publication.event.unpublished"
+msgstr "Подання не було опубліковано."
+
+msgid "publication.event.versionPublished"
+msgstr "Опубліковано нову версію."
+
+msgid "publication.event.versionScheduled"
+msgstr "Було заплановано опублікувати нову версію."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Ця версія не була опублікована і більше не є загальнодоступною."
+
+msgid "publication.galley.downloads"
+msgstr "Завантаження: {$downloads}"
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Неактивний)"
+
+msgid "publication.invalidSubmission"
+msgstr "Подання для цього препринту не знайдено."
+
+msgid "publication.publish"
+msgstr "Опублікувати"
+
+msgid "publication.publish.confirmation"
+msgstr "Всі вимоги виконано. Ви впевнені, що хочете це опублікувати?"
+
+msgid "publication.publish.requirements"
+msgstr "Перш ніж це можна буде опублікувати, необхідно виконати наступні вимоги."
+
+msgid "publication.publishedIn"
+msgstr "Опубліковано в <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.relation.description"
+msgstr "Будь ласка, вкажіть, чи був цей препринт опублікований або поданий для публікації в іншому місці."
+
+msgid "publication.relation.label"
+msgstr "Статус відношення"
+
+msgid "publication.relation.none"
+msgstr "Цей препринт ніде не публікувався."
+
+msgid "publication.relation.published"
+msgstr "Цей препринт був опублікований в іншому місці."
+
+msgid "publication.relation.vorDoi"
+msgstr "DOI опублікованого препринту"
+
+msgid "publication.required.declined"
+msgstr "Відхилений матеріал не може бути опублікований."
+
+msgid "publication.scheduledIn"
+msgstr "Заплановано до публікації в <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.status.published"
+msgstr "Опубліковано"
+
+msgid "publication.status.unscheduled"
+msgstr "Неопубліковано"
+
+msgid "publication.unpublish"
+msgstr "Прибрати з опублікованого"
+
+msgid "publication.unpublish.confirm"
+msgstr "Ви впевнені, що не хочете, щоб це було опубліковано?"
+
+msgid "publication.unschedule.confirm"
+msgstr "Ви впевнені, що не хочете, щоб це було заплановано для публікації?"
+
+msgid "publication.version.details"
+msgstr "Деталі версії {$version}"
+
+msgid "reviewer.article.recommendation"
+msgstr "Рекомендація"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Кроки рецензування"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Виберіть рекомендацію та надішліть рецензію, щоб завершити процес. Перш ніж вибрати рекомендацію, потрібно ввести рецензію або вивантажити файл."
+
+msgid "search.authorDetails"
+msgstr "Детальна інформація про автора"
+
+msgid "search.cli.rebuildIndex.indexing"
+msgstr "Індексування серверу \"{$serverName}\""
+
+msgid "search.results.orderBy"
+msgstr "Сортувати результати за"
+
+msgid "search.results.orderBy.author"
+msgstr "автором"
+
+msgid "search.results.orderBy.date"
+msgstr "Дата публікації"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "популярністю (за весь час)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "популярністю (за останній місяць)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "релевантністю"
+
+msgid "search.results.orderDir.asc"
+msgstr "за зростанням"
+
+msgid "search.results.orderDir.desc"
+msgstr "за спаданням"
+
+msgid "search.searchFor"
+msgstr "Пошук Препринтів за"
+
+msgid "section.abbreviation"
+msgstr "Абревіатура"
+
+msgid "section.any"
+msgstr "Будь-який розділ"
+
+msgid "section.description"
+msgstr "Опис Секції архіву"
+
+msgid "section.pathDescription"
+msgstr "Секція URL шляху. Використовуйте символи (-) замість пробілів."
+
+msgid "section.emptySection"
+msgstr "Поки що нічого не було розміщено в цій секції."
+
+msgid "section.section"
+msgstr "Розділ"
+
+msgid "section.title"
+msgstr "Назва секції"
+
+msgid "site.noJournals"
+msgstr "Нема доступних серверів."
+
+msgid "site.upgradeAvailable.admin"
+msgstr "Доступна нова версія OPS! Ви зараз використовуєте OPS {$currentVersion}. Найновіша версія OPS - це {$latestVersion}. Будь ласка, відвідайте <a href=\"https://pkp.sfu.ca/ops/ops_download/\" target=\"_new\">цю сторінку</a> для завантаження останньої версії та для отримання інструкцій з оновлення."
+
+msgid "site.upgradeAvailable.manager"
+msgstr "Доступна нова версія OPS! Ви зараз використовуєте OPS {$currentVersion}. Найновіша версія OPS - це {$latestVersion}. Будь ласка, зв'яжыться з Вашим адмыныстратором сайту ({$siteAdminName} через пошту <a href=\"mailto:{$siteAdminEmail}\">{$siteAdminEmail}</a>) для того, щоб повідомити про нову версію. Більше інформації можна знайти <a href=\"https://pkp.sfu.ca/ops/ops_download/\" target=\"_new\">тут</a>."
+
+msgid "stats.context.downloadReport.description"
+msgstr "Завантажте електронну таблицю CSV/Excel зі статистикою використання для цього сервера, яка відповідає наступним параметрам."
+
+msgid "stats.context.downloadReport.downloadContext"
+msgstr "Завантажити сервер"
+
+msgid "stats.context.downloadReport.downloadContext.description"
+msgstr "Кількість переглядів індексної сторінки сервера."
+
+msgid "stats.context.tooltip.label"
+msgstr "Про статистику сервера"
+
+msgid "stats.context.tooltip.text"
+msgstr "Кількість відвідувачів, які переглядають індексну сторінку сервера."
+
+msgid "stats.contextStats"
+msgstr "Статистика сервера"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Опублікованих подань"
+
+msgid "stats.publicationStats"
+msgstr "Статистика препринта"
+
+msgid "stats.publications.abstracts"
+msgstr "Анотації"
+
+msgid "stats.publications.countOfTotal"
+msgstr "{$count} для {$total} препринтів"
+
+msgid "stats.publications.details"
+msgstr "Деталі препринта"
+
+msgid "stats.publications.downloadReport.description"
+msgstr "Завантажити електронну таблицю CSV/Excel зі статистикою використання препринтів, які відповідають наведеним нижче параметрам."
+
+msgid "stats.publications.downloadReport.downloadSubmissions"
+msgstr "Завантажити препринти"
+
+msgid "stats.publications.downloadReport.downloadSubmissions.description"
+msgstr "Кількість переглядів рефератів і завантажень файлів для кожного препринта."
+
+msgid "stats.publications.none"
+msgstr "Заданим параметрам статистики використання не відповідає жоден з препринтів."
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Загальна кількість переглядів статті за датою"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Загальна кількість переглядів файлів за датою"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Для автора та редактора"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Лише для редактора"
+
+msgid "submission.complete"
+msgstr "Підтверджено"
+
+msgid "submission.copyediting"
+msgstr "В процесі літературного редагування"
+
+msgid "submission.copyright.description"
+msgstr "Будь ласка, прочитайте та зрозумійте умови авторського права для подання на цей сервер препринтів."
+
+msgid "submission.copyrightHolder.description"
+msgstr "Авторські права буде автоматично призначено {$copyright}, коли це буде опубліковано."
+
+msgid "submission.copyrightOther.description"
+msgstr "Призначити авторські права на опубліковані матеріали наступній стороні."
+
+msgid "submission.dashboard.view.published"
+msgstr "Опубліковано"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "Заплановано до публікації"
+
+msgid "submission.dates"
+msgstr "Завантажено {$submitted} - Опубліковано {$published}"
+
+msgid "submission.forTheEditors"
+msgstr "Для читачів"
+
+msgid "submission.incomplete"
+msgstr "Очікується підтвердження"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "URL контенту, що розміщується на зовнішньому ресурсі"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Ця гранка буде доступна на окремому вебсайті."
+
+msgid "submission.license.description"
+msgstr "Ліцензію буде автоматично встановлено на <a href='{$licenseUrl}' target='_blank'>{$licenseName}</a>, коли це буде опубліковано."
+
+msgid "submission.licenseUrl.missing"
+msgstr "Ліцензія не вибрана."
+
+msgid "submission.metadataDescription"
+msgstr "Ці специфікації базуються на наборі метаданих Dublin Core, міжнародному стандарті, який використовується для опису вмісту."
+
+msgid "submission.numberOfVersions"
+msgstr "Версії: {$numberOfVersions}"
+
+msgid "submission.pageProofs"
+msgstr "Коректура"
+
+msgid "submission.publication"
+msgstr "Препринт"
+
+msgid "submission.publications"
+msgstr "Препринти"
+
+msgid "submission.queries.production"
+msgstr "Обговорення подання"
+
+msgid "submission.round"
+msgstr "Раунд&amp;nbsp;{$round}"
+
+msgid "submission.search"
+msgstr "Пошук Препринту"
+
+msgid "submission.sectionNotFound"
+msgstr "Розділ для цього подання знайти не вдалося."
+
+msgid "submission.sectionOptions"
+msgstr "Секція Опцій"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "До цього розділу дозволено подавати матеріали лише співробітникам редакції."
+
+msgid "submission.stage.published"
+msgstr "Опубліковано"
+
+msgid "submission.status.published"
+msgstr "Опубліковано"
+
+msgid "submission.status.scheduled"
+msgstr "Запланований"
+
+msgid "submission.submit.complete.canPost"
+msgstr ""
+"Дякуємо за надісланий препринт. Тепер ви можете <a href=\"{$workflowUrl}\""
+">публікувати свій препринт</a> для всіх."
+
+msgid "submission.submit.contributorRole"
+msgstr "Роль відправника"
+
+msgid "submission.submit.coverNote"
+msgstr "Коментарі Модератору"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Розпочати подання нового рукопису до"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Новий рукопис"
+
+msgid "submission.submit.noContext"
+msgstr "Не вдалося знайти сервер цього подання."
+
+msgid "submission.submit.privacyStatement"
+msgstr "Заява про конфіденційність"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Вимоги до подання"
+
+msgid "submission.submit.userGroup"
+msgstr "Подати, використовуючи мою роль..."
+
+msgid "submission.title"
+msgstr "Назва препринту"
+
+msgid "submission.upload.fileContents"
+msgstr "Компонент препринту"
+
+msgid "submission.upload.selectComponent"
+msgstr "Обрати компонент препринту"
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Додайте будь-яку інформацію, яку, на вашу думку, мають знати наші модератори, перш ніж публікувати препринт."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "Ви впевнені, що хочете подати <strong>{$title}</strong> до <strong>{$context}</strong>? Після того, як ви подасте, модератор перегляне препринт, перш ніж опублікувати його в мережі."
+
+msgid "submission.wizard.confirmSubmit.canPublish"
+msgstr ""
+"Ви впевнені, що хочете подати <strong>{$title}</strong> до "
+"<strong>{$context}</strong>? Після того, як ви подасте, ви зможете "
+"переглянути своє подання та опублікувати його в Інтернеті."
+
+msgid "submission.wizard.sectionClosed.message"
+msgstr "{$contextName} не приймає подання до розділу {$section}. Якщо вам потрібна допомога у відновленні надісланої інформації, зв’яжіться з <a href=\"mailto:{$email}\">{$name}</a>."
+
+msgid "submissions.published"
+msgstr "Опубліковано"
+
+msgid "submissions.queuedReview"
+msgstr "рецензується"
+
+msgid "user.authorization.noContext"
+msgstr "Нема серверу в контексті!"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Запитувана гранка не може бути знайдена."
+
+msgid "user.noRoles.selectUsersWithoutRoles"
+msgstr "Додати користувачів без ролей на цьому сервері."
+
+msgid "user.profile.form.hideOtherContexts"
+msgstr "Сховати інши сервери"
+
+msgid "user.profile.form.showOtherContexts"
+msgstr "Реєструватись на інших серверах"
+
+msgid "user.profile.profileImage"
+msgstr "Зображення профілю"
+
+msgid "user.register.contextsPrompt"
+msgstr "Які сервери на цьому сайті Ви хочете зареєструвати?"
+
+msgid "user.register.form.missingContextConsent"
+msgstr "Ви маєте погодитись з Угодою про конфіденційність для будь-якого сервера, на якому реєструєтесь."
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Ви повинні погодитися з політикою конфіденційності цього вебсайту."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Введений Вами пароль занадто короткий."
+
+msgid "user.register.form.privacyConsentThisContext"
+msgstr "Так, Я згоден (згодна) зі збиранням та зберіганням моїх даних згідно з <a href=\"{$privacyUrl}\" target=\"_blank\">Угодою про конфіденційність</a> цього сервера."
+
+msgid "user.register.noContextReviewerInterests"
+msgstr "Якщо Ви забажали стати Оглядачем, будь ласка введіть Ваші компетенції."
+
+msgid "user.register.otherContextRoles"
+msgstr "Запитати наступні ролі."
+
+msgid "user.register.privacyStatement"
+msgstr "Положення про конфіденційність"
+
+msgid "user.register.registrationDisabled"
+msgstr "Сервер зараз не приймає реєстрації користувачів."
+
+msgid "user.register.reviewerInterests"
+msgstr "Вкажіть коло наукових інтересів (галузі та методологічні підходи):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Так, запитати роль {$userGroup}."
+
+msgid "user.role.manager"
+msgstr "Менеджер"
+
+msgid "user.role.subEditor"
+msgstr "Модератор"
+
+msgid "user.role.subEditors"
+msgstr "Модератори"
+
+msgid "section.default.title"
+msgstr "Препринти"
+
+msgid "section.default.abbrev"
+msgstr "ПРЕ"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Початкове надсилання подання завершено."
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>Шановний(на) {$recipientName}!</p><p>Це подання надіслано, але редактора не призначено:</p><p><a href=\"{$submissionUrl}\">\"{$submissionTitle}\".</a><br />{$authors}</p><p><b>Анотація</b></p>{$submissionAbstract}<p>Будь ласка, призначте редактора, який відповідатиме за подання, клацнувши заголовок вище та призначивши редактора в розділі «Учасники».</p><hr><p>Це автоматичний електронний лист від <a href=\"{$contextUrl}\">\"{$contextName}\"</a>. </p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "Для цього нового подання потрібно призначити редактора: \"{$submissionTitle}\""
+
+msgid "mailable.authorPublicationPublished.name"
+msgstr "Опублікований препринт"
+
+msgid "mailable.authorPublicationPublished.subject"
+msgstr "Опублікований препринт"
+
+msgid "section.sections"
+msgstr "Розділи журналу"
+
+msgid "api.dois.400.noRegistrationAgencyConfigured"
+msgstr "Для цього сервера не було налаштовано агентство реєстрації DOI."
+
+msgid "site.journalView"
+msgstr "Показати Сервер"
+
+msgid "about.aboutOJSJournal"
+msgstr ""
+"Цей сервер використовує Open Preprint версії {$ojsVersion}, яка є сервером з "
+"відкритим вихідним кодом, розробленою, підтримуваною та розповсюджуваною як "
+"Public Knowledge Project під ліцензією GNU General Public License. "
+"Відвідайте сайт <a href=\"https://pkp.sfu.ca\"> щоб дізнатись більше про це "
+"програмне забезпечення</a>. Звертайтесь до контакту <a href=\"{$contactUrl}\""
+">contact the server</a> безпосередньо з запитаннями про сервер та "
+"завантаження препринтів."
+
+msgid "about.aboutOJSSite"
+msgstr ""
+"Цей сайт використовує Open Preprint версії {$ojsVersion}, яка є сервером "
+"менеджменту препринтів з відкритим вихідним кодом, розробленою, "
+"підтримуваною та розповсюджуваною як Public Knowledge Project під ліцензією "
+"GNU General Public License. Відвідайте сайт <a href=\"https://pkp.sfu.ca\"> "
+"щоб дізнатись більше про це програмне забезпечення</a>. Звертайтесь до "
+"контакту безпосередньо з запитаннями про сервер та для завантаження "
+"препринтів."

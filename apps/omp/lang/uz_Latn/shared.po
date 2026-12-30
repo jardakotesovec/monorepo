@@ -1,0 +1,89 @@
+msgid ""
+msgstr ""
+"Language: uz_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "Aloqa"
+
+msgid "article.abstract"
+msgstr "Abstrak"
+
+msgid "article.authors"
+msgstr "Mualliflar"
+
+msgid "article.details"
+msgstr "Tafsilotlar"
+
+msgid "article.metadata"
+msgstr "Metadata"
+
+msgid "article.subject"
+msgstr "Kalit so‘zlar"
+
+msgid "common.payment"
+msgstr "To'lov"
+
+msgid "editor.article.coverImage"
+msgstr "Muqova rasmi"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Shakllar"
+
+msgid "manager.language.submissions"
+msgstr "Materiallarni yuborish"
+
+msgid "manager.language.ui"
+msgstr "Foydalanuvchi interfeysi"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Foydalanuvchilar ochiq kirish tarkibini ko'rish uchun ro'yxatdan o'tishlari "
+"va tizimga kirishlari kerak."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (faol emas)"
+
+msgid "publication.publicationDate"
+msgstr "Nashr qilingan sana"
+
+msgid "reviewer.article.recommendation"
+msgstr "Tavsiya"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Ko'rib chiqish bosqichlari"
+
+msgid "search.authorDetails"
+msgstr "Muallif tafsilotlari"
+
+msgid "search.results.orderBy"
+msgstr "Buyurtma natijalari bo'yicha"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Muallif va muharrir uchun"
+
+msgid "submission.copyediting"
+msgstr "Nusxa tahrirlash"
+
+msgid "submission.logType.review"
+msgstr "Ko'rib chiqish"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Taqdim etish ro'yxati"
+
+msgid "submissions.published"
+msgstr "Nashr qilingan"
+
+msgid "user.profile.profileImage"
+msgstr "Profil tasviri"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Siz ushbu saytning maxfiylik bayonotiga rozilik bildirishingiz kerak."
+
+msgid "editor.issues.pages"
+msgstr "Sahifalar"

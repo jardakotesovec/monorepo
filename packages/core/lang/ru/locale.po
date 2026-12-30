@@ -1,0 +1,94 @@
+# Pavel Pisklakov <ppv1979@mail.ru>, 2021, 2022, 2023.
+# Alex Harlamenkov <alex@harlamenkov.ru>, 2025.
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:31+00:00\n"
+"PO-Revision-Date: 2026-01-26 14:16+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Russian <http://translate.pkp.sfu.ca/projects/ojs/locale/ru/>"
+"\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Модуль «Ввод оплаты вручную»"
+
+msgid "payment.manual.instructions"
+msgstr "Инструкции по вводу оплаты вручную"
+
+#~ msgid "category.category"
+#~ msgstr "Категории"
+
+msgid "reader.purchasePrice"
+msgstr "({$price} {$currency})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Менеджер по подписке"
+
+msgid "payment.paid"
+msgstr "Оплачено"
+
+msgid "payment.unpaid"
+msgstr "Не оплачено"
+
+msgid "payment.waived"
+msgstr "Отменено"
+
+msgid "payment.waive"
+msgstr "Отменить платеж"
+
+msgid "payment.type.publication"
+msgstr "Взнос за публикацию"
+
+msgid "payment.requestPublicationFee"
+msgstr "Запросить взнос за публикацию ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Пожалуйста, заполните обязательные поля."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Создано новое обьявление."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Руководство по заполнению Декларации о конфликте интересов"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Событие отправки"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Принять материал"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Требуется доработка"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Отправить на рецензию повторно"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Отправить в другое место"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Отклонить статью"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Смотри комментарии"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Рекомендация на {$round}-м раунде рецензирования материала {$submissionId} "
+"была задана редактором ({$editorName}) по поручению рецензента "
+"({$reviewerName})."
+
+msgid "payment.payNow"
+msgstr "Оплатить сейчас"
+
+msgid "payment.paymentReceived"
+msgstr "Платеж получен"

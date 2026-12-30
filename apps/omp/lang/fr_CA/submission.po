@@ -1,0 +1,405 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-09-30T06:23:44-07:00\n"
+"PO-Revision-Date: 2019-09-30T06:23:44-07:00\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.title"
+msgstr "Titre du livre"
+
+msgid "submission.select"
+msgstr "Choisir une soumission"
+
+msgid "submission.synopsis"
+msgstr "Synopsis"
+
+msgid "submission.workflowType"
+msgstr "Type de livre"
+
+msgid "submission.workflowType.description"
+msgstr ""
+"Une monographie est un ouvrage écrit par un ou plusieurs auteurs. Un volume "
+"édité est un livre dont les chapitres ont été écrits par différents auteurs "
+"(les renseignements sur les chapitres sont ajoutés plus tard)."
+
+msgid "submission.workflowType.editedVolume"
+msgstr "Volume édité"
+
+msgid "submission.workflowType.authoredWork"
+msgstr "Monographie"
+
+msgid "submission.monograph"
+msgstr "Monographie"
+
+msgid "submission.published"
+msgstr "Prêt pour la production"
+
+msgid "submission.fairCopy"
+msgstr "Copie au net"
+
+msgid "submission.artwork.permissions"
+msgstr "Permissions"
+
+msgid "submission.chapter"
+msgstr "Chapitre"
+
+msgid "submission.chapters"
+msgstr "Chapitres"
+
+msgid "submission.chapter.addChapter"
+msgstr "Ajouter un chapitre"
+
+msgid "submission.chapter.editChapter"
+msgstr "Modifier un chapitre"
+
+msgid "submission.copyedit"
+msgstr "Réviser"
+
+msgid "submission.publicationFormats"
+msgstr "Formats de publication"
+
+msgid "submission.proofs"
+msgstr "Épreuves"
+
+msgid "submission.download"
+msgstr "Télécharger"
+
+msgid "submission.sharing"
+msgstr "Partager ceci"
+
+msgid "manuscript.submission"
+msgstr "Manuscrit soumis"
+
+msgid "submission.round"
+msgstr "Round&nbsp;{$round}"
+
+msgid "submissions.queuedReview"
+msgstr "En cours d'évaluation"
+
+msgid "manuscript.submissions"
+msgstr "Manuscrits soumis"
+
+msgid "submission.metadata"
+msgstr "Métadonnées"
+
+msgid "submission.supportingAgencies"
+msgstr "Agences de financement"
+
+msgid "grid.action.addChapter"
+msgstr "Créer un nouveau chapitre"
+
+msgid "grid.action.editChapter"
+msgstr "Modifier ce chapitre"
+
+msgid "grid.action.deleteChapter"
+msgstr "Supprimer ce chapitre"
+
+msgid "submission.submit"
+msgstr "Entreprendre une nouvelle soumission de livre"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Commencer une nouvelle soumission dans"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Commencer une nouvelle soumission"
+
+msgid "submission.submit.upload"
+msgstr "Télécharger"
+
+msgid "submission.submit.seriesPosition"
+msgstr "Position dans cette série (ex: livre 2 ou Volume 2)"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Énoncé de confidentialité"
+
+msgid "submission.submit.contributorRole"
+msgstr "Rôle du contributeur"
+
+msgid "submission.submit.submissionFile"
+msgstr "Fichier de soumission"
+
+msgid "submission.submit.prepare"
+msgstr "Préparer"
+
+msgid "submission.submit.catalog"
+msgstr "Catalogue"
+
+msgid "submission.submit.metadata"
+msgstr "Métadonnées"
+
+msgid "submission.submit.finishingUp"
+msgstr "Terminer"
+
+msgid "submission.submit.confirmation"
+msgstr "Confirmation"
+
+msgid "submission.submit.nextSteps"
+msgstr "Prochaines étapes"
+
+msgid "submission.submit.coverNote"
+msgstr "Note de couverture pour le rédacteur en chef"
+
+msgid "submission.submit.generalInformation"
+msgstr "Renseignements généraux"
+
+msgid "submission.submit.whatNext.description"
+msgstr ""
+"La presse a été informée de votre soumission et un accusé de réception vous "
+"a été envoyé par courriel. Lorsque le rédacteur en chef aura évalué votre "
+"soumission, il entrera en contact avec vous."
+
+msgid "submission.submit.checklistErrors"
+msgstr ""
+"Veuillez lire et cocher les éléments sur votre liste de vérification.  "
+"{$itemsRemaining} éléments n'ont pas été cochés."
+
+msgid "submission.submit.placement"
+msgstr "Place de la soumission"
+
+msgid "submission.submit.userGroup"
+msgstr "Soumettre selon mon rôle à titre de..."
+
+msgid "grid.chapters.title"
+msgstr "Chapitres"
+
+msgid "grid.copyediting.deleteCopyeditorResponse"
+msgstr "Supprimer le téléchargement du réviseur"
+
+msgid "submission.complete"
+msgstr "Approuvé-e"
+
+msgid "submission.incomplete"
+msgstr "En attente d'approbation"
+
+msgid "submission.editCatalogEntry"
+msgstr "Entrée"
+
+msgid "submission.catalogEntry.new"
+msgstr "Nouvelle entrée de catalogue"
+
+msgid "submission.catalogEntry.confirm"
+msgstr ""
+"Créer une entrée de catalogue pour ce livre en fonction des métadonnées ci-"
+"dessous."
+
+msgid "submission.catalogEntry.confirm.required"
+msgstr ""
+"Veuillez confirmer que la soumission est prête à être ajoutée au catalogue."
+
+msgid "submission.catalogEntry.isAvailable"
+msgstr "Cette monographie est prête à être ajoutée au catalogue public."
+
+msgid "submission.catalogEntry.viewSubmission"
+msgstr "Voir la soumission"
+
+msgid "submission.catalogEntry.chapterPublicationDates"
+msgstr "Dates de publication"
+
+msgid "submission.catalogEntry.monographMetadata"
+msgstr "Monographie"
+
+msgid "submission.catalogEntry.catalogMetadata"
+msgstr "Catalogue"
+
+msgid "submission.catalogEntry.publicationMetadata"
+msgstr "Format de publication"
+
+msgid "submission.event.metadataPublished"
+msgstr ""
+"Les métadonnées de la monographie ont été approuvées pour la publication."
+
+msgid "submission.event.metadataUnpublished"
+msgstr "Les métadonnées de la monographie ne sont plus publiées."
+
+msgid "submission.event.publicationFormatMadeAvailable"
+msgstr "Le format de publication \"{$publicationFormatName}\" est disponible."
+
+msgid "submission.event.publicationFormatMadeUnavailable"
+msgstr ""
+"Le format de publication \"{$publicationFormatName}\" n'est plus disponible."
+
+msgid "submission.event.publicationFormatPublished"
+msgstr ""
+"Le format de publication \"{$publicationFormatName}\" a été approuvé pour "
+"publication."
+
+msgid "submission.event.publicationFormatUnpublished"
+msgstr ""
+"Le format de publication \"{$publicationFormatName}\" n'est plus publié."
+
+msgid "submission.event.catalogMetadataUpdated"
+msgstr "Les métadonnées du catalogue ont été mises à jour."
+
+msgid "submission.event.publicationMetadataUpdated"
+msgstr ""
+"Les métadonnées du format de publication pour  \"{$publicationFormatName}\" ont été "
+"mises à jour."
+
+msgid "submission.event.publicationFormatCreated"
+msgstr "Le format de publication \"{$publicationFormatName}\" a été créé."
+
+msgid "submission.event.publicationFormatRemoved"
+msgstr "Le format de publication \"{$publicationFormatName}\" a été supprimé."
+
+msgid "submission.dependentFiles"
+msgstr "Fichiers reliés"
+
+msgid "submission.list.saveFeatureOrder"
+msgstr "Enregistrer l'ordre"
+
+msgid "publication.catalogEntry"
+msgstr "Catalogue"
+
+msgid "publication.required.issue"
+msgstr ""
+"La publication doit être assignée à un numéro avant de pouvoir être publiée."
+
+msgid "publication.publishedIn"
+msgstr "Publié-e dans le <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr ""
+"Publication programmée dans le <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "submission.publication"
+msgstr "Publication"
+
+msgid "publication.status.published"
+msgstr "Publié-e"
+
+msgid "submission.status.scheduled"
+msgstr "Prévu(e)"
+
+msgid "publication.status.unscheduled"
+msgstr "Non planifié-e"
+
+msgid "submission.publications"
+msgstr "Publications"
+
+msgid "publication.copyrightYearBasis.issueDescription"
+msgstr ""
+"L'année du droit d'auteur sera définie automatiquement lorsque ça sera "
+"publié dans un numéro."
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr ""
+"L'année du droit d'auteur sera définie automatiquement en fonction de la "
+"date de publication."
+
+msgid "publication.datePublished"
+msgstr "Date de publication"
+
+msgid "publication.editDisabled"
+msgstr "Cette version a été publiée et ne peut pas être modifiée."
+
+msgid "publication.event.published"
+msgstr "La soumission a été publiée."
+
+msgid "publication.event.scheduled"
+msgstr "La planification de la publication de la soumission a été enregistrée."
+
+msgid "publication.event.unpublished"
+msgstr "La soumission a été dépubliée."
+
+msgid "publication.event.versionPublished"
+msgstr "Une nouvelle version a été publiée."
+
+msgid "publication.event.versionScheduled"
+msgstr ""
+"La planification de la publication d'une nouvelle version a été enregistrée."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Une version a été dépubliée."
+
+msgid "publication.invalidSubmission"
+msgstr "La soumission pour cette publication n'a pu être trouvée."
+
+msgid "publication.publish"
+msgstr "Publier"
+
+msgid "publication.publish.requirements"
+msgstr ""
+"Les conditions suivantes doivent être remplies avant que ceci ne puisse être "
+"publié."
+
+msgid "publication.required.declined"
+msgstr "Une soumission refusée ne peut pas être publiée."
+
+msgid "submission.license.description"
+msgstr ""
+"La licence sera automatiquement définie comme <a href='{$licenseUrl}' "
+"target='_blank'> {$licenseName} </a> lorsque ceci sera publié."
+
+msgid "submission.copyrightHolder.description"
+msgstr ""
+"Les droits d'auteur seront automatiquement attribués à {$copyright} lorsque "
+"ceci sera publié."
+
+msgid "submission.copyrightOther.description"
+msgstr ""
+"Attribuer à la partie suivante les droits d'auteur pour les soumissions "
+"publiées."
+
+msgid "publication.unpublish"
+msgstr "Dépublier"
+
+msgid "publication.unpublish.confirm"
+msgstr "Êtes-vous certain-e de ne pas vouloir que cela soit publié ?"
+
+msgid "publication.unschedule.confirm"
+msgstr ""
+"Êtes-vous certain-e de ne pas vouloir planifier la publication de ceci ?"
+
+msgid "publication.version.details"
+msgstr "Renseignements de publication pour la version {$version}"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "Discussions sur la production"
+
+msgid "chapter.volume"
+msgstr "Volume"
+
+msgid "editor.submission.decision.backToReview"
+msgstr "Revenir à l'évaluation"
+
+msgid "editor.submission.decision.backToReview.description"
+msgstr ""
+"Revenir sur la décision d'accepter cette soumission et la remettre à l'étape "
+"d'évaluation."
+
+msgid "editor.submission.decision.backToReview.log"
+msgstr ""
+"{$editorName} a annulé la décision d'accepter cette soumission et l'a remise "
+"à l'étape d'évaluation."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "Retourné-e à l'étape d'évaluation"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed.description"
+msgstr "La soumission, {$title}, a été retournée à l'étape d'évaluation."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.notifyAuthorsDescription"
+msgstr ""
+"Envoyer un courriel aux auteur.e.s pour les informer que leur soumission est "
+"retournée à l'étape d'évaluation. Expliquer pourquoi cette décision a été "
+"prise et informer l'auteur.e quel suivi d'évaluation sera fait."
+
+msgid "publication.chapter.licenseUrl"
+msgstr "URL de la licence"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Soumission initiale complétée."
+
+msgid "reviewer.submission.abstract"
+msgstr "Description"

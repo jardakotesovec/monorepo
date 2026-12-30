@@ -1,0 +1,881 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: da\n"
+
+msgid "about.authorGuidelines"
+msgstr "Retningslinjer for forfattere"
+
+msgid "about.contact"
+msgstr "Kontakt"
+
+msgid "about.copyrightNotice"
+msgstr "Oplysninger om copyright"
+
+msgid "about.editorialPolicies"
+msgstr "Redaktionelle politikker"
+
+msgid "about.focusAndScope"
+msgstr "Fokus og område"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Login"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Foretag en ny indsendelse"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Registrér"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Du skal {$login} eller {$register} for at kunne foretage en indsendelse."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} eller {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Foretag en ny indsendelse til <a href=\"{$url}\">{$name}</a>-sektionen."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "se dine igangværende indsendelser"
+
+msgid "about.openAccessPolicy"
+msgstr "Politik om Open Access"
+
+msgid "about.privacyStatement"
+msgstr "Erklæring om beskyttelse af personlige oplysninger"
+
+msgid "about.publicationFrequency"
+msgstr "Publiceringshyppighed"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Tjekliste til forberedelse af indsendelse"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Som en del af indsendelsesprocessen skal forfattere afkrydse, at deres indsendelse overholder alle følgende elementer, og manuskripter kan returneres til forfattere, der ikke overholder disse retningslinjer."
+
+msgid "about.submissions"
+msgstr "Indsendelser"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Stien må kun bestå af bogstaver, tal, \"_\" og \"-\". Den skal begynde og slutte med et bogstav eller tal."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "En sti er påkrævet."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Titel mangler."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "De markerede sprog kan være ufuldstændige."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>BEMÆRK!</h4>\n<p>Systemet kunne ikke automatisk overskrive konfigurationsfilen. Hvis du vil aktivere konfigurationsændringerne, skal du åbne filen <tt>config.inc.php</tt> i en passende teksteditor og erstatte dens indhold med indholdet i tekstfeltet nedenfor.</p>"
+
+msgid "api.submission.400.inactiveSection"
+msgstr "Denne sektion modtager ikke længere indsendelser."
+
+msgid "archive.archivesPageNumber"
+msgstr "Arkiver - Side {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Resumé"
+
+msgid "article.authors"
+msgstr "Forfattere"
+
+msgid "article.details"
+msgstr "Detaljer"
+
+msgid "article.metadata"
+msgstr "Metadata"
+
+msgid "article.subject"
+msgstr "Nøgleord"
+
+msgid "author.submit"
+msgstr "Ny indsendelse"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} numre"
+
+msgid "catalog.category.heading"
+msgstr "Alle numre"
+
+msgid "common.homePageHeader.altText"
+msgstr "Hjemmeside-header"
+
+msgid "common.payment"
+msgstr "Betaling"
+
+msgid "common.payments"
+msgstr "Betalinger"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Dataanalyse"
+
+msgid "default.genres.dataSet"
+msgstr "Datasæt"
+
+msgid "default.genres.researchInstrument"
+msgstr "Forskningsredskab"
+
+msgid "default.genres.researchMaterials"
+msgstr "Forskningsmateriale"
+
+msgid "default.genres.researchResults"
+msgstr "Forskningsresultater"
+
+msgid "default.genres.sourceTexts"
+msgstr "Kildetekster"
+
+msgid "default.genres.transcripts"
+msgstr "Transskription"
+
+msgid "default.groups.abbrev.editor"
+msgstr "JE"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "SubM"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Bedømmer"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Abonnementschef"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Bedømmere"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Abonnementschefer"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Tilføj DOI {$pubId} til {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI'et {$pubId} er blevet tildelt. For at ændre DOI'et skal du gå ind på <a href=\"{$doiManagementLink}\">DOI Management siden</a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI kan ikke tilføjes, da det brugerdefinerede suffiks mangler."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI {$pubId} kan ikke tilføjes, da det indeholder et ikke-kendt format."
+
+msgid "doi.editor.assigned"
+msgstr "DOI er tilføjet {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Dette er en forhåndsvisning af DOI. Vælg afkrydsningsfeltet og gem formularen for at tilføje DOI."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Fjern"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Er du sikker på, at du vil slette det eksisterende DOI?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI kan ikke tilføjes, da det brugerdefinerede suffiks mangler."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Tildel"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI skal begynde med {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "publiceringsversion"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Det angivne DOI-suffiks er allerede i brug i forbindelse med et andet publiceret element. Vælg et unikt DOI-suffiks for hvert element."
+
+msgid "doi.editor.missingParts"
+msgstr ""
+"Du kan ikke generere en DOI, fordi en eller flere dele af DOI-mønsteret "
+"mangler data."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI skal begynde med {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI kan ikke tilføjes, da det indeholder et ikke-kendt format."
+
+msgid "doi.editor.preview.objects"
+msgstr "Element"
+
+msgid "doi.editor.preview.publication"
+msgstr "DOI for denne publikation bliver {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Der er ikke blevet tildelt en DOI til denne publikation."
+
+msgid "doi.manager.displayName"
+msgstr "DOI'er"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Tildel nye DOI'er"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Er du sikker på, at du vil slette alle eksisterende DOI'er?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Hvis du ændrer din DOI-konfiguration, vil DOI’er, som allerede er blevet tildelt, ikke blive påvirket. Når DOI-konfigurationen gemmes, anvender du denne knap til at rydde alle eksisterende DOI’er, således at de nye indstillinger omfatter eksisterende artikler."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Indsæt DOI-suffiks-formatet til publiceringsversioner."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "til publiceringsversioner"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Vælg de publicerede elementer, der skal have tildelt et DOI:"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Forsidebillede"
+
+msgid "editor.issues.pages"
+msgstr "Sider"
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "Indsendelsen, {$title}, er blevet afvist og sendt til arkiverne. Alle meddelelser er blevet sendt, undtagen nogen du har valgt at springe over."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Enhver fil, der allerede er blevet uploadet til et af indsendelsestrinnene kan tilføjes korrekturlæsningslisten ved nedenfor at markere afkrydsningsfeltet ud for 'Inkludér' og klikke 'Søg': Alle tilgængelige filer vil stå opført og kan tilvælges."
+
+msgid "editor.submissionArchive"
+msgstr "Indsendelsesarkiv"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Betalingsbeløbet"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Betalingsbeløbets valuta, f.eks. USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Navnet på betalingstypen"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nBesøg vores websted <a href=\"{$announcementUrl}\">for at læse hele meddelelsen</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Publiceringsversion færdiggjort"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Indsendelsen {$submissionId} er klar til produktion til {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Vi har modtaget en forespørgsel om at nulstille din adgangskode til webstedet {$siteTitle}.<br />\n<br />\nHvis du ikke selv har sendt denne forespørgsel, skal du ignorere denne e-mail, og din adgangskode vil ikke blive ændret. Klik på nedenstående URL-adresse, hvis adgangskoden skal ændres.<br />\n<br />\nNulstil min adgangskode: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\nMvh. {$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Bekræftelse af nulstilling af adgangskode"
+
+msgid "emails.submissionAckNotAuthor.body"
+msgstr "<p>Kære {$recipientName}</p><p>Du er angivet som medforfatter på et manuskript indsendt til {$contextName}. Indsenderen, {$submitterName}, har angivet følgende information:</p><p>\"{$submissionTitle}\"<br>{$authorsWithAffiliation}</p><p>Hvis nogle af disse oplysninger er forkerte, eller du ikke ønsker at være angivet som medforfatter på dette manuskript, bedes du venligst kontakte mig.</p><p>Tak for at vælge {$contextName} til at udgive dit arbejde i.</p><p>Med venlig hilsen</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Indsendelsesbekræftelse"
+
+msgid "emails.userValidateContext.body"
+msgstr "Kære {$recipientName}<br />\n<br />\nDu har oprettet en konto hos {$contextName}, men inden du kan benytte den, skal du validere din e-mail-konto. Det gør du ved blot at følge linket nedenfor:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nMvh. <br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Validér din konto"
+
+msgid "emails.userValidateSite.body"
+msgstr "Kære {$recipientName}<br />\n<br />\nDu har oprettet en konto hos {$siteTitle}, men inden du kan benytte den, skal du validere din e-mail-konto. Det gør du ved blot at følge linket nedenfor:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nMvh. <br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Valider din konto"
+
+msgid "grid.action.addGalley"
+msgstr "Tilføj publiceringsversion"
+
+msgid "grid.action.approveProof"
+msgstr "Godkend, at korrektur indgår som publiceringsversion ."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Denne korrektur er blevet godkendt til at indgå som publiceringsversion."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Godkend denne publiceringsversion til publicering.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Fjern godkendelse fra denne publiceringsversion.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Godkendelse af publiceringsversion"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Godkendt"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Afventer godkendelse"
+
+msgid "grid.genres.title.short"
+msgstr "Materiale"
+
+msgid "help.goToEditPage"
+msgstr "Redigér {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Tilbage til søgeresultater"
+
+msgid "log.editor.archived"
+msgstr "Manuskriptet {$submissionId} er arkiveret."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} er blevet tildelt som redaktør for manuskriptet {$submissionId}."
+
+msgid "log.editor.restored"
+msgstr "Manuskriptet {$submissionId} er gendannet til køen."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} har tildelt {$proofreaderName} at læse korrektur på manuskriptet {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} har fremsendt {$submissionId} med henblik på planlægning."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} har accepteret rundebedømmelsen {$round} for manuskriptet {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} har afvist rundebedømmelsen {$round} for manuskriptet {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "Forfaldsdatoen for rundebedømmelsen {$round} af manuskriptet {$submissionId} af {$reviewerName} er angivet til {$reviewDueDate}."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Indsendelse afslået"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Publiceringsversion færdiggjort"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Ny version dannet"
+
+msgid "manager.dois.filters.workflow"
+msgstr "Workflow"
+
+msgid "manager.institutions.noContext"
+msgstr "En udgiver for denne institution kunne ikke findes."
+
+msgid "manager.language.forms"
+msgstr "Formularer"
+
+msgid "manager.language.submissions"
+msgstr "Indsendelser"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.people.allUsers"
+msgstr "Alle tilmeldte brugere"
+
+msgid "manager.people.confirmDisable"
+msgstr "Vil du annullere denne bruger? Dette forhindrer brugeren i at logge på systemet.\n\nDu kan vælge at give brugeren en begrundelse for deaktiveringen af kontoen."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Tilmeld en eksisterende bruger"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Vælg en bruger, som skal flettes til en anden brugerkonto (f.eks. hvis en person har to brugerkonti). Den først valgte konto slettes, og dens manuskripter, tildelinger osv. tilskrives den anden konto."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Vælg en bruger, som skal tilskrives den tidligere brugers forfatterskab, redaktionsopgaver osv."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Kræver ikke resuméer"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Er du sikker på, at du vil slette denne sektion permanent?"
+
+msgid "manager.sections.create"
+msgstr "Opret sektion"
+
+msgid "manager.sections.policy"
+msgstr "Sektionspolitik"
+
+msgid "manager.sections.wordCount"
+msgstr "Ordantal"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "Begræns ordantal for resumé i denne sektion (0 for ingen grænse)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Indhold"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Tilføj Om elementet"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Føj element til tjekliste"
+
+msgid "manager.setup.addItem"
+msgstr "Tilføj element"
+
+msgid "manager.setup.addNavItem"
+msgstr "Tilføj element"
+
+msgid "manager.setup.addSponsor"
+msgstr "Tilføj sponsororganisation"
+
+msgid "manager.setup.announcements"
+msgstr "Meddelelser"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Introduktion"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Angiv eventuelt flere oplysninger, som læsere kan få vist på siden 'Meddelelser'."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Trin 5. Tilpasning af udseendet"
+
+msgid "manager.setup.details"
+msgstr "Detaljer"
+
+msgid "manager.setup.discipline"
+msgstr "Akademisk fagområde og underdiscipliner"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(F.eks. Historie; Uddannelse; Sociologi; Psykologi; Kulturelle studier; Jura)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Redaktørbeslutning"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Returneringsadresse"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Alle e-mails, der ikke kan leveres, resulterer i en fejlmeddelelse til denne adresse."
+
+msgid "manager.setup.emailSignature"
+msgstr "Signatur"
+
+msgid "manager.setup.emails"
+msgstr "E-mail-identifikation"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Aktivér meddelelser"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Fokus og område"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "For forfattere til indeksering af deres værker"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "E-mail-adressen på den primære kontaktperson er påkrævet."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Navnet på den primære kontaktperson er påkrævet."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Antallet af bedømmere pr. manuskript er påkrævet."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Support-e-mailen er påkrævet."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Supportnavnet er påkrævet."
+
+msgid "manager.setup.generalInformation"
+msgstr "Generelle oplysninger"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Trin 1. Få styr på detaljerne"
+
+msgid "manager.setup.guidelines"
+msgstr "Retningslinjer"
+
+msgid "manager.setup.information"
+msgstr "Oplysninger"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Til forfattere"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Til bibliotekarer"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Til læsere"
+
+msgid "manager.setup.institution"
+msgstr "Institution"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Elementer pr. side"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Begræns antallet af poster (f.eks. indsendelser, brugere eller redigeringsopgaver), der skal vises på en liste, før de efterfølgende poster vises på en anden side."
+
+msgid "manager.setup.labelName"
+msgstr "Etiketnavn"
+
+msgid "manager.setup.lists"
+msgstr "Lister"
+
+msgid "manager.setup.look"
+msgstr "Udseende"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Administration af grundlæggende redaktionelle trin"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Konfiguration af administration og publicering"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Der er ikke overført en billedfil."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Der er ikke overført et typografiark."
+
+msgid "manager.setup.note"
+msgstr "Note"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Vis på forsiden"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Antal meddelelser der skal vises på forsiden. Lad feltet være tomt, hvis der ikke skal vises nogen."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Sidelinks"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Begræns antallet af links, der skal vises til efterfølgende sider på en liste."
+
+msgid "manager.setup.onlineIssn"
+msgstr "Online-ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Politikker"
+
+msgid "manager.setup.printIssn"
+msgstr "Print ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Instruktioner til korrekturlæsning"
+
+msgid "manager.setup.publisher"
+msgstr "Udgiver"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Angivelse af links til referencer"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Brugere skal være registreret og logge på for at få vist Open Access-indhold."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Retningslinjer for bedømmelser"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Automatiske e-mail-påmindelser"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Begræns filadgang"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Bedømmere får kun adgang til manuskriptfilen, efter de har accepteret at bedømme den."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Aktivér adgang for bedømmere ved hjælp af ét klik"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Inkludér et sikkert link i e-mail-invitationen til bedømmere."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Søgemaskineindeksering"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Hjælp søgemaskiner som Google med at finde og vise jeres websted. I opfordres til at indsende jeres <a href=\"{$sitemapUrl}\" target=\"_blank\">sitemap</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Sektioner og sektionsredaktører"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Vis altid links til publiceringsversioner, og angiv begrænset adgang."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Webstedsadgang"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(F.eks. Fotosyntese; Sorte huller; Firfarveproblemet; Bayesiansk teori)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Nøgleord"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Angiv eksempler på nøgleord eller emneområder som en hjælp til forfattere"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Retningslinjer for manuskripter"
+
+msgid "manager.setup.submissions.description"
+msgstr "Retningslinjer for forfattere, copyright og indeksering (herunder registrering)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(F.eks. Historisk undersøgelse; Kvasieksperimentel; Litterær analyse; Undersøgelse/interview)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Type (metode/fremgangsmåde)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Angiv eksempler på relevante forskningstyper, -metoder og -fremgangsmåder inden for dette felt"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Titelbillede"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Titeltekst"
+
+msgid "manager.setup.userRegistration"
+msgstr "Brugerregistrering"
+
+msgid "navigation.infoForAuthors"
+msgstr "Til forfattere"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Oplysninger til forfattere"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Til bibliotekarer"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Oplysninger til bibliotekarer"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Afventer godkendelse."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Vælg evt. en ny bruger til at indsætte publiceringsversionen. Brugeren "
+"vælges via linket ’Tildel’ under deltagerlisten."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Afventer publiceringsversion."
+
+msgid "notification.type.editing"
+msgstr "Redigeringshændelser"
+
+msgid "notification.type.public"
+msgstr "Offentlige meddelelser"
+
+msgid "notification.type.reviewing"
+msgstr "Bedømmelseshændelser"
+
+msgid "notification.type.site"
+msgstr "Websted-hændelser"
+
+msgid "notification.type.submissions"
+msgstr "Indleveringshændelser"
+
+msgid "notification.type.userComment"
+msgstr "En læser har skrevet en kommentar vedrørende \"{$title}\""
+
+msgid "publication.editorEditWarning"
+msgstr "Advarsel: Denne version er blevet publiceret. Hvis du redigerer den, kan det påvirke det publicerede indhold."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inaktiv)"
+
+msgid "publication.publishedIn"
+msgstr "Publiceret i <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Planlagt til at blive publiceret i <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "Anbefaling"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Bedømmelsestrin"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Vælg en anbefaling, og fremsend bedømmelsen for at fuldføre processen. Du skal angive en bedømmelse eller overføre en fil, inden du kan vælge en anbefaling."
+
+msgid "search.authorDetails"
+msgstr "Oplysninger om forfatter"
+
+msgid "search.results.orderBy"
+msgstr "Opstil resultat efter"
+
+msgid "search.results.orderBy.author"
+msgstr "Forfatter"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Polularitet (All Time)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Popularitet (Sidste måned)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relevans"
+
+msgid "search.results.orderDir.asc"
+msgstr "Stigende"
+
+msgid "search.results.orderDir.desc"
+msgstr "Faldende"
+
+msgid "section.abbreviation"
+msgstr "Forkortelse"
+
+msgid "section.any"
+msgstr "Enhver sektion"
+
+msgid "section.section"
+msgstr "Sektion"
+
+msgid "section.title"
+msgstr "Sektionstitel"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Publicerede indsendelser"
+
+msgid "stats.publications.abstracts"
+msgstr "Resuméer"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Samlet antal resumé-visninger efter dato"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Samlet antal fil-visninger efter dato"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Til forfatter og redaktør"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Kun til redaktør"
+
+msgid "submission.complete"
+msgstr "Godkendt"
+
+msgid "submission.copyediting"
+msgstr "Manuskriptredigering"
+
+msgid "submission.dashboard.view.published"
+msgstr "Publiceret"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "Planlagt til publicering"
+
+msgid "submission.forTheEditors"
+msgstr "Til læsere"
+
+msgid "submission.incomplete"
+msgstr "Mangler godkendelse"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "Ekstern URL"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Denne publiceringsversion vil være tilgængelig på et separat website."
+
+msgid "submission.pageProofs"
+msgstr "Korrekturlæsning"
+
+msgid "submission.queries.production"
+msgstr "Drøftelser under produktion"
+
+msgid "submission.round"
+msgstr "Runde&nbsp;{$round}"
+
+msgid "submission.sectionNotFound"
+msgstr "Denne indsendelsessektion kunne ikke findes."
+
+msgid "submission.sectionOptions"
+msgstr "Sektionsindstillinger"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Kun redaktionen kan indsende et manuskript til denne sektion."
+
+msgid "submission.stage.published"
+msgstr "Udgivet"
+
+msgid "submission.status.published"
+msgstr "Publiceret"
+
+msgid "submission.status.scheduled"
+msgstr "Planlagt"
+
+msgid "submission.submit.contributorRole"
+msgstr "Bidragyders rolle"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Påbegynd en ny indsendelse"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Ny indsendelse"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Erklæring om beskyttelse af personlige oplysninger"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Indsendelsestjekliste"
+
+msgid "submission.submit.userGroup"
+msgstr "Indsend i min rolle som..."
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Tilføj enhver information, som du mener, at vores redaktion bør vide, når de vurderer din indsendelse."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "Indsendelsen, <strong>{$title}</strong>, vil blive sendt til <strong>{$context}</strong> til redaktionel gennemgang. Er du sikker på, at du vil fuldføre denne indsendelse?"
+
+msgid "submissions.queuedReview"
+msgstr "I kø til bedømmelse"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Den ønskede publiceringsversion blev ikke fundet."
+
+msgid "user.profile.profileImage"
+msgstr "Profilbillede"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Du skal godkende dette websteds erklæring om beskyttelse af personlige oplysninger."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Den angivne adgangskode er for kort."
+
+msgid "user.register.otherContextRoles"
+msgstr "Anmod om følgende roller."
+
+msgid "user.register.privacyStatement"
+msgstr "Erklæring om beskyttelse af personlige oplysninger"
+
+msgid "user.register.reviewerInterests"
+msgstr "Identificer bedømmers interesser (hovedområder og researchmetoder):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Ja, rekvirér {$userGroup} rollen."
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Første indsendelse afsluttet."
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>Kære {$recipientName}</p><p>Den følgende indsendelse er blevet indsendt, og der er ikke tildelt en redaktør.</p><p><a href=\"{$submissionUrl}\">\"{$submissionTitle}\"</a><br />{$authors}</p><p><b>Resumé</b></p>{$submissionAbstract}<p>Tildel venligst en redaktør, som skal være ansvarlig for indsendelsen, ved at klikke på titlen ovenfor og tildele en redaktør under \"Deltagere\"-sektionen.</p><hr><p>Dette er en automatisk genereret e-mail fra <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "En ny indsendelse skal have tildelt en redaktør: \"{$submissionTitle}\""
+
+msgid "section.sections"
+msgstr "Sektioner"
+
+msgid "archive.archives"
+msgstr "Arkiver"

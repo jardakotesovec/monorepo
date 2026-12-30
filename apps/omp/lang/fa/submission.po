@@ -1,0 +1,140 @@
+msgid ""
+msgstr ""
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.copyedit"
+msgstr "ویرایش"
+
+msgid "submission.publicationFormats"
+msgstr "فرمت‌های انتشار"
+
+msgid "submission.download"
+msgstr "دانلود"
+
+msgid "submissions.queuedReview"
+msgstr "در نوبت داوری"
+
+msgid "submission.metadata"
+msgstr "فراداده"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "ثبت اثر تازه"
+
+msgid "submission.submit.contributorRole"
+msgstr "نقش پدیدآورنده"
+
+msgid "submission.submit.catalog"
+msgstr "کاتالوگ"
+
+msgid "submission.submit.metadata"
+msgstr "فراداده"
+
+msgid "submission.submit.nextSteps"
+msgstr "مرحله‌ی بعدی"
+
+msgid "submission.submit.generalInformation"
+msgstr "اطلاعات عمومی"
+
+msgid "submission.complete"
+msgstr "کامل"
+
+msgid "submission.incomplete"
+msgstr "منتظر تایید"
+
+msgid "submission.catalogEntry.chapterPublicationDates"
+msgstr "تاریخ‌های انتشار"
+
+msgid "submission.catalogEntry.catalogMetadata"
+msgstr "کاتالوگ"
+
+msgid "submission.catalogEntry.publicationMetadata"
+msgstr "فرمت انتشار"
+
+msgid "submission.dependentFiles"
+msgstr "فایل های وابسته"
+
+msgid "publication.publishedIn"
+msgstr "منتشر شده در <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr ""
+"برنامه‌ریزی شده برای انتشار در <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "submission.publication"
+msgstr "انتشار"
+
+msgid "publication.status.published"
+msgstr "منتشر شده"
+
+msgid "submission.status.scheduled"
+msgstr "زمان‌بندی شده"
+
+msgid "publication.status.unscheduled"
+msgstr "زمان‌بندی نشده"
+
+msgid "submission.publications"
+msgstr "انتشارها"
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr "سال کپی رایت به طور خودکار بر اساس تاریخ انتشار تنظیم خواهد شد."
+
+msgid "publication.datePublished"
+msgstr "تاریخ منتشر شده"
+
+msgid "publication.editDisabled"
+msgstr "این نسخه منتشر شده و نمی‌تواند ویرایش شود."
+
+msgid "publication.event.versionPublished"
+msgstr "نسخه جدید منتشر شده."
+
+msgid "publication.event.versionScheduled"
+msgstr "نسخه جدید برای انتشار زمان‌بندی شده."
+
+msgid "publication.event.versionUnpublished"
+msgstr "نسخه جدید برای انتشار حذف گردیده."
+
+msgid "publication.publish"
+msgstr "انتشار"
+
+msgid "publication.publish.requirements"
+msgstr "پیشنیازهای ذیل باید پیش از انتشار رعایت شود."
+
+msgid "submission.license.description"
+msgstr ""
+"گواهینامه هنگام انتشار به طور خودکار روی <a href='{$licenseUrl}' "
+"target='_blank'>{$licenseName}</a> تنظیم خواهد شد."
+
+msgid "submission.copyrightHolder.description"
+msgstr "حق نشر هنگام انتشار به طور خودکار به {$copyright} اختصاص داده خواهد شد."
+
+msgid "submission.copyrightOther.description"
+msgstr "حق نشر را برای ارسال های منتشر شده به طرف زیر اختصاص بده."
+
+msgid "publication.unpublish"
+msgstr "عدم انتشار"
+
+msgid "publication.version.details"
+msgstr "جزئیات انتشار برای نسخه {$version}"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "گفتگوی انتشار"
+
+msgid "chapter.volume"
+msgstr "دوره"
+
+msgid "editor.submission.decision.backToReview"
+msgstr "بازگشت به داوری"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "جهت داوری برگشت خورده"
+
+msgid "publication.chapter.licenseUrl"
+msgstr "آدرس اینترنتی مجوز"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "ثبت اولیه دست نوشته، تکمیل شد."

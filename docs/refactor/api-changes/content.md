@@ -39,7 +39,7 @@ For a journal as written, for the site below `/api/v2/site/` (site administrator
 | Grid of announcement types | `…/announcementTypes` |
 | `highlights/*`, `PUT highlights/order` | `…/highlights`, `PUT …/highlights/order` `{"highlightIds"}` |
 | Grid of menus | `…/navigationMenus`, with `items: [{"itemId", "children": [{"itemId"}]}]` |
-| Grid of menu items | `…/navigationMenuItems`, `GET …/navigationMenuItems/types` |
+| Grid of menu items | `…/navigationMenuItems`, `GET …/navigationMenuItems/types`. The types of issues, archives and subscriptions keep the names of the database, `NMI_TYPE_ARCHIVES` |
 | Grid of plugins, to enable and disable | `GET …/plugins`, `PATCH …/plugins/{name}` `{"isEnabled"}` |
 | Settings form of a plugin | `GET`, `PATCH …/plugins/{name}/settings`: `values`, and `fields` that describe a form |
 | Countries in forms | `GET …/countries` (journal only) |

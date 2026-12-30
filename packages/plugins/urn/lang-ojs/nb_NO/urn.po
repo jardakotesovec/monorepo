@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Programtillegg for tilordning av Uniform Resource Names til hefter, artikler og oppsett i OJS."
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Numre"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Artikler"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Oppsett"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Bruk mønsteret nedenfor for å generere URN-suffiks. Bruk %j for tidsskriftsinitialer, %v for årgang, %i for nummer, %Y for år, %a for OJS artikkel-ID, %g for OJS oppsett-ID, %p for sidenummer og %x for \"Egendefinert identifikator\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "for numre"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "for artikler"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "for oppsett"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Angi et URN-suffiksmønster for nummer."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Angi et URN-suffiksmønster for artikler."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Angi et URN-suffiksmønster for oppsett."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%j.v%vi%i for numre<br />%j.v%vi%i.%a for artikler<br />%j.v%vi%i.%a.g%g for oppsett."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr "Du kan ikke generere en URN før denne publikasjonen er blitt lagt til et nummer."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Du kan ikke generere en URN fordi en eller flere deler av URN-mønsteret mangler data. Det kan være nødvendig å legge publikasjonen til et nummer, legge inn utgiver-ID, eller sidetall."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Fjern URN fra objekter i dette nummeret"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Er du sikker på at du vil slette URN fra alle objektene i dette nummeret?"

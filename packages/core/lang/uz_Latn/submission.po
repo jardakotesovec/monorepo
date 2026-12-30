@@ -1,0 +1,179 @@
+# Bobir Bobayev <bobayevbobirnasrullayevich1986@gmail.com>, 2022.
+#
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uz_UZ@latin\n"
+"Language-Team: Uzbek <http://translate.pkp.sfu.ca/projects/ojs/author/uz_UZ@latin/>\n"
+"Last-Translator: Bobir Bobayev <bobayevbobirnasrullayevich1986@gmail.com>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2022-10-24 13:01+0000\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.13.1\n"
+
+msgid "metadata.property.displayName.date"
+msgstr "Nashr qilingan sana"
+
+msgid "metadata.property.displayName.issue"
+msgstr "Nashr"
+
+msgid "metadata.property.displayName.publisher-loc"
+msgstr "Nashriyotning joylashuvi"
+
+msgid "metadata.property.displayName.issn"
+msgstr "ISSN -ni chop etish"
+
+msgid "metadata.property.displayName.doi"
+msgstr "DOI"
+
+msgid "metadata.property.displayName.title"
+msgstr "Sarlavha"
+
+msgid "submission.changeComments"
+msgstr "Ga o'zgartirish"
+
+msgid "submission.citations.structured.label.doi"
+msgstr "DOI"
+
+msgid "submission.citations.structured.label.title"
+msgstr "Sarlavha"
+
+msgid "submission.citations.structured.label.date"
+msgstr "Nashr qilingan sana"
+
+msgid "submission.citations.structured.label.type"
+msgstr "Turi"
+
+msgid "submission.citations.structured.label.issue"
+msgstr "Nashr"
+
+msgid "submission.citations.structured.label.urn"
+msgstr "URN"
+
+msgid "submission.parsedCitations.DOI"
+msgstr "DOI"
+
+msgid "submission.dataCitations.title"
+msgstr "Sarlavha"
+
+msgid "submission.dataCitations.label.title"
+msgstr "Sarlavha"
+
+msgid "submission.history.submissionEventLog"
+msgstr "Voqealar jurnali"
+
+msgid "submission.informationCenter.metadata"
+msgstr "Metadata"
+
+msgid "submission.informationCenter.notes"
+msgstr "Eslatmalar"
+
+msgid "submission.layout.galleys"
+msgstr "Galleylar"
+
+msgid "submission.notes.breadcrumb"
+msgstr "Eslatmalar"
+
+msgid "submissions.active"
+msgstr "Faol"
+
+msgid "submissions.queuedEditing"
+msgstr "Tahrirda"
+
+msgid "submission.start"
+msgstr "Boshlash"
+
+msgid "submission.indexingInformation"
+msgstr "Ma'lumotni indekslash"
+
+msgid "submission.titleAndAbstract"
+msgstr "Sarlavha va izoh"
+
+msgid "submission.submit.form.subjectsRequired"
+msgstr "Iltimos, mavzuni kiriting."
+
+msgid "submission.status.review"
+msgstr "Ko'rib chiqilmoqda"
+
+msgid "submission.status.unassigned"
+msgstr "Tayinlanmagan"
+
+msgid "editor.submission.roundStatus.accepted"
+msgstr "Taqdimot qabul qilindi."
+
+msgid "editor.submission.roundStatus.declined"
+msgstr "Taqdim etish rad etildi."
+
+msgid "editor.submission.decision.accept"
+msgstr "Arizani qabul qiling"
+
+msgid "editor.submission.decision.decline"
+msgstr "Yuborishni rad etish"
+
+msgid "editor.submission.decision.newReviewRound"
+msgstr "Yangi ko'rib chiqish bosqichi"
+
+msgid "editor.submission.decision.resubmit"
+msgstr "Qayta ko'rib chiqish uchun yuboring"
+
+msgid "submission.description"
+msgstr "Tavsif"
+
+msgid "notification.type.editorDecisionAccept"
+msgstr "Taqdimot qabul qilindi."
+
+msgid "notification.type.editorDecisionDecline"
+msgstr "Taqdim etish rad etildi."
+
+msgid "submission.review.status.declined"
+msgstr "Tekshiruvchi bu ko'rib chiqish so'rovini rad etdi."
+
+msgid "submission.supplementary.creator"
+msgstr "Fayl yaratuvchisi (yoki egasi)"
+
+msgid "grid.category.categories"
+msgstr "Kategoriyalar"
+
+msgid "category.category"
+msgstr "Kategoriyalar"
+
+msgid "submission.submit.placement.categories"
+msgstr "Kategoriyalar"
+
+msgid "submission.submit.selectPrincipalContact"
+msgstr "Tahririyat yozishmalarining asosiy aloqasi."
+
+msgid "submission.submissionFile"
+msgstr "Yuboriladigan fayl"
+
+
+msgid "author.competingInterests"
+msgstr "Raqobat manfaatlari"
+
+msgid "dashboard.reviewAssignment.action.resendReviewRequest"
+msgstr "Tekshirish so'rovini qayta yuborish"
+
+msgid "dashboard.reviewAssignment.action.cancelReviewer"
+msgstr "Sharhlovchini bekor qilish"
+
+msgid "reviewer.competingInterests"
+msgstr "Raqobat manfaatlari"
+
+msgid "publication.required.reviewStage"
+msgstr "Arizani nashr etishdan oldin nusxa ko'chirish yoki ishlab chiqarish bosqichida bo'lishi kerak."
+
+msgid "fileManager.upload.details"
+msgstr "Tafsilotlarni ko'rib chiqish"
+
+#~ msgid "editor.submission.decision.sendExternalReview"
+#~ msgstr "Ko'rib chiqish uchun yuboring"
+
+#~ msgid "submission.submit.form.localeRequired"
+#~ msgstr "Iltimos, yuborish tilini tanlang."
+
+msgid "workflow.review.externalReview"
+msgstr "Taqriz"
+
+msgid "editor.submission.decision.promoteFiles.externalReview"
+msgstr "Ko'rib chiqish bosqichiga yuborilishi kerak bo'lgan fayllarni tanlang."

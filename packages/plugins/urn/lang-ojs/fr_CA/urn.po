@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Ce plugiciel permet l'attribution d'URN (Uniform Resource Names) aux numéros, articles et versions d'articles dans OJS."
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Numéros"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Articles"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Épreuves"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Utiliser le modèle ci-dessous pour générer des suffixes URN. Utiliser %j pour les initiales de la revue, %v pour le numéro du volume, %i pour le numéro, %Y pour l'année, %a pour l'identifiant OJS de l'article, %g pour l'identifiant OJS de l'épreuve, %p pour le numéro de page et %x pour un « Identifiant personnalisé »."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "pour les numéros"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "pour les articles"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "pour les épreuves"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Veuillez indiquer le modèle de suffixe URN pour les numéros."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Veuillez indiquer le modèle de suffixe URN pour les articles."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Veuillez indiquer le modèle de suffixe URN pour les épreuves."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%j.v%vi%i pour les numéros<br />%j.v%vi%i.%a pour les articles<br />%j.v%vi%i.%a.g%g pour les épreuves."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr "Vous ne pouvez pas générer un URN tant que cette publication n'a pas été affectée à un numéro."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Vous ne pouvez pas générer d'URN car une ou plusieurs parties du modèle URN requièrent davantage de données. Vous devrez peut-être affecter la publication à un numéro, définir un ID d'éditeur ou encore saisir des numéros de page."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Supprimer les URNs des éléments du numéro"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Êtes-vous certain-e de vouloir supprimer les URNs des éléments du numéro existant ?"

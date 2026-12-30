@@ -1,0 +1,1677 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: bg\n"
+
+msgid "about.aboutContext"
+msgstr "За сървъра"
+
+msgid "about.aboutSoftware"
+msgstr "За Open Preprint Systems"
+
+msgid "about.aboutThisPublishingSystem"
+msgstr "Повече информация за тази система, платформа и работен процес от OPS/PKP."
+
+msgid "about.aboutThisPublishingSystem.altText"
+msgstr "OPS Проверка и процес на публикуване"
+
+msgid "about.authorGuidelines"
+msgstr "Насоки за авторите"
+
+msgid "about.contact"
+msgstr "Контакт"
+
+msgid "about.copyrightNotice"
+msgstr "Съобщение за авторски права"
+
+msgid "about.editorialPolicies"
+msgstr "Редакционна политика"
+
+msgid "about.focusAndScope"
+msgstr "Фокус и обхват на списанието"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Вход"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Ново изпращане на материали"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Регистрация"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Изберете {$login} или {$register} за да можете да изпратите материали."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} или {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Ново изпращане на материали към раздел <a href=\"{$url}\">{$name}</a> ."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "преглеждане на вашите чакащи материали"
+
+msgid "about.openAccessPolicy"
+msgstr "Политика за отворен достъп"
+
+msgid "about.privacyStatement"
+msgstr "Декларация за поверителност"
+
+msgid "about.publicationFrequency"
+msgstr "Честота на публикуване"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Контролен списък за подготовка на подаване на материали"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Като част от процеса на изпращане, авторите са длъжни да проверят дали са спазени указанията за автори с посочени по-долу точки, а материалите могат да бъдат върнати на автори, които не спазват тези указания."
+
+msgid "about.submissions"
+msgstr "Изпращане на материали"
+
+msgid "admin.contexts.contextDescription"
+msgstr "Описание на сървъра"
+
+msgid "admin.contexts.create"
+msgstr "Създаване на сървър"
+
+msgid "admin.contexts.enableContextInstructions"
+msgstr "Разрешете този сървър за предпечат да се показва публично на сайта"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Пътят може да съдържа само букви и цифри, долна черта, тирета, и трябва да започва и завършва с буква или цифра."
+
+msgid "admin.contexts.form.pathExists"
+msgstr "Пътят, който предоставихте, вече се използва от друг сървър."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Пътят е задължително поле."
+
+msgid "admin.contexts.form.primaryLocaleNotSupported"
+msgstr "Основната локализация трябва да бъде една от поддържаните на сървъра."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Заглавието е задължително поле."
+
+msgid "admin.hostedContexts"
+msgstr "Хоствани сървъри"
+
+msgid "admin.languages.confirmDisable"
+msgstr "Сигурни ли сте, че искате да деактивирате тази локализация? Това може да засегне всички хоствани сървъри, които в момента използват локализацията."
+
+msgid "admin.languages.confirmUninstall"
+msgstr "Сигурни ли сте, че искате да деинсталирате тази локализация? Това може да засегне всички хоствани сървъри, които в момента я използват."
+
+msgid "admin.languages.installNewLocalesInstructions"
+msgstr "Изберете всички допълнителни локализации, за които да инсталирате поддръжка в тази система. Локализациите трябва да бъдат инсталирани, преди да могат да се използват от хоствани сървъри. Вижте документацията на OPS за информация относно добавянето на поддръжка за нови езици."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Избраните локализации (преводи) може да са недовършени."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>БЕЛЕЖКА!</h4>\n<p>Системата не може автоматично да презапише конфигурационния файл. За да приложите промените в конфигурацията си, трябва да отворите <tt>config.inc.php</tt> в подходящ текстов редактор и да замените съдържанието му със съдържанието на текстовото поле по -долу. </p>"
+
+msgid "admin.settings.disableBulkEmailRoles.contextDisabled"
+msgstr "Функцията за групови имейли е деактивирана за този сървър. Активирайте тази функция в <a href=\"{$siteSettingsUrl}\">Администриране > Настройки на сайта</a>."
+
+msgid "admin.settings.disableBulkEmailRoles.description"
+msgstr "Мениджърът на сървъра няма да може да изпраща групови имейли до никоя от избраните по-долу роли. Използвайте тази настройка, за да ограничите злоупотребата с функцията за известия по имейл. Например, може да е по-безопасно да деактивирате масовите имейли до читатели, автори или други големи потребителски групи, които не са дали съгласието си да получават такива имейли.<br><br>Функцията за групови имейли може да бъде деактивирана напълно за този сървър в <a href=\"{$siteSettingsUrl}\">Администриране > Настройки на сайта</a>."
+
+msgid "admin.settings.enableBulkEmails.description"
+msgstr "Изберете хостваните сървъри, на които трябва да бъде разрешено да изпращат групови имейли. Когато тази функция е активирана, мениджърът на сървъра ще може да изпрати имейл до всички потребители, регистрирани на техния сървър.<br><br>Злоупотребата с тази функция за изпращане на нежелан имейл може да наруши законите за спам в някои юрисдикции и да доведе в имейлите на вашия сървър да бъдат блокирани като спам. Потърсете технически съвет, преди да активирате тази функция, и помислете за консултация със сървърни мениджъри, за да се уверите, че се използва правилно.<br><br>Допълнителни ограничения за тази функция могат да бъдат активирани за всеки сървър, като посетите неговия съветник за настройки в списъка на <a href= \"{$hostedContextsUrl}\">Хоствани сървъри</a>."
+
+msgid "admin.settings.redirect"
+msgstr "Сървърно пренасочване"
+
+msgid "admin.settings.redirectInstructions"
+msgstr "Заявките към основния сайт ще бъдат пренасочени към този сървър. Това може да е полезно, ако сайтът хоства само един сървър, например."
+
+msgid "admin.settings.statistics.geo.description"
+msgstr "Изберете типа географска статистика за използване, която може да се събира от сървърите на този сайт. По-подробната географска статистика може значително да увеличи размера на вашата база данни и в някои редки случаи може да подкопае анонимността на вашите посетители. Всеки сървър може да конфигурира тази настройка по различен начин, но сървърът никога не може да събира по-подробни записи от това, което е конфигурирано тук. Например, ако сайтът поддържа само държава и регион, сървърът може да избере държава и регион или само държава. Сървърът няма да може да проследява държава, регион и град."
+
+msgid "admin.settings.statistics.institutions.description"
+msgstr "Активирайте институционалната статистика, ако искате сървърите на този сайт да могат да събират статистика за употребата по институция. Сървърите ще трябва да добавят институцията и нейните IP диапазони, за да използват тази функция. Активирането на институционална статистика може значително да увеличи размера на вашата база данни."
+
+msgid "admin.settings.statistics.sushi.public.description"
+msgstr "Дали крайните точки на SUSHI API да бъдат публично достъпни за всички сървъри на този сайт. Ако активирате публичния API, всеки сървър може да замени тази настройка, за да направи статистиката си частна. Въпреки това, ако деактивирате публичния API, сървърите не могат да направят своя собствен API публичен."
+
+msgid "admin.settings.statistics.sushiPlatform.isSiteSushiPlatform"
+msgstr "Използване на сайта като платформа за всички сървъри."
+
+msgid "admin.siteManagement.description"
+msgstr "Добавяне, редактиране или премахване на сървъри за предпечат от този сайт и управление на настройките за целия сайт."
+
+msgid "admin.systemConfiguration"
+msgstr "OPS конфикурация"
+
+msgid "api.emailTemplates.403.notAllowedChangeContext"
+msgstr "Нямате права да преместите този имейл шаблон на друг сървър."
+
+msgid "api.emails.403.disabled"
+msgstr "Функцията за известяване по имейл не е активирана за този сървър."
+
+msgid "api.publications.403.submissionsDidNotMatch"
+msgstr "Версията, която поискахте, не е част от това изпращане."
+
+msgid "api.submission.400.inactiveSection"
+msgstr "В този раздел вече не се подават/получават материали за публикуване."
+
+msgid "api.submissions.403.cantChangeContext"
+msgstr "Не можете да промените сървъра на изпращането."
+
+msgid "archive.archives"
+msgstr "Архиви"
+
+msgid "archive.archivesPageNumber"
+msgstr "Архиви - Страница {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Абстракт"
+
+msgid "article.articles"
+msgstr "Препринти"
+
+msgid "article.authors"
+msgstr "Автори"
+
+msgid "article.details"
+msgstr "Детайли"
+
+msgid "article.metadata"
+msgstr "Метаданни"
+
+msgid "article.subject"
+msgstr "Ключови думи"
+
+msgid "author.submit"
+msgstr "Ново изпращане на материал"
+
+msgid "author.submit.notAccepting"
+msgstr "Този сървър не приема нови материали в момента."
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} елемента"
+
+msgid "catalog.category.heading"
+msgstr "Всички елементи"
+
+msgid "catalog.sortBy"
+msgstr "Поръчка на препринти"
+
+msgid "catalog.sortBy.categoryDescription"
+msgstr "Изберете как да поръчате препринт в тази категория."
+
+msgid "common.homePageHeader.altText"
+msgstr "Заглавие на началната страница"
+
+msgid "common.payment"
+msgstr "Плащане"
+
+msgid "common.payments"
+msgstr "Плащания"
+
+msgid "common.publication"
+msgstr "Препринт"
+
+msgid "common.publications"
+msgstr "Препринти"
+
+msgid "common.software"
+msgstr "Отворени Препринт Системи (Open Preprint Systems)"
+
+msgid "context.context"
+msgstr "Сървър"
+
+msgid "context.contexts"
+msgstr "Сървъри"
+
+msgid "context.current"
+msgstr "Текущ сървър:"
+
+msgid "context.select"
+msgstr "Преминаване към друг сървър:"
+
+msgid "default.contextSettings.authorGuidelines"
+msgstr "<p>Изследователите са поканени да изпратят препринт, който да бъде публикуван на този сървър. Всички материали ще бъдат модерирани, за да се определи дали отговарят на целите и обхвата на този сървър. Онези, които се смятат за подходящи, ще бъдат публикувани и авторът ще бъде уведомен.</p><p>Преди да изпратят препринт, авторите носят отговорност за получаване на разрешение за споделяне на всякакви материали, включени в препринта, като снимки, документи и набори от данни. Всички автори, посочени в препринта, трябва да дадат съгласието си да бъдат идентифицирани като автори. Когато е уместно, изследването трябва да бъде одобрено от подходяща комисия по етика в съответствие със законовите изисквания на държавата на изследването.</p><p> Когато уверени, че вашият предпечат отговаря на този стандарт, моля, следвайте контролния списък по-долу, за да подготвите своя подаване на материал.</p>"
+
+msgid "default.contextSettings.checklist"
+msgstr "<p>Всички изпратени материали трябва да отговарят на следните изисквания.</p><ul><li>Тези изпратени материали отговарят на изискванията, посочени в <a href=\"{$submissionGuidelinesUrl}\">Указанията за авторите</a>.</li ><li>Това изпращане не е публикувано до сега.</li><li>Всички препратки са проверени за точност и пълнота.</li><li>Всички таблици и фигури са номерирани и етикетирани.</li> <li>Получено е разрешение за публикуване на всички снимки, набори от данни и други материали, предоставени с този препринт.</li></ul>"
+
+msgid "default.contextSettings.forAuthors"
+msgstr "Интересувате ли се от изпращане на метериал към този сървър? Препоръчваме ви да прегледате страницата <a href=\"{$indexUrl}/{$contextPath}/about\">Информация</a> за правилата, както и <a href=\"{$indexUrl}/{$ contextPath}/about/submissions#authorGuidelines\">Указания за автор</a>. Авторите трябва да <a href=\"{$indexUrl}/{$contextPath}/user/register\">се регистрират</a> преди да изпратят или, ако вече са регистрирани, могат просто да <a href=\"{$indexUrl}/index /login\">влязат</a> и да започнат процеса."
+
+msgid "default.contextSettings.forLibrarians"
+msgstr "Насърчаваме изследователските библиотеки да изброят този сървър сред фондовете на своите библиотеки. Освен това може да си струва да се отбележи, че системата с отворен код на този сървър е подходяща за библиотеки, които да хостват материали за членовете си (вижте <a href=\"https://pkp.sfu.ca\">Проект за обществено знание (Public Knowledge Project)</a >)."
+
+msgid "default.contextSettings.forReaders"
+msgstr "Насърчаваме читателите да се регистрират за услугата за известия за публикуване за този сървър. Използвайте връзката <a href=\"{$indexUrl}/{$contextPath}/user/register\">Регистрация</a> в горната част на началната страница. Този списък също позволява на сървъра да претендира за определено ниво на поддръжка или читателска аудитория. Вижте <a href=\"{$indexUrl}/{$contextPath}/about/submissions#privacyStatement\">Декларацията за поверителност</a>, която гарантира на читателите, че тяхното име и имейл адрес няма да бъдат използвани за други цели."
+
+msgid "default.contextSettings.openAccessPolicy"
+msgstr "Този сървър осигурява незабавен отворен достъп до съдържанието си на принципа, че предоставянето на изследванията свободно достъпни за обществеността подкрепя по-голям глобален обмен на знания."
+
+msgid "default.contextSettings.privacyStatement"
+msgstr "<p>Имената и имейл адресите, въведени в този сайт на сървъра, ще бъдат използвани изключително за посочените цели на този сървър и няма да бъдат предоставяни за никакви други цели или на която и да е друга страна.</p>"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Анализ на данни"
+
+msgid "default.genres.dataSet"
+msgstr "Набор от данни"
+
+msgid "default.genres.preprint"
+msgstr "Текст на препринт"
+
+msgid "default.genres.researchInstrument"
+msgstr "Инструмент за изследване"
+
+msgid "default.genres.researchMaterials"
+msgstr "Изследователски материали"
+
+msgid "default.genres.researchResults"
+msgstr "Изследователски резултати"
+
+msgid "default.genres.sourceTexts"
+msgstr "Изходни текстове"
+
+msgid "default.genres.transcripts"
+msgstr "Преписи"
+
+msgid "default.groups.abbrev.editor"
+msgstr "ред."
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "Рец."
+
+msgid "default.groups.abbrev.manager"
+msgstr "МСП"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "МОД"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "отг. абон."
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Рецензент"
+
+msgid "default.groups.name.manager"
+msgstr "Мениджър на сървър за препринти"
+
+msgid "default.groups.name.sectionEditor"
+msgstr "Модератор"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Отговорник за абонаменти"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Рецензенти"
+
+msgid "default.groups.plural.manager"
+msgstr "Мениджъри на сървър за препринти"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "Модератори"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Отговорници за абонаменти"
+
+msgid "default.submission.step.beforeYouBegin"
+msgstr "<p>Благодарим ви, че публикувахте своя препринт в {$contextName}. Ще бъдете помолени да качите файлове, да идентифицирате съавтори и да предоставите информация като заглавие и резюме.</p><p>Моля, прочетете нашите <a href=\"{$submissionGuidelinesUrl}\" target=\"_blank\">Указания за изпращане </a>, ако още не сте го направили. Когато попълвате формулярите, предоставете възможно най-много подробности, за да помогнете на нашите читатели да намерят работата ви.</p><p>След като започнете, можете да запазите подаването си и да се върнете към него по-късно. Ще можете да прегледате и коригирате всяка информация, преди да изпратите.</p>"
+
+msgid "default.submission.step.contributors"
+msgstr "<p>Добавете подробности за всички сътрудници на това изпращане. На добавените тук сътрудници ще бъде изпратен имейл с потвърждение за изпращането на материала.</p><p> Ако сътрудник не може да се свърже по имейл, защото трябва да остане анонимен или няма имейл акаунт, моля, не въвеждайте некоректен имейл адрес. Можете да добавите информация за този сътрудник в съобщение до модераторите на по-късна стъпка от процеса на изпращане.</p>"
+
+msgid "default.submission.step.forTheEditors"
+msgstr "<p>Моля, предоставете следните подробности, за да помогнете на читателите да открият вашия препринт.</p><p>Когато въвеждате метаданни като ключови думи, предоставете записи, които смятате, че биха били най-полезни за читателите, търсещи изследвания като вашите.</p>"
+
+msgid "default.submission.step.review"
+msgstr "<p>Прегледайте информацията, която сте въвели, преди да завършите подаването си. Можете да промените всяка от показаните тук подробности, като щракнете върху бутона за редактиране в горната част на всеки раздел.</p>"
+
+msgid "default.submission.step.uploadFiles"
+msgstr "<p>Качете препринта, който искате да споделите. В допълнение към основната работа, може да пожелаете да качите набори от данни или други допълнителни файлове, които ще помогнат на изследователите да разберат и оценят вашата работа.</p>"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Назначаване на DOI {$pubId} за този {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI {$pubId} е назначен. За да редактирате DOI, посетете <a href=\"{$doiManagementLink}\">Страница за управление на DOI</a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI не може да бъде назначен, защото липсва персонализиран суфикс."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI {$pubId} не може да бъде назначен, защото съдържа неразрешен шаблон."
+
+msgid "doi.editor.assigned"
+msgstr "DOI е назначен за този обект {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Виждате общ вид на DOI. Изберете опцията и запазете формата, за да назначите DOI."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Изчистване"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Сигурни ли сте, че искате да изтриете съществуващия DOI?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI не може да се назначи, защото липсва персонализирания суфикс."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Назначаване"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI трябва да започва с {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "типография"
+
+msgid "doi.editor.doiObjectTypeSubmission"
+msgstr "препринт"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Даденият суфикс на DOI вече е използван за друг публикуван елемент. Моля, въведете уникален суфикс на DOI за всеки елемент."
+
+msgid "doi.editor.missingParts"
+msgstr "Не можете да генерирате DOI, тъй като в една или повече части от шаблона DOI липсват данни."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI трябва да започва с {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI не може да се назначи, защото съдържа неразрешен шаблон."
+
+msgid "doi.editor.preview.objects"
+msgstr "Елемент"
+
+msgid "doi.editor.preview.publication"
+msgstr "DOI за тази публикация ще бъде {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "За тази публикация не е назначен DOI."
+
+msgid "doi.manager.displayName"
+msgstr "DOI обекти"
+
+msgid "doi.manager.settings.description"
+msgstr "Моля, конфигурирайте приставката (плъгинът) за DOI, за да можете да управлявате и използвате DOI в OPS:"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "При достигане на продукционен етап"
+
+msgid "doi.manager.settings.doiObjectsRequired"
+msgstr "Изберете типовете публикации, публикувани на този сървър, на които трябва да бъдат присвоени DOI. Повечето сървъри за препринти присвояват DOI на препринтите, но може да пожелаете да присвоите DOI и на конкретна типография на препринт."
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Преназначаване на DOI идентификатори"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Сигурни ли сте, че искате да изтриете всички съществуващи DOI идентификатори?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Ако промените конфигурацията на вашия DOI, вече назначените DOI идентификатори няма да бъдат засегнати. След като конфигурацията на DOI бъде запазена, използвайте този бутон за изчистване на всички съществуващи DOI идентификатори, така че новите настройки да влязат в сила за съществуващите обекти."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Моля, въведете шаблон за DOI суфикс за типографии."
+
+msgid "doi.manager.settings.doiSuffixPattern"
+msgstr "Въведете персонализиран модел на суфикс за всеки тип публикация. Персонализираният шаблон на суфикс може да използва следните символи за генериране на суфикс:<br><br> <code>%j.%a</code> Препринти<br> <code>%j.%a.g%g</code> Типографии<br><br> Обърнете внимание, че персонализираните суфиксни модели често водят до проблеми при генерирането и депозирането на DOI. Когато използвате персонализиран шаблон на суфикс, внимателно тествайте дали редакторите могат да генерират DOI и ги депозирайте в регистрационна агенция като Crossref. "
+
+msgid "doi.manager.settings.doiSuffixPattern.example"
+msgstr "Например %j.%a може да създаде DOI като 10.1234/server_initials.12345"
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "за типографии"
+
+msgid "doi.manager.settings.doiSuffixPattern.submissions"
+msgstr "за препринти"
+
+msgid "doi.manager.settings.doiVersioning.description"
+msgstr ""
+"Присвояване на нов DOI на всяка версия на публикация? Повечето сървъри за "
+"препринти ще искат да използват опцията по подразбиране (да), за да "
+"гарантират, че версиите на препринта са с правилно присвоени DOI."
+
+msgid "doi.manager.settings.doiVersioning.no"
+msgstr "Не, всички версии на препринта трябва да имат еднакъв DOI."
+
+msgid "doi.manager.settings.doiVersioning.yes"
+msgstr "Да, задайте уникален DOI на всяка версия на препринта."
+
+msgid "doi.manager.settings.enableRepresentationDoi"
+msgstr "Типографии на препринт"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Изберете публикуваните обекти, за които ще се назначава Digital Object Identifiers (DOI):"
+
+msgid "doi.manager.settings.galleysWithDescription"
+msgstr "Типографии на препринт, като например публикуван PDF"
+
+msgid "doi.manager.submissionDois"
+msgstr "DOI на препринти"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "doi.submission.incorrectContext"
+msgstr "Не може да се създаде DOI за следното изпращане на материал: {$pubObjectTitle}. Не съществува в контекста на текущия сървър."
+
+msgid "editor.article.coverImage"
+msgstr "Изображение на корицата"
+
+msgid "editor.issues.pages"
+msgstr "Страници"
+
+msgid "editor.publicIdentificationExistsForTheSameType"
+msgstr "Публичният идентификатор '{$publicIdentifier}' вече съществува за друг обект от същия тип. Моля, изберете уникални идентификатори за обекти от същия тип във вашия сървър."
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "Подадените материали, {$title}, са отхвърлени и изпратени в архива. Всички известия са изпратени, с изключение на тези, които сте избрали да пропуснете."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Всички файлове, които вече са качени на всеки етап на изпращане на материали, могат да бъдат добавени към списъка за корекция, като поставите отметка в квадратчето Включване по -долу и щракнете върху Търсене: всички налични файлове ще бъдат изброени и могат да бъдат избрани за включване."
+
+msgid "editor.submission.schedulePublication"
+msgstr "Публикуване на предпечатния материал"
+
+msgid "editor.submissionArchive"
+msgstr "Архив на подадените материали"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Възложено на модератор"
+
+msgid "emailTemplate.variable.context.contactEmail"
+msgstr "Имейл адрес на основния контакт на сървъра"
+
+msgid "emailTemplate.variable.context.contactName"
+msgstr "Името на основния контакт на сървъра"
+
+msgid "emailTemplate.variable.context.contextName"
+msgstr "Име на сървъра"
+
+msgid "emailTemplate.variable.context.contextSignature"
+msgstr "Имейл подпис на сървъра за автоматизирани имейли"
+
+msgid "emailTemplate.variable.context.contextUrl"
+msgstr "URL адресът към началната страница на сървъра"
+
+msgid "emailTemplate.variable.context.mailingAddress"
+msgstr "Пощенският адрес на основния контакт на сървъра"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Сумата на плащането"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Валутата на сумата на плащането, например USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Името на вида плащане"
+
+msgid "emailTemplate.variable.site.siteTitle"
+msgstr "Име на уебсайта, когато се хоства повече от един сървър"
+
+msgid "emailTemplate.variable.statisticsReportNotify.publicationStatsLink"
+msgstr "Връзка към страницата със статистически данни за препринтите"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nПосетете нашия уебсайт, за да прочетете <a href=\"{$announcementUrl}\"> пълното съобщение </a>."
+
+msgid "emails.announcement.subject"
+msgstr "заглавие {$announcementTitle}"
+
+msgid "emails.editorAssign.body"
+msgstr "<p>Уважаема/и {$recipientName},</p><p>Следният препринт ви е възложен, за да прегледате процеса на проверка в ролята си на модератор.</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$authors}</p><p><b>Резюме</b></p>{$submissionAbstract}<p>Моля, влезте в <a href=\"{$submissionUrl}\">вижте препринта</a>. Използвайте раздела Дискусии, за да се свържете с автора, ако имате въпроси. Моля, публикувайте препринта, след като се уверите, че отговаря на всички изисквания.</p><p>Благодарим ви предварително.</p><p>Сърдечни поздрави,</p>{$contextSignature}"
+
+msgid "emails.editorAssign.subject"
+msgstr "Асоцииран/а сте за модератор на подадена материал до {$contextName}"
+
+msgid "emails.editorDecisionRevertInitialDecline.body"
+msgstr "<p>Уважаеми {$recipientName},</p>\n<p>Решението да отхвърлим вашето изпращане на материал, {$submissionTitle}, е отменено. \nМодератор ще разгледа по-подробно вашето изпращане, \nпреди да реши дали да отхвърли или публикува препринта.</p>\n<p>Понякога случайно може да бъде записано решение за отказ. \nИзвинявам се за объркването, което това може да е причинило.</p>\n<p>Ще се свържем с вас, ако имаме нужда от допълнителна помощ.</p>\n<p>Ако имате въпроси, моля, свържете се с мен от вашето <a href=\"{$authorSubmissionUrl}\">табло за управление на изпращане на материали</a>.</p>\n<p>Сърдечни поздрави,</p>\n<p>{$signature}</p>\n"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Типографското оформление е завършено"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Изпратените материали {$submissionId} са подготвени за публикуване в {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Получихме искане за нулиране на вашата парола към акаунт в {$siteTitle}.<br />\n<br />\nАко не сте направили тази заявка, моля, игнорирайте този имейл и паролата ви няма да бъде променена. Ако искате да зададете нова парола, щракнете върху URL адреса по -долу. <br />\n<br />\nНулиране (reset) на паролата ми : <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Потвърждение за нулиране (reset) на парола"
+
+msgid "emails.postedAck.body"
+msgstr "{$recipientName}:<br />\n<br />\nВашият препринт, &quot;{$submissionTitle}&quot; е публикуван онлайн на {$contextName}.<br />\n<br />\nURL адрес за препринт: <a href=\"{$submissionUrl}\">{$submissionUrl}</a><br />\n<br />\nАко имате въпроси, моля свържете се с мен.<br />\n<br />\n{$contextSignature}"
+
+msgid "emails.postedAck.subject"
+msgstr "Ппотвърждение за публикуван препринт"
+
+msgid "emails.postedNewVersionAck.body"
+msgstr "<p>Уважаема/и {$recipientName},</p><p>Благодарим ви, че публикувахте нова версия на вашия препринт на {$contextName}. Новата версия вече е <a href=\"{$submissionPublishedUrl}\">налична</a>.</p><p>Ако имате въпроси, моля свържете се с мен.</p>{$contextSignature}"
+
+msgid "emails.postedNewVersionAck.subject"
+msgstr "Потвърждение за публикуване на нова версия"
+
+msgid "emails.statisticsReportNotification.body"
+msgstr "\n{$recipientName}, <br />\n<br />\nВашият препринт отчет за {$month}, {$year} вече е наличен. Вашите ключови статистически данни за този месец са по-долу.<br />\n<ul>\n<li>Нови предложения този месец: {$newSubmissions}</li>\n<li>Отхвърлени заявки този месец: {$declinedSubmissions}</li>\n<li>Приети публикации този месец: {$acceptedSubmissions}</li>\n<li>Общо изпращания в системата: {$totalSubmissions}</li>\n</ul>\nВлезте в препринт сървъра, за да видите по-подробни <a href=\"{$editorialStatsLink}\">тенденции</a> и <a href=\"{$publicationStatsLink}\">публикувани статистики за препринти</a>. Приложено е пълно копие на тенденциите за този месец.<br />\n<br />\nС уважение,<br />\n{$contextSignature}"
+
+msgid "emails.statisticsReportNotification.subject"
+msgstr "Активност на препринт сървъра за {$month}, {$year}"
+
+msgid "emails.submissionAck.body"
+msgstr "<p>Уважаема/и {$recipientName},</p><p>Благодарим ви за изпращането до {$contextName}. Получихме вашия препринт, {$submissionTitle}, и модератор ще го види скоро. След като модераторът прегледа подадения материал, той ще публикува препринт информацията или ще се свърже с вас.</p><p>Можете да видите вашето подаване на материал и да проследите напредъка му през редакционния процес на следното място:</p><p>URL за изпращането: <a href=\"{$authorSubmissionUrl}\">{$authorSubmissionUrl}</a></p><p>Ако сте излезли от системата, можете да влезете отново с потребителското име {$recipientUsername}.</p><p>Ако имате въпроси, моля, свържете се с мен от вашето <a href=\"{$authorSubmissionUrl}\">табло за управление на изпращане на материали</a>.</p><p>Благодарим ви, че използвате {$contextName} като място за вашата работа.</p>{$contextSignature}"
+
+msgid "emails.submissionAckCanPost.body"
+msgstr "<p>Уважаема/и {$recipientName},</p><p>Благодарим ви за изпращането до {$contextName}. Това е автоматично съобщение, за да ви уведомим, че сме получили вашия препринт, {$submissionTitle}. Като доверен автор не се изисква модериране, затова ви каним да <a href=\"{$authorSubmissionUrl}\">публикувате своя препринт</a> веднага щом сте готови.</p><p>Ако сте излезли от системата, можете да влезете отново с потребителското име {$recipientUsername}.</p><p>Благодарим ви, че използвате {$contextName} като място за вашата работа.</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.body"
+msgstr "<p>Уважаема/и {$recipientName},</p><p>Вие сте посочени като съавтор на препринт, изпратен до {$contextName}. Подателят, {$submitterName}, предостави следните подробности:</p><p>{$submissionTitle}<br>{$authorsWithAffiliation}</p><p>Ако някоя от тези подробности е неправилна или вие не желаете да бъдете посочени в този препринт, моля, свържете се с мен.</p><p>Благодарим ви, че смятате този сървър за място за вашата работа.</p><p>Сърдечни поздрави,</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Потвърждение за изпращане на материал"
+
+msgid "emails.userRegister.body"
+msgstr "{$recipientName}<br />\n<br />\nВече сте регистриран като потребител с {$contextName}. В този имейл сме включили вашето потребителско име и парола, които са необходими за цялата работа с този сървър през уебсайта му. Във всеки момент можете да поискате да бъдете премахнати от списъка с потребители на сървъра, като се свържете с нас.<br />\n<br />\nПотребителско име: {$recipientUsername}<br />\nПарола: {$password}<br />\n<br />\nБлагодарим ви,<br />\n{$signature}"
+
+msgid "emails.userRegister.subject"
+msgstr "Регистрация на сървъра"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nСъздали сте акаунт с {$contextName}, но преди да можете да започнете да го използвате, трябва да потвърдите изпратения имейл. За да направите това, просто следвайте връзката по -долу: <br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nБлагодарим ви,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Потвърдете акаунта си"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nСъздадохте акаунт с {$siteTitle}, но преди да можете да започнете да го използвате, трябва да потвърдите своя имейл акаунт. За да направите това, просто следвайте връзката по-долу:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nБлагодарим ви,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Потвърдете акаунта си"
+
+msgid "grid.action.addGalley"
+msgstr "Добави типография"
+
+msgid "grid.action.approveProof"
+msgstr "Одобрете тази чернова за включване в типография."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Тази чернова е одобрена за включване в типография."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Одобраване на тази типография за публикация.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Премахване на одобрението на тази типография.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Одобрение на типография"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Одобрено"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Чака одобрение"
+
+msgid "grid.genres.title"
+msgstr "Компоненти на препринт"
+
+msgid "grid.genres.title.short"
+msgstr "Компоненти"
+
+msgid "help.goToEditPage"
+msgstr "Редактиране {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Връщане към резултатите от търсенето"
+
+msgid "index.latestPreprints"
+msgstr "Последни препринти"
+
+msgid "installer.additionalLocalesInstructions"
+msgstr "Изберете всички допълнителни езици, които да поддържате в тази система. Тези езици ще бъдат достъпни за използване от сървъри, хоствани на сайта. Допълнителни езици също могат да бъдат инсталирани по всяко време от интерфейса за администриране на сайта."
+
+msgid "log.editor.archived"
+msgstr "Изпратените материали с идентификатор {$submissionId} бяха архивирани."
+
+msgid "log.editor.decision"
+msgstr "Решение на модератор ({$decision}) за препринт{$submissionId} беше записано от {$editorName}."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} беше асоцииран като редактор за изпратените материали с идентификатор {$submissionId}."
+
+msgid "log.editor.recommendation"
+msgstr "Препоръка на модератор ({$decision}) за препринт{$submissionId} беше записана от {$editorName}."
+
+msgid "log.editor.restored"
+msgstr "Изпратените материали с идентификатор {$submissionId} бяха възстановени в опашката."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} асоциира {$proofreaderName} за коректор на изпратените материали с идентификатор {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} изпрати материали с идентификатор {$submissionId} за насрочване за публикация."
+
+msgid "log.review.reviewAccepted"
+msgstr "Рецензентът {$reviewerName} прие етапа {$round} за рецензия на изпратените материали с идентификатор {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "Рецензентът {$reviewerName} отказа етапа {$round} за рецензия на изпратените материали с идентификатор {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "Крайният срок за етап {$round} за резензия на изпратени материали с идентификатор {$submissionId} от рецензент {$reviewerName} е зададен до {$reviewDueDate}."
+
+msgid "mailable.decision.accept.notifyAuthor.description"
+msgstr "Този имейл уведомява автора, че неговият препринт е приет за публикуване."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.description"
+msgstr "Този имейл уведомява автора, че неговият препринт е отхвърлен и няма да бъде публикуван."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Изпращането е отказано"
+
+msgid "mailable.editorAssigned.description"
+msgstr "Този имейл се изпраща на модератор, когато той автоматично бъде асоцииран към изпратен материал."
+
+msgid "mailable.editorAssigned.name"
+msgstr "Асоцииран модератор (автоматично)"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Типографското оформление е завършено"
+
+msgid "mailable.postedAck.description"
+msgstr "Този имейл се изпраща автоматично до автор, когато препринтът е публикуван онлайн на сървъра."
+
+msgid "mailable.postedAck.name"
+msgstr "Изпратено потвърждение"
+
+msgid "mailable.postedNewVersionAck.description"
+msgstr "Този имейл се изпраща на автора, когато бъде публикувана нова версия на неговия препринт."
+
+msgid "mailable.postedNewVersionAck.name"
+msgstr "Публикувана е нова версия"
+
+msgid "mailable.publicationVersionNotify.description"
+msgstr "Този имейл автоматично уведомява асоциираните модератори, когато бъде създадена нова версия на препринт."
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Създадена е нова версия"
+
+msgid "mailable.statisticsReportNotify.description"
+msgstr "Този имейл се изпраща автоматично ежемесечно до модераторите и сървърните мениджъри, за да им предостави преглед на състоянието на системата."
+
+msgid "mailable.submissionAck.description"
+msgstr "Този имейл се изпраща автоматично до автор, когато той направи изпращане на материал и модераторът трябва да го одобри."
+
+msgid "mailable.submissionAck.name"
+msgstr "Потвърждение за изпращане на материал (предстоящо модериране)"
+
+msgid "mailable.submissionAckCanPost.description"
+msgstr "Този имейл се изпраща автоматично до автора, когато направи изпращане на материал и не е необходимо модериране. Авторът може незабавно да публикува своя препринт."
+
+msgid "mailable.submissionAckCanPost.name"
+msgstr "Потвърждение за изпращане на материал (без изискване за модериране)"
+
+msgid "mailable.validateEmailContext.description"
+msgstr "Този имейл се изпраща автоматично на нов потребител, когато се регистрира на сървъра, когато настройките изискват имейл адресът да бъде валидиран."
+
+msgid "mailable.validateEmailContext.name"
+msgstr "Валидиране на имейл (регистрация на сървъра)"
+
+msgid "manager.distribution.publishingMode"
+msgstr "Режим на публикуване"
+
+msgid "manager.distribution.publishingMode.none"
+msgstr ""
+"OPS няма да се използва за публикуване на съдържанието на сървъра онлайн."
+
+msgid "manager.distribution.publishingMode.openAccess"
+msgstr "Сървърът ще осигури отворен достъп до съдържанието си."
+
+msgid "manager.institutions.noContext"
+msgstr "Тази институция не може да бъде намерена."
+
+msgid "manager.language.confirmDefaultSettingsOverwrite"
+msgstr "Това ще замени всички специфични за локализираните настройки на сървъра, които сте имали за тази езикова локализация"
+
+msgid "manager.language.forms"
+msgstr "Форми"
+
+msgid "manager.language.submissions"
+msgstr "Изпратени материали"
+
+msgid "manager.language.ui"
+msgstr "ПИ (Потребителски интерфейс) - UI"
+
+msgid "manager.manageEmails.description"
+msgstr "Редактиране на съобщенията, изпращани в имейли от този сървър за препринти."
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Тази връзка ще се показва само ако сте попълнили информацията за контакт в Настройки > Контакт."
+
+msgid "manager.payment.options.enablePayments"
+msgstr ""
+"Плащанията ще бъдат активирани за този сървър. Имайте предвид, че "
+"потребителите ще трябва да влязат в системата, за да извършват плащания."
+
+msgid "manager.people.allUsers"
+msgstr "Всички записани потребители"
+
+msgid "manager.people.confirmDisable"
+msgstr "Деактивиране на този потребител? Това ще попречи на потребителя да влезе в системата.\n\nПо желание можете да предоставите на потребителя причина за деактивиране на неговия акаунт."
+
+msgid "manager.people.confirmRemove"
+msgstr "Премахване на този потребител от този сървър? Това действие ще дерегистрира потребителя от всички роли в този сървър."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Запишете съществуващ потребител"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Изберете потребител (или няколко), за да ги слеете с друг потребителски акаунт (например, когато някой има два потребителски акаунта). Профилът (ите), избран (и) първо, ще бъдат изтрити и всички заявки, задания и т.н. ще бъдат приписани на втория акаунт."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Изберете потребител, на когото да приписвате авторските права на предишните потребители, редактирането на задания и т.н."
+
+msgid "manager.people.noAdministrativeRights"
+msgstr "За съжаление нямате администраторски права над този потребител. Това може да се дължи на:\t\t<ul>\t\t\t<li>Потребителят е администратор на сайт</li>\t\t\t<li>Потребителят е активен в сървъри, които не управлявате</li>\t\t</ul>\tТази задача трябва да бъде изпълнена от сайт администратор."
+
+msgid "manager.publication.library"
+msgstr "Библиотека на препринт сървъра"
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Не изисквайте резюмета"
+
+msgid "manager.sections.alertDelete"
+msgstr "Преди този раздел да бъде изтрит, трябва да преместите публикуваните в него препринти в друг раздел."
+
+msgid "manager.sections.confirmDelete"
+msgstr "Сигурни ли сте, че искате да изтриете този раздел за постоянно?"
+
+msgid "manager.sections.create"
+msgstr "Създаване на раздел"
+
+msgid "manager.sections.editorRestriction"
+msgstr "Материали могат да се изпращат само от мениджъри и модератори."
+
+msgid "manager.sections.policy"
+msgstr "Политика на раздела"
+
+msgid "manager.sections.wordCount"
+msgstr "Брой думи"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr ""
+"Ограничете броя на думи в абстракта за този раздел (0 за без ограничение)"
+
+msgid "manager.setup"
+msgstr "Настройки на сървъра"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Съдържание"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Добавяне на \"информация за списанието\""
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Добавяне на елемент от контролнен списък"
+
+msgid "manager.setup.addItem"
+msgstr "Добавяне на елемент"
+
+msgid "manager.setup.addNavItem"
+msgstr "Добавяне на елемент"
+
+msgid "manager.setup.addSponsor"
+msgstr "Добавяне на спонсорираща организация"
+
+msgid "manager.setup.announcements"
+msgstr "Съобщения"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Въведение"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Въведете всяка информация, която искате да се показва на страницата с съобщения."
+
+msgid "manager.setup.contextAbout"
+msgstr "За сървъра"
+
+msgid "manager.setup.contextAbout.description"
+msgstr "Включете всяка информация за вашия сървър, която може да представлява интерес за читатели или автори. Това може да включва вашата политика за отворен достъп, фокуса и обхвата на сървъра, политики за модериране и проверка, известие за авторски права, разкриване на спонсорство, история на сървъра и декларация за поверителност."
+
+msgid "manager.setup.contextInitials"
+msgstr "Инициали на сървъра"
+
+msgid "manager.setup.contextSummary"
+msgstr "Сървър - текстово описание"
+
+msgid "manager.setup.contextSummary.description"
+msgstr "Предложете кратко описание на вашия препринт сървър, за да дадете представа за неговото съдържание и цел."
+
+msgid "manager.setup.contextThumbnail"
+msgstr "Графична икона (миниатюра) за сървъра"
+
+msgid "manager.setup.contextThumbnail.description"
+msgstr ""
+"Малко лого или представяне на сървъра, което може да се използва в списъци "
+"със сървъри."
+
+msgid "manager.setup.contextTitle"
+msgstr "Заглавие на сървъра"
+
+msgid "manager.setup.customizingTheLook"
+msgstr "Стъпка 5. Персонализиране на външния вид"
+
+msgid "manager.setup.details"
+msgstr "Детайли"
+
+msgid "manager.setup.disableSubmissions.description"
+msgstr "Предотвратете потребителите да изпращат нови препринти на сървъра. Изпращанията могат да бъдат деактивирани за отделни раздели на сървъра на страницата с настройки на <a href=\"{$url}\">раздели на сървъра</a>."
+
+msgid "manager.setup.disableSubmissions.notAccepting"
+msgstr "Този сървър не приема изпращания на материали в момента. Посетете настройките на работния процес, за да разрешите изпращанията."
+
+msgid "manager.setup.disableUserRegistration"
+msgstr "Мениджърът на сървъра ще регистрира всички потребителски акаунти."
+
+msgid "manager.setup.discipline"
+msgstr "Академична дисциплина и поддисциплини"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(Напр. История; Образование; Социология; Психология; Културология; Право)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Решение на редактора"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Адрес за грешки (при връщане на имейл)"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Всички имейли, които не могат да се доставят, ще доведат до съобщение за грешка на този адрес."
+
+msgid "manager.setup.emailBounceAddress.disabled"
+msgstr "За да изпраща недоставени имейли до адрес за отхвърляне, администраторът на сайта трябва да активира опцията <code>allow_envelope_sender</code> в конфигурационния файл на сайта. Може да се изисква конфигурация на сървъра, както е посочено в документацията на OPS."
+
+msgid "manager.setup.emailSignature"
+msgstr "Подпис"
+
+msgid "manager.setup.emailSignature.description"
+msgstr "Имейлите, изпратени автоматично от името на сървъра за препринти, ще имат следния добавен подпис."
+
+msgid "manager.setup.emails"
+msgstr "Идентификация на имейли"
+
+msgid "manager.setup.enableAnnouncements.description"
+msgstr "Може да се публикуват съобщения, за да информират читателите за новини и събития на сървъра. Публикуваните съобщения ще се показват на страницата Съобщения."
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Включване на съобщения"
+
+msgid "manager.setup.enableDois.description"
+msgstr "Разрешаване на присвояване на идентификатори на цифрови обекти (DOI) към произведения, публикувани на този сървър."
+
+msgid "manager.setup.enableEnrollmentMasthead.description"
+msgstr "Ако е необходимо, заглавната страница (редакционно каре) може да се генерира автоматично въз основа на регистрациите на потребители, включително началната и крайната дата на заемане на съответната роля. Вижте също Настройки > Сървър > Заглавна страница (редакционно каре)."
+
+msgid "manager.setup.enableUserRegistration"
+msgstr "Посетителите могат да регистрират потребителски акаунт в сървъра."
+
+msgid "manager.setup.focusAndScope"
+msgstr "Фокус и обхват"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "За авторите да индексират работата си"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Изисква се основeн имейл за контакт."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Изисква се основно име за контакт."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Изисква се брой на рецензентите за едно изпращане на материали."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Изисква се имейл за поддръжка."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Изисква се име на лице за поддръжка."
+
+msgid "manager.setup.generalInformation"
+msgstr "Обща информация"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Стъпка 1. Получаване на подробности"
+
+msgid "manager.setup.guidelines"
+msgstr "Ръководство"
+
+msgid "manager.setup.identity"
+msgstr "Идентификация на сървъра за препринти"
+
+msgid "manager.setup.information"
+msgstr "Информация"
+
+msgid "manager.setup.information.description"
+msgstr "Кратки описания на сървъра, предназначени за библиотекари, бъдещи автори и читатели. Те стават достъпни в страничната лента на сайта, когато бъде добавен информационният блок."
+
+msgid "manager.setup.information.forAuthors"
+msgstr "За автори"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "За библиотекари"
+
+msgid "manager.setup.information.forReaders"
+msgstr "За читатели"
+
+msgid "manager.setup.institution"
+msgstr "Организация"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Елементи на страница"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Ограничете броя на елементите (например заявки, потребители или задания за редактиране), които да се показват в списък, преди да показвате следващите елементи на друга страница."
+
+msgid "manager.setup.journalAbbreviation"
+msgstr "Абревиатура на сървъра"
+
+msgid "manager.setup.labelName"
+msgstr "Име на етикета"
+
+msgid "manager.setup.lists"
+msgstr "Списъци"
+
+msgid "manager.setup.look"
+msgstr "Външен вид на списанието"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Управление на основните редакционни стъпки"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Управление и настройки за публикуване"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Не е качен графичен файл."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Не е качена таблица със стилове."
+
+msgid "manager.setup.note"
+msgstr "Забележка"
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.description"
+msgstr "Изпращане на копие от имейла за потвърждение на подаването до основния контакт на този сървър за препринти."
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.disabled.description"
+msgstr "Не е дефиниран основен контакт за този сървър за препринти. Можете да въведете основен контакт в <a href=\"{$url}\">настройките на сървъра за препринти</a>"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Покажи на началната страница"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Колко съобщения да се показват на началната страница. Оставете това празно, за да не се показва нищо."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Връзки със страница"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Ограничете броя на връзките за показване до следващи страници в списък."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN за онлайн версия на списание"
+
+msgid "manager.setup.policies"
+msgstr "Правила"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN за печатно издание"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Ръководство за коректури"
+
+msgid "manager.setup.publisher"
+msgstr "Издател"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Референтни връзки"
+
+msgid "manager.setup.resetPermissions"
+msgstr "Нулиране на разрешенията за препринти"
+
+msgid "manager.setup.resetPermissions.confirm"
+msgstr "Сигурни ли сте, че искате да нулирате данните за разрешения за всички препринти? Това действие не може да бъде отменено."
+
+msgid "manager.setup.resetPermissions.description"
+msgstr "Премахнете декларацията за авторски права и информацията за лиценза за всеки публикуван препринт, като ги върнете към текущите настройки по подразбиране на сървъра. Това ще премахне завинаги цялата предишна информация за авторски права и лицензи, приложена към препринтите. В някои случаи може да не ви е разрешено по закон да лицензирате повторно работа, която е била публикувана под различен лиценз. Моля, бъдете внимателни, когато използвате този инструмент и се консултирайте с правни специалисти, ако не сте сигурни какви права притежавате върху препринтите, публикувани на вашия сървър."
+
+msgid "manager.setup.resetPermissions.success"
+msgstr "Разрешенията за препринти бяха успешно нулирани."
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Потребителите трябва да бъдат регистрирани и да влизат в системата, за да видят съдържание с отворен достъп."
+
+msgid "manager.setup.restrictSiteAccess"
+msgstr "Потребителите трябва да са регистрирани и да влязат в системата, за да видят сайта на сървъра."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Ръководство за рецензенти"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Автоматични напомняния по имейл"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Ограничаване на достъпа до файлове"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Рецензентите няма да получат достъп до изпратените материали, докато не се съгласят да направят рецензия."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Директен (one-click) достъп на рецензент"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Включете защитена връзка в поканата по имейл до рецензенти."
+
+msgid "manager.setup.searchDescription.description"
+msgstr "Предоставете кратко описание (50-300 знака) на сървъра, което търсачките могат да показват, когато го изброяват в резултатите от търсенето."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Индексиране на търсенето"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Помогнете на търсачките като Google да открият и покажат вашия сайт. Насърчаваме ви да изпратите своята <a href=\"{$sitemapUrl}\" target=\"_blank\">карта на сайта</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Раздели и редактори на раздели"
+
+msgid "manager.setup.selectCountry"
+msgstr "Изберете държавата, в която се намира този сървър, или държавата на пощенския адрес за сървъра или издателя."
+
+msgid "manager.setup.serverAbbreviation"
+msgstr "Абревиатура на сървъра"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Винаги показвайте връзки към типография и посочете ограничен достъп."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Достъп до сайта"
+
+msgid "manager.setup.siteAccess.viewContent"
+msgstr "Преглед на съдържанието на препринти"
+
+msgid "manager.setup.sponsoringOrganization"
+msgstr "Спонсорираща организация"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(Например фотосинтеза; черни дупки; проблем с четирицветна карта; байесова теория)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Ключови думи"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Дайте примери за ключови думи или теми като ръководство за авторите"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Ръководство за изпращане на материали"
+
+msgid "manager.setup.submissions.description"
+msgstr "Авторски указания, авторски права и индексиране (включително регистрация)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(Напр. Историческо проучване; квази-експериментален; литературен анализ; анкета/интервю)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Тип (метод/подход)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Дайте примери за подходящи видове изследвания, методи и подходи за тази област"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Текст към изображението"
+
+msgid "manager.setup.useStyleSheet"
+msgstr "Лист със стилове за сървъра"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Текст на заглавието"
+
+msgid "manager.setup.userRegistration"
+msgstr "Регистрация на потребители"
+
+msgid "manager.setup.workflow.forTheEditorsHelp.description"
+msgstr "Следното се показва на авторите по време на стъпката За читатели, когато те са помолени да предоставят метаданни като ключови думи, информация за лицензиране и други подробности, за да помогнат при откриването и модерирането."
+
+msgid "navigation.infoForAuthors"
+msgstr "За автори"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Информация за автори"
+
+msgid "navigation.infoForLibrarians"
+msgstr "За библиотекари"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Информация за библиотекари"
+
+msgid "navigation.skip.about"
+msgstr "Прескачане към информацията за сървъра"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Чака одобрение."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Назначете потребител да създава типографии, като използвате връзката "
+"Присвояване(Assign) в списъка с участници (Participants)."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "В очакване на типографии."
+
+msgid "notification.type.editing"
+msgstr "Събития във връзка с редактирането"
+
+msgid "notification.type.editorAssignmentTask"
+msgstr "Изпратен е нов препринт, на който трябва да бъде назначен модератор."
+
+msgid "notification.type.public"
+msgstr "Публични съобщения"
+
+msgid "notification.type.reviewing"
+msgstr "Събития във връзка с рецензирането"
+
+msgid "notification.type.site"
+msgstr "Събития във връзка със сайта"
+
+msgid "notification.type.submissionSubmitted"
+msgstr "Изпратен е нов препринт: \"{$title}\"."
+
+msgid "notification.type.submissions"
+msgstr "Събития във връзка с изпращането на материали"
+
+msgid "notification.type.userComment"
+msgstr "Читател направи коментар за \"{$title}\""
+
+msgid "preprint.entry"
+msgstr "Препринт запис"
+
+msgid "publication.copyrightYearBasis.issueDescription"
+msgstr "Годината на авторските права ще бъде зададена автоматично, когато това бъде публикувано."
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr "Годината на авторските права ще бъде зададена автоматично въз основа на публикуваната дата."
+
+msgid "publication.datePublished"
+msgstr "Дата на изпращане/публикуване"
+
+msgid "publication.editDisabled"
+msgstr "Тази версия е публикувана и не може да се редактира."
+
+msgid "publication.editorEditWarning"
+msgstr "Предупреждение: Тази версия е публикувана. Редактирането ѝ може да повлияе на публикуваното съдържание."
+
+msgid "publication.event.published"
+msgstr "Изпратените материали бяха публикувани."
+
+msgid "publication.event.scheduled"
+msgstr "Изпратените материали бяха насрочени за публикуване."
+
+msgid "publication.event.unpublished"
+msgstr "Изпратените материали бяха снети от публикуване."
+
+msgid "publication.event.versionPublished"
+msgstr "Нова версия беше публикувана."
+
+msgid "publication.event.versionScheduled"
+msgstr "Нова версия беше насрочена за публикуване."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Тази версия беше снета от публикуване и вече не е публично достъпна."
+
+msgid "publication.galley.downloads"
+msgstr "Сваляния: {$downloads}"
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (неактивен)"
+
+msgid "publication.invalidSubmission"
+msgstr "Изпращането за този препринт не можа да бъде намерено."
+
+msgid "publication.publish"
+msgstr "Публикуване"
+
+msgid "publication.publish.confirmation"
+msgstr "Всички изисквания са спазени. Сигурни ли сте, че искате да публикувате това?"
+
+msgid "publication.publish.requirements"
+msgstr "Следните изисквания трябва да бъдат изпълнени, преди материалите да могат да бъдат публикувани."
+
+msgid "publication.publishedIn"
+msgstr "Публикувано в <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.relation.description"
+msgstr "Моля, посочете дали този препринт е бил публикуван или изпратен за публикуване другаде."
+
+msgid "publication.relation.label"
+msgstr "Статус на връзките"
+
+msgid "publication.relation.none"
+msgstr "Този препринт не е публикуван другаде."
+
+msgid "publication.relation.published"
+msgstr "Този препринт е бил публикуван другаде."
+
+msgid "publication.relation.vorDoi"
+msgstr "DOI на публикувания препринт"
+
+msgid "publication.required.declined"
+msgstr "Отхвърлено изпращане на материали не може да бъде публикувано."
+
+msgid "publication.scheduledIn"
+msgstr "Насрочено за публикуване в <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.status.published"
+msgstr "Изпратени"
+
+msgid "publication.status.unscheduled"
+msgstr "Разсрочени"
+
+msgid "publication.unpublish"
+msgstr "Снемане от публикация"
+
+msgid "publication.unpublish.confirm"
+msgstr "Сигурни ли сте, че материалът искате да бъде снет от публикуване?"
+
+msgid "publication.unschedule.confirm"
+msgstr "Сигурни ли сте, че не искате материалът да бъде насрочен за публикуване?"
+
+msgid "publication.version.details"
+msgstr "Подробности за версия {$version}"
+
+msgid "reviewer.article.recommendation"
+msgstr "Препоръка"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Стъпки за рецензиране"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Изберете препоръка и изпратете резензията, за да завършите процеса. Трябва да въведете рецензията или да качите файл, преди да изберете препоръка."
+
+msgid "search.authorDetails"
+msgstr "Информация за автора"
+
+msgid "search.cli.rebuildIndex.indexing"
+msgstr "Индексиране \"{$serverName}\""
+
+msgid "search.results.orderBy"
+msgstr "Подреждане на резултатите по"
+
+msgid "search.results.orderBy.article"
+msgstr "Заглавие на препринт"
+
+msgid "search.results.orderBy.author"
+msgstr "Автор"
+
+msgid "search.results.orderBy.date"
+msgstr "Дата на публикуване"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Популярност (без ограничение за период)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Популярност (за последния месец)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Релевантност"
+
+msgid "search.results.orderDir.asc"
+msgstr "Възходящ ред"
+
+msgid "search.results.orderDir.desc"
+msgstr "Низходящ ред"
+
+msgid "search.searchFor"
+msgstr "Търсене на препринти за"
+
+msgid "section.abbreviation"
+msgstr "Абревиатура"
+
+msgid "section.any"
+msgstr "Произволен раздел"
+
+msgid "section.description"
+msgstr "Раздел архив - описание"
+
+msgid "section.pathDescription"
+msgstr "URL път на раздела. Използвайте тирета (-) вместо интервали."
+
+msgid "section.emptySection"
+msgstr "Все още нищо не е публикувано в този раздел."
+
+msgid "section.section"
+msgstr "Раздел (Секция)"
+
+msgid "section.title"
+msgstr "Заглавие на раздел"
+
+msgid "site.noJournals"
+msgstr "Няма налични сървъри."
+
+msgid "site.upgradeAvailable.admin"
+msgstr "Налична е нова версия на OPS! В момента използвате OPS {$currentVersion}. Най-новата версия е OPS {$latestVersion}. Моля, посетете <a href=\"https://pkp.sfu.ca/ops/ops_download/\" target=\"_new\">тази страница</a>, за да изтеглите най-новата версия и да намерите инструкции за надстройка."
+
+msgid "site.upgradeAvailable.manager"
+msgstr "Налична е нова версия на OPS! В момента използвате OPS {$currentVersion}. Най-новата версия е OPS {$latestVersion}. Моля, свържете се с вашия администратор на сайта ({$siteAdminName}, <a href=\"mailto:{$siteAdminEmail}\">{$siteAdminEmail}</a>), за да ги уведомите за тази нова версия. Повече информация можете да намерите <a href=\"https://pkp.sfu.ca/ops/ops_download/\" target=\"_new\">тук</a>."
+
+msgid "stats.context.downloadReport.description"
+msgstr "Изтеглете CSV/Excel електронна таблица със статистически данни за използването на този сървър, отговарящи на следните параметри."
+
+msgid "stats.context.downloadReport.downloadContext"
+msgstr "Изтеглете статистическата информация за сървъра"
+
+msgid "stats.context.downloadReport.downloadContext.description"
+msgstr "Брой показвания на индексните страници на сървъра."
+
+msgid "stats.context.tooltip.label"
+msgstr "Относно сървърните статистики"
+
+msgid "stats.context.tooltip.text"
+msgstr "Брой посетители, разглеждащи индексната страница на сървъра."
+
+msgid "stats.contextStats"
+msgstr "Статистика на сървъра"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Публикувани материали"
+
+msgid "stats.publicationStats"
+msgstr "Статистики за препринти"
+
+msgid "stats.publications.abstracts"
+msgstr "Резюмета"
+
+msgid "stats.publications.countOfTotal"
+msgstr "{$count} от {$total} препринта"
+
+msgid "stats.publications.details"
+msgstr "Подробности за препринт"
+
+msgid "stats.publications.downloadReport.description"
+msgstr "Изтеглете CSV/Excel електронна таблица със статистически данни за използване за препринти, съответстващи на следните параметри."
+
+msgid "stats.publications.downloadReport.downloadSubmissions"
+msgstr "Сваляне на статистическата информация за препринти"
+
+msgid "stats.publications.downloadReport.downloadSubmissions.description"
+msgstr "Брой на абстрактните изгледи и изтеглянията на файлове за всеки препринт."
+
+msgid "stats.publications.none"
+msgstr "Не бяха открити препринти със статистически данни за употреба, съответстващи на тези параметри."
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Общо прегледи на резюмета по дата"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Общо прегледи на файлове по дата"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "За автор и редактор"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Само за редактор"
+
+msgid "submission.complete"
+msgstr "Одобрено"
+
+msgid "submission.copyediting"
+msgstr "Стилова корекция"
+
+msgid "submission.copyright.description"
+msgstr "Моля, прочетете и разберете условията за авторско право за изпращане на този сървър за препринти."
+
+msgid "submission.copyrightHolder.description"
+msgstr "Авторските права ще бъдат присвоени автоматично на {$copyright}, когато материалът бъде публикуван."
+
+msgid "submission.copyrightOther.description"
+msgstr "Преотстъпете авторски права за публикувани материали на следната страна."
+
+msgid "submission.dashboard.view.published"
+msgstr "Публикувано"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "Насрочени за публикуване"
+
+msgid "submission.dates"
+msgstr "Изпратено {$submitted} - Публикувано {$published}"
+
+msgid "submission.forTheEditors"
+msgstr "За читатели"
+
+msgid "submission.incomplete"
+msgstr "Чака одобрение"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "URL адрес на отдалечено хоствано съдържание"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Това оформление ще бъде достъпно като отделен уебсайт."
+
+msgid "submission.license.description"
+msgstr "Лицензът ще бъде зададен автоматично на <a href='{$licenseUrl}' target='_blank'>{$licenseName}</a>, когато материалът бъде публикуван."
+
+msgid "submission.licenseUrl.missing"
+msgstr "Не е избран лиценз."
+
+msgid "submission.metadataDescription"
+msgstr "Тези спецификации се основават на набора метаданни Dublin Core, международен стандарт, използван за описване на съдържание."
+
+msgid "submission.numberOfVersions"
+msgstr "Версии: {$numberOfVersions}"
+
+msgid "submission.pageProofs"
+msgstr "Коректура"
+
+msgid "submission.publication"
+msgstr "Препринт"
+
+msgid "submission.publications"
+msgstr "Препринти"
+
+msgid "submission.queries.production"
+msgstr "Продукционни дискусии"
+
+msgid "submission.round"
+msgstr "Кръг (цикъл)&nbsp;{$round}"
+
+msgid "submission.search"
+msgstr "Търсене на препринт"
+
+msgid "submission.sectionNotFound"
+msgstr "Разделът за това изпращане на материали не можа да бъде намерен."
+
+msgid "submission.sectionOptions"
+msgstr "Опции за раздела"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Само на редакционния екип е разрешено да изпраща материали в този раздел."
+
+msgid "submission.stage.published"
+msgstr "Публикувано"
+
+msgid "submission.status.published"
+msgstr "Публикувано"
+
+msgid "submission.status.scheduled"
+msgstr "Насрочено"
+
+msgid "submission.submit.complete.canPost"
+msgstr ""
+"Благодарим ви, че изпратихте своя препринт. Вече можете да <a href=\""
+"{$workflowUrl}\">публикувате своя препринт</a> публично."
+
+msgid "submission.submit.contributorRole"
+msgstr "Роля на изпращача"
+
+msgid "submission.submit.coverNote"
+msgstr "Коментари за модератора"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Започване на ново изпращане на материали в"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Ново изпращане на материали"
+
+msgid "submission.submit.noContext"
+msgstr "Сървърът на това изпращане на материали не можа да бъде намерен."
+
+msgid "submission.submit.privacyStatement"
+msgstr "Декларация за поверителност на списанието"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Контролен списък за изпращаните материали"
+
+msgid "submission.submit.userGroup"
+msgstr "Изпращане в ролята ми на..."
+
+msgid "submission.title"
+msgstr "Заглавие на препринт"
+
+msgid "submission.upload.fileContents"
+msgstr "Препринт компонент"
+
+msgid "submission.upload.selectComponent"
+msgstr "Изберете компонент за препринт"
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Добавете всякаква информация, която смятате, че нашите модератори трябва да знаят, преди да публикуват вашия препринт."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "Сигурни ли сте, че искате да изпратите <strong>{$title}</strong> в <strong>{$context}</strong>? След като изпратите материала, модератор ще прегледа препринта, преди да го публикува онлайн."
+
+msgid "submission.wizard.confirmSubmit.canPublish"
+msgstr ""
+"Сигурни ли сте, че искате да изпратите <strong>{$title}</strong> в "
+"<strong>{$context}</strong>? След като изпратите материала, ще можете да "
+"прегледате изпратеното и да го публикувате онлайн."
+
+msgid "submission.wizard.sectionClosed.message"
+msgstr "{$contextName} не приема изпращания в секцията {$section}. Ако имате нужда от помощ за възстановяване на изпратеното от вас, моля, свържете се с <a href=\"mailto:{$email}\">{$name}</a>."
+
+msgid "submissions.published"
+msgstr "Изпратени"
+
+msgid "submissions.queuedReview"
+msgstr "В процес на рецензия"
+
+msgid "user.authorization.noContext"
+msgstr "Няма сървър в контекст!"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Търсената типография не можа да бъде намерена."
+
+msgid "user.noRoles.selectUsersWithoutRoles"
+msgstr "Включете потребители без роли в този сървър."
+
+msgid "user.profile.form.hideOtherContexts"
+msgstr "Скриване на други сървъри"
+
+msgid "user.profile.form.showOtherContexts"
+msgstr "Регистриране на други сървъри"
+
+msgid "user.profile.profileImage"
+msgstr "Изображение на профила"
+
+msgid "user.register.contextsPrompt"
+msgstr "В кои сървъри на този сайт бихте искали да се регистрирате?"
+
+msgid "user.register.form.missingContextConsent"
+msgstr "Трябва да се съгласите с декларацията за поверителност за всеки сървър, на който се регистрирате."
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Трябва да приемете декларацията за поверителност на този сайт."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Въведената от вас парола не е достатъчно дълга."
+
+msgid "user.register.form.privacyConsentThisContext"
+msgstr "Да, съгласен/а съм данните ми да бъдат събирани и съхранявани съгласно <a href=\"{$privacyUrl}\" target=\"_blank\">декларацията за поверителност</a> на този сървър."
+
+msgid "user.register.noContextReviewerInterests"
+msgstr "Ако сте поискали да бъдете рецензент, моля, въведете вашите интереси по темата."
+
+msgid "user.register.otherContextRoles"
+msgstr "Искане за следните роли."
+
+msgid "user.register.privacyStatement"
+msgstr "Декларация за поверителност"
+
+msgid "user.register.registrationDisabled"
+msgstr "В момента този сървър не приема потребителски регистрации."
+
+msgid "user.register.reviewerInterests"
+msgstr "Идентифицирайте интересите за рецензиране (основни области и методи на изследване):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Да, заявете ролята {$userGroup}."
+
+msgid "user.role.manager"
+msgstr "Мениджър"
+
+msgid "user.role.subEditor"
+msgstr "Модератор"
+
+msgid "user.role.subEditors"
+msgstr "Модератори"
+
+msgid "section.default.title"
+msgstr "Препринти"
+
+msgid "section.default.abbrev"
+msgstr "АБРЕВ"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Първоначалното подаване на материали е завършено."
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>Уважаеми, {$recipientName},</p><p>Следнотите материали са изпратени и нямат асоцииран редактор.</p><p><a href=\"{$submissionUrl}\">\"{$submissionTitle}\"</a><br />{$authors}</p><p><b>Резюме</b></p>{$submissionAbstract}<p>Моля, посочете редактор, който ще отговаря за изпращането като щракнете върху заглавието по-горе и зададете редактор в секцията „Участници“.</p><hr><p>Това е автоматичен имейл от <a href=\"{$contextUrl}\">{$contextName}</a>. </p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "За постъпило ново изпращане на материали трябва да бъде назначен редактор: \"{$submissionTitle}\""
+
+msgid "mailable.authorPublicationPublished.name"
+msgstr "Изпратен препринт"
+
+msgid "mailable.authorPublicationPublished.subject"
+msgstr "Изпратен препринт"
+
+msgid "section.sections"
+msgstr "Раздели (Секции)"
+
+msgid "api.dois.400.noRegistrationAgencyConfigured"
+msgstr "За този сървър не е конфигурирана агенция за регистрация на DOI."
+
+msgid "site.journalView"
+msgstr "Преглед на сървър"
+
+msgid "about.aboutOJSJournal"
+msgstr ""
+"Този сървър използва Open Preprint Systems {$ojsVersion}, който е софтуер с "
+"отворен код за управление на сървър за препринти, разработен, поддържан и "
+"свободно разпространяван от Public Knowledge Project под GNU General Public "
+"License. Посетете уебсайта на PKP, за да <a href=\"https://pkp.sfu.ca\""
+">научите повече за софтуера</a>. Моля, <a href=\"{$contactUrl}\">свържете се "
+"директно със сървъра</a> с въпроси относно сървъра и изпращането на "
+"препринти."
+
+msgid "about.aboutOJSSite"
+msgstr ""
+"Този сайт използва Open Preprint Systems {$ojsVersion}, който е софтуер с "
+"отворен код за управление на сървър за препринти, разработен, поддържан и "
+"свободно разпространяван от Public Knowledge Project под GNU General Public "
+"License. Посетете уебсайта на PKP, за да <a href=\"https://pkp.sfu.ca\""
+">научите повече за софтуера</a>. Моля, свържете се директно със сайта с "
+"въпроси относно неговите сървъри и изпращане на препринти."

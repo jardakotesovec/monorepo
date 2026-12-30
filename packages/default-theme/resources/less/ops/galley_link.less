@@ -1,0 +1,56 @@
+// Styles applying to an issue table of contents view.
+.obj_galley_link {
+	&:extend(.cmp_button_wire);
+	font-size: 1.1em;
+	padding: 0.25em 1em;
+	font-weight: @bold;
+	background: @primary;
+	color: #fff;
+
+	&:hover,
+	&:focus {
+		&:extend(.cmp_button_wire:hover);
+		background: #fff;
+		color: @text;
+	}
+
+	&:before {
+		.fa();
+		content: @icon-file-text-o;
+		margin-right: 0.25em;
+	}
+
+	&.pdf:before {
+		content: @icon-file-pdf-o;
+	}
+
+	&.restricted {
+		&:before {
+			.fa();
+			content: @icon-lock;
+			color: @offset;
+		}
+
+		&:hover,
+		&:focus {
+			background: @offset;
+			color: #fff;
+
+			&:before {
+				color: #fff;
+			}
+		}
+	}
+}
+
+.obj_galley_link_supplementary {
+	.cmp_button_text(@icon-file-text-o);
+	padding-right: 0;
+	padding-left: @double;
+
+	&:after {
+		right: auto;
+		left: 0;
+		text-align: left;
+	}
+}

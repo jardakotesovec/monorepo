@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.subscription.displayName"
+msgstr "Tellimuste plokk"
+
+msgid "plugins.block.subscription.blockTitle"
+msgstr "Tellimus"
+
+msgid "plugins.block.subscription.providedBy"
+msgstr "Ligipääs võimaldatud asutusele: {$institutionName}"
+
+msgid "plugins.block.subscription.comingFromIP"
+msgstr "Ligipääs asukohast: {$ip}"
+
+msgid "plugins.block.subscription.loginToVerifySubscription"
+msgstr "Logi sisse ei näha vaid tellijatele mõeldud ressursse."
+
+msgid "plugins.block.subscription.subscriptionRequired"
+msgstr "Tellimus on vajalik, et ligi pääseda teatud ressurssidele."
+
+msgid "plugins.block.subscription.subscriptionRequired.learnMore"
+msgstr "Loe rohkem"

@@ -1,0 +1,77 @@
+msgid ""
+msgstr ""
+"Language: cnr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.contact"
+msgstr "Kontakt"
+
+msgid "article.abstract"
+msgstr "Sažetak"
+
+msgid "article.authors"
+msgstr "Autori"
+
+msgid "article.details"
+msgstr "Detalji"
+
+msgid "article.metadata"
+msgstr "Metapodaci"
+
+msgid "article.subject"
+msgstr "Ključne riječi"
+
+msgid "common.payment"
+msgstr "Plaćanje"
+
+msgid "editor.article.coverImage"
+msgstr "Slika naslovne strane"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Obrasci"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Korisnici moraju biti registrovani i prijavljeni da bi pristupili sadržaju "
+"otvorenog pristupa."
+
+msgid "reviewer.article.recommendation"
+msgstr "Preporuka"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Koraci recenzije"
+
+msgid "search.authorDetails"
+msgstr "Detalji o autoru"
+
+msgid "search.results.orderBy"
+msgstr "Poređaj rezultate po"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Za autora i urednika"
+
+msgid "submission.copyediting"
+msgstr "Lektura"
+
+msgid "submission.logType.review"
+msgstr "Tekst recenzije"
+
+msgid "submissions.published"
+msgstr "Objavljeno"
+
+msgid "user.profile.profileImage"
+msgstr "Slika profila"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Morate prihvatiti izjavu o privatnosti ove stranice."
+
+msgid "editor.issues.pages"
+msgstr "Strane"

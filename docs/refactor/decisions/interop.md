@@ -10,10 +10,12 @@ Numbers like I14 are findings of study 07, numbers like U63-A8 of the specs.
 |---|---|---|---|---|---|
 | X3 | Two imports at the same time can create the same section twice | One import per journal at a time, the next one waits | | fix | `Runner` |
 | X4 | Some errors stop the import, some only remove a part, some are reported after a good import (I12) | An error means that nothing came in, a warning that something was left out or changed. All errors of the file are listed with the article and nothing stops at the first one | | fix | `Report`, `Runner` |
+| X6 | The list to choose from can be narrowed by the stage of a submission | Only by the stages that the application has: a journal is not asked for an internal review | | fix | `SubmissionChoices` |
 
 ### Native XML
 
-The format is that of 3.6, without changes, and files of 3.3 to 3.5 can be read.
+The format is that of 3.6, without changes, and files of 3.3 to 3.5 can be read. The same code writes and reads preprints. What is
+different there is in [the decisions of OPS](../../shared-core/decisions/ops.md), from 250.
 
 | # | Before | Now | Why | Status | Where |
 |---|---|---|---|---|---|
@@ -26,14 +28,18 @@ The format is that of 3.6, without changes, and files of 3.3 to 3.5 can be read.
 | X17 | The title gets its prefix twice (I10) | Export without the prefix. An import removes it from titles of older files | | fix | `PublicationWriter`, `Publications` |
 | X18 | Published articles come in at the stage Production (I11) | Done, if the current version is a published version of record | | fix | `Articles` |
 | X19 | Without a date of publication the version has none | That of the issue, or today, with a warning | Published things need a date | choice | `Publications` |
-| X20 | An unknown genre drops the file (I14) | The first genre of the journal, with a warning | A file is worth more than its type | choice | `ArticleFiles` |
-| X21 | Numbers of source files are copied (I14) | They are mapped to the new files at the end | | fix | `ArticleFiles` |
+| X20 | An unknown genre drops the file (I14) | The first genre of the journal, with a warning | A file is worth more than its type | choice | `SubmissionFiles` |
+| X21 | Numbers of source files are copied (I14) | They are mapped to the new files at the end | | fix | `SubmissionFiles` |
 | X22 | Files of reviews, discussions and decisions are left out with an error | The same, with a warning. The format has no place for reviews and discussions | The format has no place for reviews and discussions. A whole submission with its reviews would need a new one | choice | `FileWriter` |
 | X23 | Address in use (`url_path`): an error of the database | Left out with a warning | | fix | `Import\Identifiers` |
 | X25 | Options of the command: no embedding, or addresses | `--option=embed=0` writes the paths of the files. `use-file-urls` is gone | The addresses needed a sign-in | choice | `WritesFile` |
 | X27 | A contributor without a given name stops the import | One name is enough. It is copied to the language of the submission if it is missing there | | choice | `Contributors` |
 | X28 | Imported articles notify nobody | The same. They are put into the search index, and their log has "imported" | | choice | `SubmissionImported` |
 | X29 | A person without an email address or a country, or an organisation without a country, comes in with a message | The same, as a warning. Nothing is said about people without a role or articles in no issue in files that this version wrote (U63 A8) | The form for contributors asks for both, so somebody has to add them | fix | `Contributors::reportWhatIsMissing()` |
+| X30 | An import loses the consent of the author to a galley (`approved`) and the supporting agencies, although the file has them | They come in | | fix | `Representations`, `Publications` |
+| X31 | An organisation is written by its name alone if this installation has not loaded the list of ROR, or not this entry | With its ROR ID and the names that are known here | | fix | `PublicationWriter` |
+| X32 | 3.6 writes the revisions of a file from the newest to the oldest and reads them as they come, so that they change their order | They come in by their numbers, the oldest first | | fix | `SubmissionFiles` |
+| X33 | A draft gets 1 January 1970 as the date on which it was submitted | It has none, also when it comes from 3.6 | | fix | `Submissions` |
 
 ### Users XML
 
@@ -52,7 +58,7 @@ The format is that of 3.6, without changes, and files of 3.3 to 3.5 can be read.
 | # | Before | Now | Why | Status | Where |
 |---|---|---|---|---|---|
 | R1 | Without an answer the DOI stays "submitted" for ever (D19) | Asked again until there is an answer. What is refused, or not answered for days, is an error with its reason | | fix | `CheckDeposit`, `CrossrefAgency` |
-| R2 | A DOI that several versions share is sent twice with versioning on (A8) | Once, with the newest version | | fix | `plugins/crossref` |
+| R2 | A DOI that several versions share is sent twice with versioning on (A8) | Once, with the newest version | | fix | `packages/plugins/crossref` |
 | R3 | Versioning or Crossmark without the DOI of the update policy gives invalid XML (A9) | It has to be entered when one of them is switched on. While it is empty, e.g. from 3.6, Crossmark is left out of the XML | | fix | `CrossrefPlugin::checkSettings()` |
 | R4 | A review can be sent although its article has no DOI | Refused, with that reason | Crossref cannot connect it | fix | `CrossrefAgency` |
 | R6 | The Crossmark button is in the template of the article | A block of the article page that managers place in the options of the theme | Themes decide where things are | choice, please review: after the upgrade it has to be chosen | `crossmark` block |
@@ -118,6 +124,13 @@ The format is that of 3.6, without changes, and files of 3.3 to 3.5 can be read.
 | R107 | Always all of the journal, collected in memory | The same, or from and until a day: date of submission for articles, date of the request for reviews. The file is sent while it is read | | choice | `DateRange` |
 | R108 | COUNTER as a file for "The World" | Also for one institution | The numbers are there | choice | `CounterReport` |
 | R109 | The agencies of an article are always empty. The comments of a reviewer are in the line of every round. An institution whose contact has no country ends the report of subscriptions | Each is right | | fix | the three reports |
+| R220 | A feed names the copyright of a work that has no holder: "Copyright (c) 2026" | The line is left out | It says nothing | fix | `WorkFeed` |
+| R222 | `<docs>` in RSS 2.0 leads to an address at Harvard that has moved | To rssboard.org, where the description is | | fix | `Rss2Writer` |
+| R223 | Keywords that were added later with the same place are in any order | In the order of the editors, and of their numbers where that is the same | | fix | `TermRow` |
+| R224 | The report of articles names a decision in words of its own | As the workflow does | One name for one thing | choice | `ArticlesReport` |
+| R225 | The report of reviews has the title without the subtitle | The whole title, as in the other reports | | choice | `ReviewsReport` |
+| R226 | The report of articles writes countries in the long form of ISO: "Iran, Islamic Republic of" | As the forms do: "Iran" | One name for one thing | choice | `ArticlesReport` |
+| R227 | The date, `published` and the attributes of feeds, the column "Updated" and the order of the roles in the report of users | The same again. "Updated" is empty, as in 3.6 for everybody who did not change their profile | Programs read these files | same | `packages/core/src/Feeds`, `UserReport` |
 
 ### Publication Facts Label
 
@@ -195,11 +208,11 @@ The format is that of 3.6, without changes, and files of 3.3 to 3.5 can be read.
 
 ## Plugin platform
 
-What an outside developer missed who wrote `tests/fixtures/example-plugins/funding` from [plugins.md](../plugins.md).
+What an outside developer missed who wrote `packages/plugins/tests/funding` from [plugins.md](../plugins.md).
 
 | # | Before | Now | Why | Status | Where |
 |---|---|---|---|---|---|
-| P1 | The examples for developers are plugins in repositories of their own | One example in the tests. The tests install it, so it cannot become outdated, and no installation has it | | choice | `ExamplePluginTest` |
+| P1 | The examples for developers are plugins in repositories of their own | One example in the tests. The tests install it, so it cannot become outdated, and no installation has it. It works in OJS, OMP and OPS | | choice | `packages/plugins/tests/funding` |
 | P2 | A plugin changes a form by a hook in PHP | `extendForm()` and `addPublicationTab()` in the script. An extension of a form works from its first moment on, not only after it is made again | Each plugin would have written the same lines | fix | `registry.js`, `builtFormStore.js` |
 | P3 | A plugin installs the texts of its emails in all languages | They are messages of the plugin until somebody changes them | Nothing to install, update or remove | choice | `MailType`, `EmailTexts` |
 | P4 | Each plugin has a configuration and packages for its build | `npm run build:plugin plugins/{name}` | The files were the same | choice | `buildPlugin.mjs` |
@@ -213,3 +226,12 @@ What an outside developer missed who wrote `tests/fixtures/example-plugins/fundi
 | P13 | A plugin keeps an incomplete draft or version back, but afterwards everything can be taken away again | The event `CheckingMetadata`. What was missing before does not keep anybody from another correction | The rule for the core's own metadata | fix | `UpdatePublicationRequest::checkTexts()` |
 | P14 | `ojs:search:rebuild` built the index without the plugins of the journal | With them, and `SearchComposing` for more texts | There was no current journal | fix | `UpdateSearchIndex` |
 | P15 | The description of the API did not say what can be sent for a version, and nothing of the fields of plugins in requests | All that somebody with every permission can send, with all installed plugins | The rules could not be asked for without a submission | fix | `ExampleRoute` |
+| P16 | An error in a plugin that shows something takes the whole page away | The part is left out and the error is in the log. That holds for slots, blocks, listeners to `HeadComposing` and classes that nobody can make, not for actions, where a listener can refuse, nor for the rules by which authors post on a server | Readers should not lose the article because a counter fails | fix | `OptionalParts` |
+| P17 | A plugin is loaded wherever its directory lies | `plugin.json` has to say for which applications it is. In the others it leaves no trace, and one that says nothing is not loaded | A plugin for articles must not start in a press | choice | `Manifest::fromFile()` |
+| P20 | An old plugin that is installed by hand does nothing, or takes pages away | An archive of 3.x is refused, with the section of the guide that says how to change the plugin | | better | `PluginInstaller` |
+| P21 | The gallery knows for which versions a plugin is | The plugin says so itself, with `compatible`. Installing refuses another version, an update of the application only names the plugin | A site should not lose a plugin that may well work | choice | `Manifest::isTriedWith()` |
+| P22 | Removing a plugin leaves its settings and tables | The same, and the command says so. What comes with the application cannot be removed, see P440 | It can come back | same | `RemovePlugin` |
+| P23 | A plugin that cannot be read is missing from the list | The list of plugins names its directory, and `plugin:list` says what is wrong | | better | `PluginManager::unreadable()` |
+| P24 | A task of a plugin that fails in one journal ends for all | The others have their turn, then the task counts as failed | One journal should not keep the reminders of all others back | fix | `Plugin::repeat()` |
+| P25 | A version that is as old as the installed one or older is refused | It is installed, and the command names the version it replaces | Whoever runs the server can go back after a bad release | choice | `PluginInstaller` |
+| P440 | A plugin of others lies beside those that come with the application, so one can be deleted in place of the other | `plugin:install` and `plugin:remove` use the directory `installed-plugins`. What came with the application cannot be removed. If somebody installs a newer one of the same name, it is taken, and the one of before is back when it is removed | `plugin:remove doaj` deleted a part of the release | choice | `config/pkp.php`, `PluginInstaller` |

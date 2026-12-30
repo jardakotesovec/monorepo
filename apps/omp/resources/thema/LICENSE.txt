@@ -1,0 +1,29 @@
+These files are made from those of EDItEUR with `php artisan omp:onix:import`. They have the codes that this
+application uses, with their names and nothing else. The complete lists are at https://www.editeur.org/.
+
+All EDItEUR standards and documentation – including this document – are
+copyright materials, made available free of charge for general use. A full
+license agreement that governs their use is available on the EDItEUR website
+(at https://doi.org/10.4400/nwgj). In particular, if you use the Thema Subject
+Classification Scheme, you will be deemed to have accepted these terms and
+conditions:
+
+1. You agree that you will not add to, delete from, amend, or copy for use
+outside of the scheme, any part thereof except for strictly internal use in
+your own organization;
+2. You agree that if your business would benefit from future additions or
+amendments to or extracts of the scheme for any purpose that is not strictly
+internal to your own organization, you will in the first instance notify EDItEUR
+and allow EDItEUR to review and comment on your proposed use, in the interest
+of securing an orderly development of the Scheme for the benefit of other users.
+
+If you do not accept these terms, you must not use the scheme.
+
+Copyright © EDItEUR 2013–24 / https://www.editeur.org/
+
+If you find any errors or discrepancies, or you have a question about this
+document, please contact EDItEUR by email to info@editeur.org. If you wish to
+translate Thema into another language, or otherwise modify it in any way,
+please note that it is copyright material and – while EDItEUR wishes it to be
+as widely available as possible – it should not be translated or modified
+without permission. Please contact EDItEUR before embarking on a translation.

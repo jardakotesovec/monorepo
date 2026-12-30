@@ -1,0 +1,112 @@
+msgid ""
+msgstr ""
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Rezumat"
+
+msgid "article.authors"
+msgstr "Autori"
+
+msgid "article.details"
+msgstr "Detalii"
+
+msgid "article.metadata"
+msgstr "Metadate"
+
+msgid "article.subject"
+msgstr "Cuvinte cheie"
+
+msgid "common.payment"
+msgstr "Plată"
+
+msgid "editor.article.coverImage"
+msgstr "Imaginea de copertă"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Formulare"
+
+msgid "manager.language.submissions"
+msgstr "Înregistrare manuscris"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Utilizatorii trebuie să fie înregistrați și să se autentifice pentru a "
+"vizualiza conținutul de acces deschis."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (inactiv)"
+
+msgid "publication.journalIdentity"
+msgstr "Identitate media"
+
+msgid "publication.publicationDate"
+msgstr "Data publicării"
+
+msgid "publication.publicationSettings"
+msgstr "Intrare catalog"
+
+msgid "reviewer.article.recommendation"
+msgstr "Recomandare"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Pași pentru revizie"
+
+msgid "search.allJournals"
+msgstr "Toate editurile"
+
+msgid "search.authorDetails"
+msgstr "Detalii autor"
+
+msgid "search.results.orderBy"
+msgstr "Ordonează rezultatele după"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Pentru autor și editor"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Numai pentru editor"
+
+msgid "submission.copyediting"
+msgstr "editare conținut"
+
+msgid "submission.logType.review"
+msgstr "Revizie"
+
+#, fuzzy
+msgid "submission.submit.submissionChecklist"
+msgstr "Lista de verificare pentru înregistrarea manuscrisului"
+
+msgid "submissions.published"
+msgstr "Publicat"
+
+msgid "user.profile.profileImage"
+msgstr "Imagine de profil"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Trebuie să consimțiți declarația de confidențialitate a acestui site."
+
+msgid "editor.issues.pages"
+msgstr "Pagini"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Acest link va fi afișat numai dacă ați completat informațiile de contact din Setări> Contact."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Formularele de recenzie create aici vor fi prezentate revizorilor pentru a "
+"le completa, care în mod implicit constau din două căsuțe de text deschise, "
+"prima „pentru autor și editor” și a doua „pentru editor”. Formularele de "
+"revizuire pot fi desemnate pentru o anumită secțiune de jurnal, iar editorii "
+"vor avea opțiunea de a alege ce formular să folosească pentru atribuirea "
+"revizuirii. În toate cazurile, editorii vor avea opțiunea de a include "
+"reviziile în corespondență cu autorul."

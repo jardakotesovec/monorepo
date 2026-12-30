@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Bắt buộc phải có tiêu đề."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Bắt buộc phải có đường dẫn."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"Đường dẫn chỉ có thể bao gồm chữ cái, số và ký tự _ và -. Nó phải bắt đầu và "
+"kết thúc bằng một chữ cái hoặc số."

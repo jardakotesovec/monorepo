@@ -1,0 +1,427 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+
+msgid "about.authorGuidelines"
+msgstr "הנחיות למחבר"
+
+msgid "about.contact"
+msgstr "איש קשר"
+
+msgid "about.copyrightNotice"
+msgstr "הודעת זכויות יוצרים"
+
+msgid "about.editorialPolicies"
+msgstr "מדיניות המערכת"
+
+msgid "about.focusAndScope"
+msgstr "מיקוד והיקף"
+
+msgid "about.onlineSubmissions.login"
+msgstr "כניסה"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "בצע הגשה חדשה"
+
+msgid "about.onlineSubmissions.register"
+msgstr "הירשם"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} או {$register} כדי לבצע הגשה."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} או {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "בצע הגשה חדשה למדור <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "הצגת ההגשות הממתינות שלך"
+
+msgid "about.openAccessPolicy"
+msgstr "מדיניות גישה פתוחה"
+
+msgid "about.privacyStatement"
+msgstr "הצהרת פרטיות"
+
+msgid "about.publicationFrequency"
+msgstr "תדירות פרסום"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "רשימת פעולות לביצוע כהכנה להגשה"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "כחלק מתהליך ההגשה, המחברים נדרשים לבדוק את עמידת ההגשה שלהם בכל הפריטים הבאים, וייתכן שההגשות יוחזרו למחברים שאינם מצייתים להנחיות אלה."
+
+msgid "about.submissions"
+msgstr "הגשות"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "הנתיב יכול לכלול אותיות בלבד, מספרים והתווים _ ו- -. עליו להתחיל ולהסתיים באות או במספר."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "דרוש נתיב (path)."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "נדרשת כותרת."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "אזורים מסומנים עשויים להיות לא שלמים."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>הערה!</h4>\n<p>למערכת לא היתה אפשרות להחליף באופן אוטומטי את קובץ התצורה. כדי להחיל את שינויי התצורה שלך, עליך לפתוח <tt>config.inc.php</tt> בעורך טקסט מתאים ולהחליף את תוכנו בתוכן של שדה הטקסט למטה.</p>"
+
+msgid "archive.archivesPageNumber"
+msgstr "ארכיון - עמוד {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "תקציר"
+
+msgid "article.authors"
+msgstr "מחברים"
+
+msgid "article.details"
+msgstr "פרטים"
+
+msgid "article.metadata"
+msgstr "מטא נתונים"
+
+msgid "article.subject"
+msgstr "מילות מפתח"
+
+msgid "author.submit"
+msgstr "הגשה חדשה"
+
+msgid "common.homePageHeader.altText"
+msgstr "כותרת עמוד הבית"
+
+msgid "common.payment"
+msgstr "תשלום"
+
+msgid "common.payments"
+msgstr "תשלומים"
+
+msgid "default.genres.dataAnalysis"
+msgstr "ניתוח נתונים"
+
+msgid "default.genres.dataSet"
+msgstr "מערך נתונים"
+
+msgid "default.genres.researchInstrument"
+msgstr "כלי מחקר"
+
+msgid "default.genres.researchMaterials"
+msgstr "חומרי מחקר"
+
+msgid "default.genres.researchResults"
+msgstr "תואצות מחקר"
+
+msgid "default.genres.sourceTexts"
+msgstr "טקסט מקור"
+
+msgid "default.genres.transcripts"
+msgstr "תמלילים"
+
+msgid "default.groups.abbrev.editor"
+msgstr "עו"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "בק"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "ממ"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "מבקר"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "מנהל מנויים"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "מבקרים"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "מנהלי מנויים"
+
+msgid "editor.article.coverImage"
+msgstr "תמונת כריכה"
+
+msgid "editor.issues.pages"
+msgstr "מספר עמודים"
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "כל קבצים שכבר הועלו לשלב הגשה כלשהם ניתן להוסיף לרשימת הגהה על ידי סימון תיבת הסימון כלול למטה ולחיצה על חיפוש: כל הקבצים הזמינים יופיעו וניתן לבחור אותם לכלול."
+
+msgid "editor.submissionArchive"
+msgstr "ארכיון הגשה"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "קיבלנו בקשתך לשנות סיסמה לאתר  {$siteTitle} \n<br />\n<br />\nאם לא הגשת בקשה זו, אנא התעלם מאימייל זה והסיסמה שלך לא תשתנה. אם ברצונך לאפס את הסיסמה שלך, לחץ על כתובת האתר הבאה.<br />\n<br />\nאיפוס סיסמה: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a>\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "אישור איפוס סיסמה"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "אישור הגשה"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}\n<br />\n<br />\nיצרת חשבון עם {$contextName}, אך לפני שתוכל להתחיל להשתמש בו, עליך לאמת את חשבון הדוא\"ל שלך. לשם כך, פשוט לחץ על הקישור שלהלן:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nתודה,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "אמת את חשבונך"
+
+msgid "grid.action.addGalley"
+msgstr "הוסף הגהה"
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>אשר את הגרסה הסופית הזו לפרסום.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>הסר את האישור של הגרסה הסופית הזו.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "אישור גרסה סופית"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "מאושר"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "ממתין לאישור"
+
+msgid "help.goToEditPage"
+msgstr "ערוך {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "חזרה לתוצאות החיפוש"
+
+msgid "log.editor.archived"
+msgstr "ההגשה {$submissionId} הועברה לארכיון."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} הוקצה כעורך להגשת {$submissionId}."
+
+msgid "log.editor.restored"
+msgstr "ההגשה {$submissionId} הוחזרה לתור."
+
+msgid "log.proofread.assign"
+msgstr "{$assignerName} הקצה את {$proofreaderName} להגהה של {$submissionId}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} שלח {$submissionId} לתזמון."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} קיבל את הסקירה של {$round} להגשה {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} דחה את סבב הסקירה {$round} להגשה {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "תאריך היעד לסבב הסקירה {$round} של הגשת {$submissionId} על ידי {$reviewerName} נקבע ל-{$reviewDueDate}."
+
+msgid "manager.language.submissions"
+msgstr "הגשות"
+
+msgid "manager.people.allUsers"
+msgstr "כל המשתמשים הרשומים"
+
+msgid "manager.people.confirmDisable"
+msgstr "להשבית משתמש זה? פעולה זו תמנע מהמשתמש להיכנס למערכת.\n\nבאפשרותך לספק למשתמש סיבה להשבתת חשבונו."
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr ""
+"בחר משתמש (או כמה) כדי למזג לחשבון משתמש אחר (למשל, אם למישהו יש שני חשבונות "
+"משתמש). החשבונ(ות) שנבחרו ראשונים יימחקו וכל ההגשות, המטלות וכו' יוחסו "
+"לחשבון השני."
+
+msgid "manager.sections.policy"
+msgstr "מדיניות המדור"
+
+msgid "manager.setup.announcements"
+msgstr "הודעות"
+
+msgid "manager.setup.details"
+msgstr "פרטים"
+
+msgid "manager.setup.editorDecision"
+msgstr "החלטת העורך"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "למחברים"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "לספרנים"
+
+msgid "manager.setup.information.forReaders"
+msgstr "לקוראים"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "פריטים בעמוד"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "הוראות הגהה"
+
+msgid "manager.setup.publisher"
+msgstr "מוציא לאור"
+
+msgid "manager.setup.referenceLinking"
+msgstr "קישור הפניות"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "מילות מפתח"
+
+msgid "navigation.infoForAuthors"
+msgstr "למחברים"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "מידע למחברים"
+
+msgid "navigation.infoForLibrarians"
+msgstr "לספרנים"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "מידע לספרנים"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "ממתין לאישור."
+
+msgid "notification.type.assignProductionUser"
+msgstr "הקצה משתמש ליצירת הכנה לדפוס באמצעות הקישור הקצה ברשימה המשתתפים."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "ממתינים לגרסה סופית."
+
+msgid "notification.type.editing"
+msgstr "אירועי עריכה"
+
+msgid "notification.type.public"
+msgstr "הודעות לציבור"
+
+msgid "notification.type.reviewing"
+msgstr "סקירת אירועים"
+
+msgid "notification.type.site"
+msgstr "אירועי אתר"
+
+msgid "notification.type.submissions"
+msgstr "אירועי הגשה"
+
+msgid "notification.type.userComment"
+msgstr "קורא העיר הערה על \"{$title}\""
+
+msgid "publication.publicationDate"
+msgstr "תאריך פרסום"
+
+msgid "reviewer.article.recommendation"
+msgstr "המלצה"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "שלבי הסקירה"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "בחר המלצה והגש את הסקירה כדי להשלים את התהליך. עליך להזין סקירה או להעלות קובץ לפני בחירת המלצה."
+
+msgid "search.authorDetails"
+msgstr "פרטי המחבר"
+
+msgid "search.results.orderBy"
+msgstr "סדר תוצאות לפי"
+
+msgid "search.results.orderBy.author"
+msgstr "מחבר"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "פופולריות (כל הזמנים)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "פופולריות (בחודש שעבר)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "רלוונטיות"
+
+msgid "search.results.orderDir.asc"
+msgstr "בסדר עולה"
+
+msgid "search.results.orderDir.desc"
+msgstr "בסדר יורד"
+
+msgid "section.abbreviation"
+msgstr "קיצור"
+
+msgid "section.section"
+msgstr "מדור"
+
+msgid "section.title"
+msgstr "כותרת המדור"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "למחבר ולעורך"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "לעורך"
+
+msgid "submission.copyediting"
+msgstr "עריכה לשונית"
+
+msgid "submission.dashboard.view.published"
+msgstr "פורסם"
+
+msgid "submission.forTheEditors"
+msgstr "לקוראים"
+
+msgid "submission.incomplete"
+msgstr "ממתין לאישור"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "כתובת URL של תוכן המתארח מרחוק"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "גרסה סופית זו תהיה זמינה באתר נפרד."
+
+msgid "submission.round"
+msgstr "&nbsp;{$round} סבב"
+
+msgid "submission.stage.published"
+msgstr "פורסם"
+
+msgid "submission.status.published"
+msgstr "פורסם"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "הגשה חדשה"
+
+msgid "submission.submit.privacyStatement"
+msgstr "הצהרת פרטיות"
+
+msgid "submissions.queuedReview"
+msgstr "בסקירה"
+
+msgid "user.authorization.representationNotFound"
+msgstr "לא ניתן היה למצוא את הגרסה הסופית המבוקשת"
+
+msgid "user.profile.profileImage"
+msgstr "תמונת פרופיל"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "עליך להסכים להצהרת הפרטיות של אתר זה."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "הסיסמה שהזנת אינה ארוכה מספיק."
+
+msgid "user.register.otherContextRoles"
+msgstr "בקש את התפקידים הבאים."
+
+msgid "user.register.privacyStatement"
+msgstr "הצהרת פרטיות"
+
+msgid "user.register.reviewerInterests"
+msgstr "זיהוי תחומי עניין (תחומים מהותיים ושיטות מחקר):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "כן, בקש את התפקיד {$userGroup}."
+
+msgid "section.sections"
+msgstr "מדורים"
+
+msgid "archive.archives"
+msgstr "ארכיונים"

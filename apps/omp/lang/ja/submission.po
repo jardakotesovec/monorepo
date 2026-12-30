@@ -1,0 +1,195 @@
+msgid ""
+msgstr ""
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+
+msgid "submission.copyedit"
+msgstr "原稿整理"
+
+msgid "submission.download"
+msgstr "ダウンロード"
+
+msgid "submission.round"
+msgstr "ラウンド&nbsp;{$round}"
+
+msgid "submissions.queuedReview"
+msgstr "査読中"
+
+msgid "submission.metadata"
+msgstr "メタデーター"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "新規投稿の開始："
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "新規投稿"
+
+msgid "submission.submit.upload"
+msgstr "投稿物アップロード"
+
+
+msgid "submission.submit.privacyStatement"
+msgstr "個人情報の扱いについて"
+
+msgid "submission.submit.contributorRole"
+msgstr "寄稿者の役割"
+
+msgid "submission.submit.submissionFile"
+msgstr "投稿物ファイル"
+
+msgid "submission.submit.metadata"
+msgstr "メタデーター"
+
+msgid "submission.submit.confirmation"
+msgstr "確認"
+
+msgid "submission.submit.nextSteps"
+msgstr "次のステップ"
+
+msgid "submission.submit.generalInformation"
+msgstr "基本情報"
+
+msgid "submission.submit.userGroup"
+msgstr "...の役割として提出"
+
+msgid "submission.complete"
+msgstr "完了"
+
+
+msgid "submission.incomplete"
+msgstr "承認待ち"
+
+msgid "submission.catalogEntry.viewSubmission"
+msgstr "投稿の閲覧"
+
+msgid "submission.dependentFiles"
+msgstr "依存ファイル"
+
+msgid "submission.list.saveFeatureOrder"
+msgstr "順序の保存"
+
+msgid "publication.required.issue"
+msgstr "発行される前に、対象巻号を指定する必要があります。"
+
+msgid "publication.publishedIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a>で公開されました。"
+
+msgid "publication.scheduledIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a>で公開予定です。"
+
+msgid "submission.publication"
+msgstr "公開"
+
+msgid "publication.status.published"
+msgstr "発行済"
+
+msgid "submission.status.scheduled"
+msgstr "予約済み"
+
+msgid "publication.status.unscheduled"
+msgstr "予約無し"
+
+msgid "submission.publications"
+msgstr "公開物"
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr "著作権年は発行日を基準に自動的に設定されます。"
+
+msgid "publication.datePublished"
+msgstr "発行日"
+
+msgid "publication.editDisabled"
+msgstr "このバージョンは公開されており、編集することはできません。"
+
+msgid "publication.event.published"
+msgstr "投稿が公開済みです。"
+
+msgid "publication.event.scheduled"
+msgstr "投稿が予約済みです。"
+
+msgid "publication.event.unpublished"
+msgstr "投稿は未発表にされました。"
+
+msgid "publication.event.versionPublished"
+msgstr "新版が公開されました。"
+
+msgid "publication.event.versionScheduled"
+msgstr "新版の発行を予定していました。"
+
+msgid "publication.event.versionUnpublished"
+msgstr "出版から削除されたバージョンがあります。"
+
+msgid "publication.invalidSubmission"
+msgstr "この出版物の投稿が見つかりませんでした。"
+
+msgid "publication.publish"
+msgstr "公開"
+
+msgid "publication.publish.requirements"
+msgstr "これを公開するには、以下の要件を満たしていなければなりません。"
+
+msgid "publication.required.declined"
+msgstr "拒否した投稿は公開できません。"
+
+msgid "submission.license.description"
+msgstr ""
+"これを公開すると、<a href='{$licenseUrl}' target='_blank'>{$licenseName}</a>"
+"に自動的にライセンスが設定されます。"
+
+msgid "submission.copyrightHolder.description"
+msgstr "これが公開されると自動的に{$copyright}に著作権が付与されます。"
+
+msgid "submission.copyrightOther.description"
+msgstr "公開された投稿物の著作権を次の者に譲渡する。"
+
+msgid "publication.unpublish"
+msgstr "未公開"
+
+msgid "publication.unpublish.confirm"
+msgstr "本当に公開をキャンセルしてよろしいですか？"
+
+msgid "publication.unschedule.confirm"
+msgstr "本当に公開予約をキャンセルしてよろしいですか？"
+
+msgid "publication.version.details"
+msgstr "バージョン{$version}の公開詳細"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "制作ディスカッション"
+
+msgid "chapter.volume"
+msgstr "巻"
+
+msgid "editor.submission.decision.backToReview"
+msgstr "査読に戻す"
+
+msgid "editor.submission.decision.backToReview.description"
+msgstr "この投稿を採用するという決定を元に戻し、査読段階に戻します。"
+
+msgid "editor.submission.decision.backToReview.log"
+msgstr "{$editorName} "
+"はこの投稿を採用するという決定を元に戻し、査読段階に戻しました。"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "査読に戻した"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed.description"
+msgstr "投稿「{$title}」は査読段階に戻されました。"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.notifyAuthorsDescription"
+msgstr ""
+"著者にメールを送信して、投稿が査読段階に戻されることを知らせます。この決定が"
+"下された理由を説明し、今後どのような査読が行われるかを著者に知らせます。"
+
+msgid "publication.chapter.licenseUrl"
+msgstr "ライセンスURL"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "初回投稿が完了した。"

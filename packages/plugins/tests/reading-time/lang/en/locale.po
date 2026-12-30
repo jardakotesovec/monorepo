@@ -1,0 +1,22 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "plugins.readingTime.title"
+msgstr "Reading Time"
+
+msgid "plugins.readingTime.description"
+msgstr "Tells readers how long it takes to read a work."
+
+msgid "plugins.readingTime.readingTime"
+msgstr "Reading time"
+
+msgid "plugins.readingTime.readingTime.description"
+msgstr "E.g. 12 minutes"
+
+msgid "plugins.readingTime.settings.isShown"
+msgstr "Show the reading time on the public page"
+
+msgid "plugins.readingTime.log.published"
+msgstr "Published with the reading time {$readingTime}."

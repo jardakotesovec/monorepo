@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.browse"
+msgstr "Զննել"
+
+msgid "plugins.block.browse.displayName"
+msgstr "Զննել բլոկը"
+
+msgid "plugins.block.browse.category"
+msgstr "Դասեր"
+
+msgid "plugins.block.developedBy.displayName"
+msgstr "«Մշակված է» բլոկ"
+
+msgid "plugins.block.developedBy.blockTitle"
+msgstr "Մշակված է"
+
+msgid "plugins.block.information.displayName"
+msgstr "Տեղեկատվության բլոկ"
+
+msgid "plugins.block.information.link"
+msgstr "Տեղեկատվություն"
+
+msgid "plugins.block.languageToggle.displayName"
+msgstr "Լեզվի միացման արգելափակում"
+
+msgid "plugins.block.makeSubmission.displayName"
+msgstr "«Կատարել ներկայացում» բլոկ"
+
+msgid "plugins.block.makeSubmission.linkLabel"
+msgstr "Կատարեք Ներկայացում"
+
+msgid "plugins.generic.customBlockManager.customBlocks"
+msgstr "Անհատականացված բլոկներ"
+
+msgid "plugins.generic.customBlockManager.blockName"
+msgstr "Բլոկի անունը"
+
+msgid "plugins.generic.customBlockManager.addBlock"
+msgstr "Ավելացրեք բլոկ"
+
+msgid "plugins.generic.customBlockManager.noneCreated"
+msgstr "Չեն ստեղծվել անհատականացված բլոկներ:"
+
+msgid "plugins.generic.customBlock.content"
+msgstr "Բովանդակություն"
+
+msgid "plugins.generic.customBlock.nameSuffix"
+msgstr "(Անհատականացված բլոկ)"
+
+msgid "plugins.generic.customBlock.showName"
+msgstr "Ցույց տվեք անունը"
+
+msgid "plugins.generic.customBlock.showName.description"
+msgstr "Ցույց տալ այս բլոկի անունը բլոկի բովանդակության վերևում:"

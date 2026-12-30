@@ -1,0 +1,55 @@
+msgid ""
+msgstr ""
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#, fuzzy
+msgid "plugins.importexport.datacite.intro"
+msgstr ""
+"\n"
+"\t\tHvis du vil registere DOI-er med DataCite, ta kontakt med «Managing "
+"Agent» via <a href=\"https://datacite.org/contact\" target=\"_blank\""
+">DataCites hjemmeside</a>. \n"
+"\n"
+"\t\tVedkommende vil henvise deg videre til ditt lokale DataCite-medlem. Du "
+"vil så få tilgang til DataCite-tjenesten for å lage permanente "
+"identifikatorer (DOI-er) og for å registrere tilhørende metadata. Dersom du "
+"ikke har ditt eget brukernavn og passord, vil du uansett kunne eksportere "
+"til DataCites xml-format, men du kan ikke registrere DOI-ene dine med "
+"DataCite fra OJS.\n"
+"\n"
+"\t\tMerk at passordet vil bli lagret i ren tekst, m.a.o. ikke kryptert, på "
+"grunn av DataCites krav for registrering.\n"
+"\t"
+
+msgid "plugins.importexport.datacite.settings.form.username"
+msgstr "Brukernavn (symbol)"
+
+#, fuzzy
+msgid "plugins.importexport.datacite.settings.form.testMode.description"
+msgstr ""
+"Legg til et DataCite test-prefix for DOI-registeringen. Husk å fjerne dette "
+"alternativet før produksjonsfasen."
+
+msgid "plugins.importexport.datacite.settings.form.testUsername"
+msgstr "Test-brukernavn"
+
+msgid "plugins.importexport.datacite.settings.form.testPassword"
+msgstr "Test-passord"
+
+msgid "plugins.importexport.datacite.settings.form.testDOIPrefix"
+msgstr "Test-DOI prefiks"
+
+#, fuzzy
+msgid "plugins.importexport.datacite.settings.form.testDOIPrefixRequired"
+msgstr ""
+"Et testprefiks for DOI kreves når «bruk testprefiks for DOI-registrering» er "
+"valgt."
+
+msgid "plugins.generic.datacite.description"
+msgstr "Deponerer og eksporterer DataCite-metadata"
+
+msgid "plugins.generic.datacite.registrationAgency.name"
+msgstr "DataCite"

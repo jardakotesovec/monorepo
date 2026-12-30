@@ -1,0 +1,74 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Zvolte, prosím objekty, které mají mít přiřazeno URN."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Zvolte, prosím, objekty k publikování, které budou mít přiřazena Uniform "
+"Resource Names (URN):"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "Prefix URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"Prefix URN je pevná, nikdy se neměnící část URN (např. \"urn:nbn:de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "Suffix URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Použít výchozí vzory."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Pro každou publikovanou položku zadejte individuální suffix URN. Na stránce "
+"metadat dat každé položky naleznete vstupní pole pro zadání přípony URN."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Kontrolní číslo"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Kontrolní číslo bude automaticky vypočteno a přidáno na konec, jako poslední "
+"číslice URN."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "Webová adresa resolveru"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(např.. https://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Znovu přidělit URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Změníte-li konfiguraci URN, ty URN, které již byly přiřazeny, nebudou "
+"ovlivněny. Jakmile je konfigurace URN uložena, použijte toto tlačítko pro "
+"vymazání všech stávajících URN tak, aby se nová nastavení projevila i u "
+"stávajících objektů."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Jste si jisti, že chcete smazat všechny existující URN?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "URN nemůže být přiděleno, protože chybí vlastní suffix."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Přidat kontrolní číslo"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "URN musí začínat {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "Vzor URN prefixu musí odpovídat formátu \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;."

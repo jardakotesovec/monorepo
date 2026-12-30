@@ -1,0 +1,129 @@
+msgid ""
+msgstr ""
+"Language: se\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about.authorGuidelines"
+msgstr "Čállinrávvagat"
+
+msgid "about.contact"
+msgstr "Oktavuohta"
+
+msgid "about.copyrightNotice"
+msgstr "Copyright cealkámuš"
+
+msgid "about.focusAndScope"
+msgstr "Váldofokus ja viidodat"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Logge sisa"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Sádde čállosa sisa"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Registrere iežat"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} dahje {$register} vai beasat sáddet čállosa."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} dahje {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "geahča iežat sisasáddejuvvon čállosiid"
+
+msgid "about.openAccessPolicy"
+msgstr "Open Access njuolggadusat"
+
+msgid "about.privacyStatement"
+msgstr "Persovdnasuodjalus-cealkámuš"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Sisasáddema muitinlistu"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Čálli ferte sázustit ahte sisasáddejuvvon čálus deavdá gáibádusaid mat leat "
+"namuhuvvon vuollelis. Sisasáddejuvvon čálus sáhttá máhcahuvvot jus dat bargu "
+"ii leat čađahuvvon."
+
+msgid "about.submissions"
+msgstr "Boahtán čállosat"
+
+msgid "article.abstract"
+msgstr "Čoahkkáigeasut"
+
+msgid "article.metadata"
+msgstr "Metadáhta"
+
+msgid "article.subject"
+msgstr "Čoavddasánit"
+
+msgid "author.submit"
+msgstr "Ođđa čálus"
+
+msgid "manager.language.submissions"
+msgstr "Boahtán čállosat"
+
+msgid "manager.setup.announcements"
+msgstr "Diehtotávval"
+
+msgid "manager.setup.information"
+msgstr "Dieđut"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Čálliide"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Girjerájusbargiide"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Lohkkiide"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Čoavddasánit"
+
+msgid "navigation.infoForAuthors"
+msgstr "Čálliide"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Dieđut čálliide"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Girjerájusbargiide"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Dieđut girjerájusbargiide"
+
+msgid "search.results.orderBy.author"
+msgstr "Čálli"
+
+msgid "section.section"
+msgstr "Juogus"
+
+msgid "submission.dashboard.view.published"
+msgstr "Almmuhuvvon"
+
+msgid "submission.forTheEditors"
+msgstr "Lohkkiide"
+
+msgid "submission.stage.published"
+msgstr "Almmuhuvvon"
+
+msgid "submission.status.published"
+msgstr "Almmuhuvvon"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Ođđa čálus"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Persovdnasuodjalus-cealkámuš"
+
+msgid "user.register.privacyStatement"
+msgstr "Persovdnasuodjalus-cealkámuš"
+
+msgid "archive.archives"
+msgstr "Vuorká"

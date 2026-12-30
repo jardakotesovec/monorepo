@@ -1,0 +1,107 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Abstrakt"
+
+msgid "article.authors"
+msgstr "Autoři"
+
+msgid "article.details"
+msgstr "Podrobnosti"
+
+msgid "article.metadata"
+msgstr "Metadata"
+
+msgid "article.subject"
+msgstr "Klíčová slova"
+
+msgid "common.payment"
+msgstr "Platba"
+
+msgid "editor.article.coverImage"
+msgstr "Titulní obrázek"
+
+msgid "journal.issn"
+msgstr "ISSN"
+
+msgid "manager.language.forms"
+msgstr "Formuláře"
+
+msgid "manager.language.submissions"
+msgstr "Příspěvky"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr ""
+"Uživatelé musí být registrovaní a přihlášení, aby mohli prohlížet obsah s "
+"otevřeným přístupem."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Neaktivní)"
+
+msgid "publication.journalIdentity"
+msgstr "Identita nakladatelství"
+
+msgid "publication.publicationSettings"
+msgstr "Katalogový příspěvek"
+
+msgid "reviewer.article.recommendation"
+msgstr "Doporučení"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Kroky recenze"
+
+msgid "search.allJournals"
+msgstr "Všechna nakladatelství"
+
+msgid "search.authorDetails"
+msgstr "Podrobnosti o autorovi"
+
+msgid "search.results.orderBy"
+msgstr "Řadit výsledky podle"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Pro autora a redaktora"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Pouze pro redaktora"
+
+msgid "submission.copyediting"
+msgstr "Jazyková redakce"
+
+msgid "submission.logType.review"
+msgstr "Recenze"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Kontrolní seznam pro příspěvek"
+
+msgid "submissions.published"
+msgstr "Publikováno"
+
+msgid "user.profile.profileImage"
+msgstr "Profilový obrázek"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Musíte souhlasit s prohlášením o ochraně osobních údajů na tomto webu."
+
+msgid "editor.issues.pages"
+msgstr "Stránky"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Tento odkaz se zobrazí pouze v případě, že jste vyplnili informaci v rubrice Kontakt v Nastavení > Kontakt."
+
+msgid "manager.reviewForms.list.description"
+msgstr ""
+"Zde vytvořené formuláře recenzí budou předloženy recenzetům k vyplnění "
+"namísto výchozího formuláře, který obsahuje dvě otevřená pole - první \"pro "
+"autora a editora\" a druhé \"pro editora\". Formuláře posudků mohou být "
+"vyhrazeny pro jednotlivé sekce a editoři budou mít možnost zvolit, který "
+"formulář použít při přidělování recenze. V každém případě budou mít editoři "
+"možnost zahrnout recenze do korespondence s autorem."

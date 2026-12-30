@@ -1,0 +1,9 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "plugins.twoFaces.title"
+msgstr "Two faces"
+
+msgid "plugins.twoFaces.description"
+msgstr "For every work"

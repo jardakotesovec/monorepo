@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "چکیده"
+
+msgid "article.authors"
+msgstr "نویسندگان"
+
+msgid "article.details"
+msgstr "جزئیات"
+
+msgid "article.metadata"
+msgstr "فراداده"
+
+msgid "article.subject"
+msgstr "کلمات کلیدی"
+
+msgid "common.payment"
+msgstr "پرداخت"
+
+msgid "editor.article.coverImage"
+msgstr "تصویر جلد"
+
+msgid "journal.issn"
+msgstr "شاپا"
+
+msgid "manager.language.forms"
+msgstr "فرم‌ها"
+
+msgid "manager.language.ui"
+msgstr "رابط کاربری"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "برای دیدن متن کامل مقالات باید ثبت‌نام کنید."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (غیرفعال)"
+
+msgid "reviewer.article.recommendation"
+msgstr "توصیه"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "مراحل داوری"
+
+msgid "search.authorDetails"
+msgstr "جزئیات نویسندگان"
+
+msgid "search.results.orderBy"
+msgstr "مرتب‌سازی نتایج برحسب"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "برای نویسنده و دبیر"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "فقط برای دبیر"
+
+msgid "submission.copyediting"
+msgstr "ویراستاری"
+
+msgid "submission.logType.review"
+msgstr "داور"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "موارد ضروری برای ارسال"
+
+msgid "submissions.published"
+msgstr "چاپ شده"
+
+msgid "user.profile.profileImage"
+msgstr "تصویر پروفایل"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "شما باید با بیانیه حریم خصوصی این سایت موافقت کنید."
+
+msgid "editor.issues.pages"
+msgstr "صفحات"

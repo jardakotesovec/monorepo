@@ -1,0 +1,213 @@
+msgid ""
+msgstr ""
+"Language: ps\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"د برخې د نوم لپاره یواځې حروف، اعداد او دا دوه نښې (–، _) کارولای شئ. د برخې "
+"نوم باید پیل او پای دواړه په حروفو او عددونو وي."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "برخه مو وټاکئ."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "سرليک مو وټاکئ."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "ښايي ټاکل شوې ژبې نيمګړې وي."
+
+msgid "api.submission.400.inactiveSection"
+msgstr "دا برخه نورې سپارښتنې نه مني."
+
+msgid "article.abstract"
+msgstr "لنډیز"
+
+msgid "article.details"
+msgstr "جزیات"
+
+msgid "article.metadata"
+msgstr "میټاډاټا"
+
+msgid "article.subject"
+msgstr "کلیدي کلمې"
+
+msgid "author.submit"
+msgstr "د نوې مقالې لېږل"
+
+msgid "common.homePageHeader.altText"
+msgstr "د کور پاڼې سرلیک"
+
+msgid "common.payment"
+msgstr "تادیه"
+
+msgid "common.payments"
+msgstr "تادیات"
+
+msgid "default.genres.dataAnalysis"
+msgstr "د معلوماتو تحلیل"
+
+msgid "default.genres.dataSet"
+msgstr "معلوماتي ټولګه"
+
+msgid "default.genres.researchInstrument"
+msgstr "څېړنیزه وسیله"
+
+msgid "default.genres.researchMaterials"
+msgstr "څېړنیز مواد"
+
+msgid "default.genres.researchResults"
+msgstr "د څېړنې پایلې"
+
+msgid "default.genres.sourceTexts"
+msgstr "مبدا/لومړي لاس متنونه"
+
+msgid "default.genres.transcripts"
+msgstr "لیکلي متنونه"
+
+msgid "default.groups.abbrev.editor"
+msgstr "ژورنال ایدیتر"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "آر"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "د اشتراک مدیران"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "بیاکتونکی"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "د ګډون مدیر"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "بیاکتونکي"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "د ګډون مدیران"
+
+msgid "editor.article.coverImage"
+msgstr "د انځور پوښ"
+
+msgid "editor.issues.pages"
+msgstr "پاڼې"
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr ""
+"هر هغه فایلونه چې لا دمخه د کومې سپارنې پړاو ته پورته شوي، کولی شي د بیا "
+"کتنې لپاره د نوملړ برخه شي."
+
+msgid "editor.submissionArchive"
+msgstr "د سپارنو آرشیف"
+
+msgid "emails.announcement.body"
+msgstr ""
+"<b>{$announcementTitle}</b><br />\n"
+"<br />\n"
+"{$announcementSummary}<br />\n"
+"<br />\n"
+"زموږ ویب پاڼه وګورئ ترڅو <a href=\"{$announcementUrl}\">بشپړ اعلان</a> ولولئ."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "ګالیز بشپړ شو"
+
+msgid "emails.layoutRequest.subject"
+msgstr "سپارنه {$submissionId} په کې د تولید لپاره چمتو ده.{$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr ""
+"موږ د {$siteTitle} ویب پاڼې لپاره ستاسو د پټنوم بیا تنظیمولو غوښتنه ترلاسه "
+"کړې ده.<br />\n"
+"<br />\n"
+"که تاسو دا غوښتنه نه وي کړې، مهرباني وکړئ دا بریښنالیک له پامه وغورځوئ او "
+"ستاسو پټنوم به بدل نشي. که تاسو غواړئ خپل پټنوم بیا تنظیم کړئ، نو لاندې URL "
+"باندې کلیک وکړئ.<br />\n"
+"<br />\n"
+"زما پټنوم بیا تنظیم کړئ: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n"
+"<br />\n"
+"{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "د پاسورډ بیا تنظیم کول تایید"
+
+msgid "emails.userValidateContext.body"
+msgstr ""
+"‎{$recipientName}<br />\n"
+"<br />\n"
+"تاسو د {$contextName} سره یو حساب جوړ کړی دی، مګر مخکې لدې چې تاسو یې کارول "
+"پیل کړئ، تاسو اړتیا لرئ چې خپل د بریښنالیک حساب تایید کړئ. د دې کولو لپاره، "
+"په ساده ډول لاندې لینک تعقیب کړئ:<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"مننه،<br />\n"
+"{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "خپل حساب تایید کړئ"
+
+msgid "emails.userValidateSite.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"تاسو د {$siteTitle} سره یو حساب جوړ کړی دی، مګر مخکې لدې چې تاسو یې کارول "
+"پیل کړئ، تاسو اړتیا لرئ چې خپل د بریښنالیک حساب تایید کړئ. د دې کولو لپاره، "
+"په ساده ډول لاندې لینک تعقیب کړئ:<br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"مننه،<br />\n"
+"{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "خپل حساب تایید کړئ"
+
+msgid "grid.action.addGalley"
+msgstr "ګالۍ زیاتول"
+
+msgid "mailable.layoutComplete.name"
+msgstr "ګالیز بشپړ شو"
+
+msgid "manager.people.allUsers"
+msgstr "ټول ثبت/ شامل شوي کاروونکي"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr ""
+"یو یا څو کاروونکي وټاکئ چې له بل کاروونکي سره یوځای شي (لکه یو څوک چې دوه "
+"کاروونکي حسابونه لري). لمړی ټاکل شوی اکاونټ یا اکاونټونه به وروسته د ټولو "
+"مسئولیتونو د لېږد څخه دوهم اکاونټ ته لرې شي."
+
+msgid "manager.setup.editorDecision"
+msgstr "د مدیر پریکړه"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "د لیکوال لپاره"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "د کتابتونونو لپاره"
+
+msgid "navigation.infoForAuthors"
+msgstr "د لیکوال لپاره"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "د لیکوالانو لپاره معلومات"
+
+msgid "navigation.infoForLibrarians"
+msgstr "د کتابتونونو لپاره"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "د کتابتونونو لپاره معلومات"
+
+msgid "submission.copyediting"
+msgstr "کاپي کول"
+
+msgid "submission.round"
+msgstr "ګرد {$round}"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "د نوې مقالې لېږل"

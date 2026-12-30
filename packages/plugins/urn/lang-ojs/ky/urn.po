@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Бул плагин OJS ичиндеги чыгарылыштарга, макалаларга жана галлейлерге бирдиктүү ресурстук аттарды (URN) дайындоого мүмкүндүк берет."
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Чыгарылыштар"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Макалалар"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Галлейлер"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "чыгарылыштар үчүн"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "макалалар үчүн"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "галлейлер үчүн"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Чыгарылыштар үчүн URN суффикс үлгүсүн киргизиңиз."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Макалалар үчүн URN суффикс үлгүсүн киргизиңиз."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Галлейлер үчүн URN суффикс үлгүсүн киргизиңиз."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%j.v%vi%i — чыгарылыштар үчүн<br />%j.v%vi%i.%a — макалалар үчүн<br />%j.v%vi%i.%a.g%g — галлейлер үчүн."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "URN суффикстерди түзүү үчүн төмөндө киргизилген үлгүнү колдонуңуз. %j — журналдын баш тамгалары, %v — том номери, %i — чыгарылыш номери, %Y — жыл, %a — OJS макала ID, %g — OJS галлей ID, %p — бет номери, %x — \"Ыңгайлаштырылган идентификатор\"."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr "Бул басылма чыгарылышка дайындалмайынча URN түзүлбөйт."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "URN түзүлбөйт, анткени URN үлгүсүнүн бир же бир нече бөлүгүндө маалымат жок. Басылманы чыгарылышка дайындоо, басып чыгаруучу ID коюу же бет номерлерин киргизүү керек болушу мүмкүн."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Чыгарылыш объекттеринин URN’дерин тазалоо"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Учурдагы чыгарылыш объекттеринин URN’дерин өчүрүүнү каалап жатканыңызга ишенесизби?"

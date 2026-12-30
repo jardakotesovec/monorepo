@@ -1,0 +1,76 @@
+msgid ""
+msgstr ""
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Խնդրում ենք ընտրել այն օբյեկտները, որոնց պետք է վերագրվեն URN-ները:"
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Խնդրում ենք ընտրել հրատարակչական օբյեկտները, որոնց նշանակվելու են Uniform "
+"Resource Names (URN)՝"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "URN նախածանց"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"URN նախածանցը ամրագրումն է, որը երբեք չի փոխում URN-ի մի մասը (օրինակ՝ «urn:"
+"nbn:de:0000-»):"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "URN վերջածանց"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Օգտագործեք լռելյայն ձևանմուշները:"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Մուտքագրեք անհատական URN վերջածանց յուրաքանչյուր հրապարակված նյութի համար: "
+"Յուրաքանչյուր նյութի մետատվյալների էջում դուք կգտնեք URN մուտքագրման "
+"լրացուցիչ դաշտ:"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Ստուգիչ թիվ"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Ստուգիչ թիվը ինքնաշխատ կերպով կհաշվարկվի և վերջում կավելացվի որպես URN-ի "
+"վերջին նիշ:"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "URL լուծիչ"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(օրինակ՝ https://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Վերանշանակել URN-ները"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Եթե փոխեք ձեր URN-ի կազմաձևը, URN-ները, որոնք արդեն նշանակված են, չեն ազդի: "
+"Երբ URN-ի կազմաձևը պահպանվի, օգտագործեք այս կոճակը՝ բոլոր առկա URN-ները "
+"մաքրելու համար, որպեսզի նոր կարգավորումներն ուժի մեջ մտնեն գոյություն "
+"ունեցող օբյեկտների հետ:"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Վստա՞հ եք, որ ցանկանում եք ջնջել բոլոր առկա URN-ները:"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "URN-ը չի կարող նշանակվել, քանի որ օգտվողի վերջածանցը բացակայում է:"
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Ավելացրեք ստուգիչ նիշ"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "URN-ը պետք է սկսվի {$urnPrefix} -ով:"
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "URN նախածանցի կաղապարը պետք է լինի \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;."

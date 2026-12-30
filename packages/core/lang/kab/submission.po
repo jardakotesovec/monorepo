@@ -1,0 +1,39 @@
+msgid ""
+msgstr ""
+"Language: kab\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "metadata.property.displayName.doi"
+msgstr "DOI"
+
+msgid "submission.citations.structured.label.doi"
+msgstr "DOI"
+
+msgid "submission.parsedCitations.DOI"
+msgstr "DOI"
+
+msgid "submission.informationCenter.notes"
+msgstr "Tizmilin"
+
+msgid "submission.notes.breadcrumb"
+msgstr "Tizmilin"
+
+msgid "submissions.active"
+msgstr "D urmid"
+
+msgid "submission.description"
+msgstr "Aglam"
+
+msgid "grid.category.categories"
+msgstr "Taggayin"
+
+msgid "category.category"
+msgstr "Taggayin"
+
+msgid "submission.submit.placement.categories"
+msgstr "Taggayin"
+
+msgid "publication.access"
+msgstr "Addaf"

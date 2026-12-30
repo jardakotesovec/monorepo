@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.importexport.csv.displayName"
+msgstr "Complemento de importación de contido delimitado por tabulacións"
+
+msgid "plugins.importexport.csv.description"
+msgstr "Importe envíos á editorial desde datos delimitados por tabulacións."
+
+msgid "plugins.importexport.csv.noSeries"
+msgstr ""
+"O camiño da serie {$seriesPath} non existe. Non se puido engadir a este "
+"envío."

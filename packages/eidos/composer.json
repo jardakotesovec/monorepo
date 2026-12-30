@@ -1,0 +1,10 @@
+{
+    "name": "pkp/eidos",
+    "version": "4.0.x-dev",
+    "type": "library",
+    "description": "The theme that a new installation of OJS uses. A plugin like others.",
+    "license": "GPL-3.0-or-later",
+    "require": {
+        "pkp/core": "*"
+    }
+}

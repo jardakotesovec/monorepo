@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: is\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Staðfesting á endurstillingu lykilorðs"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Staðfesting reiknings"
+
+msgid "emails.userValidateContext.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"Þú hefur stofnað notandareikning hjá {$contextName}, en áður en þú getur "
+"byrjað að nota reikninginn þarftu að staðfesta netfang þitt. Til að gera það "
+"smelltu á tengilinn hér fyrir neðan: <br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"Með kærri þökk,<br />\n"
+"{$contextSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Staðfesting reiknings"
+
+msgid "emails.userValidateSite.body"
+msgstr ""
+"{$recipientName}<br />\n"
+"<br />\n"
+"Þú hefur stofnað notandareikning hjá {$siteTitle}, en áður en þú getur "
+"byrjað að nota reikninginn þarftu að staðfesta netfang þitt. Til að gera það "
+"smelltu á tengilinn hér fyrir neðan: <br />\n"
+"<br />\n"
+"<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n"
+"<br />\n"
+"Með kærri þökk,<br />\n"
+"{$siteSignature}"
+
+msgid "emails.reviewerRegister.subject"
+msgstr "Skráning sem ritrýnir hjá {$contextName}"
+
+#, fuzzy
+msgid "emails.editorAssign.subject"
+msgstr "Þér hefur verið úthlutað sem ritstjóra á innsendingu í  {$contextName}"
+
+msgid "emails.editorDecisionAccept.subject"
+msgstr "Handrit þitt hefur verið samþykkt fyrir {$contextName}"

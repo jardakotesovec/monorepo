@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "grid.submissionChecklist.title"
+msgstr "Ariza tekshirish roʻyxati"
+
+msgid "grid.user.mergeUsers"
+msgstr "Foydalanuvchilarni birlashtirish"
+
+msgid "grid.user.mergeUsers.mergeUser"
+msgstr "Foydalanuvchilarni birlashtirish"
+
+msgid "grid.user.mergeUsers.allUsers"
+msgstr "Barcha ro'yxatdan o'tgan foydalanuvchilar"
+
+msgid "grid.publication.itemSubmissionId"
+msgstr "Ariza ID si"

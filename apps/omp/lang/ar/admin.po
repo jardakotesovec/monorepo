@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "العنوان مطلوب حتماً."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "المسار مطلوب حتماً."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"تسمية المسار متوقع لها أن تتكون من سلسلة حروف إنجليزية وأرقام وشُرط تحتية "
+"وواصلات، ولا بد لها أن تبدأ وتنتهي بحرف إنجليزي أو رقم حصراً."

@@ -1,0 +1,179 @@
+# Petro Bilous <petrobilous@ukr.net>, 2022.
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-17 16:58+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Russian <http://translate.pkp.sfu.ca/projects/omp/default/ru/>"
+"\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "default.genres.appendix"
+msgstr "Приложение"
+
+msgid "default.genres.bibliography"
+msgstr "Библиография"
+
+msgid "default.genres.manuscript"
+msgstr "Рукопись книги"
+
+msgid "default.genres.chapter"
+msgstr "Рукопись главы"
+
+msgid "default.genres.glossary"
+msgstr "Глоссарий"
+
+msgid "default.genres.index"
+msgstr "Индекс"
+
+msgid "default.genres.preface"
+msgstr "Предисловие"
+
+msgid "default.genres.prospectus"
+msgstr "Брошюра"
+
+msgid "default.genres.table"
+msgstr "Таблица"
+
+msgid "default.genres.figure"
+msgstr "Рисунок"
+
+msgid "default.genres.photo"
+msgstr "Фото"
+
+msgid "default.genres.illustration"
+msgstr "Иллюстрация"
+
+msgid "default.groups.name.manager"
+msgstr "Менеджер издательства"
+
+msgid "default.groups.plural.manager"
+msgstr "Менеджеры издательства"
+
+msgid "default.groups.abbrev.manager"
+msgstr "МнИ"
+
+msgid "default.groups.name.editor"
+msgstr "Редактор издания"
+
+msgid "default.groups.plural.editor"
+msgstr "Редакторы издания"
+
+msgid "default.groups.abbrev.editor"
+msgstr "РдИ"
+
+msgid "default.groups.name.sectionEditor"
+msgstr "Редактор серии"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "Редакторы серий"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "РдС"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Менеджер подписок"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Менеджеры подписок"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "МенП"
+
+msgid "default.groups.name.chapterAuthor"
+msgstr "Автор главы"
+
+msgid "default.groups.plural.chapterAuthor"
+msgstr "Авторы глав"
+
+msgid "default.groups.abbrev.chapterAuthor"
+msgstr "АвГ"
+
+msgid "default.groups.name.volumeEditor"
+msgstr "Редактор тома"
+
+msgid "default.groups.plural.volumeEditor"
+msgstr "Редакторы томов"
+
+msgid "default.groups.abbrev.volumeEditor"
+msgstr "РдТ"
+
+msgid "default.contextSettings.authorGuidelines"
+msgstr ""
+"<p>Авторам предлагается направлять материалы в это издательство. Материалы, "
+"признанные подходящими, будут отправлены на рецензирование до принятия "
+"решения об их принятии или отклонении.</p><p>Перед отправкой материала "
+"авторы обязаны получить разрешение на публикацию всех включённых в него "
+"материалов, таких как фотографии, документы и наборы данных. Все авторы, "
+"указанные в материале, должны дать согласие на то, чтобы быть указанными в "
+"качестве авторов. При необходимости исследование должно быть одобрено "
+"соответствующим этическим комитетом в соответствии с правовыми требованиями "
+"страны проведения исследования.</p><p>Редактор может отклонить материал без "
+"рецензирования, если он не соответствует минимальным стандартам качества. "
+"Перед отправкой убедитесь, что тематика и структура книги хорошо продуманы и "
+"чётко изложены. Название должно быть кратким, а аннотация должна быть "
+"понятна сама по себе. Это повысит вероятность того, что рецензенты "
+"согласятся рецензировать книгу. Убедившись, что ваш материал соответствует "
+"этим требованиям, подготовьте его, следуя приведённому ниже контрольному "
+"списку.</p>"
+
+msgid "default.contextSettings.checklist"
+msgstr ""
+"<p>Все материалы должны соответствовать следующим требованиям.</"
+"p><ul><li>Материал соответствует требованиям, изложенным в <a href=\""
+"{$submissionGuidelinesUrl}\">Руководстве для авторов</a>.</li><li>Материал "
+"ранее не публиковался и не находится на рассмотрении в другом издательстве.</"
+"li><li>Все ссылки проверены на точность и полноту.</li><li>Все таблицы и "
+"рисунки пронумерованы и подписаны.</li><li>Получено разрешение на публикацию "
+"всех фотографий, наборов данных и других материалов, предоставленных вместе "
+"с этим материалом.</li></ul>"
+
+msgid "default.contextSettings.forReaders"
+msgstr ""
+"Мы прeдлагаем читателям зарегистрироваться на сайте, чтобы пользоваться "
+"службой сообщений нашего издательства. Используйте ссылку <a href="
+"\"{$indexUrl}/{$contextPath}/user/register\">РЕГИСТРАЦИЯ</a> в верхней части "
+"главной страницы Издательства. Эта регистрация позволит читателю получать на "
+"электронную почту содержание новых опубликованных изданий. Этот список также "
+"позволяет журналу говорить об определенном уровне поддержки или количестве "
+"читателей. Посмотрите также страницу <a href=\"{$indexUrl}/{$contextPath}/"
+"about/submissions#privacyStatement\">Заявление о конфиденциальности</a>, "
+"которая позволяет читателям убедиться в том, что их имя и адрес электронной "
+"почты не будут использованы для других целей."
+
+msgid "default.contextSettings.forAuthors"
+msgstr ""
+"Вы хотите отправить материал для публикации в нашем Издательстве? "
+"Рекомендуем вам посмотреть раздел <a href=\"{$indexUrl}/{$contextPath}/about"
+"\">«Об Издательстве»</a>, где вы сможете ознакомиться с нашей редакционной "
+"политикой, а также с <a href=\"{$indexUrl}/{$contextPath}/about/"
+"submissions#authorGuidelines\">Руководством для автора</a>. Авторам нужно <a "
+"href=\"{$indexUrl}/{$contextPath}/user/register\">зарегистрироваться</a> в "
+"журнале перед отправкой материалов, или, если вы уже зарегистрированы, можно "
+"просто <a href=\"{$indexUrl}/index/login\">войти</a> со своей учетной "
+"записью и начать процесс отправки, состоящий из пяти шагов."
+
+msgid "default.contextSettings.forLibrarians"
+msgstr ""
+"Мы надеемся, что сотрудники библиотек впишут это Издательство в свой список "
+"электронных Издательств. Кроме того, данная издательская система создана для "
+"того, чтобы дать возможность академическим и научным библиотекам "
+"организовать архивное хранение электронных изданий в работу над которыми "
+"вовлечены их научные работники. Больше об этих возможностях см. сайт "
+"разработчиков (см. <a href=\"http://pkp.sfu.ca/omp\">Open Monograph Press</"
+"a>)."
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Внешний рецензент"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Внешние рецензенты"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "ВшРц"

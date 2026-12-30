@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.description"
+msgstr "Αυτό το πρόσθετο επιτρέπει την αντιστοίχιση των ονομάτων ενιαίων πόρων στα τεύχη, τα άρθρα και τις γκαλερί στο OJS."
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Τεύχη"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Άρθρα"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Τυπογραφικά δοκίμια"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Χρησιμοποιήστε το μοτίβο που εισάγεται παρακάτω για να δημιουργήσετε επιθήματα URN. Χρησιμοποιήστε %j για τα αρχικά ημερολογίου, %v για τον αριθμό τόμου, %i για τον αριθμό έκδοσης, %Y για το έτος, %a για το αναγνωριστικό άρθρου OJS, %g για το αναγνωριστικό της συλλογής OJS, %p για τον αριθμό σελίδας και %x για \"Προσαρμοσμένο αναγνωριστικό\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "για τεύχη"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "για άρθρα"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "για Τυπογραφικά δοκίμια"
+
+msgid "plugins.pubIds.urn.manager.settings.urnIssueSuffixPatternRequired"
+msgstr "Εισαγάγετε το μοτίβο επιθήματος URN για τεύχη."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Εισαγάγετε το μοτίβο επιθήματος URN για άρθρα."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Εισαγάγετε το μοτίβο επιθήματος URN για Τυπογραφικά δοκίμια."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%j.v%vi%i για τεύχη<br />%j.v%vi%i.%a για άρθρα<br />%j.v%vi%i.%a.g%g for Τυπογραφικά δοκίμια."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr "Δεν μπορείτε να δημιουργήσετε ένα URN έως ότου αυτή η δημοσίευση έχει αντιστοιχιστεί σε ένα τεύχος."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr "Δεν μπορείτε να δημιουργήσετε ένα URN επειδή λείπουν δεδομένα σε ένα ή περισσότερα μέρη του μοτίβου URN. Ίσως χρειαστεί να αντιστοιχίσετε τη δημοσίευση σε ένα τεύχος, να ορίσετε ένα αναγνωριστικό εκδότη ή να εισαγάγετε αριθμούς σελίδων."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN"
+msgstr "Εκκαθάριση URN αντικειμένων τεύχους"
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.confirm"
+msgstr "Είστε βέβαιοι ότι θέλετε να διαγράψετε το υπάρχον URN τεύχους?"

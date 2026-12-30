@@ -50,7 +50,7 @@
 								v-if="isJournalNamed(notification)"
 								class="text-sm-normal text-secondary"
 							>
-								{{ notification.journal.name }}
+								{{ notification.context.name }}
 							</div>
 							<span v-if="!notification.isRead" class="-screenReader">
 								{{ t('notification.unread') }}
@@ -113,7 +113,7 @@ const store = useNotificationCenterStore({closeModal: inject('closeModal')});
 function isJournalNamed({journal}) {
 	return (
 		journal &&
-		(session.user.journals.length > 1 || journal.id !== session.journal?.id)
+		(session.contexts.length > 1 || journal.id !== session.context?.id)
 	);
 }
 

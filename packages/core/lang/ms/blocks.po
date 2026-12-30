@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.block.browse"
+msgstr "Layari"
+
+msgid "plugins.block.browse.displayName"
+msgstr "Layari Blok"
+
+msgid "plugins.block.browse.category"
+msgstr "Kategori"
+
+msgid "plugins.block.developedBy.displayName"
+msgstr "Blok \"Dibangunkan Oleh\""
+
+msgid "plugins.block.developedBy.blockTitle"
+msgstr "Dibangunkan Oleh"
+
+msgid "plugins.block.information.displayName"
+msgstr "Blok Maklumat"
+
+msgid "plugins.block.information.link"
+msgstr "Maklumat"
+
+msgid "plugins.block.languageToggle.displayName"
+msgstr "Blok Togol Bahasa"
+
+msgid "plugins.block.makeSubmission.displayName"
+msgstr "Blok \"Buat Penyerahan\""
+
+msgid "plugins.block.makeSubmission.linkLabel"
+msgstr "Buat Penyerahan"
+
+msgid "plugins.generic.customBlockManager.customBlocks"
+msgstr "Blok Custom"
+
+msgid "plugins.generic.customBlockManager.blockName"
+msgstr "Nama Blok"
+
+msgid "plugins.generic.customBlockManager.addBlock"
+msgstr "Tambah Blok"
+
+msgid "plugins.generic.customBlockManager.noneCreated"
+msgstr "Tiada blok custom yang dibuat."
+
+msgid "plugins.generic.customBlock.content"
+msgstr "Kandungan"
+
+msgid "plugins.generic.customBlock.nameSuffix"
+msgstr "(Blok Custom)"
+
+msgid "plugins.generic.customBlock.showName"
+msgstr "Paparkan Nama"
+
+msgid "plugins.generic.customBlock.showName.description"
+msgstr "Paparkan nama blok ini di atas isi kandungan blok."

@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "invitation.role.dateStart"
+msgstr "Data de început"
+
+msgid "userInvitation.roleTable.role"
+msgstr "Rol"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "Data de început"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "Dată de sfârșit"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "Salvați și continuați"
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "Salvați și continuați"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "Salvați și continuați"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "Detalii despre utilizator"
+
+msgid "invitation.tableHeader.name"
+msgstr "Nume"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "Mergi înapoi"

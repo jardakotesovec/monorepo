@@ -148,9 +148,7 @@ const columns = computed(() => [
 		header: t('common.title'),
 		component: 'ToolChoiceCellTitle',
 		props: {
-			isSubmission: ['submissions', 'publishedArticles'].includes(
-				props.selects,
-			),
+			isSubmission: ['submissions', 'publishedWorks'].includes(props.selects),
 		},
 	},
 	{header: t('common.id'), props: {getText: ({id}) => id}},

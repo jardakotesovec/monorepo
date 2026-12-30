@@ -1,0 +1,83 @@
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2024, 2025, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-01-26 13:12+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/ojs/locale/ky/>\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Кол менен төлөм"
+
+msgid "payment.manual.instructions"
+msgstr "Кол менен төлөм боюнча көрсөтмөлөр"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "payment.paid"
+msgstr "Төлөндү"
+
+msgid "payment.waived"
+msgstr "Кечирилди"
+
+msgid "payment.type.publication"
+msgstr "Жарыялоо төлөмү"
+
+msgid "user.role.subscriptionManager"
+msgstr "Жазылуу менеджери"
+
+msgid "payment.unpaid"
+msgstr "Төлөнгөн жок"
+
+msgid "payment.waive"
+msgstr "Кечирүү"
+
+msgid "payment.requestPublicationFee"
+msgstr "Жарыялоо төлөмүн сураңыз ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Талап кылынган талааларды толтуруңуз."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Жаңы билдирүү түзүлдү."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Атаандаш кызыкчылыктар боюнча көрсөтмөлөр"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Тапшыруу окуясы"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Тапшырууну кабыл алуу"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Түзөтүүлөр талап кылынат"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Кароо үчүн кайра тапшыруу"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Башка жерге кайра тапшыруу"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Тапшырууну четке кагуу"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Комментарийлерди көрүү"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"{$submissionId} тапшырмасынын {$round}-раунд кароосу боюнча сунуш редактор "
+"{$editorName} тарабынан рецензент {$reviewerName} атынан коюлду."
+
+msgid "payment.paymentReceived"
+msgstr "Төлөм алынды"
+
+msgid "payment.payNow"
+msgstr "Азыр төлөө"

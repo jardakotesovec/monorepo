@@ -1,0 +1,145 @@
+# Jonas Raoni Soares da Silva <weblate@raoni.org>, 2022.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-09-27T09:54:39-07:00\n"
+"PO-Revision-Date: 2022-07-02 13:32+0000\n"
+"Last-Translator: Jonas Raoni Soares da Silva <weblate@raoni.org>\n"
+"Language-Team: English (United States) <http://translate.pkp.sfu.ca/projects/"
+"ojs/locale/en_US/>\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 3.9.1\n"
+
+msgid "about.onlineSubmissions.loginRequired"
+msgstr "{$login} to make a submission."
+
+msgid "payment.manual"
+msgstr "Manual Fee Payment"
+
+msgid "payment.manual.instructions"
+msgstr "Manual Payment Instructions"
+
+msgid "payment.manual.instructions.description"
+msgstr "Tell your users how they can pay, for example by bank transfer. A fee can only be paid in this way when there are instructions."
+
+msgid "payment.error.nothingToPay"
+msgstr "There is nothing to pay."
+
+msgid "payment.error.expired"
+msgstr "This request for a payment is no longer valid. Please start again."
+
+msgid "payment.error.notConfirmable"
+msgstr "This payment is confirmed by the provider, not by hand."
+
+msgid "payment.error.sandbox"
+msgstr "No payments are made here, as this site is only for trying things out."
+
+msgid "payment.announce"
+msgstr "I have sent the payment"
+
+msgid "payment.continueWith"
+msgstr "You continue at the website of the payment service: {$method}."
+
+msgid "payment.publicationFee.requestedOn"
+msgstr "The authors were asked to pay on {$date}."
+
+msgid "payment.publicationFee.announcedOn"
+msgstr "The authors told us on {$date} that they sent the payment."
+
+msgid "payment.publicationFee.requested"
+msgstr "The authors were asked to pay."
+
+msgid "payment.type.gift"
+msgstr "Gift"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Subscription Manager"
+
+msgid "payment.paid"
+msgstr "Paid"
+
+msgid "payment.unpaid"
+msgstr "Unpaid"
+
+msgid "payment.waived"
+msgstr "Waived"
+
+msgid "payment.waive"
+msgstr "Waive"
+
+msgid "payment.type.publication"
+msgstr "Publication Fee"
+
+msgid "payment.requestPublicationFee"
+msgstr "Request publication fee ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Please fill in required fields."
+
+msgid "notification.type.newAnnouncement"
+msgstr "A new announcement has been created."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Competing Interest Guidelines"
+
+msgid "submission.task.validation.error.headnote.author"
+msgstr "You can only edit your own discussion message."
+
+msgid "submission.task.validation.error.headnote.editExpired"
+msgstr "This discussion message can only be edited within 1 hour of creation."
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Submission event"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Accept Submission"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Revisions Required"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Resubmit for Review"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Resubmit Elsewhere"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Decline Submission"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "See Comments"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr "The recommendation for the round {$round} review of submission {$submissionId} has been set by the editor, {$editorName}, on behalf of the reviewer, {$reviewerName}."
+
+msgid "payment.error.notConfigured"
+msgstr "No payments are taken here at present."
+
+msgid "payment.error.announced"
+msgstr "Your last payment is not confirmed yet. Please wait until it is, or contact us to change what you have ordered."
+
+msgid "payment.error.provider"
+msgstr "The payment service cannot be reached at present, or it refuses the payment. Please try again later, or contact us."
+
+msgid "payment.notOpen"
+msgstr "This request for a payment is not open any more, or it was made to another account. If you expected to pay here, sign in with the account that got the message, or contact us."
+
+msgid "payment.announced"
+msgstr "Thank you. We have been told that you sent the payment."
+
+msgid "payment.announcedOn"
+msgstr "You told us on {$date} that you sent this payment. We confirm it when the money has arrived."
+
+msgid "payment.payNow"
+msgstr "Pay Now"
+
+msgid "payment.paymentReceived"
+msgstr "Payment Received"

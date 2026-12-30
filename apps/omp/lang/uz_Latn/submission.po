@@ -1,0 +1,181 @@
+msgid ""
+msgstr ""
+"Language: uz_Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "submission.copyedit"
+msgstr "Nusxalash"
+
+msgid "submission.round"
+msgstr "Round&nbsp;{$round} @"
+
+msgid "submissions.queuedReview"
+msgstr "Ko'rib chiqilmoqda"
+
+msgid "submission.metadata"
+msgstr "Metadata"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Yangi material yuborishni boshlang"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Yangi material yuborish"
+
+msgid "submission.submit.upload"
+msgstr "Materialni yuklash"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Maxfiylik bayonoti"
+
+msgid "submission.submit.contributorRole"
+msgstr "Ishtirokchining roli"
+
+msgid "submission.submit.submissionFile"
+msgstr "Yuboriladigan fayl"
+
+msgid "submission.submit.metadata"
+msgstr "Metadata"
+
+msgid "submission.submit.nextSteps"
+msgstr "Keyingi qadam"
+
+msgid "submission.submit.generalInformation"
+msgstr "Umumiy ma'lumot"
+
+msgid "submission.submit.userGroup"
+msgstr "Mening rolimdan foydalanib yuboring ..."
+
+msgid "submission.complete"
+msgstr "Tasdiqlangan"
+
+msgid "submission.incomplete"
+msgstr "Tasdiqlashni kutmoqdaman"
+
+msgid "publication.required.issue"
+msgstr "Nashrni nashr etishdan oldin uni nashr qilish kerak."
+
+msgid "publication.publishedIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a> da nashr etilgan."
+
+msgid "publication.scheduledIn"
+msgstr ""
+"<a href=\"{$issueUrl}\">{$issueName}</a>da nashr qilish rejalashtirilgan."
+
+msgid "submission.publication"
+msgstr "Nashr"
+
+msgid "publication.status.published"
+msgstr "Nashr qilingan"
+
+msgid "submission.status.scheduled"
+msgstr "Rejalashtirilgan"
+
+msgid "publication.status.unscheduled"
+msgstr "Rejadan tashqari"
+
+msgid "submission.publications"
+msgstr "Nashrlar"
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr ""
+"Mualliflik huquqi yili avtomatik ravishda nashr qilingan sanaga qarab "
+"belgilanadi."
+
+msgid "publication.datePublished"
+msgstr "Chop etilgan sana"
+
+msgid "publication.editDisabled"
+msgstr "Bu versiya chop etilgan va uni tahrir qilib bo'lmaydi."
+
+msgid "publication.event.published"
+msgstr "Taqdimot e'lon qilindi."
+
+msgid "publication.event.scheduled"
+msgstr "Taqdimot chop etilishi rejalashtirilgan edi."
+
+msgid "publication.event.unpublished"
+msgstr "Taqdimot e'lon qilinmadi."
+
+msgid "publication.event.versionPublished"
+msgstr "Yangi versiya nashr etildi."
+
+msgid "publication.event.versionScheduled"
+msgstr "Yangi versiya nashrga chiqarilishi rejalashtirilgan edi."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Bir versiya nashrdan olib tashlandi."
+
+msgid "publication.invalidSubmission"
+msgstr "Bu nashrga ariza topilmadi."
+
+msgid "publication.publish"
+msgstr "Nashr qilish"
+
+msgid "publication.publish.requirements"
+msgstr "Buni nashr qilishdan oldin quyidagi talablar bajarilishi kerak."
+
+msgid "publication.required.declined"
+msgstr "Rad etilgan arizani e'lon qilib bo'lmaydi."
+
+msgid "submission.license.description"
+msgstr ""
+"Bu chop etilgach, litsenziya avtomatik ravishda <a href='{$licenseUrl}' "
+"target='_blank'>{$licenseName}</a>ga o'rnatiladi."
+
+msgid "submission.copyrightHolder.description"
+msgstr "Mualliflik huquqi avtomatik ravishda {$copyright} ga yuklanadi."
+
+msgid "submission.copyrightOther.description"
+msgstr ""
+"Quyidagi partiyaga e'lon qilingan materiallar uchun mualliflik huquqini "
+"bering."
+
+msgid "publication.unpublish"
+msgstr "Nashrdan chiqarish"
+
+msgid "publication.unpublish.confirm"
+msgstr "Ishonchingiz komilki, siz buni nashr qilishni xohlamaysizmi?"
+
+msgid "publication.unschedule.confirm"
+msgstr "Ishonchingiz komilki, bu nashrga chiqarilishini xohlamaysizmi?"
+
+msgid "publication.version.details"
+msgstr "{$version} versiyasi uchun nashr tafsilotlari"
+
+#, fuzzy
+msgid "submission.queries.production"
+msgstr "Ishlab chiqarish muhokamalari"
+
+msgid "editor.submission.decision.backToReview"
+msgstr "Ko'rib chiqish sahifasiga qaytish"
+
+msgid "editor.submission.decision.backToReview.description"
+msgstr ""
+"Ushbu taqdimnomani qabul qilish qarorini bekor qiling va uni qayta ko‘rib "
+"chiqish bosqichiga yuboring."
+
+msgid "editor.submission.decision.backToReview.log"
+msgstr ""
+"{$editorName} ushbu yuborishni qabul qilish qarorini bekor qildi va uni "
+"qayta ko‘rib chiqish bosqichiga yubordi."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "Ko'rib chiqish uchun yuborildi"
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.completed.description"
+msgstr "{$title} taqdimoti koʻrib chiqish bosqichiga qaytarildi."
+
+#, fuzzy
+msgid "editor.submission.decision.backToReview.notifyAuthorsDescription"
+msgstr ""
+"Mualliflarga e-pochta orqali xabar yuboring, ularning taqdimoti ko'rib "
+"chiqish bosqichiga qaytarilmoqda. Nima uchun bunday qaror qabul "
+"qilinganligini tushuntiring va muallifga keyingi tekshiruv o'tkazilishi "
+"haqida xabar bering."
+
+msgid "reviewer.submission.abstract"
+msgstr "Tavsif"

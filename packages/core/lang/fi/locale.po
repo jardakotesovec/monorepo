@@ -1,0 +1,91 @@
+# Antti-Jussi Nygård <ajnyga@gmail.com>, 2022, 2023, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T10:49:23+00:00\n"
+"PO-Revision-Date: 2025-08-19 20:26+0000\n"
+"Last-Translator: Antti-Jussi Nygård <ajnyga@gmail.com>\n"
+"Language-Team: Finnish <http://translate.pkp.sfu.ca/projects/ojs/locale/fi/>"
+"\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "payment.manual"
+msgstr "Manuaalinen maksu"
+
+msgid "payment.manual.instructions"
+msgstr "Manuaalisen maksun ohjeet"
+
+#~ msgid "category.category"
+#~ msgstr "Kategoriat"
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "user.role.subscriptionManager"
+msgstr "Tilaussihteeri"
+
+msgid "payment.paid"
+msgstr "Maksettu"
+
+msgid "payment.unpaid"
+msgstr "Maksamaton"
+
+msgid "payment.waived"
+msgstr "Luovuttu"
+
+msgid "payment.waive"
+msgstr "Luovu maksusta"
+
+msgid "payment.type.publication"
+msgstr "Julkaisumaksu"
+
+msgid "payment.requestPublicationFee"
+msgstr "Pyydä julkaisumaksua ({$feeAmount})"
+
+msgid "reviewer.submission.reviewFormResponse.form.responseRequired"
+msgstr "Ole hyvä ja täytä kaikki pakolliset kentät."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Uusi tiedote on luotu."
+
+msgid "navigation.competingInterestGuidelines"
+msgstr "Sidonnaisuuksien ilmoittaminen"
+
+msgid "submission.event.general.defaultEvent"
+msgstr "Käsikirjoitukseen liittyvä tapahtuma"
+
+msgid "reviewer.article.decision.accept"
+msgstr "Hyväksy käsikirjoitus"
+
+msgid "reviewer.article.decision.pendingRevisions"
+msgstr "Vaatii korjauksia"
+
+msgid "reviewer.article.decision.resubmitHere"
+msgstr "Lähetä uudelleen arvioitavaksi"
+
+msgid "reviewer.article.decision.resubmitElsewhere"
+msgstr "Lähetä toiseen julkaisuun"
+
+msgid "reviewer.article.decision.decline"
+msgstr "Hylkää käsikirjoitus"
+
+msgid "reviewer.article.decision.seeComments"
+msgstr "Katso kommentit"
+
+msgid "log.review.reviewRecommendationSetByProxy"
+msgstr ""
+"Toimittaja {$editorName} on antanut arvioijan {$reviewerName} puolesta "
+"suosituksen kierroksen {$round} arvioinnista käsikirjoitusta {$submissionId} "
+"koskien."
+
+msgid "payment.payNow"
+msgstr "Maksa nyt"
+
+msgid "payment.paymentReceived"
+msgstr "Maksu vastaanotettu"

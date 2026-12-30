@@ -1,0 +1,437 @@
+msgid ""
+msgstr ""
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "Verzeker u ervan dat u een geldig reviewformulier heb gekozen."
+
+msgid "manager.series.open"
+msgstr "Open inzendingen"
+
+msgid "manager.series.readingTools"
+msgstr "Leesgereedschappen"
+
+msgid "manager.series.submissionReview"
+msgstr "Worden niet peer-reviewed"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "Samenvattingen niet verplicht stellen"
+
+msgid "manager.users.currentRoles"
+msgstr "Huidige rollen"
+
+msgid "manager.people.allUsers"
+msgstr "Alle ingeschreven gebruikers"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Schrijf een bestaande gebruiker in"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"Kies de gebruiker aan wie de auteursgegevens, redactietaken enz. van de "
+"vorige gebruiker toegekend moeten worden."
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"Deze gebruiker blokkeren?. De gebruiker kan dan niet meer inloggen op het "
+"systeem\n"
+"\n"
+"Eventueel kunt u de gebruiker een reden voor het blokkeren geven."
+
+msgid "manager.system.reviewForms"
+msgstr "Reviewformulieren"
+
+msgid "manager.system.readingTools"
+msgstr "Leesgereedschappen"
+
+msgid "manager.system.payments"
+msgstr "Betalingen"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Inhoud"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Over item toevoegen"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Checklist uitbreiden"
+
+msgid "manager.setup.addItem"
+msgstr "Punt toevoegen"
+
+msgid "manager.setup.addNavItem"
+msgstr "Onderdeel toevoegen"
+
+msgid "manager.setup.addSponsor"
+msgstr "Sponsor toevoegen"
+
+msgid "manager.setup.announcements"
+msgstr "Nieuwsberichten"
+
+msgid "manager.setup.copyediting"
+msgstr "Tekstredacteurs"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "Instructies voor tekstredactie"
+
+msgid "manager.setup.coverage"
+msgstr "Dekking"
+
+msgid "manager.setup.details"
+msgstr "Details"
+
+msgid "manager.setup.discipline"
+msgstr "Academische discipline en subdisciplines"
+
+msgid "manager.setup.disciplineExamples"
+msgstr ""
+"(bv. Geschiedenis; Onderwijs; Sociologie; psychologie; Culturele studies; "
+"Rechten)"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "Bij het bereiken van de tekstredactiefase"
+
+msgid "manager.setup.editorDecision"
+msgstr "Beslissing redacteur"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Retouradres voor onbestelbare e-mail"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr ""
+"E-mails die niet afgeleverd kunnen worden, resulteren in een foutbericht op "
+"dit adres."
+
+msgid "manager.setup.emails"
+msgstr "E-mail identificatie"
+
+msgid "manager.setup.emailSignature"
+msgstr "Ondertekening"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Aankondigingen inschakelen"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Weergeven op startpagina"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"Hoeveel aankondigingen er op de startpagina moeten worden weergegeven. Laat "
+"dit leeg om er geen te weergeven."
+
+msgid "manager.setup.focusScope"
+msgstr "Focus en missie"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Voor auteurs ter indexering van hun werk"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Het e-mailadres van de eerste contactpersoon is verplicht."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "De naam van de eerste contactpersoon is verplicht."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Er moet een aantal reviews per inzending opgegeven worden."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Het e-mailadres van de ondersteuner is verplicht."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "De naam van de ondersteuner is verplicht."
+
+msgid "manager.setup.generalInformation"
+msgstr "Algemene informatie"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Stap 1. Tot in detail"
+
+msgid "manager.setup.guidelines"
+msgstr "Richtlijnen"
+
+msgid "manager.setup.information"
+msgstr "Informatie"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Voor auteurs"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Voor bibliothecarissen"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Voor lezers"
+
+msgid "manager.setup.institution"
+msgstr "Instituut"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Items per pagina"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"Beperk het aantal items (bv. inzendingen, gebruikers of redactietaken) die "
+"per pagina worden getoond."
+
+msgid "manager.setup.layoutAndGalleys"
+msgstr "Opmaakredacteurs"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "Opmaakinstructies"
+
+msgid "manager.setup.layoutTemplates.title"
+msgstr "Titel"
+
+msgid "manager.setup.lists"
+msgstr "Lijsten"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"Toegang en beveiliging, planning, nieuwsberichten, redactie, opmaak et "
+"proeflezen."
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Beheer van de basis-redactiestappen"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Beheer en publicatie inrichten"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Geen afbeeldingsbestand geladen."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Geen stylesheet geladen."
+
+msgid "manager.setup.note"
+msgstr "Notitie"
+
+msgid "manager.setup.numPageLinks"
+msgstr "Paginalinks"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Beperk het aantal links dat per pagina wordt getoond."
+
+msgid "manager.setup.onlineIssn"
+msgstr "ISSN online versie"
+
+msgid "manager.setup.policies"
+msgstr "Beleid"
+
+msgid "manager.setup.printIssn"
+msgstr "ISSN gedrukte versie"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Instructies voor proeflezen"
+
+msgid "manager.setup.proofreading"
+msgstr "Proeflezers"
+
+msgid "manager.setup.publisher"
+msgstr "Uitgever"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Linken van referenties"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr ""
+"Gebruikers moeten geregistreerd en ingelogd zijn om open access materiaal te "
+"bekijken."
+
+msgid "manager.setup.reviewOptions"
+msgstr "Opties voor reviews"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr ""
+"Automatische herinnerings-e-mails (beschikbaar in de standaard e-mails van "
+"OJS) kunnen op twee momenten naar de reviewer gestuurd worden (de redacteur "
+"kan de reviewer altijd direct e-mailen)"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"Redacteurs beoordelen de reviewers op een vijfpuntsschaal op kwaliteit na "
+"iedere review."
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Beperk de toegang tot bestanden"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "Toegang voor reviewers"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Schakel één-klik toegang voor reviewers in"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Voeg een veilige link toe aan de uitnodigings-e-mail voor reviewers."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "Beroordeling reviewers"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "Herinneringen aan de reviewer"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "Beleid voor reviews"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Zoek-indexering"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"Help zoekmachines zoals Google uw site te ontdekken en weer te geven. U "
+"wordt aangemoedigd om uw <a href=\"{$sitemapUrl}\" target=\"_blank"
+"\">sitemap</a> in te dienen."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Secties en Sectieredacteurs"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Altijd de proefdruk-links tonen en beperkte toegang aangeven."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Toegang"
+
+msgid "manager.setup.subjectExamples"
+msgstr ""
+"(Bv. Fotosynthese; Zwarte gaten; Vier-kleuren kaart vraagstuk; Bayesiaanse "
+"Theorie)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Trefwoorden"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Geef voorbeelden van trefwoorden of onderwerpen om auteurs te helpen"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Richtlijnen voor inzendingen"
+
+msgid "manager.setup.submissions.description"
+msgstr "Auteursrichtlijnen, copyright, and indexering (inclusief registratie)."
+
+msgid "manager.setup.typeExamples"
+msgstr ""
+"(Bv. Historisch onderzoek; Quasi-Experimenteel; Literaire Analyse; Enquete/"
+"Interview)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Type (methode/benadering)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr ""
+"Geef voorbeelden van relevante onderzoekstypes, -methodes en -benaderingen "
+"voor dit veld"
+
+msgid "manager.setup.userRegistration"
+msgstr "Registratie van gebruikers"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Titel tekst"
+
+msgid "manager.setup.reviewForms"
+msgstr "Reviewformulieren"
+
+msgid "manager.setup.currentRoles"
+msgstr "Huidige rollen"
+
+msgid "manager.setup.files"
+msgstr "Bestanden"
+
+msgid "grid.genres.title.short"
+msgstr "Onderdelen"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Totaal aantal bestandsweergaven op datum"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "De naam van de betaalwijze"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Het betaalbedrag"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "De munteenheid van het betaalbedrag, zoals USD"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.displayName"
+msgstr "DOI's"
+
+msgid "doi.manager.settings.explainDois"
+msgstr ""
+"Kies de objecten waaraan Digital Object Identifiers (DOI) toegekend worden:"
+
+msgid "doi.manager.settings.enableSubmissionFileDoi"
+msgstr "Bestanden"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "DOI's opnieuw toekennen"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Weet u zeker dat u alle bestaande DOI's wilt verwijderen?"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.description"
+msgstr "De DOI moet beginnen met {$prefix}."
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Toewijzen"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "De DOI kan niet worden toegekend omdat het achtervoegsel ontbreekt."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "De DOI kan niet worden toegekend omdat het een ongeldig patroon bevat."
+
+msgid "doi.editor.canBeAssigned"
+msgstr ""
+"U ziet een voorbeeld van de DOI. Selecteer de checkbox en dien het formulier "
+"in om de DOI toe te kennen."
+
+msgid "doi.editor.assigned"
+msgstr "De DOI werd toegekend aan dit {$pubObjectType}."
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr ""
+"het opgegeven DOI voorvoegsel is al in gebruik bij een ander gepubliceerd "
+"item. Kies een uniek DOI voorvoegsel voor ieder item."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Verwijder DOI"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Weet u zeker dat u de bestaande DOI wilt verwijderen?"
+
+msgid "doi.editor.assignDoi"
+msgstr "Ken de DOI {$pubId} toe aan dit {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr ""
+"De DOI kan niet worden toegekend omdat het aangepaste achtervoegsel "
+"ontbreekt."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr ""
+"De DOI {$pubId} kan niet worden toegekend omdat het een ongeldig patroon "
+"bevat."
+
+msgid "doi.editor.missingPrefix"
+msgstr "De DOI moet beginnen met {$doiPrefix}."
+
+msgid "doi.editor.preview.publication"
+msgstr "De DOI voor deze publicatie is {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Aan deze publicatie is geen DOI toegewezen."
+
+msgid "doi.editor.preview.objects"
+msgstr "Onderdeel"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Drukproeven compleet"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Nieuwe versie aangemaakt"

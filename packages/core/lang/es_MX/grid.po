@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: es_MX\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "grid.action.addAuthor"
+msgstr "Añadir autor/a"
+
+msgid "grid.action.deleteAuthor"
+msgstr "Eliminar autor/a"
+
+msgid "grid.submissionChecklist.title"
+msgstr "Lista de verificación del envío"
+
+msgid "grid.user.mergeUsers"
+msgstr "Fusionar usuarios/as"
+
+msgid "grid.user.mergeUsers.mergeUser"
+msgstr "Fusionar usuario/a"
+
+msgid "grid.user.mergeUsers.allUsers"
+msgstr "Todos los usuarios/as registrados"
+
+msgid "grid.publication.itemSubmissionId"
+msgstr "ID del envío"

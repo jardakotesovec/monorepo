@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "article.abstract"
+msgstr "Annotatsiya"
+
+msgid "article.authors"
+msgstr "Mualliflar"
+
+msgid "article.details"
+msgstr "Tafsilotlar"
+
+msgid "article.metadata"
+msgstr "Meta ma'lumot"
+
+msgid "article.subject"
+msgstr "Kalit so'zlar"
+
+msgid "common.payment"
+msgstr "To'lov"
+
+msgid "editor.article.coverImage"
+msgstr "Muqova rasmi"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Ariza tekshirish roʻyxati"

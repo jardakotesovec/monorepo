@@ -1,0 +1,114 @@
+msgid ""
+msgstr ""
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.pfl.displayName"
+msgstr "Publikationsfaktalabel plugin"
+
+msgid "plugins.generic.pfl.percentage"
+msgstr "{$num}%"
+
+msgid "plugins.generic.pfl.academicSociety.fieldLabel"
+msgstr "Foreningsnavn eller -akronym"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart"
+msgstr "Startdato"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart.description"
+msgstr "Hvis dit tidsskrift ikke har brugt OJS's redaktionelle workflow før en bestemt dato, så angiv denne dato her for at ekskludere indsendelser før dette fra statistikken. Publikationsfaktalabelen vil ikke blive vist på indsendelser før denne dato."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj"
+msgstr "Directory of Open Access Journals (DOAJ)"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline"
+msgstr "MEDLINE"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex"
+msgstr "Latindex"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.scholar"
+msgstr "Google Scholar"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj.validationFailed"
+msgstr "Tidsskriftets indeksering i DOAJ kunne ikke verificeres. Sikr dig at dit tidsskrift er indekseret, og at den korrekte ISSN fremgår i tidsskriftindstillingerne."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline.validationFailed"
+msgstr "Tidsskriftets indeksering i MEDLINE kunne ikke verificeres. Sikr dig at dit tidsskrift er indekseret, og at den korrekte ISSN fremgår i tidsskriftindstillingerne."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex.validationFailed"
+msgstr "Tidsskriftets indeksering i Latindex kunne ikke verificeres. Sikr dig at dit tidsskrift er indekseret, og at den korrekte ISSN fremgår i tidsskriftindstillingerne."
+
+msgid "plugins.generic.pfl.scopus.description"
+msgstr "Gå til Scopus' <a href=\"https://www.scopus.com/sources.uri?zone=TopNavBar&origin=\" target=\"_new\">Sources</a> side og vælg \"Title\" fra rullelisten. Angiv tidsskriftets titel. Hvis det er indekseret, vil det fremgå under \"Result\". Hvis tidsskriftet ikke er indekseret, kan du se på <a target=\"_new\" href=\"https://www.elsevier.com/solutions/scopus/how-scopus-works/content/content-policy-and-selection\">processen</a> for inklusion. Klik på titlen og indsæt den resulterende sides URL her:"
+
+msgid "plugins.generic.pfl.wos.description"
+msgstr "Gå til <a href=\"https://mjl.clarivate.com/search-results\" target=\"_new\">Web of Science</a> og skriv tidsskriftets navn i søgeboksen. Hvis det er indekseret i Web of Science, så vil det dukke op under \"Result\". Hvis tidsskriftet ikke er indekseret, så se <a target=\"_new\" href=\"https://clarivate.com/products/scientific-and-academic-research/research-discovery-and-workflow-solutions/webofscience-platform/web-of-science-core-collection/editorial-selection-process/\">processen</a> for inklusion. Kopier URL'en ved at klikke på \"Share This Journal\" og indsæt den her:"
+
+msgid "plugins.generic.pfl.label.otherArticles"
+msgstr "Andre artikler"
+
+msgid "plugins.generic.pfl.label.peerReviewers"
+msgstr "Bedømmere"
+
+msgid "plugins.generic.pfl.label.forThisJournal"
+msgstr "Dette tidsskrift"
+
+msgid "plugins.generic.pfl.label.otherJournals"
+msgstr "Andre tidsskrifter"
+
+msgid "plugins.generic.pfl.label.articlesAccepted"
+msgstr "Accepterede artikler"
+
+msgid "plugins.generic.pfl.label.publisher"
+msgstr "Udgiver"
+
+msgid "plugins.generic.pfl.label.informationFooter"
+msgstr "For at få mere at vide om disse publikationsfakta, klik"
+
+msgid "plugins.generic.pfl.label.informationIcon"
+msgstr "Informationsside om publikationsfakta."
+
+msgid "plugins.generic.pfl.label.notAvailable"
+msgstr "Ikke tilgængelig"
+
+msgid "plugins.generic.pfl.label.yes"
+msgstr "Ja"
+
+msgid "plugins.generic.pfl.label.no"
+msgstr "Nej"
+
+msgid "plugins.generic.pfl.label.thisArticle"
+msgstr "Denne artikel"
+
+msgid "plugins.generic.pfl.label.indexedIn"
+msgstr "Indekseret i"
+
+msgid "plugins.generic.pfl.label.dataAvailability"
+msgstr "Datatilgængelighed"
+
+msgid "plugins.generic.pfl.label.academicSociety"
+msgstr "Forening"
+
+msgid "plugins.generic.pfl.label.externalFunding"
+msgstr "Ekstern finansiering"
+
+msgid "plugins.generic.pfl.label.competingInterests"
+msgstr "Konkurrerende interesser"
+
+msgid "plugins.generic.pfl.label.publicationFacts"
+msgstr "Publication Facts"
+
+msgid "plugins.generic.pfl.label.metric"
+msgstr "Metrik"
+
+msgid "plugins.generic.pfl.label.authorStatements"
+msgstr "Forfattererklæringer"
+
+msgid "plugins.generic.pfl.label.daysToPublication"
+msgstr "Dage til udgivelse"
+
+msgid "plugins.generic.pfl.label.editorAndBoard"
+msgstr "Redaktionsgruppe <a href=\"{$url}\">list</a>"

@@ -1,0 +1,71 @@
+msgid ""
+msgstr ""
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "Palun vali objektid, millele URN määrata."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "URN prefiks"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"URN prefiks on fikseeritud muutumatu osa URN-is (nt \"urn:nbn:de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "URN sufiks"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Kasuta vaikimisi mustreid."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Sisesta individuaalne URN-i sufiks igale avaldatud objektile. Iga objekti "
+"metaandmete lehelt leiad lisa URN-i välja."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Kontrollnumber"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "Lahendaja URL"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(nt https://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Määra URN-id uuesti"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Kas oled kindel, et soovid kõik olemasolevad URN-id kustutada?"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "URN-i ei saa määrata, kuna puudub kohandatud sufiks."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Lisa kontrollnumber"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "URN peab algama {$urnPrefix}."
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr "Palun vali avaldatavad objektid, millele määratakse URN:"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Kontrollnumber arvutatakse automaatselt ja lisatakse lõppu URN-i viimaseks "
+"numbriks."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"Kui muudad URN seadistust, siis olemasolevad URN-id ei muutu. Kui URN-i "
+"seadistus on salvestatud, kasuta seda nuppu kõikide olemasolevate URN-ide "
+"kustutamiseks, et uus seadistus saaks mõjuda olemasolevatele objektidele."
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr "URN-i prefiks peab olema vormis \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt;."

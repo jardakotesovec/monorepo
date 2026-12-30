@@ -16,6 +16,7 @@
 	<div v-else class="mx-auto max-w-[35rem] border border-light bg-secondary">
 		<BuiltForm
 			id="submissionStart"
+			:context="{options}"
 			:build="
 				(form) => buildStartForm(form, options, Number(route.query.sectionId))
 			"

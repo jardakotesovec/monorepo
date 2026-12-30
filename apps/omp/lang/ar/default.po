@@ -1,0 +1,113 @@
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2021-04-10 22:55+0000\n"
+"Last-Translator: Muhammad Ahmad Ibrahim Aljahsh <mibrahim@alqasimia.ac.ae>\n"
+"Language-Team: Arabic (Saudi Arabia) <http://translate.pkp.sfu.ca/projects/"
+"omp/default/ar_SA/>\n"
+"Language: ar_SA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"X-Generator: Weblate 3.9.1\n"
+
+msgid "default.genres.appendix"
+msgstr "الملحقات"
+
+msgid "default.genres.bibliography"
+msgstr "المصادر"
+
+msgid "default.genres.manuscript"
+msgstr "ملف الكتاب"
+
+msgid "default.genres.chapter"
+msgstr "ملف الفصل"
+
+msgid "default.genres.glossary"
+msgstr "المفردات"
+
+msgid "default.genres.index"
+msgstr "الفهرس"
+
+msgid "default.genres.preface"
+msgstr "تقديم"
+
+msgid "default.genres.prospectus"
+msgstr "بيان تمهيدي"
+
+msgid "default.genres.table"
+msgstr "جدول"
+
+msgid "default.genres.figure"
+msgstr "شكل"
+
+msgid "default.genres.photo"
+msgstr "صورة"
+
+msgid "default.genres.illustration"
+msgstr "توضيح"
+
+msgid "default.genres.other"
+msgstr "أخرى"
+
+msgid "default.groups.name.manager"
+msgstr "مدير الطباعة"
+
+msgid "default.groups.plural.manager"
+msgstr "مديروا الطباعة"
+
+msgid "default.groups.abbrev.manager"
+msgstr "مساء"
+
+msgid "default.groups.name.editor"
+msgstr "محرر  الطباعة"
+
+msgid "default.groups.plural.editor"
+msgstr "محررون"
+
+msgid "default.groups.abbrev.editor"
+msgstr "PE"
+
+msgid "default.groups.name.sectionEditor"
+msgstr "محرر السلسلة"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "محرروا السلسلة"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "المسؤول التنفيذي عن الاستحواذ والتحكم"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "مدير الاشتراكات"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "مديرو الاشتراكات"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "م ش"
+
+msgid "default.groups.name.chapterAuthor"
+msgstr "مؤلف الفصل"
+
+msgid "default.groups.plural.chapterAuthor"
+msgstr "مؤلفوا الفصول"
+
+msgid "default.groups.abbrev.chapterAuthor"
+msgstr "CA"
+
+msgid "default.groups.name.volumeEditor"
+msgstr "محرر الجزء"
+
+msgid "default.groups.plural.volumeEditor"
+msgstr "محرروا الجزء"
+
+msgid "default.groups.abbrev.volumeEditor"
+msgstr "VE"
+
+#, fuzzy
+msgid "default.contextSettings.privacyStatement"
+msgstr ""
+"سيتم استخدام الأسماء وعناوين البريد الإلكتروني التي تم إدخالها في هذا الطبعة "
+"حصريًا للأغراض المذكورة في هذه الطبعة، ولن يتم إتاحتها لأي غرض آخر أو لأي طرف "
+"آخر."

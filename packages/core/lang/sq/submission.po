@@ -1,0 +1,31 @@
+# Rudin Dakli <rdakli@gmail.com>, 2023.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-02-22 04:18+0000\n"
+"Last-Translator: Rudin Dakli <rdakli@gmail.com>\n"
+"Language-Team: Albanian <http://translate.pkp.sfu.ca/projects/ojs/submission/"
+"sq/>\n"
+"Language: sq\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.13.1\n"
+
+msgid "metadata.property.displayName.date"
+msgstr "Data e publikimit"
+
+msgid "submission.citations.structured.label.date"
+msgstr "Data e publikimit"
+
+msgid "submission.indexingInformation"
+msgstr "Informacion mbi Indeksimin"
+
+msgid "publication.required.reviewStage"
+msgstr ""
+
+msgid "workflow.review.externalReview"
+msgstr ""
+
+msgid "editor.submission.decision.promoteFiles.externalReview"
+msgstr ""

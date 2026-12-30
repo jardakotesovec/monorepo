@@ -1,0 +1,9 @@
+{
+    "name": "everywhere",
+    "apps": ["ojs"],
+    "title": "For the whole site",
+    "version": "1.0.0",
+    "namespace": "Everywhere\\",
+    "provider": "EverywherePlugin",
+    "siteWide": true
+}

@@ -1,0 +1,368 @@
+msgid ""
+msgstr ""
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "manager.series.form.reviewFormId"
+msgstr "कृपया सुनिश्चित करें कि आपने एक वैध समीक्षा फ़ॉर्म चुना है।"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "manager.series.open"
+msgstr "सबमिशन खोलें"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "manager.series.readingTools"
+msgstr "उपकरण पढ़ना"
+
+# (pofilter) startcaps: Different capitalization at the start
+msgid "manager.series.submissionReview"
+msgstr "पीयर रिव्यू नहीं होगा"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "सार की आवश्यकता नहीं है"
+
+msgid "manager.settings"
+msgstr "सेटिंग्स"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.people.allUsers"
+msgstr "सभी नामांकित उपयोगकर्ता"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "मौजूदा उपयोगकर्ता का नामांकन करें"
+
+# (pofilter) endpunc: Different punctuation at the end
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"एक उपयोगकर्ता का चयन करें, जिसे पिछले उपयोगकर्ता के प्राधिकरण, संपादन कार्य आदि का श्रेय "
+"दिया जाए।"
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"इस उपयोगकर्ता को अक्षम करें? यह उपयोगकर्ता को सिस्टम में लॉग इन करने से रोकेगा।\n"
+"\n"
+"आप वैकल्पिक रूप से उपयोगकर्ता को उनके खाते को अक्षम करने का कारण प्रदान कर सकते हैं।"
+
+msgid "manager.system.archiving"
+msgstr "संग्रह"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "manager.system.readingTools"
+msgstr "उपकरण पढ़ना"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "सामग्री"
+
+msgid "manager.setup.addAboutItem"
+msgstr "आइटम के बारे में जोड़ें"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "चेकलिस्ट आइटम जोड़ें"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.setup.addItem"
+msgstr "आइटम जोड़ें"
+
+msgid "manager.setup.addNavItem"
+msgstr "आइटम जोडें"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.setup.addSponsor"
+msgstr "प्रायोजन संगठन जोड़ें"
+
+msgid "manager.setup.announcements"
+msgstr "घोषणाएँ"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "प्रतिलिपि के निर्देश"
+
+msgid "manager.setup.coverage"
+msgstr "कवरेज"
+
+msgid "manager.setup.details"
+msgstr "विवरण"
+
+msgid "manager.setup.discipline"
+msgstr "अकादमिक अनुशासन और उप-अनुशासन"
+
+# (pofilter) brackets: Added '(', ')'
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+# (pofilter) startpunc: Different punctuation at the start
+msgid "manager.setup.disciplineExamples"
+msgstr "(जैसे, इतिहास; शिक्षा; समाजशास्त्र; मनोविज्ञान; सांस्कृतिक अध्ययन; कानून)"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.setup.editorDecision"
+msgstr "संपादक का निर्णय"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "बाउंस पता"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "कोई भी अपरिवर्तनीय ईमेल इस पते पर एक त्रुटि संदेश देगा।"
+
+msgid "manager.setup.emails"
+msgstr "ईमेल पहचान"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.setup.emailSignature"
+msgstr "हस्ताक्षर"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "घोषणाएँ सक्षम करें"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "मुखपृष्ठ पर प्रदर्शित करें"
+
+# (pofilter) endpunc: Different punctuation at the end
+# (pofilter) sentencecount: Different number of sentences: 1 ≠ 2
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"मुखपृष्ठ पर प्रदर्शित करने के लिए कितनी घोषणाएँ हैं। कोई भी प्रदर्शित करने के लिए इसे खाली "
+"छोड़ दें।"
+
+msgid "manager.setup.focusScope"
+msgstr "फोकस और स्कोप"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "प्राथमिक संपर्क ईमेल की आवश्यकता है।"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "manager.setup.form.contactNameRequired"
+msgstr "प्राथमिक संपर्क नाम की आवश्यकता है।"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "प्रति प्रस्तुत समीक्षकों की संख्या की आवश्यकता है।"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "समर्थन ईमेल की आवश्यकता है।"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "manager.setup.form.supportNameRequired"
+msgstr "समर्थन नाम की आवश्यकता है।"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.setup.generalInformation"
+msgstr "सामान्य जानकारी"
+
+# (pofilter) sentencecount: Different number of sentences: 1 ≠ 2
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "चरण 1. विवरण नीचे हो रही है"
+
+msgid "manager.setup.guidelines"
+msgstr "दिशा-निर्देश"
+
+msgid "manager.setup.information"
+msgstr "जानकारी"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.setup.information.forLibrarians"
+msgstr "लाइब्रेरियन के लिए"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.setup.information.forReaders"
+msgstr "पाठकों के लिए"
+
+msgid "manager.setup.institution"
+msgstr "संस्थान"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "आइटम प्रति पेज"
+
+# (pofilter) brackets: Added '(', ')'
+# (pofilter) endpunc: Different punctuation at the end
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"किसी पृष्ठ में बाद के आइटम दिखाने से पहले सूची में दिखाने के लिए मदों की संख्या (उदाहरण के "
+"लिए, सबमिशन्स, उपयोगकर्ता या संपादन कार्य) को सीमित करें।"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "लेआउट निर्देश"
+
+msgid "manager.setup.layoutTemplates.title"
+msgstr "शीर्षक"
+
+msgid "manager.setup.lists"
+msgstr "सूचियाँ"
+
+msgid "manager.setup.settings"
+msgstr "सेटिंग्स"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "manager.setup.management.description"
+msgstr "पहुंच और सुरक्षा, शेड्यूलिंग, घोषणाएं, कॉपी संपादन, लेआउट और प्रूफरीडिंग।"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "बुनियादी संपादकीय चरणों का प्रबंधन"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "प्रबंधन और प्रकाशन सेटअप"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "manager.setup.noImageFileUploaded"
+msgstr "कोई छवि फ़ाइल अपलोड नहीं की गई।"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "कोई शैली पत्रक अपलोड नहीं किया गया।"
+
+# (pofilter) endwhitespace: Different whitespace at the end
+msgid "manager.setup.note"
+msgstr "सुचना"
+
+msgid "manager.setup.numPageLinks"
+msgstr "पृष्ठ लिंक"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "manager.setup.numPageLinks.description"
+msgstr "किसी सूची में बाद के पृष्ठों को प्रदर्शित करने के लिए लिंक की संख्या को सीमित करें।"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.setup.onlineIssn"
+msgstr "ऑनलाइन ISSN"
+
+msgid "manager.setup.policies"
+msgstr "नीतियाँ"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "manager.setup.policies.description"
+msgstr "फोकस, पीयर रिव्यू, अनुभाग, गोपनीयता, सुरक्षा, और वस्तुओं के बारे में अतिरिक्त।"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "manager.setup.printIssn"
+msgstr "ISSN प्रिंट करें"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.setup.proofingInstructions"
+msgstr "प्रूफिंग निर्देश"
+
+msgid "manager.setup.publisher"
+msgstr "प्रकाशक"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.setup.referenceLinking"
+msgstr "संदर्भ लिंकिंग"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "manager.setup.restrictMonographAccess"
+msgstr ""
+"ओपन एक्सेस सामग्री देखने के लिए उपयोगकर्ताओं को पंजीकृत होना चाहिए और लॉग इन करना "
+"चाहिए।"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.setup.reviewOptions"
+msgstr "विकल्प की समीक्षा करें"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "स्वचालित ईमेल स्मरणपत्र"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr "संपादक प्रत्येक समीक्षा के बाद समीक्षकों को पांच-बिंदु गुणवत्ता पैमाने पर रेट करेंगे।"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "फ़ाइल एक्सेस को प्रतिबंधित करें"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "समीक्षक पहुँच"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "एक-क्लिक समीक्षक पहुंच"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "समीक्षकों को ईमेल आमंत्रण में एक सुरक्षित लिंक शामिल करें।"
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "समीक्षक रेटिंग"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "समीक्षक स्मरणपत्र"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.setup.reviewPolicy"
+msgstr "समीक्षा नीति"
+
+# (pofilter) endwhitespace: Different whitespace at the end
+msgid "manager.setup.searchEngineIndexing"
+msgstr "इंडेक्स खोज"
+
+# (pofilter) brackets: Added '{', '}'
+# (pofilter) endpunc: Different punctuation at the end
+# (pofilter) pythonbraceformat: Unknown named placeholders in translation: {$sitemapUrl}
+# (pofilter) sentencecount: Different number of sentences: 1 ≠ 2
+# (pofilter) startcaps: Different capitalization at the start
+# (pofilter) xmltags: Added XML tags
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"गूगल जैसे खोज इंजनों को अपनी साइट खोजने और प्रदर्शित करने में मदद करें। आपको अपने <a "
+"href='{$sitemapUrl}' target='_blank'>sitemap</a> प्रस्तुत करने के लिए प्रोत्साहित "
+"किया जाता है।"
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "अनुभाग और अनुभाग संपादक"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "हमेशा गैली लिंक दिखाएं और प्रतिबंधित पहुंच का संकेत दें।"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.setup.siteAccess.view"
+msgstr "साइट का उपयोग"
+
+# (pofilter) brackets: Added '(', ')'
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+# (pofilter) startpunc: Different punctuation at the start
+msgid "manager.setup.subjectExamples"
+msgstr "(जैसे, प्रकाश संश्लेषण; ब्लैक होल; फोर-कलर मैप प्रॉब्लम; बेज़ियन थ्योरी)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "संकेत शब्द"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.setup.submissionGuidelines"
+msgstr "जमा करने के निर्देश"
+
+# (pofilter) brackets: Added '(', ')'
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+# (pofilter) startpunc: Different punctuation at the start
+msgid "manager.setup.typeExamples"
+msgstr ""
+"(जैसे, ऐतिहासिक पूछताछ; अर्ध-प्रायोगिक; साहित्यिक विश्लेषण; सर्वेक्षण / साक्षात्कार)"
+
+# (pofilter) brackets: Added '(', ')'
+msgid "manager.setup.typeMethodApproach"
+msgstr "प्रकार (विधि / दृष्टिकोण)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr ""
+"इस क्षेत्र के लिए प्रासंगिक अनुसंधान प्रकारों, विधियों और दृष्टिकोणों के उदाहरण प्रदान करें"
+
+# (pofilter) simplecaps: Different capitalization
+msgid "manager.setup.userRegistration"
+msgstr "उपयोगकर्ता का पंजीकरण"
+
+msgid "manager.setup.useTextTitle"
+msgstr "शीर्षक पाठ"
+
+msgid "grid.genres.title.short"
+msgstr "अवयव"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "तारीख तक कुल फ़ाइल दृश्य"

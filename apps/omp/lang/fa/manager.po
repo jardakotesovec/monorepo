@@ -1,0 +1,385 @@
+msgid ""
+msgstr ""
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "manager.series.form.reviewFormId"
+msgstr "لطفاً مطمئن شوید که یک فرم داوری معتبر انتخاب کرده‌اید."
+
+msgid "manager.series.readingTools"
+msgstr "ابزارهای خواندن"
+
+msgid "manager.series.submissionReview"
+msgstr "شامل داوری نمی‌شود."
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "نیاز به چکیده ندارد"
+
+msgid "manager.settings"
+msgstr "تنظیمات"
+
+msgid "manager.users.currentRoles"
+msgstr "نقش‌های کنونی"
+
+msgid "manager.people.allUsers"
+msgstr "تمام کاربران"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "اعطای نقش به کاربر"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"کاربری را که مسئولیت‌ها و انتساب‌های کاربر قبلی باید به آن نسبت داده شود را "
+"انتخاب نمایید."
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"آیا این کاربر غیرفعال شود؟ این اقدام از ورود کاربر به سیستم جلوگیری می‌کند. "
+"می‌توانید دلیل این اقدام را به کاربر خاطر نشان سازید."
+
+msgid "manager.system.reviewForms"
+msgstr "فرم‌های داوری"
+
+msgid "manager.system.readingTools"
+msgstr "ابزارهای خواندن"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "محتوا"
+
+msgid "manager.setup.addAboutItem"
+msgstr "افزودن آیتم در بخش درباره"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "افزودن یک مورد به چک‌لیست"
+
+msgid "manager.setup.addItem"
+msgstr "افزودن آیتم"
+
+msgid "manager.setup.addNavItem"
+msgstr "افزودن مورد"
+
+msgid "manager.setup.addSponsor"
+msgstr "افزودن اسپانسر"
+
+msgid "manager.setup.announcements"
+msgstr "اطلاعیه‌ها"
+
+msgid "manager.setup.contextAbout"
+msgstr "درباره نشر"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "دستورالعمل ویراستاری"
+
+msgid "manager.setup.coverage"
+msgstr "پوشش"
+
+msgid "manager.setup.details"
+msgstr "جزئیات"
+
+msgid "manager.setup.discipline"
+msgstr "رشته و شاخه تخصصی"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(مانند: تاریخ؛ آموزش؛ جامعه‌شناسی؛ روانشناسی؛ مطالعات فرهنگی؛ حقوق)"
+
+msgid "manager.setup.displayFeaturedBooks.label"
+msgstr "کتاب‌های برجسته"
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "به محض رسیدن به مرحله ویراستاری"
+
+msgid "manager.setup.editorDecision"
+msgstr "تصمیم دبیر"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "آدرس برگشت"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "اگر ایمیلی برگشت بخورد پیغامی به این آدرس ارسال می‌شود."
+
+msgid "manager.setup.emails"
+msgstr "شناسایی ایمیل"
+
+msgid "manager.setup.emailSignature"
+msgstr "امضا"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "نمایش در صفحه خانگی"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"تعداد اطلاعایه‌هایی که در صفحه خانگی نمایش داده شود. برای عدم نمایش اطلاعیه "
+"این بخش را خالی بگذارید."
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "برای اطلاعات تماس اصلی، وارد کردن ایمیل الزامی است."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "برای اطلاعات تماس اصلی، وارد کردن نام الزامی است."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "ایمیل پیشتیبانی لازم است."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "نام پشتیبانی لازم است."
+
+msgid "manager.setup.generalInformation"
+msgstr "اطلاعات عمومی"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "گام اول: وارد کردن جزئیات"
+
+msgid "manager.setup.guidelines"
+msgstr "دستورالعمل‌ها"
+
+msgid "manager.setup.information"
+msgstr "اطلاعات"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "برای نویسندگان"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "برای کتابداران"
+
+msgid "manager.setup.information.forReaders"
+msgstr "برای خوانندگان"
+
+msgid "manager.setup.institution"
+msgstr "موسسه"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "تعداد آیتم‌های هر صفحه"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "دستوالعمل صفحه‌آرائی"
+
+msgid "manager.setup.layoutTemplates.title"
+msgstr "عنوان"
+
+msgid "manager.setup.lists"
+msgstr "فهرست‌ها"
+
+msgid "manager.setup.settings"
+msgstr "تنظیمات"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"زمان‌بندی، دسترسی آنلاین ، اطلاعیه‌ها، استفاده از ویراستار، صفحه‌آرا ، و "
+"بازبینی نهایی."
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "مدیریت و راه‌اندازی انتشار"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "هیچ فایل تصویری آپلود نشده است."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "هیچ استایل شیتی آپلود نشده است."
+
+msgid "manager.setup.note"
+msgstr "یادداشت"
+
+msgid "manager.setup.numPageLinks"
+msgstr "پیوندهای صفحه"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "محدود کردن تعداد پیوندها برای نمایش در صفحات بعدی فهرست."
+
+msgid "manager.setup.onlineIssn"
+msgstr "شاپا الکترونیک"
+
+msgid "manager.setup.policies"
+msgstr "سیاست‌ها"
+
+msgid "manager.setup.aboutPress"
+msgstr "درباره نشر"
+
+msgid "manager.setup.printIssn"
+msgstr "شاپا چاپی"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "دستورالعمل بررسی نهائی"
+
+msgid "manager.setup.publisher"
+msgstr "ناشر"
+
+msgid "manager.setup.referenceLinking"
+msgstr "پیوند به منابع"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr "برای دیدن متن کامل مقالات باید ثبت‌نام کنید."
+
+msgid "manager.setup.reviewOptions"
+msgstr "گزینه‌های داوری"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "ایمیل‌های خودکار یادآوری"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"دبیر بر مبنای مقیاس یک تا پنج نمره‌ای به داور در مورد کیفیت کار وی امتیاز "
+"می‌دهد."
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "محدود کردن دسترسی فایل"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "دسترسی داور"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "فعال ساختن گزینه دسترسی داور با یک کلیک"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "در نظر گرفتن یک لینک امن در ایمیل دعوتنامه برای داوران."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "امتیاز داور"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "یادآوری داور"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "سیاست داوری"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "نمایه در موتور جستجو"
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "بخش‌ها و دبیرهای بخش"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "نمایش لینک تمام متن و تذکر دسترسی محدود"
+
+msgid "manager.setup.siteAccess.view"
+msgstr "دسترسی سایت"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(مانند: فتوسنتز؛ سیاه‌چاله؛ نظریه بازی)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "کلیدواژه‌ها"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "مثال‌هایی برای کلیدواژه به عنوان راهنمایی برای نویسندگان"
+
+msgid "manager.setup.submissions.description"
+msgstr "راهنمای نویسندگان، حق نشر، نمایه‌سازی"
+
+msgid "manager.setup.typeExamples"
+msgstr "(مانند: نیمه تجربی؛ پیمایش؛ مصاحبه)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "نوع (روش/رویکرد)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "مثال‌هایی برای انواع پژوهش، روش‌ها و راهکارها"
+
+msgid "manager.setup.userRegistration"
+msgstr "ثبت‌نام کاربران"
+
+msgid "manager.setup.useTextTitle"
+msgstr "متن عنوان"
+
+msgid "manager.setup.reviewForms"
+msgstr "فرم‌های داوری"
+
+msgid "manager.setup.currentRoles"
+msgstr "نقش‌های کنونی"
+
+msgid "grid.genres.title.short"
+msgstr "اجزاء"
+
+msgid "manager.navigationMenus.form.navigationMenuItem.series"
+msgstr "انتخاب مجموعه‌ها"
+
+msgid "manager.navigationMenus.form.navigationMenuItem.category"
+msgstr "انتخاب دسته‌بندی"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "همه مشاهدات فایل بر اساس تاریخ"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "نام نوع پرداخت"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "مقدار پرداخت"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "واحد پول جهت پرداخت"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.displayName"
+msgstr "DOIها"
+
+msgid "doi.manager.settings.explainDois"
+msgstr ""
+"لطفاً مواردی از محتویات چاپی که باید به آنها شناسه DOI اختصاص داده شود انتخاب "
+"کنید:"
+
+msgid "doi.manager.settings.enableRepresentationDoi"
+msgstr "فرمت‌های انتشار"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "اختصاص مجدد شناسه‌های DOI"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "آیا مطمئنید که می‌خواهید تمامی شناسه‌های DOI موجود را حذف کنید؟"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.description"
+msgstr "شناسه DOI باید با پیشوند {$prefix} شروع شود."
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "اختصاص"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "به دلیل عدم تعریف پسوند، اختصاص شناسه DOI قابل انجام نیست."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "به دلیل وجود یک الگوی نامعتبر، اختصاص شناسه DOI قابل انجام نیست."
+
+msgid "doi.editor.canBeAssigned"
+msgstr ""
+"چیزی که هم اکنون مشاهده می کنید یک پیش نمایش است، برای اختصاص شناسه DOI چک "
+"باکس را تیک زده و فرم را ذخیره کنید."
+
+msgid "doi.editor.assigned"
+msgstr "شناسه DOI به {$pubObjectType} اختصاص داده شد."
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr ""
+"این پسوند از پیش استفاده شده است. لطفاً برای هر مورد یک پسوند منحصر به فرد "
+"اختصاص دهید."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "پاک کردن شناسه DOI"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "آیا مطمئنید که می خواهید شناسه DOI موجود را حذف کنید؟"
+
+msgid "doi.editor.assignDoi"
+msgstr "اختصاص شناسه {$pubId} به {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "به دلیل عدم تعریف پسوند، اختصاص شناسه DOI قابل انجام نیست."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "به دلیل وجود یک الگوی نامعتبر، اختصاص شناسه {$pubId} قابل انجام نیست."
+
+msgid "doi.editor.missingPrefix"
+msgstr "شناسه DOI باید با پیشوند {$doiPrefix} شروع شود."
+
+msgid "doi.editor.preview.objects"
+msgstr "مورد"
+
+msgid "mailable.layoutComplete.name"
+msgstr "نمایه‌ای چاپی کامل"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "نسخه جدید ساخته شد"

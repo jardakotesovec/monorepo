@@ -1,0 +1,867 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sr_Latn\n"
+
+msgid "about.authorGuidelines"
+msgstr "Smernice za autore"
+
+msgid "about.contact"
+msgstr "Kontakt"
+
+msgid "about.copyrightNotice"
+msgstr "Autorska prava"
+
+msgid "about.editorialPolicies"
+msgstr "Uređivačka politika"
+
+msgid "about.focusAndScope"
+msgstr "Fokus i područje delovanja"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Prijavite se"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Nova predaja članka"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Registracija"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "{$login} ili {$register} da pošaljete rad."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} ili {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Podnesite novi rad u rubriku <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "vidi preostale prijavljene članke"
+
+msgid "about.openAccessPolicy"
+msgstr "Otvoreni pristup"
+
+msgid "about.privacyStatement"
+msgstr "Izjava o privatnosti"
+
+msgid "about.publicationFrequency"
+msgstr "Učestalost izdavanja"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Uslovi za predaju priloga"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr "Kao deo postupka prijave priloga, autori su dužni potvrditi skladnost priloga koji prijavljuju sa svim sledećim stavkama. Autorima koji se ne pridržavaju ovih smernica prijave mogu biti vraćene."
+
+msgid "about.submissions"
+msgstr "Prijave priloga"
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr "Putanja može da sadrži samo slova, brojeve i znakove _ i -. Mora počinjati i završavati se slovom ili brojem."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Putanja je obavezna."
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Naslov je obavezan."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "Markirane lokalizacije nisu kompletne."
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr "<h4>NAPOMENA!</h4>\n<p>Sistem nije mogao automatski da prepiše konfiguracioni fajl. Da biste primenili izmene konfiguracije, morate otvoriti <tt>config.inc.php</tt> u odgovarajućem uređivaču teksta i zameniti njegov sadržaj sadržajem tekstualnog polja u nastavku.</p>"
+
+msgid "archive.archivesPageNumber"
+msgstr "Архива - страна {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Apstrakt"
+
+msgid "article.authors"
+msgstr "Autori"
+
+msgid "article.details"
+msgstr "Detalji"
+
+msgid "article.metadata"
+msgstr "Metapodaci"
+
+msgid "article.subject"
+msgstr "Ključne reči"
+
+msgid "author.submit"
+msgstr "Nova predaja članka"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} stavke"
+
+msgid "catalog.category.heading"
+msgstr "Sve stavke"
+
+msgid "common.homePageHeader.altText"
+msgstr "Zaglavlje naslovne strane"
+
+msgid "common.payment"
+msgstr "Plaćanje"
+
+msgid "common.payments"
+msgstr "Plaćanja"
+
+msgid "default.genres.dataAnalysis"
+msgstr "Analiza podataka"
+
+msgid "default.genres.dataSet"
+msgstr "Skup podataka"
+
+msgid "default.genres.researchInstrument"
+msgstr "Istraživački instrument"
+
+msgid "default.genres.researchMaterials"
+msgstr "Istraživački materijal"
+
+msgid "default.genres.researchResults"
+msgstr "Istraživački rezultati"
+
+msgid "default.genres.sourceTexts"
+msgstr "Izvorni tekstovi"
+
+msgid "default.genres.transcripts"
+msgstr "Transkript"
+
+msgid "default.groups.abbrev.editor"
+msgstr "JE"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "R"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "SubM"
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Recenzent"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Menadžer pretplata"
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Recenzenti"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Menadžeri pretplata"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.editor.assignDoi"
+msgstr "Dodeli DOI {$pubId} za {$pubObjectType}"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "DOI {$pubId} je dodeljen. Da biste uredili DOI, posetite <a href=\"{$doiManagementLink}\">stranicu za upravljanje DOI-jima</a>."
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "DOI ne može biti dodeljen pošto nedostaje sufiks."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "DOI {$pubId} ne može biti dodeljen pošto sadrži nečitljivu nisku."
+
+msgid "doi.editor.assigned"
+msgstr "DOI je dodeljen {$pubObjectType}."
+
+msgid "doi.editor.canBeAssigned"
+msgstr "Ovo što vidite je prikaz kako će DOI izgledati. Obeležite polje i sačuvajte formu kako biste ih dodelili."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Obriši DOI"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Da li ste sigurni da želite da obrišete?"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "DOI ne može biti dodeljen jer nedostaje prilagođeni sufiks."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Dodeli"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI mora počinjati sa {$prefix}."
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "fajl prikaza"
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr "Dati DOI sufiks je već u upotrebi. Unesite jedinstveni DOI sufiks za svaku stavku."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI mora počinjati sa {$doiPrefix}."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI ne može biti dodeljen jer sadrži nerešen obrazac."
+
+msgid "doi.editor.preview.objects"
+msgstr "Stavka"
+
+msgid "doi.editor.preview.publication"
+msgstr "DOI za ovu publikaciju biće {$doi}."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Ovoj publikaciji nije dodeljen DOI."
+
+msgid "doi.manager.displayName"
+msgstr "DOI-jevi"
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "Ponovo dodeli DOI-e"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Da li želite da obrišete sve postojeće DOI-je?"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr "Ukoliko promenite vašu DOI konfiguraciju, dodeljeni DOI-i neće biti promenjeni. Kada je konfiguracija sačuvana, koristite opciju čišćenja postojećih DOI-a i dodeljivanja novih."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Unesite DOI sufiks obrazac za prikaz."
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "za prikaz"
+
+msgid "doi.manager.settings.explainDois"
+msgstr "Odaberite objekte kojima će biti dodeljeni Digital Object Identifiers (DOI):"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.article.coverImage"
+msgstr "Slika naslovne strane"
+
+msgid "editor.issues.pages"
+msgstr "Strane"
+
+msgid "editor.submission.decision.decline.completed.description"
+msgstr "Rad „{$title}“ je odbijen i poslat u arhivu. Sva obaveštenja su poslata, osim onih koja ste izabrali da preskočite."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr "Bilo koji fajl koji je već bio postavljen na server u bilo kojoj fazi prijave članka može biti dodat na lsitu za Korekturu označavanjem Uključi kutije ispod i klikom na Pretraga: svi dostupni fajlovi će biti izlistani i odabrani za uključenje."
+
+msgid "editor.submissionArchive"
+msgstr "Arhiva predaja"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Iznos plaćanja"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Valuta iznosa plaćanja, na primer USD"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Naziv vrste plaćanja"
+
+msgid "emails.announcement.body"
+msgstr "<b>{$announcementTitle}</b><br />\n<br />\n{$announcementSummary}<br />\n<br />\nPosetite naš veb-sajt da biste pročitali <a href=\"{$announcementUrl}\">celu objavu</a>."
+
+msgid "emails.announcement.subject"
+msgstr "{$announcementTitle}"
+
+msgid "emails.layoutComplete.subject"
+msgstr "Prelomi su dovršeni"
+
+msgid "emails.layoutRequest.subject"
+msgstr "Rad {$submissionId} je spreman za produkciju u {$contextAcronym}"
+
+msgid "emails.passwordResetConfirm.body"
+msgstr "Primili smo zahtev za resetovanje vaše lozinke za veb-sajt {$siteTitle}.<br />\n<br />\nAko niste vi poslali ovaj zahtev, zanemarite ovaj mejl i vaša lozinka neće biti promenjena. Ako želite da resetujete lozinku, kliknite na donji URL.<br />\n<br />\nResetuj moju lozinku: <a href=\"{$passwordResetUrl}\">{$passwordResetUrl}</a><br />\n<br />\n{$siteContactName}"
+
+msgid "emails.passwordResetConfirm.subject"
+msgstr "Potvrda o promeni lozinke"
+
+msgid "emails.submissionAckNotAuthor.body"
+msgstr "<p>Poštovani/a {$recipientName},</p><p>Navedeni ste kao koautor rada za {$contextName}. Podnosilac rada, {$submitterName}, naveo je sledeće podatke:</p><p>„{$submissionTitle}“<br>{$authorsWithAffiliation}</p><p>Ako su ovi podaci netačni ili ne želite da budete navedeni kao autor ovog rada, molimo vas da me kontaktirate.</p><p>Hvala vam što razmatrate {$contextName} kao mesto za objavljivanje vašeg rada.</p><p>Srdačan pozdrav,</p>{$contextSignature}"
+
+msgid "emails.submissionAckNotAuthor.subject"
+msgstr "Potvrda rada"
+
+msgid "emails.userValidateContext.body"
+msgstr "{$recipientName}<br />\n<br />\nKreirali ste nalog u časopisu {$contextName}, ali pre nego što počnete da ga koristite, potrebno je da verifikujete svoju imejl adresu. Da biste to uradili, jednostavno pratite donji link:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nHvala,<br />\n{$contextSignature}"
+
+msgid "emails.userValidateContext.subject"
+msgstr "Potvrdite svoj nalog"
+
+msgid "emails.userValidateSite.body"
+msgstr "{$recipientName}<br />\n<br />\nKreirali ste nalog na sajtu {$siteTitle}, ali pre nego što počnete da ga koristite, potrebno je da verifikujete svoju adresu e-pošte. Da biste to uradili, jednostavno pratite donji link:<br />\n<br />\n<a href=\"{$activateUrl}\">{$activateUrl}</a><br />\n<br />\nHvala,<br />\n{$siteSignature}"
+
+msgid "emails.userValidateSite.subject"
+msgstr "Potvrdite svoj nalog"
+
+msgid "grid.action.addGalley"
+msgstr "Dodaj fajl prikaza"
+
+msgid "grid.action.approveProof"
+msgstr "Odobri prtobnu kopiju za uključivanje u prikaz."
+
+msgid "grid.action.pageProofApproved"
+msgstr "Ova probna kopija je odobrena za uključivanje u prikaz."
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr "<p>Odobri ovu probnu kopiju za objavljivanje.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Ukloni odobrenje za ovu probnu kopiju.</p>"
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Odobrena probna kopija"
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Odobreno"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Čeka se odobrenje"
+
+msgid "grid.genres.title.short"
+msgstr "Komponente"
+
+msgid "help.goToEditPage"
+msgstr "Uredi {$sectionTitle}"
+
+msgid "help.searchReturnResults"
+msgstr "Povratak na rezultate pretraživanja"
+
+msgid "log.editor.archived"
+msgstr "Prijava {$submissionId} je arhivirana."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} je dodeljen kao urednik prloga {$submissionId}."
+
+msgid "log.editor.restored"
+msgstr "Rad {$submissionId} je vraćen u uređivački postupak."
+
+msgid "log.proofread.assign"
+msgstr "Коректура прилога {$submissionId} dodeljena je {$proofreaderName} od strane {$assignerName}."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} je postavio prilog {$submissionId} u plan za izdavanje."
+
+msgid "log.review.reviewAccepted"
+msgstr "{$reviewerName} je prihvatio izradu {$round}. kruga recenzije za prilog {$submissionId}."
+
+msgid "log.review.reviewDeclined"
+msgstr "{$reviewerName} je odbio izradu {$round}. kruga recenzije za prilog {$submissionId}."
+
+msgid "log.review.reviewDueDateSet"
+msgstr "Krajnji rok za {$round}. krug recenzije za prilog {$submissionId} za recenzenta {$reviewerName} je promenjen na {$reviewDueDate}."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Rad je odbijen"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Prelomi su završeni"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Nova verzija je stvorena"
+
+msgid "manager.language.forms"
+msgstr "Obrasci"
+
+msgid "manager.language.submissions"
+msgstr "Prijavljeni članci"
+
+msgid "manager.language.ui"
+msgstr "UI"
+
+msgid "manager.navigationMenus.contact.conditionalWarning"
+msgstr "Ovaj link će biti prikazan samo ako ste popunili kontakt informacije u Podešavanja > Kontakt."
+
+msgid "manager.people.allUsers"
+msgstr "Svi upisani korisnici"
+
+msgid "manager.people.confirmDisable"
+msgstr "Onemogućiti ovog korisnika? Ovo će sprečiti korisnika da se prijavi u sistem.\n\nPo želji možete navesti razlog za onemogućavanje njegovog naloga."
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Upiši postojećeg korisnika"
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr "Odaberi korisnika (ili nekoliko korisnika) da ih spojite u jedan nalog (npr. kad neko koristi dva naloga). Nalog(zi) koje odaberete če najpre biti obrisani a prijavljeni članci, zadaci, dodele zadataka i sl. će biti dodeljeni drugom nalogu."
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr "Odaberite korisnika kojem želite da dodelite autorstva, zadatke itd. prethodnog korisnika."
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Nije potreban apstrakt"
+
+msgid "manager.sections.confirmDelete"
+msgstr "Da li ste sigurni da želite trajno da obrišete ovu rubriku?"
+
+msgid "manager.sections.create"
+msgstr "Kreiraj rubriku"
+
+msgid "manager.sections.policy"
+msgstr "Pravila rubrike"
+
+msgid "manager.sections.wordCount"
+msgstr "Broj reči"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "Ograniči broj reči za apstrakt za ovu sekciju (0 za bez ograničenja)"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Sadržaj"
+
+msgid "manager.setup.addAboutItem"
+msgstr "Dodaj element \"O časopisu\" (о нама, о часопису)"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Dodaj element \"Kontrolna lista\""
+
+msgid "manager.setup.addItem"
+msgstr "Dodaj element"
+
+msgid "manager.setup.addNavItem"
+msgstr "Dodaj element"
+
+msgid "manager.setup.addSponsor"
+msgstr "Dodaj organizaciju podrške"
+
+msgid "manager.setup.announcements"
+msgstr "Obaveštenja"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Uvod"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Unesite dodatne informacije koje će biti prikazane čitaocima na stranici Obaveštenja."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "5. korak Prilagođavanje izgleda"
+
+msgid "manager.setup.details"
+msgstr "Detalji"
+
+msgid "manager.setup.discipline"
+msgstr "Akademska disciplina i poddiscipline"
+
+msgid "manager.setup.disciplineExamples"
+msgstr "(npr. Istorija; Obrazovanje; Sociologija; Psihologija; Studije kulture; Pravo)"
+
+msgid "manager.setup.editorDecision"
+msgstr "Odluka urednika"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Adresa za vraćene poruke"
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Sve nedostavljene imejl poruke rezultiraće porukom o grešci na ovoj adresi."
+
+msgid "manager.setup.emailSignature"
+msgstr "Potpis"
+
+msgid "manager.setup.emails"
+msgstr "Email identifikacija"
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Omogući obaveštenja"
+
+msgid "manager.setup.focusAndScope"
+msgstr "Fokus i opseg"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Za autore da indeksiraju svoj rad"
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Potrebna je primarna kontakt e-adresa."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Potrebno je primarno ime za kontakt."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Potreban je broj recenzenata po prijavljenom članku."
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Potrebna je e-adresa osobe za tehničku podršku."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Potrebno je ime osobe za tehničku podršku."
+
+msgid "manager.setup.generalInformation"
+msgstr "Opšte informacije"
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "Korak 1. Unos detalja"
+
+msgid "manager.setup.guidelines"
+msgstr "Smernice"
+
+msgid "manager.setup.information"
+msgstr "Informacije"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Za autore"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Za bibliotekare"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Za čitaoce"
+
+msgid "manager.setup.institution"
+msgstr "Institucijа"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Stavki po strani"
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr "Ograniči broj stavki (na primer, podnesaka, korisnika ili uređivačkih zadataka) za prikaz u listi pre nego što se naknadne stavke prikažu na sledećoj stranici."
+
+msgid "manager.setup.labelName"
+msgstr "Ime etikete"
+
+msgid "manager.setup.lists"
+msgstr "Liste"
+
+msgid "manager.setup.look"
+msgstr "Izgled"
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Upravljanje i osnovni koraci uređivanja"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Upravljanje i podešavanje objavljivanja"
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Nije postavljen na server fajl slike."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Nema postavljenih stranica stila."
+
+msgid "manager.setup.note"
+msgstr "Napomena"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Prikaži na početnoj stranici"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr "Koliko obaveštenja prikazati na početnoj stranici. Ostavite prazno ako ne želite da se prikazuje nijedno."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Veze stranica"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr "Ograniči broj linkova za prikaz ka narednim stranicama na listi."
+
+msgid "manager.setup.onlineIssn"
+msgstr "Onlajn ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Politike"
+
+msgid "manager.setup.printIssn"
+msgstr "Štampani ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Finalne instrukcije"
+
+msgid "manager.setup.publisher"
+msgstr "Izdavač"
+
+msgid "manager.setup.referenceLinking"
+msgstr "Povezivanje referenci"
+
+msgid "manager.setup.restrictArticleAccess"
+msgstr "Korisnici moraju biti registrovani i prijavljeni da bi pristupili sadržaju otvorenog pristupa."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Uputstvo za recenziju"
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Automatski podsetnici imejlom"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Ograniči pristup fajlu"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr "Recenzenti će imati pristup prijavljenom članku tek nakon što prihvate recenziju."
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Pristup recenzenta jednim klikom"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Dodaj sigurnosni link u imejl pozivnici recenzentima."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Indeksiranje pretraživačima"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr "Pomozite pretraživačima kao što je Google da pronađu i prikažu vaš sajt. Preporučujemo da pošaljete svoj <a href=\"{$sitemapUrl}\" target=\"_blank\">mapu sajta</a>."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Sekcije i urednici sekcija"
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr "Uvek pokaži veze prem finalnim kopijama i ukaži na ograničen pristup."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Pristup sajtu"
+
+msgid "manager.setup.subjectExamples"
+msgstr "(npr. Fotosinteza; Crne rupe; Problem četverobojne mape; Bajezianska teorija)"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Ključne reči"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr "Navedite primere ključnih reči ili tema kao smernice za autore"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Uputstvo za prijavljivanje članka"
+
+msgid "manager.setup.submissions.description"
+msgstr "Uputsvo autorima, autorska prava i indeksiranje (uključujući registraciju)."
+
+msgid "manager.setup.typeExamples"
+msgstr "(npr., Istorijsko istraživanje; Kvazieksperimentalno; Literarna analiza; Anketa/intervju)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Tip (metod/pristup)"
+
+msgid "manager.setup.typeProvideExamples"
+msgstr "Napišite primere relevantnih tipova istraživanja, metoda i pristupa ovom polju"
+
+msgid "manager.setup.useImageTitle"
+msgstr "Slika naslova"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Tekst naslova"
+
+msgid "manager.setup.userRegistration"
+msgstr "Registracija korisnika"
+
+msgid "navigation.infoForAuthors"
+msgstr "Za autore"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Informacije za autore"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Za bibliotekare"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Informacije za bibliotekare"
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Čeka se odobrenje."
+
+msgid "notification.type.assignProductionUser"
+msgstr ""
+"Dodeli korisnika da kreira probne kopije koristeći Dodaj link u listi "
+"Učesnika."
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Očekujemo probne kopije."
+
+msgid "notification.type.editing"
+msgstr "Događaji u redakciji"
+
+msgid "notification.type.public"
+msgstr "Javna obaveštenja"
+
+msgid "notification.type.reviewing"
+msgstr "Događaji u čitalačkom delu"
+
+msgid "notification.type.site"
+msgstr "Događaji na sajtu"
+
+msgid "notification.type.submissions"
+msgstr "Događaji u delu za predaje"
+
+msgid "notification.type.userComment"
+msgstr "Čitalac je komentarisao \"{$title}'s\""
+
+msgid "publication.editorEditWarning"
+msgstr "Upozorenje: ova verzija je već objavljena. Uređivanje može da utiče na objavljeni sadržaj."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Inactive)"
+
+msgid "publication.publishedIn"
+msgstr "Objavljeno u <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "publication.scheduledIn"
+msgstr "Zakazano za objavljivanje u <a href=\"{$issueUrl}\">{$issueName}</a>."
+
+msgid "reviewer.article.recommendation"
+msgstr "Preporuka"
+
+msgid "reviewer.article.reviewSteps"
+msgstr "Koraci recenzije"
+
+msgid "reviewer.article.selectRecommendation"
+msgstr "Odaberite preporuku iz menija. Preporuku možete odabrati tek nakon što ste priložili tekst recenzije ili fajl sa recenzijom. Time završavate postupak recenzije i više ne možete dopunjavati recenziju."
+
+msgid "search.authorDetails"
+msgstr "Detalji o autoru"
+
+msgid "search.results.orderBy"
+msgstr "Poređaj rezultate po"
+
+msgid "search.results.orderBy.author"
+msgstr "Autor"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Popularnost (sve vreme)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Popularnost (poslednji mesec)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Relevantnost"
+
+msgid "search.results.orderDir.asc"
+msgstr "Rastući"
+
+msgid "search.results.orderDir.desc"
+msgstr "Opadajući"
+
+msgid "section.abbreviation"
+msgstr "Skraćenica"
+
+msgid "section.any"
+msgstr "Bilo koja rubrika"
+
+msgid "section.section"
+msgstr "Rubrika"
+
+msgid "section.title"
+msgstr "Naslov rubrike"
+
+msgid "stats.name.submissionsPublished"
+msgstr "Objavljeni radovi"
+
+msgid "stats.publications.abstracts"
+msgstr "Apstrakti"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Ukupno pregleda apstrakta po datumu"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Ukupan pregled fajlova po datumu"
+
+msgid "submission.comments.canShareWithAuthor"
+msgstr "Za urednika i autora"
+
+msgid "submission.comments.cannotShareWithAuthor"
+msgstr "Samo za urednika"
+
+msgid "submission.complete"
+msgstr "Odobreno"
+
+msgid "submission.copyediting"
+msgstr "Lektura"
+
+msgid "submission.dashboard.view.published"
+msgstr "Objavljeno"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "Zakazano za objavljivanje"
+
+msgid "submission.forTheEditors"
+msgstr "Za čitaoce"
+
+msgid "submission.incomplete"
+msgstr "Čekam odobrenje"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "URL za sadržaj na udaljenom serveru"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Ovaj probni otisak će biti dostupan na posebnom sajtu."
+
+msgid "submission.pageProofs"
+msgstr "Lektura"
+
+msgid "submission.queries.production"
+msgstr "Produkcione diskusije"
+
+msgid "submission.round"
+msgstr "Krug{$round}"
+
+msgid "submission.sectionNotFound"
+msgstr "Rubrika za ovaj podnesak nije pronađena."
+
+msgid "submission.sectionOptions"
+msgstr "Opcije rubrike"
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Samo uredničko osoblje može da šalje radove u ovu rubriku."
+
+msgid "submission.stage.published"
+msgstr "Objavljeno"
+
+msgid "submission.status.published"
+msgstr "Objavljeno"
+
+msgid "submission.status.scheduled"
+msgstr "Zakazano"
+
+msgid "submission.submit.contributorRole"
+msgstr "Uloge saradnika"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Započnite predaju novog rada u"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Predaja novog rada"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Izjava o privatnosti"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Kontrolna lista predaje"
+
+msgid "submission.submit.userGroup"
+msgstr "Predaj u mojoj ulozi kao..."
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr "Dodajte informacije koje smatrate da urednici treba da znaju prilikom ocenjivanja vašeg rada."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr "Rad, <strong>{$title}</strong>, biće poslat u <strong>{$context}</strong> na uređivačku recenziju. Da li ste sigurni da želite da završite ovu prijavu?"
+
+msgid "submissions.queuedReview"
+msgstr "U recenziji"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Traženi prelom nije pronađen."
+
+msgid "user.profile.profileImage"
+msgstr "Slika profila"
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Morate dati saglasnost za izjavu o privatnosti ovog sajta."
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Lozinka koju ste uneli nije dovoljno duga."
+
+msgid "user.register.otherContextRoles"
+msgstr "Zahtevaj sledeće uloge."
+
+msgid "user.register.privacyStatement"
+msgstr "Izjava o privatnosti"
+
+msgid "user.register.reviewerInterests"
+msgstr "Navedite oblasti stručnosti i interesovanja za recenziranje (tematske oblasti i istraživačke metode):"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Da, zahtevam ulogu {$userGroup}."
+
+msgid "emails.submissionNeedsEditor.body"
+msgstr "<p>Poštovani/a {$recipientName},</p><p>Sledeći rad je poslat, ali nije dodeljen urednik.</p><p><a href=\"{$submissionUrl}\">„{$submissionTitle}“</a><br />{$authors}</p><p><b>Apstrakt</b></p>{$submissionAbstract}<p>Molimo vas da dodelite urednika koji će biti odgovoran za ovaj rad tako što ćete kliknuti na naslov iznad i dodeliti urednika u odeljku „Učesnici“.</p><p>Ovo je automatska poruka iz <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"
+
+msgid "emails.submissionNeedsEditor.subject"
+msgstr "Novom predatom radu je potrebno dodeliti urednika: „{$submissionTitle}“"
+
+msgid "section.sections"
+msgstr "Rubrike časopisa"
+
+msgid "archive.archives"
+msgstr "Arhiva izdanjа"
