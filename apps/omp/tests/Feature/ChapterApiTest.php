@@ -77,6 +77,19 @@ final class ChapterApiTest extends TestCase
         $this->patchJson($this->toPublication("chapters/$fern->id"), ['fileIds' => [$two, $manuscript]])->assertJsonValidationErrors('fileIds.1');
     }
 
+    public function test_a_book_with_many_chapters_and_files_needs_no_more_queries(): void
+    {
+        $contributor = Contributor::factory()->create(['publication_id' => $this->publication()->id]);
+        $format = $this->addFormat('PDF');
+        $this->as($this->manager);
+        $add = fn (string $title) => $this->addFile('galley', "$title.pdf", ['publicationFormatId' => $format->id, 'chapterId' => $this->addChapter($title, $contributor)->id]);
+        $add('Moss');
+
+        foreach (['chapters', 'publicationFormats', 'publishing'] as $part) {
+            $this->assertSameQueries($this->toPublication($part), fn () => array_map($add, ['Fern', 'Lichen', 'Agate']));
+        }
+    }
+
     public function test_the_version_says_whether_chapters_and_formats_have_publisher_ids(): void
     {
         $this->as($this->editor)->getJson($this->toPublication())->assertJsonPath('data.requirements.chapterPublisherId', false)->assertJsonPath('data.requirements.formatPublisherId', false);

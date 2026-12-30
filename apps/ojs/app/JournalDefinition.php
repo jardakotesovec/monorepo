@@ -200,7 +200,7 @@ final class JournalDefinition extends ApplicationDefinition
             Field::integer('delayed_open_access_duration'),
             Field::boolean('enable_open_access_notification')->default(false),
 
-            Field::string('publisher_url')->rules('url:http,https'),
+            Field::string('publisher_url')->webAddress(),
             Field::boolean('enable_article_number')->default(false),
 
             // Networks that keep copies

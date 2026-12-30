@@ -248,7 +248,7 @@ async function readCatalog({page, context, title, open, report}) {
 		['catalog/newReleases', 0],
 	]) {
 		await open(`${context}/${path}`);
-		const found = await page.getByRole('link', {name: title}).count();
+		const found = await page.getByRole('heading', {name: title}).count();
 		if (found !== times) {
 			report(`the book is there ${found} times and not ${times}`);
 		}

@@ -53,12 +53,12 @@ final class DatabaseEngine implements SearchEngine
 
         foreach (['title' => $query->title, 'abstract' => $query->abstract, 'body' => $query->body, 'authors' => $query->author] as $column => $text) {
             if (filled($text)) {
-                $submissions->whereIn('submissions.submission_id', $this->matching([$column], $text)->select('submission_id'));
+                $submissions->whereIn('submissions.submission_id', $this->found([$column], $text));
             }
         }
 
         if (filled($query->text)) {
-            $submissions->whereIn('submissions.submission_id', $this->matching(self::COLUMNS, $query->text)->select('submission_id'));
+            $submissions->whereIn('submissions.submission_id', $this->found(self::COLUMNS, $query->text));
         }
 
         $this->filter($submissions, $query);
@@ -130,6 +130,18 @@ final class DatabaseEngine implements SearchEngine
             ->where('controlled_vocab_entry_settings.setting_name', 'name')
             ->whereIn('controlled_vocab_entry_settings.setting_value', $names)
             ->select('controlled_vocabs.assoc_id');
+    }
+
+    /**
+     * Their ids. Without "distinct" PostgreSQL can take one work after the other and make words of its text, which takes seconds
+     * for thousands. With it, it asks the index first.
+     *
+     * @param  list<string>  $columns
+     * @return Builder<SubmissionFulltext>
+     */
+    private function found(array $columns, string $text): Builder
+    {
+        return $this->matching($columns, $text)->distinct()->select('submission_id');
     }
 
     /**

@@ -10,13 +10,10 @@ final readonly class Tools
 {
     public function __construct(private Extensions $extensions) {}
 
-    /** @return list<ImportExportTool> by title */
+    /** @return list<ImportExportTool> */
     public function all(): array
     {
-        $tools = $this->extensions->all(ImportExportTool::class);
-        usort($tools, fn (ImportExportTool $a, ImportExportTool $b) => strcoll($a->title(), $b->title()));
-
-        return $tools;
+        return $this->extensions->all(ImportExportTool::class);
     }
 
     public function find(string $name): ?ImportExportTool

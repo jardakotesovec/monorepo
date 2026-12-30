@@ -11,7 +11,7 @@
 
 <div class="obj_issue_summary">
     @if ($cover)
-        <a class="cover" href="{{ $issue->url() }}"><img src="{{ $cover['url'] }}" alt="{{ $cover['altText'] }}"></a>
+        <a class="cover" href="{{ $issue->url() }}"><img src="{{ $cover['url'] }}" alt="{{ $cover['altText'] ?: $issue->identification() }}"></a>
     @endif
     <h2>
         <a class="title" href="{{ $issue->url() }}">{{ $title ?? ($number ?: $issue->identification()) }}</a>

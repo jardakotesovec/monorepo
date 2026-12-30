@@ -44,8 +44,6 @@ final readonly class ReportController
      */
     private function toTheEnd(Generator $rows): Generator
     {
-        set_time_limit(0);
-
         try {
             yield from $rows;
         } catch (Throwable $exception) {

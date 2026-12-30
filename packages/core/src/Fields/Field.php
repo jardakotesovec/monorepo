@@ -12,6 +12,7 @@ use Illuminate\Support\Facades\Crypt;
 use Illuminate\Support\Str;
 use Illuminate\Validation\Rule;
 use Illuminate\Validation\Rules\In;
+use Pkp\Core\Casts\WebAddress;
 use Pkp\Core\Support\Html;
 
 /**
@@ -64,6 +65,8 @@ final class Field
 
     /** How a form asks for a text: "line", "multiline" or "color". */
     public private(set) string $input = 'line';
+
+    public private(set) bool $webAddress = false;
 
     /** @var array{field: string, value: mixed}|null the form asks for it only while another field has this value */
     public private(set) ?array $condition = null;
@@ -284,6 +287,15 @@ final class Field
         return $this;
     }
 
+    /** A page makes a link of it, see WebAddress. */
+    public function webAddress(): self
+    {
+        $this->webAddress = true;
+        $this->rules[] = 'url:http,https';
+
+        return $this;
+    }
+
     /** Ask for it only while another field of the form has this value. */
     public function onlyIf(string $field, mixed $value): self
     {
@@ -295,7 +307,7 @@ final class Field
     /** Validation rules added to those that follow from the type. */
     public function rules(mixed ...$rules): self
     {
-        $this->rules = array_values($rules);
+        array_push($this->rules, ...array_values($rules));
 
         return $this;
     }
@@ -426,7 +438,8 @@ final class Field
         }
 
         return match ($this->type) {
-            FieldType::String, FieldType::Html, FieldType::InlineHtml => $text,
+            FieldType::String => $this->webAddress ? WebAddress::harmless($text) : $text,
+            FieldType::Html, FieldType::InlineHtml => $text,
             // A number in words is none, so the default counts.
             FieldType::Integer => is_numeric($text) ? (int) $text : null,
             FieldType::Number => is_numeric($text) ? (float) $text : null,

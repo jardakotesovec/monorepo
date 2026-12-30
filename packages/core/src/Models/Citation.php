@@ -59,10 +59,10 @@ final class Citation extends Model
             Field::string('doi'),
             Field::string('arxiv'),
             Field::string('handle'),
-            Field::string('url')->rules('url:http,https'),
+            Field::string('url')->webAddress(),
             Field::string('urn'),
-            Field::string('open_alex')->rules('url:http,https'),
-            Field::string('wikidata')->rules('url:http,https'),
+            Field::string('open_alex')->webAddress(),
+            Field::string('wikidata')->webAddress(),
 
             Field::enum('processing_status', CitationProcessingStatus::class)->default(CitationProcessingStatus::NotProcessed)->readOnly(),
             Field::boolean('is_structured')->default(false)->readOnly()

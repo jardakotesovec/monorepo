@@ -209,7 +209,7 @@ final class Context extends Model
             // License
             Field::string('copyright_holder_type')->rules('in:author,context,other'),
             Field::string('copyright_holder_other')->localized(),
-            Field::string('license_url')->rules('url:http,https'),
+            Field::string('license_url')->webAddress(),
             Field::html('license_terms')->trusted()->localized(),
 
             // Distribution

@@ -7,6 +7,7 @@ use NativeXml\Export\Writer;
 use NativeXml\Omp\MonographFormat;
 use Pkp\Core\Models\Contributor;
 use Pkp\Core\Models\Publication;
+use Pkp\Core\Models\SubmissionFile;
 
 /** Writes the chapters of a version. Their authors and files are in the file already. */
 final readonly class ChapterWriter
@@ -19,10 +20,10 @@ final readonly class ChapterWriter
         }
 
         // Also what the authors sent in for a chapter.
-        $chapterOf = $version->submission->files->whereIn('submission_file_id', $files)->pluck('chapter_id', 'submission_file_id');
+        $filesOf = $version->submission->files->whereIn('submission_file_id', $files)->whereNotNull('chapter_id')->mapToGroups(fn (SubmissionFile $file) => [$file->chapter_id => $file->id]);
 
         $writer->xml->open('chapters');
-        $version->chapters->each(fn (Chapter $chapter) => $this->writeChapter($writer, $chapter, $chapterOf->filter(fn (?int $id) => $id === $chapter->id)->keys()->all()));
+        $version->chapters->each(fn (Chapter $chapter) => $this->writeChapter($writer, $chapter, $filesOf->get($chapter->id)?->all() ?? []));
         $writer->xml->close();
     }
 

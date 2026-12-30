@@ -21,13 +21,27 @@ final class Chapters
     /** @param array<string, list<SubmissionFile>> $filesOfFormats those of the version, by their number in the file */
     public function take(Element $element, Publication $version, array $filesOfFormats, SubmissionFiles $files): void
     {
-        foreach ($element->allIn('chapters', 'chapter') as $position => $chapter) {
-            $this->takeChapter($chapter, $position, $version, $filesOfFormats, $files);
+        $chapterOf = [];
+
+        foreach ($element->allIn('chapters', 'chapter') as $position => $each) {
+            $chapter = $this->takeChapter($each, $position, $version);
+
+            foreach ($each->all('submission_file_ref') as $reference) {
+                $number = $reference->attribute('id') ?? '';
+
+                foreach ($filesOfFormats[$number] ?? array_filter([$files->find($number)]) as $file) {
+                    $chapterOf[$file->id] = [$file, $chapter];
+                }
+            }
+        }
+
+        // All chapters can name the file of the whole book. It belongs to the last of them, and is saved once.
+        foreach ($chapterOf as [$file, $chapter]) {
+            $file->update(['chapter_id' => $chapter->id]);
         }
     }
 
-    /** @param array<string, list<SubmissionFile>> $filesOfFormats */
-    private function takeChapter(Element $element, int $position, Publication $version, array $filesOfFormats, SubmissionFiles $files): void
+    private function takeChapter(Element $element, int $position, Publication $version): Chapter
     {
         $locale = $version->submission->locale;
         // Only files of this version say which chapters are the same.
@@ -49,13 +63,7 @@ final class Chapters
         $this->session->pluginFields->take($element, $chapter, $this->session);
         $chapter->setAuthors($this->authors($element, $chapter));
 
-        foreach ($element->all('submission_file_ref') as $reference) {
-            $number = $reference->attribute('id') ?? '';
-
-            foreach ($filesOfFormats[$number] ?? array_filter([$files->find($number)]) as $file) {
-                $file->update(['chapter_id' => $chapter->id]);
-            }
-        }
+        return $chapter;
     }
 
     /** @return list<int> ids of contributors of the version, in their order in the chapter */

@@ -44,14 +44,14 @@ A release has one application with everything built, so there only the last comm
 | Folder | What is in it |
 |---|---|
 | `apps/ojs`, `apps/omp`, `apps/ops` | the applications, each with its `.env`, `app`, `routes`, `config`, `database`, `lang`, `plugins`, `public` and `tests` |
-| `packages/core` | what all of them have in common. Start with [how they share it](docs/multi-app/prototype.md) |
+| `packages/core` | what all of them have in common. Start with [how they share it](docs/using-the-core.md), above all its table "I want to … → here" |
 | `packages/default-theme`, `packages/eidos` | the themes. Eidos is only for OJS |
 | `packages/galleys` | the galleys of articles and preprints, for OJS and OPS |
 | `packages/review-export` | reviews as XML, HTML and PDF, for OJS and OMP |
 | `packages/plugins` | plugins that come with more than one application |
 | `lib/ui-library` | components and pages of the editorial interface |
+| `docs` | documentation. [In which order to read it](docs/README.md), for developers and for everybody else |
 | `docs/core-or-application.md` | where new code goes: into the core or into an application. Read it before you write a feature |
-| `docs/refactor` | documentation for developers. Start with [how it is put together](docs/refactor/architecture.md), [conventions](docs/refactor/conventions.md) and [plugins](docs/refactor/plugins.md) |
 
 The root has only what serves all three: the scripts, which are built, checked and tested here, and the documents.
 
@@ -73,7 +73,13 @@ In the root:
 
 The tests take PostgreSQL. `DB_CONNECTION` and the like choose another one, see [conventions](docs/refactor/conventions.md#tests).
 
-With `MAIL_MAILER=log` in `.env` emails go to `storage/logs` instead of `sendmail`. With `SANDBOX=true` nothing calls other services, and jobs run only with `php artisan queue:work`. `php artisan ojs:api:document openapi.json` writes the description of the API.
+The installer writes `.env` for a real server. To write code, set there
+
+    APP_ENV=local         # strict about mistakes in the code, reads .po files after every change
+    APP_DEBUG=true        # shows errors with their causes
+    SANDBOX=true          # emails go to storage/logs, nothing calls other services, jobs run only with php artisan queue:work
+
+`php artisan ojs:api:document openapi.json` writes the description of the API, `omp:` and `ops:` those of the others.
 
 A change of a package needs the tests of all applications that have it.
 

@@ -3,6 +3,7 @@
 namespace Tests\Feature\Site;
 
 use Illuminate\Contracts\Console\Kernel;
+use PHPUnit\Framework\Attributes\TestWith;
 use Pkp\Core\Enums\Role;
 use Pkp\Core\Models\Context as Journal;
 use Pkp\Core\Models\Site;
@@ -215,6 +216,23 @@ final class ThemeTest extends TestCase
 
         $this->assertSame('boxed', $plugins->settings('storm', $this->journal)->get('header'));
         $this->assertSame('#112233', $plugins->settings('storm', $this->journal)->get('primary_color'));
+    }
+
+    #[TestWith(['default', 'primary_color'])]
+    #[TestWith(['advanced', 'page_text_color'])]
+    public function test_something_else_than_a_colour_gives_the_usual_one(string $mode, string $option): void
+    {
+        $variables = fn () => (string) app(Themes::class)->of($this->journal)->cssVariables();
+        $eidos = app(PluginManager::class)->settings('eidos', $this->journal);
+        $this->journal->update(['theme_plugin_path' => 'eidos']);
+        $eidos->update(['color_mode' => $mode]);
+        $usual = $variables();
+
+        foreach (['url(https://example.org)', '#ffffff;}</style><script>alert(1)</script>', "#ffffff\n"] as $value) {
+            $eidos->update([$option => $value]);
+            $this->app->forgetScopedInstances();
+            $this->assertSame($usual, $variables());
+        }
     }
 
     public function test_plugins_fill_places_and_a_theme_can_replace_their_views(): void

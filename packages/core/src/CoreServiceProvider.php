@@ -6,6 +6,8 @@ use Carbon\CarbonImmutable;
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\Relation;
+use Illuminate\Database\Events\TransactionCommitted;
+use Illuminate\Database\Events\TransactionRolledBack;
 use Illuminate\Mail\Events\MessageSending;
 use Illuminate\Mail\Events\MessageSent;
 use Illuminate\Support\Facades\Date;
@@ -20,6 +22,7 @@ use Pkp\Core\Auth\Impersonation;
 use Pkp\Core\Decisions\Decisions;
 use Pkp\Core\Dois\RegistrationAgencies;
 use Pkp\Core\Events\AccountCreated;
+use Pkp\Core\Events\AnnouncementSent;
 use Pkp\Core\Events\CommentPosted;
 use Pkp\Core\Events\CommentReported;
 use Pkp\Core\Events\ContextAvailabilityChanged;
@@ -64,6 +67,7 @@ final class CoreServiceProvider extends ServiceProvider
         Providers\RouteServiceProvider::class,
         Providers\PluginServiceProvider::class,
         Providers\OperationServiceProvider::class,
+        Providers\OpenApiServiceProvider::class,
         Providers\SearchServiceProvider::class,
         Providers\StatisticsServiceProvider::class,
         Providers\ThemeServiceProvider::class,
@@ -72,6 +76,7 @@ final class CoreServiceProvider extends ServiceProvider
     /** Laravel finds the listeners of an application by itself, but not those of a package. */
     private const array LISTENERS = [
         AccountCreated::class => [[Listeners\SendAccountMails::class, 'handleAccountCreated']],
+        AnnouncementSent::class => [Listeners\SendAnnouncement::class],
         CommentPosted::class => [[Listeners\TellModerators::class, 'handleCommentPosted']],
         CommentReported::class => [[Listeners\TellModerators::class, 'handleCommentReported']],
         ContextAvailabilityChanged::class => [[Listeners\KeepTombstones::class, 'handleContextAvailabilityChanged']],
@@ -100,6 +105,8 @@ final class CoreServiceProvider extends ServiceProvider
         SubmissionImported::class => [[Listeners\KeepSearchIndex::class, 'handleImported']],
         SubmissionStageChanged::class => [[Listeners\CreateTasksOfStage::class, 'handleSubmissionStageChanged'], Listeners\FollowWorkRequests::class],
         SubmissionSubmitted::class => [[Listeners\KeepDois::class, 'handleSubmissionSubmitted'], [Listeners\CreateTasksOfStage::class, 'handleSubmissionSubmitted'], [Listeners\TellAuthors::class, 'handleSubmissionSubmitted']],
+        TransactionCommitted::class => [Listeners\ReleaseSavepoint::class],
+        TransactionRolledBack::class => [Listeners\ReleaseSavepoint::class],
     ];
 
     public function register(): void
@@ -171,6 +178,7 @@ final class CoreServiceProvider extends ServiceProvider
             Console\Commands\RewriteIdentity::class,
             Console\Commands\UpdateRor::class,
             Console\Commands\Upgrade::class,
+            Console\Commands\WriteApiDocument::class,
             // Sanctum registers it only on the console, but without cron the schedule runs in a web request.
             PruneExpired::class,
         ]);

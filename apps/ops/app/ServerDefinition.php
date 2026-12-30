@@ -119,7 +119,7 @@ final class ServerDefinition extends ApplicationDefinition
             ],
             Publication::class => [
                 Field::enum('relation_status', RelationStatus::class)->default(RelationStatus::Unknown)->description('Whether it has appeared in a journal, too.'),
-                Field::string('vor_doi')->rules('url:http,https')->description('Where it has appeared: the DOI of the version of record as an address.'),
+                Field::string('vor_doi')->webAddress()->description('Where it has appeared: the DOI of the version of record as an address.'),
             ],
         ];
     }

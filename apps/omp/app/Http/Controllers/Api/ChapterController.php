@@ -15,6 +15,7 @@ use Pkp\Core\Models\Context as Press;
 use Pkp\Core\Models\Publication;
 use Pkp\Core\Models\Submission;
 
+/** The chapters of a version of a book, in their order. Each can have authors, files, a page and a DOI of its own. */
 final class ChapterController
 {
     public function index(Press $press, Submission $submission, Publication $publication): AnonymousResourceCollection

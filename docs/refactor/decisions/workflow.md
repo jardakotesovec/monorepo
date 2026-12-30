@@ -1,7 +1,7 @@
 # Decisions: editorial workflow
 
 Editorial decisions, participants, tasks and discussions, the lists of editors. What a decision changes is in
-`App\Decisions\Rules`, who may take it in `DecisionPolicy`.
+`Pkp\Core\Decisions\Rules`, who may take it in `DecisionPolicy`.
 
 ## Editorial decisions
 
@@ -15,7 +15,7 @@ Editorial decisions, participants, tasks and discussions, the lists of editors. 
 | 6 | An editor who can only recommend can send a submission to review | The same, nothing else in the first stage | Kept | choice | `DecisionOptions::allowed()` |
 | 9 | The request for revisions stays among the notifications | The next decision ends it | It is not true any more | fix | `RecordDecision::notifyAuthors()` |
 | 10 | The request for the fee goes to the authors, the payment belongs to the first one. "Waive" asks them all the same (U34 OJS1) | Every author can pay it. Asking again replaces the earlier request. `requestFee: false` records the fee as waived, so that the article can be published | | fix | `SettlePublicationFee`, `RequestPublicationFee`, `OpenPaymentPolicy::pay()` |
-| 13 | The copy of a letter for the other contributors calls all assigned authors "the submitting author" (U34 A14) | It names the first of those who got the letter, who usually has submitted | The placeholder of the template means one person | fix | `OtherAuthorsInformed` |
+| 13 | The copy of a letter for the other contributors, also of the request to answer the reviews, names all assigned authors who got it as "the submitting author" (U34 A14) | It names the first of those who got the letter, who usually has submitted | The placeholder of the template means one person | fix | `OtherAuthorsInformed` |
 | 75 | A submission that goes back from Copyediting without ever having been in review: the button says "Move to Submission", the text of the email speaks of the review (U32 A1) | It has an email of its own, `EDITOR_DECISION_BACK_TO_SUBMISSION`, which journals can change | | fix, please review | `BackToSubmission`, `BackFromCopyediting` |
 | 14 | After a decision about which nobody could be told, the closing text still says that the author was notified (U34 A2) | It says that nobody was | | fix | `DecisionStepsResource` |
 | 15 | The page of a decision opens for a round that is over (U34 A11) | 409 `round_is_over`, as when it is recorded | | fix | `DecisionController::steps()` |
@@ -31,7 +31,7 @@ Editorial decisions, participants, tasks and discussions, the lists of editors. 
 | 28 | "Request Copyedit" and "Ready for Production" raise a task among the notifications that nothing takes away (U32 A4, U33 A2) | It goes when the submission leaves the stage, and that of the sender's own request also with "Galleys Complete" | The work is done | fix, please review | `FollowWorkRequests` |
 | 30 | "Only allowed to recommend" holds for managers who are assigned with it | The same, in all stages. They can still end their own assignment | Whoever is asked for advice only shall not decide by mistake | choice | `AccessResolver::implicitGrant()` |
 | 31 | "Notification sent to users." is a line of the history, besides that of the email | Only the email is | It says the same with more details. The discussion has a history, too | choice | |
-| 32 | The message to a participant of the first stage ends with "This is an automated message" (U35 A15) | With the signature of the sender, in new journals. Journals that have the old text keep it | It could have been changed | fix | `JournalDefaults` |
+| 32 | The message to a participant of the first stage ends with "This is an automated message" (U35 A15) | With the signature of the sender, in new journals. Journals that have the old text keep it | It could have been changed | fix | `ContextDefaults` |
 
 ## Tasks and discussions
 

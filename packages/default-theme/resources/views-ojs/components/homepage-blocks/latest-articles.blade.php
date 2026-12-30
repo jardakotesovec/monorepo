@@ -4,6 +4,6 @@
         @foreach ($articles as $article)
             <li><x-article.summary :$article :galleys="$galleys[$article->id]" /></li>
         @endforeach
-        <x-page-links :paginator="$articles" />
     </ul>
+    <div class="pages"><x-page-links :paginator="$articles" /></div>
 </div>

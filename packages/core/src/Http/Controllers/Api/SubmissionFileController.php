@@ -48,7 +48,7 @@ final class SubmissionFileController
      * Add an uploaded file to a stage.
      *
      * Some stages need the id of what the file is attached to: `reviewRoundId`,
-     * `reviewAssignmentId`, `galleyId`, `publicationId` or `parentFileId`.
+     * `reviewAssignmentId`, `publicationId`, `parentFileId`, or `galleyId` and in a press `publicationFormatId`.
      */
     public function store(StoreSubmissionFileRequest $request, Context $context, Submission $submission, AddSubmissionFile $add): JsonResponse
     {

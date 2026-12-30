@@ -3,6 +3,7 @@
 namespace App\Counter;
 
 use Illuminate\Support\Collection;
+use Illuminate\Support\Enumerable;
 use Pkp\Core\Counter\CounterNumbers;
 use Pkp\Core\Counter\CounterReports;
 use Pkp\Core\Counter\ReportLevel;
@@ -63,13 +64,15 @@ final readonly class ReportsOfPresses implements CounterReports
         ];
     }
 
-    public function rows(ReportRequest $request): Collection
+    public function rows(ReportRequest $request): Enumerable
     {
         if ($request->type->level === ReportLevel::Platform) {
             return $this->numbers->together($request);
         }
 
-        return $request->uses('Section_Type') ? $this->bySection($request) : $this->ofBooks($request);
+        return $request->uses('Section_Type')
+            ? $this->numbers->inPortions($request, fn (Collection $ids) => $this->bySection($request, $ids), $request->itemId())
+            : $this->numbers->byWork($request, fn () => self::ACCESS, ['doi'], $request->itemId());
     }
 
     public function describe(ReportRow $row, ReportRequest $request): array
@@ -83,16 +86,18 @@ final readonly class ReportsOfPresses implements CounterReports
      * A book has a row for itself, one for its chapters, and one for the title, which is in no section. Without the
      * attribute they are one row, but only with the sections that the client asked for.
      *
+     * @param  Collection<int, int>  $ids  of submissions
      * @return Collection<int, ReportRow>
      */
-    private function bySection(ReportRequest $request): Collection
+    private function bySection(ReportRequest $request, Collection $ids): Collection
     {
+        $rowsOf = fn (array $metrics, ?string $section = null) => $this->numbers->ofWorks($ids, $request, fn () => self::ACCESS, ['doi'], $metrics, $section);
         $rows = collect(self::OF_SECTIONS)
             ->filter(fn (array $metrics, string $section) => $request->allows('Section_Type', $section))
-            ->flatMap(fn (array $metrics, string $section) => $this->ofBooks($request, $metrics, $section));
+            ->flatMap(fn (array $metrics, string $section) => $rowsOf($metrics, $section));
 
         if (! isset($request->filters['Section_Type'])) {
-            $rows = $rows->concat($this->ofBooks($request, self::OF_TITLES));
+            $rows = $rows->concat($rowsOf(self::OF_TITLES));
         }
 
         $books = $rows->groupBy(fn (ReportRow $row) => $row->publication->submission_id)->sortKeys();
@@ -100,14 +105,5 @@ final readonly class ReportsOfPresses implements CounterReports
         return $request->shows('Section_Type')
             ? $books->flatten(1)
             : $books->map(fn (Collection $sections) => $sections->reduce(fn (?ReportRow $book, ReportRow $section) => $book?->add($section->numbers) ?? $section))->values();
-    }
-
-    /**
-     * @param  array<string, string>|null  $metrics
-     * @return Collection<int, ReportRow>
-     */
-    private function ofBooks(ReportRequest $request, ?array $metrics = null, ?string $section = null): Collection
-    {
-        return $this->numbers->byWork($request, fn () => self::ACCESS, ['doi'], $request->itemId(), $metrics, $section);
     }
 }

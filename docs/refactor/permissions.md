@@ -16,7 +16,7 @@ they are asked about two different things:
 
 | | Asked about | Comes from |
 |---|---|---|
-| `JournalPermission` | a journal | the user's active roles in it |
+| `ContextPermission` | a journal | the user's active roles in it |
 | `SubmissionPermission` | a submission, optionally one stage of it | assignments and reviews |
 
 `Pkp\Core\Access\PermissionMatrix` lists the permissions of every role. It is the one
@@ -67,9 +67,11 @@ A route for everybody has the middleware `public`. A route on which users only
 reach their own things (profile, notifications) has `own`. A test fails when a
 route has none of these. `RouteAccessTest` tries the routes that are not below a
 submission as people with each role: add a new route to the list of those who
-may use it. For submissions `Workflow\AccessTest` has all routes, and
-`SubmissionMatrixTest` a table of what matters most, tried with valid data by
-everybody from guest to administrator.
+may use it. For submissions `SubmissionAccessTest` (in OJS `Workflow\AccessTest`)
+has all routes. The tests that all applications share are in `Pkp\Core\Testing`:
+`ChecksRouteAccess`, `ChecksSubmissionAccess`, and `ChecksHiddenWork` for what readers
+must not find of a work that is not online. In OJS `SubmissionMatrixTest` is a table
+of what matters most, tried with valid data by everybody from guest to administrator.
 
 **Policies** (`app/Policies`) translate an ability into a permission and add what
 depends on the thing itself:
@@ -97,6 +99,20 @@ button if `can` says so and knows nothing about roles.
 **Visibility** is a permission too. Who reviews (`ViewReviewerIdentity`) and who
 wrote (`ViewAuthorIdentity`) is decided in the API resource, so no endpoint can
 forget it. A `Field` can name the ability needed to see it with `visibleTo()`.
+
+### Every way to the text of an article
+
+A new rule about who can read a galley has to hold on all of them:
+
+| | Asks |
+|---|---|
+| its page, the download, the pictures in it, the padlock beside its link | `App\Payments\Access` |
+| the API and the archive of submission files, also for authors | `Pkp\Core\Access\SubmissionFileRules` |
+| the API of a version, with the file and the address of a galley on another site | `Pkp\Galleys\GalleyResource` |
+| the search API | `App\Http\Resources\Search\SearchResultResource` |
+| the sitemap | `App\Publications\FilesOfArticles` |
+| JATS, on the page and for harvesters | `App\Jats\ArticleBody`, `FullText` of the plugin `oai-jats` |
+| the set of open articles for harvesters | `App\Oai\DriverSet` |
 
 ## Extending it
 

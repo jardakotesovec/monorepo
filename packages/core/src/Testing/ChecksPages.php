@@ -62,11 +62,12 @@ trait ChecksPages
 
         foreach (Context::query()->get() as $context) {
             $this->asGuest()->actingAs($this->userWithRole(Role::Manager, $context), 'web');
-            $submissions = Submission::query()->where('context_id', $context->id)->orderBy('submission_id')->get();
+            $submissions = fn (string $direction) => Submission::query()->where('context_id', $context->id)->orderBy('submission_id', $direction)->take(4)->get();
+            // The first and the last ones are those that old/damage.php has changed.
+            $firstAndLast = $submissions('asc')->concat($submissions('desc'));
 
             foreach ($routes->filter(fn (string $uri) => str_starts_with($uri, $prefix)) as $uri) {
-                // The first and the last ones are those that old/damage.php has changed.
-                $of = str_contains($uri, '{submission}') ? $submissions->take(4)->concat($submissions->take(-4)) : [null];
+                $of = str_contains($uri, '{submission}') ? $firstAndLast : [null];
 
                 foreach ($of as $submission) {
                     $address = '/'.str_replace(['{context}', '{submission}', '{publication}'], [$context->path, (string) $submission?->id, (string) $submission?->current_publication_id], $uri);

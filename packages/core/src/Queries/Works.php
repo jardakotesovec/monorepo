@@ -25,13 +25,16 @@ final class Works
     /**
      * Current versions that are online.
      *
+     * @param  Context|null  $context  only of this one. As a condition of its own it takes twice as long
      * @return Builder<Publication>
      */
-    public function online(): Builder
+    public function online(?Context $context = null): Builder
     {
         return Publication::query()
             ->where('publications.status', PublicationStatus::Published)
-            ->whereHas('submission', fn (Builder $submission) => $submission->whereColumn('submissions.current_publication_id', 'publications.publication_id'));
+            ->whereHas('submission', fn (Builder $submission) => $submission
+                ->whereColumn('submissions.current_publication_id', 'publications.publication_id')
+                ->when($context, fn (Builder $submission) => $submission->where('submissions.context_id', $context->id)));
     }
 
     /**
@@ -42,10 +45,8 @@ final class Works
      */
     public function latest(?Context $context = null): Builder
     {
-        return $this->online()
-            ->whereHas('submission', fn (Builder $submission) => $context === null
-                ? $submission->whereHas('context', fn (Builder $context) => $context->openToEverybody())
-                : $submission->where('context_id', $context->id))
+        return $this->online($context)
+            ->when($context === null, fn (Builder $works) => $works->whereHas('submission.context', fn (Builder $context) => $context->openToEverybody()))
             ->orderByDesc('publications.date_published')
             ->orderByDesc('publication_id');
     }

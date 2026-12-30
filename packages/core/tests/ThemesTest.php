@@ -2,6 +2,7 @@
 
 namespace Pkp\Core\Tests;
 
+use PHPUnit\Framework\Attributes\TestWith;
 use Pkp\Core\Models\Context;
 use Pkp\Core\Plugins\Manifest;
 use Pkp\Core\Plugins\PluginManager;
@@ -63,6 +64,17 @@ final class ThemesTest extends TestCase
             $themes->of(new Context)->cssVariables(['--more' => 'red']),
             $themes->of(new Context(['theme_plugin_path' => 'no-variables']))->cssVariables(['--more' => 'red']),
         );
+    }
+
+    #[TestWith(['red;} body{display:none'])]
+    #[TestWith(['</style><script>alert(1)</script>'])]
+    public function test_no_variable_ends_the_rule_or_the_element(string $value): void
+    {
+        $this->createSite();
+        config(['pkp.theme' => 'plain']);
+        $theme = app(Themes::class)->of(new Context);
+
+        $this->assertEquals($theme->cssVariables(), $theme->cssVariables(['--more' => $value]));
     }
 
     /**

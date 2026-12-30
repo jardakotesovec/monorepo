@@ -1,6 +1,6 @@
 <?php
 
-namespace App\OpenApi;
+namespace Pkp\Core\OpenApi;
 
 use Dedoc\Scramble\Infer\Extensions\Event\PropertyFetchEvent;
 use Dedoc\Scramble\Infer\Extensions\PropertyTypeExtension;
@@ -15,7 +15,7 @@ use Pkp\Core\Models\Model;
 /** Tells Scramble what our models have besides columns: an id under this name, and settings fields. */
 final class ModelExtension implements PropertyTypeExtension
 {
-    public function __construct(private readonly FieldTypes $fields) {}
+    public function __construct(private readonly FieldTypes $fields, private readonly ApplicationDefinition $application) {}
 
     public function shouldHandle(ObjectType $type): bool
     {
@@ -31,7 +31,7 @@ final class ModelExtension implements PropertyTypeExtension
         }
 
         // The core only knows that it is some enum.
-        $cast = ApplicationDefinition::current()->casts()[$model][$event->name] ?? '';
+        $cast = $this->application->casts()[$model][$event->name] ?? '';
 
         if (enum_exists($cast)) {
             return Union::wrap([new ObjectType($cast), new NullType]);

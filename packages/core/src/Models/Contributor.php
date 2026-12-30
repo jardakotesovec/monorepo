@@ -49,11 +49,11 @@ final class Contributor extends Model
             Field::string('preferred_public_name')->localized()
                 ->description('How the name is shown to readers, if it differs from given and family name.'),
             Field::string('organization_name')->localized(),
-            Field::string('ror')->storedAs('rorId')->rules(new RorId)->description('The organisation itself, if the contributor is one. Where a person works is an affiliation.'),
+            Field::string('ror')->storedAs('rorId')->rules(new RorId)->webAddress()->description('The organisation itself, if the contributor is one. Where a person works is an affiliation.'),
             Field::html('biography')->localized(),
             Field::html('competing_interests')->localized(),
             Field::string('country')->rules(new CountryCode),
-            Field::string('url')->rules('url:http,https'),
+            Field::string('url')->webAddress(),
 
             ...self::orcidFields(),
             Field::boolean('orcid_verification_requested')->readOnly(),

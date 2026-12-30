@@ -1,6 +1,6 @@
 <?php
 
-namespace App\OpenApi;
+namespace Pkp\Core\OpenApi;
 
 use BackedEnum;
 use Dedoc\Scramble\Support\PhpDoc;

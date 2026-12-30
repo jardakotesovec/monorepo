@@ -40,14 +40,14 @@ Numbers like D14 are findings of study 07 and 06.
 | 35 | Buying again stops a subscription that is active (06 S8) | Refused with `409`. It is renewed instead and goes on from its end | | fix | `BuySubscription`, `ExtendSubscription` |
 | 38 | Reminders and the news about open access are sent twice or never (06 S16) | Once each, at most 7 days late, so that nothing is lost if the scheduler was off | | fix | `SendExpiryReminders`, `AnnounceOpenAccess` |
 | 111 | Subscription managers, and managers who may not change settings, are offered "Institutions" and refused the page (U51 A16, U66 A1) | Both can manage institutions: a permission of its own, `manageInstitutions` | Subscriptions of institutions cannot be looked after without | fix, please review | `PermissionMatrix`, `InstitutionPolicy` |
-| 112 | "Payments" is in the menu only if payments are on | Also in journals that require subscriptions, and the page opens in any case | Subscriptions are also sold by letter | choice, please review | `MeResource::features()` |
+| 112 | "Payments" is in the menu only if payments are on | Also in journals that require subscriptions, and the page opens in any case | Subscriptions are also sold by letter | choice, please review | `FeaturesOfJournals` |
 | 113 | A subscription that waits for a decision can be bought once more | The reader goes on with the one that is there, unless it is expired or was never paid | | fix | `Subscription::isReplaceable()`, `BuySubscription` |
 | 114 | An open request to pay stays when a manager activates or deletes the subscription | It is closed | Nobody should pay twice, or for nothing | fix | `ClosePaymentRequests` |
-| 115 | Payments of subscriptions are told to the principal contact (U52 A8) | To the contact for subscriptions. Without one, to the principal contact | | fix | `Journal::subscriptionContact()` |
+| 115 | Payments of subscriptions are told to the principal contact (U52 A8) | To the contact for subscriptions. Without one, to the principal contact | | fix | `Subscription::contactIn()` |
 | 116 | A fee that is waived names the author as the one who decided | The editor | | fix | `RecordPublicationFee` |
 | 117 | Payments can be on without a currency (U52 A5) | Refused | | fix | `UpdateContextSettingsRequest::checkCurrency()` |
 | 118 | An article without an issue cannot be made open access in a journal with subscriptions (U51 A32) | A box in the form with the issue | | fix, please review | `publicationForms.js` |
-| 119 | Journals have settings that nothing reads: names and descriptions of the fees, `membershipFee`, `submissionFee`, `purchaseArticleFeeEnabled`, `purchaseIssueFeeEnabled`, `delayedOpenAccessPolicy`, `defaultMetricType`, and `numPageLinks`, which the form for lists offers | The API and the form do not have them. What is stored stays in the database | A fee counts as soon as it is above 0. The new lists have no such row of page numbers | choice, please review | `Journal::fields()` |
+| 119 | Journals have settings that nothing reads: names and descriptions of the fees, `membershipFee`, `submissionFee`, `purchaseArticleFeeEnabled`, `purchaseIssueFeeEnabled`, `delayedOpenAccessPolicy`, `defaultMetricType`, and `numPageLinks`, which the form for lists offers | The API and the form do not have them. What is stored stays in the database | A fee counts as soon as it is above 0. The new lists have no such row of page numbers | choice, please review | `JournalDefinition` |
 
 ## Statistics
 
@@ -100,7 +100,7 @@ Numbers like D14 are findings of study 07 and 06.
 | 87 | The record of an earlier version leads to the current one (O12) | To that version | | fix | `WorkMetadata::address()` |
 | 88 | An article without JATS stops the whole list (O3) | It is left out of lists in such a format | | fix | `OaiFormat::supports()` |
 | 89 | February 30 is a date (O10), a repeated argument is ignored | `badArgument` | | fix | `OaiRequest` |
-| 90 | Two sections with the same abbreviation: one of them is missing (O11) | Both are in the set | | fix | `OaiRecords::inSet()` |
+| 90 | Two sections with the same abbreviation: one of them is missing (O11) | Both are in the set | | fix | `OaiSets::limit()` |
 | 91 | The set `driver` comes from a plugin | It is part of the application, for all journals: articles with a file that everybody can read, also of issues that are open by now. A plugin can still add formats, not sets | OpenAIRE harvests it, and it costs one condition | choice | `DriverSet` |
 | 130 | A title in French gets the subtitle in English if it has none of its own | The French title alone | Half of it is not in the language that the record names | fix | `WorkMetadata::titles()` |
 | 131 | The supporting agencies are missing in Dublin Core, because the field has another name by now | They are `dc:contributor`, as before | | fix | `DublinCore` |

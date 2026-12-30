@@ -28,7 +28,7 @@ final class NavigationMenuItem extends Model
         return [
             Field::string('title')->localized()->rules('max:255')->description('Empty for the standard title of the type.'),
             Field::html('content')->trusted()->localized()->description('Text of the page, for the type "custom".'),
-            Field::string('remote_url')->localized()->rules('url:http,https'),
+            Field::string('remote_url')->localized()->webAddress(),
             Field::string('query_params')->localized()->description('Added to the address of the page.'),
             Field::string('title_locale_key')->hidden(),
         ];

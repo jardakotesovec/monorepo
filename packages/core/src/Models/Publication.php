@@ -74,7 +74,7 @@ final class Publication extends Model
 
             Field::string('copyright_holder')->localized(),
             Field::integer('copyright_year')->rules('min:0', 'max:9999'),
-            Field::string('license_url')->rules('url:http,https'),
+            Field::string('license_url')->webAddress(),
 
             Field::object('cover_image')->localized()->readOnly(),
             Field::string('pages'),

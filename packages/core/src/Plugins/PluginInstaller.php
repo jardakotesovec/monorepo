@@ -19,8 +19,6 @@ final readonly class PluginInstaller
     /** A larger one is a mistake, and could need more memory than there is. */
     private const int LARGEST_PLUGIN_JSON = 1_000_000;
 
-    private const string GUIDE = 'docs/refactor/plugins.md, which comes with the source code';
-
     public function __construct(private Filesystem $files, private PluginManager $plugins, private ApplicationDefinition $application) {}
 
     /**
@@ -84,9 +82,11 @@ final readonly class PluginInstaller
         $found = array_values(array_filter($files('plugin.json'), fn (string $file) => is_file($file) && filesize($file) < self::LARGEST_PLUGIN_JSON));
 
         if ($found === [] && $old = $files('version.xml')) {
-            $section = str_contains($this->files->get($old[0]), 'plugins.themes') ? 'Porting a theme of version 3' : 'Moving an old plugin';
+            [$section, $guide] = str_contains($this->files->get($old[0]), 'plugins.themes')
+                ? ['Porting a theme of version 3', 'docs/refactor/themes.md']
+                : ['Moving an old plugin', 'docs/refactor/plugins.md'];
 
-            throw new PluginRefused("This was made for version 3 and does not work here. How to change it is in the guide, under \"$section\": ".self::GUIDE.'.');
+            throw new PluginRefused("This was made for version 3 and does not work here. How to change it is in the guide, under \"$section\": $guide, which comes with the source code.");
         }
 
         return count($found) === 1 ? $found[0] : throw new PluginRefused(

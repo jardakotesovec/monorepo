@@ -1,6 +1,6 @@
 # Decisions: accounts
 
-Signing in is in `App\Http\Controllers\Auth`, what happens to accounts in `App\Actions\Accounts`, invitations in `App\Invitations` and `App\Actions\Invitations`. Who may do what is in `UserPolicy`, `UserGroupPolicy` and `InvitationPolicy`.
+Signing in is in `Pkp\Core\Http\Controllers\Auth`, what happens to accounts in `Pkp\Core\Actions\Accounts`, invitations in `Pkp\Core\Invitations` and `Pkp\Core\Actions\Invitations`. Who may do what is in `UserPolicy`, `UserGroupPolicy` and `InvitationPolicy`.
 
 ## Signing in and passwords
 

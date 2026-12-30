@@ -58,11 +58,15 @@ final class OptionsTest extends TestCase
         $this->assertSame(['1', '3'], array_column($options, 'value'));
     }
 
-    public function test_something_else_than_a_colour_gives_the_usual_one(): void
+    #[TestWith(['url(#)'])]
+    #[TestWith(['#fff;}</style><script>alert(1)</script>'])]
+    #[TestWith(["#003B6F\n;background:url(https://example.org)"])]
+    public function test_something_else_than_a_colour_gives_the_usual_one(string $stored): void
     {
-        $this->store('baseColour', 'url(#)');
+        $this->store('baseColour', $stored);
 
-        $this->assertStringContainsString('--base-colour:#1E6292;', (string) app(Themes::class)->of($this->context)->cssVariables());
+        $this->assertStringContainsString('--base-colour:#1E6292;', $variables = (string) app(Themes::class)->of($this->context)->cssVariables());
+        $this->assertStringNotContainsString($stored, $variables);
     }
 
     private function store(string $name, string $value): void

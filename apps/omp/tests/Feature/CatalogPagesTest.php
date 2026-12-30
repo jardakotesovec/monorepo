@@ -113,6 +113,32 @@ final class CatalogPagesTest extends TestCase
         $this->assertBooks([$fern], $this->get('/moss/catalog/newReleases'))->assertDontSee('Agate');
     }
 
+    public function test_more_books_need_no_more_queries(): void
+    {
+        [$series, $category] = [$this->series('plants'), $this->category('green')];
+        $add = fn (string $title) => new Shelf($this->press)->release($this->book($title, '2026-01-01', $series, $category)->id, true);
+        $count = fn () => array_map(
+            fn (string $page) => count($this->queriesOf(fn () => $this->guest()->get("/moss/catalog$page")->assertOk())),
+            ['', '/series/plants', '/category/green', '/newReleases'],
+        );
+        $add('Moss');
+        $count(); // fills the caches
+        $before = $count();
+
+        array_map($add, ['Fern', 'Lichen', 'Agate']);
+
+        $this->assertSame($before, $count());
+    }
+
+    /** Many books have a cover without a text, or none. The link around it needs a name. */
+    public function test_a_cover_that_is_a_link_is_named_after_the_book(): void
+    {
+        $this->book('<i>Moss</i> & Co', '2026-03-01')->currentPublication->update(['cover_image' => ['en' => ['uploadName' => 'moss.png', 'altText' => '']]]);
+        $this->book('Fern', '2026-02-01');
+
+        $this->guest()->get('/moss/catalog')->assertOk()->assertSee('alt="Moss &amp; Co"', false)->assertSee('alt="Fern"', false)->assertDontSee('alt=""', false);
+    }
+
     public function test_covers_are_small_in_lists(): void
     {
         $id = $this->as($this->manager)->postJson($this->url('sections'), [

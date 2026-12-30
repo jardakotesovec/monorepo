@@ -15,7 +15,7 @@ use Pkp\Core\Models\Category;
 use Pkp\Core\Models\Context;
 use Pkp\Core\Queries\CategoryList;
 
-/** Categories of the context for articles. A category can have others below it. */
+/** Categories of the context for its works. A category can have others below it. */
 final class CategoryController
 {
     /** All categories in alphabetical order. The tree follows from `parentId`. */

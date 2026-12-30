@@ -9,7 +9,7 @@ Relations follow the foreign keys; `journal()` is `context_id` or `journal_id`.
 - Settings are fields (`Model::fields()`) and read like columns. Localized ones are `Localized`: `->in($locale)`, `->best($locale)`, `->all()`.
 - Filter by a field with `whereField('name', $value, ?$locale)`.
 - `->value('column')` fails on models with fields. Use `->toBase()->value()` or load the model.
-- `assoc_type` is a number (`Pkp\Core\Support\AssocType::MODELS`), written by the relation. The relation is mostly called `owner`.
+- `assoc_type` is a number (`Pkp\Core\Support\AssocType::models()`), written by the relation. The relation is mostly called `owner`.
 - Rows of the site have `context_id` null (announcements: `assoc_id` null).
 - Creation and change dates are set by Eloquent, also where the column is `date_posted`, `date_logged`, `last_modified` …
 - Casts in `packages/core/src/Casts`: `CleanHtml` (rich text in a column), `KnownEnum` (numbers not in use read as null), `AsPaymentData`.
@@ -49,7 +49,7 @@ Relations follow the foreign keys; `journal()` is `context_id` or `journal_id`.
 | `VariantGroup` | variant_groups | submissionFiles\* | |
 | `Genre` | genres | journal, submissionFiles\* | scope `enabled` |
 | `Galley`, in `packages/galleys` | publication_galleys | publication, submissionFile, doi | `isRemote()`, `urlId()`, scope `whereUrlId` |
-| `LibraryFile` | library_files | journal, submission | `path()`. `Journal::libraryFiles()` leaves out those of submissions |
+| `LibraryFile` | library_files | journal, submission | `path()`. `Context::libraryFiles()` leaves out those of submissions |
 | `TemporaryFile` | temporary_files | user | `path()` |
 
 - Galleys can share a submission file. Do not delete it blindly with a galley.

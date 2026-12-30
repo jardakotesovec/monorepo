@@ -2,7 +2,7 @@
 
 namespace Pkp\Core\Counter;
 
-use Illuminate\Support\Collection;
+use Illuminate\Support\Enumerable;
 
 /** The reports of COUNTER, release 5, that make sense for what is published here. */
 interface CounterReports
@@ -13,9 +13,9 @@ interface CounterReports
     /**
      * What was read in the months of the request. CounterNumbers gets it from the tables.
      *
-     * @return Collection<int, ReportRow>
+     * @return Enumerable<int, ReportRow>
      */
-    public function rows(ReportRequest $request): Collection;
+    public function rows(ReportRequest $request): Enumerable;
 
     /**
      * What a row is about, in the words of the standard: Title, Platform, Publisher, Item_ID.

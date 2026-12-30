@@ -7,8 +7,11 @@ use Pkp\Core\Enums\DecisionType;
 use Pkp\Core\Enums\FileStage;
 use Pkp\Core\Enums\SubmissionStatus;
 use Pkp\Core\Enums\WorkflowStage;
+use Pkp\Core\Models\Contributor;
 use Pkp\Core\Models\ReviewAssignment;
 use Pkp\Core\Models\ReviewRound;
+use Pkp\Core\Models\User;
+use Symfony\Component\Mime\Email;
 use Tests\TestCase;
 
 /** The way of a book through the review in the press and the one outside. */
@@ -169,5 +172,35 @@ final class InternalReviewTest extends TestCase
 
         $this->decide(DecisionType::SendToReview)->assertCreated();
         $this->assertSame([[$expert->id], [$this->group('externalReviewer')->id]], [$people('reviewers'), $roles()]);
+    }
+
+    public function test_each_review_asks_only_authors_whose_account_is_not_disabled(): void
+    {
+        $this->press->update(['notify_all_authors' => true]);
+        $second = $this->person('Rosalind', 'Quillfeather', 'author');
+        $this->addParticipant($second, 'author');
+        Contributor::factory()->create(['publication_id' => $this->submission->current_publication_id, 'email' => 'quillfeather@example.org']);
+        $message = ['subject' => 'What do you say?', 'body' => '<p>Hello {$recipientName}</p>'];
+        $asked = fn () => $this->sentMail()->filter(fn (Email $email) => $email->getSubject() === $message['subject'])->values();
+
+        foreach ([PressDecision::SendToInternalReview, DecisionType::SendToReview] as $number => $decision) {
+            $this->as($this->editor)->decide($decision)->assertCreated();
+            $this->review($this->ask($this->person("Reviewer$number", "Naysayer$number", $number === 0 ? 'internalReviewer' : 'externalReviewer')));
+            $this->as($this->editor)->postJson($this->to('reviewAssignments/'.ReviewAssignment::query()->max('review_id').'/confirm'))->assertOk();
+            $request = $this->to("reviewRounds/{$this->round()['id']}/authorResponse/request");
+
+            User::query()->whereKey([$this->author->id, $second->id])->update(['disabled' => 1]);
+            $this->assertSame([[], false], [$this->round()['authorResponse']['authors'], $this->round()['can']['requestAuthorResponse']]);
+            $this->postJson($request, ['message' => $message])->assertConflict()->assertJsonPath('code', 'no_authors');
+            $this->assertCount(2 * $number, $asked());
+
+            User::query()->whereKey($this->author->id)->update(['disabled' => 0]);
+            $this->assertSame(['Ambrose Vexley'], array_column($this->round()['authorResponse']['authors'], 'name'));
+            $this->postJson($request, ['message' => $message])->assertOk();
+            $this->assertCount(2 * $number + 2, $asked());
+            $this->assertStringContainsString('Hello Ambrose Vexley<', $asked()[2 * $number]->getHtmlBody());
+            $this->assertSame('quillfeather@example.org', $asked()[2 * $number + 1]->getTo()[0]->getAddress());
+            $this->assertStringContainsString('was sent to Ambrose Vexley from', $asked()[2 * $number + 1]->getHtmlBody());
+        }
     }
 }

@@ -50,9 +50,11 @@ final class BookPublishingResource extends Resource
     private function identifiers(Publication $book): array
     {
         $book->loadMissing('chapters', 'publicationFormats.files');
+        $kinds = [IdentifiedKind::WORK, KindsOfPresses::CHAPTER, IdentifiedKind::REPRESENTATION, IdentifiedKind::FILE];
+        $identifiers = array_map(fn (string $kind) => app(PublicIdentifiers::class)->for($kind, $book->submission->context), array_combine($kinds, $kinds));
         $describe = fn (string $kind, Model $item, string $name) => array_map(fn (PublicIdentifier $identifier) => [
             'title' => $identifier->title(), 'item' => $name, 'value' => $item->getAttribute($identifier->name()) ?: null,
-        ], app(PublicIdentifiers::class)->for($kind, $book->submission->context));
+        ], $identifiers[$kind]);
 
         return [
             ...$describe(IdentifiedKind::WORK, $book, __('common.publication')),

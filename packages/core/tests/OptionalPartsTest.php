@@ -6,11 +6,12 @@ use Illuminate\Support\Facades\Exceptions;
 use Pkp\Core\Actions\Contexts\CreateContext;
 use Pkp\Core\Enums\Role;
 use Pkp\Core\Models\Context;
+use Pkp\Core\Models\ToolRun;
 use Pkp\Core\Testing\RefreshDatabase;
 use Pkp\Core\Testing\TestCase;
 use Throwable;
 
-/** With the plugin Clumsy, which fails in the head, in slots and in blocks, and of which nobody can make a block and a tool. */
+/** With the plugin Clumsy, which fails in the head, in slots and in blocks, and of which nobody can make a block and a tool. Its other tools cannot be described. */
 final class OptionalPartsTest extends TestCase
 {
     use RefreshDatabase;
@@ -47,7 +48,7 @@ final class OptionalPartsTest extends TestCase
         );
     }
 
-    public function test_a_tool_that_nobody_can_make_leaves_the_others_in_the_list(): void
+    public function test_a_tool_that_fails_leaves_the_others_in_the_list(): void
     {
         $this->app['env'] = 'local';
         $exceptions = Exceptions::fake();
@@ -56,8 +57,29 @@ final class OptionalPartsTest extends TestCase
         $tools = $this->actingAs($this->userWithRole(Role::Manager, $context))->getJson($this->apiOf($context, 'tools'))->assertOk()->json('data.*.name');
 
         $this->assertNotSame([], $tools);
-        $this->assertNotContains('clumsy', $tools);
-        $this->assertContains('while a tool is made', array_map(fn (Throwable $exception) => $exception->getMessage(), $exceptions->reported()));
+        $this->assertSame([], array_intersect(['clumsy', 'clumsy-title', 'clumsy-operations'], $tools));
+        $this->assertEqualsCanonicalizing(
+            ['while a tool is made', 'in the title of a tool', 'in the operations of a tool'],
+            array_unique(array_map(fn (Throwable $exception) => $exception->getMessage(), $exceptions->reported())),
+        );
+        // The page of another one does not ask them.
+        $this->getJson($this->apiOf($context, "tools/$tools[0]"))->assertOk();
+    }
+
+    /** Whoever may not use a tool any more does not find what they did with it, whether or not it works. */
+    public function test_runs_of_a_tool_that_fails_are_only_for_those_who_can_use_it(): void
+    {
+        $this->app['env'] = 'local';
+        Exceptions::fake();
+        $context = Context::query()->sole();
+
+        foreach ([[false, 0], [true, 1]] as [$canManageUsers, $runs]) {
+            $manager = $this->userWithRole(Role::Manager, $context, ['permit_settings' => $canManageUsers]);
+            $run = ToolRun::factory()->create(['context_id' => $context->id, 'user_id' => $manager->id, 'tool' => 'clumsy-title']);
+
+            $this->actingAs($manager)->getJson($this->apiOf($context, 'toolRuns'))->assertOk()->assertJsonCount($runs, 'data');
+            $this->getJson($this->apiOf($context, "toolRuns/$run->id"))->assertStatus($canManageUsers ? 200 : 403);
+        }
     }
 
     public function test_tests_see_the_error(): void

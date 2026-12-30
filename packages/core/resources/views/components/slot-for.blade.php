@@ -1,7 +1,7 @@
 {{--
 A place for plugins, see "Slots" in docs/refactor/plugins.md. What it is given goes to the plugins by name.
 
-    <x-slot-for name="work.sidebar" :$publication />
+    <x-slot-for name="work.sidebar" :$work />
 --}}
 @use('Pkp\Core\Website\Slots')
 @use('Illuminate\Support\Str')

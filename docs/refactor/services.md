@@ -4,7 +4,7 @@ What the areas of the application build on, with one example each.
 
 ```php
 // PERMISSIONS (use in policies)
-$user->accessIn($journal)->has(JournalPermission::ManageUsers);
+$user->accessIn($journal)->has(ContextPermission::ManageUsers);
 $user->accessTo($submission)->has(SubmissionPermission::Decide, WorkflowStage::Review);
 $user->fileRulesFor($submission)->canView($file);     // canAdd, canReplace, canUpdate, canCopy
 app(AccessResolver::class)->preload($user, $submissions); // before checking a list
@@ -24,7 +24,8 @@ throw new StateConflict('already_published', __('...'));   // 409
 
 // EMAIL (queued, encrypted, logged if about a submission)
 Mail::to($user)->send(new ReviewReminder($review)->sentBy($editor)->written($subject, $body));
-// new email: subclass of TemplateMail, listed in Mailables
+// new email: subclass of TemplateMail, listed in Mailables, with its text in database/data/email_templates.php and lang/en/emails.po.
+// Without this text an application does not have it: OPS takes out those of the core that a server does not send
 // #[Variable('...', secret: true)] for links that open something: never logged
 // always Mail::to($user), not the address: language and log depend on it
 
@@ -168,6 +169,8 @@ OrcidSettings::active($journal);
 
 **Tests that fail when something is forgotten**
 - `ChecksApplication`: a route without authorization, in every application.
+- `FormsTest`: a form without the token.
+- `ChecksHostileValues`: a page that lets a script from the database run.
 - `RouteIdsTest`: an id parameter without a pattern.
 - `SchemaCoverageTest`: a model without a factory, a foreign key without an index.
 - The test of `MergeUsers`: a new foreign key to `users` must be in `MOVED`, `MOVED_ONCE` or `DELETED`.

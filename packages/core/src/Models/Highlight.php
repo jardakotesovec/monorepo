@@ -4,6 +4,7 @@ namespace Pkp\Core\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Pkp\Core\Casts\WebAddress;
 use Pkp\Core\Fields\Field;
 use Pkp\Core\Models\Concerns\HasSettings;
 use Pkp\Core\Models\Concerns\OfContextOrSite;
@@ -20,7 +21,7 @@ final class Highlight extends Model
 
     protected function casts(): array
     {
-        return ['sequence' => 'integer'];
+        return ['sequence' => 'integer', 'url' => WebAddress::class];
     }
 
     public static function fields(): array

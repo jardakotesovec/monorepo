@@ -8,7 +8,7 @@
 ])
 
 <div @class(['obj_monograph_summary', 'is_featured' => $featured])>
-    <a href="{{ $book->url() }}" class="cover"><x-book-cover :$cover /></a>
+    <a href="{{ $book->url() }}" class="cover"><x-book-cover :$cover :title="$book->fullTitle()" /></a>
     @if (filled($book->series_position))
         <div class="seriesPosition">{{ $book->series_position }}</div>
     @endif

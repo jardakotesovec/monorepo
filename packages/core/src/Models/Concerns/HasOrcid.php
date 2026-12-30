@@ -34,7 +34,7 @@ trait HasOrcid
     private static function orcidFields(): array
     {
         return [
-            Field::string('orcid')->readOnly()->description('Verified by the person at ORCID.'),
+            Field::string('orcid')->webAddress()->readOnly()->description('Verified by the person at ORCID.'),
             Field::boolean('is_orcid_verified')->storedAs('orcidIsVerified')->readOnly(),
             Field::string('orcid_access_token')->encrypted()->hidden(),
             Field::string('orcid_access_scope')->hidden(),

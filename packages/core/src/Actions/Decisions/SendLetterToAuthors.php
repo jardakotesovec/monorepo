@@ -36,19 +36,23 @@ final readonly class SendLetterToAuthors
 
         if (OtherAuthorsInformed::isEnabledIn($submission->context)) {
             $values = Placeholders::ofHtml($mail()->sentBy($editor)->to($authors->all())->preview($submission->context->primary_locale));
-            $this->informOthers($submission, $authors, $values->fill($letter->subject), $values->fill($letter->body), $editor);
+            $told = array_map(Str::lower(...), [...$authors->pluck('email'), ...$letter->cc, ...$letter->bcc]);
+            $this->informOthers($submission, $authors->first(), $told, $values->fill($letter->subject), $values->fill($letter->body), $editor);
         }
     }
 
-    /** @param Collection<int, User> $authors who have got the letter itself */
-    private function informOthers(Submission $submission, Collection $authors, string $subject, string $message, User $editor): void
+    /**
+     * Each address once, also if several contributors share it.
+     *
+     * @param  list<string>  $told  addresses that have got the letter itself, in lower case
+     */
+    private function informOthers(Submission $submission, User $author, array $told, string $subject, string $message, User $editor): void
     {
         $submission->currentPublication()->with('contributors')->first()?->contributors
-            ->filter(fn (Contributor $contributor) => filled($contributor->email))
-            ->reject(fn (Contributor $contributor) => $authors->contains(fn (User $author) => Str::lower($author->email) === Str::lower($contributor->email)))
-            ->unique('email')
+            ->filter(fn (Contributor $contributor) => filled($contributor->email) && ! in_array(Str::lower($contributor->email), $told, true))
+            ->unique(fn (Contributor $contributor) => Str::lower($contributor->email))
             ->each(fn (Contributor $contributor) => Mail::to($contributor)->send(
-                new OtherAuthorsInformed($submission, $authors->first(), $message)->sentBy($editor)->under($subject),
+                new OtherAuthorsInformed($submission, $author, $message)->sentBy($editor)->under($subject),
             ));
     }
 }

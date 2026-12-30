@@ -47,6 +47,7 @@ final class Upgrade extends ApplicationCommand
 
     public function handle(Requirements $requirements, Baseline $baseline, LegacyStep $legacy, WaitingJobs $jobs, Census $census, ApplicationVersion $version, EmailTexts $emails, Dispatcher $events): int
     {
+        $legacy->deleteForgottenConfig();
         $state = $baseline->state();
 
         if ($problem = $this->findProblem($requirements, $state, $legacy)) {

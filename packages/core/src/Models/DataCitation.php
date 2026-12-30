@@ -27,7 +27,7 @@ final class DataCitation extends Model
             Field::string('identifier')->rules('required_with:identifierType'),
             Field::enum('identifier_type', DataIdentifierType::class)->rules('required_with:identifier'),
             Field::string('repository'),
-            Field::string('url')->rules('url:http,https'),
+            Field::string('url')->webAddress(),
             Field::integer('year')->rules('digits:4'),
             Field::list('authors', [
                 'givenName' => ['nullable', 'string'],

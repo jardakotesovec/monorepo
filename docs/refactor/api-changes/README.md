@@ -5,6 +5,9 @@ data, and what replaces the pages and grids that never had an API: [accounts](ac
 [content](content.md), [files](files.md), [install](install.md), [log](log.md), [mail](mail.md),
 [publications](publications.md), [review](review.md), [workflow](workflow.md).
 
+This is the table of a journal. It holds for a press and a server as well, with `presses` and `servers` in place of `journals`; what they
+have besides, and what they do not have, is in [omp](omp.md) and [ops](ops.md).
+
 New addresses start with `/api/v2/journals/{journal}/` if they are not written in full. For short:
 
 - `{s}` is `submissions/{submission}`
@@ -20,8 +23,11 @@ What is the same everywhere:
 - Values that are one of a few are words, not numbers.
 - A script signs in with a token, in the header `Authorization: Bearer …`.
 
-`php artisan ojs:api:document` writes the full description as OpenAPI. `tests/Feature/Api/OldAddressesTest.php` checks
-that each new address in these tables exists.
+- Lists of journals, presses or servers are in the order in which administrators have put them, and what changes that order takes `contextIds`.
+- `GET me` says in `site.stages` which stages the application has: a server has only the last one.
+
+`php artisan ojs:api:document openapi.json` writes the full description as OpenAPI, `omp:` and `ops:` for the others.
+`packages/core/tests/OldAddressesTest.php` checks that each new address in these tables exists.
 
 ## Submissions
 

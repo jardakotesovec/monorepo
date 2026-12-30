@@ -7,7 +7,7 @@ use Illuminate\Http\Response;
 use Pkp\Core\Jobs\ResetRights;
 use Pkp\Core\Models\Context;
 
-/** Copyright and licence of all articles of a context. */
+/** Copyright and licence of all works of a context. */
 final class RightsController
 {
     /** Replace them with what the context sets now. Takes a while in a large context, so it is done later. */

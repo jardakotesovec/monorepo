@@ -70,7 +70,7 @@ final readonly class Books
     private function in(Press|Series|Category $place): Builder
     {
         return match (true) {
-            $place instanceof Press => $this->works->online()->whereRelation('submission', 'context_id', $place->id),
+            $place instanceof Press => $this->works->online($place),
             $place instanceof Series => $this->works->online()->where('series_id', $place->id),
             $place instanceof Category => $this->works->inCategory($place),
         };

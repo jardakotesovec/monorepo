@@ -11,7 +11,7 @@ interface DoiItems
      * In the order in which people see them.
      *
      * @return array<string, string|null> name, as in the settings `enabled_doi_types` and `doi_{name}_suffix_pattern` and in the API => the
-     *                                    relation that leads there from a submission, such as `publications.galleys`. Null for what belongs to none
+     *                                    relation that leads there from a submission, such as `publications.galleys`. Null for what belongs to none, which needs a column `published`
      */
     public function types(): array;
 

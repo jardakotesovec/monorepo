@@ -1,11 +1,12 @@
 # What people will notice
 
 What differs from 3.6 on purpose, collected at the end of wave 10 (2026-12-30), the most important first. Faults of 3.6 that are only repaired are not here: they are in the decisions with the status "fix".
+Not in the lists below: scripts of a journal that expect the jQuery of the theme stop working.
 **?** marks what waits for a decision. Behind each line is where the decision stands: `install 160` is no. 160 of [docs/refactor/decisions/install.md](../refactor/decisions/install.md), `omp` and `ops` are in [decisions/](decisions/).
 
 ## All three
 
-1. Themes and plugins of 3.x do not run. They have to be ported, as [plugins.md](../refactor/plugins.md#porting-a-theme-of-version-3) says. Until then a context has the default theme, and the upgrade names what is missing.
+1. Themes and plugins of 3.x do not run. They have to be ported, as [themes.md](../refactor/themes.md#porting-a-theme-of-version-3) says. Until then a context has the default theme, and the upgrade names what is missing.
 2. **?** No plugin gallery and no upload in the browser: `php artisan plugin:install`, `plugin:list`, `plugin:remove`.
 3. **?** Databases older than PostgreSQL 13, MySQL 8.0 and MariaDB 10.6 are refused, before anything changes (install 320).
 4. The settings of the server are in `.env` in place of `config.inc.php`; `{app}:config:convert` makes one from the other. The API has a new version, v2, with other names (core 49 to 51).

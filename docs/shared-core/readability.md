@@ -2,6 +2,83 @@
 
 The aim is in section 6 of plan.md: not harder than at `1608e42c6e`. The owner judges by the guide [core or application?](../core-or-application.md) and by how a reader finds the way, not by a percentage of files (27 December 2026). So the numbers say where to look; the limit of 10 %, which the older sections name, does not hold any more. Counted are the files of PHP that somebody opens until the right place is found and understood, and all their lines.
 
+## At the end: fresh readers and five features (P40, 2026-12-30)
+
+**It is as easy to find one's way as at the start, with fewer lines to read, and new code lands where the guide says.** What is harder now is named
+below. Nobody who took part knew the project or this document.
+
+### How it was tried
+
+- **Readers.** Six agents, three for `1608e42c6e`, before the plan began, and three for `f5e6771851`, had the same six questions in another order, and only a copy of the repository: no history, no opinion, nothing that says what the question is about. They could read and search, and not run anything.
+- **Builders.** Ten agents, two for each of five features, had a copy of `f5e6771851` with a database of its own. The task was what an editor would write, in two or three sentences, and which applications need it. It did not name the guide, the core, or any class. They could run the tests, PHPStan and the linters, and were asked at the end which document decided, what they looked for in vain, and what is wrong in the documents.
+- The right places were written down before the first of them started. What was opened is counted from the record of each run, not from what they said.
+
+**What it cannot say.** They are agents of one language model and not people: they read much faster, do not tire of long documents, and search for words better than somebody who opens a menu. Three for each state show a large difference and not a small one. They saw the owner's rules for git. This document, the plan and the studies had been taken out, so that nobody could read the answer; links to the plan led nowhere, which most of them noted. The builders had no browser, so nobody looked at what they built; their work was compared with the expected places and read, and not merged.
+
+### Finding the way
+
+Six questions: a DOI for the PDF of a whole issue; one more setting that only journals have; which date an OAI record has, and what changes it; why a PDF is locked; one more reason against publishing, only for articles; why five clicks are counted once.
+
+| | Start, `1608e42c6e` | Now |
+|---|---|---|
+| Files opened, three readers | 64, 62, 58 (mean 61) | 56, 56, 62 (mean 58) |
+| Lines read | 7,542, 6,738, 5,911 (mean 6,730) | 5,211, 5,703, 5,803 (mean 5,572) |
+| Searches | 48, 40, 48 | 39, 31, 35 |
+| Minutes | 2.6, 2.6, 2.9 | 2.6, 2.5, 2.6 |
+| "How easily did I find my way", of 10 | 9, 9, 9 | 9, 9, 9 |
+| Wrong places | none, but not the same one for the reason against publishing | none |
+
+The numbers of before (53 files in place of 43 for the tasks that the integrator counted) are about somebody who knows the code and opens only what is needed. Somebody who does not know it opens as many files as before, since the smaller ones answer sooner.
+
+- **Better:** the reason against publishing is found by all in one method, `ArticlePublishingController::check()`. At the start one reader chose a listener and one could not decide, as OJS did both.
+- **Better:** what gets a DOI is one list, `KindsOfJournals`. At the start the type stood in about twenty classes. In both states it was the question they were least sure of (7 of 10).
+
+### Five features
+
+| Feature, for | Core and what it shares | OJS | OMP | OPS | As expected |
+|---|---|---|---|---|---|
+| **Pin** an announcement, so that it stays on top. All three | the column, the order in `AnnouncementList`, request, resource, form in `lib/ui-library`; the sign in `views` of the default theme and in Eidos; the feed stays by date | – | – | – | both |
+| **Out of print**, with the day. OMP | – | – | a field of `PressDefinition`, the form, `BookFiles`, `FormatDetails`; the sign in `views-omp` | – | both |
+| **Accepted:** the date in what harvesters get. OJS and OMP | the rule, `Submission::acceptedAt()` | a line in its list of Dublin Core | the same | – | both |
+| **Revisions:** remind authors who are late. OJS and OMP | the setting, the email, the task of the night, the form | – | – | a line: it does not have this email | both |
+| **Embargo:** a galley opens on a day. OJS | a question: which files are held back for now | the field, the rule in `ReaderAccess`, the reason, and each way to the text | – | – | both, with a question that was not expected |
+
+- **The guide decided, and it was found by itself.** All ten name `core-or-application.md` when asked what decided, nine of them first, and quote the sentence. All ten rate finding their way 8 of 10. PHPStan, linters and the tests that they chose pass for all; whole suites were not run, and three analysed only the application that they had written for.
+- **Two who did not know of each other wrote the same code.** `Submission::acceptedAt()` has the same name and the same line in both, and both let PubMed and DataCite call it, which had the rule each for itself. `SendRevisionReminders` has the same name and place, and all that belongs to the reminder is in the same places of the core. In the embargo both made a class with an empty answer in `packages/core/src/Access` and bound their own in `TopicServiceProvider`.
+- **The question of the embargo is right, and the expectation was wrong.** It said that OJS can do it alone. But authors get files through addresses of the core, as single files and as an archive, and there the withheld galley would have been open. "Access to files is always in the core, even if that costs a question" is what led both to it. `BorderTest` made them write the reason.
+- **Where the two differ, it is about the feature and not about the place:** out of print is a field of the version for one and of the book for the other; one tells ONIX too; one adds the date of acceptance to the pages, and lets works that are online already be harvested again.
+- **Smaller than it sounds:** pin 19 and 18 files besides tests and documents, out of print 15 each, accepted 11 and 5, revisions 18 and 15, embargo 31 and 28. The embargo is large because the text of an article leaves a journal in seven ways. They had to find each; [permissions.md](../refactor/permissions.md#every-way-to-the-text-of-an-article) lists them now.
+
+**Tried once more by the reviewer**, who built two of the five from the documents and knew a short report of the others, but not this page. Out of print became a field of the publication format, with a line in `views-omp` and in ONIX: 6 files, all in OMP and its views. The
+embargo became a field of `JournalDefinition` and a rule in `ReaderAccess`, at the same places as those of the two builders, but without a question of the core: authors were allowed to read what they wrote. So the question comes from what the
+feature says about authors, not from the way in which the core is cut. The set of open articles for harvesters was forgotten, which the list in `permissions.md` would have prevented.
+
+### Worse, or still confusing
+
+- **There is much to read before one starts**, and it was not clear which documents are current. Said by nearly all. The table "I want to … → here", which all used, was in a report about the prototype: it is [using-the-core.md](../using-the-core.md) now.
+- **Views of the themes are in two or five places** (`views`, `views-ojs`, `views-omp`, `views-ops`, Eidos), and the guide says that pages for readers belong to each application. For pages that all three show alike they are in the theme once; the table and the examples say so now.
+- **A new email has to be entered in many places:** `Mailables`, two lists of templates, texts, the comparison with 3.6, and a test that counts them. Each forgotten one is found by a test. [services.md](../refactor/services.md) names the first three now.
+- **Several words for one thing:** representation, galley and publication format; context and journal; the stage "review" and the files "peerReview". The words of the core have to be learned; [architecture.md](../refactor/architecture.md) says them.
+- **`publisher_institution` is a field of the core and `publisher_url` one of OJS**, though they stand side by side on one page. Galleys of issues change without an event, those of articles with one. An issue gets its `last_modified` from Eloquent, other models from code.
+- **`DoiList::itemsToDeposit()`** needs a column `published` that nothing asked for; [`DoiItems`](../../packages/core/src/Dois/DoiItems.php) says it now.
+- **40 decisions named a class or method that has moved or changed its name**, although that is what they are for: whoever wants another answer goes there. They are corrected.
+- **JATS says when an article was last accepted, PubMed and DataCite when it was first accepted.** No document says why. Both who built "accepted" found it and left it as it is.
+
+### Leaving again
+
+OMP left the core once more by the recipe, and then the review left the core in that copy. Both work, and the numbers are in [using-the-core.md](../using-the-core.md#leaving-the-core). New is one false alarm of PHPStan, also written there.
+
+### The numbers of section 6 of the plan
+
+| | |
+|---|---|
+| `apps/ojs/app` | 242 files, 14,662 lines, as after wave 9. With all of wave 11 merged 232 and 13,749, as the description of the API is in the core |
+| `packages/core/src` | 1,390 files, 80,914 lines. With all of wave 11 merged 1,408 and 83,091: that description, and the tests of access that all three share |
+| `ApplicationDefinition::current()` in the core | 74 times in 46 files; 59 when only a part of OMP and OPS was there |
+| Methods of the definition | 16, of which 9 have to be answered |
+| Words of single applications left in the core | 167, by `leftovers.php` |
+| Questions of the core | 62: these 16, and 46 methods of 20 others, with their reasons in `questions.php` |
+
 ## After wave 9 (2026-12-28)
 
 The wave was about texts and databases, and no task of before changed. `PoLoader`, which reads the messages, has 163 lines in place of 139, since it now compares the English texts of the directories. `app` has 242 files, with `PackageClasses`, which lets a release describe its API as completely as the repository; the core has 1,388. `leftovers.php` has 166 words as before, and there is no new question.
@@ -16,7 +93,7 @@ The wave was about plugins, themes and books. OJS changed in one place, the expo
 | Change what the same file says about the journal | 1 / 399 | 1 / 61 |
 | Change which guidelines a reviewer reads | 1 / 116 | 2 / 136 |
 
-- **Not harder.** The export is in `packages/review-export`, beside `packages/galleys` a second package that only two applications have. [prototype.md](../multi-app/prototype.md) names both. The part about the journal is written once more there, because that of `app/Jats` is of articles.
+- **Not harder.** The export is in `packages/review-export`, beside `packages/galleys` a second package that only two applications have. [using-the-core.md](../using-the-core.md) names both. The part about the journal is written once more there, because that of `app/Jats` is of articles.
 - Who writes a plugin has more help: a test needs one trait (`HasPublishedWork`), and the two examples stand beside the shared plugins.
 - `app` has 241 files, the core 1,386. `leftovers.php` has 166 words as before. One new question, `ReviewGuidelines`, which OJS does not answer.
 
@@ -58,7 +135,7 @@ What the applications are asked was taken apart where that reads easier (P45), a
 **How a reader finds the way.** From the words of a task to the place, with the pages that the README names:
 
 - **Better:** the reasons against publishing are read in one method from top to bottom, and the page of the default theme says itself what it shows. Before, both were put together from places that did not name each other. `KindsOfJournals` has a plain list where it had closures. Each question of the core has a sentence that says why it is asked, in `packages/core/tests/questions.php`.
-- **Worse:** a third place to look. Galleys are neither in `app` nor in `packages/core/src`; [prototype.md](../multi-app/prototype.md) says so now. Whoever gives a new thing a DOI and a URN writes it into two lists of `KindsOfJournals`, `of()` and `in()`. If one is forgotten, a test or an error says so.
+- **Worse:** a third place to look. Galleys are neither in `app` nor in `packages/core/src`; [using-the-core.md](../using-the-core.md) says so now. Whoever gives a new thing a DOI and a URN writes it into two lists of `KindsOfJournals`, `of()` and `in()`. If one is forgotten, a test or an error says so.
 - **Not tried:** fresh readers. P40 does it, with real features and the guide.
 
 - **The files are still 23 % more than at the start, with fewer lines.** Nothing that P45 found takes one of them away without writing its work three times: ten tasks take one file more, and it is always the class of the core that does the work beside the one of the application that says what is special. Of the plugins, a task that needs both classes would need one if each application had a plugin of its own, but then what Crossref answers, the rules of a URN and the names of a citation would be there two or three times.

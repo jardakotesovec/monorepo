@@ -21,7 +21,7 @@ The query needs App\Queries\Preprints::summary().
 
 <div class="obj_preprint_summary">
     @if ($cover)
-        <div class="cover"><a href="{{ $preprint->url() }}" class="file"><img src="{{ $cover['url'] }}" alt="{{ $cover['altText'] }}"></a></div>
+        <div class="cover"><a href="{{ $preprint->url() }}" class="file"><img src="{{ $cover['url'] }}" alt="{{ $cover['altText'] ?: Pkp\Core\Support\Html::text($preprint->fullTitle()) }}"></a></div>
     @endif
 
     <{{ $heading }} class="title">

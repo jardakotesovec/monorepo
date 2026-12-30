@@ -41,7 +41,7 @@ final class Chapter extends Model
             Field::html('abstract')->localized(),
             Field::string('pages')->rules('max:255'),
             Field::date('publication_date')->storedAs('datePublished')->description('If it is another one than that of the book.'),
-            Field::string('license_url')->rules('url:http,https', 'max:2047'),
+            Field::string('license_url')->rules('max:2047')->webAddress(),
             Field::boolean('has_page')->storedAs('isPageEnabled')->default(false)->description('Whether it has a page of its own for readers. One with a DOI always has, see isPage().'),
             Field::string('publisher_id')->storedAs('pub-id::publisher-id'),
         ];

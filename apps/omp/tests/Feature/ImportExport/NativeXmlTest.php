@@ -302,6 +302,24 @@ final class NativeXmlTest extends TestCase
         $this->assertSame($one + 2 * 2, $count(...$this->imported()));
     }
 
+    /** A press can sell the whole book as one file, and still list its chapters. */
+    public function test_a_file_that_all_chapters_name_belongs_to_the_last_of_them(): void
+    {
+        $file = '<submission_file id="7" file_id="7" stage="proof" genre="Book Manuscript"><name>moss.pdf</name><file id="7" filesize="4" extension="pdf"><embed encoding="base64">bW9zcw==</embed></file></submission_file>';
+        $format = '<publication_format physical_format="false" entry_key="DA"><name>PDF</name><seq>0</seq><submission_file_ref id="7"/></publication_format>';
+        $chapters = implode('', array_map(fn (int $number) => "<chapter id=\"$number\"><title>Chapter $number</title><submission_file_ref id=\"7\"/></chapter>", range(1, 9)));
+        $changes = 0;
+        SubmissionFile::saving(function (SubmissionFile $file) use (&$changes) {
+            $changes += (int) $file->isDirty('chapter_id');
+        });
+        $run = $this->import(str_replace('<publication ', "$file<publication ", $this->file("<title>On moss</title>$format<chapters>$chapters</chapters>")));
+
+        $this->assertSame('done', $run['status'], json_encode($run['messages']));
+        $chapters = $this->imported()[0]->currentPublication->chapters()->get();
+        $this->assertSame([[], ['moss.pdf']], [$this->filesOf($chapters->first()), $this->filesOf($chapters->last())]);
+        $this->assertSame(1, $changes);
+    }
+
     public function test_a_file_of_3_4(): void
     {
         $run = $this->import($this->fixture('3.4'));

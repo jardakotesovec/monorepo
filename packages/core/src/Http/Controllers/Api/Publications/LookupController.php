@@ -46,7 +46,7 @@ final class LookupController
         ]]);
     }
 
-    /** Terms that articles of the context have already, and those of a classification that it uses. */
+    /** Terms that works of the context have already, and those of a classification that it uses. */
     public function terms(SuggestTermsRequest $request, Context $context, TermSuggestions $suggestions): JsonResponse
     {
         return response()->json([

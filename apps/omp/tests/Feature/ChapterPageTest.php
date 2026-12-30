@@ -49,6 +49,8 @@ final class ChapterPageTest extends TestCase
         $this->get($this->address())->assertOk()
             ->assertSeeTextInOrder(['Liverworts: Without a Root', 'Ada Lovelace', 'Flat and green.', 'PDF', 'Moss', '7-19', 'Plants'])
             ->assertSee("href=\"http://localhost/moss/en/catalog/book/{$this->book->submission_id}\"", false)
+            // The cover is a link to the book, and has no text of its own.
+            ->assertSee('alt="Moss"', false)
             ->assertViewHas('files', fn (array $files) => count($files[0]['links']) === 1 && str_ends_with($files[0]['links'][0]['url'], "/$file"));
         Event::assertDispatched(ContentViewed::class, fn (ContentViewed $event) => $event->chapterId === $this->chapter->id);
 

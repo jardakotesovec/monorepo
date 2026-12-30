@@ -25,7 +25,9 @@
 		</TableHeader>
 		<TableBody
 			:empty-text="
-				t('editor.submission.reviewRound.authorResponse.noActiveAuthors')
+				requestStore.hasNoAuthors
+					? t('editor.submission.reviewRound.authorResponse.noActiveAuthors')
+					: ''
 			"
 		>
 			<TableRow v-for="author in requestStore.authorRows" :key="author.id">

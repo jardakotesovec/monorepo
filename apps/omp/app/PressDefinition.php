@@ -169,7 +169,7 @@ final class PressDefinition extends ApplicationDefinition
             ],
             Publication::class => [
                 // For the chapters of an edited volume that have none of their own when it is published. See UpdateBookRequest.
-                Field::string('chapter_license_url')->rules('url:http,https', 'max:2047')->readOnly(),
+                Field::string('chapter_license_url')->rules('max:2047')->webAddress()->readOnly(),
                 // Those of the press on the day of publishing, see NotePublisher.
                 Field::string('code_type')->rules(new OnixCode(CodeList::PublisherCodeTypes))->readOnly(),
                 Field::string('code_value')->readOnly(),

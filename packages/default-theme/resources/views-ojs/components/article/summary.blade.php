@@ -21,7 +21,7 @@ The query needs App\Queries\Articles::SUMMARY and the journal of the submission.
 
 <div class="obj_article_summary">
     @if ($cover)
-        <div class="cover"><a href="{{ $article->url() }}" class="file"><img src="{{ $cover['url'] }}" alt="{{ $cover['altText'] }}"></a></div>
+        <div class="cover"><a href="{{ $article->url() }}" class="file"><img src="{{ $cover['url'] }}" alt="{{ $cover['altText'] ?: Pkp\Core\Support\Html::text($article->fullTitle()) }}"></a></div>
     @endif
 
     <{{ $heading }} class="title">

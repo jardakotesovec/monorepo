@@ -22,7 +22,7 @@ final readonly class CitationController
 {
     public function __construct(private SaveReferences $save, private MarkPublicationChanged $mark) {}
 
-    /** All of them. Articles have some hundred at most, and a list in pages cannot be sorted. */
+    /** All of them. A work has some hundred at most, and a list in pages cannot be sorted. */
     public function index(Context $context, Submission $submission, Publication $publication): AnonymousResourceCollection
     {
         return CitationResource::collection($publication->citations()->get());

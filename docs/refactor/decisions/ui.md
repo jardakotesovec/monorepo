@@ -9,7 +9,7 @@ The pages for editors, managers and authors in `lib/ui-library/src`, by group of
 | 1 | Some panels ask before changes are lost, others close at once | All forms in panels ask, and only if something was changed. "Cancel" asks like the button that closes the panel | | fix | `BuiltForm`, `useFormChanged` |
 | 2 | Plugins change forms with a hook on the server | They change them in the browser, by the name of the form: `builtForm_{id}`, `settingsForm_{id}` | One way for all forms | choice | `builtFormStore`, `settingsFormStore` |
 | 3 | A page that is not for the user is refused by the server | The page says so. Data is still protected by the API alone | | choice | `meta.requires` in `router.js` |
-| 4 | What the server says about wrong input is partly English, with technical names of fields | In the language of the user, from the messages `validator.*` that were translated before. English is left for the few rules without such a message | | fix | `App\Translation\Translator` |
+| 4 | What the server says about wrong input is partly English, with technical names of fields | In the language of the user, from the messages `validator.*` that were translated before. English is left for the few rules without such a message | | fix | `Pkp\Core\Translation\Translator` |
 | 5 | English text in a form of an Arabic interface runs from the right, with the full stop in front | Text in a field runs as its language does | | fix | `FieldText`, `FieldTextarea` |
 | 6 | The list of users forgets search and page when it is left | They are in the address, as in the other lists | | fix | `userAccessManagerStore` |
 | 7 | Escape does not close the menu of the user (U08 A25) | It does |  | fix | `Dropdown` |
@@ -184,7 +184,7 @@ Reviewers on the workflow page
 
 Author's response to the reviews
 - The editors ask for it in a panel instead of a page of its own. The address `reviewResponse/requestAuthorResponse` is gone.
-- All authors who are assigned are listed, but only the row of who answered has actions.
+- All authors who are assigned and whose account is not disabled are listed, but only the row of who answered has actions. That one stays, whatever becomes of the account.
 - The author sees the response in all of its languages.
 
 The page of the reviewer

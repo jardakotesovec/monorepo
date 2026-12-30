@@ -85,6 +85,9 @@ final class LegacyStep
         try {
             // It holds passwords, so nobody else may read it.
             $this->files->replace($this->config(), LegacyConfig::contents($this->files->get("$old/config.inc.php"), $tools), 0600);
+            // For deleteForgottenConfig(). The lock ends with this process, whatever ends it.
+            $inUse = fopen($this->config(), 'r');
+            flock($inUse, LOCK_EX);
             $this->blocks->remove();
             Schema::create(self::MARKER, fn (Blueprint $table) => $table->dateTime('began_at')->useCurrent());
 
@@ -120,6 +123,7 @@ final class LegacyStep
             } while (DB::table('jobs')->exists());
         } finally {
             $this->files->delete($this->config());
+            isset($inUse) && fclose($inUse);
         }
 
         Schema::drop(self::MARKER);
@@ -138,6 +142,16 @@ final class LegacyStep
     public function stop(): void
     {
         $this->process?->stop();
+    }
+
+    /** After a crash the configuration with the passwords is still there. One that is in use has a lock. */
+    public function deleteForgottenConfig(): void
+    {
+        $file = $this->files->exists($this->config()) ? fopen($this->config(), 'r') : false;
+
+        if ($file && flock($file, LOCK_EX | LOCK_NB)) {
+            $this->files->delete($this->config());
+        }
     }
 
     /** @param list<string> $command */

@@ -27,7 +27,7 @@ final class ContributorOrcidController
         return new ContributorResource($contributor->load(ContributorResource::RELATIONS)->loadExists('authorResponses'));
     }
 
-    /** Adds the published article to the record, also if the person has deleted it there. What came of it is in the history of the submission. */
+    /** Adds the published work to the record, also if the person has deleted it there. What came of it is in the history of the submission. */
     public function deposit(Context $context, Submission $submission, Publication $publication, Contributor $contributor): Response
     {
         if (OrcidSettings::forDeposits($context) === null || ! $contributor->hasOrcidAccess()

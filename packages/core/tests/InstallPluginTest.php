@@ -164,15 +164,15 @@ final class InstallPluginTest extends TestCase
         $this->assertSame([], $this->namesIn('plugins'));
     }
 
-    #[TestWith(['plugins.generic', 'Moving an old plugin'])]
-    #[TestWith(['plugins.themes', 'Porting a theme of version 3'])]
-    public function test_a_plugin_of_version_3_leads_to_the_guide(string $type, string $section): void
+    #[TestWith(['plugins.generic', 'Moving an old plugin', 'docs/refactor/plugins.md'])]
+    #[TestWith(['plugins.themes', 'Porting a theme of version 3', 'docs/refactor/themes.md'])]
+    public function test_a_plugin_of_version_3_leads_to_the_guide(string $type, string $section, string $guide): void
     {
         $this->install([['old/version.xml', "<version><application>old</application><type>$type</type></version>"], ['old/OldPlugin.php', '<?php']])
-            ->expectsOutputToContain("\"$section\": docs/refactor/plugins.md")->assertFailed();
+            ->expectsOutputToContain("\"$section\": $guide")->assertFailed();
 
         $this->assertSame([], $this->namesIn('plugins'));
-        $this->assertStringContainsString("\n## $section\n", $this->files->get(dirname(__DIR__, 3).'/docs/refactor/plugins.md'));
+        $this->assertStringContainsString("\n## $section\n", $this->files->get(dirname(__DIR__, 3)."/$guide"));
     }
 
     public function test_a_plugin_that_cannot_work_here_is_refused_with_the_reason(): void

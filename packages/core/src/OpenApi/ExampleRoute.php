@@ -1,6 +1,6 @@
 <?php
 
-namespace App\OpenApi;
+namespace Pkp\Core\OpenApi;
 
 use Closure;
 use Illuminate\Contracts\Routing\UrlRoutable;
@@ -8,13 +8,14 @@ use Illuminate\Foundation\Http\FormRequest;
 use Illuminate\Http\Request;
 use Illuminate\Routing\Route;
 use Illuminate\Support\Facades\Gate;
+use Pkp\Core\Application\ApplicationDefinition;
 use Pkp\Core\Context\SettingsGroup;
 use Pkp\Core\Enums\Role;
 use Pkp\Core\Enums\WorkflowStage;
 use Pkp\Core\Extensions\Contracts\ImportExportTool;
 use Pkp\Core\Extensions\Contracts\Report;
 use Pkp\Core\ImportExport\Tools;
-use Pkp\Core\Models\Context as Journal;
+use Pkp\Core\Models\Context;
 use Pkp\Core\Models\Publication;
 use Pkp\Core\Models\ReviewRound;
 use Pkp\Core\Models\Site;
@@ -26,22 +27,21 @@ use Pkp\Core\Plugins\Manifest;
 use Pkp\Core\Plugins\PluginManager;
 use Pkp\Core\Reports\Reports;
 use Pkp\Core\Support\CurrentContext;
-use Pkp\Galleys\Galley;
 use ReflectionNamedType;
 
 /**
  * Lets the rules of a request be asked for although nobody sent one.
  *
  * Rules depend on what is named in the address, most of all on the languages of
- * the journal. The examples are new models that are not in the database, so the
- * document does not tell anything about the journals of the installation.
+ * the context. The examples are new models that are not in the database, so the
+ * document does not tell anything about the contexts of the installation.
  */
 final class ExampleRoute
 {
     /** The only language of the example. Document makes "any language" of it. "zxx" means that there is no language. */
     public const string LOCALE = 'zxx';
 
-    public function __construct(private readonly CurrentContext $journal, private readonly PluginManager $plugins) {}
+    public function __construct(private readonly CurrentContext $current, private readonly PluginManager $plugins, private readonly ApplicationDefinition $application) {}
 
     /**
      * What the class accepts at this address. If the rules depend on a word in the
@@ -97,25 +97,25 @@ final class ExampleRoute
      */
     private function run(Request $request, Route $route, array $words, Closure $callback): mixed
     {
-        $journal = $this->journal();
+        $context = $this->context();
         $site = $this->site();
-        $submission = (new Submission)->forceFill(['submission_id' => 0, 'locale' => self::LOCALE, 'stage_id' => WorkflowStage::Submission])->setRelation('context', $journal);
+        $submission = (new Submission)->forceFill(['submission_id' => 0, 'locale' => self::LOCALE, 'stage_id' => WorkflowStage::Submission])->setRelation('context', $context);
         $publication = (new Publication)->setRelation('submission', $submission);
         $submission->setRelation('publications', $publication->newCollection([$publication]));
         $example = clone $route;
         $example->bind(Request::create('/'));
 
         foreach ($route->parameterNames() as $name) {
-            $example->setParameter($name, ['locale' => self::LOCALE, 'context' => $journal, 'site' => $site][$name] ?? 'example');
+            $example->setParameter($name, ['locale' => self::LOCALE, 'context' => $context, 'site' => $site][$name] ?? 'example');
         }
         foreach ($route->signatureParameters(['subClass' => UrlRoutable::class]) as $parameter) {
             $class = $parameter->getType()->getName();
             $example->setParameter($parameter->getName(), match ($class) {
-                Journal::class => $journal,
+                Context::class => $context,
                 Submission::class => $submission,
                 Publication::class => $publication,
                 ReviewRound::class => (new ReviewRound)->forceFill(['stage_id' => WorkflowStage::Review]),
-                Galley::class => (new Galley)->setRelation('publication', $publication),
+                $this->application->representation() => (new $class)->setRelation('publication', $publication),
                 StageAssignment::class => (new StageAssignment)->setRelation('submission', $submission)
                     ->setRelation('userGroup', (new UserGroup)->forceFill(['role_id' => Role::Manager])),
                 default => new $class,
@@ -134,14 +134,14 @@ final class ExampleRoute
         app()->instance(Site::class, $site);
 
         try {
-            return $this->journal->run($journal, fn () => $this->plugins->withAll($callback));
+            return $this->current->run($context, fn () => $this->plugins->withAll($callback));
         } finally {
             app()->instance(Site::class, $present);
             Gate::swap($gate);
         }
     }
 
-    /** It lets the journals do everything. */
+    /** It lets the contexts do everything. */
     private function site(): Site
     {
         return (new Site)->forceFill([
@@ -154,10 +154,10 @@ final class ExampleRoute
         ]);
     }
 
-    private function journal(): Journal
+    private function context(): Context
     {
-        return (new Journal)->forceFill([
-            'journal_id' => 0,
+        return (new Context)->forceFill([
+            $this->application->context()->key => 0,
             'path' => 'example',
             'primary_locale' => self::LOCALE,
             'supported_form_locales' => [self::LOCALE],

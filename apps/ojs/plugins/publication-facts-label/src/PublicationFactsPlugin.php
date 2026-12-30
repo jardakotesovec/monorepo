@@ -25,7 +25,7 @@ final class PublicationFactsPlugin extends Plugin
 
         return [
             Field::string('academic_society')->rules('max:255')->label('plugins.generic.pfl.academicSociety.fieldLabel'),
-            Field::string('academic_society_url')->rules('url:http,https', 'max:2000')->label('plugins.generic.pfl.academicSociety.url'),
+            Field::string('academic_society_url')->rules('max:2000')->webAddress()->label('plugins.generic.pfl.academicSociety.url'),
             Field::date('start_date')->storedAs('dateStart')->label("$form.dateStart")->description("$form.dateStart.description"),
             Field::boolean('include_doaj')->default(false)->label("$form.indexes.automatic.doaj")->description("$form.indexes.description"),
             Field::boolean('include_medline')->default(false)->label("$form.indexes.automatic.medline"),

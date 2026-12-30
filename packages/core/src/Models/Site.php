@@ -50,7 +50,7 @@ final class Site extends Model
             Field::boolean('is_site_sushi_platform')->default(false),
             Field::string('sushi_platform_id')->storedAs('sushiPlatformID')->rules('regex:#^[a-zA-Z0-9._/]{1,17}$#D'),
             Field::boolean('is_sushi_api_public')->default(true),
-            Field::string('counter_r5_start_date')->storedAs('counterR5StartDate'),
+            Field::date('counter_r5_start_date')->storedAs('counterR5StartDate'),
 
             // Security
             Field::boolean('password_uncompromised_enabled')->default(false),
@@ -65,7 +65,7 @@ final class Site extends Model
             Field::string('orcid_api_type')->rules('in:publicProduction,publicSandbox,memberProduction,memberSandbox'),
             Field::string('orcid_client_id'),
             Field::string('orcid_client_secret')->encrypted()->hidden(),
-            Field::string('orcid_custom_redirect_base_url')->rules('url:http,https'),
+            Field::string('orcid_custom_redirect_base_url')->webAddress(),
 
             Field::string('unique_site_id')->hidden(),
         ];
@@ -105,7 +105,7 @@ final class Site extends Model
     /** The first day whose usage can be reported to libraries: OJS counts by the rules of COUNTER 5 since 3.4. */
     public function counterStart(): ?string
     {
-        return filled($this->counter_r5_start_date) ? $this->counter_r5_start_date : InstalledVersion::firstSince(3, 4)?->date_installed?->toDateString();
+        return ($this->counter_r5_start_date ?? InstalledVersion::firstSince(3, 4)?->date_installed)?->toDateString();
     }
 
     /** @return list<string> how exactly the contexts may record where readers come from */

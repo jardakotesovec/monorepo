@@ -3,30 +3,34 @@
 namespace Pkp\Core\Counter;
 
 use Carbon\CarbonImmutable;
+use Generator;
+use Iterator;
+use NoRewindIterator;
 
-/** A report as the standard wants it, for programs (JSON) and for people (a table). */
+/** A report as the standard wants it, for programs (JSON) or for people (a table). Its rows are read while it is written, so only once. */
 final readonly class Report
 {
     /** The identifiers that a table has a column for, by their names in JSON. */
     private const array IDS = ['DOI' => 'DOI', 'Proprietary' => 'Proprietary_ID', 'ISBN' => 'ISBN', 'Print_ISSN' => 'Print_ISSN', 'Online_ISSN' => 'Online_ISSN', 'URI' => 'URI'];
 
-    /** @var list<ReportRow> */
-    private array $rows;
+    /** @var Iterator<int, ReportRow> */
+    private Iterator $rows;
 
     public function __construct(private CounterReports $reports, private ReportRequest $request)
     {
-        $this->rows = $request->period === null || $request->metrics() === [] ? [] : $reports->rows($request)
-            ->filter(fn (ReportRow $row) => array_any($request->metrics(), fn (string $metric) => $row->total($metric) > 0))
-            ->values()->all();
+        $rows = $request->period === null || $request->metrics() === [] ? collect() : $reports->rows($request)
+            ->filter(fn (ReportRow $row) => array_any($request->metrics(), fn (string $metric) => $row->total($metric) > 0));
+        $this->rows = new NoRewindIterator($rows->getIterator());
 
-        if ($this->rows === []) {
+        // The first row is enough to know it, and the header comes before the rows.
+        if (! $this->rows->valid()) {
             $request->warn(3030, 'No Usage Available for Requested Dates', 'sushi.exception.3030', [
                 'beginDate' => $request->filters['Begin_Date'], 'endDate' => $request->filters['End_Date'],
             ], 'Error');
         }
     }
 
-    /** @return array{Report_Header: array<string, mixed>, Report_Items: list<array<string, mixed>>} */
+    /** @return array{Report_Header: array<string, mixed>, Report_Items: Generator<int, array<string, mixed>>} */
     public function toArray(): array
     {
         $request = $this->request;
@@ -46,15 +50,12 @@ final readonly class Report
                 'Report_Attributes' => $pairs($request->attributes),
                 'Exceptions' => array_map(fn (CounterException $warning) => $warning->toArray(), $request->warnings),
             ], fn (mixed $value) => $value !== []),
-            'Report_Items' => array_map(fn (ReportRow $row) => [
-                ...$this->describe($row),
-                'Performance' => $this->performance($row),
-            ], $this->rows),
+            'Report_Items' => $this->items(),
         ];
     }
 
-    /** @return list<list<string|int>> the rows of a table */
-    public function toTable(): array
+    /** @return Generator<int, list<string|int>> the rows of a table */
+    public function toTable(): Generator
     {
         $request = $this->request;
         $filters = array_diff_key($request->filters, array_flip(['Metric_Type', 'Begin_Date', 'End_Date']));
@@ -67,19 +68,8 @@ final readonly class Report
 
         $join = fn (array $values) => implode(';', array_map(fn (string $name, string $value) => "$name=$value", array_keys($values), $values));
         $months = $request->byMonth() && $request->period ? $this->months() : [];
-        $table = [];
 
-        foreach ($this->rows as $row) {
-            $columns = array_values($this->columns($this->describe($row)));
-
-            foreach ($request->metrics() as $metric) {
-                if ($row->total($metric) > 0) {
-                    $table[] = [...$columns, $metric, $row->total($metric), ...array_map(fn (string $month) => $row->inMonth($metric, $month), array_values($months))];
-                }
-            }
-        }
-
-        return [
+        yield from [
             ['Report_Name', $request->type->title],
             ['Report_ID', $request->type->id()],
             ['Release', '5'],
@@ -97,8 +87,29 @@ final readonly class Report
             ['Created_By', $request->platform->name],
             [''],
             [...array_keys($this->columns([])), 'Metric_Type', 'Reporting_Period_Total', ...array_keys($months)],
-            ...$table,
         ];
+
+        foreach ($this->rows as $row) {
+            $columns = array_values($this->columns($this->describe($row)));
+
+            foreach ($request->metrics() as $metric) {
+                if ($row->total($metric) > 0) {
+                    yield [...$columns, $metric, $row->total($metric), ...array_map(fn (string $month) => $row->inMonth($metric, $month), array_values($months))];
+                }
+            }
+        }
+    }
+
+    /**
+     * @return Generator<int, array<string, mixed>>
+     *
+     * @scramble-return list<array{Performance: list<array{Period: array{Begin_Date: string, End_Date: string}, Instance: list<array{Metric_Type: string, Count: int}>}>}>
+     */
+    private function items(): Generator
+    {
+        foreach ($this->rows as $row) {
+            yield [...$this->describe($row), 'Performance' => $this->performance($row)];
+        }
     }
 
     /** @return array<string, mixed> */

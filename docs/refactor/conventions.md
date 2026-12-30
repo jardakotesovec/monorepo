@@ -44,7 +44,12 @@ texts in `lang/en`, of the core or of the application. A resource or a request t
 its own list in `packages/plugins/native`.
 
 A column is for what is sorted or searched by: a new migration with a date after the last one, `casts()`, a rule in
-the request and a line in the resource.
+the request and a line in the resource. One of the core is also named in `packages/core/tests/names.php`.
+
+If readers see it, it is in the views of each theme, `packages/default-theme` and for OJS `packages/eidos`.
+
+An address that somebody types in and a page makes a link of is a `Field::string('…')->webAddress()`, a column gets the cast
+`WebAddress`. `ChecksHostileValues` writes a script into all texts and looks at every page of the application.
 
 ## Actions
 
@@ -112,20 +117,24 @@ the request and a line in the resource.
 
 ### Its description
 
-`php artisan ojs:api:document openapi.json` writes the API as an OpenAPI 3.1 document, with the fields of the plugins that are
-installed. It is made from the code by Scramble; `App\OpenApi` adds what Scramble cannot see. So write the code in a way it can
-be read:
+`php artisan ojs:api:document openapi.json` (`omp:` and `ops:` in the others) writes the API as an OpenAPI 3.1 document, with the
+fields of the plugins that are installed. It is made from the code by Scramble; `Pkp\Core\OpenApi` adds what Scramble cannot see. So
+write the code in a way it can be read:
 
 - Give an array shape or nothing as the `@return` of a method whose array goes into an answer. `array<string, mixed>` hides it.
 - Comments above a property of a resource and above a rule of a request become its description. Those above a method of a
   controller become the description of the address.
-- `rules()` only uses the address, the user and the current journal. `App\OpenApi\ExampleRoute` has an example of each, so the
+- `rules()` only uses the address, the user and the current journal. `Pkp\Core\OpenApi\ExampleRoute` has an example of each, so the
   rules can be asked for without a request. What is accepted only at times keeps its type: `[Rule::prohibitedIf(! $isTask), 'boolean']`
   and not `$isTask ? ['boolean'] : ['prohibited']`.
 - The comment on a controller becomes the description of its group.
+- Comments in the core say "context" and "work". The document makes a journal, a press or a server of the first one.
 - `/** @var list<int> */` above a property of a resource helps where the type cannot be seen, as after `pluck()`.
 
 ## Tests
+
+What runs in all three applications is tested in `packages/core/tests`, or beside the plugin or the theme. Shared code that a server does not have, or that
+needs a journal around it, is tested in `apps/ojs/tests`, where its base classes are, and what a press does differently in `apps/omp/tests`.
 
 - Feature tests through HTTP for every endpoint: it works, input is validated,
   who is refused, another journal's things are not found, number of queries.

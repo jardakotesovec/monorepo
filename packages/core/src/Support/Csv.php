@@ -65,6 +65,8 @@ final class Csv
     /** @param iterable<list<mixed>> $rows */
     private static function write(iterable $rows, string $separator): void
     {
+        // Thousands of rows take longer than a page, and nobody would see that the end is missing.
+        set_time_limit(0);
         $out = fopen('php://output', 'w');
 
         foreach ($rows as $row) {

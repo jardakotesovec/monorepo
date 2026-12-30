@@ -100,6 +100,27 @@ final class UsageTest extends TestCase
         $this->get("/moss/api/v1/stats/sushi/reports/ir?$dates")->assertStatus(308)->assertRedirect("$url/reports/ir?$dates");
     }
 
+    public function test_a_report_of_thousands_of_preprints_is_read_while_it_is_written(): void
+    {
+        $this->countVisits();
+        $ids = range(100001, 100600);
+        $copy = function (string $table, array $where, callable $changes) use ($ids) {
+            $row = (array) DB::table($table)->where($where)->first();
+            DB::table($table)->insert(array_map(fn (int $id) => [...$row, ...$changes($id)], $ids));
+        };
+        $copy('submissions', ['submission_id' => $this->submission->id], fn (int $id) => ['submission_id' => $id, 'current_publication_id' => null]);
+        $copy('publications', ['publication_id' => $this->publication()->id], fn (int $id) => ['publication_id' => $id, 'submission_id' => $id]);
+        DB::table('submissions')->whereIn('submission_id', $ids)->update(['current_publication_id' => DB::raw('submission_id')]);
+        $copy('metrics_counter_submission_monthly', ['submission_id' => $this->submission->id], fn (int $id) => ['metrics_counter_submission_monthly_id' => $id, 'submission_id' => $id]);
+        $this->travelTo('2026-04-10');
+        set_time_limit(600);
+
+        $report = $this->getJson('/api/v2/servers/moss/sushi/reports/ir?begin_date=2026-03&customer_id=0&end_date=2026-03')->assertOk()->assertStreamed();
+        $this->assertSame('0', ini_get('max_execution_time'), 'It would be cut off when it takes longer than a page.');
+
+        $this->assertSame([$this->submission->id, ...$ids], array_map(fn (string $id) => (int) preg_replace('/^.*\D/', '', $id), $report->json('Report_Items.*.Item_ID.0.Value')));
+    }
+
     public function test_c6_the_team_sees_the_statistics(): void
     {
         $this->countVisits();

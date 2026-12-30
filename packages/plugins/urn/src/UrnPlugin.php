@@ -42,7 +42,7 @@ abstract class UrnPlugin extends Plugin
             ])->label("$text.urnSuffix")->description("$text.urnSuffixDefault.description"),
             ...$patterns,
             Field::boolean('urn_check_no')->default(false)->label("$text.checkNo")->description("$text.checkNo.label"),
-            Field::string('urn_resolver')->rules('required', 'url:http,https', 'max:255')
+            Field::string('urn_resolver')->rules('required', 'max:255')->webAddress()
                 ->label("$text.urnResolver")->description("$text.urnResolver.description"),
         ];
     }

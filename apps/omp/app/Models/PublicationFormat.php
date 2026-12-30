@@ -7,6 +7,7 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Database\Eloquent\Relations\MorphMany;
+use Pkp\Core\Casts\WebAddress;
 use Pkp\Core\Enums\FileStage;
 use Pkp\Core\Fields\Field;
 use Pkp\Core\Files\StoredFiles;
@@ -52,6 +53,7 @@ final class PublicationFormat extends Model
             'physical_format' => 'boolean',
             'is_approved' => 'boolean',
             'is_available' => 'boolean',
+            'remote_url' => WebAddress::class,
         ];
     }
 

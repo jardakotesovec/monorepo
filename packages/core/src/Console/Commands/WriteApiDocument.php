@@ -1,14 +1,13 @@
 <?php
 
-namespace App\Console\Commands;
+namespace Pkp\Core\Console\Commands;
 
-use App\OpenApi\Document;
-use Illuminate\Console\Command;
 use Illuminate\Filesystem\Filesystem;
+use Pkp\Core\OpenApi\Document;
 
-final class WriteApiDocument extends Command
+final class WriteApiDocument extends ApplicationCommand
 {
-    protected $signature = 'ojs:api:document {file : Where to write it, e.g. openapi.json}';
+    protected $signature = 'app:api:document {file : Where to write it, e.g. openapi.json}';
 
     protected $description = 'Write the description of the API as an OpenAPI document';
 

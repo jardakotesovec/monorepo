@@ -7,6 +7,7 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 use Pkp\Core\Application\ApplicationDefinition;
+use Pkp\Core\Casts\WebAddress;
 use Pkp\Core\Fields\Field;
 use Pkp\Core\Files\OwnsOneFile;
 use Pkp\Core\Models\Concerns\HasSettings;
@@ -42,6 +43,7 @@ final class Galley extends Model implements OwnsOneFile
         return [
             'seq' => 'float',
             'is_approved' => 'boolean',
+            'remote_url' => WebAddress::class,
         ];
     }
 

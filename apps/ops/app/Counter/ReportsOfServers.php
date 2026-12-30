@@ -2,7 +2,7 @@
 
 namespace App\Counter;
 
-use Illuminate\Support\Collection;
+use Illuminate\Support\Enumerable;
 use Pkp\Core\Counter\CounterNumbers;
 use Pkp\Core\Counter\CounterReports;
 use Pkp\Core\Counter\ReportLevel;
@@ -35,7 +35,7 @@ final readonly class ReportsOfServers implements CounterReports
         ];
     }
 
-    public function rows(ReportRequest $request): Collection
+    public function rows(ReportRequest $request): Enumerable
     {
         return $request->type->level === ReportLevel::Platform
             ? $this->numbers->together($request)

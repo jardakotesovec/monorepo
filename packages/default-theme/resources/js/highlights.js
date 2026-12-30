@@ -9,6 +9,8 @@ for (const element of document.querySelectorAll('.swiper')) {
 		a11y: {
 			prevSlideMessage: button('prev').getAttribute('aria-label'),
 			nextSlideMessage: button('next').getAttribute('aria-label'),
+			// They stay items of their list. "group" would leave the list without any.
+			slideRole: null,
 		},
 		autoHeight: true,
 		navigation: {prevEl: button('prev'), nextEl: button('next')},

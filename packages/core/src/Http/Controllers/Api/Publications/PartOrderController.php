@@ -11,7 +11,7 @@ use Pkp\Core\Models\Context;
 use Pkp\Core\Models\Publication;
 use Pkp\Core\Models\Submission;
 
-/** The order of contributors, references, data citations, galleys and funders. */
+/** The order of contributors, references, data citations, funders and what readers get. */
 final readonly class PartOrderController
 {
     public function __construct(private SaveOrder $order, private MarkPublicationChanged $mark) {}

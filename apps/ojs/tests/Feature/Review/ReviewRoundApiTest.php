@@ -23,6 +23,8 @@ use Pkp\Core\Models\ReviewRoundAuthorResponse;
 use Pkp\Core\Models\User;
 use Pkp\Core\Models\UserNotification;
 use Pkp\Core\Review\ReviewRoundProgress;
+use Symfony\Component\Mime\Address;
+use Symfony\Component\Mime\Email;
 
 /** Where the rounds stand, revised versions and what the authors answer. */
 final class ReviewRoundApiTest extends ReviewTestCase
@@ -218,6 +220,84 @@ final class ReviewRoundApiTest extends ReviewTestCase
         $mail = $this->sentMail('author@example.org')->sole();
         $this->assertSame('cc@example.org', $mail->getCc()[0]->getAddress());
         $this->assertSame('hints.txt', $mail->getAttachments()[0]->getFilename());
+    }
+
+    public function test_an_author_with_a_disabled_account_is_not_asked(): void
+    {
+        $this->journal->update(['notify_all_authors' => true]);
+        $this->released();
+        $second = $this->person('Ben', 'Moreau', 'second@example.org');
+        $this->assign($second, $this->submission, Role::Author);
+        foreach (['Author@example.org', 'Second@example.org', 'without.account@example.org', 'Without.Account@example.org', 'cc@example.org', 'bcc@example.org'] as $email) {
+            Contributor::factory()->create(['publication_id' => $this->round->publication_id, 'email' => $email]);
+        }
+        $names = fn () => array_column($this->getJson("$this->url/reviewRounds")->assertOk()->json('data.0.authorResponse.authors'), 'name');
+        $url = "$this->url/reviewRounds/{$this->round->id}/authorResponse";
+        $letter = $this->getJson("$url/letter")->assertOk();
+        $this->assertSame(['Ana Silva', 'Ben Moreau'], $names());
+        $this->assertSame('Ana Silva, Ben Moreau', $letter->json('data.variables.en.recipientName'));
+
+        // While the editor writes. The names stand in the text already.
+        $this->author->update(['disabled' => 1]);
+        $this->postJson("$url/request", ['message' => [
+            'subject' => 'Please answer', 'body' => '<p>Hello Ana Silva, Ben Moreau</p>', 'cc' => ['CC@example.org'], 'bcc' => ['bcc@example.org'],
+        ]])->assertOk();
+
+        $request = $this->sentMail('second@example.org')->sole();
+        $this->assertCount(1, $request->getTo());
+        $this->assertStringContainsString('Hello Ana Silva, Ben Moreau', $request->getHtmlBody());
+        $copies = $this->sentMail()->reject(fn (Email $email) => $email === $request);
+        // Everybody else on the list of contributors, and nobody twice.
+        $contributor = Contributor::query()->orderBy('author_id')->firstOrFail();
+        $this->assertEqualsCanonicalizing(
+            [$contributor->email, 'Author@example.org', 'without.account@example.org'],
+            $copies->flatMap(fn (Email $email) => array_map(fn (Address $address) => $address->getAddress(), $email->getTo()))->all(),
+        );
+        foreach ($copies as $copy) {
+            $this->assertStringContainsString('was sent to Ben Moreau from', $copy->getHtmlBody());
+        }
+
+        $this->assertSame(['Ben Moreau'], $names());
+        $this->author->update(['disabled' => 0]);
+        $this->assertSame(['Ana Silva', 'Ben Moreau'], $names());
+    }
+
+    public function test_nobody_is_asked_if_the_accounts_of_all_authors_are_disabled(): void
+    {
+        $this->journal->update(['notify_all_authors' => true]);
+        $this->released();
+        $url = "$this->url/reviewRounds/{$this->round->id}/authorResponse";
+        $message = ['subject' => 'Please answer', 'body' => '<p>What do you say?</p>', 'cc' => ['cc@example.org'], 'bcc' => ['bcc@example.org']];
+        $this->getJson("$this->url/reviewRounds")->assertJsonPath('data.0.can.requestAuthorResponse', true);
+
+        $this->author->update(['disabled' => 1]);
+        $this->getJson("$this->url/reviewRounds")->assertOk()
+            ->assertJsonPath('data.0.authorResponse.authors', [])->assertJsonPath('data.0.can.requestAuthorResponse', false);
+        $this->getJson("$url/letter")->assertOk()->assertJsonPath('data.variables.en.recipientName', '');
+        $this->postJson("$url/request", ['message' => $message])->assertConflict()->assertJsonPath('code', 'no_authors')
+            ->assertJsonPath('detail', 'No authors are assigned to this submission. A response cannot be requested.');
+        $this->assertCount(0, $this->sentMail());
+        $this->assertFalse($this->round->refresh()->is_author_response_requested);
+        $this->assertSame(0, $this->submission->eventLog()->count());
+
+        $this->author->update(['disabled' => 0]);
+        $this->actAs($this->author);
+        $this->getJson("$this->url/reviewRounds")->assertJsonPath('data.0.can.submitAuthorResponse', false);
+        $this->actAs($this->editor);
+        $this->getJson("$this->url/reviewRounds")->assertJsonPath('data.0.authorResponse.authors.0.name', 'Ana Silva')->assertJsonPath('data.0.can.requestAuthorResponse', true);
+        $this->postJson("$url/request", ['message' => $message])->assertOk();
+    }
+
+    public function test_the_response_stays_when_the_account_of_its_author_is_disabled(): void
+    {
+        $this->round->authorResponse()->create(['user_id' => $this->author->id, 'text' => ['en' => '<p>Thanks</p>']]);
+        $this->author->update(['disabled' => 1]);
+
+        $this->getJson("$this->url/reviewRounds")->assertOk()
+            ->assertJsonPath('data.0.authorResponse.authors', [])->assertJsonPath('data.0.authorResponse.submittedBy', 'Ana Silva');
+        $this->getJson("$this->url/reviewRounds/{$this->round->id}/authorResponse")->assertOk()
+            ->assertJsonPath('data.submittedById', $this->author->id)->assertJsonPath('data.submittedBy', 'Ana Silva')
+            ->assertJsonPath('data.can.confirm', true)->assertJsonPath('data.can.delete', true);
     }
 
     public function test_a_journal_can_ask_before_all_reviews_are_there(): void

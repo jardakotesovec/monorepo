@@ -20,7 +20,7 @@
                 </div>
 
                 <div class="entry_details">
-                    <div class="item cover"><a href="{{ $publication->url() }}"><x-book-cover :$cover /></a></div>
+                    <div class="item cover"><a href="{{ $publication->url() }}"><x-book-cover :$cover :title="$publication->fullTitle()" /></a></div>
                     <x-book.files :$files />
                     <div class="item monograph">
                         <div class="sub_item">

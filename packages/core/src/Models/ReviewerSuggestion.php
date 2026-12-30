@@ -6,6 +6,7 @@ use Illuminate\Database\Eloquent\Attributes\Scope;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Pkp\Core\Casts\WebAddress;
 use Pkp\Core\Fields\Field;
 use Pkp\Core\Models\Concerns\HasPersonName;
 use Pkp\Core\Models\Concerns\HasSettings;
@@ -21,7 +22,7 @@ final class ReviewerSuggestion extends Model
 
     protected function casts(): array
     {
-        return ['approved_at' => 'datetime'];
+        return ['approved_at' => 'datetime', 'orcid_id' => WebAddress::class];
     }
 
     public static function fields(): array

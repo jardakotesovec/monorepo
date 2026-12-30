@@ -42,4 +42,11 @@ final class CsvTest extends TestCase
         Csv::stream('test', [[-5, 1.5, null, true]])->sendContent();
         $this->assertSame("\xEF\xBB\xBF-5,1.5,,1\n", ob_get_clean());
     }
+
+    public function test_a_long_table_is_written_to_its_end(): void
+    {
+        set_time_limit(600);
+        Csv::text([['Salt']]);
+        $this->assertSame('0', ini_get('max_execution_time'));
+    }
 }

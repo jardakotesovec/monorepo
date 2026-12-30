@@ -119,6 +119,11 @@ final class CatalogApiTest extends TestCase
         $this->assertSame([0, 0], [Feature::query()->count(), NewRelease::query()->count()]);
     }
 
+    public function test_more_books_need_no_more_queries(): void
+    {
+        $this->assertSameQueries($this->url('catalog'), fn () => array_map(fn (string $title) => $this->book($title, '2025-01-01', $this->series, $this->category), ['Agate', 'Basalt', 'Chalk']));
+    }
+
     /** @param array<string, mixed> $changes */
     private function change(Submission $book, array $changes): TestResponse
     {

@@ -29,7 +29,7 @@
 | 16 | An email without an installed text cannot be sent | The text comes from the translation files | A plugin or an upgrade can add an email before its text is installed | choice | `EmailTexts::of()`, `MailType` |
 | 25 | A changed email with one text can only be restored by "Reset all" (U56 A6) | "Reset" at the email, for this one only | | fix | `useManageEmailsConfig.js` |
 | 26 | Two filters of one block narrow the list, so it is empty (U56 A3) | They widen it. Filters of different blocks narrow it | As elsewhere | fix | `filterEmails.js` |
-| 27 | The installed signature links to the address at which the journal was created (U56 A13) | It has `{$contextUrl}` and `{$contextName}`. A migration changes signatures that nobody has edited | | fix | `JournalDefaults`, migration `let_emails_follow_the_journal` |
+| 27 | The installed signature links to the address at which the journal was created (U56 A13) | It has `{$contextUrl}` and `{$contextName}`. A migration changes signatures that nobody has edited | | fix | `ContextDefaults`, migration `let_emails_follow_the_journal` |
 
 The limit for user groups hides templates in the list. It does not stop an editor from writing the same text.
 
@@ -37,7 +37,7 @@ The limit for user groups hides templates in the list. It does not stop an edito
 
 | # | Before | Now | Why | Status | Where |
 |---|---|---|---|---|---|
-| 17 | Bulk emails have no link to unsubscribe (05 #64) | They have one. "Messages from the journal" is a new type of notification that everybody can turn off, separate from the consent to news | Large mail providers ask for it. The consent at registration speaks of "publications and announcements" only | choice | `NotificationType::MessageFromJournal`, `NotificationOptOut::fromNews()` |
+| 17 | Bulk emails have no link to unsubscribe (05 #64) | They have one. "Messages from the journal" is a new type of notification that everybody can turn off, separate from the consent to news | Large mail providers ask for it. The consent at registration speaks of "publications and announcements" only | choice | `NotificationType::MessageFromContext`, `NotificationOptOut::fromNews()` |
 | 18 | The interface adds up the members of the groups | The server counts every person once, without disabled accounts, ended roles and those who have unsubscribed | The number has to be true | fix | `BulkEmailRecipientsRequest::recipients()` |
 | 19 | Nobody in the groups: "sent" | Refused with 422 | | fix | `BulkEmailController` |
 | 20 | The copy goes only to a sender who has a role in the journal | To the sender in any case | A site admin expects one, too | fix | `BulkEmailController` |

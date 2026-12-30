@@ -4,6 +4,8 @@ namespace App\Counter;
 
 use App\Enums\PublicationAccess;
 use Illuminate\Support\Collection;
+use Illuminate\Support\Enumerable;
+use Illuminate\Support\LazyCollection;
 use Pkp\Core\Counter\CounterNumbers;
 use Pkp\Core\Counter\CounterReports;
 use Pkp\Core\Counter\ReportLevel;
@@ -48,7 +50,7 @@ final readonly class ReportsOfJournals implements CounterReports
         ];
     }
 
-    public function rows(ReportRequest $request): Collection
+    public function rows(ReportRequest $request): Enumerable
     {
         return match ($request->type->level) {
             ReportLevel::Platform => $this->numbers->together($request),
@@ -94,20 +96,22 @@ final readonly class ReportsOfJournals implements CounterReports
             return $this->numbers->together($request, new ReportRow(sectionType: 'Article'));
         }
 
-        return $this->ofArticles($request, ['issue'])
-            ->groupBy(fn (ReportRow $article) => ($request->shows('YOP') ? $article->year : '').' '.($request->shows('Access_Type') ? $article->accessType : ''))
-            ->sortKeys()
-            ->map(fn (Collection $articles) => $articles->reduce(
-                fn (ReportRow $sum, ReportRow $article) => $sum->add($article->numbers),
-                new ReportRow(year: $articles[0]->year, accessType: $articles[0]->accessType, sectionType: 'Article'),
-            ))->values();
+        $sums = [];
+
+        foreach ($this->ofArticles($request, ['issue']) as $article) {
+            $key = ($request->shows('YOP') ? $article->year : '').' '.($request->shows('Access_Type') ? $article->accessType : '');
+            $sums[$key] ??= new ReportRow(year: $article->year, accessType: $article->accessType, sectionType: 'Article');
+            $sums[$key]->add($article->numbers);
+        }
+
+        return collect($sums)->sortKeys()->values();
     }
 
     /**
      * @param  list<string>  $with
-     * @return Collection<int, ReportRow>
+     * @return LazyCollection<int, ReportRow>
      */
-    private function ofArticles(ReportRequest $request, array $with, ?int $submissionId = null): Collection
+    private function ofArticles(ReportRequest $request, array $with, ?int $submissionId = null): LazyCollection
     {
         return $this->numbers->byWork($request, fn (Publication $article) => self::accessTo($article, $request->platform->context), $with, $submissionId);
     }

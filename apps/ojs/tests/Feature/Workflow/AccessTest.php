@@ -2,23 +2,26 @@
 
 namespace Tests\Feature\Workflow;
 
-use Illuminate\Routing\Route;
-use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Route as Routes;
 use Illuminate\Support\Str;
 use Pkp\Core\Actions\Tasks\CreateTask;
 use Pkp\Core\Enums\DecisionType;
+use Pkp\Core\Enums\Role;
 use Pkp\Core\Enums\WorkflowStage;
 use Pkp\Core\Models\Citation;
+use Pkp\Core\Models\Context as Journal;
 use Pkp\Core\Models\DataCitation;
 use Pkp\Core\Models\Funder;
 use Pkp\Core\Models\Note;
+use Pkp\Core\Models\Publication;
 use Pkp\Core\Models\ReviewAssignment;
 use Pkp\Core\Models\ReviewerSuggestion;
 use Pkp\Core\Models\ReviewRoundAuthorResponse;
+use Pkp\Core\Models\Submission;
 use Pkp\Core\Models\SubmissionFileRevision;
 use Pkp\Core\Models\User;
 use Pkp\Core\Tasks\TaskInput;
+use Pkp\Core\Testing\ChecksSubmissionAccess;
 use Pkp\Galleys\Galley;
 
 /**
@@ -27,14 +30,13 @@ use Pkp\Galleys\Galley;
  */
 final class AccessTest extends WorkflowTestCase
 {
+    use ChecksSubmissionAccess;
+
     private User $adviser;
 
     private User $assistant;
 
     private ReviewAssignment $review;
-
-    /** @var array<string, list<int|string>> what can be in the place of a parameter */
-    private array $ids;
 
     protected function setUp(): void
     {
@@ -146,6 +148,19 @@ final class AccessTest extends WorkflowTestCase
         $this->assertCanOnly([], $this->person('Olaf', 'Another', 'default.groups.name.author'), 'GET', 'POST', 'PUT', 'PATCH', 'DELETE');
     }
 
+    public function test_what_it_has_is_nowhere_else(): void
+    {
+        $other = Journal::factory()->create(['path' => 'alps', 'enabled' => true]);
+        $this->giveRole($this->manager, Role::Manager, $other, ['permit_settings' => true]);
+        $submission = Submission::factory()->create(['context_id' => $this->journal->id]);
+        $version = Publication::factory()->create(['submission_id' => $this->submission->id]);
+
+        $this->assertNothingIsAt(['context' => $other->path], $this->manager);
+        $this->assertNothingIsAt(['submission' => $submission->id], $this->manager);
+        $this->assertNothingIsAt(['submission' => $submission->id, 'publication' => $submission->current_publication_id], $this->manager);
+        $this->assertNothingIsAt(['publication' => $version->id], $this->manager);
+    }
+
     public function test_what_is_allowed_somewhere_is_not_allowed_everywhere(): void
     {
         $roundId = $this->ids['reviewRound'][0];
@@ -241,22 +256,6 @@ final class AccessTest extends WorkflowTestCase
         }
     }
 
-    /**
-     * Everything else gets at least as far as the check of what was sent.
-     *
-     * @param  list<string>  $routes
-     */
-    private function assertCannot(array $routes, User $user, string ...$methods): void
-    {
-        $this->assertEqualsCanonicalizing($routes, array_values(array_diff(array_map($this->nameOf(...), $this->routesWith($methods)), $this->as($user)->try($methods))), "What {$user->name()} cannot do");
-    }
-
-    /** @param list<string> $routes */
-    private function assertCanOnly(array $routes, User $user, string ...$methods): void
-    {
-        $this->assertEqualsCanonicalizing($routes, $this->as($user)->try($methods), "What {$user->name()} can do");
-    }
-
     /** One of everything that a submission can have. */
     private function fill(): void
     {
@@ -302,62 +301,5 @@ final class AccessTest extends WorkflowTestCase
             'type' => ['accept', 'requestRevisions', 'recommendAccept'],
             'action' => ['remind', 'thank', 'message'],
         ];
-    }
-
-    /**
-     * Makes every request, with one id after the other until one of them works.
-     *
-     * @param  list<string>  $methods
-     * @param  bool  $all  goes on, to see all answers
-     * @return list<string> names of the routes that worked
-     */
-    private function try(array $methods, bool $all = false): array
-    {
-        $open = [];
-
-        foreach ($this->routesWith($methods) as $route) {
-            foreach ($this->addressesOf($route) as $address) {
-                DB::beginTransaction();
-                $status = $this->json($route->methods()[0], $address)->getStatusCode();
-                DB::rollBack();
-                $this->assertLessThan(500, $status, "{$route->methods()[0]} $address");
-                in_array($status, [401, 403, 404], true) || $open[$this->nameOf($route)] = true;
-
-                if (isset($open[$this->nameOf($route)]) && ! $all) {
-                    break;
-                }
-            }
-        }
-
-        return array_keys($open);
-    }
-
-    private function nameOf(Route $route): string
-    {
-        return Str::after($route->getName(), 'api.contexts.submissions.');
-    }
-
-    /**
-     * @param  list<string>  $methods
-     * @return list<Route>
-     */
-    private function routesWith(array $methods): array
-    {
-        return collect(Routes::getRoutes()->getRoutes())
-            ->filter(fn (Route $route) => str_starts_with($route->uri(), 'api/v2/journals/{context}/submissions/{submission}') && in_array($route->methods()[0], $methods, true))
-            ->values()->all();
-    }
-
-    /** @return list<string> */
-    private function addressesOf(Route $route): array
-    {
-        $addresses = ['/'.strtr($route->uri(), ['{context}' => 'moss', '{submission}' => $this->submission->id])];
-
-        foreach (array_diff($route->parameterNames(), ['context', 'submission']) as $name) {
-            $ids = $this->ids[$name] ?? [1];
-            $addresses = collect($addresses)->crossJoin($ids)->map(fn (array $pair) => str_replace('{'.$name.'}', (string) $pair[1], $pair[0]))->all();
-        }
-
-        return $addresses;
     }
 }

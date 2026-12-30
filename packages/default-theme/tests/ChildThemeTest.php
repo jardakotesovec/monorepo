@@ -3,6 +3,7 @@
 namespace DefaultTheme\Tests;
 
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\View;
 use Pkp\Core\Http\Resources\PluginSettingsResource;
 use Pkp\Core\Models\Context;
 use Pkp\Core\Models\NavigationMenu;
@@ -13,7 +14,7 @@ use Pkp\Core\Testing\RefreshDatabase;
 use Pkp\Core\Testing\TestCase;
 use Pkp\Core\Website\Themes;
 
-/** The theme that docs/refactor/plugins.md shows to those who port one of version 3. */
+/** The theme that docs/refactor/themes.md shows to those who port one of version 3. */
 final class ChildThemeTest extends TestCase
 {
     use RefreshDatabase;
@@ -47,6 +48,14 @@ final class ChildThemeTest extends TestCase
             ->assertDontSee('pkp_brand_footer')
             ->assertSee('/build/plugins/harbour/site.css?v=1.0.0', false);
         $this->get('/build/plugins/harbour/site.css')->assertOk();
+    }
+
+    /** With `@include('default::…')`, whether all applications have the view or each its own. */
+    public function test_it_can_add_to_a_view_of_the_default_theme(): void
+    {
+        foreach (['components.footer.index', 'components.context-home'] as $view) {
+            $this->assertTrue(View::exists("default::$view"), $view);
+        }
     }
 
     public function test_it_offers_what_the_default_theme_offers(): void

@@ -1,6 +1,6 @@
 # Decisions: submissions and publications
 
-What changes a submission or a version is in `App\Actions\Submissions` and `App\Actions\Publications`, what is missing says `SubmissionCheck` and `PublishingCheck`, who may do it `SubmissionPolicy` and `PublicationPolicy`. Numbers in brackets are the items of study 03 §16.
+What changes a submission or a version is in `Pkp\Core\Actions\Submissions` and `Pkp\Core\Actions\Publications`, what is missing says `SubmissionCheck` and `PublishingCheck`, who may do it `SubmissionPolicy` and `PublicationPolicy`. Numbers in brackets are the items of study 03 §16.
 
 ## Starting and submitting
 

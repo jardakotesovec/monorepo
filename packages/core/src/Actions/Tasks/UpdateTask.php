@@ -75,7 +75,7 @@ final readonly class UpdateTask
             $this->changeResponsible($task, $responsibleId, $actor);
 
             // A template that nobody took part in begins to address somebody.
-            $people = User::query()->whereIn('user_id', $task->participants()->select('user_id'))->get()->keyBy('user_id');
+            $people = User::query()->whereIn('user_id', $task->participants()->select('user_id'))->orderBy('user_id')->get()->keyBy('user_id');
             $note->update(['contents' => TaskText::fill($text ?? $note->contents, $task, $note->user, $people)]);
 
             $this->messages->attach($task, $note, $files, $actor);

@@ -5,6 +5,7 @@ namespace Pkp\Core\Counter;
 use Illuminate\Database\Query\Builder;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\LazyCollection;
 use Pkp\Core\Enums\PublicationStatus;
 use Pkp\Core\Models\Publication;
 use Pkp\Core\Models\Submission;
@@ -16,6 +17,8 @@ final class CounterNumbers
 
     /** The standard writes this for things without a year. */
     private const string YEAR_UNKNOWN = '0001';
+
+    private const int WORKS_AT_A_TIME = 500;
 
     /**
      * Everything in one row.
@@ -36,48 +39,71 @@ final class CounterNumbers
      *
      * @param  callable(Publication): string  $accessType  "OA_Gold" or "Controlled"
      * @param  list<string>  $with  relations of the version
+     * @return LazyCollection<int, ReportRow>
+     */
+    public function byWork(ReportRequest $request, callable $accessType, array $with = [], ?int $submissionId = null): LazyCollection
+    {
+        return $this->inPortions($request, fn (Collection $ids) => $this->ofWorks($ids, $request, $accessType, $with), $submissionId);
+    }
+
+    /**
+     * Some works at a time: thousands of them, each with its months, would not fit into memory.
+     *
+     * @param  callable(Collection<int, int>): Collection<int, ReportRow>  $rows  of the submissions with these ids
+     * @return LazyCollection<int, ReportRow>
+     */
+    public function inPortions(ReportRequest $request, callable $rows, ?int $submissionId = null): LazyCollection
+    {
+        return LazyCollection::make(function () use ($request, $rows, $submissionId) {
+            $ids = $this->ofPeriod($request)
+                ->when($submissionId !== null, fn (Builder $query) => $query->where('submission_id', $submissionId))
+                ->distinct()->orderBy('submission_id')->pluck('submission_id');
+
+            foreach ($ids->chunk(self::WORKS_AT_A_TIME) as $some) {
+                yield from $rows($some);
+            }
+        })->values();
+    }
+
+    /**
+     * @param  Collection<int, int>  $ids  of submissions
+     * @param  callable(Publication): string  $accessType  "OA_Gold" or "Controlled"
+     * @param  list<string>  $with  relations of the version
      * @param  array<string, string>|null  $metrics  others than those of the report
      * @return Collection<int, ReportRow>
      */
-    public function byWork(ReportRequest $request, callable $accessType, array $with = [], ?int $submissionId = null, ?array $metrics = null, ?string $sectionType = null): Collection
+    public function ofWorks(Collection $ids, ReportRequest $request, callable $accessType, array $with = [], ?array $metrics = null, ?string $sectionType = null): Collection
     {
         $metrics ??= $request->type->metrics;
-
-        return $this->query($request, $metrics)
-            ->when($submissionId !== null, fn (Builder $query) => $query->where('submission_id', $submissionId))
+        $works = $this->query($request, $metrics)->whereIn('submission_id', $ids)
             ->addSelect('submission_id')->groupBy('submission_id')->orderBy('submission_id')
-            ->get()->groupBy('submission_id')->chunk(500)
-            ->flatMap(function (Collection $works) use ($request, $accessType, $with, $metrics, $sectionType) {
-                $versions = $this->versions($works->keys(), $with);
-                $dates = $this->firstDates($works->keys());
-                $rows = [];
+            ->get()->groupBy('submission_id');
+        $versions = $this->versions($ids, $with);
+        $dates = $this->firstDates($ids);
+        $rows = [];
 
-                foreach ($works as $id => $months) {
-                    // One that is no longer published has no title that could be told.
-                    if (($publication = $versions->get($id)) === null) {
-                        continue;
-                    }
+        foreach ($works as $id => $months) {
+            // One that is no longer published has no title that could be told.
+            if (($publication = $versions->get($id)) === null) {
+                continue;
+            }
 
-                    $date = isset($dates[$id]) ? substr($dates[$id], 0, 10) : null;
-                    $row = new ReportRow($publication, $date, $date ? substr($date, 0, 4) : self::YEAR_UNKNOWN, $accessType($publication), $sectionType);
+            $date = isset($dates[$id]) ? substr($dates[$id], 0, 10) : null;
+            $row = new ReportRow($publication, $date, $date ? substr($date, 0, 4) : self::YEAR_UNKNOWN, $accessType($publication), $sectionType);
 
-                    if ($request->allowsYear($row->year) && $request->allows('Access_Type', $row->accessType)) {
-                        $months->each(fn (object $numbers) => $row->add(self::numbersOf($numbers, $metrics)));
-                        $rows[] = $row;
-                    }
-                }
+            if ($request->allowsYear($row->year) && $request->allows('Access_Type', $row->accessType)) {
+                $months->each(fn (object $numbers) => $row->add(self::numbersOf($numbers, $metrics)));
+                $rows[] = $row;
+            }
+        }
 
-                return $rows;
-            })->values();
+        return collect($rows);
     }
 
     /** @param array<string, string> $metrics */
     private function query(ReportRequest $request, array $metrics): Builder
     {
-        $query = DB::table($request->customer ? 'metrics_counter_submission_institution_monthly' : 'metrics_counter_submission_monthly')
-            ->where('context_id', $request->platform->context->id)
-            ->when($request->customer, fn (Builder $query) => $query->where('institution_id', $request->customer->id))
-            ->whereBetween('month', [(int) $request->period->from->format('Ym'), (int) $request->period->to->format('Ym')])
+        $query = $this->ofPeriod($request)
             ->when($request->byMonth(), fn (Builder $query) => $query->addSelect('month')->groupBy('month')->orderBy('month'));
 
         foreach ($metrics as $name => $sql) {
@@ -85,6 +111,14 @@ final class CounterNumbers
         }
 
         return $query;
+    }
+
+    private function ofPeriod(ReportRequest $request): Builder
+    {
+        return DB::table($request->customer ? 'metrics_counter_submission_institution_monthly' : 'metrics_counter_submission_monthly')
+            ->where('context_id', $request->platform->context->id)
+            ->when($request->customer, fn (Builder $query) => $query->where('institution_id', $request->customer->id))
+            ->whereBetween('month', [(int) $request->period->from->format('Ym'), (int) $request->period->to->format('Ym')]);
     }
 
     /**

@@ -63,7 +63,7 @@ final class ReviewRoundResource extends Resource
                 'assignReviewer' => $canAssign,
                 'createReviewer' => $canAssign && Gate::allows('createReviewer', [ReviewAssignment::class, $this->submission]),
                 'manageAuthorResponse' => Gate::allows('manageAuthorResponse', $this->resource),
-                'requestAuthorResponse' => Gate::allows('manageAuthorResponse', $this->resource) && AuthorResponseRules::canRequest($this->resource),
+                'requestAuthorResponse' => Gate::allows('manageAuthorResponse', $this->resource) && AuthorResponseRules::canRequest($this->resource) && $this->authors->isNotEmpty(),
                 'submitAuthorResponse' => Gate::allows('respond', $this->resource) && AuthorResponseRules::canRespond($this->resource, $this->status),
             ],
         ];

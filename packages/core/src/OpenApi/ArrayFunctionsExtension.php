@@ -1,6 +1,6 @@
 <?php
 
-namespace App\OpenApi;
+namespace Pkp\Core\OpenApi;
 
 use Dedoc\Scramble\Infer\Extensions\Event\FunctionCallEvent;
 use Dedoc\Scramble\Infer\Extensions\FunctionReturnTypeExtension;

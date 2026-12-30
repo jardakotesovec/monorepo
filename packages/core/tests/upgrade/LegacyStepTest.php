@@ -71,6 +71,23 @@ final class LegacyStepTest extends TestCase
         $this->assertSame(config('pkp.version').'.0', InstalledVersion::current()->number());
     }
 
+    /** A kill leaves no time to delete it. The next start does, also one that goes no further. */
+    public function test_the_passwords_do_not_stay_after_a_crash(): void
+    {
+        $forgotten = storage_path('app/upgrade-config.inc.php');
+        $this->files->put($forgotten, 'password = "grain"');
+        $running = fopen($forgotten, 'r');
+        flock($running, LOCK_EX);
+        $upgrade = fn () => $this->artisan(config('pkp.app').':upgrade', ['--force' => true])->assertFailed()->run();
+
+        $upgrade();
+        $this->assertFileExists($forgotten, 'The step is still running and reads it.');
+
+        fclose($running);
+        $upgrade();
+        $this->assertFileDoesNotExist($forgotten);
+    }
+
     public function test_it_cannot_go_on_after_it_was_stopped(): void
     {
         $this->pretend('echo "2026-12-27 10:00:00 [version: 3.5.99.0]\n"; fwrite(STDERR, "Deprecated: something\n"); echo "ERROR: Upgrade failed: DB: no such column\n"; exit(2);');

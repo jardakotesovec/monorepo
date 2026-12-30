@@ -7,6 +7,7 @@ use Pkp\Core\Models\Context;
 use Pkp\Core\Models\Submission;
 use Pkp\Core\Testing\RefreshDatabase;
 use Pkp\Core\Testing\TestCase;
+use RuntimeException;
 
 /** What the core expects of the database of every application. */
 final class DatabaseTest extends TestCase
@@ -35,5 +36,52 @@ final class DatabaseTest extends TestCase
         $submission = Submission::factory()->create(['context_id' => Context::factory()->create()->id])->fresh();
 
         $this->assertSame('2026-03-04 05:06:07', $submission->currentPublication->created_at->toDateTimeString());
+    }
+
+    /** One within another, as most actions of an import are. PostgreSQL has locks for 6,400 of them, for all databases together. */
+    public function test_transactions_that_have_ended_hold_no_locks(): void
+    {
+        if (DB::getDriverName() !== 'pgsql') {
+            $this->markTestSkipped('MySQL replaces a savepoint by the next one with the same name.');
+        }
+
+        $this->createSite();
+        $locks = fn () => DB::scalar("select count(*) from pg_locks where pid = pg_backend_pid() and locktype = 'transactionid'");
+        $write = fn () => DB::transaction(fn () => DB::transaction(fn () => Context::factory()->create()));
+        $fail = fn () => rescue(fn () => DB::transaction(function () use ($write) {
+            $write();
+
+            throw new RuntimeException;
+        }), report: false);
+        DB::transaction(function () use ($locks, $write, $fail) {
+            $write();
+            $before = $locks();
+            array_map($write, range(1, 5));
+            array_map($fail, range(1, 5));
+            $write();
+
+            $this->assertSame($before, $locks());
+        });
+    }
+
+    public function test_an_inner_transaction_that_fails_takes_back_only_what_it_did(): void
+    {
+        $this->createSite();
+        DB::transaction(function () {
+            DB::transaction(fn () => Context::factory()->create(['path' => 'before']));
+
+            try {
+                DB::transaction(function () {
+                    DB::transaction(fn () => Context::factory()->create(['path' => 'within']));
+
+                    throw new RuntimeException;
+                });
+            } catch (RuntimeException) {
+            }
+
+            DB::transaction(fn () => Context::factory()->create(['path' => 'after']));
+        });
+
+        $this->assertEqualsCanonicalizing(['before', 'after'], Context::query()->pluck('path')->all());
     }
 }

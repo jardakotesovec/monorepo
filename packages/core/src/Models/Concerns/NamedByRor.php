@@ -3,6 +3,7 @@
 namespace Pkp\Core\Models\Concerns;
 
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Pkp\Core\Casts\WebAddress;
 use Pkp\Core\Models\RorOrganization;
 
 /**
@@ -15,6 +16,7 @@ trait NamedByRor
     public function initializeNamedByRor(): void
     {
         $this->with[] = 'organization';
+        $this->mergeCasts(['ror' => WebAddress::class]);
     }
 
     /** @return BelongsTo<RorOrganization, $this> */

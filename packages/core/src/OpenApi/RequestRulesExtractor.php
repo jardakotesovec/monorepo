@@ -1,6 +1,6 @@
 <?php
 
-namespace App\OpenApi;
+namespace Pkp\Core\OpenApi;
 
 use Dedoc\Scramble\Diagnostics\DiagnosticsCollector;
 use Dedoc\Scramble\Support\Generator\TypeTransformer;
@@ -15,6 +15,7 @@ use Dedoc\Scramble\Support\Type\Reference\MethodCallReferenceType;
 use Illuminate\Support\Str;
 use PhpParser\PrettyPrinter;
 use Pkp\Core\Http\Requests\OrderRequest;
+use Pkp\Core\Http\Requests\UpdatePluginSettingsRequest;
 use ReflectionClass;
 use Symfony\Component\HttpKernel\Exception\HttpExceptionInterface;
 
@@ -54,8 +55,9 @@ final class RequestRulesExtractor extends FormRequestParametersExtractor
                 ),
                 in: in_array($method, ['GET', 'DELETE'], true) ? 'query' : 'body',
             ),
-            // One request can have other rules for creating than for changing. An order is named after its list, so it has no name of its own.
-            schemaName: is_a($requestClassName, OrderRequest::class, true) ? null : class_basename($requestClassName).($method === 'POST' ? '' : Str::studly(strtolower($method))),
+            // One request can have other rules for creating than for changing. An order is named after its list, and the settings of
+            // plugins are others for the site, so these stand at their address and have no name.
+            schemaName: is_a($requestClassName, OrderRequest::class, true) || $requestClassName === UpdatePluginSettingsRequest::class ? null : class_basename($requestClassName).($method === 'POST' ? '' : Str::studly(strtolower($method))),
             description: SchemaClassDocReflector::createFromDocString(new ReflectionClass($requestClassName)->getDocComment() ?: '')->getDescription(),
             sourceClass: $requestClassName,
         );

@@ -18,7 +18,7 @@ use Pkp\Core\Plugins\PluginSettings;
 
 /**
  * The installed plugins: which of them the context, or the site, uses and how they are set up.
- * The options of the theme in use are set up here too. For the list of themes see ThemeController.
+ * The options of the theme in use are set up here too. The list of themes has an address of its own.
  */
 final readonly class PluginController
 {

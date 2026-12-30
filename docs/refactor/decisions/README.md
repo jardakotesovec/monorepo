@@ -17,7 +17,7 @@ One file per area. Every entry has:
 | Status | **fix** (a clear defect) or **choice** (another answer is possible). **Please review** marks those that matter most |
 
 Changing a decision should be a small edit: the entry names the class that holds
-the rule.
+the rule. A new one gets the next free number of its file.
 
 ## Please review
 

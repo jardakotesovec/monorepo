@@ -1,6 +1,6 @@
 # Decisions: files
 
-The rules for one file are in `App\Access\SubmissionFileRules`, what happens to it in `App\Actions\Files`.
+The rules for one file are in `Pkp\Core\Access\SubmissionFileRules`, what happens to it in `Pkp\Core\Actions\Files`.
 
 ## What happens to files
 

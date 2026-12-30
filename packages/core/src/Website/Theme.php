@@ -22,16 +22,6 @@ use Pkp\Core\Plugins\Plugin;
 abstract class Theme extends Plugin
 {
     /**
-     * Where its views are. The first directory that has a view is used.
-     *
-     * @return list<string>
-     */
-    public function views(): array
-    {
-        return [$this->manifest->path('resources/views')];
-    }
-
-    /**
      * What can be chosen for the look of the website. A theme has the options
      * of its parent too. One of the same name takes the place of that.
      *

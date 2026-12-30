@@ -81,6 +81,16 @@ abstract class Plugin extends ServiceProvider
         return $this->manifest->name;
     }
 
+    /**
+     * Where its views are. The first directory that has a view is used.
+     *
+     * @return list<string>
+     */
+    public function views(): array
+    {
+        return [$this->manifest->path('resources/views')];
+    }
+
     protected function setting(string $name, Context|int|null $context = null): mixed
     {
         return $this->plugins()
@@ -225,8 +235,8 @@ abstract class Plugin extends ServiceProvider
     {
         $path = $this->manifest->path(...);
 
-        if (is_dir($path('resources/views'))) {
-            $this->loadViewsFrom($path('resources/views'), $this->name());
+        if ($views = array_filter($this->views(), is_dir(...))) {
+            $this->loadViewsFrom($views, $this->name());
         }
 
         foreach ($this->manifest->messages() as $directory) {

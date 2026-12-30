@@ -93,6 +93,16 @@ final class DefaultThemeTest extends PageTestCase
         $this->assertContains($issue, $shown($this->userWithRole(Role::Manager, $this->journal)));
     }
 
+    /** The links around them need a name. */
+    public function test_covers_without_a_text_are_named_after_what_they_lead_to(): void
+    {
+        $issue = $this->issue(['cover_image' => ['en' => 'issue.png']]);
+        $this->article(['issue_id' => $issue->id, 'title' => ['en' => '<i>Salt</i> & water'], 'cover_image' => ['en' => ['uploadName' => 'salt.png', 'altText' => '']]]);
+
+        $this->visit("/physics/issue/view/$issue->id")->assertOk()->assertSee('alt="Salt &amp; water"', false);
+        $this->visit('/physics/issue/archive')->assertOk()->assertSee('alt="Vol. 3 No. 2 (2025): The Small Ones"', false);
+    }
+
     public function test_categories_are_in_the_order_of_the_alphabet(): void
     {
         $article = $this->article();

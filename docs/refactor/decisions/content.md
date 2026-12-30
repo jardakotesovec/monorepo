@@ -44,7 +44,7 @@ public site.
 | # | Before | Now | Why | Status | Where |
 |---|---|---|---|---|---|
 | 21 | An announcement is gone at the beginning of the day on which it expires (05 item 71) | At the end of it | "Until this date" includes the date | choice, please review | `Announcement::active()` |
-| 23 | Every new announcement makes a notification in the application, which is shown nowhere (U05 A17) | An email if the editor asks for it, as before. Nothing else | | choice | `TellReaders` |
+| 23 | Every new announcement makes a notification in the application, which is shown nowhere (U05 A17) | An email if the editor asks for it, as before. Nothing else | | choice | `SendAnnouncement` |
 | 24 | The form for editing offers to send an email, but none is sent (U12 A9). The same at site level (U12 A18) | It is sent. The site has no such option | | fix | `SaveAnnouncementRequest` |
 | 25 | Deleting a type deletes all its announcements (U12 A1) | They stay, without a type | | fix | `AnnouncementTypeController` |
 | 27 | An image that is refused removes the one that was there (05 item 55) | The old one is deleted when the new one is saved | | fix | `PublicFiles::replace()` |

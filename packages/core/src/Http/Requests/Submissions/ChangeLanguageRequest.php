@@ -14,7 +14,7 @@ use Pkp\Core\Publications\MetadataFields;
 use Pkp\Core\Publications\ProblemList;
 use Pkp\Core\Publications\TextRules;
 
-/** The new language, with what the article has to have in it: `{"locale": "fr_CA", "title": "…", "abstract": "…"}` */
+/** The new language, with what the work has to have in it: `{"locale": "fr_CA", "title": "…", "abstract": "…"}` */
 final class ChangeLanguageRequest extends ApiRequest
 {
     public function rules(): array

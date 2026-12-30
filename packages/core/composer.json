@@ -15,6 +15,7 @@
         "ext-pdo": "*",
         "ext-simplexml": "*",
         "ext-zip": "*",
+        "dedoc/scramble": "^0.13",
         "geoip2/geoip2": "^3.0",
         "gettext/gettext": "^5.7",
         "laravel/framework": "^13.17",

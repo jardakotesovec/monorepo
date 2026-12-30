@@ -1,12 +1,13 @@
 <?php
 
-namespace App\OpenApi;
+namespace Pkp\Core\OpenApi;
 
 use Dedoc\Scramble\Generator;
 use Dedoc\Scramble\Scramble;
 use Illuminate\Routing\Route;
 use Illuminate\Support\Facades\Route as Router;
 use Illuminate\Support\Str;
+use Pkp\Core\Application\ApplicationDefinition;
 use Pkp\Core\Context\SettingsGroup;
 use ReflectionClass;
 
@@ -15,7 +16,7 @@ use ReflectionClass;
  *
  * Scramble writes it from the routes, requests and resources. The classes next
  * to this one tell it what it cannot see: fields, enums and rules that depend
- * on the journal. Nothing is written by hand, so the document fits the code
+ * on the context. Nothing is written by hand, so the document fits the code
  * and the plugins of this installation. It takes some seconds and up to 1 GB of
  * memory, so it is written by a command and not in a request.
  */
@@ -45,7 +46,7 @@ final class Document
     /** @var array<array-key, array{name: string, description: string}> */
     private array $tags = [];
 
-    public function __construct(private readonly Generator $generator) {}
+    public function __construct(private readonly Generator $generator, private readonly ApplicationDefinition $application) {}
 
     /** @return array<string, mixed> */
     public function make(): array
@@ -74,13 +75,37 @@ final class Document
         ), 1, 0);
         $document['paths'] = $this->paths($document['paths']);
         $document['tags'] = $this->tags;
+        $document['info']['title'] = $this->application->name();
 
-        return $document;
+        return $this->inOurWords($document);
+    }
+
+    /** What people read. Names that programs use, such as `contextIds`, are the same in every application and stay. */
+    private function inOurWords(array $node): array
+    {
+        foreach ($node as $key => $value) {
+            $node[$key] = match (true) {
+                is_array($value) => $this->inOurWords($value),
+                is_string($value) && in_array($key, ['description', 'summary'], true) => $this->ourWords($value),
+                default => $value,
+            };
+        }
+
+        return $node;
+    }
+
+    /** The code of the core says "context". Whoever uses the API knows a journal, a press or a server. */
+    private function ourWords(string $text): string
+    {
+        $many = $this->application->context()->api;
+        $words = ['context' => $one = Str::singular($many), 'contexts' => $many, 'Context' => Str::ucfirst($one), 'Contexts' => Str::ucfirst($many)];
+
+        return preg_replace_callback('/(?<!`)\b[Cc]ontexts?\b(?!`)/', fn (array $match) => $words[$match[0]], $text);
     }
 
     /**
      * Scramble calls the parameters as the controller does. Here they get the names of the address, where it is the
-     * word "site" for what the site has as well as the journals.
+     * word "site" for what the site has as well as the contexts.
      *
      * @param  array<string, array<string, array<string, mixed>>>  $paths
      * @return array<string, array<string, array<string, mixed>>>
@@ -102,7 +127,7 @@ final class Document
                 $operation['parameters'] = [
                     ...array_map(fn (string $name, int $position) => [
                         'name' => self::PARAMETERS[$name] ?? $name, 'in' => 'path', 'required' => true,
-                        ...$name === 'context' ? ['description' => 'The path of the journal, as in its address.'] : [],
+                        ...$name === 'context' ? ['description' => 'The path of the context, as in its address.'] : [],
                         'schema' => match (true) {
                             $name === 'group' => ['type' => 'string', 'enum' => array_keys(SettingsGroup::all())],
                             // Parts of a publication are ordered at its address, and this one says that it can be left out.
@@ -148,7 +173,7 @@ final class Document
      */
     private function tag(string $controller): array
     {
-        $subject = $this->words(Str::beforeLast(class_basename($controller), 'Controller'));
+        $subject = $this->ourWords($this->words(Str::beforeLast(class_basename($controller), 'Controller')));
         $comment = new ReflectionClass($controller)->getDocComment() ?: '';
 
         return $this->tags[$controller] ??= [

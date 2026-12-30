@@ -86,14 +86,16 @@ final class PagesTest extends TestCase
     public function test_the_pages_of_the_site_answer(): void
     {
         // With one only, its home page is that of the site.
-        Context::factory()->create(['path' => 'fern']);
+        Context::factory()->create(['path' => 'fern', 'name' => ['en' => 'Fern & Co'], 'context_thumbnail' => ['en' => ['uploadName' => 'fern.png', 'altText' => '']]]);
 
         foreach (['/', '/index/en/login', '/index/en/user/register', '/index/en/about/aboutThisPublishingSystem', '/index/en/orcid/about'] as $page) {
             $this->app->forgetScopedInstances();
             $this->get($page)->assertOk()->assertSee('pkp_structure_page');
         }
 
-        $this->get('/')->assertSee('Many of them.')->assertSee('Moss &amp; &lt;Fern&gt;', false);
+        $this->get('/')->assertSee('Many of them.')->assertSee('Moss &amp; &lt;Fern&gt;', false)
+            // The picture is a link, which needs a name.
+            ->assertSee('alt="Fern &amp; Co"', false);
     }
 
     public function test_an_address_without_a_page_has_the_look_of_the_context(): void

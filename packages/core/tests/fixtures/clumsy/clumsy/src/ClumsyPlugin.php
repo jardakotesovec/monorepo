@@ -18,6 +18,6 @@ final class ClumsyPlugin extends Plugin
         $this->fill('home.before', 'clumsy::broken', fn () => throw new RuntimeException('in the data of a slot'));
         $this->fill('site.footer', 'clumsy::broken', fn () => ['place' => 'slot']);
         $this->extend(SidebarBlock::class, BlockWithoutData::class, BlockWithoutView::class, BlockWithBrokenView::class, BlockNobodyCanMake::class);
-        $this->extend(ImportExportTool::class, ToolNobodyCanMake::class);
+        $this->extend(ImportExportTool::class, ToolNobodyCanMake::class, ToolWithoutTitle::class, ToolWithoutOperations::class);
     }
 }

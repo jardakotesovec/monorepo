@@ -124,7 +124,7 @@ trait WritesVersion
                 Rule::exists(Section::class, Section::keyName())->where(ApplicationDefinition::current()->section()->contextKey, $publication->submission->context_id),
             ],
             'publicationDate' => ['nullable', 'date_format:Y-m-d'],
-            // UpdatePublication checks that no other article has it.
+            // No other work of the context may have it.
             'urlPath' => ['nullable', new UrlPath],
             'updateType' => ['filled', $this->enumRule(UpdateType::class)],
             'reviewRoundIds' => ['array', 'list'],

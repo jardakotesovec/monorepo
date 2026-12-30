@@ -9,7 +9,7 @@ return [
     'info' => [
         'version' => '2',
         'description' => <<<'MD'
-        The API of Open Journal Systems. The editorial interface uses the same one.
+        The editorial interface uses the same API.
 
         **Who is asking.** Send a token of your profile as `Authorization: Bearer …`. Some addresses answer without one.
 
@@ -26,7 +26,6 @@ return [
         state (409). `errors` has the reasons by property (422).
         MD,
     ],
-    'servers' => null,
     'security_strategy' => [MiddlewareAuthSecurityStrategy::class, ['middleware' => ['auth:*']]],
     'extensions' => [],
     'enum_cases_description_strategy' => false,

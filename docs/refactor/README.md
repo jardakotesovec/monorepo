@@ -1,11 +1,11 @@
-# OJS as a Laravel application
+# The applications
 
-This branch rewrites Open Journal Systems as a plain Laravel application. What
-the software does and its database stay the same. How it is built is new.
+OJS, OMP and OPS are plain Laravel applications on one shared core. What the software does and its database are those of 3.6. How it is
+built is new. OJS was first, so many examples are of journals. In which order to read is in [docs/README.md](../README.md).
 
-The directories `app`, `routes`, `tests` and the like in these documents are those of an application, here of
-`apps/ojs`, and `php artisan` and `tests/run.sh` run there. What begins with `packages`, `lib`, `docs` or `npm` is in the
-root of the repository, which only has what serves OJS, OMP and OPS.
+The directories `app`, `routes`, `tests` and the like in these documents are those of an application, `apps/ojs`, `apps/omp` or
+`apps/ops`, and `php artisan` and `tests/run.sh` run there. What begins with `packages`, `lib`, `docs` or `npm` is in the
+root of the repository, which only has what serves all three.
 
 | Read | For |
 |---|---|
@@ -15,7 +15,8 @@ root of the repository, which only has what serves OJS, OMP and OPS.
 | [services.md](services.md) | what the areas build on: mail, notifications, files, accounts |
 | [models.md](models.md) | all models and enums at a glance |
 | [permissions.md](permissions.md) | who may do what, and how to add to it |
-| [public-site.md](public-site.md) | the pages for readers: themes, blocks, scripts |
+| [public-site.md](public-site.md) | the pages for readers: addresses, controllers, blocks, scripts |
+| [themes.md](themes.md) | how to make a theme, what it has to have, and how to port an old one |
 | [plugins.md](plugins.md) | how to extend the application, and how to move an old plugin |
 | [operation.md](operation.md) | how to install, upgrade and run it |
 | [performance.md](performance.md) | how fast it is with many rows, and rules for queries |
@@ -24,4 +25,4 @@ root of the repository, which only has what serves OJS, OMP and OPS.
 | [parity/](parity/) | how each feature compares with its spec: what differs, and what was not checked |
 | [progress.md](progress.md) | what is not done, and what was not tried with the real thing |
 
-The study of the old application is not part of this copy, and the decisions are a selection.
+The old code is deleted; `git show c89f9fa9d3:classes/…` shows it, that of OJS. In the root until `018928a0e3`: `git log --follow` goes on behind it.

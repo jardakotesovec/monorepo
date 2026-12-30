@@ -22,6 +22,7 @@ use Pkp\Core\Access\AccessResolver;
 use Pkp\Core\Access\ContextAccess;
 use Pkp\Core\Access\SubmissionAccess;
 use Pkp\Core\Access\SubmissionFileRules;
+use Pkp\Core\Casts\WebAddress;
 use Pkp\Core\Enums\Role;
 use Pkp\Core\Fields\Field;
 use Pkp\Core\Fields\Stores\ReviewingInterests;
@@ -49,6 +50,7 @@ final class User extends Model implements AuthenticatableContract, AuthorizableC
     {
         return [
             'password' => 'hashed',
+            'url' => WebAddress::class,
             'locales' => 'array',
             'date_last_email' => 'datetime',
             'date_registered' => 'datetime',

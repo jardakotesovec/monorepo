@@ -98,7 +98,7 @@ final readonly class ContextSitemap
     /** @return Builder<Publication> */
     private function worksOf(Context $context): Builder
     {
-        return $this->works->online()->whereRelation('submission', 'context_id', $context->id);
+        return $this->works->online($context);
     }
 
     private function hasContent(Context $context): bool

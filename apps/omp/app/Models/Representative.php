@@ -4,6 +4,7 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Pkp\Core\Casts\WebAddress;
 use Pkp\Core\Models\Model;
 use Pkp\Core\Models\Submission;
 
@@ -14,7 +15,7 @@ final class Representative extends Model
 
     protected function casts(): array
     {
-        return ['is_supplier' => 'boolean'];
+        return ['is_supplier' => 'boolean', 'url' => WebAddress::class];
     }
 
     /** @return HasMany<self, Submission> `$submission->representatives` */

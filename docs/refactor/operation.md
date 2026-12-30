@@ -1,8 +1,21 @@
 # Running the application
 
-This is written for OJS. For OMP and OPS read `omp:` and `ops:` in place of `ojs:` in the commands, and `presses` and
-`servers` in place of `journals`, and in the configuration of nginx `contexts` for OPS. All paths are those in the directory of
-the application: that of a release, or in the source code `apps/ojs`, `apps/omp` and `apps/ops`.
+For who installs, upgrades and looks after OJS, OMP or OPS. The three are run in the same way. The examples name OJS; the others
+have these words in their place:
+
+| | OJS | OMP | OPS |
+|---|---|---|---|
+| The commands | `php artisan ojs:install` | `omp:install` | `ops:install` |
+| The directory in the source code | `apps/ojs` | `apps/omp` | `apps/ops` |
+| In the [configuration of nginx](#web-server) | `journals` | `presses` | `contexts` |
+| Who publishes | a journal | a press | a server |
+
+Each is an installation of its own, with its own directory, `.env`, database and files. All paths here begin in the directory of the
+application, which is the one with `artisan`: that of a release, or in the source code the one from the table.
+
+- [Install](#install), [web server](#web-server), [background work](#background-work)
+- [Upgrade from 3.3, 3.4 or 3.5](#upgrade-from-33-34-or-35), [later versions](#later-versions)
+- [Watching it](#watching-it), [settings](#settings), [making a release](#making-a-release)
 
 ## Install
 
@@ -10,8 +23,9 @@ A release has everything built. With the source code, do first what the [README]
 
     php artisan ojs:install
 
-The command asks for the address, the database and the administrator, checks them, writes `.env` and creates the
-tables. `php artisan ojs:install --help` lists the options that answer without asking.
+The database has to be there already, empty, with a user who can make tables in it. The command asks for the address, the
+database and the administrator, checks them, writes `.env` and creates the tables. `php artisan ojs:install --help` lists the
+options that answer without asking.
 
 PostgreSQL has to be 13 or later, MySQL 8.0, MariaDB 10.6. An older one is refused.
 
@@ -27,6 +41,7 @@ Then:
 3. Choose who does the [background work](#background-work).
 4. Emails go through `sendmail`. For a mail server set `MAIL_MAILER=smtp` and `MAIL_…` in `.env`.
 5. `php artisan optimize` makes every request faster. Do it again after every change of `.env` or the code.
+6. Sign in as the administrator. The first journal, press or server is made under Administration.
 
 ## Web server
 
@@ -41,6 +56,7 @@ Apache needs `mod_rewrite` and `AllowOverride All` for `public/`, where `.htacce
         location / { try_files $uri /index.php?$query_string; }
 
         # Uploads are sent by the application, which keeps scripts in them from running.
+        # OMP: presses in place of journals. OPS: contexts.
         location ~ ^/(journals|site|index\.php)(/|$) {
             fastcgi_pass unix:/run/php/php-fpm.sock;
             include fastcgi_params;
@@ -56,8 +72,8 @@ Apache needs `mod_rewrite` and `AllowOverride All` for `public/`, where `.htacce
 |---|---|
 | Below a directory, `https://example.org/journals` | `APP_URL` with the directory. Apache: `Alias /journals /path/to/ojs/public`, or a symbolic link to `public` |
 | HTTPS ends at a proxy | `APP_URL` with `https://`, and `TRUSTED_PROXIES` with the addresses of the proxy. Without them the application sees the proxy as the visitor of every page |
-| Several sites on one host name, or with one Redis | Another `SESSION_COOKIE` in each, or another `REDIS_PREFIX`. Otherwise they sign each other's users out, or take each other's jobs |
-| More than one host name | `TRUSTED_HOSTS`. Others get the answer 400. A journal with a host of its own: `JOURNAL_URLS` |
+| Several sites on one host name, such as OJS and OMP, or with one Redis | Another `SESSION_COOKIE` in each, or another `REDIS_PREFIX`. Otherwise they sign each other's users out, or take each other's jobs |
+| More than one host name | `TRUSTED_HOSTS`. Others get the answer 400. A journal, press or server with a host of its own: `JOURNAL_URLS`, which has this name in all three |
 
 ## Upgrade from 3.3, 3.4 or 3.5
 
@@ -65,14 +81,18 @@ One command does it, but it needs a shell. An older installation is upgraded to 
 application gets a new directory. Work with copies of the database and the files: then the old installation is the way
 back, whatever happens.
 
-1. Stop the old site, its cron and its worker. Let it finish its work first: from 3.4 on `php lib/pkp/tools/jobs.php run`,
-   in 3.3 the task that reads the logs of usage. Step 5 refuses while jobs are waiting, or logs of 3.3 from before yesterday
-   are in `usageStats/usageEventLogs`, as no new code can read them. Those of 3.4 and 3.5 are read after the upgrade.
+1. Stop the old site, its cron and its worker. Let it finish its work first, with the PHP that it runs with:
+   - from 3.4 on `php lib/pkp/tools/jobs.php run`. Step 5 refuses while jobs are waiting.
+   - in 3.3 `php tools/runScheduledTasks.php plugins/generic/usageStats/scheduledTasksAutoStage.xml`. It reads the logs of usage up to
+     yesterday, once a day, and moves them to `usageStats/archive`. Step 5 refuses while older ones are in `usageStats/usageEventLogs`,
+     as no new code can read them. Those of 3.4 and 3.5 are read after the upgrade.
 2. Copy the database into a new, empty one, and copy `files_dir` and `public_files_dir`. The upgrade changes all of them.
    Leave a backup of the copies, too: the site is down for the time that a second try takes.
 3. `php artisan ojs:config:convert /path/to/old/config.inc.php` writes `.env` and says what to check. Put the names of the
    copies into `DB_DATABASE`, `FILES_DIR` and `PUBLIC_FILES_DIR`. The files have to be there before step 5, which moves some
-   and forgets pictures that it does not find. The last one must not be the old document root itself.
+   and forgets pictures that it does not find. The last one must not be the old document root itself. To try it out while the old
+   site goes on, add `SANDBOX=true`: then the copy sends no emails and no DOIs, and jobs wait for
+   `php artisan queue:work --stop-when-empty`. Take it out when the new site is the real one.
 4. Unpack the upgrade tools, `ojs-upgrade-tools-VERSION.tar.gz`, outside of the document root. They are beside the release.
 5. `php artisan ojs:upgrade --tools=/path/to/ojs-upgrade-tools --old=/path/to/old`, as the user of the web server. Without a
    terminal add `--force`.
@@ -98,11 +118,22 @@ lists that were cut off, roles that no version knows, tables of MySQL that are s
 what becomes of each, from no. 360 on.
 
 Step 5 names the plugins that were switched on and that nothing replaces, with the journals that used them. The
-others are on or off as before, see "Where the old plugins are now" in [plugins.md](plugins.md). It also gives all
-articles to the queue for the search. Until those jobs are done, readers do not find them by keywords.
+others are on or off as before, see [Where the old plugins are now](plugins.md#where-the-old-plugins-are-now). It also gives all
+articles, books or preprints to the queue for the search. Until those jobs are done, readers do not find them by keywords.
 
-It also names tables that have fewer rows than before, and themes that are gone. Journals with one of these have the theme
-`default` now.
+OPS: preprints that were scheduled for a day that has passed were never posted by version 3. They go back to the moderators, and `storage/logs` names them.
+
+It also names tables that have fewer rows than before, and themes that are gone. Journals, presses and servers with one of these have
+the theme `default` now, which looks as in 3.6. If the theme was [ported](themes.md#porting-a-theme-of-version-3), put it into
+`installed-plugins` before step 5, and they keep it.
+
+Three things to look at afterwards, in each journal, press or server:
+
+- **Scripts of your own**, in "Custom Tags", in the footer, in blocks of the sidebar and on custom pages. They run as before, but the
+  website has no jQuery, jQuery UI and Bootstrap any more. A script that uses `$` or `jQuery` stops with "$ is not defined". Write it
+  without, or load your own copy before it: `<script src="https://…/jquery.min.js"></script>` as the first of the custom tags.
+- **A style sheet of your own.** The default theme has the classes of 3.6, so it fits. It does not fit Eidos.
+- **Programs that use the API.** There is a new version, see [From API v1 to v2](api-changes/README.md).
 
 Tables of version 3 in MySQL and MariaDB cannot store every character, for example no emoji. The upgrade says so and leaves them:
 `php artisan ojs:database:utf8mb4` converts them, now or later. Make a backup and `php artisan down` first, as it writes each table
@@ -110,7 +141,7 @@ anew. If two names would become one, it names the table: change one of them and 
 `DB_COLLATION` in `.env` as it says.
 
 What was published before 3.6 does not know the name and publisher that the journal had then, so its page shows the present
-ones. `php artisan ojs:identity {path} --all` writes these down, and with `--year=2001-2012 --set=contextName.en="The Old
+ones. `php artisan ojs:identity {path} --all`, with the path of the journal, writes these down, and with `--year=2001-2012 --set=contextName.en="The Old
 Name"` those of other years. References that nobody has looked up yet: `php artisan ojs:references:lookup`.
 
 ## Later versions

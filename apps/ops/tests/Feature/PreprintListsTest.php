@@ -142,6 +142,14 @@ final class PreprintListsTest extends TestCase
         }
     }
 
+    /** The link around it needs a name. */
+    public function test_a_cover_without_a_text_is_named_after_the_preprint(): void
+    {
+        $this->preprint('Moss', '2026-02-01')->currentPublication->update(['cover_image' => ['en' => ['uploadName' => 'a.png', 'altText' => '']]]);
+
+        $this->guest()->get('/moss/preprints')->assertOk()->assertSee('alt="Moss"', false);
+    }
+
     public function test_a_list_says_nothing_of_what_a_preprint_does_not_have(): void
     {
         $this->preprint('Moss', '2026-02-01');

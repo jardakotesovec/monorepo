@@ -54,12 +54,14 @@ final readonly class CounterController
     }
 
     /** `Accept: text/tab-separated-values` gives the table. */
-    public function report(Request $request, Context $context, ReportType $reportType): JsonResponse|StreamedResponse
+    public function report(Request $request, Context $context, ReportType $reportType): StreamedResponse
     {
+        // Thousands of works take longer than a page. They are read while the report is sent.
+        set_time_limit(0);
         $report = new Report($this->reports, new ReportRequest($reportType, new Platform($context), $request->query()));
 
         if (! str_contains((string) $request->header('Accept'), 'text/tab-separated-values')) {
-            return response()->json($report->toArray());
+            return response()->streamJson($report->toArray(), encodingOptions: 0);
         }
 
         $this->validateForPeople($request, $context, $reportType);

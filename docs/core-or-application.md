@@ -24,7 +24,8 @@
 | Example | Core | Application |
 |---|---|---|
 | Announcements with a mail | everything | nothing |
-| Date of acceptance on the page of an article | nothing (the date is there) | OJS: one line in the page |
+| A sign for a pinned announcement | the column, the order, the form; the sign in the shared views of each theme, as all three show the same page | nothing |
+| Date of acceptance on the page of an article | nothing (the decisions are there) | OJS: which of them counts, and one line in the page. Once OMP says it too, the rule is a method of `Submission` |
 | Decisions in the workflow | recording, mails, screens | the list of its decisions |
 | Subscriptions | taking a payment | OJS: everything else |
 | Dublin Core for OAI | writing the XML, the protocol | the list of fields |
@@ -43,4 +44,4 @@ Tried with real code: DOIs copied into each application were 412 lines more and 
 
   Files of the core that a single application needs, and files of two applications that are nearly the same. It is no test: there can be a good reason, such as pages for readers that look alike today. Look at it before a release, and when you have changed the same thing twice.
 - **Two applications of three need it, and the third has nothing like it?** Then it can also be a small package that only the two require, as `packages/galleys` for OJS and OPS, or `packages/review-export` for OJS and OMP, which a server does not need. The core stays free of the word.
-- **How** the applications hook in, and the rules that hold in the core, is in [multi-app/prototype.md](multi-app/prototype.md).
+- **How** the applications hook in, and the rules that hold in the core, is in [using-the-core.md](using-the-core.md).

@@ -14,16 +14,20 @@ use Pkp\Core\ImportExport\Selection;
 use Pkp\Core\ImportExport\Tools;
 use Pkp\Core\Models\Context;
 use Pkp\Core\Models\ToolRun;
+use Pkp\Core\Website\OptionalParts;
 
 /** The tools for import and export that the user can work with. */
 final readonly class ToolController
 {
-    public function __construct(private Tools $tools) {}
+    public function __construct(private Tools $tools, private OptionalParts $parts) {}
 
+    /** By title. A tool that cannot be described, such as one of a plugin with a mistake, is left out. */
     public function index(Request $request, Context $context): AnonymousResourceCollection
     {
         return ImportExportToolResource::collection(collect($this->tools->all())
-            ->filter(fn (ImportExportTool $tool) => $request->user()->can('create', [ToolRun::class, $context, $tool]))
+            ->filter(fn (ImportExportTool $tool) => $this->parts->attempt(fn () => $request->user()->can('create', [ToolRun::class, $context, $tool])
+                && new ImportExportToolResource($tool)->resolve($request) !== []))
+            ->sort(fn (ImportExportTool $a, ImportExportTool $b) => strcoll($a->title(), $b->title()))
             ->values());
     }
 

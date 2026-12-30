@@ -251,6 +251,35 @@ final class DecisionApiTest extends TestCase
         $this->assertCount(2, $this->sentMail());
     }
 
+    public function test_an_author_with_a_disabled_account_gets_only_the_copy(): void
+    {
+        $this->submission->context->update(['notify_all_authors' => true]);
+        $second = User::factory()->create(['email' => 'second@example.org', 'given_name' => ['en' => 'Ben'], 'disabled' => 1])->fresh();
+        $this->assign($second, $this->submission, Role::Author);
+        $without = Contributor::factory()->create(['publication_id' => $this->submission->current_publication_id, 'email' => 'third@example.org']);
+        $letters = ['authors' => ['subject' => 'Declined', 'body' => '<p>Sorry, {$recipientName}</p>', 'cc' => ['third@example.org']]];
+        $this->getJson("$this->url/possibleDecisions/initialDecline")->assertOk()->assertJsonPath('data.letters.authors.recipients', [['id' => $this->author->id, 'name' => 'Ana Silva']]);
+
+        // Who is no contributor gets nothing at all.
+        $this->decide(DecisionType::InitialDecline, ['letters' => $letters])->assertCreated();
+        $this->assertStringContainsString('Sorry, Ana Silva<', $this->sentMail()->sole()->getHtmlBody());
+
+        $this->decide(DecisionType::RevertInitialDecline)->assertCreated();
+        $without->update(['email' => 'Second@example.org']);
+        $this->decide(DecisionType::InitialDecline, ['letters' => $letters])->assertCreated();
+        $this->assertCount(2, $this->sentMail('author@example.org'));
+        $this->assertCount(3, $this->sentMail());
+        $this->assertStringContainsString('was sent to Ana Silva from', $this->sentMail('Second@example.org')->sole()->getHtmlBody());
+
+        // Without anybody to write to there is no letter, and so no copy.
+        $this->decide(DecisionType::RevertInitialDecline)->assertCreated();
+        $this->author->update(['disabled' => 1]);
+        $this->getJson("$this->url/possibleDecisions/initialDecline")->assertOk()->assertJsonPath('data.letters.authors', null);
+        $this->decide(DecisionType::InitialDecline, ['letters' => $letters])->assertUnprocessable()->assertJsonValidationErrors('letters.authors');
+        $this->decide(DecisionType::InitialDecline)->assertCreated();
+        $this->assertCount(3, $this->sentMail());
+    }
+
     public function test_files_go_along_to_the_new_round(): void
     {
         $file = $this->file(['file_stage' => FileStage::Submission]);

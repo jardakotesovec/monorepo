@@ -10,7 +10,7 @@
                 @php($image = $thumbnails[$context->id])
                 <li @if ($image) class="has_thumb" @endif>
                     @if ($image)
-                        <div class="thumb"><a href="{{ url($context->path) }}"><img src="{{ $image['url'] }}" alt="{{ $image['altText'] }}"></a></div>
+                        <div class="thumb"><a href="{{ url($context->path) }}"><img src="{{ $image['url'] }}" alt="{{ $image['altText'] ?: $context->name }}"></a></div>
                     @endif
                     <div class="body">
                         <h3><a href="{{ url($context->path) }}" rel="bookmark"><x-text :value="$context->name" /></a></h3>
