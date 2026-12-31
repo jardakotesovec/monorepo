@@ -471,9 +471,6 @@ msgstr "Страници"
 msgid "editor.publicIdentificationExistsForTheSameType"
 msgstr "Публичният идентификатор '{$publicIdentifier}' вече съществува за друг обект от същия тип. Моля, изберете уникални идентификатори за обекти от същия тип във вашия сървър."
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "Подадените материали, {$title}, са отхвърлени и изпратени в архива. Всички известия са изпратени, с изключение на тези, които сте избрали да пропуснете."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Всички файлове, които вече са качени на всеки етап на изпращане на материали, могат да бъдат добавени към списъка за корекция, като поставите отметка в квадратчето Включване по -долу и щракнете върху Търсене: всички налични файлове ще бъдат изброени и могат да бъдат избрани за включване."
 
@@ -788,6 +785,9 @@ msgstr "Не изисквайте резюмета"
 
 msgid "manager.sections.alertDelete"
 msgstr "Преди този раздел да бъде изтрит, трябва да преместите публикуваните в него препринти в друг раздел."
+
+msgid "manager.sections.confirmDeactivateSection.error"
+msgstr "Поне един раздел трябва да бъде активен. Посетете настройките на работния процес, за да деактивирате всички изпращания към този сървър."
 
 msgid "manager.sections.confirmDelete"
 msgstr "Сигурни ли сте, че искате да изтриете този раздел за постоянно?"
@@ -1247,6 +1247,12 @@ msgstr "Публикуване"
 msgid "publication.publish.confirmation"
 msgstr "Всички изисквания са спазени. Сигурни ли сте, че искате да публикувате това?"
 
+msgid "publication.publish.relationStatus.published"
+msgstr "Този препринт е <a href='{$vorDoi}' target='_blank'>публикуван</a>."
+
+msgid "publication.publish.relationStatus.published.noDoi"
+msgstr "Този препринт е публикуван, но все още няма наличен DOI."
+
 msgid "publication.publish.requirements"
 msgstr "Следните изисквания трябва да бъдат изпълнени, преди материалите да могат да бъдат публикувани."
 
@@ -1460,8 +1466,14 @@ msgstr "URL адрес на отдалечено хоствано съдържа
 msgid "submission.layout.galley.remotelyHostedContent"
 msgstr "Това оформление ще бъде достъпно като отделен уебсайт."
 
+msgid "submission.layout.viewGalley"
+msgstr "Преглед на типография"
+
 msgid "submission.license.description"
 msgstr "Лицензът ще бъде зададен автоматично на <a href='{$licenseUrl}' target='_blank'>{$licenseName}</a>, когато материалът бъде публикуван."
+
+msgid "submission.licenseSection.description"
+msgstr "Моля, изберете лиценза, който да приложите към вашия препринт, когато бъде публикуван."
 
 msgid "submission.licenseUrl.missing"
 msgstr "Не е избран лиценз."
@@ -1634,7 +1646,7 @@ msgid "section.default.abbrev"
 msgstr "АБРЕВ"
 
 msgid "submission.event.submissionSubmitted"
-msgstr "Първоначалното подаване на материали е завършено."
+msgstr "Изпратен е препринт"
 
 msgid "emails.submissionNeedsEditor.body"
 msgstr "<p>Уважаеми, {$recipientName},</p><p>Следнотите материали са изпратени и нямат асоцииран редактор.</p><p><a href=\"{$submissionUrl}\">\"{$submissionTitle}\"</a><br />{$authors}</p><p><b>Резюме</b></p>{$submissionAbstract}<p>Моля, посочете редактор, който ще отговаря за изпращането като щракнете върху заглавието по-горе и зададете редактор в секцията „Участници“.</p><hr><p>Това е автоматичен имейл от <a href=\"{$contextUrl}\">{$contextName}</a>. </p>"

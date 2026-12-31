@@ -84,7 +84,7 @@ final class EmailTemplate extends Model
     public function text(string $field): Localized
     {
         return new Localized([
-            ...$this->defaults->pluck($field, 'locale')->all(),
+            ...$this->defaults->pluck($field, 'locale')->filter(filled(...))->all(),
             ...$this->getAttribute($field)->all(),
         ]);
     }

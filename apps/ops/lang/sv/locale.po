@@ -248,9 +248,6 @@ msgstr "Omslagsbild"
 msgid "editor.issues.pages"
 msgstr "Sidor"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "Bidraget {$title} har refuserats och arkiverats. Alla meddelanden har skickats, förutom sådana som ni eventuellt har valt att hoppa över."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Alla filer som redan laddats upp i något av processens steg kan läggas till i listan för Korrekturläsning genom att kryssa i rutan \"Inkludera\" nedan och klicka på Sök: alla tillgängliga filer listas och kan väljas för inkludering."
 

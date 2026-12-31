@@ -64,12 +64,13 @@ final class PublicationPolicy
         return $user->accessTo($publication->submission)->has(S::Delete);
     }
 
-    /** Where authors do this themselves, they can do it until the version is online. SubmissionFileRules says the same of the files. */
+    /** Where authors do this themselves, they need the right to edit, until the version is online. SubmissionFileRules says the same of the files. */
     public function manageGalleys(User $user, Publication $publication): bool
     {
         $access = $user->accessTo($publication->submission);
 
-        return $access->has(S::ManageGalleys, WorkflowStage::Production) && ($access->isEditorial() || ! $publication->status->isLocked());
+        return $access->has(S::ManageGalleys, WorkflowStage::Production)
+            && ($access->isEditorial() || ($access->has(S::EditMetadata) && ! $publication->status->isLocked()));
     }
 
     /** See the article as readers will see it, assigned to it or not. Not for who reviews it without knowing the authors. */

@@ -329,6 +329,10 @@ final class DecisionApiTest extends TestCase
         $this->decide(DecisionType::SendToReview, ['letters' => ['authors' => ['subject' => '', 'body' => '<p></p>', 'recipientIds' => [$reviewer->id], 'submissionFileIds' => [$foreign->id], 'uploadIds' => [TemporaryFile::factory()->create()->id]]]])
             ->assertUnprocessable()
             ->assertJsonValidationErrors(['letters.authors.subject', 'letters.authors.body', 'letters.authors.recipientIds.0', 'letters.authors.submissionFileIds.0', 'letters.authors.uploadIds.0']);
+        // All that is wrong with a letter at once, so that nobody has to try again and again.
+        $this->decide(DecisionType::SendToReview, ['letters' => ['authors' => ['subject' => ' ', 'body' => '', 'recipientIds' => [], 'cc' => ['nobody']]]])
+            ->assertUnprocessable()
+            ->assertJsonValidationErrors(['letters.authors.subject' => __('validator.required'), 'letters.authors.body' => __('validator.required'), 'letters.authors.recipientIds' => __('validator.required'), 'letters.authors.cc.0' => __('validator.email')]);
         $this->decide(DecisionType::SendToReview, ['letters' => ['reviewers' => ['subject' => 'a', 'body' => 'b']], 'requestFee' => true])
             ->assertUnprocessable()->assertJsonValidationErrors(['letters.reviewers', 'requestFee']);
         $this->postJson("$this->url/decisions", ['decision' => 'maybe'])->assertUnprocessable()->assertJsonValidationErrors('decision');

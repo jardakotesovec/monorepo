@@ -12,12 +12,8 @@ msgstr "DOAJ ekspordi plugin"
 msgid "plugins.importexport.doaj.description"
 msgstr "Ekspordi ajakiri DOAJ jaoks."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Kui soovid registreerida OJS artikleid, palun sisesta oma DOAJ API võti. "
-"Vastasel juhul saad eksportida DOAJ XML formaati, kuid ei saa artikleid OJS "
-"sees registreerida DOAJ-s."
+msgstr "Kui soovid registreerida OJS artikleid, palun sisesta oma DOAJ API võti. Vastasel juhul saad eksportida DOAJ XML formaati, kuid ei saa artikleid OJS sees registreerida DOAJ-s. Leiad oma API võtme DOAJ kasutaja lehelt."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API võti"

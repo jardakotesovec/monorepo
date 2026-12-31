@@ -8,6 +8,6 @@ startEditorial({
 	definition: press,
 	routes,
 	getMenuItems,
-	helpUrl: 'https://docs.pkp.sfu.ca/learning-omp/',
+	helpUrl: 'https://docs.pkp.sfu.ca/learning-omp/en/',
 	extend: extendEditorial,
 });

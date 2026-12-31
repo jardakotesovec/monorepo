@@ -468,9 +468,6 @@ msgstr "Страни"
 msgid "editor.publicIdentificationExistsForTheSameType"
 msgstr "Јавниот идентификатор „{$publicIdentifier}“ веќе постои за друг објект од ист тип. Ве молиме, изберете уникатни идентификатори за објекти од ист тип во вашиот сервер."
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "Поднесокот, {$title}, е одбиен и испратен во архивата. Сите известувања се испратени, освен оние што сте избрале да ги прескокнете."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Кои било датотеки што веќе се прикачени во која било фаза на поднесување може да се додадат во списокот за лекторирање со означување на изборното поле „Вклучи“ подолу и кликнување на „Пребарај“: сите достапни датотеки ќе бидат наведени и може да бидат избрани за вклучување."
 
@@ -785,6 +782,9 @@ msgstr "Не бара апстракти"
 
 msgid "manager.sections.alertDelete"
 msgstr "Пред да се избрише овој дел, мора да преместите отпечатоци објавени во него во друг дел."
+
+msgid "manager.sections.confirmDeactivateSection.error"
+msgstr "Барем еден дел мора да биде активен. Посетете ги поставките за работниот тек за да ги оневозможите сите поднесоци до овој сервер."
 
 msgid "manager.sections.confirmDelete"
 msgstr "Дали сте сигурни дека сакате трајно да го избришете овој дел?"
@@ -1239,6 +1239,12 @@ msgstr "Објава"
 msgid "publication.publish.confirmation"
 msgstr "Сите барања се исполнети. Дали сте сигурни дека сакате да го објавите ова?"
 
+msgid "publication.publish.relationStatus.published"
+msgstr "Овој препринт е<a href='{$vorDoi}' target='_blank'>објавен</a>."
+
+msgid "publication.publish.relationStatus.published.noDoi"
+msgstr "Овој препринт е објавен, но DOI се уште не е достапен."
+
 msgid "publication.publish.requirements"
 msgstr "Следниве барања мора да бидат исполнети пред ова да биде објавено."
 
@@ -1452,8 +1458,14 @@ msgstr "URL-адреса на одделно-хостирана содржина
 msgid "submission.layout.galley.remotelyHostedContent"
 msgstr "Овој отисок ќе биде пристапен на засебна веб-страница."
 
+msgid "submission.layout.viewGalley"
+msgstr "Погледнете Отисок"
+
 msgid "submission.license.description"
 msgstr "Лиценцата автоматски ќе се постави на <a href='{$licenseUrl}' target='_blank'> {$licenseName} </a> кога ова е објавено."
+
+msgid "submission.licenseSection.description"
+msgstr "Ве молиме одберете ја дозволата која се однесува на вашиот препринт кога ќе биде објавен."
 
 msgid "submission.licenseUrl.missing"
 msgstr "Не е избрана лиценца."
@@ -1633,7 +1645,7 @@ msgid "section.default.abbrev"
 msgstr "ПРЕ"
 
 msgid "submission.event.submissionSubmitted"
-msgstr "Првобитниот поднесок е завршен."
+msgstr "Поднесен е отпечаток"
 
 msgid "emails.submissionNeedsEditor.body"
 msgstr "<p>Почитуван {$recipientName},</p><p>Следниот поднесок е испратен и нема доделен уредник.</p><p><a href=\"{$submissionUrl}\">\"{$submissionTitle}\"</a><br />{$authors}</p><p><b>Апстракт</b></p>{$submissionAbstract}<p>Ве молиме доделете уредник кој ќе биде одговорен за поднесувањето со кликнување на насловот погоре и доделување уредник во делот Учесници.</p><hr><p>Ова е автоматизирана е-пошта од <a href=\"{$contextUrl}\">{$contextName}</a>. </p>"

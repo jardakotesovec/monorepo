@@ -90,6 +90,7 @@ Taken from the complete list, where every thing that 3.6 does has an answer. Wha
 
 | | What 3.6 does | What we do | Shown by |
 |---|---|---|---|
+| AFFW-630 | Create new reviewer · "show on masthead" indicator checkbox | different: a line to read instead of a box that nobody can change | `ReviewAssignmentApiTest`, `ReviewerCandidateApiTest` for the shared code; the journey of [run.sh](../../../packages/core/tests/browser/run.sh) asks reviewers and reads what they wrote, [U27](../../refactor/parity/U27.md) |
 | AFFW-665 | Read review modal (OMP) · no recommendation control; handler flagged by {if $reviewAssignment->getDateCompleted()} | different: with the recommendation of the reviewer, which a press has now | [omp 48](../decisions/omp.md); the journey of [run.sh](../../../packages/core/tests/browser/run.sh) chooses one |
 
 ## U28 Reviewer's review (P30)

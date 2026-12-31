@@ -6,6 +6,7 @@ use App\Events\ContentViewed;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
+use Pkp\Core\Http\Middleware\RewriteUrl;
 use Pkp\Core\Models\Context as Server;
 use Pkp\Core\Models\Site;
 use Pkp\Core\Website\Blocks\Blocks;
@@ -41,6 +42,11 @@ final readonly class HomeController
 
         if ($request->user()?->isSiteAdmin() && Server::query()->where('enabled', true)->doesntExist()) {
             return redirect()->to(url('index/admin/contexts'));
+        }
+
+        // The languages of the site have addresses below /index, the home page itself is at the root.
+        if ($request->path() === 'index' && $request->attributes->get(RewriteUrl::LOCALE) === null) {
+            return redirect()->to('/', 301);
         }
 
         return view('pages.home', [

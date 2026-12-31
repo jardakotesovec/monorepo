@@ -243,9 +243,6 @@ msgstr "Ảnh bìa"
 msgid "editor.issues.pages"
 msgstr "Số trang"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "Bài nộp, {$title}, đã bị từ chối và gửi vào kho lưu trữ. Tất cả các thông báo đã được gửi, ngoại trừ những thông báo bạn chọn bỏ qua."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Bất kỳ tập tin nào đã được tải lên bất kỳ giai đoạn gửi nào đều có thể được thêm vào danh sách Đọc lại bằng cách chọn checkbox Bao gồm bên dưới và nhấp vào Tìm kiếm: tất cả các tập tin có sẵn sẽ được liệt kê và có thể được chọn để đưa vào."
 

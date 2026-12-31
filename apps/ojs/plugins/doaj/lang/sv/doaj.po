@@ -12,12 +12,8 @@ msgstr "DOAJ exportplugin"
 msgid "plugins.importexport.doaj.description"
 msgstr "Exportera tidskrift för DOAJ."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Om du vill registrera artiklar inifrån OJS, fyll i din DOAJ API-nyckel. Om "
-"inte kan du fortfarande exportera till DOAJ XML-format, men inte registrera "
-"dina artiklar hos DOAJ inifrån OJS."
+msgstr "Om du vill registrera artiklar inifrån OJS, fyll i din DOAJ API-nyckel. Om inte kan du fortfarande exportera till DOAJ XML-format, men inte registrera dina artiklar hos DOAJ inifrån OJS. Du hittar din API-nyckel på din DOAJ-sida."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API-nyckel"

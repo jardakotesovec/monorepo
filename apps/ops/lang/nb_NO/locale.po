@@ -285,9 +285,6 @@ msgstr "Omslagsbilde"
 msgid "editor.issues.pages"
 msgstr "Sider"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "Innsendingen «{$title}» har blitt avslått og arkivert. Alle meldinger har blitt sendt, unntatt de du måtte ha valgt å hoppe over."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Filer som allerede er lastet opp til innlevering, uansett stadie, kan bli lagt til listen for korrekturlesing ved å krysse av «Inkluder» under og klikke «Søk». Alle tilgjengelige filer vil bli listet opp som alternativer."
 

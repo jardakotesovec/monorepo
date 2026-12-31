@@ -8,6 +8,6 @@ startEditorial({
 	definition: server,
 	routes,
 	getMenuItems,
-	helpUrl: 'https://docs.pkp.sfu.ca/learning-ops/',
+	helpUrl: 'https://docs.pkp.sfu.ca/learning-ops/en/',
 	extend: extendEditorial,
 });

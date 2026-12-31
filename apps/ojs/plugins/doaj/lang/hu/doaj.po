@@ -12,9 +12,8 @@ msgstr "DOAJ Export Plugin"
 msgid "plugins.importexport.doaj.description"
 msgstr "Folyóirat exportálása DOAJ-ba."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr "Ha cikkeket szeretne regisztrálni a OJS-en belülről, kérjük, írja be a DOAJ API kulcsát. Egyébként Ön továbbra is képes lesz exportálni a DOAJ XML formátumba, de nem tud regisztrálni cikkeket a DOAJ-ba az OJS-en belülről."
+msgstr "Ha cikkeket szeretne regisztrálni a OJS-en belülről, kérjük, írja be a DOAJ API kulcsát. Egyébként Ön továbbra is képes lesz exportálni a DOAJ XML formátumba, de nem tud regisztrálni cikkeket a DOAJ-ba az OJS-en belülről. Az API kulcsát a saját DOAJ felhasználói oldalán találja."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API Kulcs"

@@ -17,6 +17,7 @@ final class FieldDescription
         return [
             'name' => $field->jsonName(),
             'label' => __($field->label ?? Str::ucfirst(Str::lower(Str::headline($field->name)))),
+            'heading' => $field->heading === null ? null : __($field->heading),
             'description' => $field->description === null ? null : __($field->description),
             'type' => Str::camel($field->type->name),
             'isLocalized' => $field->localized,

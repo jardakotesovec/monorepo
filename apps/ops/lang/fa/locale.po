@@ -243,9 +243,6 @@ msgstr "تصویر جلد"
 msgid "editor.issues.pages"
 msgstr "صفحات"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "دست نوشته ارسالی، {$title}، رد شده و به بایگانی ارسال گردیده است. همه اعلان‌ها ارسال شده‌اند؛ به جز اعلان‌هایی که شما انتخاب کرده‌اید رد شوند."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "هر فایلی که در مراحل ارسال مقاله در سامانه آپلود شده است را می‌توان با انتخاب گزینه زیر به لیست بازبینی نهایی اضافه کرد."
 

@@ -22,8 +22,19 @@ export async function startJourney(base, seed) {
 	const report = (problem) => problems.add(`${where}: ${problem}`);
 	const at = (place) => (where = place);
 
-	// Nothing is refused and no script fails in a page that is only opened.
+	/** Does something that the API has to refuse as incomplete. */
+	let isRefusal = false;
+	async function refused(attempt) {
+		isRefusal = true;
+		await attempt();
+		isRefusal = false;
+	}
+
+	// Nothing else is refused and no script fails in a page that is only opened.
 	page.on('response', (response) => {
+		if (isRefusal && response.status() === 422) {
+			return;
+		}
 		if (response.status() >= 400 && response.url().startsWith(base)) {
 			report(
 				`${response.request().method()} ${response.url().slice(base.length)} ${response.status()}`,
@@ -33,7 +44,10 @@ export async function startJourney(base, seed) {
 	page.on('pageerror', ({message}) => report(message));
 	page.on(
 		'console',
-		(message) => message.type() === 'error' && report(message.text()),
+		(message) =>
+			message.type() === 'error' &&
+			!(isRefusal && message.text().includes('status of 422')) &&
+			report(message.text()),
 	);
 
 	const button = (name, scope = page) => scope.getByRole('button', {name});
@@ -150,6 +164,7 @@ export async function startJourney(base, seed) {
 		base,
 		page,
 		problems,
+		refused,
 		opened,
 		report,
 		at,

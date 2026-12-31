@@ -354,9 +354,6 @@ msgstr "Imagem de capa"
 msgid "editor.issues.pages"
 msgstr "Páginas"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "A submissão, {$title}, foi rejeitada e enviada para o arquivo. Todas as notificações foram enviadas, exceto as que optou por ignorar."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Todos os ficheiros enviados para uma das etapas de submissão podem ser adicionados à Lista de Leitura de Provas, selecionando Incluir abaixo e clicando em Pesquisar: todos os ficheiros disponíveis serão listados e podem ser escolhidos para inclusão."
 

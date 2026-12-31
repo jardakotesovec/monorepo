@@ -401,9 +401,6 @@ msgstr "Páginas"
 msgid "editor.publicIdentificationExistsForTheSameType"
 msgstr "El identificador público '{$publicIdentifier}' ya existe para otro objeto del mismo tipo. Elija identificadores únicos para los objetos del mismo tipo dentro de su servidor."
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "El envío, {$title}, ha sido rechazado y archivado. Se han enviado todas las notificaciones, excepto las que haya decidido omitir."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Cualquier archivo que ya haya sido asignado a una fase del envío puede añadirse a la lista de corrección de originales marcando la casilla \"Añadir\" y haciendo clic en \"Buscar\": se listarán todos los archivos disponibles y podrán ser seleccionados para su inclusión."
 
@@ -609,6 +606,9 @@ msgid "manager.sections.alertDelete"
 msgstr ""
 "Antes de que pueda ser eliminada esta serie, debe mover las preimpresiones "
 "publicadas dentro a otras series."
+
+msgid "manager.sections.confirmDeactivateSection.error"
+msgstr "Al menos una sección debe estar activa. Visite la configuración del workflow para desactivar todos los envíos a este servidor."
 
 #, fuzzy
 msgid "manager.sections.confirmDelete"
@@ -1059,6 +1059,9 @@ msgstr ""
 "Se han cumplido todos los requisitos de publicación. ¿Está seguro de que "
 "quiere publicar esto?"
 
+msgid "publication.publish.relationStatus.published.noDoi"
+msgstr "Este preprint ha sido publicado, pero no tiene un DOI disponible aún."
+
 msgid "publication.publish.requirements"
 msgstr "Los siguientes requisitos deben cumplirse antes de que esto pueda publicarse."
 
@@ -1366,7 +1369,7 @@ msgid "section.default.abbrev"
 msgstr "PRE"
 
 msgid "submission.event.submissionSubmitted"
-msgstr "Envío inicial completado."
+msgstr "Preprint enviado"
 
 msgid "emails.submissionNeedsEditor.subject"
 msgstr "Un envío nuevo necesita que le asignen un editor/a: {$submissionTitle}"

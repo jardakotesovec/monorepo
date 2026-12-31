@@ -12,12 +12,8 @@ msgstr "DOAJ eksporto papildinys"
 msgid "plugins.importexport.doaj.description"
 msgstr "Eksportuoti žurnalą į DOAJ."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Jei norite registruoti straipsnius tiesiai iš OJS, įveskite savo DOAJ API "
-"raktą. Kitu atveju galėsite eksportuoti į DOAJ XML formatą, tačiau "
-"negalėsite registruoti straipsnių DOAJ sistemoje iš OJS."
+msgstr "Jei norite registruoti straipsnius tiesiai iš OJS, įveskite savo DOAJ API raktą. Kitu atveju galėsite eksportuoti į DOAJ XML formatą, tačiau negalėsite registruoti straipsnių DOAJ sistemoje iš OJS. Savo API raktą rasite DOAJ naudotojo puslapyje."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API raktas"

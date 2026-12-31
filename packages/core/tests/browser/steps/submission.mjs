@@ -91,11 +91,12 @@ export async function assign(
 	await page.getByText(`${username} Moss`).first().waitFor();
 }
 
-/** Takes a decision with its letters and files as they are offered. `name` is what the button says. */
+/** Takes a decision with its letters and files as they are offered. `name` is what the button says, `tryBefore` something to do on the last step. */
 export async function decide(
 	{page, button, panel, settled, at, checkTheWords},
 	name,
 	choose,
+	tryBefore,
 ) {
 	at(`decision, ${name}`);
 	await button(name, panel()).click();
@@ -115,6 +116,7 @@ export async function decide(
 		await next.click();
 		await settled();
 	}
+	await tryBefore?.();
 	await record.click();
 	await button('View Submission Summary', panel()).click();
 	await page.waitForURL((url) => !url.pathname.includes('/decision'));

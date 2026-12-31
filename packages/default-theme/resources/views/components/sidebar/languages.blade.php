@@ -6,7 +6,9 @@
     $name = function ($language) use ($times) {
         $short = strtok($language->code, '_@');
 
-        return $times[$short] > 1 ? $language->name : Languages::nameInText($short, $short);
+        $code = $times[$short] > 1 ? $language->code : $short;
+
+        return Languages::nameInText($code, $code);
     };
 @endphp
 <x-sidebar.block class="block_language" :title="__('common.language')">

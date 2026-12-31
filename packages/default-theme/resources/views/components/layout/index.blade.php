@@ -10,13 +10,13 @@ The layout of most pages: header, content, sidebar, footer.
 @props([
     /** @var Pkp\Core\Website\Head */
     'head',
-    /** The address can have a key: plugins that tell others which pages are read do not get this one */
+    /** For pages that are not for readers: without "Custom Tags" and without the plugins that count them */
     'isSecret' => false,
 ])
 <!DOCTYPE html>
 <html lang="{{ Languages::toBcp47(app()->getLocale()) }}">
 <head>
-    <x-layout.head :$head><x-layout.assets :frame="$frame" />@stack('styles')</x-layout.head>
+    <x-layout.head :$head :$isSecret><x-layout.assets :frame="$frame" />@stack('styles')</x-layout.head>
 </head>
 <body @class([RequestedPage::of(request())->bodyClass(), 'has_site_logo' => $frame->logo]) dir="{{ Languages::isRightToLeft(app()->getLocale()) ? 'rtl' : 'ltr' }}">
     <div class="pkp_structure_page">

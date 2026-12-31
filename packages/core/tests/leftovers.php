@@ -43,7 +43,6 @@ return [
     'src/Http/Resources/Publications/PublicationResource.php' => 2,
     'src/Http/Resources/SubmissionDoisResource.php' => 1,
     'src/Http/Resources/SubmissionFileResource.php' => 1,
-    'src/Http/Resources/Submissions/SubmissionResource.php' => 1,
     'src/Http/Resources/Submissions/SubmissionSummaryResource.php' => 1,
     'src/Installation/ContextDefaults.php' => 1,
     'src/Installation/EmailTexts.php' => 4,

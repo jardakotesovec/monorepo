@@ -51,6 +51,8 @@ final class Field
 
     public private(set) ?string $description = null;
 
+    public private(set) ?string $heading = null;
+
     /** Key of a message, for forms that are made from the fields. */
     public private(set) ?string $label = null;
 
@@ -229,6 +231,14 @@ final class Field
     public function description(string $text): self
     {
         $this->description = $text;
+
+        return $this;
+    }
+
+    /** Above a box to tick, whose label stands beside it. */
+    public function heading(string $key): self
+    {
+        $this->heading = $key;
 
         return $this;
     }

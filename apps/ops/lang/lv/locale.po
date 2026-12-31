@@ -243,9 +243,6 @@ msgstr "Vāka attēls"
 msgid "editor.issues.pages"
 msgstr "Lappuses"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "Materiāls {$title} ir noraidīts un nosūtīts arhivēšanai. Visi paziņojumi ir nosūtīti, izņemot tos, kurus izvēlējāties izlaist."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Visas datnes, kas ir augšupielādētas jebkurā iesniegšanas posmā, var pievienot korektūras sarakstam, zemāk atzīmējot izvēles rūtiņu \"Iekļaut\" un noklikšķinot uz \"Meklēt\": tiks uzskaitītas visas pieejamās datnes un tās varēs izvēlēties iekļaušanai."
 

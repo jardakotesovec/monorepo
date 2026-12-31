@@ -14,6 +14,7 @@ use Pkp\Core\Models\UserGroupStage;
 /**
  * Says to the editors what is missing in copyediting and production before the
  * submission can go on. SubmissionQuery::complete() loads what is needed.
+ * Where production is the first stage, authors bring the galleys themselves.
  */
 final readonly class StageNotices
 {
@@ -36,7 +37,7 @@ final readonly class StageNotices
             $stage === WorkflowStage::Copyediting && ! $submission->getAttribute('has_copyedited_files') => [$this->isInWork($submission)
                 ? new EditorialNotice('awaitingCopyedits', __('notification.type.awaitingCopyedits'))
                 : new EditorialNotice('assignCopyeditor', __('notification.type.assignCopyeditors'))],
-            $stage === WorkflowStage::Production && ! $submission->currentPublication?->getAttribute('has_representations') => [$this->isInWork($submission)
+            $stage === WorkflowStage::Production && $stage !== WorkflowStage::first() && ! $submission->currentPublication?->getAttribute('has_representations') => [$this->isInWork($submission)
                 ? new EditorialNotice('awaitingGalleys', __('notification.type.awaitingRepresentations'))
                 : new EditorialNotice('assignProductionUser', __('notification.type.assignProductionUser'))],
             default => [],

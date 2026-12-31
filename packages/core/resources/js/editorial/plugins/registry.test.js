@@ -222,6 +222,7 @@ test('a plugin adds a part to each version of an article', () => {
 });
 
 test('fields of a plugin are in a tab, in the wizard and in what authors read again', () => {
+	const describeKind = () => ({lines: ['The state']});
 	registry.addPublicationFields({
 		name: 'funding',
 		label: 'plugins.funding.report',
@@ -233,7 +234,9 @@ test('fields of a plugin are in a tab, in the wizard and in what authors read ag
 			});
 			form.addFieldText('other', {showWhen: ['kind', 'other']});
 			form.addFieldText('role', {isMultilingual: true, value: {}});
+			form.addFieldText('note', {});
 		},
+		review: {kind: describeKind, note: null},
 	});
 	const useWizard = defineStore('submissionWizardPage', () => {
 		const extender = useExtender();
@@ -263,7 +266,39 @@ test('fields of a plugin are in a tab, in the wizard and in what authors read ag
 		['kind', 'role'],
 		['role'],
 	]);
+	const [kind, role] = panels('details')[0].props.names;
+	expect([kind.review, role.review]).toEqual([describeKind, undefined]);
 	expect(panels('files')).toEqual([]);
+});
+
+test('what authors write to the editors stays the last of its step', () => {
+	['first', 'second'].forEach((name) =>
+		registry.addWizardSection({
+			step: 'editors',
+			name,
+			label: 'plugins.report',
+			component: {},
+		}),
+	);
+	const useWizard = defineStore('submissionWizardPage', () => {
+		const extender = useExtender();
+		return {
+			extender,
+			...extender.addFns({
+				getStepSections: () => [{id: 'metadata'}, {id: 'wizardComments'}],
+				getReviewPanels: () => [],
+			}),
+		};
+	});
+	start();
+
+	const sections = useWizard().getStepSections({step: 'editors'});
+	expect(sections.map(({id}) => id)).toEqual([
+		'metadata',
+		'first',
+		'second',
+		'wizardComments',
+	]);
 });
 
 test('a component of a plugin is in its step of the wizard, and another one in what authors read again', () => {

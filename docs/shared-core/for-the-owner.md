@@ -29,6 +29,7 @@ Not in the lists below: scripts of a journal that expect the jQuery of the theme
 8. **?** An old version of an article shows its own title, and search engines are led to the current one (site, Articles 4).
 9. **?** "Schedule For Publication" is on the page "Production" only from the stage of production on (U33 A4).
 10. **?** Static pages become custom pages at the same address (site, Categories and texts 20).
+11. **?** The default theme shows the amendment notice of a version, such as "Amendment Notice: Retraction", above the abstract. In 3.6 only editors see it (site 511). The same for books and preprints.
 
 ## OMP
 

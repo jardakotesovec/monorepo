@@ -14,11 +14,7 @@ msgstr ""
 "(DOAJ)."
 
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Para registrar artigos diretamente no DOAJ a partir do OJS, informe sua "
-"chave de API do DOAJ. Sem uma chave de API, você ainda poderá exportar os "
-"artigos no formato XML do DOAJ, mas precisará submetê-los manualmente ao "
-"DOAJ."
+msgstr "Para registrar artigos diretamente no DOAJ a partir do OJS, informe sua chave de API do DOAJ. Sem uma chave de API, você ainda poderá exportar os artigos no formato XML do DOAJ, mas precisará submetê-los manualmente ao DOAJ. Você encontrará sua chave API na sua página de usuário no DOAJ."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "Chave API do DOAJ"

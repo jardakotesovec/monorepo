@@ -12,12 +12,8 @@ msgstr "افزونه برون دهی DOAJ"
 msgid "plugins.importexport.doaj.description"
 msgstr "برون دهی اطلاعات مجله به DOAJ"
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"اگر می خواهید مقالات را در DOAJ ثبت کنید، لطفا کلید API DOAJ خود را وارد "
-"کنید. در غیر اینصورت، همچنان قادر به برون دهی به فرمت XML DOAJ هستید، اما "
-"نمیتوانید مقالات خود را در DOAJ ثبت کنید"
+msgstr "اگر می خواهید مقالات را در DOAJ ثبت کنید، لطفا کلید API DOAJ خود را وارد کنید. در غیر اینصورت، همچنان قادر به برون دهی به فرمت XML DOAJ هستید، اما نمیتوانید مقالات خود را در DOAJ ثبت کنید کلید API خود را در صفحه کاربری DOAJ خواهید یافت."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "کلید DOAJ API"

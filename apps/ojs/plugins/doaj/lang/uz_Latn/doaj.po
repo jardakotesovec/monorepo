@@ -12,13 +12,8 @@ msgstr "DOAJ eksport plagini"
 msgid "plugins.importexport.doaj.description"
 msgstr "DOAJ uchun eksport jurnali."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Agar siz OJS ichidagi maqolalarni ro'yxatdan o'tkazmoqchi bo'lsangiz, DOAJ "
-"API kalitini kiriting. Aks holda, siz hali ham DOAJ XML formatiga eksport "
-"qila olasiz, lekin maqolalaringizni DOJda OJS ichida ro'yxatdan o'tkaza "
-"olmaysiz."
+msgstr "Agar siz OJS ichidagi maqolalarni ro'yxatdan o'tkazmoqchi bo'lsangiz, DOAJ API kalitini kiriting. Aks holda, siz hali ham DOAJ XML formatiga eksport qila olasiz, lekin maqolalaringizni DOJda OJS ichida ro'yxatdan o'tkaza olmaysiz. Siz API kalitingizni DOAJ foydalanuvchi sahifasida topasiz."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API kaliti"

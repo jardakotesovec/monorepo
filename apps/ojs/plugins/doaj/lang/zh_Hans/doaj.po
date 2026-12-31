@@ -12,11 +12,8 @@ msgstr "DOAJ导出插件"
 msgid "plugins.importexport.doaj.description"
 msgstr "将期刊导出到DAOJ，并且将期刊信息电邮给DAOJ的成员。"
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"如果您想从 OJS 中注册文章，请输入您的 DOAJ API 密钥。 否则，您仍然可以导出为 "
-"DOAJ XML 格式，但是您无法从 OJS 中向 DOAJ 注册您的文章。"
+msgstr "如果您想从 OJS 中注册文章，请输入您的 DOAJ API 密钥。 否则，您仍然可以导出为 DOAJ XML 格式，但是您无法从 OJS 中向 DOAJ 注册您的文章。您可以在 DOAJ 用户页面上找到 API 密钥。"
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API 密钥"

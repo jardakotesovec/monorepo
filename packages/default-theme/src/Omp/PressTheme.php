@@ -23,7 +23,8 @@ final class PressTheme extends DefaultTheme
     protected function ownOptions(Press $press): array
     {
         return [
-            Field::boolean('show_catalog_series_listing')->label(self::LABEL.'showCatalogSeriesListing.option')->default(false),
+            Field::boolean('show_catalog_series_listing')->heading(self::LABEL.'showCatalogSeriesListing.label')
+                ->label(self::LABEL.'showCatalogSeriesListing.option')->default(false),
         ];
     }
 }

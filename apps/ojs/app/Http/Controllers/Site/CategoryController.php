@@ -60,7 +60,7 @@ final readonly class CategoryController
             'image' => $image,
             'thumbnail' => $this->files->describeSmall($journal, $category->image, self::THUMBNAIL, self::THUMBNAIL),
             'articles' => $articles,
-            'galleys' => $this->galleys->ofArticles($journal, $articles),
+            'galleys' => $this->galleys->textsOfArticles($journal, $articles),
             'url' => $url,
             'archiveUrl' => url("$journal->path/issue/archive"),
         ]);

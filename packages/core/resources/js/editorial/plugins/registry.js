@@ -128,8 +128,18 @@ export function createRegistry({pinia, basePath}) {
 		 * at the end. `addFields` is called for each of them,
 		 * `(form, {submission, publication}) => form.addFieldText('projectCode', {…})`.
 		 * `name` is that of the form too, `label` the key of a message, `isShown` as above.
+		 * `review` is for fields whose value is not what authors shall read again: a function
+		 * of `{submission, publication}` that returns `{html}` or `{lines}`, or null to leave it
+		 * out, e.g. `{projectCode: ({publication}) => ({lines: ['…']}), projectUrl: null}`.
 		 */
-		addPublicationFields({name, label, addFields, wizardStep, isShown}) {
+		addPublicationFields({
+			name,
+			label,
+			addFields,
+			wizardStep,
+			isShown,
+			review,
+		}) {
 			this.addPublicationTab({
 				tab: name,
 				label,
@@ -143,7 +153,8 @@ export function createRegistry({pinia, basePath}) {
 				this,
 				wizardStep,
 				makeWizardSection(name, addFields),
-				(context) => makeReviewPanels(name, t(label), addFields, context),
+				(context) =>
+					makeReviewPanels(name, t(label), addFields, context, review),
 			);
 		},
 
@@ -261,8 +272,14 @@ function extendWizard(registry, wizardStep, section, getPanels) {
 	registry.storeExtendFn(
 		'submissionWizardPage',
 		'getStepSections',
-		(sections, {step}) =>
-			step === wizardStep ? [...sections, section] : sections,
+		(sections, {step}) => {
+			if (step !== wizardStep) {
+				return sections;
+			}
+			// What authors write to the editors stays the last one of its step.
+			const last = sections.at(-1)?.id === 'wizardComments' ? -1 : Infinity;
+			return sections.toSpliced(last, 0, section);
+		},
 	);
 	registry.storeExtendFn(
 		'submissionWizardPage',

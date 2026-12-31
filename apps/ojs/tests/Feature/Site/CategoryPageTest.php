@@ -3,9 +3,12 @@
 namespace Tests\Feature\Site;
 
 use Pkp\Core\Enums\CategoryOrder;
+use Pkp\Core\Enums\FileStage;
 use Pkp\Core\Enums\PublicationStatus;
 use Pkp\Core\Models\Category;
 use Pkp\Core\Models\Contributor;
+use Pkp\Core\Models\Genre;
+use Pkp\Core\Models\SubmissionFile;
 use Pkp\Galleys\Galley;
 
 final class CategoryPageTest extends PageTestCase
@@ -38,6 +41,25 @@ final class CategoryPageTest extends PageTestCase
             ->assertDontSee('Hidden')
             ->assertDontSee('Somewhere else');
         $this->visit('/physics/fr_CA/catalog/category/optics')->assertOk()->assertSee('Optique');
+    }
+
+    public function test_lists_have_the_full_texts_only(): void
+    {
+        $category = $this->category('optics');
+        $article = $this->article(['title' => ['en' => 'On Light']]);
+        $article->categories()->attach($category);
+
+        foreach (['Text' => false, 'Measurements' => true] as $label => $isSupplementary) {
+            $genre = Genre::factory()->create(['context_id' => $this->journal->id, 'supplementary' => $isSupplementary]);
+            $file = SubmissionFile::factory()->create(['submission_id' => $article->submission_id, 'file_stage' => FileStage::Galley, 'genre_id' => $genre->id]);
+            Galley::factory()->create(['publication_id' => $article->id, 'label' => $label, 'submission_file_id' => $file->id]);
+        }
+
+        foreach (['catalog/category/optics', 'search?dateFromYear=2000'] as $page) {
+            $this->visit("/physics/$page")->assertOk()->assertSee('On Light')->assertSee('Text')->assertDontSee('Measurements');
+        }
+
+        $this->visit("/physics/article/view/$article->submission_id")->assertOk()->assertSee('Measurements');
     }
 
     public function test_an_empty_category_leads_to_the_archive(): void

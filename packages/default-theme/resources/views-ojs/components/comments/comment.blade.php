@@ -1,4 +1,5 @@
 {{-- One comment, with what its reader can do: delete the own one, report that of another. --}}
+@use('Pkp\Core\Enums\CommentStatus')
 @use('Pkp\Core\Localization\Dates')
 @props(['comment', 'formUrl'])
 @php
@@ -8,8 +9,8 @@
 @endphp
 
 <article class="PkpComments__message" id="comment-{{ $comment->id }}">
-    @if ($isOwn && ! $comment->is_approved)
-        <div class="PkpCommentsNotificationMessageNeedsApproval"><x-icons.help /> {{ __('userComment.awaitingApprovalNotice') }}</div>
+    @if ($isOwn && $comment->status() !== CommentStatus::Approved)
+        <div class="PkpCommentsNotificationMessageNeedsApproval"><x-icons.help /> {{ $comment->status() === CommentStatus::Waiting ? __('userComment.awaitingApprovalNotice') : __('userComment.hiddenNotice') }}</div>
     @endif
     <div class="PkpComments__messageHeader">
         <time class="PkpComments__messageDate" datetime="{{ $comment->created_at->toJSON() }}">{{ Dates::shortWithTime($comment->created_at, $comment->context) }}</time>

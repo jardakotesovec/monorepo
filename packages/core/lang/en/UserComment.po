@@ -19,6 +19,9 @@ msgstr "Discussion is closed on this version, please comment on the latest versi
 msgid "userComment.awaitingApprovalNotice"
 msgstr "Your comment will be visible to everyone once a moderator approves it."
 
+msgid "userComment.hiddenNotice"
+msgstr "This comment is hidden from readers."
+
 msgid "userComment.report.reason"
 msgstr "Please tell us why you want to report this comment"
 

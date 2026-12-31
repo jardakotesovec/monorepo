@@ -12,13 +12,8 @@ msgstr "\"Doaj экспорттау\" модулі"
 msgid "plugins.importexport.doaj.description"
 msgstr "DOAJ жүйесіне журналды экспорттайды."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Егер сіз мақалаларды тікелей OJS-тен тіркегіңіз келсе, DOAJ API кілтін "
-"енгізіңіз. Сізде DOAJ API кілті болмаған жағдайда да DOC XML форматына "
-"экспорттай аласыз, бірақ мақалаларыңызды OJS-тен DOAJ-бен тікелей тіркей "
-"алмайсыз."
+msgstr "Егер сіз мақалаларды тікелей OJS-тен тіркегіңіз келсе, DOAJ API кілтін енгізіңіз. Сізде DOAJ API кілті болмаған жағдайда да DOC XML форматына экспорттай аласыз, бірақ мақалаларыңызды OJS-тен DOAJ-бен тікелей тіркей алмайсыз. Сіз API кілтін DOAJ сайтындағы қолданушы парағынан таба аласыз."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API кілті"

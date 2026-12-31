@@ -3,6 +3,7 @@
 namespace Pkp\Core\Auth;
 
 use Pkp\Core\Enums\Role;
+use Pkp\Core\Enums\WorkflowStage;
 use Pkp\Core\Models\Context;
 use Pkp\Core\Models\Site;
 use Pkp\Core\Models\User;
@@ -33,7 +34,8 @@ final class StartPage
 
         return match (true) {
             $access->isSiteAdmin, $access->hasRole(Role::Manager, Role::SectionEditor, Role::Assistant) => '/dashboard/editorial',
-            $access->hasRole(Role::Reviewer) => '/dashboard/reviewAssignments',
+            // Not every application has reviews, but each can have roles of this level.
+            $access->hasRole(Role::Reviewer) && WorkflowStage::reviews() !== [] => '/dashboard/reviewAssignments',
             $access->hasRole(Role::Author) => '/dashboard/mySubmissions',
             default => null,
         };

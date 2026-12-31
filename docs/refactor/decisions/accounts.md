@@ -9,6 +9,7 @@ Signing in is in `Pkp\Core\Http\Controllers\Auth`, what happens to accounts in `
 | 15 | Saving after the session has ended shows an error of the server | A dialog says so and offers to load the page again. What was entered can still be copied. The status is 401 without a session, and 419 (before: 403) if somebody has signed in again elsewhere | | fix | `modalStore.js` |
 | 17 | A dead link to reset a password shows the form, and the refusal comes after it was filled in | The page says it at once, with a link to ask for another one | | fix | `PasswordResetController` |
 | 485 | "Reset Password" and "Change Password" ask before they are left when something was typed. An empty box has its message below it after "Save" | They are left without a question. The browser itself says which box is empty, as on Login and Register | A new password is typed again in a moment. One way for all pages without JavaScript | choice | `views/auth` |
+| 505 | After a new password there is a page that says so, with a link to "Login". Where a registration waits for the email there is no such link. Whoever works as somebody else finds "Logout as" twice in the menu, and the button of the menu has both usernames | The form to sign in, with the sentence above it. "Login" is there for those who have opened the link elsewhere. "Logout as" is there once. The button says "You are currently logged in as {username}" | One step less, and who does not see the two pictures hears it | better | `PasswordResetController`, `RegistrationController`, `TopNavActions.vue` |
 
 ## Registration
 
@@ -23,6 +24,7 @@ Signing in is in `Pkp\Core\Http\Controllers\Auth`, what happens to accounts in `
 | 47 | Giving back a role takes away the submissions or reviews that go on, without a word (U03 A6) | A question first. Nobody is kept from it | It cannot be undone alone, if the role is not open | fix | `isInUse` in `Me\RoleController` |
 | 48 | The preferred public name is used in some places and not in others | `User::name()` uses it everywhere, also in lists and emails, in exactly the language it was written for. In others it is given and family name | One name for one person | choice, please review | `User::name()` |
 | 49 | `user/profile/{tab}` opens the tab, or "Identity" for some names | Leads to `user/profile#{tab}` | | fix | `routes/web/site/moved.php` |
+| 498 | "Your changes have been saved." after every form. The message for a new API key is in the tab. A picture is stored as soon as it is chosen. "File extension error." for a wrong one, elsewhere "You can't upload files of this type.", always in English | "Saved" beside the button. The key and its message stand above the list. The picture is stored with "Save". "Files of this type can not be uploaded." | As in all other forms | choice | `pages/profile` |
 
 ## Users of a journal
 

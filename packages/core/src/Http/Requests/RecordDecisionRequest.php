@@ -56,6 +56,12 @@ final class RecordDecisionRequest extends ApiRequest
         ];
     }
 
+    public function messages(): array
+    {
+        // Nobody chosen is an empty field like any other.
+        return ['letters.*.recipientIds.min' => __('validation.required')];
+    }
+
     /**
      * An account can be disabled while the editor writes. Then the letter goes to the others, and to nobody if there is
      * no other. Only people of this submission are looked up, so this says nothing about anybody else.
@@ -126,11 +132,12 @@ final class RecordDecisionRequest extends ApiRequest
 
         /** @var Submission $submission */
         $submission = $this->route('submission');
+        $required = Rule::requiredIf(is_array($this->input($name)));
 
         return [
             $name => [$recipients->isEmpty() ? 'prohibited' : $presence, 'array:subject,body,locale,recipientIds,cc,bcc,uploadIds,submissionFileIds,libraryFileIds'],
-            "$name.subject" => ["required_with:$name", 'string', 'max:255'],
-            "$name.body" => ["required_with:$name", 'string', new HasText],
+            "$name.subject" => [$required, 'string', 'max:255'],
+            "$name.body" => [$required, 'string', new HasText],
             "$name.locale" => ['nullable', Rule::in($submission->context->locales())],
             "$name.recipientIds" => ['array', 'min:1'],
             "$name.recipientIds.*" => ['integer:strict', 'distinct', Rule::in($recipients->pluck('user_id'))],

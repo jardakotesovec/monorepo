@@ -37,6 +37,8 @@ final class PublishingResource extends Resource
             'message' => $this->problems->isEmpty() ? $this->message : __('publication.publish.requirements'),
             // Whether an editor should look at them first. Without details the version gets the next number of its last stage.
             'needsDetails' => $this->version_stage === null || $this->date_published !== null,
+            // What it is called then, if nobody says it before.
+            'versionNameToCome' => app(VersionNumbers::class)->nameToCome($this->resource, $this->submission),
             'problems' => $this->problems->describe(),
             'warnings' => $this->warnings->describe(),
             'versions' => $this->versions(),

@@ -12,12 +12,8 @@ msgstr "DOAJ-vientilisäosa"
 msgid "plugins.importexport.doaj.description"
 msgstr "Vie julkaisu DOAJ-tietokantaan."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Jos haluat rekisteröidä artikkeleita OJS-järjestelmästä käsin, anna DOAJ API-"
-"avain. Ilman avainta voit edelleen ladata tiedot XML-muodossa ja viedä ne "
-"vierailemalla DOAJ:n verkkopalvelussa."
+msgstr "Jos haluat rekisteröidä artikkeleita OJS-järjestelmästä käsin, anna DOAJ API-avain. Ilman avainta voit edelleen ladata tiedot XML-muodossa ja viedä ne vierailemalla DOAJ:n verkkopalvelussa. API-avain löytyy DOAJ:n verkkopalvelusta."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API-avain"

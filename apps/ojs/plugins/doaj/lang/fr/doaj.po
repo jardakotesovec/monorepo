@@ -12,10 +12,7 @@ msgid "plugins.importexport.doaj.description"
 msgstr "Exporter les métadonnées des articles vers DOAJ."
 
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Si vous souhaitez enregistrer des articles depuis OJS, veuillez entrer votre "
-"clé API DOAJ. À défaut, l'export du format XML DOAJ reste possible, mais "
-"vous devez faire l'enregistrement chez DOAJ manuellement."
+msgstr "Si vous souhaitez enregistrer des articles depuis OJS, veuillez entrer votre clé API DOAJ. À défaut, l'export du format XML DOAJ reste possible, mais vous devez faire l'enregistrement chez DOAJ manuellement. Vous trouverez votre clé API sur votre page d'utilisateur ou d'utilisatrice de DOAJ."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "Clé API DOAJ"

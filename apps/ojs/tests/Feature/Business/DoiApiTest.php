@@ -14,6 +14,7 @@ use Pkp\Core\Enums\DoiStatus;
 use Pkp\Core\Enums\PublicationStatus;
 use Pkp\Core\Enums\ReviewMethod;
 use Pkp\Core\Enums\Role;
+use Pkp\Core\Enums\SubmissionLogEvent;
 use Pkp\Core\Enums\SubmissionStatus;
 use Pkp\Core\Enums\WorkflowStage;
 use Pkp\Core\Extensions\Contracts\DoiRegistrationAgency;
@@ -22,6 +23,7 @@ use Pkp\Core\Jobs\DepositDoi;
 use Pkp\Core\Models\Context as Journal;
 use Pkp\Core\Models\Contributor;
 use Pkp\Core\Models\Doi;
+use Pkp\Core\Models\EventLogEntry;
 use Pkp\Core\Models\Publication;
 use Pkp\Core\Models\ReviewAssignment;
 use Pkp\Core\Models\ReviewRound;
@@ -180,6 +182,7 @@ final class DoiApiTest extends TestCase
         $this->putJson($url, ['doi' => null])->assertOk()->assertJsonPath('data.doi', null);
         $this->assertNull($publication->refresh()->doi_id);
         $this->assertSame(0, Doi::count());
+        $this->assertSame(3, EventLogEntry::query()->where('event_type', SubmissionLogEvent::MetadataUpdated)->count(), 'Each of them is in the activity log.');
     }
 
     public function test_a_doi_typed_in_must_be_valid_and_unused(): void

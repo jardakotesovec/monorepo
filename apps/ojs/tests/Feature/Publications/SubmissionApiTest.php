@@ -511,7 +511,7 @@ final class SubmissionApiTest extends PublicationTestCase
         $this->getJson($this->to($submission))->assertJsonPath('data.publications.0.url', null)
             ->assertJsonPath('data.languageName', 'English')
             ->assertJsonPath('data.can.managePublicationFee', true);
-        $this->assertStringEndsWith("article/view/$submission->id/version/$submission->current_publication_id", $this->getJson($this->to($submission))->json('data.publications.0.previewUrl'));
+        $this->assertStringEndsWith("article/view/$submission->id", $this->getJson($this->to($submission))->json('data.publications.0.previewUrl'));
         // The others who manage do not need to look after it.
         $this->assertSame([], $codes());
         $this->assign($this->manager, $submission, Role::Manager);

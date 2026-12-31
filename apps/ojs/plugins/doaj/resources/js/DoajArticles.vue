@@ -61,6 +61,7 @@
 			<PkpTableColumn>
 				<span class="sr-only">{{ t('common.select') }}</span>
 			</PkpTableColumn>
+			<PkpTableColumn>{{ t('common.id') }}</PkpTableColumn>
 			<PkpTableColumn>{{ t('article.article') }}</PkpTableColumn>
 			<PkpTableColumn>{{ t('issue.issue') }}</PkpTableColumn>
 			<PkpTableColumn>{{ t('common.status') }}</PkpTableColumn>
@@ -74,6 +75,7 @@
 					:labelled-by="`doaj-${article.publicationId} doaj-version-${article.publicationId}`"
 					@change="(isChosen) => choose(article.publicationId, isChosen)"
 				/>
+				<PkpTableCell>{{ article.submissionId }}</PkpTableCell>
 				<PkpTableCell is-row-header>
 					<router-link
 						:id="`doaj-${article.publicationId}`"
@@ -114,7 +116,7 @@
 		</PkpTableBody>
 	</PkpTable>
 	<PkpTablePagination
-		v-if="pagination.pageCount > 1"
+		v-if="pagination.itemCount"
 		:pagination="pagination"
 		@set-page="(page) => (currentPage = page)"
 	/>

@@ -68,7 +68,10 @@ final class CitationStylesTest extends PageTestCase
             ->update(['primary_citation_style' => 'ieee', 'enabled_citation_styles' => ['ama'], 'enabled_citation_downloads' => ['ris']]);
 
         $this->visit("/physics/article/view/$article->submission_id")->assertSee('citationstylelanguage/get/ieee');
-        $this->visit("/physics/citationstylelanguage/get/ieee?$query")->assertOk()->assertSee('get/ama')->assertDontSee('get/apa')->assertDontSee('download/bibtex');
+        // The first one is only among the others if it was chosen for them, too.
+        $this->visit("/physics/citationstylelanguage/get/ieee?$query")->assertOk()->assertSee(__('plugins.generic.citationStyleLanguage.style.ama'))->assertDontSee(__('plugins.generic.citationStyleLanguage.style.ieee'))->assertDontSee('get/apa')->assertDontSee('download/bibtex');
+        // Beside another one it is there as the way back.
+        $this->visit("/physics/citationstylelanguage/get/ama?$query")->assertOk()->assertSee(__('plugins.generic.citationStyleLanguage.style.ama'))->assertSee(__('plugins.generic.citationStyleLanguage.style.ieee'));
         $this->visit("/physics/citationstylelanguage/get/apa?$query")->assertNotFound();
         $this->visit("/physics/citationstylelanguage/get/nonsense?$query")->assertNotFound();
         $this->visit("/physics/citationstylelanguage/download/bibtex?$query")->assertNotFound();

@@ -391,8 +391,5 @@ msgstr "There are no downloads to show yet."
 msgid "plugins.themes.eidos.article.downloadsAsTable"
 msgstr "Show the numbers as a table"
 
-msgid "plugins.themes.eidos.article.comment.hidden"
-msgstr "This comment is hidden from readers."
-
 msgid "plugins.themes.eidos.carousel.slide"
 msgstr "Show slide {$number} of {$total}"

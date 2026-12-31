@@ -80,7 +80,11 @@ onMounted(() => {
 });
 
 useRouter().afterEach((to) => {
-	const title = to.meta.title ? t(to.meta.title) : '';
+	const {title: ofPage, requires} = to.meta;
+	const key = isPageThere(session, requires)
+		? ofPage
+		: 'api.404.endpointNotFound';
+	const title = key ? t(key) : '';
 	const owner = session.owner.name || t('common.software');
 	document.title = [title, owner].filter(Boolean).join(' | ');
 });

@@ -81,7 +81,7 @@
         </div>
     </header>
     @if ($comment->status() !== CommentStatus::Approved)
-        <p class="comment-pending">{{ $comment->status() === CommentStatus::Waiting ? __('userComment.awaitingApprovalNotice') : __('plugins.themes.eidos.article.comment.hidden') }}</p>
+        <p class="comment-pending">{{ $comment->status() === CommentStatus::Waiting ? __('userComment.awaitingApprovalNotice') : __('userComment.hiddenNotice') }}</p>
     @endif
     <div class="comment-message" dir="auto"><x-html :value="$comment->comment_text" /></div>
 </article>

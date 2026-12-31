@@ -248,9 +248,6 @@ msgstr "Borítókép"
 msgid "editor.issues.pages"
 msgstr "Oldalak"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "A(z) \"{$title}\" című kéziratot elutasították és archiválták. Az összes értesítést elküldtük, kivéve azokat, amelyek küldését Ön kihagyta."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "A beküldés bármelyik szakaszban már feltöltött fájl hozzáadható a korrektúrázási listához az alul található Bevonva jelölőnégyzet bejelölésével és a Keresés gomb megnyomásával: az összes rendelkezésre álló fájl fel lesz sorolva, és ki lehet választani a felvételhez."
 

@@ -240,10 +240,6 @@ msgstr "Мұқаба суреті"
 msgid "editor.issues.pages"
 msgstr "Беттер"
 
-#, fuzzy
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "{$title} материал қабылданбады және архивке жіберілді."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Материалды жіберудің кез-келген кезеңінде жүктелген барлық файлдарды \"Корректура\" тізіміне қосуға болады, ол үшін төмендегі \"Қосу\" белгісін қойып, \"Іздеу\" батырмасын басыңыз: барлық қол жетімді файлдар тізімде көрсетіледі және оларды қосу үшін таңдауға болады."
 

@@ -248,9 +248,6 @@ msgstr "Vignette"
 msgid "editor.issues.pages"
 msgstr "Pages"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "La soumission « {$title} » a été refusée et archivée. Toutes les notifications ont été envoyées, sauf celles que vous avez choisi d'ignorer."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Chaque fichier qui a déjà été chargé lors d'une étape précédente de la soumission peut être ajouté à la liste de vérification des épreuves en cochant la case \"Inclure\" ci-dessous et en cliquant sur \"Rechercher\". Tous les fichiers disponibles seront affichés et pourront être sélectionnés."
 

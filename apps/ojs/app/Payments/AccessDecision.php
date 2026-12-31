@@ -15,6 +15,8 @@ final readonly class AccessDecision
         public ?Price $articlePrice = null,
         /** What the whole issue costs. Null if it cannot be bought. */
         public ?Price $issuePrice = null,
+        /** Signing in is not enough. False if the text is open to everybody who does. */
+        public bool $needsSubscription = false,
     ) {}
 
     public static function grant(AccessReason $reason): self
@@ -22,9 +24,9 @@ final readonly class AccessDecision
         return new self(true, $reason);
     }
 
-    public static function refuse(AccessReason $reason, ?Price $articlePrice = null, ?Price $issuePrice = null): self
+    public static function refuse(AccessReason $reason, ?Price $articlePrice = null, ?Price $issuePrice = null, bool $needsSubscription = false): self
     {
-        return new self(false, $reason, $articlePrice, $issuePrice);
+        return new self(false, $reason, $articlePrice, $issuePrice, $needsSubscription);
     }
 
     /** @return array<string, mixed> for the API */

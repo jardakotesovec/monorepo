@@ -56,8 +56,14 @@
 						:options="userGroupOptions"
 					/>
 				</div>
+				<div v-if="isOnMasthead" class="mb-6">
+					<div class="text-base-bold">{{ t('manager.setup.masthead') }}</div>
+					<div class="mt-1">{{ t('invitation.masthead.show') }}</div>
+				</div>
 				<div v-if="suggestedAccount" class="flex items-center gap-x-4">
-					<span class="text-lg-bold">{{ suggestedAccount.name }}</span>
+					<span class="text-lg-bold">
+						{{ withAddress(suggestedAccount.name, suggestedAccount, t) }}
+					</span>
 					<PkpButton
 						:is-disabled="isEnrolling"
 						@click="enroll(suggestedAccount)"
@@ -129,7 +135,7 @@ const props = defineProps({
 const closeModal = inject('closeModal');
 const {t} = useLocalize();
 const {notify} = useNotify();
-const {buildRequestForm, buildCreateForm, getUserGroupOptions} =
+const {buildRequestForm, buildCreateForm, getUserGroupOptions, isOnMasthead} =
 	useAddReviewerForms(props);
 
 /** search, enroll, create or request */

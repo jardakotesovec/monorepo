@@ -1077,7 +1077,7 @@ msgid "user.role.subEditors"
 msgstr "Moderatörler"
 
 msgid "submission.event.submissionSubmitted"
-msgstr "İlk gönderi tamamlandı."
+msgstr "Ön baskı gönderildi"
 
 msgid "section.sections"
 msgstr "Dergi Bölümleri"

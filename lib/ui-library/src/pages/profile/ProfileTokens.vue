@@ -78,12 +78,14 @@ import {useDate} from '@/composables/useDate';
 import {useFetch} from '@/composables/useFetch';
 import {useFormModal} from '@/composables/useFormModal';
 import {useLocalize} from '@/composables/useLocalize';
+import {useNotify} from '@/composables/useNotify';
 import {useUrl} from '@/composables/useUrl';
 
 const {t} = useLocalize();
 const {formatShortDate} = useDate();
 const {openForm} = useFormModal();
 const {confirmRequest} = useConfirmedRequest();
+const {notify} = useNotify();
 
 const {apiUrl} = useUrl('me/tokens');
 const {data, fetch} = useFetch(apiUrl);
@@ -143,6 +145,7 @@ function deleteToken(id) {
 		confirmLabel: t('common.delete'),
 		onDone: () => {
 			newToken.value = null;
+			notify(t('common.changesSaved'), 'success');
 			return fetch();
 		},
 	});

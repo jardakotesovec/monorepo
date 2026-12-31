@@ -471,9 +471,6 @@ msgstr "Сторінки"
 msgid "editor.publicIdentificationExistsForTheSameType"
 msgstr "Публічний ідентифікатор '{$publicIdentifier}' вже існує для іншого об'єкту того ж типу. Будь ласка, оберіть унікальні ідентифікатори того ж типу на Вашому сервері."
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "Подання \"{$title}\" було відхилено та надіслано в архіви. Усі сповіщення надіслано, крім тих, які ви вирішили пропустити."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Усі файли, які були вивантажені на будь-якій стадії подання рукопису, можуть бути додані в список для корегування, для чого потрібно поставити галочку \"Включити\" нижче і клікнути на кнопці \"Пошук\": усі доступні файли будуть показані в списку й можуть бути обрані для включення."
 
@@ -790,6 +787,9 @@ msgstr "Не вимагати тез"
 
 msgid "manager.sections.alertDelete"
 msgstr "Перш ніж цей розділ можна буде видалити, ви повинні перемістити препринти, опубліковані в ньому, в інший розділ."
+
+msgid "manager.sections.confirmDeactivateSection.error"
+msgstr "Принаймні один розділ має бути активним. Перейдіть до налаштувань робочого процесу, щоб вимкнути всі надсилання на цей сервер."
 
 msgid "manager.sections.confirmDelete"
 msgstr "Ви впевнені, що хочете остаточно видалити цей розділ?"
@@ -1245,6 +1245,12 @@ msgstr "Опублікувати"
 msgid "publication.publish.confirmation"
 msgstr "Всі вимоги виконано. Ви впевнені, що хочете це опублікувати?"
 
+msgid "publication.publish.relationStatus.published"
+msgstr "Цей препринт <a href='{$vorDoi}' target='_blank'>опубліковано</a>."
+
+msgid "publication.publish.relationStatus.published.noDoi"
+msgstr "Цей препринт опубліковано, але ще немає DOI."
+
 msgid "publication.publish.requirements"
 msgstr "Перш ніж це можна буде опублікувати, необхідно виконати наступні вимоги."
 
@@ -1455,8 +1461,14 @@ msgstr "URL контенту, що розміщується на зовнішн�
 msgid "submission.layout.galley.remotelyHostedContent"
 msgstr "Ця гранка буде доступна на окремому вебсайті."
 
+msgid "submission.layout.viewGalley"
+msgstr "Дивитись верстку"
+
 msgid "submission.license.description"
 msgstr "Ліцензію буде автоматично встановлено на <a href='{$licenseUrl}' target='_blank'>{$licenseName}</a>, коли це буде опубліковано."
+
+msgid "submission.licenseSection.description"
+msgstr "Будь ласка, виберіть ліцензію для застосування до вашого препринта, коли він буде опублікований."
 
 msgid "submission.licenseUrl.missing"
 msgstr "Ліцензія не вибрана."
@@ -1629,7 +1641,7 @@ msgid "section.default.abbrev"
 msgstr "ПРЕ"
 
 msgid "submission.event.submissionSubmitted"
-msgstr "Початкове надсилання подання завершено."
+msgstr "Препринт готовий"
 
 msgid "emails.submissionNeedsEditor.body"
 msgstr "<p>Шановний(на) {$recipientName}!</p><p>Це подання надіслано, але редактора не призначено:</p><p><a href=\"{$submissionUrl}\">\"{$submissionTitle}\".</a><br />{$authors}</p><p><b>Анотація</b></p>{$submissionAbstract}<p>Будь ласка, призначте редактора, який відповідатиме за подання, клацнувши заголовок вище та призначивши редактора в розділі «Учасники».</p><hr><p>Це автоматичний електронний лист від <a href=\"{$contextUrl}\">\"{$contextName}\"</a>. </p>"

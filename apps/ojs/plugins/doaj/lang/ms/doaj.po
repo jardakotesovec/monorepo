@@ -12,13 +12,8 @@ msgstr "Plugin Eksport DOAJ"
 msgid "plugins.importexport.doaj.description"
 msgstr "Eksport Jurnal untuk DOAJ."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Sekiranya anda ingin mendaftarkan artikel dari dalam OJS, sila masukkan "
-"Kunci API DOAJ anda. Jika tidak, anda masih dapat mengeksport ke format DOAJ "
-"XML tetapi anda tidak dapat mendaftarkan artikel anda dengan DOAJ dari dalam "
-"OJS."
+msgstr "Sekiranya anda ingin mendaftarkan artikel dari dalam OJS, sila masukkan Kunci API DOAJ anda. Jika tidak, anda masih dapat mengeksport ke format DOAJ XML tetapi anda tidak dapat mendaftarkan artikel anda dengan DOAJ dari dalam OJS. Anda akan menemui kunci API anda di halaman pengguna DOAJ anda."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "Kunci API DOAJ"

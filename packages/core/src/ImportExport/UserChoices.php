@@ -42,7 +42,8 @@ final readonly class UserChoices implements Choices
         return [
             'id' => $user->id,
             'title' => $user->name() ?: (string) $user->id,
-            'note' => $user->email,
+            // Two people can have one name.
+            'note' => "$user->username · $user->email",
         ];
     }
 }

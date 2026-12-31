@@ -243,9 +243,6 @@ msgstr "Azaleko irudia"
 msgid "editor.issues.pages"
 msgstr "Orrialdeak"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "Bidalketa, {$title}, baztertu eta artxibora bidali da. Jakinarazpen guztiak bidali dira, saltatzea aukeratu dituzunak izan ezik."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Dagoeneko bidalketaren edozein fasetan kargatu den edozein fitxategi proba-zuzenketen zerrendara gehi daiteke \"Sartu\" izeneko hurrengo laukia markatuz eta \"Bilatu\"-n klik eginez. Eskuragarri dauden fitxategi guztiak zerrendatuko dira eta sartzeko aukera izango dute."
 

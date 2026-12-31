@@ -12,12 +12,8 @@ msgstr "Wtyczka eksportu DOAJ"
 msgid "plugins.importexport.doaj.description"
 msgstr "Eksportuj czasopismo do DOAJ."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Jeśli chciałbyś(abyś) zarejestrować artykuły z OJS, włącz swój klucz API "
-"DOAJ. Możesz też również eksportować metadane do pliku DOAJ XML, ale nie "
-"możesz takiego pliku wysłać do DOAJ z OJS."
+msgstr "Jeśli chciałbyś(abyś) zarejestrować artykuły z OJS, włącz swój klucz API DOAJ. Możesz też również eksportować metadane do pliku DOAJ XML, ale nie możesz takiego pliku wysłać do DOAJ z OJS. Klucz API znajdziesz na stronie użytkownika w DOAJ."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "Klucz API DOAJ"

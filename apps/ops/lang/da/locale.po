@@ -248,9 +248,6 @@ msgstr "Forsidebillede"
 msgid "editor.issues.pages"
 msgstr "Sider"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "Indsendelsen, {$title}, er blevet afvist og sendt til arkiverne. Alle meddelelser er blevet sendt, undtagen nogen du har valgt at springe over."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Enhver fil, der allerede er blevet uploadet til et af indsendelsestrinnene kan tilføjes korrekturlæsningslisten ved nedenfor at markere afkrydsningsfeltet ud for 'Inkludér' og klikke 'Søg': Alle tilgængelige filer vil stå opført og kan tilvælges."
 

@@ -16,12 +16,23 @@ final readonly class WorkCitation
         return $this->settings->get('primary_citation_style');
     }
 
-    /** @return array<string, string> addresses of the page with the citation, by style */
-    public function styles(): array
+    /** The one that readers see first can be missing among those they choose from. */
+    public function has(string $style): bool
     {
-        $chosen = [$this->primaryStyle(), ...$this->settings->get('enabled_citation_styles')];
+        return $style === $this->primaryStyle() || isset($this->styles()[$style]);
+    }
 
-        return collect(Styles::LABELS)->only($chosen)
+    /**
+     * Those that readers choose from. Beside another one the first is always there, so that there is a way back to it.
+     *
+     * @param  string|null  $active  the one that is shown, if it is not the first
+     * @return array<string, string> addresses of the page with the citation, by style
+     */
+    public function styles(?string $active = null): array
+    {
+        $back = in_array($active, [null, $this->primaryStyle()], true) ? [] : [$this->primaryStyle()];
+
+        return collect(Styles::LABELS)->only([...$this->settings->get('enabled_citation_styles'), ...$back])
             ->map(fn (string $label, string $style) => Styles::address($this->cited, $style))->all();
     }
 

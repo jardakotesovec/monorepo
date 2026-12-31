@@ -320,9 +320,6 @@ msgstr "Pages"
 msgid "editor.publicIdentificationExistsForTheSameType"
 msgstr "L'identifiant public « {$publicIdentifier} » existe déjà pour un autre objet de même type. Veuillez choisir des identifiants uniques pour les objets de même type au sein de votre serveur."
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "La soumission {$title} a été refusée et archivée. Toutes les notifications seront envoyées, à l'exception de celles que vous avez choisi d'ignorer."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Tous les fichiers qui ont déjà été téléversés à n'importe quelle étape de soumission peuvent être ajoutés à la liste de vérification des épreuves en cochant la case « Inclure » ci-dessous et en cliquant sur « Rechercher » : tous les fichiers disponibles seront répertoriés et pourront être sélectionnés pour inclusion."
 
@@ -1208,7 +1205,7 @@ msgid "section.default.abbrev"
 msgstr "PRE"
 
 msgid "submission.event.submissionSubmitted"
-msgstr "Soumission initiale complétée."
+msgstr "Prépublication soumise"
 
 msgid "emails.submissionNeedsEditor.body"
 msgstr "<p>{$recipientName},</p><p>La soumission suivante a été soumise et aucun-e rédacteur-trice ne lui est assigné-e.</p><p><a href=\"{$submissionUrl}\">{$submissionTitle}</a><br />{$authors}</p><p><b>Abstract</b></p>{$submissionAbstract}<p>S'il vous plait, assignez un-e rédacteur-trice qui sera responsable de la soumission. </p><hr><p>Ceci est un courriel automatique de <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"

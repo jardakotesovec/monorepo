@@ -2,7 +2,7 @@ import {useLocalize} from '@/composables/useLocalize';
 import {t} from '@/utils/i18n';
 import {getCreativeCommonsLicenses} from '@/utils/licenses';
 import {submittingOfAuthors, workflowOfAuthors} from './posting.js';
-import {addRelationFields} from './relation/relationFields.js';
+import {addRelationFields, reviewRelation} from './relation/relationFields.js';
 import {settingsFields} from './settingsFields.js';
 
 const {tk} = useLocalize();
@@ -13,33 +13,41 @@ const {tk} = useLocalize();
  */
 export async function extendEditorial(registry) {
 	// Many modules of the library read window.pkp when they are loaded, and it is only there by now.
-	const {default: GalleyManager} = await import(
-		'@/managers/GalleyManager/GalleyManager.vue'
-	);
+	const [
+		{default: GalleyManager},
+		{default: WizardReviewGalleys},
+		{galleysOfAuthors, viewGalley},
+	] = await Promise.all([
+		import('@/managers/GalleyManager/GalleyManager.vue'),
+		import('./WizardReviewGalleys.vue'),
+		import('./galleys/galleysOfAuthors.js'),
+	]);
 
 	// The first step, see GalleysStep.php.
 	registry.addWizardSection({
 		step: 'galleys',
 		name: 'galleys',
-		label: tk('submission.layout.galleys'),
+		label: tk('submission.files'),
 		component: GalleyManager,
-		reviewComponent: GalleyManager,
+		reviewComponent: WizardReviewGalleys,
 	});
 
 	// On the workflow page both have a part of their own.
 	registry.addPublicationFields({
-		name: 'wizardRelation',
-		label: tk('publication.relation.label'),
-		wizardStep: 'details',
-		addFields: addRelationFields,
+		name: 'wizardLicense',
+		label: tk('submission.license'),
+		wizardStep: 'editors',
+		addFields: addLicenseField,
 		isShown: () => false,
 	});
 	registry.addPublicationFields({
-		name: 'wizardLicense',
-		label: tk('submission.license'),
-		wizardStep: 'details',
-		addFields: addLicenseField,
+		name: 'wizardRelation',
+		label: tk('publication.relation.label'),
+		wizardStep: 'editors',
+		addFields: addRelationFields,
 		isShown: () => false,
+		// Both in one sentence
+		review: {relationStatus: reviewRelation, vorDoi: null},
 	});
 
 	Object.entries(workflowOfAuthors).forEach(([name, extend]) =>
@@ -48,6 +56,11 @@ export async function extendEditorial(registry) {
 	Object.entries(submittingOfAuthors).forEach(([name, extend]) =>
 		registry.storeExtendFn('submissionWizardPage', name, extend),
 	);
+
+	Object.entries(galleysOfAuthors).forEach(([name, extend]) =>
+		registry.storeExtendFn('galleyManager', name, extend),
+	);
+	registry.storeAddFn('galleyManager', 'galleyView', viewGalley);
 
 	Object.entries(settingsFields).forEach(([form, addFields]) =>
 		registry.extendForm(form, addFields),
@@ -59,6 +72,7 @@ export function addLicenseField(form, {publication}) {
 	form.addField('licenseUrl', {
 		component: 'field-radio-input',
 		label: t('submission.license'),
+		description: t('submission.licenseSection.description'),
 		isRequired: true,
 		options: [
 			...getCreativeCommonsLicenses(),

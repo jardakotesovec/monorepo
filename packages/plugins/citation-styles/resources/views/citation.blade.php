@@ -1,3 +1,4 @@
+@use('Illuminate\Support\Arr')
 <x-layout.basic :$head :title="__('submission.howToCite')">
     <p><a class="link" href="{{ $back }}"><x-title :value="$title" /></a></p>
 
@@ -11,7 +12,7 @@
             <span class="copied" role="status" hidden>{{ __('common.copied') }}</span>
         </button>
 
-        @if (count($styles) > 1)
+        @if (Arr::except($styles, $active) !== [])
             <nav aria-labelledby="citation-styles">
                 <h2 class="citation-heading" id="citation-styles">{{ __('submission.howToCite.citationFormats') }}</h2>
                 <ul class="citation-choices">

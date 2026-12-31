@@ -240,9 +240,6 @@ msgstr "मुखपृष्ठप्रतिमा"
 msgid "editor.issues.pages"
 msgstr "पृष्ठे"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "{$title} हे सादरीकरण नाकारले जाऊन संग्रहीत केले गेले आहे. तुम्ही वगळलेल्या पर्यायांव्यतिरिक्त इतर सगळ्या सूचना पाठवल्या गेल्या आहेत."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "सादर केलेल्या आणि कोणत्याही टप्प्यावर पोहोचलेल्या फाईल्स मुद्रण दोष शुद्धी (प्रूफरीडिंग) सूचीमध्ये चेकबॉक्स चेक करून समाविष्ट करता येतात. 'शोधा' वर क्लिक करून सर्व उपलब्ध फाईल्स सूचीबद्ध केल्या जातील आणि समावेशासाठी निवडता येतील."
 

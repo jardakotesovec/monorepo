@@ -12,12 +12,8 @@ msgstr "Plugiciel d'exportation DOAJ"
 msgid "plugins.importexport.doaj.description"
 msgstr "Exporter la revue vers DOAJ."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Si vous souhaitez enregistrer des articles à partir d'OJS, veuillez entrer "
-"votre clé API DOAJ. Sinon, vous pourrez toujours exporter en format XML "
-"DOAJ, mais vous ne pourrez pas enregistrer vos articles avec DOAJ depuis OJS."
+msgstr "Si vous souhaitez enregistrer des articles à partir d'OJS, veuillez entrer votre clé API DOAJ. Sinon, vous pourrez toujours exporter en format XML DOAJ, mais vous ne pourrez pas enregistrer vos articles avec DOAJ depuis OJS. Vous trouverez votre clé API sur votre page d'utilisateur-trice du site de DOAJ."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "Clé API DOAJ"

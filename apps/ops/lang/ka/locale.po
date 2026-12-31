@@ -240,10 +240,6 @@ msgstr "ყდის სურათი"
 msgid "editor.issues.pages"
 msgstr "გვერდები"
 
-#, fuzzy
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "გაგზავნა, {$title}, უარყოფილია და გაგზავნილია არქივში."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "ყველა ფაილი, რომლებიც უკვე ჩაიტვირთა მასალის გაგზავნის ნებისმიერ ეტაპზე, შესაძლოა დაემატოს სიაში „კორექტურა“, ამისათვის უნდა მონიშნოთ თოლია „ჩართვა“ და დააჭიროთ ღილაკზე „ძებნა“: ყველა ხელმისაწვდომი ფაილი ნაჩვენები იქნება სიაში და ხელმისაწვდომი იქნება დამატებისათვის."
 

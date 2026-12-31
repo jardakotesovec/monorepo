@@ -28,7 +28,7 @@
 						{{ t('editor.issues.useJournalSectionOrder') }}
 					</PkpButton>
 					<PkpButton v-if="store.canOrder" @click="store.startOrdering">
-						{{ t('common.order') }}
+						{{ t('grid.action.order') }}
 					</PkpButton>
 				</template>
 			</div>
@@ -39,7 +39,9 @@
 			</TableColumn>
 			<TableColumn>
 				<span class="sr-only">
-					{{ store.isOrdering ? t('common.order') : t('common.moreActions') }}
+					{{
+						store.isOrdering ? t('grid.action.order') : t('common.moreActions')
+					}}
 				</span>
 			</TableColumn>
 		</TableHeader>

@@ -126,10 +126,14 @@ abstract class TestCase extends CoreTestCase
     /** @param array<string, mixed> $details */
     protected function addFile(string $stage, string $name, array $details = []): int
     {
-        $upload = $this->post($this->url('uploads'), ['file' => UploadedFile::fake()->createWithContent($name, "%PDF-1.4 $name")], ['Accept' => 'application/json'])
+        return $this->postJson($this->to('files'), ['uploadId' => $this->upload($name), 'fileStage' => $stage, 'genreId' => $this->server->genres()->orderBy('genre_id')->first()->id, ...$details])
             ->assertCreated()->json('data.id');
+    }
 
-        return $this->postJson($this->to('files'), ['uploadId' => $upload, 'fileStage' => $stage, 'genreId' => $this->server->genres()->orderBy('genre_id')->first()->id, ...$details])
+    /** A file that belongs to nothing yet. */
+    protected function upload(string $name): string
+    {
+        return $this->post($this->url('uploads'), ['file' => UploadedFile::fake()->createWithContent($name, "%PDF-1.4 $name")], ['Accept' => 'application/json'])
             ->assertCreated()->json('data.id');
     }
 

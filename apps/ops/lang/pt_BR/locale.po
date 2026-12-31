@@ -496,9 +496,6 @@ msgstr "Páginas"
 msgid "editor.publicIdentificationExistsForTheSameType"
 msgstr "O identificador público '{$publicIdentifier}' já existe para outro objeto do mesmo tipo. Escolha identificadores exclusivos para os objetos do mesmo tipo no seu servidor."
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "A submissão, {$title}, foi rejeitada e enviada aos arquivos. Todas as notificações foram enviadas, exceto aquelas que você optou por ignorar."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Quaisquer arquivos que já tenham sido transferidos para qualquer etapa da submissão podem ser adicionados à listagem de Leitura de Prova marcando-se a caixa de seleção Incluir abaixo e clicando-se em Busca: todos os arquivos disponíveis serão listados e podem ser escolhidos para inclusão."
 
@@ -818,6 +815,9 @@ msgstr "Não exigir resumos"
 
 msgid "manager.sections.alertDelete"
 msgstr "Antes de eliminar esta série, você deve mover os preprints postados nesta série para outra série."
+
+msgid "manager.sections.confirmDeactivateSection.error"
+msgstr "Pelo menos uma série deve estar ativa. Visite as configurações de fluxo de trabalho para desabilitar todas as submissões para esse servidor."
 
 msgid "manager.sections.confirmDelete"
 msgstr "Está seguro de que deseja eliminar esta seção de forma permanente?"
@@ -1274,6 +1274,12 @@ msgstr "Postar"
 msgid "publication.publish.confirmation"
 msgstr "Todos os requisitos foram cumpridos. Está seguro de que deseja postar?"
 
+msgid "publication.publish.relationStatus.published"
+msgstr "Este preprint foi <a href='{$vorDoi}' target='_blank'>publicado</a>."
+
+msgid "publication.publish.relationStatus.published.noDoi"
+msgstr "Este preprint foi publicado, mas ainda não há DOI disponível."
+
 msgid "publication.publish.requirements"
 msgstr "Os seguinte requerimentos precisam ser cumpridos para que esse manuscrito possa ser postado."
 
@@ -1486,8 +1492,14 @@ msgstr "URL do conteúdo hospedado remotamente"
 msgid "submission.layout.galley.remotelyHostedContent"
 msgstr "Esta composição final estará disponível em outro site."
 
+msgid "submission.layout.viewGalley"
+msgstr "Visualizar Composição"
+
 msgid "submission.license.description"
 msgstr "A licença será configurada automaticamente para <a href='{$licenseUrl}' target='_blank'>{$licenseName}</a> quando este manuscrito for postado."
+
+msgid "submission.licenseSection.description"
+msgstr "Selecione a licença a ser aplicada à seu preprint quando ele for publicado."
 
 msgid "submission.licenseUrl.missing"
 msgstr "Nenhuma licença selecionada."
@@ -1681,7 +1693,7 @@ msgid "section.default.abbrev"
 msgstr "PRE"
 
 msgid "submission.event.submissionSubmitted"
-msgstr "Submissão inicial concluída."
+msgstr "Preprint submetido"
 
 msgid "emails.submissionNeedsEditor.subject"
 msgstr "Uma nova submissão precisa que um editor seja designado: \"{$submissionTitle}\""

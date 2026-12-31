@@ -14,10 +14,7 @@ msgstr ""
 "пристап (DOAJ)."
 
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"За да регистрирате статии со DOAJ директно од OJS, внесете го вашиот DOAJ "
-"API клуч. Без API клуч, сепак можете да ги извезувате статиите во DOAJ XML "
-"формат, но ќе треба сами да ги поднесете на DOAJ."
+msgstr "За да регистрирате статии со DOAJ директно од OJS, внесете го вашиот DOAJ API клуч. Без API клуч, сепак можете да ги извезувате статиите во DOAJ XML формат, но ќе треба сами да ги поднесете на DOAJ. Можете да го најдете вашиот API клуч на вашата корисничка страница на DOAJ."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API клуч"

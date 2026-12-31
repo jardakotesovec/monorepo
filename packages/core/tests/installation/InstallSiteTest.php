@@ -47,7 +47,9 @@ final class InstallSiteTest extends TestCase
         $this->assertSame(count(require database_path('data/email_templates.php')), DefaultEmailTemplate::query()->where('locale', 'en')->count());
         $french = DefaultEmailTemplate::query()->where('locale', 'fr_CA')->get();
         $this->assertNotEmpty($french);
-        $this->assertEmpty($french->filter(fn ($email) => blank($email->body) || str_contains($email->body, '{$journalName}')));
+        $this->assertEmpty($french->filter(fn ($email) => str_contains($email->body, '{$journalName}')));
+        // Managers read the name in their language, also where nobody has translated the text. Then it has neither part.
+        $this->assertEmpty($french->filter(fn ($email) => blank($email->name) || blank($email->subject) !== blank($email->body)));
     }
 
     public function test_it_does_not_install_twice(): void

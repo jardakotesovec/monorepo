@@ -25,7 +25,7 @@ final readonly class CitationController
     {
         $cited = $this->kind->cited($this->work($request, $context), $request);
         $citation = $this->citation($cited);
-        abort_unless(isset($citation->styles()[$style]), 404);
+        abort_unless($citation->has($style), 404);
 
         if ($request->query('return') === 'json') {
             return response()->json(['status' => true, 'content' => $citation->html($style)]);
@@ -37,7 +37,7 @@ final readonly class CitationController
             'back' => $cited->page,
             'citation' => $citation->html($style),
             'active' => $style,
-            'styles' => $citation->styles(),
+            'styles' => $citation->styles($style),
             'downloads' => $citation->downloads(),
         ]);
     }

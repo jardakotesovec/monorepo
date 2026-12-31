@@ -22,7 +22,7 @@ foreach ([
     'login/index' => 'login',
     'login/signIn' => 'login',
     'login/requestResetPassword' => 'login/lostPassword',
-    'login/signOutAsUser' => '',
+    'login/signOutAsUser' => 'login',
     'oai/index' => 'oai',
     'reviewResponse/requestAuthorResponse' => 'submissions',
     'search/index' => 'search',

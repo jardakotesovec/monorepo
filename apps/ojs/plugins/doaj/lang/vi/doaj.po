@@ -12,12 +12,8 @@ msgstr "Plugin xuất DOAJ"
 msgid "plugins.importexport.doaj.description"
 msgstr "Tạp chí xuất cho DOAJ."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Nếu bạn muốn đăng ký các bài báo từ trong OJS, vui lòng nhập Khóa API DOAJ "
-"của bạn. Khác, bạn vẫn có thể xuất thành định dạng XML DOAJ nhưng bạn không "
-"thể đăng ký các bài viết của mình với DOAJ từ trong OJS."
+msgstr "Nếu bạn muốn đăng ký các bài báo từ trong OJS, vui lòng nhập Khóa API DOAJ của bạn. Khác, bạn vẫn có thể xuất thành định dạng XML DOAJ nhưng bạn không thể đăng ký các bài viết của mình với DOAJ từ trong OJS. Bạn sẽ tìm thấy khóa API của mình trên trang người dùng DOAJ."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "Khóa API DOAJ"

@@ -1,4 +1,5 @@
 <template>
+	<p v-if="description" class="mb-8 text-base-normal">{{ description }}</p>
 	<BuiltForm
 		:id="`profile_${id}`"
 		:key="round"
@@ -19,6 +20,8 @@ const props = defineProps({
 	id: {type: String, required: true},
 	/** See BuiltForm */
 	build: {type: Function, required: true},
+	/** Above the form */
+	description: {type: String, default: ''},
 	/** Whether the form is empty again after it was sent, as that for the password */
 	startsAgain: {type: Boolean, default: false},
 });

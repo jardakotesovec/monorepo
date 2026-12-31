@@ -87,6 +87,14 @@ final class UsersXmlTest extends ToolTestCase
         $this->assertSame(['date_validated' => null, 'auth_str' => null], User::query()->where('username', 'lise')->sole()->only('date_validated', 'auth_str'));
     }
 
+    public function test_two_people_with_one_name_can_be_told_apart(): void
+    {
+        $user = $this->fullUser();
+
+        $this->actingAs($this->manager)->getJson('/api/v2/journals/physics/tools/users/operations/users/choices?search=lise')->assertOk()
+            ->assertJsonPath('data.0.id', $user->id)->assertJsonPath('data.0.note', "lise · $user->email");
+    }
+
     public function test_only_people_of_the_journal_are_exported(): void
     {
         $elsewhere = $this->userWithRole(Role::Author, $this->newJournal('chemistry'));

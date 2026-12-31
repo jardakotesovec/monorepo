@@ -555,9 +555,6 @@ msgstr "This review is publicly visible. Saving your changes will update it imme
 msgid "editor.submission.addStageParticipant.userGroup"
 msgstr "Who is assigned to a submission can work on it as far as the role allows. This is commonly reserved for moderators and authors."
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "The submission, {$title}, has been declined and sent to the archives. The author has been notified, unless you chose to skip that email."
-
 msgid "editor.submission.decision.initialDecline.description"
 msgstr "This submission will be declined and archived. It will not be posted."
 
@@ -667,7 +664,7 @@ msgid "emails.passwordResetConfirm.subject"
 msgstr "Password Reset Confirmation"
 
 msgid "emails.statisticsReportNotification.body"
-msgstr "\n{$recipientName}, <br />\n<br />\nYour preprint health report for {$month}, {$year} is now available. Your key stats for this month are below.<br />\n<ul>\n\t<li>New submissions this month: {$newSubmissions}</li>\n\t<li>Declined submissions this month: {$declinedSubmissions}</li>\n\t<li>Preprints posted this month: {$acceptedSubmissions}</li>\n\t<li>Total submissions in the system: {$totalSubmissions}</li>\n</ul>\nLogin to the the preprint server to view more detailed <a href=\"{$editorialStatsLink}\">trends</a> and <a href=\"{$publicationStatsLink}\">posted preprint stats</a>. A full copy of this month's trends is attached.<br />\n<br />\nSincerely,<br />\n{$contextSignature}"
+msgstr "\n{$recipientName}, <br />\n<br />\nYour preprint health report for {$month}, {$year} is now available. Your key stats for this month are below.<br />\n<ul>\n\t<li>New submissions this month: {$newSubmissions}</li>\n\t<li>Declined submissions this month: {$declinedSubmissions}</li>\n\t<li>Preprints posted this month: {$acceptedSubmissions}</li>\n\t<li>Total submissions in the system: {$totalSubmissions}</li>\n</ul>\nLogin to the preprint server to view more detailed <a href=\"{$editorialStatsLink}\">trends</a> and <a href=\"{$publicationStatsLink}\">posted preprint stats</a>. A full copy of this month's trends is attached.<br />\n<br />\nSincerely,<br />\n{$contextSignature}"
 
 msgid "emails.statisticsReportNotification.subject"
 msgstr "Preprint Server activity for {$month}, {$year}"
@@ -959,6 +956,9 @@ msgstr "Do not require abstracts"
 
 msgid "manager.sections.alertDelete"
 msgstr "Before this section can be deleted, you must move preprints posted within it into other section."
+
+msgid "manager.sections.confirmDeactivateSection.error"
+msgstr "At least one section must be active. Visit the workflow settings to disable all submissions to this server."
 
 msgid "manager.sections.confirmDelete"
 msgstr "Are you sure you want to permanently delete this section?"
@@ -1473,6 +1473,15 @@ msgstr "The submission was scheduled to be posted."
 msgid "publication.event.unpublished"
 msgstr "The submission was unposted."
 
+msgid "editor.submission.workflowDecision.published"
+msgstr "A version of the preprint has been posted or is scheduled for posting. Unpost it first."
+
+msgid "api.publication.403.alreadyUnpublished"
+msgstr "The version you want to unpost has not been posted."
+
+msgid "api.publication.403.cantDeletePublished"
+msgstr "You must unpost this version before you can delete it."
+
 msgid "publication.event.versionPublished"
 msgstr "A new version was posted."
 
@@ -1511,6 +1520,12 @@ msgstr "Post"
 
 msgid "publication.publish.confirmation"
 msgstr "All requirements have been met. Are you sure you want to post this?"
+
+msgid "publication.publish.relationStatus.published"
+msgstr "This preprint has been <a href='{$vorDoi}' target='_blank'>published</a>."
+
+msgid "publication.publish.relationStatus.published.noDoi"
+msgstr "This preprint has been published, but no DOI is available yet."
 
 msgid "publication.publish.requirements"
 msgstr "The following requirements must be met before this can be posted."
@@ -1785,8 +1800,14 @@ msgstr "URL of remotely-hosted content"
 msgid "submission.layout.galley.remotelyHostedContent"
 msgstr "This galley will be available at a separate website."
 
+msgid "submission.layout.viewGalley"
+msgstr "View Galley"
+
 msgid "submission.license.description"
 msgstr "The license will be set automatically to <a href='{$licenseUrl}' target='_blank'>{$licenseName}</a> when this is posted."
+
+msgid "submission.licenseSection.description"
+msgstr "Please select the license to apply to your preprint when it is posted."
 
 msgid "submission.list.assignEditor"
 msgstr "Assign Moderator"
@@ -2059,7 +2080,7 @@ msgid "section.default.policy"
 msgstr ""
 
 msgid "submission.event.submissionSubmitted"
-msgstr "Initial submission completed."
+msgstr "Preprint submitted"
 
 msgid "submission.citations.structured.citationsMetadataLookup.description"
 msgstr "Structuring and Metadata Lookup is enabled for this Server. The system will process your references and retrieve DOIs and other metadata from external sources. This may take some time, but you can continue working on your submission and return to this page later to view the updated structured citations. "
@@ -2134,7 +2155,7 @@ msgid "manager.setup.authorScreening"
 msgstr "Author Screening"
 
 msgid "notification.type.publicationPublished"
-msgstr "A version of your preprint, \"{$title}\", was posted."
+msgstr "A new version of your preprint, \"{$title}\", was posted."
 
 msgid "publication.relation.missing"
 msgstr "Please indicate whether this preprint has been published elsewhere."

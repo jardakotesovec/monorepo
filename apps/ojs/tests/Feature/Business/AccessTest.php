@@ -218,6 +218,11 @@ final class AccessTest extends TestCase
     {
         $this->journal->forceFill(['restrict_work_access' => true, 'publishing_mode' => PublishingMode::OpenAccess])->save();
         $this->assertReason(AccessReason::SignInRequired);
+        $this->assertFalse($this->decide()->needsSubscription);
+        $this->journal->forceFill(['publishing_mode' => PublishingMode::Subscription])->save();
+        $this->assertReason(AccessReason::SignInRequired);
+        $this->assertTrue($this->decide()->needsSubscription);
+        $this->journal->forceFill(['publishing_mode' => PublishingMode::OpenAccess])->save();
         $this->assertReason(AccessReason::OpenAccess, User::factory()->create());
 
         $subscription = $this->institutionalSubscription(['domain' => '']);

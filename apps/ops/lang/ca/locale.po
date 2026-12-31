@@ -247,9 +247,6 @@ msgstr "Imatge per a la portada"
 msgid "editor.issues.pages"
 msgstr "Pàgines"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "La tramesa {$title} ha estat rebutjada i arxivada. Totes les notificacions s'han enviat, excepte les que hagueu decidit ometre."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Qualsevol arxiu ja carregat a una fase de la tramesa pot afegir-se a la llista de correcció de proves marcant la casella inferior \"Incloure\" i fent clic a \"Cercar\". D'aquesta manera es llistaran tots els arxius disponibles i es podran escollir per incloure'ls."
 

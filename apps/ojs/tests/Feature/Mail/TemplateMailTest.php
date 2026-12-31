@@ -24,6 +24,7 @@ use Pkp\Core\Mail\Submissions\SubmissionAcknowledgement;
 use Pkp\Core\Mail\Submissions\SubmissionNeedsEditor;
 use Pkp\Core\Models\Context as Journal;
 use Pkp\Core\Models\Contributor;
+use Pkp\Core\Models\DefaultEmailTemplate;
 use Pkp\Core\Models\EmailLogEntry;
 use Pkp\Core\Models\EmailTemplate;
 use Pkp\Core\Models\Invitation;
@@ -95,6 +96,13 @@ final class TemplateMailTest extends TestCase
         app(EmailTexts::class)->install(['en']);
 
         $this->assertSame('Received', $this->send($this->reader(['fr_CA']), new SubmissionAcknowledgement($this->submission))->getSubject());
+    }
+
+    public function test_an_email_of_which_only_the_name_is_installed_has_the_text_of_the_application(): void
+    {
+        DefaultEmailTemplate::query()->create(['email_key' => 'SUBMISSION_ACK', 'locale' => 'cy', 'name' => 'Diolch', 'subject' => '', 'body' => '']);
+
+        $this->assertStringContainsString('Physics & Co', $this->send($this->reader(['en']), new SubmissionAcknowledgement($this->submission))->getSubject());
     }
 
     public function test_an_email_comes_from_the_person_who_sends_it_or_from_the_journal(): void

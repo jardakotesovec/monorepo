@@ -118,6 +118,11 @@ final class HomePageTest extends PageTestCase
         $this->journal->update(['publishing_mode' => PublishingMode::Subscription]);
         $issue->update(['access_status' => IssueAccess::Subscription]);
         $this->get('/physics')->assertOk()->assertSee(__('site.noAccess'));
+
+        // Where signing in is enough nobody has to pay.
+        $this->app->forgetScopedInstances();
+        $this->journal->update(['publishing_mode' => PublishingMode::OpenAccess, 'restrict_work_access' => true]);
+        $this->get('/physics')->assertOk()->assertSee(__('user.authorization.loginRequired'))->assertDontSee(__('site.noAccess'));
     }
 
     public function test_the_managers_choose_the_blocks_and_their_order(): void

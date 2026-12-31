@@ -30,7 +30,7 @@ final readonly class EmailTemplateList
             $own = $saved->get($key) ?? new EmailTemplate(['email_key' => $key, 'context_id' => $context->id, 'alternate_to' => null, 'restrict_to_user_groups' => false])
                 ->setRelation('userGroups', new Collection);
 
-            $own->setRelation('defaults', $defaults->get($key) ?? $this->texts->of($mail));
+            $own->setRelation('defaults', $this->texts->withTextToSend($mail, $defaults->get($key, new Collection)));
 
             return [$own, ...$additional->get($key, new Collection)->each->setRelation('defaults', new Collection)];
         });

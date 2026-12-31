@@ -445,3 +445,11 @@ template {
 [hidden] {
 	display: none;
 }
+
+/**
+ * The rule for `section` and others above would show them before they are opened.
+ */
+
+[popover]:not(:popover-open) {
+	display: none;
+}

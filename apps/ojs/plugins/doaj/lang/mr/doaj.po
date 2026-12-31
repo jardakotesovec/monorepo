@@ -12,13 +12,8 @@ msgstr "DOAJ स्थलांतरासाठी (एक्स्पोर�
 msgid "plugins.importexport.doaj.description"
 msgstr "नियतकालिक DOAJ साठी स्थलांतरीत (एक्स्पोर्ट) करा."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"जर तुम्हाला OJS मधून लेखांची नोंदणी करायची असेल, तर कृपया तुमची DOAJ API key "
-"ची नोंद करा. अन्यथा, तुम्ही अजूनही DOAJ XML फॉरमॅटमध्ये स्थलांतरीत "
-"(एक्स्पोर्ट) करू शकाल परंतु तुम्ही OJS मधून DOAJ मध्ये तुमच्या लेखांची नोंदणी"
-" करू शकणार नाही."
+msgstr "जर तुम्हाला OJS मधून लेखांची नोंदणी करायची असेल, तर कृपया तुमची DOAJ API key ची नोंद करा. अन्यथा, तुम्ही अजूनही DOAJ XML फॉरमॅटमध्ये स्थलांतरीत (एक्स्पोर्ट) करू शकाल परंतु तुम्ही OJS मधून DOAJ मध्ये तुमच्या लेखांची नोंदणी करू शकणार नाही. तुम्हाला तुमची API key तुमच्या DOAJ वापरकर्ता पृष्ठावर मिळेल."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API Key"

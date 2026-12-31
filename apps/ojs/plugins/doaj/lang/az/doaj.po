@@ -27,10 +27,7 @@ msgstr ""
 "edin."
 
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Məqalələri birbaşa OJS-dən DOAJ-da qeydiyyatdan keçirmək üçün DOAJ API "
-"açarınızı daxil edin. API açarınız yoxdursa, məqalələri DOAJ XML formatında "
-"ixrac edə bilərsiniz. Bu halda onları DOAJ-a özünüz göndərməlisiniz."
+msgstr "Məqalələri birbaşa OJS-dən DOAJ-da qeydiyyatdan keçirmək üçün DOAJ API açarınızı daxil edin. API açarınız yoxdursa, məqalələri DOAJ XML formatında ixrac edə bilərsiniz. Bu halda onları DOAJ-a özünüz göndərməlisiniz. API açarınızı DOAJ istifadəçi səhifəsindən tapa bilərsiniz."
 
 msgid "plugins.importexport.doaj.export.contact"
 msgstr "İştirak üçün DOAJ ilə əlaqə saxlayın"

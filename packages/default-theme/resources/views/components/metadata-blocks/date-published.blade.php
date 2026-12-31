@@ -5,10 +5,11 @@
     'date',
     /** Of the first version */
     'first',
+    'isUpdate',
 ])
 
 <x-metadata-blocks.part :$heading :title="__('submissions.published')">
-    @if ($date->equalTo($first))
+    @if (! $isUpdate)
         <span><x-date :value="$date" short /></span>
     @else
         <span>{{ __('submission.updatedOn', [

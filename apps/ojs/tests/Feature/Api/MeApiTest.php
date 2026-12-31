@@ -42,11 +42,11 @@ final class MeApiTest extends TestCase
 
     public function test_a_site_administrator_can_switch_to_every_journal(): void
     {
-        Journal::factory()->create(['path' => 'other']);
+        Journal::factory()->create(['path' => 'other', 'enabled' => false]);
         $response = $this->actingAs($this->userWithRole(Role::SiteAdmin, null))->getJson('/api/v2/journals/here/me')
             ->assertOk()->assertJsonPath('data.isSiteAdmin', true);
 
-        $this->assertCount(2, $response->json('data.contexts'));
+        $this->assertSame(['here' => true, 'other' => false], array_column($response->json('data.contexts'), 'isEnabled', 'path'));
         $this->assertContains('manageSettings', $response->json('data.permissions'));
     }
 

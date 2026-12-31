@@ -178,6 +178,24 @@ describe('the lists of submissions', () => {
 		);
 	});
 
+	test('there is none of reviews where nothing is reviewed', () => {
+		pkp.site = {stages: [{stage: 'production', isReview: false}]};
+		const reviewer = {
+			can: () => false,
+			hasRole: (role) => role === 'reviewer',
+			context: user.context,
+		};
+		const {meta} = dashboardRoutes.find(
+			({name}) => name === 'dashboard.reviewAssignments',
+		);
+
+		expect(getSubmissionLists(reviewer)).toEqual([]);
+		expect(getStartRoute(reviewer)).toBeNull();
+		expect(isPageFor(reviewer, meta.requires)).toBe(false);
+		delete pkp.site;
+		expect(isPageFor(reviewer, meta.requires)).toBe(true);
+	});
+
 	test('begin with the one in which there is work', () => {
 		const routeFor = (roles, query) =>
 			getStartRoute(

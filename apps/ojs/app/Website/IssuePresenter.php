@@ -38,13 +38,7 @@ final readonly class IssuePresenter
             'sections' => $sections,
             'cover' => $this->files->describe($issue->context, $issue->cover()),
             'issueGalleys' => $this->galleys->ofIssue($issue),
-            // Data sets and the like are on the page of the article.
-            'articleGalleys' => $shown->fullTextsInLists
-                ? array_map(
-                    fn (array $galleys) => array_values(array_filter($galleys, fn (GalleyLink $galley) => ! $galley->isSupplementary)),
-                    $this->galleys->ofArticles($issue->context, $articles),
-                )
-                : [],
+            'articleGalleys' => $shown->fullTextsInLists ? $this->galleys->textsOfArticles($issue->context, $articles) : [],
             'articleCovers' => $shown->coversInLists
                 ? $articles->mapWithKeys(fn ($article) => [$article->id => $this->files->describe($issue->context, $article->cover())])->filter()->all()
                 : [],

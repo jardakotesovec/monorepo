@@ -20,8 +20,8 @@ final class EmailTexts
     ];
 
     /**
-     * Install the texts, or bring them up to date. An email without a
-     * translation gets no row, so it is sent in another language.
+     * Install the texts, or bring them up to date. An email whose text has no
+     * translation is sent in another language, see EmailTemplate::bestLocale().
      *
      * @param  list<string>  $locales
      */
@@ -41,6 +41,19 @@ final class EmailTexts
     public function remove(string $locale): void
     {
         DefaultEmailTemplate::query()->where('locale', $locale)->delete();
+    }
+
+    /**
+     * What is installed for an email. If there is no text to send, e.g. only a name in the one language of the site,
+     * then what of() finds.
+     *
+     * @param  class-string<TemplateMail>  $mail
+     * @param  Collection<int, DefaultEmailTemplate>  $installed
+     * @return Collection<int, DefaultEmailTemplate>
+     */
+    public function withTextToSend(string $mail, Collection $installed): Collection
+    {
+        return $installed->contains(fn (DefaultEmailTemplate $text) => filled($text->body)) ? $installed : $this->of($mail);
     }
 
     /**
@@ -65,20 +78,23 @@ final class EmailTexts
 
     /**
      * @param  array{string, string, string}  $messages
-     * @return array{email_key: string, locale: string, name: string, subject: string, body: string}|null
+     * @return array{email_key: string, locale: string, name: string, subject: string, body: string}|null null if nothing is translated
      */
     private function text(string $key, array $messages, string $locale): ?array
     {
         [$name, $subject, $body] = $messages;
         $subject = DefaultText::get($subject, $locale, self::RENAMED_VARIABLES);
         $body = DefaultText::get($body, $locale, self::RENAMED_VARIABLES);
+        $translatedName = DefaultText::get($name, $locale);
+        $isComplete = $subject !== null && $body !== null;
 
-        return $subject === null || $body === null ? null : [
+        // One without the other would be no email, but the managers read the name in their language.
+        return ! $isComplete && $translatedName === null ? null : [
             'email_key' => $key,
             'locale' => $locale,
-            'name' => DefaultText::get($name, $locale) ?? __($name),
-            'subject' => $subject,
-            'body' => $body,
+            'name' => $translatedName ?? __($name),
+            'subject' => $isComplete ? $subject : '',
+            'body' => $isComplete ? $body : '',
         ];
     }
 }

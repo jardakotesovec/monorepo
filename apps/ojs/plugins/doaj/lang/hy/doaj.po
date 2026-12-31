@@ -13,11 +13,7 @@ msgstr ""
 "Արտահանեք հոդվածի մետատվյալները Directory of Open Access Journals (DOAJ)."
 
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Հոդվածները DOAJ-ում անմիջապես OJS-ից գրանցելու համար մուտքագրեք ձեր DOAJ API "
-"բանալին։ API բանալու բացակայության դեպքում դուք դեռ կարող եք հոդվածներ "
-"արտահանել DOAJ XML ձևաչափով, բայց դուք պետք է դրանք ինքներդ ներկայացնեք "
-"DOAJ-ին։"
+msgstr "Հոդվածները DOAJ-ում անմիջապես OJS-ից գրանցելու համար մուտքագրեք ձեր DOAJ API բանալին։ API բանալու բացակայության դեպքում դուք դեռ կարող եք հոդվածներ արտահանել DOAJ XML ձևաչափով, բայց դուք պետք է դրանք ինքներդ ներկայացնեք DOAJ-ին։ Դուք կգտնեք ձեր API բանալին ձեր DOAJ օգտվողի էջում:"
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API բանալի"

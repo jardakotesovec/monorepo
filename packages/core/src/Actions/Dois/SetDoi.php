@@ -3,18 +3,21 @@
 namespace Pkp\Core\Actions\Dois;
 
 use Illuminate\Support\Facades\DB;
+use Pkp\Core\Activity\ActivityLog;
 use Pkp\Core\Dois\DoiAssigner;
 use Pkp\Core\Dois\DoiEntry;
 use Pkp\Core\Dois\DoiSettings;
 use Pkp\Core\Enums\DoiStatus;
+use Pkp\Core\Enums\SubmissionLogEvent;
 use Pkp\Core\Exceptions\StateConflict;
 use Pkp\Core\Models\Doi;
+use Pkp\Core\Models\Publication;
 use Pkp\Core\Models\User;
 
 /** Type in a DOI, change or remove it. What shares it, i.e. other versions, changes too. */
 final readonly class SetDoi
 {
-    public function __construct(private DoiAssigner $assigner) {}
+    public function __construct(private DoiAssigner $assigner, private ActivityLog $log) {}
 
     public function handle(DoiEntry $entry, DoiSettings $settings, ?string $name, User $actor): ?Doi
     {
@@ -36,6 +39,7 @@ final readonly class SetDoi
                 // The database takes it away from everything that had it.
                 $doi->delete();
                 $item->setAttribute('doi_id', null)->syncOriginalAttribute('doi_id');
+                $this->record($entry, $actor);
 
                 return null;
             }
@@ -59,8 +63,17 @@ final readonly class SetDoi
             $doi->forceFill([
                 'doi' => $name, 'status' => DoiStatus::Unregistered, 'registration_agency' => null, 'registration_message' => null, 'registration_reference' => null,
             ])->save();
+            $this->record($entry, $actor);
 
             return $doi;
         });
+    }
+
+    /** A first DOI is recorded by the assigner. */
+    private function record(DoiEntry $entry, User $actor): void
+    {
+        if ($entry->item instanceof Publication) {
+            $this->log->record($entry->item->submission, SubmissionLogEvent::MetadataUpdated, $actor);
+        }
     }
 }

@@ -231,9 +231,6 @@ msgstr "表紙画像"
 msgid "editor.issues.pages"
 msgstr "ページ"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "投稿「{$title}」は不採用され、アーカイブに送信されました。スキップすることを選択したものを除き、すべての通知が送信されました。"
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "いずれかの投稿ステージにすでにアップロードされているファイルは、以下の「含める」チェックボックスをチェックして「検索」をクリックすることで、校正リストに追加することができます：利用可能なすべてのファイルがリストアップされ、含めるために選択することができます。"
 

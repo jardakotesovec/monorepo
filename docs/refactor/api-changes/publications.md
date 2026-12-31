@@ -31,7 +31,7 @@
 | `POST …/publications/{id}/version` | `POST {p}/versions` `{"versionStage", "isMinor", "reviewRoundIds"}`, all optional |
 | `PUT …/publications/{id}/version`, `PUT …/publications/{id}` with `versionStage` | `PUT {p}/version` `{"versionStage", "isMinor"}`, or `version` with the same in `PATCH {p}`, together with other changes |
 | `GET submissions/{id}/nextAvailableVersion` | `GET {s}/nextVersions`, all that can come next |
-| Publish form | `GET {p}/publishing`; `identifiers` says which ones are assigned |
+| Publish form | `GET {p}/publishing`; `identifiers` says which ones are assigned, `versionNameToCome` what a version is called then of which nobody has said what it is |
 | `PUT …/publications/{id}/publish`, `unpublish` | `POST {p}/publish`, `POST {p}/unpublish` |
 | status 6 and 7 | `issueAssignment` |
 | `GET {p}` `urlPublished` | `url`, and `previewUrl` before it is published |

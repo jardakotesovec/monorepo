@@ -420,9 +420,6 @@ msgstr "Sivut"
 msgid "editor.publicIdentificationExistsForTheSameType"
 msgstr "Julkinen tunniste '{$publicIdentifier}' on jo olemassa toisella samantyyppisellä kohteella. Valitse samantyyppisille kohteille yksilöivät tunnisteet."
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "Käsikirjoitus {$title} on hylätty ja siirretty arkistoon. Kaikki ilmoitukset on lähetetty, lukuun ottamatta niitä, jotka päätit ohittaa."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Mitä tahansa tiedostoja, joita on ladattu käsikirjoituksen eri työvaiheissa, voidaan lisätä oikolukulistalle rastittamalla Sisällytä-valintaruutu alla ja klikkaamalla Etsi: kaikki saatavilla olevat tiedostot näytetään ja voidaan valita lisättäväksi."
 
@@ -605,6 +602,9 @@ msgstr "Sinulla ei ole hallinnollisia oikeuksia tähän käyttäjään. Syynä t
 
 msgid "manager.sections.abstractsNotRequired"
 msgstr "Älä vaadi abstrakteja"
+
+msgid "manager.sections.confirmDeactivateSection.error"
+msgstr "Vähintään yhden osaston tulee olla käytössä. Käy työnkulun asetuksissa estämässä käsikirjoitusten lähettäminen tälle palvelimelle."
 
 msgid "manager.sections.confirmDelete"
 msgstr "Haluatko varmasti poistaa tämän osaston pysyvästi?"
@@ -1230,7 +1230,7 @@ msgid "section.default.abbrev"
 msgstr "PRE"
 
 msgid "submission.event.submissionSubmitted"
-msgstr "Käsikirjoituksen ensimmäinen lähetys suoritettu."
+msgstr "Ennakkojulkaisu lähetetty"
 
 msgid "emails.submissionNeedsEditor.body"
 msgstr "<p>Hyvä {$recipientName},</p><p>Seuraava käsikirjoitus on lähetetty, mutta sille ei ole vielä osoitettu toimittajaa.</p><p><a href=\"{$submissionUrl}\">\"{$submissionTitle}\"</a><br />{$authors}</p><p><b>Tiivistelmä</b></p>{$submissionAbstract}<p>Valitse käsikirjoituksesta vastaava toimittaja klikkaamalla yllä olevaa otsikkoa ja osoittamalla toimittaja kohdasta Osallistujat.</p><hr><p>Tämä on automaattinen viesti sivustolta <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"

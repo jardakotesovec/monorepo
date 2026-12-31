@@ -12,12 +12,8 @@ msgstr "Plugin export DOAJ"
 msgid "plugins.importexport.doaj.description"
 msgstr "Exportă revista pentru DOAJ."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Dacă doriți să înregistrați articole din OJS, vă rugăm să introduceți cheia "
-"API DOAJ. Altfel, veți putea exporta în continuare în formatul DOAJ XML, dar "
-"nu vă puteți înregistra articolele cu DOAJ din OJS."
+msgstr "Dacă doriți să înregistrați articole din OJS, vă rugăm să introduceți cheia API DOAJ. Altfel, veți putea exporta în continuare în formatul DOAJ XML, dar nu vă puteți înregistra articolele cu DOAJ din OJS. Veți găsi cheia API pe pagina dvs. de utilizator DOAJ."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "Cheie API DOAJ"

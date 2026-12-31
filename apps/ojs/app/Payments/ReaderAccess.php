@@ -114,15 +114,18 @@ final class ReaderAccess
             return AccessDecision::refuse(AccessReason::JournalNotOnline);
         }
 
+        $isOpen = $isOpen || $this->journal->publishing_mode === PublishingMode::OpenAccess;
+        $isRestrictedFormat = $isPdf || ! $this->journal->restrict_only_pdf;
+
         if ($this->user === null && $this->journal->restrict_work_access && ! $this->isInSubscribedNetwork()) {
-            return AccessDecision::refuse(AccessReason::SignInRequired);
+            return AccessDecision::refuse(AccessReason::SignInRequired, needsSubscription: ! $isOpen && $isRestrictedFormat);
         }
 
-        if ($isOpen || $this->journal->publishing_mode === PublishingMode::OpenAccess) {
+        if ($isOpen) {
             return AccessDecision::grant(AccessReason::OpenAccess);
         }
 
-        if (! $isPdf && $this->journal->restrict_only_pdf) {
+        if (! $isRestrictedFormat) {
             return AccessDecision::grant(AccessReason::NotRestrictedFormat);
         }
 
@@ -140,6 +143,7 @@ final class ReaderAccess
             AccessReason::SubscriptionRequired,
             $submissionId ? $this->fees->of($this->journal, PaymentType::PurchaseArticle) : null,
             $issue ? $this->fees->of($this->journal, PaymentType::PurchaseIssue) : null,
+            needsSubscription: true,
         );
     }
 

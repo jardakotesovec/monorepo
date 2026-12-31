@@ -1,3 +1,4 @@
+import {escapeHtml} from '@/utils/html';
 import {t} from '@/utils/i18n';
 
 /** Whether there is an article of the preprint, and where */
@@ -23,4 +24,23 @@ export function addRelationFields(form, {submission, publication}) {
 		value: publication.vorDoi,
 		showWhen: ['relationStatus', 'published'],
 	});
+}
+
+/** What authors read again before they submit. The answer and the address are one sentence, as when it is posted. */
+export function reviewRelation({publication: {relationStatus, vorDoi}}) {
+	switch (relationStatus) {
+		case 'published':
+			return vorDoi
+				? {
+						html: t('publication.publish.relationStatus.published', {
+							// It is within quotation marks there.
+							vorDoi: escapeHtml(vorDoi).replaceAll("'", '%27'),
+						}),
+					}
+				: {lines: [t('publication.relation.published')]};
+		case 'notPublished':
+			return {lines: [t('publication.relation.none')]};
+		default:
+			return {};
+	}
 }

@@ -35,6 +35,12 @@ final readonly class WorkPage
         return $this->publication->isPublished() && ! $this->isCurrent();
     }
 
+    /** Whether readers had an earlier version, maybe on the same day. */
+    public function isUpdate(): bool
+    {
+        return $this->versions->isNotEmpty() && ! $this->publication->is($this->versions->last());
+    }
+
     /** What the address of the work has after `article/view/` or the like, see ApplicationDefinition::workPath(). Others are sent there. */
     public function address(): string
     {

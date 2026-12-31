@@ -7,19 +7,24 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Mail;
 use Pkp\Core\Actions\Payments\FulfillPayment;
 use Pkp\Core\Actions\Payments\RequestPayment;
+use Pkp\Core\Enums\NotificationType;
 use Pkp\Core\Enums\PublicationStatus;
 use Pkp\Core\Enums\PublishingMode;
 use Pkp\Core\Enums\Role;
+use Pkp\Core\Installation\NavigationDefaults;
 use Pkp\Core\Models\Category;
 use Pkp\Core\Models\Contributor;
 use Pkp\Core\Models\Doi;
 use Pkp\Core\Models\Funder;
 use Pkp\Core\Models\Publication;
+use Pkp\Core\Models\Site;
 use Pkp\Core\Models\User;
 use Pkp\Core\Models\UserComment;
+use Pkp\Core\Models\UserNotification;
 use Pkp\Core\Payments\ManualPayment;
 use Pkp\Core\Payments\Price;
 use Pkp\Core\Plugins\PluginManager;
+use Pkp\Galleys\Galley;
 
 /** What only the default theme shows on the pages of a journal. The pages of all applications are in its own tests. */
 final class DefaultThemeTest extends PageTestCase
@@ -49,6 +54,66 @@ final class DefaultThemeTest extends PageTestCase
         // The next page has the ones before as well.
         $this->visit("$url?commentsPage=2")->assertSeeTextInOrder(['Third', 'Second', 'First', 'Old'])->assertDontSee('commentsPage=3');
         $this->visit($url, $this->userWithRole(Role::Reader, $this->journal))->assertSee('id="new-comment"', false);
+    }
+
+    public function test_the_writer_of_a_comment_hears_what_became_of_it(): void
+    {
+        $this->journal->update(['enable_public_comments' => true]);
+        $article = $this->article();
+        $this->comments($article, 'Mine');
+        $comment = UserComment::query()->with('user')->sole();
+        $url = "/physics/article/view/$article->submission_id";
+
+        $this->visit($url, $comment->user)->assertSeeText('Mine')->assertDontSeeText(__('userComment.awaitingApprovalNotice'));
+        $comment->forceFill(['is_approved' => false, 'approved_at' => null, 'approved_by_user_id' => null])->save();
+        $this->visit($url, $comment->user)->assertSeeText(__('userComment.awaitingApprovalNotice'))->assertDontSeeText(__('userComment.hiddenNotice'));
+        $comment->forceFill(['approved_by_user_id' => $this->userWithRole(Role::Manager, $this->journal)->id])->save();
+        $this->visit($url, $comment->user)->assertSeeText(__('userComment.hiddenNotice'))->assertDontSeeText(__('userComment.awaitingApprovalNotice'));
+    }
+
+    public function test_the_number_of_new_notifications_is_beside_the_name_and_beside_the_dashboard(): void
+    {
+        array_map(app(NavigationDefaults::class)->create(...), [null, $this->journal]);
+        Site::current()->update(['theme_plugin_path' => 'default']);
+        $editor = $this->userWithRole(Role::SectionEditor, $this->journal);
+        // One of the two shows, depending on the width of the screen.
+        $numbers = function (string $path, User $user): array {
+            preg_match_all('~<span class="task_count">(\d+)</span>~', (string) $this->visit($path, $user)->assertOk()->getContent(), $found);
+
+            return $found[1];
+        };
+
+        $this->assertSame(['0', '0'], $numbers('/physics', $editor));
+        UserNotification::factory()->create(['user_id' => $editor->id, 'type' => NotificationType::NewTask, 'date_read' => null]);
+        $this->assertSame(['1', '1'], $numbers('/physics', $editor));
+        $this->assertSame([], $numbers('/', $editor));
+        $this->assertSame([], $numbers('/physics', $this->userWithRole(Role::Reader, $this->journal)));
+        $this->assertSame(['0', '0'], $numbers('/', $this->userWithRole(Role::SiteAdmin, null)));
+    }
+
+    public function test_a_link_speaks_of_a_subscription_only_where_one_is_needed(): void
+    {
+        $article = $this->article();
+        Galley::factory()->create(['publication_id' => $article->id]);
+        $url = "/physics/article/view/$article->submission_id";
+        $this->journal->update(['restrict_work_access' => true, 'publishing_mode' => PublishingMode::OpenAccess]);
+
+        $this->visit($url)->assertSee('obj_galley_link', false)->assertDontSee('restricted', false)->assertDontSeeText(__('reader.subscriptionAccess'));
+        $this->journal->update(['publishing_mode' => PublishingMode::Subscription]);
+        $this->visit($url)->assertSee('restricted', false)->assertSeeText(__('reader.subscriptionAccess'));
+        $this->journal->update(['restrict_work_access' => false]);
+        $this->visit($url)->assertSee('restricted', false)->assertSeeText(__('reader.subscriptionAccess'));
+    }
+
+    public function test_a_version_of_the_same_day_is_an_update(): void
+    {
+        $article = $this->article(['version_major' => 1, 'version_minor' => 0, 'date_published' => '2025-03-01']);
+        $url = "/physics/article/view/$article->submission_id";
+        $this->visit($url)->assertOk()->assertDontSeeText('Updated on');
+
+        $this->nextVersion($article)->update(['date_published' => '2025-03-01']);
+        $this->visit($url)->assertOk()->assertSeeText('Updated on');
+        $this->visit("$url/version/$article->id")->assertOk()->assertDontSeeText('Updated on');
     }
 
     public function test_an_article_with_little_has_no_empty_headings(): void
@@ -132,13 +197,13 @@ final class DefaultThemeTest extends PageTestCase
         Mail::fake();
         $this->journal->update([
             'publishing_mode' => PublishingMode::Subscription, 'payments_enabled' => true, 'payment_plugin_name' => ManualPayment::NAME,
-            'manual_payment_instructions' => 'Send a cheque.', 'contact_email' => 'contact@example.org', 'contact_name' => 'Contact',
+            'manual_payment_instructions' => "Send a cheque.\nTo Moss Street.", 'contact_email' => 'contact@example.org', 'contact_name' => 'Contact',
         ]);
         $reader = $this->userWithRole(Role::Reader, $this->journal);
         $payment = app(RequestPayment::class)->handle($this->journal, $reader, PaymentType::PurchaseArticle, $this->article(['title' => ['en' => 'On <i>salt</i>']])->submission_id, new Price('12.5', 'EUR'));
         $url = "/physics/payment/pay/$payment->id";
 
-        $this->visit($url, $reader)->assertOk()->assertSee('(On <i>salt</i>)', false)->assertSeeTextInOrder(['Title', 'Fee', '12.50 (EUR)', 'Send a cheque.', 'Send notification of payment']);
+        $this->visit($url, $reader)->assertOk()->assertSee('(On <i>salt</i>)', false)->assertSeeTextInOrder(['Title', 'Fee', '12.50 (EUR)', 'Send a cheque.', 'Send notification of payment'])->assertSee("Send a cheque.<br />\nTo Moss Street.", false);
         $this->followingRedirects()->post("$url/announcement")->assertSeeText(__('payment.announced'))->assertDontSeeText('Send notification of payment');
         app(FulfillPayment::class)->handle($payment->id, app(ManualPayment::class));
         $this->visit($url, $reader)->assertOk()->assertSeeTextInOrder([__('payment.paymentReceived'), '12.50 (EUR)', __('common.date')]);

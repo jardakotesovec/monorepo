@@ -25,12 +25,8 @@ msgstr "DOAJ eksportēšanas spraudnis"
 msgid "plugins.importexport.doaj.description"
 msgstr "Eksportēt žurnālu DOAJ."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Ja vēlaties reģistrēt rakstus no OJS, lūdzu, ievadiet savu DOAJ API atslēgu. "
-"Pretējā gadījumā jūs joprojām varēsiet eksportēt DOAJ XML formātā, bet jūs "
-"nevarēsiet reģistrēt savus rakstus DOAJ no OJS."
+msgstr "Ja vēlaties reģistrēt rakstus no OJS, lūdzu, ievadiet savu DOAJ API atslēgu. Pretējā gadījumā jūs joprojām varēsiet eksportēt DOAJ XML formātā, bet jūs nevarēsiet reģistrēt savus rakstus DOAJ no OJS. API atslēgu atradīsiet savā DOAJ lietotāja lapā."
 
 msgid "plugins.importexport.doaj.export.contact"
 msgstr "Sazināties ar DOAJ par iekļaušanu"

@@ -80,6 +80,9 @@ msgstr "Keep the present address"
 msgid "account.keepEmail.confirm"
 msgstr "The link that was sent to the new address will stop working."
 
+msgid "account.delivery.description"
+msgstr "Choose for each event whether you see it among the notifications here, get an email, or both."
+
 msgid "account.delivery.none"
 msgstr "Off"
 

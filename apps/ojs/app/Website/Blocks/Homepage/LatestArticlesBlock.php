@@ -59,7 +59,7 @@ final readonly class LatestArticlesBlock implements HomepageBlock
 
         return $articles->isEmpty() ? null : [
             'articles' => $articles,
-            'galleys' => $this->galleys->ofAnyJournal($isPaged ? $articles->getCollection() : $articles),
+            'galleys' => $this->galleys->textsOfAnyJournal($isPaged ? $articles->getCollection() : $articles),
             // Where the text of the block can lead to.
             'browseUrl' => $owner instanceof Journal ? url("$owner->path/issue/archive") : url('index/search'),
             'showJournal' => $owner instanceof Site,

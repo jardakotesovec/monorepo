@@ -24,7 +24,7 @@
 				</template>
 				<template v-else>
 					<PkpButton v-if="canOrder" @click="ordering.startSorting">
-						{{ t('common.order') }}
+						{{ t('grid.action.order') }}
 					</PkpButton>
 					<slot name="top-controls" />
 				</template>
@@ -45,7 +45,7 @@
 				<span class="sr-only">
 					{{
 						ordering?.sortingEnabled
-							? t('common.order')
+							? t('grid.action.order')
 							: t('common.moreActions')
 					}}
 				</span>

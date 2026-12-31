@@ -18,6 +18,7 @@
                             <span class="value">{{ implode(__('common.commaListSeparator'), array_column($keywords, 'name')) }}</span>
                         </div>
                     @endif
+                    <x-work.amendment :$publication />
                     @if (! $publication->abstract->isEmpty())
                         <x-book.text :title="__('submission.synopsis')" :value="$publication->abstract" />
                     @endif

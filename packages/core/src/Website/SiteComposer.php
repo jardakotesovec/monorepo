@@ -68,7 +68,7 @@ final readonly class SiteComposer
             menus: $this->menu->all($owner, $reader),
             reader: $reader,
             isImpersonated: $reader !== null && $this->impersonation->impersonatorId() !== null,
-            unreadNotifications: $this->showsNotifications($context) ? new NotificationList($reader)->countUnread() : 0,
+            unreadNotifications: $this->showsNotifications($context) ? new NotificationList($reader)->countUnread() : null,
             languages: $this->languages->ofThisPage($owner),
             sidebar: $this->blocks->sidebar($owner, $reader),
             isHome: $isHome,

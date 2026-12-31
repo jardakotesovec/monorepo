@@ -248,9 +248,6 @@ msgstr "Slika naslovne stranice"
 msgid "editor.issues.pages"
 msgstr "Stranice"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "Rad, {$title}, je odbijen i poslan u arhivu. Sve obavijesti su poslane, osim onih koje ste odlučili preskočiti."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Sve datoteke koje su već poslane u bilo koju fazu prijave mogu se dodati na popis za korekciju označavanjem kućice Uključi u nastavku te klikom na Pretraži: sve dostupne datoteke bit će na popisu te se mogu izabrati za uključenje."
 

@@ -14,12 +14,8 @@ msgstr ""
 "Aldizkaria esportatu DOAJerako eta DOAJen ordezkariei aldizkariari buruzko "
 "informazioa bidali posta elektronikoz."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"OJS barrutik artikuluak erregistratu nahi badituzu, sartu zure DOAJ API "
-"gakoa. Bestela, DOAJ XML formatura esportatu ahal izango duzu oraindik, "
-"baina ezin izango dituzu zure artikuluak DOAJ-ekin erregistratu OJS barrutik."
+msgstr "OJS barrutik artikuluak erregistratu nahi badituzu, sartu zure DOAJ API gakoa. Bestela, DOAJ XML formatura esportatu ahal izango duzu oraindik, baina ezin izango dituzu zure artikuluak DOAJ-ekin erregistratu OJS barrutik. Zure API gakoa DOAJ erabiltzailearen orrian aurkituko duzu."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API Gakoa"

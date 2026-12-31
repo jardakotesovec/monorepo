@@ -12,10 +12,7 @@ msgid "plugins.importexport.doaj.description"
 msgstr "Artikel-Metadaten ins DOAJ exportieren."
 
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Wenn Sie Artikel direkt aus OJS heraus registrieren möchten, geben Sie bitte "
-"Ihren DOAJ-API-Key ein. Ohne einen API-Key können Sie die Metadaten ins DOAJ-"
-"XML-Format exportieren, müssen Sie aber selbst beim DOAJ hochladen."
+msgstr "Wenn Sie Artikel direkt aus OJS heraus registrieren möchten, geben Sie bitte Ihren DOAJ-API-Key ein. Ohne einen API-Key können Sie die Metadaten ins DOAJ-XML-Format exportieren, müssen Sie aber selbst beim DOAJ hochladen. Sie finden Ihren API-Key auf Ihrer DOAJ-Nutzerseite."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ-API-Key"

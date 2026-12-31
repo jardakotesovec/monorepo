@@ -265,8 +265,9 @@ final class SubmissionFileRules
             return false;
         }
 
-        // Authors change what readers get only as long as nobody has it, see PublicationPolicy.
-        if ($stage->ownerClass() === ApplicationDefinition::current()->representation() && ! $this->access->isEditorial() && in_array($ownerId, $this->lockedRepresentations, true)) {
+        // Authors change what readers get only if they can edit the submission, and as long as nobody has it, see PublicationPolicy.
+        if ($stage->ownerClass() === ApplicationDefinition::current()->representation() && ! $this->access->isEditorial()
+            && (! $this->access->has(S::EditMetadata) || in_array($ownerId, $this->lockedRepresentations, true))) {
             return false;
         }
 

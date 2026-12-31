@@ -14,12 +14,8 @@ msgstr ""
 "Ovaj dodatak iznosi časopis za DOAJ i omogućuje slanje informacija o "
 "časopisu DOAJ kontaktu."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Ako želite registrirati članke iz OJS-a, molimo unesite svoj DOAJ API ključ. "
-"Inače ćete i dalje moći izvoziti u DOAJ XML format, ali nećete moći "
-"registrirati svoje članke s DOAJ iz OJS-a."
+msgstr "Ako želite registrirati članke iz OJS-a, molimo unesite svoj DOAJ API ključ. Inače ćete i dalje moći izvoziti u DOAJ XML format, ali nećete moći registrirati svoje članke s DOAJ iz OJS-a. Svoj API ključ ćete pronaći na svojoj DOAJ korisničkoj stranici."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API ključ"

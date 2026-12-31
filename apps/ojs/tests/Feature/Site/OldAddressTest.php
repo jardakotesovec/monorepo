@@ -166,6 +166,7 @@ final class OldAddressTest extends PageTestCase
             'login' => 'login',
             'login/index' => 'login',
             'login/signIn' => 'login',
+            'login/signOutAsUser' => 'login',
             'login/lostPassword' => 'login/lostPassword',
             'login/requestResetPassword' => 'login/lostPassword',
             'login/resetPassword/lise?confirm=0123456789' => 'login/resetPassword/lise?confirm=0123456789',

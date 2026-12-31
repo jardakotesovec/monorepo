@@ -4,7 +4,11 @@ What a page tells browsers and search engines, for the layouts of all themes. Se
     <x-layout.head :$head>@vite('…', 'build-site')</x-layout.head>     with the styles and scripts of the theme
 --}}
 @use('Pkp\Core\Localization\Languages')
-@props(['head'])
+@props([
+    'head',
+    /** For pages that are not for readers: without "Custom Tags" */
+    'isSecret' => false,
+])
 
 @php($title = $head->title.($head->namesWebsite && $frame->name !== '' ? __('common.titleSeparator').$frame->name : ''))
 <meta charset="utf-8">
@@ -57,4 +61,6 @@ What a page tells browsers and search engines, for the layouts of all themes. Se
 @foreach ($frame->styleSheets as $styleSheet)
     <link rel="stylesheet" href="{{ $styleSheet }}">
 @endforeach
-<x-html :value="$customHeaders" trusted />
+@unless ($isSecret)
+    <x-html :value="$customHeaders" trusted />
+@endunless

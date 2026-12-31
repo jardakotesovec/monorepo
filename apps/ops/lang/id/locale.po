@@ -303,9 +303,6 @@ msgstr "Gambar sampul"
 msgid "editor.issues.pages"
 msgstr "Halaman"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "Naskah, {$title}, telah ditolak dan dikirim untuk diarsipkan. Semua notifikasi telah dikirimkan, kecuali jika anda memilih untuk melewatinya."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Semua file yang telah diunggah di tiap tahap penyerahan dapat ditambahkan ke daftar Proofreading dengan menandai kotak centang Sertaan di bawah ini dan klik Cari: semua file yang ada akan ditampilkan dan dapat dipilih untuk diikutsertakan."
 

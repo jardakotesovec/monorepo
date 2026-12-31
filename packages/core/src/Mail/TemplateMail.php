@@ -353,9 +353,7 @@ abstract class TemplateMail extends Mailable implements ShouldBeEncrypted, Shoul
         $template = EmailTemplate::inUse($key, $this->about)
             ?? new EmailTemplate(['email_key' => $key, 'alternate_to' => null])->setRelation('defaults', new Collection);
 
-        if ($template->defaults->isEmpty()) {
-            $template->setRelation('defaults', app(EmailTexts::class)->of(static::class));
-        }
+        $template->setRelation('defaults', app(EmailTexts::class)->withTextToSend(static::class, $template->defaults));
 
         $locale = array_find($this->languages(), fn (string $locale) => $template->bestLocale($locale) === $locale)
             ?? $template->bestLocale($this->ownLocales()[0])

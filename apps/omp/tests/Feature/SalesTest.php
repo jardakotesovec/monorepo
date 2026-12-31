@@ -53,7 +53,7 @@ final class SalesTest extends TestCase
 
         // A second click is the same request.
         $this->post($this->page())->assertRedirect($page);
-        $this->get($page)->assertOk()->assertSee('On moss (Moss.pdf)')->assertSee(self::PRICE)->assertSee('Moss Bank');
+        $this->get($page)->assertOk()->assertSee('On moss (Moss.pdf)')->assertSee(self::PRICE)->assertSee("IBAN 123<br />\nMoss Bank", false);
         $this->followingRedirects()->post("$page/announcement")->assertOk()->assertSee(__('payment.announced'));
         $this->assertStringContainsString('On moss (Moss.pdf)', $this->sentMail('office@example.org')->sole()->getHtmlBody());
         $this->visit($this->page())->assertForbidden();

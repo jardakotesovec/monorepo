@@ -2,8 +2,6 @@
 @props([
     /** @var Pkp\Core\Website\MenuEntry */
     'item',
-    /** Of new notifications, beside the link to the dashboard */
-    'showsCount' => false,
 ])
 
 @if ($item->type === NavigationMenuItemType::Logout->value)
@@ -15,7 +13,8 @@
 @else
     <a href="{{ $item->url }}" @if ($frame->isCurrent($item->url)) aria-current="page" @endif>
         {{ $item->title }}
-        @if ($showsCount && $item->type === NavigationMenuItemType::Dashboard->value)
+        {{-- Beside the name of the reader as well, which leads to the dashboard too. head.less shows one of the two. --}}
+        @if ($item->type === NavigationMenuItemType::Dashboard->value && $frame->unreadNotifications !== null)
             <span class="task_count">{{ $frame->unreadNotifications }}</span>
         @endif
     </a>

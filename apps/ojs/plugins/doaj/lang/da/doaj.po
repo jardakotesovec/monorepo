@@ -12,10 +12,7 @@ msgid "plugins.importexport.doaj.description"
 msgstr "Eksportér artikelmetadata til Directory of Open Access Journals (DOAJ)."
 
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Indtast din DOAJ API-nøgle for at registrere artikler hos DOAJ direkte fra "
-"OJS. Uden en API-nøgle kan du stadig eksportere artikler til DOAJ XML-"
-"format, men du skal selv sørge for at få data registreret hos DOAJ."
+msgstr "Indtast din DOAJ API-nøgle for at registrere artikler hos DOAJ direkte fra OJS. Uden en API-nøgle kan du stadig eksportere artikler til DOAJ XML-format, men du skal selv sørge for at få data registreret hos DOAJ. Du finder din API-nøgle på din DOAJ-brugerside."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API-nøgle"

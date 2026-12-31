@@ -14,10 +14,7 @@ msgstr ""
 "aktarın."
 
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Makaleleri OJS üzerinden doğrudan DOAJ’a kaydetmek için DOAJ API "
-"anahtarınızı girin. API anahtarınız yoksa makaleleri DOAJ XML biçiminde dışa "
-"aktarabilirsiniz. Bu durumda makaleleri DOAJ’a kendiniz göndermeniz gerekir."
+msgstr "Makaleleri OJS üzerinden doğrudan DOAJ’a kaydetmek için DOAJ API anahtarınızı girin. API anahtarınız yoksa makaleleri DOAJ XML biçiminde dışa aktarabilirsiniz. Bu durumda makaleleri DOAJ’a kendiniz göndermeniz gerekir. API anahtarınızı DOAJ kullanıcı sayfasında bulabilirsiniz."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API Anahtarı"

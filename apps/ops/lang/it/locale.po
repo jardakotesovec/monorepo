@@ -243,10 +243,6 @@ msgstr "Immagine di copertina"
 msgid "editor.issues.pages"
 msgstr "Paginazione"
 
-#, fuzzy
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "La proposta, {$title}, è stata rifiutata e messa in archivio."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Ogni file in qualsiasi punto del precorso di revisione può essere aggiunto alla \"Correzioni di bozze\" selezionando il ceheckbox qui sotto e cliccando 'Cerca': vengono elencati tutti i files disponibili e il file desiderato può essere scelto per l'inclusione."
 

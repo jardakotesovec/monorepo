@@ -40,6 +40,7 @@ different there is in [the decisions of OPS](../../shared-core/decisions/ops.md)
 | X31 | An organisation is written by its name alone if this installation has not loaded the list of ROR, or not this entry | With its ROR ID and the names that are known here | | fix | `PublicationWriter` |
 | X32 | 3.6 writes the revisions of a file from the newest to the oldest and reads them as they come, so that they change their order | They come in by their numbers, the oldest first | | fix | `SubmissionFiles` |
 | X33 | A draft gets 1 January 1970 as the date on which it was submitted | It has none, also when it comes from 3.6 | | fix | `Submissions` |
+| 504 | The warning about a file that is not in the export has its number only | Its name too | Nobody knows files by their numbers | better | `packages/plugins/native` |
 
 ### Users XML
 
@@ -86,6 +87,7 @@ different there is in [the decisions of OPS](../../shared-core/decisions/ops.md)
 | R46 | The list of articles is a tab of the import and export tool | A page of its own, "Content > DOAJ". The export is a tool like the others | | choice | `DoajArticles.vue` |
 | R48 | The list can be filtered by issue, and a title opens the article | The same | They were missing at first | fix | `DoajArticles.vue` |
 | R47 | Settings in two places, `doajplugin` and `doajexportplugin` | One, `doajplugin`. A migration moves the key | | choice | its migration |
+| 502 | Without an API key the list offers no "Register". "Mark registered" without a selection says "No objects selected." | Both buttons are always there. They are off as long as they cannot be used, and the text above the list says what is missing | The same as in the other lists | choice | `DoajArticles.vue` |
 
 ### PubMed
 
@@ -106,7 +108,7 @@ different there is in [the decisions of OPS](../../shared-core/decisions/ops.md)
 | R84 | "Namespace" is a setting that only fills in the prefix | Gone, the prefix says it | Nothing read it | choice | `UrnPlugin::settings()` |
 | R85 | `%f` is offered in patterns, although files get no URN | Refused | It could never be filled | fix | `SuffixPattern` |
 | R86 | The window that publishes an issue offers its URN with a ticked box. Articles get theirs by hand, and the window before publishing says what has none | The same | The new application gave issues one in any case, also with the box not ticked | fix | `publishIssueForm`, `PublishingResource` |
-| R87 | A pattern without a value for a symbol | A message that names the symbol | | fix | `Pattern` |
+| R87 | A pattern without a value for a symbol | A message that names the symbol, or says that the article is in no issue | | fix | `Pattern` |
 | R88 | Fields in the forms of articles, galleys and issues | The core has a page "Identifiers" for each version with its galleys, and a tab in the panel of an issue, for every plugin with a `PublicIdentifier`. "Reassign URNs" is in the menu of the plugin, "Clear Issue Objects URNs" in the menu of an issue | A plugin for another identifier needs no script | choice | `ItemIdentifiers`, `plugins/urn/resources` |
 | R89 | Publisher IDs of articles may be used twice, those of others may not be a number or have a "/", and cannot be taken away (U44 A2, A3, A5) | Each is unique among the things of its kind, for articles too; versions share theirs. Everything else is allowed, as it is in no address | | fix, please review | `UnusedPublisherId` |
 | R90 | The JATS XML has the number of the article as publisher ID, whatever was typed (U44 OJS2) | The one that was typed, else the number | | fix | `Jats\Front` |

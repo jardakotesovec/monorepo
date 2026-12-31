@@ -70,7 +70,7 @@ final readonly class BookController
             'downloads' => $contents->showsUsage && $book->firstPublished !== null ? $this->downloads->of($book->submission, $book->firstPublished) : null,
             'editors' => $this->editorsOf($publication),
             // The first one tells only its day, later ones both.
-            'isUpdate' => $book->versions->isNotEmpty() && ! $publication->is($book->versions->last()),
+            'isUpdate' => $book->isUpdate(),
             'workflowUrl' => Page::workflow($publication->submission, $request->user()),
         ]);
     }

@@ -58,10 +58,10 @@ abstract class DefaultTheme extends Theme
             Field::string('base_colour')->color()->label(self::LABEL.'colour.label')->description(self::LABEL.'colour.description')->default(self::BASE_COLOUR),
             // The pages of the site show nothing of these.
             ...($owner instanceof Site ? [] : [
-                $this->descriptionOption()->default(false),
+                $this->descriptionOption()->heading('manager.setup.contextSummary')->default(false),
                 ...$this->ownOptions($owner),
-                Field::boolean('use_homepage_image_as_header')->label(self::LABEL.'useHomepageImageAsHeader.option')
-                    ->description(self::LABEL.'useHomepageImageAsHeader.description')->default(false),
+                Field::boolean('use_homepage_image_as_header')->heading(self::LABEL.'useHomepageImageAsHeader.label')
+                    ->label(self::LABEL.'useHomepageImageAsHeader.option')->description(self::LABEL.'useHomepageImageAsHeader.description')->default(false),
                 Field::string('display_stats')->label(self::LABEL.'displayStats.label')->default('none')->options([
                     'none' => self::LABEL.'displayStats.none',
                     'bar' => self::LABEL.'displayStats.bar',

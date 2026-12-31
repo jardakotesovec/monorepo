@@ -37,8 +37,8 @@ async function placeInSection(journey) {
 	await settled();
 }
 
-/** Through the wizard, with a galley and with a licence that the server does not know. `ends` is said before it is sent. */
-async function submit(journey, title, ends) {
+/** Through the wizard, with a galley and with a licence that the server does not know. `ends` is said before it is sent, `publishedAs` is the address of the article. */
+async function submit(journey, title, ends, publishedAs) {
 	const {page, context, logInAs, open, button, panel, settled, write} =
 		journey;
 	const next = async () => {
@@ -64,11 +64,27 @@ async function submit(journey, title, ends) {
 	await next();
 
 	await write('Abstract', 'Moss is green.');
+	await next();
+	await next();
 	await page.getByLabel('Other license URL').last().fill(licence);
-	await page.getByRole('radio', {name: /not/i}).first().check();
+	if (publishedAs) {
+		await page.getByRole('radio', {name: /has been published/}).check();
+		await page.locator('[name=vorDoi]').fill(publishedAs);
+	} else {
+		await page.getByRole('radio', {name: /not/i}).first().check();
+	}
 	await next();
-	await next();
-	await next();
+	const answer = page.getByRole('region', {name: 'Relation status'});
+	await answer.getByText(/has (not )?been published/).waitFor();
+	if (publishedAs) {
+		await answer
+			.locator(`a[href="${publishedAs}"][target=_blank]`)
+			.waitFor();
+	}
+	await page
+		.getByRole('region', {name: 'Files'})
+		.getByText('Preprint Text')
+		.waitFor();
 
 	await button('Submit').click();
 	await panel().getByText(ends).waitFor();
@@ -83,11 +99,16 @@ async function submitAsAuthor(journey) {
 }
 
 /** On the page that the wizard leads to. Then authors can make the next version. */
-async function postAsAuthor({page, api, button, settled, fromApi, report}) {
+async function postAsAuthor(journey) {
+	const {page, api, button, panel, settled, fromApi, report} = journey;
 	const post = /^post the preprint$/i;
 	await button(post).click();
 	await page.waitForURL(/publication_\d+_titleAbstract/);
 	await button(post).click();
+	await page
+		.getByRole('dialog')
+		.getByText(/will be assigned .+ "Author's Original 1\.0"/)
+		.waitFor();
 	await button(/^post$/i, page.getByRole('dialog')).click();
 	await button(post).waitFor({state: 'hidden'});
 	await settled();
@@ -112,6 +133,13 @@ async function postAsAuthor({page, api, button, settled, fromApi, report}) {
 	await page.locator('[name=vorDoi]').fill(article);
 	await button('Save', page.locator('form')).last().click();
 	await settled();
+
+	await page.getByRole('link', {name: 'Galleys'}).click();
+	await button('More Actions').first().click();
+	await page.getByRole('menuitem', {name: 'View'}).click();
+	await panel().getByText('View Galley').waitFor();
+	await panel().getByText('PDF', {exact: true}).waitFor();
+	await button('Close', panel()).first().click();
 }
 
 /** Both are in the archive, and each in its section. */
@@ -153,7 +181,7 @@ async function askForModeration({
 /** The author waits, and a moderator posts. */
 async function moderate(journey) {
 	const {page, button, panel, logInAs, report} = journey;
-	await submit(journey, moderated, /moderat|review/);
+	await submit(journey, moderated, /moderat|review/, article);
 	await page.getByText('Submission complete').first().waitFor();
 	await openWork(journey, 'mySubmissions');
 	if (await button(/^post the preprint$/i, panel()).count()) {

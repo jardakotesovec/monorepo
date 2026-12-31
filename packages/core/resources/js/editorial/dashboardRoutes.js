@@ -1,6 +1,7 @@
 import {upgradeQuery} from '@/pages/dashboard/dashboardAddress';
 import {useLocalize} from '@/composables/useLocalize';
 import {useSessionStore} from '@/stores/sessionStore';
+import {getSubmissionLists} from './menu.js';
 
 const {tk} = useLocalize();
 
@@ -19,7 +20,7 @@ const lists = [
 	{
 		list: 'reviewAssignments',
 		title: tk('navigation.reviewAssignments'),
-		requires: {role: 'reviewer'},
+		requires: {role: 'reviewer', reviews: true},
 	},
 	{
 		list: 'mySubmissions',
@@ -106,14 +107,15 @@ export const dashboardRoutes = [
  * Where somebody begins who gives no page: with the list in which there is work
  * to do. A submission in the address is opened over it.
  */
-export function getStartRoute({can, hasRole}, {workflowSubmissionId} = {}) {
-	const query = workflowSubmissionId ? {workflowSubmissionId} : {};
+export function getStartRoute(session, {workflowSubmissionId} = {}) {
+	const [list] = getSubmissionLists(session);
+	// The list of reviews opens reviews and no submissions.
+	const isOpened = workflowSubmissionId && list !== 'reviewAssignments';
 
-	if (can('useEditorialTools')) {
-		return {name: 'dashboard.editorial', query};
-	}
-	if (hasRole('reviewer')) {
-		return {name: 'dashboard.reviewAssignments'};
-	}
-	return hasRole('author') ? {name: 'dashboard.mySubmissions', query} : null;
+	return list
+		? {
+				name: `dashboard.${list}`,
+				query: isOpened ? {workflowSubmissionId} : {},
+			}
+		: null;
 }

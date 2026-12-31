@@ -33,7 +33,7 @@ $context = $create('moss', 'Moss');
 $create('fern', 'Fern');
 // Their pages are in the menu only then.
 Site::current()->update(['enable_institution_usage_stats' => true]);
-$context->update(['enable_announcements' => true, 'enable_public_comments' => true, 'enable_institution_usage_stats' => true]);
+$context->update(['enable_announcements' => true, 'enable_public_comments' => true, 'enable_institution_usage_stats' => true, 'enable_enrollment_masthead' => true, 'enable_enrollment_masthead_reviewers' => true]);
 
 // Their usernames are the names of the groups: manager, sectionEditor, author …
 $groups = $context->userGroups()->get();

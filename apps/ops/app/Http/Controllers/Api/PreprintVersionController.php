@@ -76,11 +76,7 @@ final readonly class PreprintVersionController
             ? __('publication.schedule.confirmation', ['date' => Dates::long($publication->date_published, $context)])
             : __('publication.publish.confirmation');
 
-        // Whether it is a preprint of something that readers can have elsewhere, as HTML like the message. In 3.6 the DOI
-        // stayed when it was not published elsewhere any more.
-        $relation = $publication->relation_status;
-        $article = $relation === RelationStatus::Published ? $publication->vor_doi : null;
-        $publishing = new PublishingResource($publication, $problems, $warnings, trim("$message {$relation->label()} ".e($article)))->resolve($request);
+        $publishing = new PublishingResource($publication, $problems, $warnings, "$message {$this->relationOf($publication)}")->resolve($request);
 
         return response()->json(['data' => [
             ...$publishing,
@@ -129,6 +125,17 @@ final readonly class PreprintVersionController
         }
 
         return $found;
+    }
+
+    /** Whether it is a preprint of something that readers can have elsewhere, as HTML like the message. */
+    private function relationOf(Publication $publication): string
+    {
+        return match (true) {
+            // In 3.6 the DOI stayed when it was not published elsewhere any more.
+            $publication->relation_status !== RelationStatus::Published => $publication->relation_status->label(),
+            blank($publication->vor_doi) => __('publication.publish.relationStatus.published.noDoi'),
+            default => __('publication.publish.relationStatus.published', ['vorDoi' => e($publication->vor_doi)]),
+        };
     }
 
     private function describe(Publication $publication): PreprintVersionResource

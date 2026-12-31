@@ -1,11 +1,15 @@
 import {SEARCH_VIEW} from '@/pages/dashboard/dashboardAddress';
 import {t} from '@/utils/i18n';
+import {hasReviews} from '@/utils/stages';
 
-/** The lists of submissions for a user, by their names in submissionViewsStore.js. */
+/**
+ * The lists of submissions for a user, by their names in submissionViewsStore.js.
+ * There can be roles of reviewers also where nothing is reviewed.
+ */
 export function getSubmissionLists({can, hasRole}) {
 	return [
 		can('useEditorialTools') && 'editorial',
-		hasRole('reviewer') && 'reviewAssignments',
+		hasRole('reviewer') && hasReviews() && 'reviewAssignments',
 		hasRole('author') && 'mySubmissions',
 	].filter(Boolean);
 }

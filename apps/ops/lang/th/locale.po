@@ -243,9 +243,6 @@ msgstr "ภาพปก"
 msgid "editor.issues.pages"
 msgstr "หน้า"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "การส่งงาน, {$title}, ถูกปฏิเสธและถูกเก็บถาวร การแจ้งเตือนทั้งหมดถูกส่งแล้ว ยกเว้นที่คุณเลือกข้าม"
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "ไฟล์ที่เคยอัปโหลดไว้ในขั้นตอนใดของการส่งบทความสามารถเพิ่มลงในรายการพิสูจน์อักษรได้ โดยเลือกช่องรวมด้านล่างแล้วคลิกค้นหา ระบบจะแสดงไฟล์ทั้งหมดที่มีให้เลือกเพื่อเพิ่มลงในรายการ"
 

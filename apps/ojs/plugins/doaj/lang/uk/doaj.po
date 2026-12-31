@@ -13,10 +13,7 @@ msgstr ""
 "Експортувати метадані статті в Directory of Open Access Journals (DOAJ)."
 
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Щоб реєструвати статті в DOAJ безпосередньо з OJS, введіть свій ключ API для "
-"DOAJ. Без ключа API ви все одно зможете експортувати статті у форматі DOAJ "
-"XML, але подавати їх до DOAJ вам доведеться самостійно."
+msgstr "Щоб реєструвати статті в DOAJ безпосередньо з OJS, введіть свій ключ API для DOAJ. Без ключа API ви все одно зможете експортувати статті у форматі DOAJ XML, але подавати їх до DOAJ вам доведеться самостійно. Ви знайдете свій ключ API на сторінці користувача DOAJ."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "Ключ DOAJ API"

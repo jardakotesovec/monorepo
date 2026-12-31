@@ -14,12 +14,8 @@ msgstr ""
 "Exporta la revista al DOAJ i envia informació sobre la revista al "
 "representant del DOAJ."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Si desitgeu registrar articles des del mateix OJS, introduïu la vostra clau "
-"API DOAJ. Si no ho feu encara podreu exportar-los al format DOAJ XML, però "
-"no podreu registrar els articles amb DOAJ des de OJS."
+msgstr "Si desitgeu registrar articles des del mateix OJS, introduïu la vostra clau API DOAJ. Si no ho feu encara podreu exportar-los al format DOAJ XML, però no podreu registrar els articles amb DOAJ des de OJS. Trobareu la clau API a la vostra pàgina d'usuari/ària de DOAJ."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "Clau API DOAJ"

@@ -243,9 +243,6 @@ msgstr "Omslagafbeelding"
 msgid "editor.issues.pages"
 msgstr "Pagina's"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "De inzending, {$title}, is geweigerd en naar het archief gestuurd. Alle berichten zijn verzonden, tenzij u ervoor heeft gekozen om e-mails over te slaan."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Bestanden die al waren opgeladen voor eender welke fase in het redactieproces kunnen worden toegevoegd aan de lijst voor proeflezing door de optie \"Opnemen\" hieronder aan te vinken en op Zoeken te klikken: alle beschikbare bestanden worden dan opgelijst en kunnen worden opgenomen voor proeflezing."
 

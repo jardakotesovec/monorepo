@@ -471,9 +471,6 @@ msgstr "Stránky"
 msgid "editor.publicIdentificationExistsForTheSameType"
 msgstr "Veřejný identifikátor '{$publicIdentifier}' již existuje pro jiný objekt stejného typu. Vyberte prosím jedinečné identifikátory pro objekty stejného typu v rámci vašeho serveru."
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "Příspěvek {$title} byl odmítnut a odeslán do archivu. Všechna oznámení byla odeslána, kromě těch, která jste se rozhodli přeskočit."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Jakékoli soubory, které již byly nahrány do libovolné etapy podání článku, mohou být přidány do seznamu Korektury zaškrtnutím políčka Zahrnout a klepnutím na tlačítko Hledat: budou uvedeny všechny dostupné soubory a mohou být vybrány k zařazení."
 
@@ -790,6 +787,9 @@ msgstr "Nevyžadovat abstrakty"
 
 msgid "manager.sections.alertDelete"
 msgstr "Než budete moci smazat tuto sekci, musíte přesunout všechny preprinty z této sekce do jiných sekcí."
+
+msgid "manager.sections.confirmDeactivateSection.error"
+msgstr "Je třeba, aby byla aktivní alespoň jedna sekce. Chcete-li zakázat všechny příspěvky na tento server, přejděte do nastavení redakčního procesu."
 
 msgid "manager.sections.confirmDelete"
 msgstr "Jste si jisti, že chcete natrvalo vymazat tuto sekci?"
@@ -1247,6 +1247,12 @@ msgstr "Zveřejnění"
 msgid "publication.publish.confirmation"
 msgstr "Všechny požadavky byly splněny. Jste si jisti, že to chcete zveřejnit?"
 
+msgid "publication.publish.relationStatus.published"
+msgstr "Tento preprint byl <a href='{$vorDoi}' target='_blank'>zveřejněn</a>."
+
+msgid "publication.publish.relationStatus.published.noDoi"
+msgstr "Tento preprint byl publikován, jeho DOI ale zatím není k dispozici."
+
 msgid "publication.publish.requirements"
 msgstr "Před zveřejněním musí být splněny následující požadavky."
 
@@ -1460,8 +1466,14 @@ msgstr "URL adresa vzdáleně hostovaného obsahu"
 msgid "submission.layout.galley.remotelyHostedContent"
 msgstr "Tato sazebnice bude dostupná na nové webové stránce."
 
+msgid "submission.layout.viewGalley"
+msgstr "Zobrazit sazebnici"
+
 msgid "submission.license.description"
 msgstr "Jakmile bude tento příspěvek zveřejněn, bude licence automaticky nastavena na <a href='{$licenseUrl}' target='_blank'> {$licenseName} </a>."
+
+msgid "submission.licenseSection.description"
+msgstr "Vyberte prosím licenci, která se bude vztahovat na váš preprint při jeho zveřejnění."
 
 msgid "submission.licenseUrl.missing"
 msgstr "Nebyla vybrána licence."
@@ -1634,7 +1646,7 @@ msgid "section.default.abbrev"
 msgstr "PRE"
 
 msgid "submission.event.submissionSubmitted"
-msgstr "Úvodní odeslání zakončeno."
+msgstr "Předkládaný preprint"
 
 msgid "emails.submissionNeedsEditor.body"
 msgstr "<p>Vážený/á {$recipientName},</p><p>Následující příspěvek byl zaslán a nebyl mu přidělen žádný redaktor.</p><p><a href=\"{$submissionUrl}\">„{$submissionTitle}“</a><br />{$authors}</p><p><b>Abstrakt</b></p>{$submissionAbstract}<p>Kliknutím na název výše a přiřazením redaktora v sekci Účastníci určete redaktora, který bude za příspěvek zodpovědný.</p><hr><p>Toto je automatický e-mail zaslaný periodikem <a href=\"{$contextUrl}\">{$contextName}</a>.</p>"

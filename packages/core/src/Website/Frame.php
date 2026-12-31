@@ -35,7 +35,8 @@ final readonly class Frame
         public ?User $reader,
         /** Somebody works as this reader, see Impersonation. */
         public bool $isImpersonated,
-        public int $unreadNotifications,
+        /** Null for those who have no dashboard here. */
+        public ?int $unreadNotifications,
         public array $languages,
         public array $sidebar,
         public bool $isHome,

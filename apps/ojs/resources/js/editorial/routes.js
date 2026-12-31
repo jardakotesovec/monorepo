@@ -12,7 +12,7 @@ const {tk} = useLocalize();
  * Every page is loaded when it is first opened.
  *
  * `meta.title` is the key of the message for the title of the window. With
- * `meta.requires`, any of `{permission, role, siteAdmin, feature}`, others are told
+ * `meta.requires`, any of `{permission, role, siteAdmin, feature, reviews}`, others are told
  * that the page is not for them; what they may read and do is up to the API.
  */
 export const routes = [

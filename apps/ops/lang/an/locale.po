@@ -240,9 +240,6 @@ msgstr "Imachen de portalada"
 msgid "editor.issues.pages"
 msgstr "Pachinas"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "Lo ninvio, {$title}, ha estau refusau y archivado. S'han ninviau totas las notificacions, fueras d'as cualas haiga decidiu omitir."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Cualsequier fichero que ya haiga estau asignau a una fase d'o ninvio puede anyadir-se a la lista de corrección d'orichinals marcando la caixeta \"Anyadir\" y fendo clic en \"Buscar\": se listarán toz los fichers disponibles y podrán estar triaus pa la suya inclusión."
 

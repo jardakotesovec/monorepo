@@ -13,10 +13,7 @@ msgstr ""
 "Exportovat metadata článku do adresáře časopisů s otevřeným přístupem (DOAJ)."
 
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Chcete-li články registrovat v DOAJ přímo z OJS, zadejte svůj API klíč pro "
-"DOAJ. Bez API klíče můžete články sice exportovat ve formátu DOAJ XML, ale "
-"budete je muset do DOAJ odeslat sami."
+msgstr "Chcete-li články registrovat v DOAJ přímo z OJS, zadejte svůj API klíč pro DOAJ. Bez API klíče můžete články sice exportovat ve formátu DOAJ XML, ale budete je muset do DOAJ odeslat sami. Klíč API naleznete na uživatelské stránce DOAJ."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API klíč"

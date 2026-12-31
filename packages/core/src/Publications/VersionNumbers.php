@@ -40,8 +40,14 @@ final readonly class VersionNumbers
     public function ensure(Publication $publication, Submission $submission): void
     {
         if ($publication->version_stage === null) {
-            $publication->fill($this->next($submission, VersionStage::final(), isMinor: false));
+            $publication->fill($this->unasked($submission, $publication));
         }
+    }
+
+    /** The name that ensure() would give, or null if somebody has said what the version is. */
+    public function nameToCome(Publication $publication, Submission $submission): ?string
+    {
+        return $publication->version_stage === null ? $this->name($this->unasked($submission, $publication)) : null;
     }
 
     /**
@@ -64,15 +70,27 @@ final readonly class VersionNumbers
                     'isMinor' => (bool) $isMinor,
                     'versionMajor' => $number['version_major'],
                     'versionMinor' => $number['version_minor'],
-                    'label' => __('publication.versionStage.display', [
-                        'stage' => $stage->label(),
-                        'majorNumbering' => $number['version_major'],
-                        'minorNumbering' => $number['version_minor'],
-                    ]),
+                    'label' => $this->name($number),
                 ];
             }
         }
 
         return $choices;
+    }
+
+    /** @return array{version_stage: VersionStage, version_major: int, version_minor: int} */
+    private function unasked(Submission $submission, Publication $publication): array
+    {
+        return $this->next($submission, VersionStage::final(), isMinor: false, except: $publication);
+    }
+
+    /** @param array{version_stage: VersionStage, version_major: int, version_minor: int} $number */
+    private function name(array $number): string
+    {
+        return __('publication.versionStage.display', [
+            'stage' => $number['version_stage']->label(),
+            'majorNumbering' => $number['version_major'],
+            'minorNumbering' => $number['version_minor'],
+        ]);
     }
 }

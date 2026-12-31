@@ -12,12 +12,8 @@ msgstr "მოდული „ექსპორტი DOAJ-ში“"
 msgid "plugins.importexport.doaj.description"
 msgstr "ახდენს ჟურნალის ექსპორტს DOAJ-ში."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"თუ გსურთ სტატიის რეგისტრაცია უშუალოდ OJS-იდან, გთხოვთ შეიტანეთ API DOAJ "
-"გასაღები. თუ არ გაქვთ ეს გასაღები, მაინც შეძლებთ სტატიის ექსპორტს DOAJ XML-"
-"ში, მაგრამ ვერ შეძლებთ სტატიის რეგისტრაციას DOAJ-ში უშუალოდ OJS-იდან."
+msgstr "თუ გსურთ სტატიის რეგისტრაცია უშუალოდ OJS-იდან, გთხოვთ შეიტანეთ API DOAJ გასაღები. თუ არ გაქვთ ეს გასაღები, მაინც შეძლებთ სტატიის ექსპორტს DOAJ XML-ში, მაგრამ ვერ შეძლებთ სტატიის რეგისტრაციას DOAJ-ში უშუალოდ OJS-იდან. API გასაღებს ნახავთ DOAJ-ის მომხმარებლის გვერდზე."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API გასაღები"

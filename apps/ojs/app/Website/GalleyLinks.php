@@ -50,17 +50,31 @@ final readonly class GalleyLinks
     }
 
     /**
+     * The same for a list, without data sets and the like. They are on the page of the article.
+     *
+     * @param  iterable<Publication>  $publications
+     * @return array<int, list<GalleyLink>>
+     */
+    public function textsOfArticles(Journal $journal, iterable $publications): array
+    {
+        return array_map(
+            fn (array $links) => array_values(array_filter($links, fn (GalleyLink $link) => ! $link->isSupplementary)),
+            $this->ofArticles($journal, $publications),
+        );
+    }
+
+    /**
      * The same for publications of several journals.
      *
      * @param  Collection<int, Publication>  $publications
      * @return array<int, list<GalleyLink>>
      */
-    public function ofAnyJournal(Collection $publications): array
+    public function textsOfAnyJournal(Collection $publications): array
     {
         $links = [];
 
         foreach ($publications->groupBy('submission.context_id') as $ofJournal) {
-            $links += $this->ofArticles($ofJournal->first()->submission->context, $ofJournal);
+            $links += $this->textsOfArticles($ofJournal->first()->submission->context, $ofJournal);
         }
 
         return $links;

@@ -27,6 +27,10 @@ async function askReviewer(journey, reviewer) {
 	const {page, button, panel, settled, savePanel} = journey;
 	await button('Add Reviewer', panel()).click();
 	await settled();
+	await button('Create New Reviewer', panel()).click();
+	await panel().getByText('Appear on the masthead').waitFor();
+	await settled();
+	await button('Back to Search', panel()).click();
 	await button(`Select ${reviewer} Moss`, panel()).click();
 	await panel().locator('form').waitFor();
 	await settled();
@@ -110,9 +114,34 @@ export async function readReview(journey, editor) {
 	await openWork(journey);
 }
 
+/** All that is wrong with a letter is said at once. */
+async function sendIncompleteLetter({page, button, settled, refused}) {
+	const main = page.locator('main');
+	const subject = main.getByLabel(/^Subject/);
+	const written = await subject.inputValue();
+	if (!(await main.getByLabel(/^CC/).count())) {
+		await button('Add CC/BCC', main).click();
+	}
+	await subject.fill('');
+	await main.getByLabel(/^CC/).fill('nobody');
+	await refused(async () => {
+		await button('Record Decision', main).click();
+		await main.getByText('This field is required.').first().waitFor();
+		await main
+			.getByText('This is not a valid email address.')
+			.first()
+			.waitFor();
+		await settled();
+	});
+	await subject.fill(written);
+	await main.getByLabel(/^CC/).fill('');
+}
+
 /** Somebody who does not decide says what should be done. */
 export async function recommend(journey, editor, recommendation) {
 	await journey.logInAs(editor);
 	await openWork(journey);
-	await decide(journey, recommendation);
+	await decide(journey, recommendation, null, () =>
+		sendIncompleteLetter(journey),
+	);
 }

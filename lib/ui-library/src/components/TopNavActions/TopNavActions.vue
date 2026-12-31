@@ -41,7 +41,15 @@
 					:is-warnable="true"
 					:shrink="true"
 				/>
-				<span class="-screenReader">{{ session.user.username }}</span>
+				<span class="-screenReader">
+					{{
+						impersonator
+							? t('manager.people.signedInAs', {
+									username: session.user.username,
+								})
+							: session.user.username
+					}}
+				</span>
 			</template>
 			<nav
 				:aria-label="t('common.navigation.user')"

@@ -13,7 +13,7 @@
                 @if ($item->children !== [])
                     <ul>
                         @foreach ($item->children as $child)
-                            <li class="{{ $itemClass }}"><x-menu.link :item="$child" shows-count /></li>
+                            <li class="{{ $itemClass }}"><x-menu.link :item="$child" /></li>
                         @endforeach
                     </ul>
                 @endif

@@ -12,9 +12,8 @@ msgstr "إضافة التصدير DOAJ"
 msgid "plugins.importexport.doaj.description"
 msgstr "تصدير المجلة إلى DOAJ."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr "إذا رغبت بتسجيل المقالات من داخل نظام المجلات المفتوحة، لطفاً، أدخل مفتاح واجهة التطبيق لـ DOAJ. بخلاف ذلك، لا يزال بإمكانك التصدير بصيغة DOAJ XML ولكن بدون تسجيل مقالاتك في DOAJ مباشرة من نظام المجلات المفتوحة."
+msgstr "إذا رغبت بتسجيل المقالات من داخل نظام المجلات المفتوحة، لطفاً، أدخل مفتاح واجهة التطبيق لـ DOAJ. بخلاف ذلك، لا يزال بإمكانك التصدير بصيغة DOAJ XML ولكن بدون تسجيل مقالاتك في DOAJ مباشرة من نظام المجلات المفتوحة. ستجد مفتاح واجهة التطبيق على صفحة المستخدم لموقع DOAJ."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "مفتاح واجهة تطبيق DOAJ"

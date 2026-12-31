@@ -30,7 +30,7 @@ final readonly class SearchController
 
         return view('pages.search', [
             ...$page,
-            'galleys' => $page['results'] === null ? [] : $this->galleys->ofAnyJournal($page['results']->getCollection()),
+            'galleys' => $page['results'] === null ? [] : $this->galleys->textsOfAnyJournal($page['results']->getCollection()),
             'browseUrl' => $journal === null ? url('/') : url("$journal->path/issue/archive"),
         ]);
     }

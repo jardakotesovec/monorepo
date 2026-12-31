@@ -14,7 +14,7 @@
     @endif
 
     @if ($instructions !== null)
-        <p><x-html :value="$instructions" /></p>
+        <p><x-html :value="nl2br($instructions)" /></p>
     @endif
 
     <table class="data">

@@ -14,12 +14,8 @@ msgstr ""
 "Export časopisu pre DOAJ a odoslanie emailu s informáciami o časopise "
 "zástupcovi DOAJ."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Ak chcete zaregistrovať články z OJS, zadajte prosím kľúč DOAJ API. Inak "
-"budete aj naďalej môcť exportovať do formátu DOAJ XML, ale nebudete môcť "
-"zaregistrovať svoje články s DOAJ z OJS."
+msgstr "Ak chcete zaregistrovať články z OJS, zadajte prosím kľúč DOAJ API. Inak budete aj naďalej môcť exportovať do formátu DOAJ XML, ale nebudete môcť zaregistrovať svoje články s DOAJ z OJS. Kľúč API nájdete na užívateľskej stránke DOAJ."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API kľúč"

@@ -94,11 +94,11 @@ final class SubmissionResource extends Resource
         })->all();
     }
 
-    /** @return array{url: ?string, previewUrl: ?string} the page of a version, of which only one can be there */
+    /** @return array{url: ?string, previewUrl: ?string} the page of a version, of which only one can be there. That of the current one has the address of the work */
     private static function addresses(Submission $submission, Publication $publication): array
     {
         $isVisible = Gate::allows('preview', $publication->setRelation('submission', $submission));
-        $page = $isVisible ? Page::article($submission->context, $publication) : null;
+        $page = $isVisible ? $publication->url() : null;
 
         return $publication->isPublished() ? ['url' => $page, 'previewUrl' => null] : ['url' => null, 'previewUrl' => $page];
     }

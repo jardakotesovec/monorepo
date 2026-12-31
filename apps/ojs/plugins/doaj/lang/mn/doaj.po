@@ -12,13 +12,8 @@ msgstr "DOAJ экспорт нэмэгдэл (Plugin)"
 msgid "plugins.importexport.doaj.description"
 msgstr "Сэтгүүлийг DOAJ-д зориулан экспортлох."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Хэрэв та OJS систем дотроос өгүүлэл бүртгэхийг хүсвэл өөрийн DOAJ API "
-"түлхүүрийг оруулна уу. Үгүй бол та өгүүллүүдийг DOAJ XML форматаар "
-"экспортлох боломжтой хэвээр байх боловч OJS дотроос DOAJ-д шууд бүртгэх "
-"боломжгүй болно."
+msgstr "Хэрэв та OJS систем дотроос өгүүлэл бүртгэхийг хүсвэл өөрийн DOAJ API түлхүүрийг оруулна уу. Үгүй бол та өгүүллүүдийг DOAJ XML форматаар экспортлох боломжтой хэвээр байх боловч OJS дотроос DOAJ-д шууд бүртгэх боломжгүй болно. Та өөрийн API түлхүүрийг DOAJ хэрэглэгчийн хуудаснаасаа олох боломжтой."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API түлхүүр"

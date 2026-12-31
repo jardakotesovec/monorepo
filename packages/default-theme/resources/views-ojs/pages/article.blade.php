@@ -43,6 +43,7 @@
                     @if ($keywords = $publication->keywords->best())
                         <x-metadata-blocks.keywords heading="h2" :keywords="array_column($keywords, 'name')" />
                     @endif
+                    <x-work.amendment :$publication />
                     @if (! $publication->abstract->isEmpty())
                         <section class="item abstract">
                             <h2 class="label">{{ __('article.abstract') }}</h2>
@@ -97,7 +98,7 @@
                     @endif
                     <div class="item published">
                         @if ($publication->date_published && $publication->isPublished())
-                            <x-metadata-blocks.date-published heading="h2" :date="$publication->date_published" :first="$article->firstPublished" />
+                            <x-metadata-blocks.date-published heading="h2" :date="$publication->date_published" :first="$article->firstPublished" :is-update="$article->isUpdate()" />
                         @endif
                         <x-metadata-blocks.version heading="h2" :$publication :versions="$article->versions" />
                     </div>

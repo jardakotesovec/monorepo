@@ -473,9 +473,6 @@ msgstr "Seiten"
 msgid "editor.publicIdentificationExistsForTheSameType"
 msgstr "Der öffentliche Bezeichner '{$publicIdentifier}' existiert bereits für ein anderes Objekt desselben Typs. Bitte wählen Sie eindeutige Bezeichner für die Objekte desselben Typs auf Ihrem Server."
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "Die Einreichung {$title} wurde abgelehnt und in das Archiv geschickt. Alle Benachrichtigungen, die Sie nicht übersprungen haben, wurden versandt."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Alle Dateien, die bisher zu irgendeiner Phase der Einreichung hochgeladen worden sind, können zur Korrekturliste hinzugefügt werden, indem die Auswahlbox unten angeklickt wird und auf Suchen geklickt wird: Alle verfügbaren Dateien werden aufgelistet und können ausgewählt werden."
 
@@ -797,6 +794,9 @@ msgstr "Keine Abstracts verlangen"
 
 msgid "manager.sections.alertDelete"
 msgstr "Bevor dieser Bereich gelöscht werden kann, müssen Sie die dort eingestellten Preprints in einen anderen Bereich verschieben."
+
+msgid "manager.sections.confirmDeactivateSection.error"
+msgstr "Mindestens ein Abschnitt muss aktiv sein. Besuchen Sie die Workflow-Einstellungen, um alle Übermittlungen an diesen Server zu deaktivieren."
 
 msgid "manager.sections.confirmDelete"
 msgstr "Sind Sie sicher, dass Sie diesen Abschnitt endgültig löschen wollen?"
@@ -1257,6 +1257,12 @@ msgstr "Posten"
 msgid "publication.publish.confirmation"
 msgstr "Alle Anforderungen sind erfüllt. Sind Sie sicher, dass Sie dies veröffentlichen wollen?"
 
+msgid "publication.publish.relationStatus.published"
+msgstr "Dieser Preprint wurde <a href='{$vorDoi}' target='_blank'>veröffentlicht</a>."
+
+msgid "publication.publish.relationStatus.published.noDoi"
+msgstr "Dieser Preprint wurde veröffentlicht, aber eine DOI ist noch nicht verfügbar."
+
 msgid "publication.publish.requirements"
 msgstr "Die folgenden Voraussetzungen müssen erfüllt sein, damit die Stelle ausgeschrieben werden kann."
 
@@ -1468,8 +1474,14 @@ msgstr "URL des extern bereitgestellten Inhalts"
 msgid "submission.layout.galley.remotelyHostedContent"
 msgstr "Diese Fahne wird an einem externen Ort bereitgestellt werden."
 
+msgid "submission.layout.viewGalley"
+msgstr "Fahne anzeigen"
+
 msgid "submission.license.description"
 msgstr "Die Lizenz wird automatisch auf <a href='{$licenseUrl}' target='_blank'>{$licenseName}</a> gesetzt, wenn dies veröffentlicht wird."
+
+msgid "submission.licenseSection.description"
+msgstr "Bitte wählen Sie die Lizenz aus, die Ihr Preprint bei der Veröffentlichung erhalten soll."
 
 msgid "submission.licenseUrl.missing"
 msgstr "Keine Lizenz ausgewählt."
@@ -1647,7 +1659,7 @@ msgid "section.default.abbrev"
 msgstr "PRE"
 
 msgid "submission.event.submissionSubmitted"
-msgstr "Ersteinreichung abgeschlossen."
+msgstr "Preprint eingereicht"
 
 #, fuzzy
 msgid "emails.postedAck.body"

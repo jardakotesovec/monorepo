@@ -11,7 +11,9 @@ use Pkp\Core\Enums\WorkflowStage;
 use Pkp\Core\Events\PublicationScheduled;
 use Pkp\Core\Exceptions\StateConflict;
 use Pkp\Core\Extensions\Extensions;
+use Pkp\Core\Models\Genre;
 use Pkp\Core\Models\Publication;
+use Pkp\Core\Models\StageAssignment;
 use Pkp\Core\Models\Submission;
 use Pkp\Core\Models\SubmissionFile;
 use Pkp\Core\Models\User;
@@ -25,13 +27,14 @@ final class PostingTest extends TestCase
     public function test_s4_a_preprint_is_posted_taken_offline_and_posted_again(): void
     {
         $this->as($this->editor)->getJson($this->toPublication('publishing'))->assertOk()
-            ->assertJsonPath('data.can', ['publish' => true, 'unpublish' => false])->assertJsonPath('data.versions.*.versionStage', ['authorOriginal']);
+            ->assertJsonPath('data.can', ['publish' => true, 'unpublish' => false])->assertJsonPath('data.versions.*.versionStage', ['authorOriginal'])
+            ->assertJsonPath('data.versionNameToCome', "Author's Original 1.0");
         $this->postJson($this->toPublication('publish'))->assertOk()
             ->assertJsonPath('data.status', 'published')->assertJsonPath('data.versionStage', 'authorOriginal')->assertJsonPath('data.versionMajor', 1);
         $this->submission->refresh();
         $this->assertSame([WorkflowStage::Done, SubmissionStatus::Published], [$this->submission->stage_id, $this->submission->status]);
 
-        $this->getJson($this->toPublication('publishing'))->assertJsonPath('data.can.unpublish', true);
+        $this->getJson($this->toPublication('publishing'))->assertJsonPath('data.can.unpublish', true)->assertJsonPath('data.versionNameToCome', null);
         $this->postJson($this->toPublication('unpublish'))->assertOk();
         $this->submission->refresh();
         $this->assertSame([WorkflowStage::Production, SubmissionStatus::Queued], [$this->submission->stage_id, $this->submission->status]);
@@ -252,6 +255,30 @@ final class PostingTest extends TestCase
         $this->as($this->editor)->patchJson($this->toPublication("galleys/$galley"), ['label' => 'PDF'])->assertOk();
     }
 
+    public function test_s9_authors_who_cannot_edit_the_preprint_only_see_its_galleys(): void
+    {
+        $galley = $this->as($this->author)->addGalley();
+        $file = $this->publication()->galleys()->sole()->submission_file_id;
+        $upload = $this->upload('Other.pdf');
+        StageAssignment::query()->where('submission_id', $this->submission->id)->where('user_id', $this->author->id)->update(['can_change_metadata' => false]);
+
+        $this->as($this->author)->getJson($this->toPublication())->assertOk()->assertJsonPath('data.can.manageGalleys', false);
+        $this->getJson($this->toPublication('galleys'))->assertOk()->assertJsonPath('data.0.file.can.update', false);
+        $this->getJson($this->to("files/$file"))->assertOk();
+        $this->postJson($this->toPublication('galleys'), ['label' => 'Web page', 'locale' => 'en'])->assertForbidden();
+        $this->patchJson($this->toPublication("galleys/$galley"), ['label' => 'Full text'])->assertForbidden();
+        $this->putJson($this->toPublication('galleys/order'), ['galleyIds' => [$galley]])->assertForbidden();
+        $this->deleteJson($this->toPublication("galleys/$galley"))->assertForbidden();
+        $this->patchJson($this->to("files/$file"), ['name' => ['en' => 'Other.pdf']])->assertForbidden();
+        $this->postJson($this->to("files/$file/revisions"), ['uploadId' => $upload, 'genreId' => Genre::query()->value('genre_id')])->assertForbidden();
+        $this->deleteJson($this->to("files/$file"))->assertForbidden();
+        $this->assertSame(1, $this->publication()->galleys()->count());
+
+        // A moderator who cannot edit the metadata still prepares the files.
+        StageAssignment::query()->where('submission_id', $this->submission->id)->where('user_id', $this->editor->id)->update(['can_change_metadata' => false]);
+        $this->as($this->editor)->patchJson($this->toPublication("galleys/$galley"), ['label' => 'Full text'])->assertOk();
+    }
+
     public function test_s7_authors_say_later_that_it_has_appeared(): void
     {
         $this->as($this->editor)->postJson($this->toPublication('publish'))->assertOk();
@@ -259,7 +286,9 @@ final class PostingTest extends TestCase
 
         $this->assertSame('https://doi.org/10.1234/moss', Publication::sole()->vor_doi);
         $this->as($this->editor)->getJson($this->toPublication('publishing'))->assertOk()
-            ->assertJsonPath('data.message', fn (string $message) => str_ends_with($message, 'published elsewhere. https://doi.org/10.1234/moss'));
+            ->assertJsonPath('data.message', fn (string $message) => str_contains($message, "been <a href='https://doi.org/10.1234/moss' target='_blank'>published</a>."));
+        Publication::sole()->update(['vor_doi' => null]);
+        $this->getJson($this->toPublication('publishing'))->assertJsonPath('data.message', fn (string $message) => str_ends_with($message, 'but no DOI is available yet.'));
 
         // The form still has the address, but does not show it.
         $this->as($this->author)->putJson($this->toPublication('relation'), ['relationStatus' => 'notPublished', 'vorDoi' => 'https://doi.org/10.1234/moss'])->assertOk();

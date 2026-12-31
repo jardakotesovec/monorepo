@@ -12,12 +12,8 @@ msgstr "Útflutningsviðbót fyrir DOAJ"
 msgid "plugins.importexport.doaj.description"
 msgstr "Flytja út tímarit fyrir DOAJ."
 
-#, fuzzy
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Ef þú vilt skrá greinar beint úr OJS skaltu slá inn DOAJ API-lykilinn þinn. "
-"Annars geturðu áfram flutt gögn út á DOAJ XML-sniði, en þú munt ekki geta "
-"skráð greinar hjá DOAJ beint úr OJS."
+msgstr "Ef þú vilt skrá greinar beint úr OJS skaltu slá inn DOAJ API-lykilinn þinn. Annars geturðu áfram flutt gögn út á DOAJ XML-sniði, en þú munt ekki geta skráð greinar hjá DOAJ beint úr OJS. Þú finnur API lykilinn á DOAJ notendasíðunni þinni."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API lykill"

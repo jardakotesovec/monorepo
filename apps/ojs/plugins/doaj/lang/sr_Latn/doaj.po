@@ -13,10 +13,7 @@ msgstr ""
 "Izvezi metapodatke članaka u Direktorijum Časopisa otvorenog pristupa (DOAJ)."
 
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Da biste registrovali članke u DOAJ-u direktno iz OJS-a, unesite svoj DOAJ "
-"API ključ. Bez API ključa i dalje možete izvoziti članke u DOAJ XML formatu, "
-"ali ćete morati sami da ih pošaljete u DOAJ."
+msgstr "Da biste registrovali članke u DOAJ-u direktno iz OJS-a, unesite svoj DOAJ API ključ. Bez API ključa i dalje možete izvoziti članke u DOAJ XML formatu, ali ćete morati sami da ih pošaljete u DOAJ. Svoj API ključ možete pronaći na svojoj DOAJ korisničkoj stranici."
 
 msgid "plugins.importexport.doaj.settings.form.apiKey"
 msgstr "DOAJ API ključ"

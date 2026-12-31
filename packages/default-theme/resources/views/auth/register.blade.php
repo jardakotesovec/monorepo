@@ -9,7 +9,7 @@
         @endif
         @include('auth.orcid')
         <x-form-errors with-links />
-        @include('auth.account-fields', ['values' => $suggested, 'needsAffiliation' => true])
+        @include('auth.account-fields', ['values' => $suggested, 'needsAffiliation' => true, 'withoutHint' => true])
 
         @if ($context)
             <fieldset class="consent">

@@ -243,9 +243,6 @@ msgstr "Viršelio atvaizdas"
 msgid "editor.issues.pages"
 msgstr "Puslapiai"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "Pateikta medžiaga „{$title}“ buvo atmesta ir išsiųsta į archyvą. Visi pranešimai išsiųsti, išskyrus tuos, kuriuos pasirinkote praleisti."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Failai, jau įkelti bet kuriame pateikties etape, gali būti pridėti prie korektūros failų sąrašo. Pažymėkite „Įtraukti“ ir spustelėkite „Ieškoti“. Bus parodyti visi galimi failai, kuriuos galėsite pasirinkti įtraukimui."
 

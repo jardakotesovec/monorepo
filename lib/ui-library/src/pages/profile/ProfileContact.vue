@@ -29,6 +29,7 @@ import Notification from '@/components/Notification/Notification.vue';
 import {useConfirmedRequest} from '@/composables/useConfirmedRequest';
 import {useFormModal} from '@/composables/useFormModal';
 import {useLocalize} from '@/composables/useLocalize';
+import {useNotify} from '@/composables/useNotify';
 import {useSessionStore} from '@/stores/sessionStore';
 import ProfileForm from './ProfileForm.vue';
 import {useProfilePageStore} from './profilePageStore.js';
@@ -36,6 +37,7 @@ import {useProfilePageStore} from './profilePageStore.js';
 const {t} = useLocalize();
 const {openForm} = useFormModal();
 const {confirmRequest} = useConfirmedRequest();
+const {notify} = useNotify();
 const session = useSessionStore();
 const store = useProfilePageStore();
 const isOwner = computed(() => !session.user.impersonator);
@@ -56,7 +58,10 @@ function keepEmail() {
 		message: t('account.keepEmail.confirm'),
 		path: 'me/email',
 		confirmLabel: t('account.keepEmail'),
-		onDone: store.load,
+		onDone: () => {
+			notify(t('common.changesSaved'), 'success');
+			return store.load();
+		},
 	});
 }
 </script>

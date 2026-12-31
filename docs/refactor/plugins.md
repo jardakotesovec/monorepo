@@ -185,7 +185,7 @@ The form is made from the fields of `settings()`:
     Field::string('mode')->options(['test' => 'plugins.funding.test', 'live' => 'plugins.funding.live'])->default('test'),
     Field::string('api_key')->encrypted()->hidden()->rules('required'),
 
-`label()`, `description()` and `options()` take keys of messages. Options are a select, and in a `list` checkboxes. A
+`label()`, `description()`, `options()` and `heading()`, which stands above a box to tick, take keys of messages. Options are a select, and in a `list` checkboxes. A
 `list` without options needs rules for its items, `Field::list('hosts', ['string'])`, and is written one value per line. A
 `list` that is `ordered()` keeps the order in which its options are chosen, and one that is `open()` may hold values that are
 not among the options, e.g. those of a plugin that is off. `multiline()` is a larger field, `color()` a colour,
@@ -372,6 +372,8 @@ Those of one application, in its `app/Events`:
         label: 'plugins.funding.role',
         wizardStep: 'details',
         addFields: (form, {submission, publication}) => form.addFieldTextArea('funderRole', {…}),
+        // If authors shall read something else than the value before they submit; null for nothing
+        review: {funderRole: ({publication}) => ({html: '…'})},
     });
 
     // Or a component that saves by itself, in a step that the plugin has added

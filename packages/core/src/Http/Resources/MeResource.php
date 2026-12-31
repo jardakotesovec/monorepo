@@ -52,6 +52,7 @@ final class MeResource extends Resource
                 'id' => $context->id,
                 'path' => $context->path,
                 'name' => (string) $context->name,
+                'isEnabled' => $context->enabled,
             ])->values(),
         ];
     }
@@ -150,6 +151,8 @@ final class MeResource extends Resource
                 ->memberships()->active()
                 ->join('user_groups', 'user_groups.user_group_id', '=', 'user_user_groups.user_group_id')
                 ->select('user_groups.context_id')))
+            // Every page asks for this list, and a site can have hundreds of them: only their names are read.
+            ->with(['settingRows' => fn ($rows) => $rows->where('setting_name', 'name')])
             ->orderBy('seq')
             ->orderBy(ApplicationDefinition::current()->context()->key)
             ->get();

@@ -14,8 +14,11 @@ use Pkp\Core\Fields\FieldType;
 use Pkp\Core\Models\Announcement;
 use Pkp\Core\Models\Context;
 use Pkp\Core\Models\Highlight;
+use Pkp\Core\Models\Invitation;
 use Pkp\Core\Models\NavigationMenuItem;
+use Pkp\Core\Models\Site;
 use Pkp\Core\Models\User;
+use Pkp\Core\Models\UserGroup;
 use Pkp\Core\Models\UserGroupMembership;
 use Pkp\Core\Plugins\PluginManager;
 use Pkp\Core\Testing\RefreshDatabase;
@@ -96,6 +99,14 @@ final class PagesTest extends TestCase
         $this->get('/')->assertSee('Many of them.')->assertSee('Moss &amp; &lt;Fern&gt;', false)
             // The picture is a link, which needs a name.
             ->assertSee('alt="Fern &amp; Co"', false);
+        $this->get('/index')->assertRedirect('http://localhost')->assertStatus(301);
+    }
+
+    public function test_languages_begin_with_a_small_letter_where_they_do_so_in_a_text(): void
+    {
+        $this->context->update(['supported_locales' => ['fr_CA', 'pt', 'pt_BR', 'en'], 'sidebar' => ['languagetoggleblockplugin']]);
+
+        $this->get('/moss')->assertOk()->assertSeeInOrder(['block_language', '>English<', '>français<', '>português<', '>português (Brasil)<'], false);
     }
 
     public function test_an_address_without_a_page_has_the_look_of_the_context(): void
@@ -124,6 +135,29 @@ final class PagesTest extends TestCase
 
         $this->choose(['use_homepage_image_as_header' => true]);
         $this->get('/moss')->assertDontSee('A green stone')->assertSee('.pkp_structure_head { background: center / cover no-repeat url(', false);
+    }
+
+    public function test_the_custom_tags_are_only_on_pages_for_readers(): void
+    {
+        $this->context->update(['custom_headers' => ['en' => '<meta name="ours" content="yes">']]);
+
+        $this->get('/moss')->assertOk()->assertSee('name="ours"', false);
+
+        foreach (['login', 'login/lostPassword', 'user/register'] as $page) {
+            $this->get("/moss/$page")->assertOk()->assertDontSee('name="ours"', false);
+        }
+    }
+
+    public function test_who_was_invited_reads_how_long_a_password_has_to_be(): void
+    {
+        $invitation = Invitation::factory()->for($this->context, 'context')->create(['inviter_id' => $this->userWithRole(Role::Manager, $this->context)->id, 'payload' => ['userGroupsToAdd' => [
+            ['userGroupId' => UserGroup::factory()->create(['context_id' => $this->context->id])->id, 'dateStart' => now()->toDateString()],
+        ]]]);
+        $hint = __('user.register.form.passwordLengthRestriction', ['length' => Site::current()->min_password_length]);
+
+        $this->get("/moss/en/invitation/accept?id=$invitation->id&key=invitation-key")->assertOk()->assertSee('name="password"', false)->assertSee($hint);
+        // As in version 3 the form to register says it only when a password was too short.
+        $this->get('/moss/en/user/register')->assertOk()->assertDontSee($hint);
     }
 
     public function test_the_home_page_has_the_description_if_the_option_says_so(): void

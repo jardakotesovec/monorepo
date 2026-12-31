@@ -492,9 +492,6 @@ msgstr "Беттер"
 msgid "editor.publicIdentificationExistsForTheSameType"
 msgstr "'{$publicIdentifier}' жалпы идентификатору ошол эле түрдөгү башка объект үчүн мурунтан бар. Сервериңиздеги бирдей түрдөгү объекттер үчүн уникалдуу идентификаторлорду тандаңыз."
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "Материал, {$title}, четке кагылып, архивге жөнөтүлдү. Бардык билдирүүлөр жөнөтүлдү, сиз өткөрүп жибергениңизден башкасы."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Мурун тапшырманын каалаган стадиясына жүктөлгөн файлдар корректура тизмесине кошулушу мүмкүн. Төмөнкү Кошуу кутучасын белгилеп, Издөө баскычын басыңыз: жеткиликтүү бардык файлдар тизмеленет жана кошууга тандалса болот."
 
@@ -817,6 +814,9 @@ msgstr "Аннотация талап кылбоо"
 
 msgid "manager.sections.alertDelete"
 msgstr "Бул бөлүмдү өчүрүүдөн мурун анда жайгаштырылган препринттерди башка бөлүмгө көчүрүшүңүз керек."
+
+msgid "manager.sections.confirmDeactivateSection.error"
+msgstr "Жок дегенде бир бөлүм активдүү болушу керек. Бул серверге бардык материал жөнөтүүнү өчүрүү үчүн иш агымынын жөндөөлөрүнө өтүңүз."
 
 msgid "manager.sections.confirmDelete"
 msgstr "Бул бөлүмдү биротоло өчүрүүнү каалайсызбы?"
@@ -1285,6 +1285,12 @@ msgstr "Жайгаштыруу"
 msgid "publication.publish.confirmation"
 msgstr "Бардык талаптар аткарылды. Муну жайгаштырууну каалайсызбы?"
 
+msgid "publication.publish.relationStatus.published"
+msgstr "Бул препринт <a href='{$vorDoi}' target='_blank'>жарыяланган</a>."
+
+msgid "publication.publish.relationStatus.published.noDoi"
+msgstr "Бул препринт жарыяланган, бирок DOI азырынча жок."
+
 msgid "publication.publish.requirements"
 msgstr "Муну жайгаштыруудан мурун төмөнкү талаптар аткарылышы керек."
 
@@ -1498,8 +1504,14 @@ msgstr "Башка сайтта жайгашкан мазмундун URL"
 msgid "submission.layout.galley.remotelyHostedContent"
 msgstr "Бул галлей башка веб-сайтта жеткиликтүү болот."
 
+msgid "submission.layout.viewGalley"
+msgstr "Жарыялоо файлын көрүү"
+
 msgid "submission.license.description"
 msgstr "Бул жайгаштырылганда лицензия автоматтык түрдө <a href='{$licenseUrl}' target='_blank'>{$licenseName}</a> болуп коюлат."
+
+msgid "submission.licenseSection.description"
+msgstr "Препринтиңиз жайгаштырылганда ага колдонула турган лицензияны тандаңыз."
 
 msgid "submission.licenseUrl.missing"
 msgstr "Лицензия тандалган жок."
@@ -1693,7 +1705,7 @@ msgid "section.default.abbrev"
 msgstr "PRE"
 
 msgid "submission.event.submissionSubmitted"
-msgstr "Баштапкы материал тапшыруу аяктады."
+msgstr "Препринт жөнөтүлдү"
 
 msgid "emails.submissionNeedsEditor.body"
 msgstr "<p>Урматтуу {$recipientName},</p><p>Төмөнкү материал тапшырылды, бирок редактор дайындалган жок.</p><p><a href=\"{$submissionUrl}\">\"{$submissionTitle}\"</a><br />{$authors}</p><p><b>Анотация</b></p>{$submissionAbstract}<p>Жогорудагы аталышты басып, Катышуучулар бөлүмүндө редактор дайындаңыз.</p><hr><p>Бул автоматтык билдирүү <a href=\"{$contextUrl}\">{$contextName}</a> системасынан.</p>"

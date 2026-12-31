@@ -20,10 +20,7 @@ msgid "plugins.importexport.doaj.displayName"
 msgstr "DOAJ экспорт плагини"
 
 msgid "plugins.importexport.doaj.registrationIntro"
-msgstr ""
-"Макалаларды OJS аркылуу түздөн-түз DOAJда каттоо үчүн DOAJ API ачкычыңызды "
-"киргизиңиз. API ачкычы болбосо да, макалаларды DOAJ XML форматында "
-"экспорттой аласыз, бирок аларды DOAJга өзүңүз жөнөтүшүңүз керек болот."
+msgstr "Макалаларды OJS аркылуу түздөн-түз DOAJда каттоо үчүн DOAJ API ачкычыңызды киргизиңиз. API ачкычы болбосо да, макалаларды DOAJ XML форматында экспорттой аласыз, бирок аларды DOAJга өзүңүз жөнөтүшүңүз керек болот. API ачкычыңызды DOAJ колдонуучу баракчаңыздан таба аласыз."
 
 msgid "plugins.importexport.doaj.settings.form.automaticRegistration.description"
 msgstr ""

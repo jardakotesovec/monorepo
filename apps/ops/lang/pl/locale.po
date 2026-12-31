@@ -248,9 +248,6 @@ msgstr "Obraz okładki"
 msgid "editor.issues.pages"
 msgstr "Strony"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "Zgłoszenie „{$title}” odrzucono i jednocześnie wysłano do archiwum. Wysłano wszystkie powiadomienia, oprócz tych celowo pominiętych."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Wszystkie pliki przesłane do dowolnego etapu mogą zostać dodane do listy korekty końcowej przez oznaczenie pola Uwzględnij poniżej i kliknięciu Szukaj: Wszystkie możliwe do dodania pliki będą widoczne w liście i dostępne do wybrania."
 

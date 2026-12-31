@@ -168,10 +168,6 @@ msgstr "Forsíðumynd"
 msgid "editor.issues.pages"
 msgstr "Síður"
 
-#, fuzzy
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "Innsendingunni, {$title}, hefur verið hafnað og hún send til vistunar."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "Öllum skrám sem búið er að hlaða upp, á hvaða innsendingarþrepi sem er, er hægt að bæta á lista fyrir prófarkalestur með því að haka í taka með gátboxið fyrir neðan og velja \"Leita\": allar aðgengilegar skrár eru listaðar upp og hægt að velja til að taka með."
 

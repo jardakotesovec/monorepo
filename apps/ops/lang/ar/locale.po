@@ -243,9 +243,6 @@ msgstr "صورة الغلاف"
 msgid "editor.issues.pages"
 msgstr "الصفحات"
 
-msgid "editor.submission.decision.decline.completed.description"
-msgstr "طلب التقديم، {$title}، قد تم رفضه وأُرسل إلى المحفوظات. باستثناء أي شيء اخترت تخطيه."
-
 msgid "editor.submission.proof.manageProofFilesDescription"
 msgstr "أي ملفات سبق رفعها إلى أي مرحلة من مراحل طلب النشر يمكن إضافتها إلى قائمة القراءة التصحيحية عبر تأشير خانة تضمين الملفات أدناه ومن ثم النقر على زر البحث. كل الملفات المتاحة سيتم عرضها وستكون جاهزة لهذا الغرض."
 
