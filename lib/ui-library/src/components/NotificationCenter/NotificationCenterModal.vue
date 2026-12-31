@@ -47,7 +47,7 @@
 						</TableCell>
 						<TableCell is-row-header>
 							<div
-								v-if="isJournalNamed(notification)"
+								v-if="isContextNamed(notification, session)"
 								class="text-sm-normal text-secondary"
 							>
 								{{ notification.context.name }}
@@ -102,20 +102,13 @@ import TableRow from '@/components/Table/TableRow.vue';
 import {useDate} from '@/composables/useDate';
 import {useLocalize} from '@/composables/useLocalize';
 import {useSessionStore} from '@/stores/sessionStore';
+import {isContextNamed} from './isContextNamed.js';
 import {useNotificationCenterStore} from './notificationCenterStore.js';
 
 const {t} = useLocalize();
 const {formatShortDateTime} = useDate();
 const session = useSessionStore();
 const store = useNotificationCenterStore({closeModal: inject('closeModal')});
-
-/** Whoever works with one journal only does not need its name. */
-function isJournalNamed({journal}) {
-	return (
-		journal &&
-		(session.contexts.length > 1 || journal.id !== session.context?.id)
-	);
-}
 
 /** Some texts name the submission themselves. */
 function isTitleMissing({title, text}) {

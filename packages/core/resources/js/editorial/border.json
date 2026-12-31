@@ -10,7 +10,6 @@
 	"lib/ui-library/src/components/Form/fields/FieldSelectIssues.vue": 1,
 	"lib/ui-library/src/components/Icon/Icon.vue": 3,
 	"lib/ui-library/src/components/InsertContent/InsertContent.vue": 4,
-	"lib/ui-library/src/components/NotificationCenter/NotificationCenterModal.vue": 6,
 	"lib/ui-library/src/components/NotificationCenter/findEditorialPath.js": 1,
 	"lib/ui-library/src/components/NotificationCenter/notificationCenterStore.js": 1,
 	"lib/ui-library/src/components/TopNavActions/TopNavActions.vue": 1,

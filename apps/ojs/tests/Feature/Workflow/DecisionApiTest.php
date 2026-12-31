@@ -280,6 +280,28 @@ final class DecisionApiTest extends TestCase
         $this->assertCount(3, $this->sentMail());
     }
 
+    public function test_an_account_that_was_disabled_while_the_letter_was_written_does_not_stop_the_decision(): void
+    {
+        $second = User::factory()->create(['email' => 'second@example.org'])->fresh();
+        $this->assign($second, $this->submission, Role::Author);
+        $letter = fn (int ...$ids) => ['letters' => ['authors' => ['subject' => 'Declined', 'body' => '<p>Sorry</p>', 'recipientIds' => $ids]]];
+        $second->update(['disabled' => 1]);
+
+        // Of others nobody learns whether they are disabled.
+        $stranger = User::factory()->create(['disabled' => 1]);
+        $this->decide(DecisionType::InitialDecline, $letter($this->author->id, $stranger->id))->assertJsonValidationErrors('letters.authors.recipientIds.1');
+
+        $this->decide(DecisionType::InitialDecline, $letter($second->id, $this->author->id))->assertCreated();
+        $this->assertCount(1, $this->sentMail());
+        $this->assertCount(1, $this->sentMail('author@example.org'));
+
+        // Without anybody left there is no letter.
+        $this->decide(DecisionType::RevertInitialDecline)->assertCreated();
+        $this->author->update(['disabled' => 1]);
+        $this->decide(DecisionType::InitialDecline, $letter($second->id, $this->author->id))->assertCreated();
+        $this->assertCount(1, $this->sentMail());
+    }
+
     public function test_files_go_along_to_the_new_round(): void
     {
         $file = $this->file(['file_stage' => FileStage::Submission]);

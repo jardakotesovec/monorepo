@@ -123,6 +123,11 @@ final class PaymentPagesTest extends PageTestCase
             ->assertSee("dashboard/mySubmissions?workflowSubmissionId={$this->publication->submission_id}");
         $this->visit("/physics/payment/pay/$payment->id", $this->reader)->assertNotFound();
 
+        // The text cannot say "you": it may have been another author.
+        $this->visit("/physics/payment/pay/$payment->id", $first)->assertOk()->assertSee(__('payment.announce'));
+        $this->post("/physics/payment/pay/$payment->id/announcement")->assertRedirect("http://localhost/physics/en/payment/pay/$payment->id");
+        $this->visit("/physics/payment/pay/$payment->id", $second)->assertOk()->assertSee('We were told on')->assertDontSee('You told us');
+
         app(FulfillPayment::class)->handle($payment->id, app(ManualPayment::class));
         $this->visit("/physics/payment/pay/$payment->id", $second)->assertOk()->assertSee(__('payment.paymentReceived'));
 

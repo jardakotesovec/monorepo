@@ -31,7 +31,7 @@ final class PluginResource extends Resource
             'description' => __($this->description),
             'version' => $this->version,
             /** @var bool */
-            'isEnabled' => $plugins->settings($this->name, $this->siteWide || $this->owner instanceof Site ? null : $this->owner)->isEnabled(),
+            'isEnabled' => $plugins->settings($this->name, $this->owner instanceof Site ? null : $this->owner)->isEnabled(),
             'isSiteWide' => $this->siteWide,
             /** @var bool It could not be started. The reason is in the log. */
             'isBroken' => isset($plugins->failures()[$this->name]),

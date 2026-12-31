@@ -5,6 +5,9 @@
 		<div>
 			<h2 class="mb-2 text-xl-bold">
 				{{ t('admin.currentVersion') }}: {{ system.version }}
+				<template v-if="installedAt">
+					({{ formatShortDateTime(installedAt) }})
+				</template>
 			</h2>
 			<p v-if="system.latestVersion && !system.isUpdateAvailable">
 				{{ t('admin.version.upToDate') }}
@@ -66,6 +69,8 @@ const {data, isLoading, fetch} = useFetch(useUrl('system').apiUrl);
 fetch();
 
 const system = computed(() => data.value?.data);
+/** The newest is the first. */
+const installedAt = computed(() => system.value.versionHistory[0]?.installedAt);
 const tables = computed(() =>
 	getSystemTables(system.value, {formatShortDateTime}),
 );

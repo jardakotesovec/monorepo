@@ -53,11 +53,7 @@
 					<template #header>
 						<template v-if="index === 0">
 							<h2>
-								{{
-									step.step === 'review'
-										? t('submission.reviewAndSubmit')
-										: step.label
-								}}
+								{{ headings[step.step] ?? step.label }}
 							</h2>
 							<div
 								v-strip-unsafe-html="localize(step.help)"
@@ -177,6 +173,12 @@ const Components = {
 };
 
 const {t, localize} = useLocalize();
+
+/** Of the steps that have a longer heading than their name */
+const headings = {
+	details: t('submission.details'),
+	review: t('submission.reviewAndSubmit'),
+};
 const store = useSubmissionWizardPageStore();
 const startTextId = useId();
 

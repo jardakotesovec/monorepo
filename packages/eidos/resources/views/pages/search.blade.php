@@ -36,7 +36,7 @@
             <div class="page-search-results-header">
                 <div class="page-search-showing">
                     <x-icons.list />
-                    <span class="page-search-showing-text">
+                    <span class="page-search-showing-text" role="alert">
                         <x-html :value="$form->text === ''
                             ? __('plugins.themes.eidos.search.showingAll', ['start' => $results->firstItem(), 'end' => $results->lastItem()])
                             : __('plugins.themes.eidos.search.showing', ['start' => $results->firstItem(), 'end' => $results->lastItem(), 'phrase' => e($form->text)])" />

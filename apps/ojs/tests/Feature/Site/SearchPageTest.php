@@ -46,7 +46,9 @@ final class SearchPageTest extends PageTestCase
             ->assertSee('<option value="2024" selected', false)
             ->assertSee('<meta name="robots" content="noindex">', false)
             ->assertDontSee('Turtles tomorrow')
-            ->assertDontSee('Birds');
+            ->assertDontSee('Birds')
+            // Screen readers say at once what was found.
+            ->assertSee('<span class="page-search-showing-text" role="alert">', false);
         $this->visit('/physics/search?dateToYear=2024')->assertOk()->assertSee('2 Results')->assertSeeInOrder(['Turtles today', 'Birds']);
         $this->visit('/physics/search?query='.urlencode('<b>x</b>"'))->assertOk()
             ->assertSee('No matches were found for the phrase <strong>&lt;b&gt;x&lt;/b&gt;&#34;</strong>', false)

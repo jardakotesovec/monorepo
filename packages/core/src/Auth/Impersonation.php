@@ -35,7 +35,7 @@ final readonly class Impersonation
 
         $this->auth->guard('web')->login($user);
         $this->session->put(self::SESSION_KEY, $impersonator->id);
-        $this->confirmation->forget();
+        $this->confirmation->setAside();
     }
 
     /** Somebody else signs in now. */
@@ -51,6 +51,7 @@ final readonly class Impersonation
 
         if ($impersonator) {
             $this->auth->guard('web')->login($impersonator);
+            $this->confirmation->takeBack();
         }
 
         return $impersonator;

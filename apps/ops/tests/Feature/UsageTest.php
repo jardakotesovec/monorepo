@@ -118,7 +118,10 @@ final class UsageTest extends TestCase
         $report = $this->getJson('/api/v2/servers/moss/sushi/reports/ir?begin_date=2026-03&customer_id=0&end_date=2026-03')->assertOk()->assertStreamed();
         $this->assertSame('0', ini_get('max_execution_time'), 'It would be cut off when it takes longer than a page.');
 
-        $this->assertSame([$this->submission->id, ...$ids], array_map(fn (string $id) => (int) preg_replace('/^.*\D/', '', $id), $report->json('Report_Items.*.Item_ID.0.Value')));
+        // MySQL goes on counting after the ids of the last run.
+        $all = [$this->submission->id, ...$ids];
+        sort($all);
+        $this->assertSame($all, array_map(fn (string $id) => (int) preg_replace('/^.*\D/', '', $id), $report->json('Report_Items.*.Item_ID.0.Value')));
     }
 
     public function test_c6_the_team_sees_the_statistics(): void

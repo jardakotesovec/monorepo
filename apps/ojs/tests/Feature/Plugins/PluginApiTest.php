@@ -2,11 +2,13 @@
 
 namespace Tests\Feature\Plugins;
 
+use Everywhere\EverywherePlugin;
 use Laravel\Sanctum\Sanctum;
 use Pkp\Core\Enums\Role;
 use Pkp\Core\Extensions\Extensions;
 use Pkp\Core\Models\Context as Journal;
 use Pkp\Core\Plugins\PluginManager;
+use Pkp\Core\Support\CurrentContext;
 use Tests\RefreshDatabase;
 use Tests\TestCase;
 
@@ -60,6 +62,11 @@ final class PluginApiTest extends TestCase
         $this->patchJson('/api/v2/site/plugins/everywhere/settings', ['account' => 'X'])->assertOk()->assertJsonPath('data.values.account', 'X');
         $this->patchJson('/api/v2/site/plugins/example', ['isEnabled' => true])->assertForbidden();
         $this->assertTrue($this->plugins->isActive('everywhere', $this->journal));
+        // A journal reads what was set for the site.
+        $this->assertSame('X', $this->plugins->settings('everywhere', $this->journal)->get('account'));
+        $plugin = $this->plugins->provider('everywhere');
+        $this->assertInstanceOf(EverywherePlugin::class, $plugin);
+        $this->assertSame('X', app(CurrentContext::class)->run($this->journal, $plugin->account(...)));
     }
 
     public function test_it_is_switched_on_for_one_journal(): void

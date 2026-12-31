@@ -11,4 +11,10 @@ final class EverywherePlugin extends Plugin
     {
         return [Field::string('account')];
     }
+
+    /** Which one it works with, wherever the reader is. */
+    public function account(): ?string
+    {
+        return $this->setting('account');
+    }
 }

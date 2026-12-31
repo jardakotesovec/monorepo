@@ -48,6 +48,7 @@ Numbers like D14 are findings of study 07 and 06.
 | 117 | Payments can be on without a currency (U52 A5) | Refused | | fix | `UpdateContextSettingsRequest::checkCurrency()` |
 | 118 | An article without an issue cannot be made open access in a journal with subscriptions (U51 A32) | A box in the form with the issue | | fix, please review | `publicationForms.js` |
 | 119 | Journals have settings that nothing reads: names and descriptions of the fees, `membershipFee`, `submissionFee`, `purchaseArticleFeeEnabled`, `purchaseIssueFeeEnabled`, `delayedOpenAccessPolicy`, `defaultMetricType`, and `numPageLinks`, which the form for lists offers | The API and the form do not have them. What is stored stays in the database | A fee counts as soon as it is above 0. The new lists have no such row of page numbers | choice, please review | `JournalDefinition` |
+| 487 | Six months after 31 December is 1 July, after 31 August 3 March: a day that the month does not have runs over into the next one | The last day of the month: 30 June, 28 February. For the date of open access and for the end of a subscription | "Six months" ends in the sixth month | choice, please review | `PublishIssue::access()`, `ExtendSubscription` |
 
 ## Statistics
 
@@ -79,7 +80,7 @@ Numbers like D14 are findings of study 07 and 06.
 
 | # | Before | Now | Why | Status | Where |
 |---|---|---|---|---|---|
-| 71 | MySQL finds any of the words, PostgreSQL all | All, on both. `"a phrase"` and `-without` work, too | | fix | `DatabaseEngine`, `BooleanQuery` |
+| 71 | MySQL finds any of the words, PostgreSQL all | All, on both. `"a phrase"` and `-without` work, too. "or" is a word like the others, as before | | fix | `DatabaseEngine`, `BooleanQuery` |
 | 72 | Newest first | The best match first: names and titles count more than the text. Newest first without a text | | choice | `DatabaseEngine::relevance()` |
 | 73 | A search needs a text (06 E28) | Filters are enough | | fix | |
 | 74 | English word forms in PostgreSQL, whatever the language | The same | The indexes are built like this. Whole words are found in every language | choice | |

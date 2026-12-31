@@ -53,7 +53,6 @@ import {computed, useId, watch} from 'vue';
 import PkpButton from '@/components/Button/Button.vue';
 import LineChart from '@/components/Chart/LineChart.vue';
 import Spinner from '@/components/Spinner/Spinner.vue';
-import {useDate} from '@/composables/useDate';
 import {useFetch} from '@/composables/useFetch';
 import {useLocalize} from '@/composables/useLocalize';
 import {useRouteFilters} from '@/composables/useRouteFilters';
@@ -83,7 +82,6 @@ const emit = defineEmits([
 ]);
 
 const {t} = useLocalize();
-const {getDateCurrentLocale} = useDate();
 const {setFilters} = useRouteFilters();
 const uid = useId();
 
@@ -114,7 +112,7 @@ const points = computed(() =>
 	(data.value?.data ?? []).map(({date, value}) => ({
 		date,
 		value,
-		label: getTimelineLabel(date, getDateCurrentLocale()),
+		label: getTimelineLabel(date),
 	})),
 );
 const chartData = computed(() => ({

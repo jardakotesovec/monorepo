@@ -18,6 +18,14 @@ final class StartPage
         return $context === null ? url('/') : url($context->path.self::dashboard($user, $context));
     }
 
+    /** Readers have no dashboard. They come from an address that somebody gave them, or from an account they had before. */
+    public static function isDashboardOfOthers(string $address, User $user, ?Context $context): bool
+    {
+        return $context !== null
+            && self::dashboard($user, $context) === null
+            && preg_match('~/'.preg_quote($context->path, '~').'(/[\w@]+)?/dashboard([/?]|$)~', $address) === 1;
+    }
+
     /** The list of submissions that somebody works with, or null for readers. */
     public static function dashboard(User $user, Context $context): ?string
     {

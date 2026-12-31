@@ -125,6 +125,8 @@ final class OrcidSignInTest extends OrcidTestCase
             $link = app(SendInvitation::class)->handle(InvitationType::UserRoles, $this->journal, $user, $manager, ['userGroupsToAdd' => [['userGroupId' => $offered->id]]])->accept();
             $page = $this->get($link)->assertOk();
             $visitor && ! $user->hasVerifiedOrcid() ? $page->assertSee(__('orcid.connect')) : $page->assertDontSee(__('orcid.connect'));
+            $user->orcid === null ? $page->assertDontSee(__('user.orcid').':') : $page->assertSee($user->orcid);
+            $user->orcid === null || $user->hasVerifiedOrcid() ? $page->assertDontSee(__('orcid.unauthenticated')) : $page->assertSee(__('orcid.unauthenticated'));
             $this->withSession(['orcid.waiting' => Crypt::encrypt(['grant' => $grant, 'profile' => [], 'until' => now()->addHour()])])->post($link)->assertOk();
             $this->assertTrue($user->memberships()->where('user_group_id', $offered->id)->exists());
 
@@ -134,6 +136,7 @@ final class OrcidSignInTest extends OrcidTestCase
 
         $this->assertNull($accept(User::factory()->create(), null)->orcid);
         $this->assertSame($other, $accept(User::factory()->create([...self::access(), 'orcid' => $other]), null)->orcid);
+        $this->assertSame($other, $accept(User::factory()->create(['orcid' => $other]), null)->orcid);
         $user = User::factory()->create([...self::access(), 'orcid' => $other]);
         $this->assertSame($other, $accept($user, $user)->orcid);
         $user = User::factory()->create();

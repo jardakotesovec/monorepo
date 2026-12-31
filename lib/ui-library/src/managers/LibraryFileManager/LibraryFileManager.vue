@@ -8,6 +8,7 @@
 		:items="libraryFileManagerStore.files"
 		:columns="libraryFileManagerStore.columns"
 		:cells="{LibraryFileManagerCellName}"
+		:get-item-title="(file) => localize(file.name)"
 		:get-item-actions="libraryFileManagerStore.getItemActions"
 		:is-loading="libraryFileManagerStore.isLoading"
 		@action="(name, file) => libraryFileManagerStore[name](file)"
@@ -32,7 +33,7 @@ const props = defineProps({
 	submissionId: {type: Number, default: null},
 });
 
-const {t} = useLocalize();
+const {t, localize} = useLocalize();
 const libraryFileManagerStore = useLibraryFileManagerStore(
 	props,
 	props.submissionId ? 'submission' : 'journal',

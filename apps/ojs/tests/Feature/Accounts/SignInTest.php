@@ -96,6 +96,23 @@ final class SignInTest extends TestCase
         }
     }
 
+    public function test_a_reader_who_came_from_a_dashboard_gets_the_journal(): void
+    {
+        $reader = $this->userWithRole(Role::Reader, $this->journal);
+        $author = $this->userWithRole(Role::Author, $this->journal);
+
+        foreach (['/physics/dashboard', '/physics/en/dashboard/editorial?x=1'] as $page) {
+            foreach ([[$reader, 'physics'], [$author, $page]] as [$user, $place]) {
+                $this->withSession(['url.intended' => url($page)])->signIn($user->username)->assertRedirect(url($place))->assertSessionMissing('url.intended');
+                $this->post('/physics/logout');
+                $this->signIn($user->username, ['source' => $page])->assertRedirect(url($place));
+                $this->post('/physics/logout');
+            }
+        }
+
+        $this->withSession(['url.intended' => url('/physics/user/profile')])->signIn($reader->username)->assertRedirect(url('physics/user/profile'));
+    }
+
     public function test_after_signing_out_the_form_knows_once_who_it_was(): void
     {
         $user = $this->userWithRole(Role::Reader, $this->journal);

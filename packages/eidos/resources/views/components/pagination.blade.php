@@ -30,9 +30,8 @@ Links to the other pages of a list. The second form is for lists that do not hav
                     <li>
                         <a
                             class="pagination-page"
-                            href="{{ $url($page) }}"
                             aria-label="{{ __('common.pagination.goToPage', ['page' => $page]) }}"
-                            @if ($page === $current) aria-current="page" @endif
+                            @if ($page === $current) role="link" aria-current="page" aria-disabled="true" @else href="{{ $url($page) }}" @endif
                         >{{ $page }}</a>
                     </li>
                 @endforeach

@@ -6,6 +6,7 @@
 			:items="siteLanguageManagerStore.languages"
 			:columns="siteLanguageManagerStore.columns"
 			:cells="cells"
+			:get-item-title="(language) => language.name"
 			:get-item-actions="siteLanguageManagerStore.getItemActions"
 			:is-loading="siteLanguageManagerStore.isLoading"
 			@action="(name, language) => siteLanguageManagerStore[name](language)"

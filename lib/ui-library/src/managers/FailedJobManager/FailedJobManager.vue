@@ -5,6 +5,7 @@
 			:items="failedJobManagerStore.jobs"
 			:columns="failedJobManagerStore.columns"
 			:cells="cells"
+			:get-item-title="(job) => job.name"
 			:get-item-actions="failedJobManagerStore.getItemActions"
 			:pagination="failedJobManagerStore.pagination"
 			:is-loading="failedJobManagerStore.isLoading"

@@ -10,6 +10,7 @@ use Illuminate\Validation\ValidationException;
 use Pkp\Core\Auth\AttemptLimiter;
 use Pkp\Core\Auth\Audit;
 use Pkp\Core\Auth\AuditEvent;
+use Pkp\Core\Auth\Impersonation;
 use Pkp\Core\Auth\SignIn;
 use Pkp\Core\Auth\StartPage;
 use Pkp\Core\Http\Requests\Auth\SignInRequest;
@@ -25,6 +26,7 @@ final readonly class SessionController
         private Audit $audit,
         private SignIn $signIn,
         private CurrentContext $context,
+        private Impersonation $impersonation,
     ) {}
 
     public function create(Request $request): View|RedirectResponse
@@ -64,7 +66,8 @@ final readonly class SessionController
     {
         $email = $request->user()?->email;
         $this->audit->record(AuditEvent::LoggedOut);
-        Auth::guard('web')->logoutCurrentDevice();
+        // "Keep me logged in" ends in all browsers, but not for somebody in whose name another person has worked here.
+        $this->impersonation->impersonatorId() === null ? Auth::guard('web')->logout() : Auth::guard('web')->logoutCurrentDevice();
         $request->session()->invalidate();
         $request->session()->regenerateToken();
 
@@ -125,10 +128,11 @@ final readonly class SessionController
 
     private function continue(Request $request, User $user): RedirectResponse
     {
-        $target = Page::local($request->input('source'));
+        $target = Page::local($request->input('source')) ?? $this->intended($request);
+        $request->session()->forget('url.intended');
 
-        return $target === null
-            ? redirect()->intended(StartPage::of($user, $this->context->get()))
+        return $target === null || StartPage::isDashboardOfOthers($target, $user, $this->context->get())
+            ? redirect()->to(StartPage::of($user, $this->context->get()))
             : redirect()->away($target);
     }
 }

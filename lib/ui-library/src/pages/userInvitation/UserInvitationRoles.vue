@@ -21,13 +21,6 @@
 				<TableCell>{{ formatDay(role.endDate) }}</TableCell>
 				<TableCell v-if="store.isMastheadByRole">
 					<span v-if="role.role === 'reviewer'">{{ reviewerMasthead }}</span>
-					<span v-else-if="role.hasEnded">
-						{{
-							role.isOnMasthead
-								? mastheadOptions[0].label
-								: mastheadOptions[1].label
-						}}
-					</span>
 					<FieldSelect
 						v-else
 						:key="store.mastheadKey"

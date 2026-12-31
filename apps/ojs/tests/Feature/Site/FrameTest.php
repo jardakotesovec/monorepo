@@ -216,6 +216,7 @@ final class FrameTest extends TestCase
         $this->assertStringContainsString('href="/archive" rel="prev"', $show(2, 25));
         $this->assertStringContainsString('pagination-skip', $show(10, 300));
         $this->assertSame(1, substr_count($show(10, 300), 'aria-current="page"'));
+        $this->assertStringNotContainsString('href="/archive/10"', $show(10, 300));
     }
 
     private function reader(string $username): User

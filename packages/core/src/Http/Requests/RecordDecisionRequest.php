@@ -2,6 +2,7 @@
 
 namespace Pkp\Core\Http\Requests;
 
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\Gate;
 use Illuminate\Validation\Rule;
@@ -12,6 +13,7 @@ use Pkp\Core\Decisions\Letter;
 use Pkp\Core\Decisions\PossibleDecision;
 use Pkp\Core\Http\Requests\Concerns\AttachesFiles;
 use Pkp\Core\Models\Decision;
+use Pkp\Core\Models\ReviewAssignment;
 use Pkp\Core\Models\Submission;
 use Pkp\Core\Models\User;
 use Pkp\Core\Rules\HasText;
@@ -52,6 +54,42 @@ final class RecordDecisionRequest extends ApiRequest
             'fileIds.*' => ['integer:strict', 'distinct', Rule::in($possible?->files($this->user())->modelKeys() ?? [])],
             'requestFee' => [Rule::requiredIf($hasFee), Rule::prohibitedIf(! $hasFee), 'boolean'],
         ];
+    }
+
+    /**
+     * An account can be disabled while the editor writes. Then the letter goes to the others, and to nobody if there is
+     * no other. Only people of this submission are looked up, so this says nothing about anybody else.
+     */
+    protected function prepareForValidation(): void
+    {
+        /** @var Submission $submission */
+        $submission = $this->route('submission');
+        $letters = $this->input('letters');
+
+        if (! is_array($letters)) {
+            return;
+        }
+
+        $left = User::query()->where('disabled', 1)->where(fn (Builder $people) => $people
+            ->whereIn('user_id', $submission->stageAssignments()->select('user_id'))
+            ->orWhereIn('user_id', ReviewAssignment::query()->where('submission_id', $submission->id)->select('reviewer_id')))
+            ->pluck('user_id')->all();
+
+        foreach ($letters as $to => $letter) {
+            $ids = is_array($letter) ? $letter['recipientIds'] ?? null : null;
+
+            if (! is_array($ids) || array_filter($ids, fn (mixed $id) => in_array($id, $left, true)) === []) {
+                continue;
+            }
+
+            $letters[$to]['recipientIds'] = array_values(array_filter($ids, fn (mixed $id) => ! in_array($id, $left, true)));
+
+            if ($letters[$to]['recipientIds'] === []) {
+                unset($letters[$to]);
+            }
+        }
+
+        $this->merge(['letters' => $letters]);
     }
 
     public function possible(): ?PossibleDecision

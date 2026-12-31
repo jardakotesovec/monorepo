@@ -37,8 +37,8 @@
             <x-system.fieldset :legend="__('grid.user.userDetails')">
                 <p>{{ __('user.name') }}: {{ $open->account->name() }}</p>
                 <p>{{ __('user.email') }}: {{ $open->account->email }}</p>
-                @if ($open->account->hasVerifiedOrcid())
-                    <p>{{ __('user.orcid') }}: <a class="system-link" href="{{ $open->account->orcid }}">{{ $open->account->orcid }}</a></p>
+                @if ($open->account->orcid)
+                    <p>{{ __('user.orcid') }}: <a class="system-link" href="{{ $open->account->orcid }}">{{ $open->account->orcid }}</a>@unless ($open->account->hasVerifiedOrcid()) {{ __('orcid.unauthenticated') }}@endunless</p>
                 @endif
             </x-system.fieldset>
             <hr class="system-divider">

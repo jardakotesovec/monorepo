@@ -161,6 +161,17 @@ final class RegistrationTest extends TestCase
         $this->assertEqualsCanonicalizing([$this->journal->id, $chemistry->id], $user->notificationOptOuts()->distinct()->pluck('context_id')->all());
     }
 
+    public function test_the_site_offers_its_journals_in_their_order(): void
+    {
+        $chemistry = Journal::factory()->create(['name' => ['en' => 'Chemistry Letters'], 'seq' => 1]);
+        $this->group(Role::Reviewer, $chemistry);
+        $this->journal->update(['seq' => 2]);
+        $this->get('/index/user/register')->assertOk()->assertSeeInOrder(['Chemistry Letters', (string) $this->journal->name]);
+
+        $chemistry->update(['seq' => 3]);
+        $this->get('/index/user/register')->assertOk()->assertSeeInOrder([(string) $this->journal->name, 'Chemistry Letters']);
+    }
+
     public function test_a_journal_can_be_closed_to_new_users(): void
     {
         $this->journal->update(['disable_user_reg' => true]);

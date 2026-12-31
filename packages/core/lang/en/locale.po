@@ -136,7 +136,7 @@ msgid "payment.announced"
 msgstr "Thank you. We have been told that you sent the payment."
 
 msgid "payment.announcedOn"
-msgstr "You told us on {$date} that you sent this payment. We confirm it when the money has arrived."
+msgstr "We were told on {$date} that this payment was sent. We confirm it when the money has arrived."
 
 msgid "payment.payNow"
 msgstr "Pay Now"

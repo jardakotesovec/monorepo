@@ -82,6 +82,25 @@ final class SessionCookieTest extends TestCase
         $this->assertNull($this->cookieOf($this->send('GET', self::ME, $after)->assertOk()));
     }
 
+    public function test_signing_out_ends_keep_me_logged_in_in_all_browsers(): void
+    {
+        $this->signIn(['remember' => 1]);
+        $elsewhere = $this->remember;
+        $this->send('POST', '/physics/logout', $this->signIn(['remember' => 1]))->assertRedirect();
+
+        $this->remember = $elsewhere;
+        $this->send('GET', self::ME, null)->assertUnauthorized();
+    }
+
+    public function test_signing_out_while_working_as_somebody_does_not_end_it_for_them(): void
+    {
+        $this->author->forceFill(['remember_token' => 'of the author'])->save();
+        $as = $this->cookieOf($this->send('POST', "/api/v2/journals/physics/users/{$this->author->id}/impersonate", $this->signIn())->assertOk());
+        $this->send('POST', '/physics/logout', $as)->assertRedirect();
+
+        $this->assertSame('of the author', $this->author->fresh()->remember_token);
+    }
+
     public function test_the_cookie_lasts_as_long_as_the_session_is_used(): void
     {
         config(['session.lifetime' => 100]);

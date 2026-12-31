@@ -175,6 +175,11 @@ final class PagesTest extends TestCase
         $this->assertSame([], array_values(array_filter(array_unique(array_filter($keys)), fn (string $key) => ! Lang::has($key, 'en'))));
     }
 
+    public function test_nobody_stays_signed_in_without_asking_for_it(): void
+    {
+        $this->get('/moss/login')->assertOk()->assertSee('name="remember"', false)->assertDontSee('checked', false);
+    }
+
     #[TestWith(['altcha', 'altcha-widget'])]
     #[TestWith(['recaptcha', 'g-recaptcha'])]
     public function test_the_forms_can_ask_for_proof_of_a_person(string $driver, string $widget): void

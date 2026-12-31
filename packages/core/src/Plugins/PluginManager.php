@@ -168,14 +168,8 @@ final class PluginManager
             return in_array($manifest, $this->app->make(Themes::class)->chosen($owner), true);
         }
 
-        $contextId = match (true) {
-            $manifest->siteWide => null,
-            $context instanceof Context => $context->id,
-            default => $context ?? $this->app->make(CurrentContext::class)->id(),
-        };
-
         // The first half can find out that it does not work.
-        return $this->settings($name, $contextId)->isEnabled() && $this->works($name);
+        return $this->settings($name, $context ?? $this->app->make(CurrentContext::class)->id())->isEnabled() && $this->works($name);
     }
 
     /**
@@ -197,9 +191,14 @@ final class PluginManager
         }
     }
 
+    /** A plugin for the whole site has the same settings in all contexts. */
     public function settings(string $name, Context|int|null $context = null): PluginSettings
     {
         $manifest = $this->find($name) ?? throw new InvalidArgumentException("The plugin [$name] is not installed.");
+
+        if ($manifest->siteWide && ! $manifest->isTheme()) {
+            $context = null;
+        }
 
         return new PluginSettings(
             $this->app->make(PluginSettingsStore::class),

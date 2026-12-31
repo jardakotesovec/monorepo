@@ -16,6 +16,7 @@
 				:items="userCommentStore.comments"
 				:columns="userCommentStore.commentColumns"
 				:cells="{UserCommentCellSubmission}"
+				:get-item-title="(comment) => comment.author.name"
 				:get-item-actions="userCommentStore.getCommentItemActions"
 				:is-loading="userCommentStore.isLoading"
 				:pagination="userCommentStore.pagination"

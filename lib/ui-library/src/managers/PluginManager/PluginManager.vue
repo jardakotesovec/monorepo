@@ -17,6 +17,7 @@
 			:items="pluginManagerStore.plugins"
 			:columns="pluginManagerStore.columns"
 			:cells="cells"
+			:get-item-title="(plugin) => plugin.title"
 			:get-item-actions="pluginManagerStore.getItemActions"
 			:is-loading="pluginManagerStore.isLoading"
 			:empty-text="

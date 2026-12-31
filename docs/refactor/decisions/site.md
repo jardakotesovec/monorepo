@@ -102,6 +102,7 @@ of study/06, section 20. "Please review" marks a choice that people will notice.
 | 23 | Categories are ordered by the bytes of their names, those without a name in the language last | By the alphabet of the language, with numbers as numbers, everywhere | "Émile" stands beside "Emil" | choice | `CategoryList`, `Languages::alphabet()` |
 | 24 | MySQL finds the path of a category in any letter case, PostgreSQL does not | Another letter case leads to the address of the category, on both | Links that worked keep working, and there is one address | choice, please review | `Site\CategoryController` |
 | 25 | A table of contents shows links to additional files too | Only the full texts, as in all other lists. Additional files are on the page of the article | The link of a data file looks like that of the article | fix | `IssuePresenter` |
+| 481 | Eidos counts "1 Results", and shows "Download" with the usual icon at an article that needs a subscription | "Found one item.", and the padlock as everywhere, see 23 of "Themes, layout, menus, home page" | One does not find out only after the click | choice | `pages/search.blade.php`, `GalleyLinks` |
 
 ## Articles
 
@@ -147,6 +148,7 @@ of study/06, section 20. "Please review" marks a choice that people will notice.
 | 10 | Money that PayPal holds back counts as an error | The payment waits, the journal is told, a manager confirms it | | choice | `CaptureController` |
 | 11 | A spam check needs a script, and nothing says so | A text says it | | fix | `auth/captcha` |
 | 13 | `orcid/verify`, `orcid/authorizeOrcid`: connecting an iD | The addresses stay, because they are registered at ORCID | See O1 to O10 in [interop.md](interop.md) | choice | `OrcidController` |
+| 482 | Countries are listed by the bytes of their names, so "Åland Islands" is the last | By the alphabet of the language. Some names are written as Unicode does, e.g. "Côte d’Ivoire" with a curly apostrophe | "Å" is looked for near "A" | choice | `CountryNames` |
 
 ## Machines: OAI-PMH, feeds, sitemap, archives, old addresses
 

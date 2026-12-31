@@ -22,7 +22,7 @@ final class RegistrationOffer
 
     /**
      * Roles to choose from, with their context. In a context everybody becomes a
-     * reader, so only the roles of reviewers are a choice.
+     * reader, so only the roles of reviewers are a choice. The contexts are in the order of the site.
      *
      * @return Collection<int, UserGroup>
      */
@@ -33,7 +33,8 @@ final class RegistrationOffer
             ->when($context, fn (Builder $query) => $query->where('context_id', $context->id))
             ->with('context')
             ->orderByDesc('role_id')->orderBy('user_group_id')
-            ->get();
+            ->get()
+            ->sortBy(fn (UserGroup $group) => [$group->context->seq, $group->context_id])->values();
     }
 
     /** The one that people have to agree to when they register with this context. */

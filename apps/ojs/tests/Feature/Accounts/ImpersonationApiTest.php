@@ -49,6 +49,25 @@ final class ImpersonationApiTest extends TestCase
         $this->nextRequest()->getJson('/api/v2/journals/physics/me')->assertJsonPath('data.id', $this->manager->id)->assertJsonPath('data.impersonator', null);
     }
 
+    public function test_the_password_counts_again_after_going_back_but_not_before(): void
+    {
+        $user = $this->userWithRole(Role::Author, $this->journal);
+        $me = '/api/v2/journals/physics/me';
+        $this->signIn($this->manager);
+        $this->getJson($me)->assertJsonPath('data.mustConfirmPassword', false);
+
+        $this->nextRequest()->postJson($this->url($user))->assertOk();
+        $this->nextRequest()->getJson($me)->assertJsonPath('data.mustConfirmPassword', true);
+        $this->nextRequest()->deleteJson("$me/impersonation")->assertNoContent();
+        $this->nextRequest()->getJson($me)->assertJsonPath('data.mustConfirmPassword', false);
+
+        // The time goes on meanwhile.
+        $this->nextRequest()->postJson($this->url($user))->assertOk();
+        $this->travel(config('auth.password_timeout') + 1)->seconds();
+        $this->nextRequest()->deleteJson("$me/impersonation")->assertNoContent();
+        $this->nextRequest()->getJson($me)->assertJsonPath('data.id', $this->manager->id)->assertJsonPath('data.mustConfirmPassword', true);
+    }
+
     public function test_it_cannot_be_started_by_a_link(): void
     {
         $this->signIn($this->manager);

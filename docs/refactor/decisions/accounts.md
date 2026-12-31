@@ -8,6 +8,7 @@ Signing in is in `Pkp\Core\Http\Controllers\Auth`, what happens to accounts in `
 |---|---|---|---|---|---|
 | 15 | Saving after the session has ended shows an error of the server | A dialog says so and offers to load the page again. What was entered can still be copied. The status is 401 without a session, and 419 (before: 403) if somebody has signed in again elsewhere | | fix | `modalStore.js` |
 | 17 | A dead link to reset a password shows the form, and the refusal comes after it was filled in | The page says it at once, with a link to ask for another one | | fix | `PasswordResetController` |
+| 485 | "Reset Password" and "Change Password" ask before they are left when something was typed. An empty box has its message below it after "Save" | They are left without a question. The browser itself says which box is empty, as on Login and Register | A new password is typed again in a moment. One way for all pages without JavaScript | choice | `views/auth` |
 
 ## Registration
 

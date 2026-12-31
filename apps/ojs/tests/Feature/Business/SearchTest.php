@@ -100,6 +100,22 @@ final class SearchTest extends TestCase
         $this->assertSame([$address->submission_id], $this->find('query=archive.org'));
     }
 
+    public function test_or_is_a_word_like_any_other(): void
+    {
+        $both = $this->publish('The whales and dolphins of the bay');
+        $this->publish('The whales');
+        $this->publish('Dolphins');
+        $wellKnown = $this->publish('Well known, or ill');
+        $this->publish('Well known');
+        $this->fillSearchIndex();
+
+        foreach (['whales or dolphins', 'whales OR dolphins', 'or whales, or: dolphins or', '"whales" or dolphins'] as $text) {
+            $this->assertSame([$both->submission_id], $this->find('query='.urlencode($text)), $text);
+        }
+        $this->assertSame([$wellKnown->submission_id], $this->find('query=known-or-ill'));
+        $this->assertSame([], $this->find('query=or'));
+    }
+
     public function test_keywords_and_subjects_are_found(): void
     {
         $keyword = $this->publish('First', ['keywords' => ['en' => [new Term('Seagrass')], 'fr_CA' => [new Term('Zostère')]]]);

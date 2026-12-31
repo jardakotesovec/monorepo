@@ -17,7 +17,7 @@
                 <a href="{{ Page::here('password.request') }}">{{ __('user.login.forgotPassword') }}</a>
             </x-system.input>
             <div class="remember checkbox">
-                <x-system.checkbox name="remember" :checked="old('username') === null || old('remember')"><span class="label">{{ __('user.login.rememberUsernameAndPassword') }}</span></x-system.checkbox>
+                <x-system.checkbox name="remember"><span class="label">{{ __('user.login.rememberUsernameAndPassword') }}</span></x-system.checkbox>
             </div>
             @include('auth.captcha', ['form' => 'login'])
             <div class="buttons">

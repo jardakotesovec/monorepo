@@ -153,7 +153,7 @@ final class DatabaseEngine implements SearchEngine
         $rows = SubmissionFulltext::query();
 
         if (DB::getDriverName() === 'pgsql') {
-            return $rows->whereFullText($columns, $this->withJoinedWordsApart($text), ['mode' => 'websearch']);
+            return $rows->whereFullText($columns, $this->forPostgres($text), ['mode' => 'websearch']);
         }
 
         $words = BooleanQuery::from($text);
@@ -162,11 +162,18 @@ final class DatabaseEngine implements SearchEngine
     }
 
     /** PostgreSQL finds "sea-level" and "sea.level" only where the text joins the words in the same way. MySQL always has them apart. */
-    private function withJoinedWordsApart(string $text): string
+    private function forPostgres(string $text): string
     {
         $apart = preg_replace('/(?<=\p{L})[-.\/](?=\p{L})/u', ' ', $text);
+        [$text, $apart] = [$this->withoutOr($text), $this->withoutOr($apart)];
 
         return $apart === $text || str_contains($text, '"') ? $text : "$text or $apart";
+    }
+
+    /** For PostgreSQL "whales or dolphins" asks for one of the two. Readers get what has all words, as for "whales and dolphins". */
+    private function withoutOr(string $text): string
+    {
+        return preg_replace('/"[^"]*(?:"|$)(*SKIP)(*FAIL)|(?<![\p{L}\p{N}_-])or(?![\p{L}\p{N}_-])/iu', ' ', $text);
     }
 
     /** @param Builder<Submission> $submissions */
@@ -204,7 +211,7 @@ final class DatabaseEngine implements SearchEngine
             // Not the full text: it would have to be read again for every result.
             $texts = "setweight(to_tsvector('english', authors), 'A') || setweight(to_tsvector('english', title), 'B') || setweight(to_tsvector('english', abstract), 'C')";
 
-            return $rows->selectRaw("max(ts_rank('{0.1, 0.6, 0.8, 1.0}', $texts, websearch_to_tsquery('english', ?))) as score", [$this->withJoinedWordsApart($text)]);
+            return $rows->selectRaw("max(ts_rank('{0.1, 0.6, 0.8, 1.0}', $texts, websearch_to_tsquery('english', ?))) as score", [$this->forPostgres($text)]);
         }
 
         $score = fn (string $column) => "match ($column) against (? in boolean mode)";

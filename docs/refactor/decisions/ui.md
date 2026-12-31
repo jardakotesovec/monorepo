@@ -104,6 +104,8 @@ Users & Roles, invitations, the own profile, notifications.
 | 17 | With one journal the site settings hide the tabs about pages of the site, also if that journal is not open to readers and the home page of the site is (U60 A10) | They are hidden only if the address of the site leads to that one journal. With several journals all tabs are there | An administrator prepares the site before its journals are open | choice, please review | `siteTabs.js` |
 | 18 | The form of a new journal wants its name in the main language of the site, also if another is chosen for the journal (U59 A14) | In the language that is chosen. The form changes to it | | fix | `contextForm.js` |
 | 19 | "Jump to next error" always goes to the first error (U59 A6) | It goes through all of them in the order of the form | | fix | `FormErrors.vue` |
+| 483 | A page of a journal asked for at the site, such as `/index/about`, leads to the login or to "You cannot call this operation without a context". The administration asked for at a journal, `/{journal}/admin`, says "Access denied." | 404 for everybody | There is no such page, whoever asks | choice | `routes/web` |
+| 484 | The version history has columns for "Major", "Minor", "Revision" and "Build". The lists of jobs show the connection | The version is one column. The connection is in the details of a job | The columns repeat the first one. Nearly every site has one connection | choice | `SystemInformationPage`, `JobManager`, `FailedJobManager` |
 
 ## Dashboards and workflow page
 

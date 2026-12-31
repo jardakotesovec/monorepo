@@ -195,7 +195,8 @@ values that do not fit together, e.g. a key that is needed only while something 
 `settings` is taken.
 
 The provider reads them with `$this->setting('mode')`, other classes with
-`app(PluginManager::class)->settings('funding', $context)->get('mode')`. They are cached: after changing the table
+`app(PluginManager::class)->settings('funding', $context)->get('mode')`. A plugin with `siteWide` gets those of the site
+in every journal, press or server. They are cached: after changing the table
 `plugin_settings` by hand, run `php artisan cache:clear`.
 
 ## Data of its own
