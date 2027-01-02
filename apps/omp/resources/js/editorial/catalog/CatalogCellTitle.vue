@@ -1,6 +1,7 @@
 <template>
 	<TableCell :is-row-header="isRowHeader">
 		<div class="flex items-center gap-x-3">
+			<span class="text-base-normal">{{ item.id }}</span>
 			<img
 				v-if="item.coverImage"
 				:src="item.coverImage.url"

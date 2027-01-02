@@ -12,7 +12,7 @@
 	.return {
 		position: absolute;
 		top: 0;
-		left: 0;
+		inset-inline-start: 0;
 		width: @line-header;
 		height: @line-header;
 		line-height: @line-header;
@@ -34,7 +34,7 @@
 
 	.title {
 		display: block;
-		padding-left: @line-header + @base;
+		padding-inline-start: @line-header + @base;
 		max-width: 100%;
 		overflow-x: hidden;
 		text-overflow: ellipsis;
@@ -52,7 +52,7 @@
 		display: block;
 		position: absolute;
 		top: 0;
-		right: 0;
+		inset-inline-end: 0;
 		width: @line-header;
 		background: @bg;
 		text-align: center;

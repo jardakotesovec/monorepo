@@ -58,7 +58,7 @@
 					v-for="(column, i) in columns"
 					:key="i"
 					:item="item"
-					:is-row-header="i === 0"
+					:is-row-header="i === headIndex"
 					v-bind="column.props"
 					@action="(name) => emit('action', name, item)"
 				/>
@@ -118,7 +118,7 @@ const props = defineProps({
 	/** What an item is called, for screen readers. Otherwise it is the text of the first column. */
 	getItemTitle: {type: Function, default: undefined},
 	/**
-	 * `{header, headerSrOnly, sortedBy, component, props}`. With `sortedBy`, a name for `sortDescriptor`, a click on the header sorts. The component is a cell that gets the `item`:
+	 * `{header, headerSrOnly, isRowHeader, sortedBy, component, props}`. The first column is the head of its row, or the one with `isRowHeader`. With `sortedBy`, a name for `sortDescriptor`, a click on the header sorts. The component is a cell that gets the `item`:
 	 * `ItemTableCellSwitch`, one of `cells`, or without a name ItemTableCellText with `props.getText`.
 	 */
 	columns: {type: Array, required: true},
@@ -152,6 +152,13 @@ const titleOf = (item) =>
 
 const shownItems = computed(() => props.ordering?.items ?? props.items);
 const canOrder = computed(() => props.ordering && props.items.length > 1);
+
+const headIndex = computed(() =>
+	Math.max(
+		props.columns.findIndex(({isRowHeader}) => isRowHeader),
+		0,
+	),
+);
 
 const commonCells = {ItemTableCellText, ItemTableCellSwitch};
 function cellOf({component = 'ItemTableCellText'}) {

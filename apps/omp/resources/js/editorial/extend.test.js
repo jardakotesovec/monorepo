@@ -10,6 +10,7 @@ vi.mock('@/composables/useLocalize', () => ({
 }));
 
 let addChapterLicenseField;
+let addWorkTypeButton;
 let addWorkTypeField;
 let nameWorkType;
 let offerThemaSubjects;
@@ -17,6 +18,7 @@ let offerThemaSubjects;
 beforeAll(async () => {
 	({
 		addChapterLicenseField,
+		addWorkTypeButton,
 		addWorkTypeField,
 		nameWorkType,
 		offerThemaSubjects,
@@ -113,4 +115,17 @@ it('takes only subjects of Thema where the press wants that', () => {
 			{publication: {requirements: {thema: 'required'}}},
 		),
 	).not.toThrow();
+});
+
+it('has the kind of book after the library, for editors', () => {
+	const items = ['activityLogOpen', 'libraryOpen', 'decisionConfirm'].map(
+		(action) => ({component: 'WorkflowActionButton', props: {action}}),
+	);
+
+	expect(
+		addWorkTypeButton(items, {isEditorial: true}).findIndex(
+			({component}) => component === 'WorkTypeButton',
+		),
+	).toBe(2);
+	expect(addWorkTypeButton(items, {isEditorial: false})).toBe(items);
 });

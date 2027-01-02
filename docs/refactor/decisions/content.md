@@ -51,6 +51,7 @@ public site.
 | 62 | An email about an announcement can be sent through the API while announcements are switched off | `422` | It would lead to a page that is not there | fix | `SaveAnnouncementRequest` |
 | 65 | An order is refused with "The selected item is invalid" if something on the list was deleted in another tab (U11 A8) | 409 `list_changed` with a text that says it, and the list is loaded again. So are all lists that are put in order | | fix | `SaveOrder`, `ArrangeIssue` |
 | 63 | Readers never see the type of an announcement (U12 A5) | It stands beside the date | What else is it for | fix | Eidos `announcement-date` |
+| 522 | An announcement that is deleted before its emails are sent leaves failed jobs behind | The emails are not sent, and nothing is left | There is nothing to tell and nothing to repair | better | `TellReadersAboutAnnouncement` |
 
 ## Menus and pages
 

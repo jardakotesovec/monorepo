@@ -7,7 +7,7 @@ import {loadData} from '@/utils/loadData.js';
 import {getCatalogOrders} from '../settingsFields.js';
 
 /** What can be ticked. In the API each is a property of its own. */
-const Switches = ['isInactive', 'isEditorRestricted', 'isFeatured'];
+const Switches = ['isInactive', 'isEditorRestricted'];
 
 export const toSeriesRequest = ({switches, ...values}) => ({
 	...collectEditors(values),
@@ -67,6 +67,7 @@ export async function buildSeriesForm(form, {series}) {
 	addCategoriesField(form, series ?? {categoryIds: []}, categories ?? []);
 	form.addFieldText('onlineIssn', {
 		label: t('catalog.manage.series.onlineIssn'),
+		description: t('manager.setup.issnDescription'),
 		size: 'small',
 	});
 	form.addFieldText('printIssn', {
@@ -89,9 +90,8 @@ export async function buildSeriesForm(form, {series}) {
 			{value: 'isInactive', label: t('manager.series.form.deactivateSeries')},
 			{
 				value: 'isEditorRestricted',
-				label: t('manager.series.editorRestriction'),
+				label: t('manager.series.restricted'),
 			},
-			{value: 'isFeatured', label: t('series.featured.description')},
 		],
 		value: Switches.filter((name) => series?.[name]),
 	});

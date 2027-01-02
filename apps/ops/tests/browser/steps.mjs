@@ -1,6 +1,9 @@
 /** What the journey through a server does besides, see journey.mjs of the core: a section, an author who submits and posts, and one whose preprint a moderator posts. */
 import {addGalley} from '../../vendor/pkp/galleys/tests/browser/addGalley.mjs';
-import {publishWork} from '../../vendor/pkp/core/tests/browser/steps/manager.mjs';
+import {
+	publishWork,
+	readWork,
+} from '../../vendor/pkp/core/tests/browser/steps/manager.mjs';
 import {
 	assign,
 	openWork,
@@ -194,6 +197,8 @@ async function moderate(journey) {
 	await publishWork(journey);
 }
 
+const readPreprint = (journey) => readWork(journey, moderated);
+
 export const steps = [
 	makeSection,
 	placeInSection,
@@ -202,4 +207,5 @@ export const steps = [
 	readArchive,
 	askForModeration,
 	moderate,
+	readPreprint,
 ];

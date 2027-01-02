@@ -17,7 +17,7 @@ The rules for one file are in `Pkp\Core\Access\SubmissionFileRules`, what happen
 |---|---|---|---|---|---|
 | 46 | The list of files of a stage downloads as `{id}.zip`, whatever the list (U36 A12) | Named after the list too, e.g. `12-submission-files.zip` | Several archives of a submission had the same name | fix | `SubmissionFileContentController` |
 | 47 | A library file downloads under the name of the file that was uploaded, with a code for the type it had then | The same, but with the code of its present type, e.g. `article-PER.pdf` | The type is on the screen | choice | `LibraryFile::downloadName()` |
-| 48 | "Contracts" is offered as a type for library files | Only for files that have it already. The API still accepts it | As U39 describes | choice | `libraryFileTypes.js` |
+| 48 | "Contracts" is offered as a type for library files | Only for files that have it already, in a journal and on a server. A press offers it, [omp 344](../../shared-core/decisions/omp.md). The API still accepts it | As U39 describes | choice | `libraryFileTypes.js` |
 | 49 | A file above the limit of the server is refused after it was sent, without a reason (U36 A21) | The interface knows the limit and refuses it before, with the reason | | fix | `Uploads::maxSize()`, `site.maxUploadSize` |
 
 ## Kept as it is

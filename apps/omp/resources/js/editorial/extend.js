@@ -19,9 +19,11 @@ const {tk} = useLocalize();
  */
 export async function extendEditorial(registry) {
 	// Many modules of the library read window.pkp when they are loaded, and it is only there by now.
-	const {default: ChapterManager} = await import(
-		'./chapters/ChapterManager.vue'
-	);
+	const [{default: ChapterManager}, {default: ChapterReview}] =
+		await Promise.all([
+			import('./chapters/ChapterManager.vue'),
+			import('./chapters/ChapterReview.vue'),
+		]);
 
 	// Chapters are written by some of the contributors, so they come after them.
 	registry.addWizardSection({
@@ -30,7 +32,7 @@ export async function extendEditorial(registry) {
 		label: tk('submission.chapters'),
 		description: tk('submission.wizard.chapters.description'),
 		component: ChapterManager,
-		reviewComponent: ChapterManager,
+		reviewComponent: ChapterReview,
 	});
 
 	registry.storeExtendFn('workflow', 'getHeaderItems', addWorkTypeButton);
@@ -47,10 +49,15 @@ export async function extendEditorial(registry) {
 	);
 }
 
-/** The kind of book, first in the header of the workflow. Authors answered this at the start. */
+/** The kind of book, after the library in the header of the workflow. Authors answered this at the start. */
 export function addWorkTypeButton(items, {submission, isEditorial}) {
+	const library = items.findIndex(({props}) => props?.action === 'libraryOpen');
+
 	return isEditorial
-		? [{component: 'WorkTypeButton', props: {submission}}, ...items]
+		? items.toSpliced(library + 1, 0, {
+				component: 'WorkTypeButton',
+				props: {submission},
+			})
 		: items;
 }
 

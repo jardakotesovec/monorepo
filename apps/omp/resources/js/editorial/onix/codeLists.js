@@ -29,9 +29,13 @@ export function nameOf(list, code) {
  * @param {Array} list
  * @param {Object} [options]
  * @param {boolean} [options.isOptional] - Whether there is one for no code at all
+ * @param {string} [options.emptyLabel] - What this one is called
  * @param {Function} [options.getLabel] - Without it the name and the code
  */
-export function toOptions(list, {isOptional = false, getLabel = toLabel} = {}) {
+export function toOptions(
+	list,
+	{isOptional = false, emptyLabel = t('common.none'), getLabel = toLabel} = {},
+) {
 	const options = list
 		.map((entry) => ({entry, value: entry.code, label: getLabel(entry)}))
 		.sort(
@@ -41,7 +45,5 @@ export function toOptions(list, {isOptional = false, getLabel = toLabel} = {}) {
 		)
 		.map(({value, label}) => ({value, label}));
 
-	return isOptional
-		? [{value: null, label: t('common.none')}, ...options]
-		: options;
+	return isOptional ? [{value: null, label: emptyLabel}, ...options] : options;
 }

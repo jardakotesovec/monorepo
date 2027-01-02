@@ -4,9 +4,11 @@ namespace Tests\Feature;
 
 use Pkp\Core\Enums\PublicationStatus;
 use Pkp\Core\Enums\SubmissionStatus;
+use Pkp\Core\Enums\VersionStage;
 use Pkp\Core\Enums\WorkflowStage;
 use Pkp\Core\Models\Contributor;
 use Pkp\Core\Models\Publication;
+use Pkp\Core\Models\ReviewRound;
 use Pkp\Core\Models\SubmissionFile;
 use Tests\TestCase;
 
@@ -28,6 +30,29 @@ final class PublishingTest extends TestCase
         $this->submission->refresh();
         $this->assertSame([WorkflowStage::Done, SubmissionStatus::Published], [$this->submission->stage_id, $this->submission->status]);
         $this->assertNotNull($this->publication()->date_published);
+    }
+
+    public function test_a_version_that_nobody_has_numbered_says_which_number_it_gets(): void
+    {
+        $this->as($this->manager);
+        $this->getJson($this->toPublication('publishing'))->assertOk()
+            ->assertJsonPath('data.needsDetails', false)->assertJsonPath('data.versionNameToCome', 'Version of Record 1.0');
+        $this->postJson($this->toPublication('publish'))->assertOk();
+
+        $publication = $this->publication();
+        $this->assertSame([VersionStage::VersionOfRecord, 1, 0], [$publication->version_stage, $publication->version_major, $publication->version_minor]);
+        $this->getJson($this->toPublication('publishing'))->assertOk()->assertJsonPath('data.versionNameToCome', null);
+    }
+
+    public function test_a_second_version_under_review_needs_no_review_of_its_own(): void
+    {
+        $first = $this->publication();
+        ReviewRound::factory()->for($this->submission)->create(['publication_id' => $first->id]);
+        $this->as($this->manager)->postJson($this->toPublication('publish'), ['versionStage' => 'versionOfRecord', 'isMinor' => false])->assertOk();
+
+        $id = $this->postJson($this->toPublication('versions'), ['versionStage' => 'underReview', 'isMinor' => false])->assertCreated()->json('data.id');
+        $this->getJson($this->to("publications/$id/publishing"))->assertOk()->assertJsonPath('data.can.publish', true)->assertJsonPath('data.problems', []);
+        $this->postJson($this->to("publications/$id/publish"))->assertOk()->assertJsonPath('data.status', 'published');
     }
 
     public function test_a_book_of_before_gets_the_publisher_with_a_command(): void

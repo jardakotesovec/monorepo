@@ -24,6 +24,8 @@ Numbers like D14 are findings of study 07 and 06.
 | 120 | The list of DOIs filtered by issue has the articles of which any version is in this issue | Those whose current version is in it, as in all other lists of submissions. An issue that does not exist is an error | One filter for all lists | choice | `IssueFilter`, `DoiList` |
 | 460 | Only of a review that is not public the API says why it cannot get a DOI (422) | 409 `not_public` for everything that is there and that readers cannot see, such as a chapter without a page of its own | The manager needs the reason | fix | `DoiController::find()` |
 | 512 | Changing or removing the DOI of an article is in its activity log only if each version has a DOI of its own, as on a server | Always, as "Submission metadata updated", which giving it one says, too | A DOI is cited. Who changed it should not depend on a setting | better | `SetDoi::record()` |
+| 545 | Only a press and a server can limit "DOIs" to what is published or unpublished (`DoiListPanel` of each application) | A journal as well, beside "Workflow" | One list for all three. "Unpublished" shows what is accepted and waits for its issue | better | `doiStatuses.js` |
+| 546 | The window with the DOIs of all versions stays open after "Save", with "Edit" again | It closes when everything is saved. If one DOI was refused it stays, with the reason at its field | As all windows with "Save" | choice | `DoiVersionsModal.vue` |
 
 ## Who can read
 

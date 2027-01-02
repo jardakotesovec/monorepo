@@ -11,6 +11,7 @@ use Pkp\Core\Models\Contributor;
 use Pkp\Core\Models\ReviewAssignment;
 use Pkp\Core\Models\ReviewRound;
 use Pkp\Core\Models\User;
+use Pkp\Core\Queries\Masthead;
 use Symfony\Component\Mime\Email;
 use Tests\TestCase;
 
@@ -47,6 +48,9 @@ final class InternalReviewTest extends TestCase
         $this->review($this->ask($expert));
         $this->as($this->editor)->decide(DecisionType::Accept)->assertCreated();
         $this->assertSame(WorkflowStage::Copyediting, $this->submission->stage_id);
+
+        // The website thanks those outside, not colleagues.
+        $this->assertSame([$expert->id], app(Masthead::class)->reviewers($this->press, now()->year)->pluck('user_id')->all());
     }
 
     public function test_p3_the_rounds_of_the_two_stages_have_numbers_of_their_own(): void

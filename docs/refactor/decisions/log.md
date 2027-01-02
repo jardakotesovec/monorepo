@@ -9,6 +9,7 @@
 | 8 | Corrections of review comments that only editors may read are missing | Shown to everybody who may read the review | They are the ones that matter most | choice | `SubmissionActivity` |
 | 9 | Events and emails are two lists | One list, `kind` tells them apart | One story in the order it happened | choice | `SubmissionActivity` |
 | 10 | An email that could not be sent looks like the others | `failedAt` in the list and in the email | | fix | `ActivityResource` |
+| 547 | The changes of a review are in a window "View Review", with "Updated Comments" above "Previous Comments" | The window is "View changes", as the action that opens it, and has "Before" and "After" side by side, as for other changes | Two texts beside each other are easier to compare | better | `ActivityChangesModal.vue` |
 
 ## Notifications
 

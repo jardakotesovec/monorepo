@@ -73,7 +73,7 @@ const props = defineProps({
 	fileSeeNotes: {type: Function, required: true},
 });
 
-const {t, localize} = useLocalize();
+const {t, tk, localize} = useLocalize();
 const {notify} = useNotify();
 const closeModal = inject('closeModal');
 
@@ -92,7 +92,12 @@ const presentIds = computed(() =>
 		.map(({id}) => id),
 );
 
-const {stage, savedMessageKey, uploadTitleKey} = getFileList(props.fileStage);
+// The files for readers are in no such list. They come from production.
+const {
+	stage = 'production',
+	savedMessageKey,
+	uploadTitleKey = tk('submission.upload.proof'),
+} = getFileList(props.fileStage) ?? {};
 const stageOf = Object.fromEntries(
 	Object.values(fileLists).map(({fileStage, stage}) => [fileStage, stage]),
 );

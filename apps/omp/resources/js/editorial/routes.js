@@ -14,7 +14,7 @@ export const routes = [
 		name: 'catalog',
 		component: () => import('./catalog/CatalogPage.vue'),
 		meta: {
-			title: tk('catalog.manage'),
+			title: tk('navigation.catalog'),
 			requires: {permission: 'manageCatalog'},
 		},
 	},

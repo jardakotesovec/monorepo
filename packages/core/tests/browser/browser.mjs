@@ -8,13 +8,16 @@ import {chromium} from 'playwright-core';
 const RAW_KEY =
 	/##[\w.]+##|(?<![\p{L}\d_@/.-])(?!pkp\.)[a-z]\w*(?:\.[a-zA-Z]\w+){2,}(?![\p{L}\d_@/.-])/gu;
 
+/** How long a page may take, in milliseconds. PATIENCE is for a computer that has much else to do. */
+const patience = Number(process.env.PATIENCE ?? 8000);
+
 /** @param {Object} seed - What seed.php printed: `context`, `api` … */
 export async function startJourney(base, seed) {
 	const browser = await chromium.launch({
 		executablePath: process.env.CHROME || undefined,
 	});
 	const page = await (await browser.newContext()).newPage();
-	page.setDefaultTimeout(8000);
+	page.setDefaultTimeout(patience);
 
 	const problems = new Set();
 	const opened = {count: 0};
@@ -60,7 +63,7 @@ export async function startJourney(base, seed) {
 	page.on('requestfinished', (request) => pending.delete(request));
 	page.on('requestfailed', (request) => pending.delete(request));
 	async function settled() {
-		const end = Date.now() + 8000;
+		const end = Date.now() + patience;
 		for (let quiet = 0; quiet < 4 && Date.now() < end; ) {
 			await page.waitForTimeout(50);
 			quiet = pending.size ? 0 : quiet + 1;

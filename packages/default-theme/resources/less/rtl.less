@@ -99,6 +99,12 @@ body[dir="rtl"] {
 			margin-left: 0.5em;
 		}
 	}
+
+	// The line above a file: back is on the other side
+	.header_view .return:before,
+	.header_viewable_file .return:before {
+		content: @icon-arrow-right;
+	}
 }
 
 // Text in another language than the page is read in its own direction, but stays on the side of the page.

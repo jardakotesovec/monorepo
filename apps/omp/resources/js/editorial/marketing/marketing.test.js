@@ -60,4 +60,9 @@ it('offers the roles of the chosen type', () => {
 	form.form.value.onSet('representative', {});
 	expect(form.getField('role').options[0].value).toBe('08');
 	expect(form.getValue('role')).toBe('');
+
+	// Each type keeps what was chosen for it.
+	form.setValue('isSupplier', true);
+	form.form.value.onSet('representative', {});
+	expect(form.getValue('role')).toBe('01');
 });

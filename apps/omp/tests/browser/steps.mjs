@@ -229,7 +229,7 @@ async function orderCatalog(journey) {
 		.selectOption({label: 'Green Books'});
 	await settled();
 	await page
-		.getByRole('checkbox', {name: `New release: ${title}`})
+		.getByRole('checkbox', {name: `New release in series: ${title}`})
 		.press('Space');
 	await settled();
 	const [inSeries] = await fromApi(
@@ -395,6 +395,16 @@ async function makeFormat(journey) {
 	await button('Add publication format').click();
 	await panel().locator('select[name=entryKey]').selectOption('EA');
 	await savePanel('Save', {Name: 'PDF'});
+	await button('Select Files', panel()).click();
+	await panel()
+		.getByLabel(/all accessible workflow stages/)
+		.check();
+	await panel()
+		.locator('td input[type=checkbox]:enabled')
+		.first()
+		.press('Space');
+	await button('OK', panel()).click();
+	await settled();
 	await upload(journey, button('Upload File', panel()), genre, 'book.pdf');
 
 	await button('More Actions: book.pdf').click();

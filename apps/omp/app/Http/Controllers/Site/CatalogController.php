@@ -68,13 +68,20 @@ final readonly class CatalogController
         return $page;
     }
 
-    public function category(Press $press, string $path, CategoryList $categories): View|RedirectResponse
+    public function category(Request $request, Press $press, string $path, CategoryList $categories): View|RedirectResponse
     {
         $all = $categories->all($press);
         $category = $this->find($all, $path);
 
         if ($category->path !== $path) {
             return redirect()->to($category->url(), 301);
+        }
+
+        // The name of the page in version 3
+        if ($request->has('categoryPage')) {
+            $number = $request->integer('categoryPage');
+
+            return redirect()->to($category->url().($number > 1 ? "?page=$number" : ''), 301);
         }
 
         return view('pages.catalog-category', [

@@ -4,6 +4,7 @@
 			:label="t('submission.publicationFormats')"
 			:items="formatManagerStore.formats"
 			:columns="formatManagerStore.columns"
+			:cells="{PublicationFormatCellName}"
 			:get-item-title="({name}) => localize(name)"
 			:get-item-actions="formatManagerStore.getItemActions"
 			:ordering="formatManagerStore.ordering"
@@ -30,6 +31,9 @@
 			@action="(name, file) => formatManagerStore[name]({format, file})"
 		>
 			<template v-if="format.can.update" #top-controls>
+				<PkpButton @click="formatManagerStore.fileSelect({format})">
+					{{ t('editor.submission.selectFiles') }}
+				</PkpButton>
 				<PkpButton @click="formatManagerStore.fileAdd({format})">
 					{{ t('common.upload.addFile') }}
 				</PkpButton>
@@ -42,6 +46,7 @@
 import PkpButton from '@/components/Button/Button.vue';
 import ItemTable from '@/components/ItemTable/ItemTable.vue';
 import {useLocalize} from '@/composables/useLocalize';
+import PublicationFormatCellName from './PublicationFormatCellName.vue';
 import PublicationFormatFileCellName from './PublicationFormatFileCellName.vue';
 import {usePublicationFormatManagerStore} from './publicationFormatManagerStore.js';
 

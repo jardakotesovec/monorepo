@@ -26,7 +26,7 @@ A full text fills the window, with a line above it that leads back.
 <body class="{{ RequestedPage::of(request())->bodyClass() }}" dir="{{ Languages::isRightToLeft(app()->getLocale()) ? 'rtl' : 'ltr' }}">
     <header class="header_viewable_file">
         <a href="{{ $backUrl }}" class="return"><span class="pkp_screen_reader">{{ __('catalog.viewableFile.return', ['monographTitle' => Pkp\Core\Support\Html::text($workTitle)]) }}</span></a>
-        <span class="title"><x-title :value="$title" /></span>
+        <a href="{{ $backUrl }}" class="title"><x-title :value="$title" /></a>
         @if ($downloadUrl)
             <a href="{{ $downloadUrl }}" class="download" download>
                 <span class="label">{{ __('common.download') }}</span>

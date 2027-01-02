@@ -14,8 +14,29 @@ export function useCatalogManagerConfig() {
 		},
 	});
 
-	/** @param {boolean} isOrdering - Then nothing else can be changed */
-	function getColumns({isOrdering}) {
+	/** What a book is marked for: the whole catalog, or one series or category of it */
+	const headersOfMarks = {
+		catalog: [
+			t('catalog.manage.featured'),
+			t('catalog.manage.feature.newRelease'),
+		],
+		series: [
+			t('catalog.manage.seriesFeatured'),
+			t('catalog.manage.feature.seriesNewRelease'),
+		],
+		category: [
+			t('catalog.manage.categoryFeatured'),
+			t('catalog.manage.feature.categoryNewRelease'),
+		],
+	};
+
+	/**
+	 * @param {boolean} isOrdering - Then nothing else can be changed
+	 * @param {'catalog'|'series'|'category'} place - What the books are marked for
+	 */
+	function getColumns({isOrdering, place = 'catalog'}) {
+		const [featured, newRelease] = headersOfMarks[place];
+
 		return [
 			{
 				header: t('common.title'),
@@ -32,13 +53,9 @@ export function useCatalogManagerConfig() {
 			...(isOrdering
 				? []
 				: [
+						mark(featured, ({isFeatured}) => isFeatured, 'featureToggle'),
 						mark(
-							t('catalog.featured'),
-							({isFeatured}) => isFeatured,
-							'featureToggle',
-						),
-						mark(
-							t('catalog.manage.feature.newRelease'),
+							newRelease,
 							({isNewRelease}) => isNewRelease,
 							'newReleaseToggle',
 						),

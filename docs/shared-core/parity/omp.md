@@ -86,6 +86,12 @@ Taken from the complete list, where every thing that 3.6 does has an answer. Wha
 |---|---|---|---|
 | AFFW-068 | Legacy submissions list panel · "New submission" button (pre-dashboard surface) | different: the lists of 3.6 before the dashboard are gone, the dashboard has the button | with the scripts and tests of OJS, [U21](../../refactor/parity/U21.md) |
 
+## U26 Review stage & rounds (P30)
+
+| | What 3.6 does | What we do | Shown by |
+|---|---|---|---|
+| NOTIF-031 | Pending external-review revisions type; value 0x1000016; mgr refs: PendingRevisionsNotificationManager, PKPNotificationManager (6 referencing files). | different: the words of a journal, "Revision required.", [omp 537](../decisions/omp.md) | `DecisionApiTest`, `ReviewRoundApiTest` for the shared code; the journey of [run.sh](../../../packages/core/tests/browser/run.sh) takes a book through both reviews, [U26](../../refactor/parity/U26.md) |
+
 ## U27 Reviewer assignment & management (P30)
 
 | | What 3.6 does | What we do | Shown by |
@@ -117,8 +123,9 @@ Taken from the complete list, where every thing that 3.6 does has an answer. Wha
 
 | | What 3.6 does | What we do | Shown by |
 |---|---|---|---|
-| AFFW-364 | Production (editorial) · notification panel (OJS: ASSIGN_PRODUCTIONUSER/AWAITING_REPRESENTATIONS; OMP: VISIT_CATALOG/FORMAT_NEEDS_APPROVED_SUBMISSION per Workf… | different: the status above the page says what is missing, in place of a notice | "Production" in the workflow as editor and author, beside 3.6 |
+| AFFW-364 | Production (editorial) · notification panel (OJS: ASSIGN_PRODUCTIONUSER/AWAITING_REPRESENTATIONS; OMP: VISIT_CATALOG/FORMAT_NEEDS_APPROVED_SUBMISSION per Workf… | different: the editors who are assigned to the book are told to add somebody for the formats, or that the formats are awaited. What is missing for the catalog is in the window for publishing, [omp 9](../decisions/omp.md) | "Production" in the workflow as editor and author, beside 3.6 |
 | AFFW-376 | Production (author, OMP) · notification + discussions panels | different: the status above the page says what is missing, in place of a notice | "Production" in the workflow as editor and author, beside 3.6 |
+| GRID-023 | Editor's proof file selection modal grid. Ops: fetchGrid, fetchRow, fetchCategory, addFile, downloadFile, deleteFile, updateProofFiles | different: files are taken over with "Select Files", and removed in the list | `Tests\Feature\BookFilesTest`; `PublicationFormatApiTest::test_a_format_takes_files_that_the_book_has_already`, [steps.mjs](../../../apps/omp/tests/browser/steps.mjs) |
 | NOTIF-044 | Awaiting representations (galleys/formats) status type; value 0x1000025; mgr refs: PKPEditingProductionStatusNotificationManager, PKPNotificationManager (9 ref… | different: worked out from the submission in place of a stored notice, log 29 | "Production" in the workflow and `dashboard/editorial`, beside 3.6 |
 | NOTIF-045 | Assign production user prompt type; value 0x1000026; mgr refs: PKPEditingProductionStatusNotificationManager, PKPNotificationManager (8 referencing files). | different: worked out from the submission in place of a stored notice, log 29 | "Production" in the workflow and `dashboard/editorial`, beside 3.6 |
 
@@ -146,6 +153,7 @@ Taken from the complete list, where every thing that 3.6 does has an answer. Wha
 |---|---|---|---|
 | AFFW-485 | File metadata form modal · legacy wizard "Continue" bridge · triggers pkpFormRef.submit() (guard: if (!$container.length) return on [data-submission-file-metad… | different: the window is made in one piece, there is nothing to connect | "Upload" in the workflow, beside 3.6 |
 | AFFW-594 | Upload file wizard step 1 · no-form fallback message (guard: {if $revisionOnlyWithoutFileOptions}) | different: the button is not there when an author cannot send anything, files 2 | "Review" in the workflow as an author without a round for revisions, beside 3.6 |
+| AFFW-612 | Production · "Select proof files" modal · OK/Cancel posting updateProofFiles; hidden publicationId (guard: {if $publicationId}) | different: files are taken over with "Select Files", and removed in the list | `PublicationFormatApiTest::test_a_format_takes_files_that_the_book_has_already`, [steps.mjs](../../../apps/omp/tests/browser/steps.mjs); `Tests\Feature\BookFilesTest` |
 | AFFW-613 | Any submission-files grid · search box + column select + Search button | different: a list of files is short enough to be read, so it has no search | "Upload/Select Files", beside 3.6 |
 
 ## U40 Publication metadata (wave 10)
@@ -153,6 +161,12 @@ Taken from the complete list, where every thing that 3.6 does has an answer. Wha
 | | What 3.6 does | What we do | Shown by |
 |---|---|---|---|
 | AFFM-163 | Tools · Permissions · Reset article/monograph permissions submit (confirm). | different: published versions get the settings of the press again and the others are emptied, in the background | `management/tools#permissions`, beside 3.6, [U40](../../refactor/parity/U40.md) |
+
+## U42 Citations & references (wave 10)
+
+| | What 3.6 does | What we do | Shown by |
+|---|---|---|---|
+| AFFW-537 | Citations table · "Expand all"/"Collapse all" header button · toggles all structured-citation detail rows (guard: v-if="citationStore.citationsMetadataLookup") | different: above the table, beside "Reprocess all references" | `CitationManager` of the interface with its stories; "Expand All" is there where there is something to expand, [U42](../../refactor/parity/U42.md) |
 
 ## U44 Identifiers (publisher IDs & URN) (P12, P19)
 
@@ -254,17 +268,31 @@ Taken from the complete list, where every thing that 3.6 does has an answer. Wha
 |---|---|---|---|
 | JOB-026 | Queued — removes double-clicks from temp usage records per COUNTER rules. | different: two views of the same thing are one, whatever its address, business 120 | `compare/run.sh omp --usage`, `Tests\Feature\UsageTest`; the same log gives the same rows |
 
+## U69 Monograph landing page (P18, P21)
+
+| ROUTE-055 | Monograph (book) landing page + publication format access. Ops: book, view, download. | different: the number leads to the path of a book, [omp 517](../decisions/omp.md) | `BookController`, `BookFileController`, `BookFilesTest`, `SalesTest` |
+
 ## U70 Catalog management (P14)
 
 | | What 3.6 does | What we do | Shown by |
 |---|---|---|---|
+| AFFM-263 | Catalog management · single "All monographs" tab hosting catalog-list-panel (category/series views reached via its filters). | different: a list without the tab around it, [omp 514](../decisions/omp.md) | `CatalogManager.vue`, [steps.mjs](../../../apps/omp/tests/browser/steps.mjs) |
+| AFFM-265 | Catalog management · filters sidebar (category / series scoping; switching filter changes featured/new-release context). | different: two selects above the list, [omp 514](../decisions/omp.md) | `CatalogApiTest::test_every_page_has_its_own_choice` |
 | NOTIF-038 | Visit catalog prompt type; value 0x100001E; mgr refs: ApproveSubmissionNotificationManager, NotificationManager (app), PKPApproveSubmissionNotificationManager,… | different: a warning in the window for publishing | [omp 9](../decisions/omp.md) |
+
+## U71 Internal Review stage (P30)
+
+| | What 3.6 does | What we do | Shown by |
+|---|---|---|---|
+| AFFW-301 | Submission stage (editorial, OMP) · Send to Internal Review (guard: isDecisionAvailable(submission, DECISION_INTERNAL_REVIEW)) | different: it is the first of the buttons, [omp 536](../decisions/omp.md) | `InternalReviewTest`; the journey of [run.sh](../../../packages/core/tests/browser/run.sh). Whoever only recommends has it alone, [omp 301](../decisions/omp.md) |
 
 ## U72 Chapters & work type (P07, P14)
 
 | | What 3.6 does | What we do | Shown by |
 |---|---|---|---|
+| AFFW-123 | Wizard (OMP) · chapters step · legacy ChapterGridHandler grid | different: in the step of the contributors, [omp 532](../decisions/omp.md) | `ChapterManager.vue` in the step of the contributors, `ChapterApiTest` |
 | AFFW-237 | Workflow header · Work type dropdown (app-specific: declared only in OMP editorial header config; component registered only in WorkflowPageOMP.vue) | different: a window, which also has the dates of chapters | the kind of book in the header of the workflow, beside 3.6, [omp 150](../decisions/omp.md) |
+| AFFW-425 | Chapters · chapter manager (OMP config files only) | different: one row for each chapter, [omp 525](../decisions/omp.md) | `ChapterManager.vue`, `ChapterApiTest` |
 | AFFW-433 | Marketing → Publication Dates · publication dates form | different: the dates of chapters are chosen with the kind of the book, as both hold for all versions | the window behind the kind of book in the header, beside 3.6, [omp 150](../decisions/omp.md) |
 
 ## U73 Publication formats & proof terms (P07, P17, P24)

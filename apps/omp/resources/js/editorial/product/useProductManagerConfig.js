@@ -99,10 +99,10 @@ export function useProductManagerConfig() {
 				editLabel: t('grid.action.editDate'),
 				deleteLabel: t('grid.action.deleteDate'),
 				columns: [
+					column(t('grid.catalogEntry.dateValue'), ({date}) => date),
 					column(t('grid.catalogEntry.dateRole'), ({role}) =>
 						nameOf(codes.dateRoles, role),
 					),
-					column(t('grid.catalogEntry.dateValue'), ({date}) => date),
 				],
 			},
 		];

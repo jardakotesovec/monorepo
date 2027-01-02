@@ -16,6 +16,7 @@ Not in the lists below: scripts of a journal that expect the jQuery of the theme
 8. All files of the workflow are in one table, and lists of users, sections and the like have a menu in each row in place of arrows and icons.
 9. DOIs are filtered by one thing at a time (U45, ops 359).
 10. **?** OAI-PMH answers `badArgument` when it is asked for a value that no set, format or identifier can have (business 330).
+16. **?** The pages that show a full text, and the texts in HTML, ask search engines not to list them; only the page of the work is found. In 3.6 they can be listed, and Google Scholar may miss a text that exists only in HTML (site 452, omp 549).
 
 ## OJS
 

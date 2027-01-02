@@ -49,6 +49,8 @@ export async function buildChapterForm(
 	if (contributors?.length) {
 		form.addFieldOptions('contributorIds', 'checkbox', {
 			label: t('submission.authors'),
+			// Readers see them in this order.
+			isOrderable: true,
 			options: contributors.map(({id, name}) => ({
 				value: id,
 				label: escapeHtml(name),

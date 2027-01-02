@@ -5,12 +5,14 @@
 		</template>
 		<template v-if="description" #description>{{ description }}</template>
 		<TableHeader>
+			<TableColumn>{{ t('common.numero') }}</TableColumn>
 			<TableColumn>{{ t('common.fileName') }}</TableColumn>
 			<TableColumn>{{ t('common.dateUploaded') }}</TableColumn>
 			<TableColumn>{{ t('common.type') }}</TableColumn>
 		</TableHeader>
 		<TableBody>
 			<TableRow v-for="file in files" :key="file.id">
+				<TableCell>{{ file.id }}</TableCell>
 				<TableCell is-row-header>
 					<File
 						:name="localize(file.name)"

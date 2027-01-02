@@ -145,6 +145,18 @@ final class PublicationFormatApiTest extends TestCase
         $this->assertSame(0, SubmissionFile::query()->count());
     }
 
+    public function test_a_format_takes_files_that_the_book_has_already(): void
+    {
+        $format = $this->addFormat('PDF');
+        $final = $this->as($this->editor)->addFile('productionReady', 'Final.pdf');
+
+        $copy = $this->postJson($this->to("files/$final/copies"), ['fileStage' => 'galley', 'publicationFormatId' => $format->id])->assertCreated()->json('data.id');
+
+        $this->assertNotSame($final, $copy);
+        $this->assertSame([$copy], $format->files()->pluck('submission_file_id')->all());
+        $this->postJson($this->to("files/$final/copies"), ['fileStage' => 'galley'])->assertUnprocessable();
+    }
+
     public function test_p5_the_chapter_of_a_file_is_one_of_the_same_version(): void
     {
         $format = $this->addFormat('PDF');

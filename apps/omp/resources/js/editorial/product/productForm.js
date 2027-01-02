@@ -151,7 +151,11 @@ function addDigitalFields(form, {product, codes}) {
 	form.addFieldSelect('technicalProtectionCode', {
 		...digital,
 		label: t('monograph.publicationFormat.technicalProtection'),
-		options: toOptions(codes.technicalProtections, {isOptional: true}),
+		options: toOptions(codes.technicalProtections, {
+			isOptional: true,
+			// The list has a code for files that are not protected, which is "None" too.
+			emptyLabel: t('common.noneSelected'),
+		}),
 		size: 'large',
 		value: product.productCompositionCode
 			? product.technicalProtectionCode

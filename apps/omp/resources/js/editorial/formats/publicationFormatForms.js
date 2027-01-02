@@ -32,6 +32,7 @@ export async function buildPublicationFormatForm(
 				...values,
 				isPhysical: kind === 'physical',
 				remoteUrl: kind === 'remote' ? remoteUrl : null,
+				...(kind === 'remote' && {urlPath: null}),
 			};
 			return format
 				? sendForm(`${path}/${format.id}`, 'PATCH', body)
@@ -83,6 +84,8 @@ export async function buildPublicationFormatForm(
 	form.addFieldText('urlPath', {
 		label: t('publication.urlPath'),
 		description: t('publication.urlPath.description'),
+		// The files elsewhere have the address of that place.
+		showWhen: ['kind', ['digital', 'physical']],
 		value: format?.urlPath ?? '',
 	});
 	form.addFieldText('isbn13', {

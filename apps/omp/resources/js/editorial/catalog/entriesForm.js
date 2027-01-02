@@ -12,7 +12,7 @@ export function buildEntriesForm(form) {
 	form.addGroup('default');
 	form.addField('submissionIds', {
 		component: 'field-select-submissions',
-		label: t('submission.catalogEntry.select'),
+		label: t('catalog.manage.findSubmissions'),
 		apiUrl: useUrl('submissions').apiUrl.value,
 		// Not those that are still reviewed or copyedited
 		getParams: {view: 'production'},

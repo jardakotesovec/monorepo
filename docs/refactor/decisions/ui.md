@@ -211,6 +211,7 @@ Parts of a version
 - The type of a contributor (person, organization, anonymous) decides which fields there are. Changing it empties those that are not there any more.
 - A new credit role takes the first one that is still free.
 - Asking a contributor for an ORCID iD, or removing it, is in the menu of the row. It was a field in the form that did not belong to what the form saves.
+- "Expand All" of the references is above the table, beside "Reprocess all references", not the heading of a column.
 - The form of a reference has all fields, whatever its type is.
 - While references are looked up the page shows how far it is, and loads them again every few seconds.
 - A galley and its file, or its link, are in one form. It was a form and then a wizard for the file.

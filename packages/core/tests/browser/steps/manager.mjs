@@ -22,7 +22,17 @@ export async function openTheEmails({page, context, button, at, open, panel}) {
 }
 
 export async function openTheWorkflow(journey) {
-	const {page, context, submission, at, open, settled, arrived} = journey;
+	const {
+		page,
+		context,
+		submission,
+		at,
+		open,
+		settled,
+		arrived,
+		button,
+		panel,
+	} = journey;
 	await open(
 		`${context}/dashboard/editorial?workflowSubmissionId=${submission}`,
 	);
@@ -43,6 +53,13 @@ export async function openTheWorkflow(journey) {
 			await arrived();
 		}
 	}
+
+	at('workflow, language of the work');
+	await button('Change', page.getByRole('dialog')).first().click();
+	await panel()
+		.getByRole('radio', {name: /English/})
+		.waitFor();
+	await button('Cancel', panel()).click();
 }
 
 /** Puts a version online: the one that is ready from the start, or that of `submission`. */
@@ -98,26 +115,61 @@ export async function publishWork(journey) {
 	await publish(journey, work, currentPublication.id);
 }
 
-/** Without signing in. `file` is a link to what there is to read. */
-async function readPage({page, open, report}, address, title, file) {
-	await page.context().clearCookies();
+async function readPage({page, open, report}, address, title) {
 	await open(address);
 	if ((await page.locator('h1').first().innerText()).trim() !== title) {
 		report('the page has another title');
 	}
-	if (file) {
-		await page.getByRole('link', {name: file}).first().waitFor();
-	}
 }
 
-export const read = (journey) =>
-	readPage(journey, journey.publicPage, journey.title);
+export async function read(journey) {
+	await journey.page.context().clearCookies();
+	await readPage(journey, journey.publicPage, journey.title);
+}
 
-/** The page of the first work ends with its id. */
-export const readWork = (journey) =>
-	readPage(
-		journey,
-		journey.publicPage.replace(/\d+$/, journey.work),
-		WORK_TITLE,
-		'PDF',
-	);
+/**
+ * The page of the work and its PDF: first a guest sees the link to it, then an editor opens it, who pays for nothing. In
+ * the line above it the links to go back and to download leave the title free, on a page that is read from the left and on
+ * one from the right, such as in Arabic.
+ */
+export async function readWork(journey, title = WORK_TITLE) {
+	const {page, arrived, settled, report} = journey;
+	// The page of the first work ends with its id.
+	const address = journey.publicPage.replace(/\d+$/, journey.work);
+	await page.context().clearCookies();
+	await readPage(journey, address, title);
+	await page.getByRole('link', {name: 'PDF'}).first().waitFor();
+
+	await journey.logInAs('sectionEditor');
+	await readPage(journey, address, title);
+	await page.getByRole('link', {name: 'PDF'}).first().click();
+	await page.getByRole('link', {name: 'Download'}).first().waitFor();
+	await settled();
+	await arrived();
+	const size = page.viewportSize();
+	for (const width of [390, 1280]) {
+		await page.setViewportSize({...size, width});
+		for (const direction of ['ltr', 'rtl']) {
+			const covering = await page.evaluate((dir) => {
+				document.documentElement.dir = document.body.dir = dir;
+				const [back, title, download] =
+					document.querySelector('header').children;
+				const text = document.createRange();
+				text.selectNodeContents(title);
+				const {left, right} = text.getBoundingClientRect();
+				return [back, download]
+					.filter((link) => {
+						const box = link.getBoundingClientRect();
+						return box.left < right && left < box.right;
+					})
+					.map((link) =>
+						link.textContent.trim().replace(/\s+/g, ' '),
+					);
+			}, direction);
+			if (covering.length) {
+				report(`"${covering}" covers the title, ${direction} ${width}`);
+			}
+		}
+	}
+	await page.setViewportSize(size);
+}

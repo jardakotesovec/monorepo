@@ -81,8 +81,6 @@ final readonly class PreprintVersionController
         return response()->json(['data' => [
             ...$publishing,
             'outcome' => $waits ? 'scheduled' : 'published',
-            // There is only one kind of version, and nothing else to decide.
-            'needsDetails' => false,
             'can' => [...$publishing['can'], 'unpublish' => $request->user()->can('takeOffline', $publication) && $publication->status->isLocked()],
         ]]);
     }

@@ -50,8 +50,14 @@
 					<div
 						v-strip-unsafe-html="localize(review.submission.abstract)"
 						dir="auto"
-						class="semantic-defaults"
+						class="semantic-defaults mb-4"
 					></div>
+				</template>
+				<template v-if="keywords">
+					<h3 class="text-lg-bold">
+						{{ t('reviewer.submission.reviewRound.metadata.keywords') }}
+					</h3>
+					<p>{{ keywords }}</p>
 				</template>
 			</template>
 			<template #right2>
@@ -94,6 +100,12 @@ const {data, fetch} = useFetch(
 );
 fetch();
 const review = computed(() => data.value?.data);
+
+const keywords = computed(() =>
+	(localize(review.value?.submission.keywords) || [])
+		.map(({name}) => name)
+		.join(t('common.commaListSeparator')),
+);
 
 const dates = computed(() => {
 	const isDeclined = review.value.status === 'declined';

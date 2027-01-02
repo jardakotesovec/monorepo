@@ -33,12 +33,16 @@ final class BookHeadTest extends TestCase
         Terms::set($file, SalesType::OpenAccess);
         $closed = SubmissionFile::factory()->for($book->submission)->create(['file_stage' => FileStage::Galley, 'assoc_type' => $format->getMorphClass(), 'assoc_id' => $format->id, 'direct_sales_price' => '9.99']);
         $closed->file->update(['mimetype' => 'application/pdf']);
+        $html = SubmissionFile::factory()->for($book->submission)->create(['file_stage' => FileStage::Galley, 'assoc_type' => $format->getMorphClass(), 'assoc_id' => $format->id]);
+        $html->file->update(['mimetype' => 'text/html']);
+        Terms::set($html, SalesType::OpenAccess);
         $address = "http://localhost/moss/catalog/book/$book->submission_id";
 
         $this->assertTags([
             'citation_title' => 'On moss', 'citation_author' => 'Ambrose Vexley', 'citation_publisher' => 'Moss Press', 'citation_publication_date' => '2026-05-01',
             'citation_isbn' => '9783161484100', 'citation_issn' => '2049-3630', 'citation_abstract' => 'Green &amp; soft.', 'citation_abstract_html_url' => $address,
             'citation_pdf_url' => "http://localhost/moss/catalog/download/$book->submission_id/$format->id/$file->submission_file_id",
+            'citation_fulltext_html_url' => "http://localhost/moss/catalog/view/$book->submission_id/$format->id/$html->submission_file_id",
             'DC.Title' => 'On moss', 'DC.Creator.PersonalName' => 'Ambrose Vexley', 'DC.Type' => 'Text.Book', 'DC.Source' => 'Moss Press', 'DC.Identifier.URI' => $address,
         ], "/moss/catalog/book/$book->submission_id");
         $this->get("/moss/en/catalog/book/$book->submission_id")->assertDontSee("$format->id/$closed->submission_file_id");

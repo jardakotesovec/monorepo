@@ -30,12 +30,16 @@ final readonly class BookHead
             $head->meta('citation_isbn', $isbn);
         }
 
+        $formats = $book->publication->getRelationValue('publicationFormats')->keyBy('publication_format_id');
+
         foreach (url()->forAnyLanguage($metadata->files(...)) as $file) {
             // Those of a chapter belong to its own page.
             if ($file->isOpen && $file->file->getAttribute('chapter_id') === null) {
                 match ($file->file->file?->mimetype) {
                     'application/pdf' => $head->meta('citation_pdf_url', $file->address),
-                    'text/html', 'text/xml' => $head->meta('citation_fulltext_html_url', $file->address),
+                    // The page that shows it: the file itself would be saved.
+                    'text/html' => $head->meta('citation_fulltext_html_url', url()->forAnyLanguage(fn () => $formats[$file->file->assoc_id]->fileUrl($file->file))),
+                    'text/xml' => $head->meta('citation_fulltext_html_url', $file->address),
                     default => null,
                 };
             }

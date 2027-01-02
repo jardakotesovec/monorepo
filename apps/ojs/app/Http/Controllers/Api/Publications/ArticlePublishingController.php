@@ -8,6 +8,7 @@ use App\Http\Resources\Publications\ArticleVersionResource;
 use App\Payments\Access;
 use Illuminate\Http\Request;
 use Pkp\Core\Actions\Publications\UnpublishPublication;
+use Pkp\Core\Enums\VersionStage;
 use Pkp\Core\Http\Resources\Publications\PublicationResource;
 use Pkp\Core\Models\Context as Journal;
 use Pkp\Core\Models\Publication;
@@ -50,6 +51,10 @@ final readonly class ArticlePublishingController
     private function check(Publication $publication, User $user): array
     {
         $found = $this->check->check($publication->load(PublicationResource::relations()), $user);
+
+        if ($publication->version_stage === VersionStage::UnderReview && ! $publication->submission->reviewRounds()->where('publication_id', $publication->id)->exists()) {
+            $found['problems']->add('reviewRoundIds', __('publication.required.pmurReview'));
+        }
 
         if ($this->payments->isFeeDue($publication->submission)) {
             $found['problems']->add('publicationFee', __('editor.article.payment.publicationFeeNotPaid'));

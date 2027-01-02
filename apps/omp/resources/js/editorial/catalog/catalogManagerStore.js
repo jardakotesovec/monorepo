@@ -71,6 +71,13 @@ export const useCatalogManagerStore = defineComponentStore(
 					.at(0)?.label ?? t('navigation.catalog.allMonographs'),
 		);
 
+		function getKindOfPlace({sectionId, categoryId}) {
+			if (sectionId) {
+				return 'series';
+			}
+			return categoryId ? 'category' : 'catalog';
+		}
+
 		/** One or the other: a book is featured in a series or in a category. */
 		function setPlace(name, value) {
 			setFilters({
@@ -138,7 +145,10 @@ export const useCatalogManagerStore = defineComponentStore(
 			),
 			isLoading,
 			columns: computed(() =>
-				fns.getColumns({isOrdering: ordering.sortingEnabled}),
+				fns.getColumns({
+					isOrdering: ordering.sortingEnabled,
+					place: getKindOfPlace(place.value),
+				}),
 			),
 			getItemActions: (book) => fns.getItemActions(book),
 			searchPhrase,

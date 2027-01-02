@@ -35,8 +35,8 @@ final class PublishingResource extends Resource
             // What would happen now: `published`, or in some applications `scheduled`.
             'outcome' => 'published',
             'message' => $this->problems->isEmpty() ? $this->message : __('publication.publish.requirements'),
-            // Whether an editor should look at them first. Without details the version gets the next number of its last stage.
-            'needsDetails' => $this->version_stage === null || $this->date_published !== null,
+            // Whether an editor should look at them first. A version that nobody has numbered gets the next number, see below.
+            'needsDetails' => false,
             // What it is called then, if nobody says it before.
             'versionNameToCome' => app(VersionNumbers::class)->nameToCome($this->resource, $this->submission),
             'problems' => $this->problems->describe(),

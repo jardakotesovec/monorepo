@@ -9,14 +9,13 @@ it('sends what is ticked as properties, and the editors as one list', () => {
 	expect(
 		toSeriesRequest({
 			path: 'green',
-			switches: ['isFeatured'],
+			switches: ['isEditorRestricted'],
 			editorsOfGroup4: [9],
 		}),
 	).toEqual({
 		path: 'green',
 		editors: [{userId: 9, userGroupId: 4}],
 		isInactive: false,
-		isEditorRestricted: false,
-		isFeatured: true,
+		isEditorRestricted: true,
 	});
 });

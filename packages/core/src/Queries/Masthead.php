@@ -5,6 +5,7 @@ namespace Pkp\Core\Queries;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Collection;
 use Pkp\Core\Enums\Role;
+use Pkp\Core\Enums\WorkflowStage;
 use Pkp\Core\Models\Context;
 use Pkp\Core\Models\ReviewAssignment;
 use Pkp\Core\Models\User;
@@ -35,7 +36,7 @@ final class Masthead
     }
 
     /**
-     * Those who completed a review in this year, by family name. Not for whom: that is confidential.
+     * Those who completed a review in this year, by family name, without those from inside a press. Not for whom: that is confidential.
      *
      * @return Collection<int, User>
      */
@@ -44,6 +45,7 @@ final class Masthead
         return User::query()
             ->whereIn('user_id', ReviewAssignment::query()
                 ->whereIn('submission_id', $context->submissions()->select('submission_id'))
+                ->where('stage_id', WorkflowStage::Review)
                 ->where('cancelled', false)
                 ->where('date_completed', '>=', "$year-01-01")
                 ->where('date_completed', '<', ($year + 1).'-01-01')

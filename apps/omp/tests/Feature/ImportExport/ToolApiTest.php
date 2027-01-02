@@ -6,6 +6,7 @@ use Illuminate\Support\Facades\Storage;
 use Pkp\Core\Actions\Contexts\CreateContext;
 use Pkp\Core\Extensions\Contracts\ImportExportTool;
 use Pkp\Core\Extensions\Extensions;
+use Pkp\Core\Models\Section;
 use Pkp\Core\Models\ToolRun;
 use Pkp\Core\Models\User;
 use Pkp\Core\Testing\TitlesTool;
@@ -47,8 +48,11 @@ final class ToolApiTest extends TestCase
         $this->as($this->manager)->getJson($this->url('tools/titles'))->assertOk()->assertJsonPath('data.operations.0.selects', 'submissions');
         $choices = $this->getJson($this->url('tools/titles/operations/export/choices'))->assertOk()
             ->assertJsonPath('data', [['id' => $this->submission->id, 'title' => 'On moss', 'note' => null]])
-            ->assertJsonPath('filters.1.allLabel', 'All series');
+            ->assertJsonPath('filters.*.name', ['stages', 'daysInactive']);
         $this->assertSame(['submission', 'internalReview', 'review', 'copyediting', 'production', 'done'], array_column($choices->json('filters.0.options'), 'value'));
+
+        Section::create(['press_id' => $this->press->id, 'path' => 'plants', 'seq' => 1, 'title' => ['en' => 'Plants']]);
+        $this->getJson($this->url('tools/titles/operations/export/choices'))->assertOk()->assertJsonPath('filters.1.allLabel', 'All series');
     }
 
     public function test_an_export_gives_a_file(): void

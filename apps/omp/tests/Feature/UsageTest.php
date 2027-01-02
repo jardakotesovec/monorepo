@@ -159,6 +159,9 @@ final class UsageTest extends TestCase
         $this->as($this->manager)->getJson("$url/publications?sectionIds[]={$this->series->id}")->assertOk()
             ->assertJsonPath('data.0.views', ['total' => 8, 'abstract' => 2, 'files' => 6, 'pdf' => 6, 'html' => 0, 'jats' => 0, 'other' => 0]);
         $this->assertStringContainsString("Series,\"All Series\"\n", $this->get("$url/publications", ['Accept' => 'text/csv'])->streamedContent());
+        $this->publication()->update(['series_id' => null]);
+        $this->series->delete();
+        $this->assertStringNotContainsString('Series', $this->get("$url/publications", ['Accept' => 'text/csv'])->streamedContent());
         $this->getJson("$url/publications/timeline?type=file&interval=month")->assertJsonPath('meta.total', 6);
         $this->getJson("$url/publications/files")->assertJsonPath('data.*.views', [3, 3]);
         $this->getJson("$url/publications/countries")->assertNotFound();

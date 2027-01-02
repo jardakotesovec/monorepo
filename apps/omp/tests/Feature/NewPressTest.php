@@ -4,6 +4,7 @@ namespace Tests\Feature;
 
 use Pkp\Core\Enums\MetadataRequirement;
 use Pkp\Core\Enums\NavigationMenuItemType;
+use Pkp\Core\Enums\WorkflowStage;
 use Pkp\Core\Models\ContributorRole;
 use Pkp\Core\Models\EditorialTaskTemplate;
 use Tests\TestCase;
@@ -21,6 +22,20 @@ final class NewPressTest extends TestCase
         $this->assertTrue($this->press->navigationMenuItems()->where('type', NavigationMenuItemType::Search)->exists());
         $titles = $this->press->taskTemplates()->get()->map(fn (EditorialTaskTemplate $template) => (string) $template->title)->all();
         $this->assertSame([], array_diff(['Index Requested', 'Index Completed'], $titles));
+    }
+
+    public function test_the_discussion_about_a_review_has_the_same_name_inside_the_press(): void
+    {
+        $templates = $this->press->taskTemplates()->get()->filter(fn (EditorialTaskTemplate $template) => (string) $template->title === 'Discussion (Review)');
+
+        $this->assertEqualsCanonicalizing([WorkflowStage::InternalReview, WorkflowStage::Review], $templates->pluck('stage_id')->all());
+    }
+
+    public function test_every_installed_template_has_a_name(): void
+    {
+        foreach ($this->press->taskTemplates()->get() as $template) {
+            $this->assertStringNotContainsString('mailable.', (string) $template->title);
+        }
     }
 
     public function test_it_begins_with_the_settings_and_roles_of_version_3(): void

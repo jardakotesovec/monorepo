@@ -1,10 +1,13 @@
 <template>
 	<TableCell :is-row-header="true">
-		<File
-			:name="localize(item.name)"
-			:mime-type="item.mimeType"
-			:url="item.url"
-		/>
+		<div class="flex items-center gap-x-3">
+			<span class="text-base-normal">{{ item.id }}</span>
+			<File
+				:name="localize(item.name)"
+				:mime-type="item.mimeType"
+				:url="item.url"
+			/>
+		</div>
 	</TableCell>
 </template>
 

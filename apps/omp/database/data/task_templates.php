@@ -8,7 +8,7 @@ use Pkp\Core\Package;
 return [
     ...require Package::path('database/data/task_templates.php'),
 
-    'DISCUSSION_NOTIFICATION_INTERNAL_REVIEW' => [Stage::InternalReview, 'mailable.discussionInternalReview.name', 'emails.discussion.body'],
+    'DISCUSSION_NOTIFICATION_INTERNAL_REVIEW' => [Stage::InternalReview, 'mailable.discussionReview.name', 'emails.discussion.body'],
     'INDEX_REQUEST' => [Stage::Production, 'mailable.indexRequest.name', 'emails.indexRequest.body'],
     'INDEX_COMPLETE' => [Stage::Production, 'mailable.indexComplete.name', 'emails.indexComplete.body'],
 ];

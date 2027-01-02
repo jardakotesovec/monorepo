@@ -1,5 +1,5 @@
 <template>
-	<h1 class="app__pageHeading">{{ t('catalog.manage') }}</h1>
+	<h1 class="app__pageHeading">{{ t('navigation.catalog') }}</h1>
 	<CatalogManager />
 </template>
 

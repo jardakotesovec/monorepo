@@ -10,6 +10,7 @@ import {useFileManagerActions} from '@/managers/FileManager/useFileManagerAction
 import {useSessionStore} from '@/stores/sessionStore';
 import {defineComponentStore} from '@/utils/defineComponentStore';
 import {loadData} from '@/utils/loadData.js';
+import {loadCodeLists} from '../onix/codeLists.js';
 import ProductModal from '../product/ProductModal.vue';
 import {buildFileTermsForm} from '../sales/fileTermsForm.js';
 import {
@@ -20,11 +21,12 @@ import {usePublicationFormatManagerConfig} from './usePublicationFormatManagerCo
 
 export const usePublicationFormatManagerStore = defineComponentStore(
 	'publicationFormatManager',
-	({submission, publication}) => {
+	(props) => {
+		const {submission, publication} = props;
 		const {t} = useLocalize();
 		const {confirmRequest} = useConfirmedRequest();
 		const {openSideModal} = useModal();
-		const {fileUpload, fileEdit, fileDelete, fileSeeNotes} =
+		const {fileUpload, fileSelectUpload, fileEdit, fileDelete, fileSeeNotes} =
 			useFileManagerActions();
 		const extender = useExtender();
 		const fns = extender.addFns(usePublicationFormatManagerConfig());
@@ -45,6 +47,10 @@ export const usePublicationFormatManagerStore = defineComponentStore(
 			chapters.value = (await loadData(`${version}/chapters`)) ?? [];
 		}
 		loadChapters();
+		const productForms = ref([]);
+		loadCodeLists(['productForms']).then((lists) => {
+			productForms.value = lists.productForms;
+		});
 		useDataChanged(loadChapters);
 
 		function openFormatForm(title, format) {
@@ -64,9 +70,13 @@ export const usePublicationFormatManagerStore = defineComponentStore(
 					({isPhysical, remoteUrl}) => !isPhysical && !remoteUrl,
 				),
 			),
-			columns: computed(() => fns.getColumns()),
+			columns: computed(() =>
+				fns.getColumns({productForms: productForms.value}),
+			),
 			isLoading,
-			ordering: publication.can.manageGalleys ? ordering : null,
+			ordering: computed(() =>
+				props.publication.can.manageGalleys ? ordering : null,
+			),
 			extender,
 			getItemActions: (format) => fns.getItemActions({format}),
 			getFileColumns: (format) =>
@@ -110,7 +120,17 @@ export const usePublicationFormatManagerStore = defineComponentStore(
 						submission,
 						fileStage: 'galley',
 						owner: {publicationFormatId: format.id},
-						title: t('common.upload.addFile'),
+						title: t('submission.upload.proof'),
+					},
+					changed,
+				),
+			fileSelect: ({format}) =>
+				fileSelectUpload(
+					{
+						submission,
+						fileStage: 'galley',
+						owner: {publicationFormatId: format.id},
+						title: t('editor.submission.selectFiles'),
 					},
 					changed,
 				),

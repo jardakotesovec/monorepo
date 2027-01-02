@@ -62,14 +62,16 @@ export function buildRepresentativeForm(form, {path, codes, representative}) {
 	addText('url', t('grid.catalogEntry.representativeWebsite'), 'url');
 
 	let shown = present.isSupplier;
+	const chosenRoles = {};
 	afterChange(form, () => {
 		const isSupplier = form.getValue('isSupplier');
 		if (isSupplier === shown) {
 			return;
 		}
-		shown = isSupplier;
 		const role = form.getField('role');
+		chosenRoles[shown] = role.value;
 		role.options = getRoles(isSupplier);
-		role.value = '';
+		role.value = chosenRoles[isSupplier] ?? '';
+		shown = isSupplier;
 	});
 }

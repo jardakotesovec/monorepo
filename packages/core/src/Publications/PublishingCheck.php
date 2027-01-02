@@ -5,7 +5,6 @@ namespace Pkp\Core\Publications;
 use Illuminate\Validation\ValidationException;
 use Pkp\Core\Enums\MetadataRequirement;
 use Pkp\Core\Enums\SubmissionStatus;
-use Pkp\Core\Enums\VersionStage;
 use Pkp\Core\Events\CheckingPublication;
 use Pkp\Core\Models\Contributor;
 use Pkp\Core\Models\Publication;
@@ -32,10 +31,6 @@ final readonly class PublishingCheck
 
         if ($submission->context->plain_language_summary === MetadataRequirement::Required && blank($publication->plain_language_summary->in($locale))) {
             $problems->add("plainLanguageSummary.$locale", $this->missing('submission.plainLanguageSummary'));
-        }
-
-        if ($publication->version_stage === VersionStage::UnderReview && ! $submission->reviewRounds()->where('publication_id', $publication->id)->exists()) {
-            $problems->add('reviewRoundIds', __('publication.required.pmurReview'));
         }
 
         // Who can publish a version but not change it needs somebody else to say what it is.

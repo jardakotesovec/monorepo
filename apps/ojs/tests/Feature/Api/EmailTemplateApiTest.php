@@ -61,7 +61,8 @@ final class EmailTemplateApiTest extends TestCase
 
         $this->patchJson("$this->url/REVIEW_REQUEST", ['subject' => ['en' => 'Please review']])->assertOk()
             ->assertJsonPath('data.isCustomized', true)
-            ->assertJsonPath('data.subject', [...$installed, 'en' => 'Please review'])
+            // The languages are in no order.
+            ->assertJsonPath('data.subject', fn (array $subject) => $subject == [...$installed, 'en' => 'Please review'])
             ->assertJsonPath('data.can', ['update' => true, 'delete' => true]);
 
         $this->patchJson("$this->url/REVIEW_REQUEST", ['subject' => ['en' => null]])->assertUnprocessable()->assertJsonValidationErrors('subject.en');
@@ -78,7 +79,7 @@ final class EmailTemplateApiTest extends TestCase
         $english = $this->getJson("$this->url/REVIEW_REQUEST")->assertOk()->json('data.subject.en');
 
         $this->patchJson("$this->url/REVIEW_REQUEST", ['subject' => ['fr_CA' => null]])->assertOk();
-        $this->getJson("$this->url/REVIEW_REQUEST")->assertOk()->assertJsonPath('data.subject', ['en' => $english, 'fr_CA' => '']);
+        $this->getJson("$this->url/REVIEW_REQUEST")->assertOk()->assertJsonPath('data.subject', fn (array $subject) => $subject == ['en' => $english, 'fr_CA' => '']);
         // The email is in a language that has all of it.
         $this->assertSame('en', EmailTemplate::inUse('REVIEW_REQUEST', $this->journal)->bestLocale('fr_CA'));
 

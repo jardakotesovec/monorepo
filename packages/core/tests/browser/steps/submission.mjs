@@ -4,10 +4,29 @@
  * notes the id of the work as `journey.work`.
  */
 
-const PDF = Buffer.from('%PDF-1.4\n%%EOF\n');
 export const TITLE = 'On the roots of moss';
 
-const pdf = (name) => ({name, mimeType: 'application/pdf', buffer: PDF});
+/** An empty page, which a viewer can open */
+function emptyPage() {
+	const objects = [
+		'<</Type/Catalog/Pages 2 0 R>>',
+		'<</Type/Pages/Kids[3 0 R]/Count 1>>',
+		'<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<<>>>>',
+	];
+	let text = '%PDF-1.4\n';
+	const places = objects.map((object, index) => {
+		const place = text.length;
+		text += `${index + 1} 0 obj${object}endobj\n`;
+		return `${String(place).padStart(10, '0')} 00000 n \n`;
+	});
+	return `${text}xref\n0 4\n0000000000 65535 f \n${places.join('')}trailer<</Size 4/Root 1 0 R>>\nstartxref\n${text.length}\n%%EOF\n`;
+}
+
+export const pdf = (name) => ({
+	name,
+	mimeType: 'application/pdf',
+	buffer: Buffer.from(emptyPage()),
+});
 
 /** The workflow of the work, as an editor or as its author sees it */
 export async function openWork({context, work, open}, list = 'editorial') {

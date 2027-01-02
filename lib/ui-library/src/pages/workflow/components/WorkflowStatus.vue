@@ -17,6 +17,8 @@ const props = defineProps({
 	stage: {type: String, required: true},
 	/** The entry of `reviewRounds` */
 	reviewRound: {type: Object, default: null},
+	/** Is it the last one of this stage? */
+	isLastRound: {type: Boolean, default: false},
 	isEditorial: {type: Boolean, required: true},
 });
 

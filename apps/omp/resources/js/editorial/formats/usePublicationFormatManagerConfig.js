@@ -1,4 +1,5 @@
 import {useLocalize} from '@/composables/useLocalize';
+import {nameOf} from '../onix/codeLists.js';
 import {describeTerms} from '../sales/fileTermsForm.js';
 
 /** What plugins can change with useExtender(): the columns and actions of the tables. */
@@ -10,19 +11,17 @@ export function usePublicationFormatManagerConfig() {
 			? t('grid.catalogEntry.isAvailable')
 			: t('grid.catalogEntry.isNotAvailable');
 
-	function getColumns() {
+	/** @param {Array} productForms - What ONIX calls the formats, see codeLists.js */
+	function getColumns({productForms}) {
 		return [
 			{
 				header: t('common.name'),
-				props: {getText: ({name}) => localize(name)},
+				component: 'PublicationFormatCellName',
 			},
 			{
 				header: t('grid.catalogEntry.publicationFormatType'),
 				props: {
-					getText: ({isPhysical, remoteUrl}) =>
-						(isPhysical && t('grid.catalogEntry.physicalFormat')) ||
-						remoteUrl ||
-						t('monograph.publicationFormat.digitalInformation'),
+					getText: ({entryKey}) => nameOf(productForms, entryKey),
 				},
 			},
 			{

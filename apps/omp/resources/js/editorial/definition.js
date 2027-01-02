@@ -15,6 +15,15 @@ export const press = {
 			components: ['ChapterManager'],
 		},
 		'metadata',
+		{
+			tab: 'publicationFormats',
+			labelKey: tk('submission.publicationFormats'),
+			components: ['PublicationFormatManager'],
+			// As with other parts that belong to the production.
+			isShown: ({isInProduction, isEditorial}) =>
+				isInProduction || !isEditorial,
+		},
+		'media',
 		'citations',
 		'dataAvailabilityAndCitation',
 		'funding',
@@ -25,22 +34,16 @@ export const press = {
 			isShown: ({features, isEditorial}) => features.identifiers && isEditorial,
 		},
 		{
-			tab: 'publicationFormats',
-			labelKey: tk('submission.publicationFormats'),
-			components: ['PublicationFormatManager'],
-			// As with other parts that belong to the production.
-			isShown: ({isInProduction, isEditorial}) =>
-				isInProduction || !isEditorial,
-		},
-		'media',
-		'license',
-		{
 			tab: 'catalogEntry',
 			labelKey: tk('publication.catalogEntry'),
 			components: ['CatalogEntryForm'],
 			isShown: ({isInProduction}) => isInProduction,
 		},
+		'license',
 	],
+
+	// A new book is not published at once, as an article can be.
+	publishingStages: ['production'],
 
 	settingsTabs: {
 		context: [

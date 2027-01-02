@@ -34,7 +34,7 @@ final class PublicationStatisticsRequest extends StatisticsRequest
     {
         $context = $this->route('context');
         $sections = $context->sections()->get()->map(fn (Section $section) => ['id' => $section->id, 'label' => (string) $section->name()]);
-        $choices = ['sections' => $sections, ...app(FurtherFilters::class)->options($this->user(), $context)];
+        $choices = [...$sections->isEmpty() ? [] : ['sections' => $sections], ...app(FurtherFilters::class)->options($this->user(), $context)];
 
         return [
             ...array_map($this->describeChoice(...), array_keys($choices), $choices),

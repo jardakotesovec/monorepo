@@ -27,6 +27,7 @@ export async function buildCatalogEntryForm(form, {submission, publication}) {
 		label: t('publication.versionAndUpdates'),
 	});
 	form.addGroup('display', {label: t('publication.display')});
+	form.addGroup('access', {label: t('publication.access')});
 
 	const placement = {groupId: 'placement'};
 	addSectionField(
@@ -51,7 +52,10 @@ export async function buildCatalogEntryForm(form, {submission, publication}) {
 		description: t('publication.categories.description'),
 	});
 
-	addPublicationDateField(form, publication, {groupId: 'publicationTiming'});
+	addPublicationDateField(form, publication, {
+		groupId: 'publicationTiming',
+		label: t('publication.datePublished'),
+	});
 	await addUpdateFields(form, submission, publication, {
 		groupId: 'versionAndUpdates',
 	});
@@ -59,7 +63,7 @@ export async function buildCatalogEntryForm(form, {submission, publication}) {
 		groupId: 'display',
 		label: t('monograph.coverImage'),
 	});
-	addUrlPathField(form, publication, {groupId: 'display'});
+	addUrlPathField(form, publication, {groupId: 'access'});
 	addIdentityField(form, publication);
 }
 
@@ -71,8 +75,8 @@ function addIdentityField(form, publication) {
 			t('manager.setup.contextInitials'),
 			localize(publication.journalAbbreviation),
 		],
-		[t('manager.settings.publisher'), publication.publisher],
-		[t('manager.settings.location'), publication.publisherLocation],
+		[t('manager.setup.publisher'), publication.publisher],
+		[t('manager.setup.publisherLocation'), publication.publisherLocation],
 		[
 			t('manager.settings.publisherCodeType'),
 			publication.codeTypeName &&

@@ -14,6 +14,7 @@
 | 53 | An unknown element such as "<methods>" in a reference or title takes away all the text behind it | Only the sign goes, the text stays. What scripts, styles and embedded pages contain is still removed | People write "<" as a sign | fix | `Html` |
 | 22 | Plugins enabled for a journal are not active in queued jobs and commands | They are | Fields and listeners were missing there | fix | `CurrentContext`, `PluginManager` |
 | 23 | An API answer silently ignores properties it does not know | 422 with the name of the property | Typing mistakes went unnoticed | choice | `ApiRequest` |
+| 524 | A form that is refused answers 400 | 422, with the messages by field | As every form in Laravel | choice | [conventions](../conventions.md) |
 | 24 | Sending an empty value or leaving it out are often the same | Left out: unchanged. `null`: emptied | Some values could never be cleared | fix | `Model::patch()` |
 | 25 | Sites on 3.3 to 3.5 upgrade directly | They upgrade to 3.6 first | Keeping twelve years of migrations alive would keep the old code alive | choice | `ojs:upgrade` |
 

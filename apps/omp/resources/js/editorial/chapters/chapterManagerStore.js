@@ -8,12 +8,12 @@ import {useChapterManagerConfig} from './useChapterManagerConfig.js';
 
 export const useChapterManagerStore = defineComponentStore(
 	'chapterManager',
-	({submission, publication}) => {
+	(props) => {
 		const {t} = useLocalize();
 		const extender = useExtender();
 		const fns = extender.addFns(useChapterManagerConfig());
 
-		const version = `submissions/${submission.id}/publications/${publication.id}`;
+		const version = `submissions/${props.submission.id}/publications/${props.publication.id}`;
 		const path = `${version}/chapters`;
 		const {
 			items: chapters,
@@ -24,6 +24,7 @@ export const useChapterManagerStore = defineComponentStore(
 		} = useSubmissionParts(path, 'chapterIds');
 
 		function openChapterForm(title, chapter) {
+			const {submission, publication} = props;
 			openPartForm({
 				id: 'chapter',
 				title,
@@ -43,7 +44,9 @@ export const useChapterManagerStore = defineComponentStore(
 			chapters,
 			columns: computed(() => fns.getColumns()),
 			isLoading,
-			ordering: publication.can.update ? ordering : null,
+			ordering: computed(() =>
+				props.publication.can.update ? ordering : null,
+			),
 			extender,
 			getItemActions: (chapter) => fns.getItemActions({chapter}),
 			chapterAdd: () => openChapterForm(t('submission.chapter.addChapter')),

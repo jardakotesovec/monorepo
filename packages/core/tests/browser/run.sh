@@ -6,8 +6,12 @@
 # It has a database of its own, <the one of the tests>_browser, which it makes anew each time. DB_DATABASE names another
 # one for the tests, as in tests/run.sh. The port follows from this name, so that journeys can go on beside each other.
 # CHROME is the path of a browser, if Playwright has none of its own. SHOTS is a directory for a picture of the step that
-# failed, PICTURES one for a picture of every tab. ONLY names the steps to take, see journey.mjs.
+# failed, PICTURES one for a picture of every tab. ONLY names the steps to take, see journey.mjs. PATIENCE
+# is how long a page may take, 8000 ms if nobody says.
 here=$(cd "$(dirname "$0")" && pwd)
+for directory in "$SHOTS" "$PICTURES"; do
+  case "$directory" in ''|/*) ;; *) echo "SHOTS and PICTURES are whole paths, outside of the code: $directory"; exit 1 ;; esac
+done
 DB_DATABASE="${DB_DATABASE:-$(sed -n 's/.*name="DB_DATABASE" value="\([^"]*\)".*/\1/p' phpunit.xml)}_browser"
 port=${1:-$((20000 + $(printf %s "$DB_DATABASE" | cksum | cut -d ' ' -f 1) % 10000))}
 APP_ENV=local APP_DEBUG=true APP_URL="http://127.0.0.1:$port"

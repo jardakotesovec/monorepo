@@ -100,6 +100,8 @@ final class CatalogPagesTest extends TestCase
             ->assertViewHas('subcategories', fn ($all) => $all->pluck('path')->all() === ['botany']);
         $this->assertBooks([$fern], $page, 'newReleases');
         $this->get('/moss/catalog/category/Biology')->assertRedirect('/moss/catalog/category/biology');
+        $this->get('/moss/catalog/category/biology?categoryPage=2')->assertRedirect('/moss/catalog/category/biology?page=2');
+        $this->get('/moss/catalog/category/biology?categoryPage=1')->assertRedirect('/moss/catalog/category/biology');
     }
 
     public function test_the_page_of_new_releases_has_all_of_them(): void

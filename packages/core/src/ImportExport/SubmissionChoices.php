@@ -30,11 +30,13 @@ final readonly class SubmissionChoices implements Choices
 
     public function filters(Selection $selection, Context $context): array
     {
+        $sections = $context->sections()->orderBy('seq')->get();
+
         return [
             // What is published has left the stages behind.
             ...$selection === CommonSelection::Submissions ? [$this->stages()] : [],
-            new ChoiceFilter('sectionIds', __('section.section'), __('editor.allSections'), $context->sections()->orderBy('seq')->get()
-                ->map(fn (Section $section) => ['value' => $section->id, 'label' => (string) $section->name()])->all()),
+            ...$sections->isEmpty() ? [] : [new ChoiceFilter('sectionIds', __('section.section'), __('editor.allSections'), $sections
+                ->map(fn (Section $section) => ['value' => $section->id, 'label' => (string) $section->name()])->all())],
             new ChoiceFilter('daysInactive', __('submission.list.daysSinceLastActivity'), __('common.all'),
                 array_map(fn (int $days) => ['value' => $days, 'label' => "≥ $days"], [30, 60, 90, 180]), isList: false),
         ];

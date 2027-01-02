@@ -54,7 +54,12 @@ const canAdd = computed(
 );
 
 const columns = [
-	{header: t('common.fileName'), component: 'FileManagerCellFile'},
+	{header: t('common.numero'), props: {getText: ({id}) => id}},
+	{
+		header: t('common.fileName'),
+		isRowHeader: true,
+		component: 'FileManagerCellFile',
+	},
 	{
 		header: t('common.dateUploaded'),
 		props: {getText: ({createdAt}) => formatShortDate(createdAt)},
